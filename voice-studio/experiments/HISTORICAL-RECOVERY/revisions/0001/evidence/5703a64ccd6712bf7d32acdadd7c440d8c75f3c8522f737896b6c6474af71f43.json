@@ -1,0 +1,346 @@
+{
+  "candidate_sha": "486d618ca016d22b4d433687faa595b5c297a3a1",
+  "python": "3.12.15",
+  "case_count": 65,
+  "module_counts": {
+    "tests.test_bethesda_export": 6,
+    "tests.test_bethesda_validation": 47,
+    "tests.test_bethesda_widget": 12
+  },
+  "actual": "Real FFmpeg input conversion using synthetic valid WAVs; real application FUZ reader/writer and preservation behavior; actual Qt widgets and handoff logic. One integration case executes Python stand-ins as external subprocesses.",
+  "simulated": "FaceFX, Fonix data, LIP content, WMAEncodeRS/xwmaencode encoded packets. Structural xWMA fixtures are not real codec audio.",
+  "not_verified": [
+    "Real FaceFXWrapper + licensed Fonix assets",
+    "Real WMAEncodeRS or Creation Kit xwmaencode conversion",
+    "Real LIP motion synchronization",
+    "Playable XWM/FUZ speech",
+    "Creation Kit or actual game playback/lip-sync"
+  ],
+  "tests": [
+    {
+      "module": "tests.test_bethesda_export",
+      "name": "test_clean_transcript",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_export",
+      "name": "test_fuz_roundtrip",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_export",
+      "name": "test_fuz_rejects_wrong_audio",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_export",
+      "name": "test_file_validation",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_export",
+      "name": "test_mod_export_with_mock_tools",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_export",
+      "name": "test_pcm_wav_not_accepted_as_xwm",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_complete_wma_containers_accepted[353-XWMA]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_complete_wma_containers_accepted[353-WAVE]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_complete_wma_containers_accepted[354-XWMA]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_complete_wma_containers_accepted[354-WAVE]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_corrupt_encoder_output_rejected[header_only]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_corrupt_encoder_output_rejected[truncated]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_corrupt_encoder_output_rejected[wrong_riff_size]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_corrupt_encoder_output_rejected[trailing_bytes]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_corrupt_encoder_output_rejected[pcm]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_corrupt_encoder_output_rejected[missing_fmt]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_corrupt_encoder_output_rejected[missing_seek]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_corrupt_encoder_output_rejected[missing_data]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_corrupt_encoder_output_rejected[duplicate_data]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_corrupt_encoder_output_rejected[empty_data]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_corrupt_encoder_output_rejected[empty_seek]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_corrupt_encoder_output_rejected[misaligned_seek]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_corrupt_encoder_output_rejected[backward_seek]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_corrupt_encoder_output_rejected[short_fmt]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_invalid_windows_names_rejected[CON]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_invalid_windows_names_rejected[nul.wav]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_invalid_windows_names_rejected[Com1]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_invalid_windows_names_rejected[LPT9.ext]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_invalid_windows_names_rejected[COM\\xb9]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_invalid_windows_names_rejected[CONOUT$]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_invalid_windows_names_rejected[Voice.]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_invalid_windows_names_rejected[ Voice]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_invalid_windows_names_rejected[Voice ]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_incomplete_fuz_rejected",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_complete_pipeline_all_games_and_encoders[wmaencoders-fallout4]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_complete_pipeline_all_games_and_encoders[wmaencoders-skyrim]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_complete_pipeline_all_games_and_encoders[wmaencoders-skyrimse]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_complete_pipeline_all_games_and_encoders[xwmaencode-fallout4]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_complete_pipeline_all_games_and_encoders[xwmaencode-skyrim]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_complete_pipeline_all_games_and_encoders[xwmaencode-skyrimse]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_mo2_and_existing_file_backup",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_failed_export_preserves_existing_assets[corrupt_audio]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_failed_export_preserves_existing_assets[empty_audio]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_failed_export_preserves_existing_assets[missing_audio]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_failed_export_preserves_existing_assets[empty_lip]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_failed_export_preserves_existing_assets[missing_lip]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_failed_export_preserves_existing_assets[tool_failure]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_empty_prepared_audio_stops_before_facefx",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_target_created_during_final_copy_is_not_overwritten",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_tool_launch_failures_are_actionable[error0]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_tool_launch_failures_are_actionable[error1]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_tool_nonzero_exit_is_not_success",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_validation",
+      "name": "test_blank_destination_is_not_current_directory",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_widget",
+      "name": "test_audio_handoff_loads_its_own_script[send_to_bethesda]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_widget",
+      "name": "test_audio_handoff_loads_its_own_script[send_selected]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_widget",
+      "name": "test_old_or_unreadable_metadata_clears_stale_script[None]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_widget",
+      "name": "test_old_or_unreadable_metadata_clears_stale_script[broken JSON]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_widget",
+      "name": "test_old_or_unreadable_metadata_clears_stale_script[[]]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_widget",
+      "name": "test_old_or_unreadable_metadata_clears_stale_script[{\"ref_text\":\"reference only\"}]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_widget",
+      "name": "test_old_or_unreadable_metadata_clears_stale_script[\\xff]",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_widget",
+      "name": "test_chatterbox_handoff_uses_completed_job_snapshot",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_widget",
+      "name": "test_project_switch_does_not_reuse_other_projects_voicetype",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_widget",
+      "name": "test_saving_project_preserves_voicetype_being_entered",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_widget",
+      "name": "test_deleting_voice_assignment_clears_voicetype",
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_bethesda_widget",
+      "name": "test_destination_preview_does_not_write_project_files",
+      "result": "passed"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "status": "rendered_awaiting_user_comparison",
+  "original_timer_state": "active",
+  "original_service_state": "activating",
+  "pause_authorized": true,
+  "comparison": {
+    "changed_method": "User-supplied Tal DJ commercial reference with matched transcript, same1.7B/seed/script/native pace",
+    "script_unchanged": true,
+    "seed_unchanged": true,
+    "pace": 1.0,
+    "model_unchanged_from_latest_listened_take": true,
+    "reference_transcription": "Existing Whisper large-v3 CPU recognition; no script prompt",
+    "requires_human_listening_review": true,
+    "reference_transcript_normalization": "Proper-noun spelling Bobrovs from original file title and Goodneighbor from provided station identity; source spoken words otherwise retained."
+  },
+  "pace": 1.0,
+  "output": {
+    "status": "rendered_needs_transcript_and_listening_review",
+    "voice": "tal",
+    "pace": 1.0,
+    "source_sha256": "5c8fc89dcf74fc574d1961995bf4613efa0202c99257f30f6140b8ef777b9235",
+    "script_sha256": "55279dee88dfe595cdd55a56777030a9a9536c7be1d91b6b573b4b025c29460b",
+    "engine_binary_sha256": "2a86d9acd03393aab3ab61ead9d8aad8b8970b4fbb9af3c1f60a7a5f2608be2d",
+    "requested_backend": "vulkan",
+    "audition_approved": false,
+    "conditioning": "reference_transcript",
+    "reference_sha256": "bf3864a2c291acf77621bf1cc2196dd0727a6a613ba760f9106f67fbd772c17f",
+    "actual_backend": "vulkan",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "sample_rate": "24000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "12.160000"
+      }
+    },
+    "audio": "/home/kaotickj/Documents/ChatGPT/D and D Game Manager 4/dj-voice-resources/inflection-review/tal-dj-reference/auditions/20261023T044038Z-tal-76252d67/audition.wav",
+    "audio_sha256": "16a5c7aea2b44ff3415b8299b805da3fcaa3f589b84ce72c24f78c2e7430e4e5",
+    "elapsed_seconds": 20.44
+  },
+  "restored_timer_state": "active",
+  "restored_service_state": "activating",
+  "restoration_errors": []
+}

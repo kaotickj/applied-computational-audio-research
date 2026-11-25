@@ -1,0 +1,915 @@
+.............................................................FF.....FFFF [ 81%]
+FFFFFF...FFF.F..                                                         [100%]
+=================================== FAILURES ===================================
+____________ test_shared_checkpoints_ignore_legacy_gpu_lock[False] _____________
+
+inputs = {'destination': PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_shared_checkpoints_ignore0/stage with spaces'), 'ind...python': '/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/.venv-linux-build/bin/python', ...}
+tmp_path = PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_shared_checkpoints_ignore0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f0f86f76b10>
+explicit = False
+
+    @pytest.mark.parametrize('explicit', [False, True])
+    def test_shared_checkpoints_ignore_legacy_gpu_lock(inputs, tmp_path, monkeypatch, explicit):
+        (inputs['index_repo'] / 'checkpoints/config.yaml').unlink()
+        shared = tmp_path / 'shared checkpoints'
+        shared.mkdir()
+        (shared / 'config.yaml').write_text('model config')
+        lock = tmp_path / 'missing legacy gpu.lock'
+        monkeypatch.setenv('PVS_GPU_LOCK', str(lock))
+        options = dict(inputs)
+        if explicit:
+            options['index_checkpoints'] = shared
+        else:
+            monkeypatch.setenv('PLAGUED_INDEX_CHECKPOINTS', str(shared))
+>       config = staging.stage(**options)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_speak_as_launchers.py:102: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+destination = PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_shared_checkpoints_ignore0/stage with spaces')
+index_runtime = PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_shared_checkpoints_ignore0/dependencies with spaces/recovered runtime')
+index_repo = PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_shared_checkpoints_ignore0/dependencies with spaces/index repository')
+chatterbox_python = '/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/.venv-linux-build/bin/python'
+chatterbox_overlay = PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_shared_checkpoints_ignore0/dependencies with spaces/chatterbox overlay')
+whisper_bin = PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_shared_checkpoints_ignore0/dependencies with spaces/whisper bin')
+whisper_model = PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_shared_checkpoints_ignore0/dependencies with spaces/whisper model.bin')
+ui_python = '/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/.venv-linux-build/bin/python'
+source_root = PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_shared_checkpoints_ignore0/dependencies with spaces/studio source')
+fast_asr_python = None, fast_asr_site = None, fast_asr_model = None
+
+    def stage(destination, index_runtime, index_repo, chatterbox_python, chatterbox_overlay,
+              whisper_bin, whisper_model, ui_python, source_root,
+              fast_asr_python=None, fast_asr_site=None, fast_asr_model=None):
+        destination = Path(destination).resolve()
+        if destination.exists():
+            raise ValueError('Choose a new staging directory; existing files are never overwritten.')
+        index_runtime, index_repo = Path(index_runtime).resolve(), Path(index_repo).resolve()
+        whisper_bin = Path(whisper_bin).resolve()
+        dependencies = dict(index_python=str(index_runtime/'python/bin/python3.11'),
+            index_site=str(index_runtime/'.venv/lib/python3.11/site-packages'),
+            index_repo=str(index_repo), chatterbox_python=str(Path(chatterbox_python).absolute()),
+            chatterbox_overlay=str(Path(chatterbox_overlay).resolve()),
+            whisper_bin=str(whisper_bin), whisper_model=str(Path(whisper_model).resolve()),
+            ui_python=str(Path(ui_python).absolute()), source_root=str(Path(source_root).resolve()))
+        fast = (fast_asr_python, fast_asr_site, fast_asr_model)
+        if any(fast):
+            if not all(fast):
+                raise ValueError('Fast English ASR requires all three existing Python, site and model paths.')
+            dependencies.update(fast_asr_python=str(Path(fast_asr_python).absolute()),
+                                fast_asr_site=str(Path(fast_asr_site).resolve()),
+                                fast_asr_model=str(Path(fast_asr_model).resolve()))
+        for value in dependencies.values():
+            if not Path(value).exists():
+                raise ValueError('Missing local dependency: ' + value)
+        for file in (whisper_bin/'whisper-cli', whisper_bin/'libwhisper.so.1', index_repo/'checkpoints/config.yaml'):
+            if not file.is_file():
+>               raise ValueError('Missing local dependency: ' + str(file))
+E               ValueError: Missing local dependency: /tmp/pytest-of-kaotickj/pytest-14/test_shared_checkpoints_ignore0/dependencies with spaces/index repository/checkpoints/config.yaml
+
+scripts/stage_speak_as_launchers.py:35: ValueError
+_____________ test_shared_checkpoints_ignore_legacy_gpu_lock[True] _____________
+
+inputs = {'destination': PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_shared_checkpoints_ignore1/stage with spaces'), 'ind...python': '/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/.venv-linux-build/bin/python', ...}
+tmp_path = PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_shared_checkpoints_ignore1')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f0f86f779e0>
+explicit = True
+
+    @pytest.mark.parametrize('explicit', [False, True])
+    def test_shared_checkpoints_ignore_legacy_gpu_lock(inputs, tmp_path, monkeypatch, explicit):
+        (inputs['index_repo'] / 'checkpoints/config.yaml').unlink()
+        shared = tmp_path / 'shared checkpoints'
+        shared.mkdir()
+        (shared / 'config.yaml').write_text('model config')
+        lock = tmp_path / 'missing legacy gpu.lock'
+        monkeypatch.setenv('PVS_GPU_LOCK', str(lock))
+        options = dict(inputs)
+        if explicit:
+            options['index_checkpoints'] = shared
+        else:
+            monkeypatch.setenv('PLAGUED_INDEX_CHECKPOINTS', str(shared))
+>       config = staging.stage(**options)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: stage() got an unexpected keyword argument 'index_checkpoints'
+
+tests/test_speak_as_launchers.py:102: TypeError
+__________ test_matching_standalone_sources_and_compiled_modules_pass __________
+
+frozen_layout = (PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_matching_standalone_sourc0/distribution/studio'), PosixPath('/tmp/p...e 1>, 'chatterbox_studio.rocm_reference_fft': <code object <module> at 0x7f0f86fc6f50, file "<bundled>", line 1>, ...})
+
+    def test_matching_standalone_sources_and_compiled_modules_pass(frozen_layout):
+        exe, _, _ = frozen_layout
+>       report = verification.verify(exe)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_speak_as_packaging.py:69: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+exe = PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_matching_standalone_sourc0/distribution/studio')
+
+    def verify(exe: Path):
+        from PyInstaller.archive.readers import CArchiveReader,ZlibArchiveReader
+        archive=CArchiveReader(str(exe))
+        compared={}
+        with tempfile.TemporaryDirectory(prefix='pvs-source-check-') as temporary:
+            pyz=Path(temporary)/'payload.pyz';pyz.write_bytes(archive.extract('PYZ.pyz'))
+            reader=ZlibArchiveReader(str(pyz))
+            for folder,prefix in [(ROOT/'src/chatterbox_studio','chatterbox_studio'),
+                                  (ROOT/'src/plagued_ai','plagued_ai'),
+                                  (ROOT/'plugins/writer_core','writer_core')]:
+                for source in folder.rglob('*.py'):
+                    relative=source.relative_to(folder).with_suffix('')
+                    parts=list(relative.parts)
+                    if parts[-1]=='__init__':parts.pop()
+                    name='.'.join([prefix]+parts)
+                    if name not in reader.toc:continue
+                    compiled=compile(source.read_text(encoding='utf-8'),'<source>','exec',dont_inherit=True,optimize=0)
+                    compared[name]=normalized(reader.extract(name))==normalized(compiled)
+        launcher=compile((ROOT/'launcher.py').read_text(encoding='utf-8'),'<source>','exec',dont_inherit=True,optimize=0)
+        compared['launcher']=normalized(marshal.loads(archive.extract('launcher')))==normalized(launcher)
+        internal=exe.parent/'_internal'
+        compared['optional_engine_runner.py']=(internal/'optional_engine_runner.py').read_text(encoding='utf-8')==(ROOT/'optional_engine_runner.py').read_text(encoding='utf-8')
+        compared['chatterbox_rocm_runner.py']=(internal/'chatterbox_rocm_runner.py').read_text(encoding='utf-8')==(ROOT/'chatterbox_rocm_runner.py').read_text(encoding='utf-8')
+        for package in ('chatterbox_studio','plagued_ai'):
+            for source in (ROOT/'src'/package).rglob('*.py'):
+                relative=source.relative_to(ROOT/'src')
+                bundled=internal/'rocm_source'/relative
+                compared['rocm_source/'+str(relative)]=bundled.is_file() and bundled.read_bytes()==source.read_bytes()
+        for folder in ('promotional-writer','script-prep'):
+            for source in (ROOT/'plugins'/folder).rglob('*'):
+                if source.is_file() and source.suffix in ('.py','.json','.svg') and source.name!='build_plugin.py':
+                    relative=source.relative_to(ROOT/'plugins')
+                    bundled=internal/'plugins'/relative
+                    compared['plugins/'+str(relative)]=bundled.is_file() and bundled.read_text(encoding='utf-8')==source.read_text(encoding='utf-8')
+        required={'chatterbox_studio.engine','chatterbox_studio.speech_check','chatterbox_studio.tokenizer_assets',
+                  'chatterbox_studio.optional_engines','chatterbox_studio.native_vulkan',
+                  'chatterbox_studio.text_preparation','chatterbox_studio.engine_lab',
+                  'chatterbox_studio.rocm',
+                  'writer_core.runtime','plagued_ai','chatterbox_studio.speak_as','chatterbox_studio.warm_client','chatterbox_studio.speak_as_export'}
+>       if not required.issubset(compared):raise RuntimeError('Missing owned modules: '+str(required-set(compared)))
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       RuntimeError: Missing owned modules: {'chatterbox_studio.speak_as_export'}
+
+scripts/verify_frozen_source.py:56: RuntimeError
+____ test_actual_standalone_files_must_match_bytes[missing-warm_worker.py] _____
+
+frozen_layout = (PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_actual_standalone_files_m0/distribution/studio'), PosixPath('/tmp/p...e 1>, 'chatterbox_studio.rocm_reference_fft': <code object <module> at 0x7f0f86f8cd30, file "<bundled>", line 1>, ...})
+name = 'warm_worker.py', change = 'missing'
+
+    @pytest.mark.parametrize('name', RAW_WORKERS)
+    @pytest.mark.parametrize('change', ['missing', 'tampered', 'line-endings'])
+    def test_actual_standalone_files_must_match_bytes(frozen_layout, name, change):
+        exe, internal, _ = frozen_layout
+        path = internal / 'chatterbox_studio' / name
+        if change == 'missing':
+            path.unlink()
+        elif change == 'tampered':
+            path.write_bytes(path.read_bytes() + b'# changed\n')
+        else:
+            path.write_bytes(path.read_bytes().replace(b'\r\n', b'\n'))
+>       report = verification.verify(exe)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_speak_as_packaging.py:88: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+exe = PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_actual_standalone_files_m0/distribution/studio')
+
+    def verify(exe: Path):
+        from PyInstaller.archive.readers import CArchiveReader,ZlibArchiveReader
+        archive=CArchiveReader(str(exe))
+        compared={}
+        with tempfile.TemporaryDirectory(prefix='pvs-source-check-') as temporary:
+            pyz=Path(temporary)/'payload.pyz';pyz.write_bytes(archive.extract('PYZ.pyz'))
+            reader=ZlibArchiveReader(str(pyz))
+            for folder,prefix in [(ROOT/'src/chatterbox_studio','chatterbox_studio'),
+                                  (ROOT/'src/plagued_ai','plagued_ai'),
+                                  (ROOT/'plugins/writer_core','writer_core')]:
+                for source in folder.rglob('*.py'):
+                    relative=source.relative_to(folder).with_suffix('')
+                    parts=list(relative.parts)
+                    if parts[-1]=='__init__':parts.pop()
+                    name='.'.join([prefix]+parts)
+                    if name not in reader.toc:continue
+                    compiled=compile(source.read_text(encoding='utf-8'),'<source>','exec',dont_inherit=True,optimize=0)
+                    compared[name]=normalized(reader.extract(name))==normalized(compiled)
+        launcher=compile((ROOT/'launcher.py').read_text(encoding='utf-8'),'<source>','exec',dont_inherit=True,optimize=0)
+        compared['launcher']=normalized(marshal.loads(archive.extract('launcher')))==normalized(launcher)
+        internal=exe.parent/'_internal'
+        compared['optional_engine_runner.py']=(internal/'optional_engine_runner.py').read_text(encoding='utf-8')==(ROOT/'optional_engine_runner.py').read_text(encoding='utf-8')
+        compared['chatterbox_rocm_runner.py']=(internal/'chatterbox_rocm_runner.py').read_text(encoding='utf-8')==(ROOT/'chatterbox_rocm_runner.py').read_text(encoding='utf-8')
+        for package in ('chatterbox_studio','plagued_ai'):
+            for source in (ROOT/'src'/package).rglob('*.py'):
+                relative=source.relative_to(ROOT/'src')
+                bundled=internal/'rocm_source'/relative
+                compared['rocm_source/'+str(relative)]=bundled.is_file() and bundled.read_bytes()==source.read_bytes()
+        for folder in ('promotional-writer','script-prep'):
+            for source in (ROOT/'plugins'/folder).rglob('*'):
+                if source.is_file() and source.suffix in ('.py','.json','.svg') and source.name!='build_plugin.py':
+                    relative=source.relative_to(ROOT/'plugins')
+                    bundled=internal/'plugins'/relative
+                    compared['plugins/'+str(relative)]=bundled.is_file() and bundled.read_text(encoding='utf-8')==source.read_text(encoding='utf-8')
+        required={'chatterbox_studio.engine','chatterbox_studio.speech_check','chatterbox_studio.tokenizer_assets',
+                  'chatterbox_studio.optional_engines','chatterbox_studio.native_vulkan',
+                  'chatterbox_studio.text_preparation','chatterbox_studio.engine_lab',
+                  'chatterbox_studio.rocm',
+                  'writer_core.runtime','plagued_ai','chatterbox_studio.speak_as','chatterbox_studio.warm_client','chatterbox_studio.speak_as_export'}
+>       if not required.issubset(compared):raise RuntimeError('Missing owned modules: '+str(required-set(compared)))
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       RuntimeError: Missing owned modules: {'chatterbox_studio.speak_as_export'}
+
+scripts/verify_frozen_source.py:56: RuntimeError
+__ test_actual_standalone_files_must_match_bytes[missing-voice_conversion.py] __
+
+frozen_layout = (PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_actual_standalone_files_m1/distribution/studio'), PosixPath('/tmp/p...e 1>, 'chatterbox_studio.rocm_reference_fft': <code object <module> at 0x7f0f86f8e800, file "<bundled>", line 1>, ...})
+name = 'voice_conversion.py', change = 'missing'
+
+    @pytest.mark.parametrize('name', RAW_WORKERS)
+    @pytest.mark.parametrize('change', ['missing', 'tampered', 'line-endings'])
+    def test_actual_standalone_files_must_match_bytes(frozen_layout, name, change):
+        exe, internal, _ = frozen_layout
+        path = internal / 'chatterbox_studio' / name
+        if change == 'missing':
+            path.unlink()
+        elif change == 'tampered':
+            path.write_bytes(path.read_bytes() + b'# changed\n')
+        else:
+            path.write_bytes(path.read_bytes().replace(b'\r\n', b'\n'))
+>       report = verification.verify(exe)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_speak_as_packaging.py:88: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+exe = PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_actual_standalone_files_m1/distribution/studio')
+
+    def verify(exe: Path):
+        from PyInstaller.archive.readers import CArchiveReader,ZlibArchiveReader
+        archive=CArchiveReader(str(exe))
+        compared={}
+        with tempfile.TemporaryDirectory(prefix='pvs-source-check-') as temporary:
+            pyz=Path(temporary)/'payload.pyz';pyz.write_bytes(archive.extract('PYZ.pyz'))
+            reader=ZlibArchiveReader(str(pyz))
+            for folder,prefix in [(ROOT/'src/chatterbox_studio','chatterbox_studio'),
+                                  (ROOT/'src/plagued_ai','plagued_ai'),
+                                  (ROOT/'plugins/writer_core','writer_core')]:
+                for source in folder.rglob('*.py'):
+                    relative=source.relative_to(folder).with_suffix('')
+                    parts=list(relative.parts)
+                    if parts[-1]=='__init__':parts.pop()
+                    name='.'.join([prefix]+parts)
+                    if name not in reader.toc:continue
+                    compiled=compile(source.read_text(encoding='utf-8'),'<source>','exec',dont_inherit=True,optimize=0)
+                    compared[name]=normalized(reader.extract(name))==normalized(compiled)
+        launcher=compile((ROOT/'launcher.py').read_text(encoding='utf-8'),'<source>','exec',dont_inherit=True,optimize=0)
+        compared['launcher']=normalized(marshal.loads(archive.extract('launcher')))==normalized(launcher)
+        internal=exe.parent/'_internal'
+        compared['optional_engine_runner.py']=(internal/'optional_engine_runner.py').read_text(encoding='utf-8')==(ROOT/'optional_engine_runner.py').read_text(encoding='utf-8')
+        compared['chatterbox_rocm_runner.py']=(internal/'chatterbox_rocm_runner.py').read_text(encoding='utf-8')==(ROOT/'chatterbox_rocm_runner.py').read_text(encoding='utf-8')
+        for package in ('chatterbox_studio','plagued_ai'):
+            for source in (ROOT/'src'/package).rglob('*.py'):
+                relative=source.relative_to(ROOT/'src')
+                bundled=internal/'rocm_source'/relative
+                compared['rocm_source/'+str(relative)]=bundled.is_file() and bundled.read_bytes()==source.read_bytes()
+        for folder in ('promotional-writer','script-prep'):
+            for source in (ROOT/'plugins'/folder).rglob('*'):
+                if source.is_file() and source.suffix in ('.py','.json','.svg') and source.name!='build_plugin.py':
+                    relative=source.relative_to(ROOT/'plugins')
+                    bundled=internal/'plugins'/relative
+                    compared['plugins/'+str(relative)]=bundled.is_file() and bundled.read_text(encoding='utf-8')==source.read_text(encoding='utf-8')
+        required={'chatterbox_studio.engine','chatterbox_studio.speech_check','chatterbox_studio.tokenizer_assets',
+                  'chatterbox_studio.optional_engines','chatterbox_studio.native_vulkan',
+                  'chatterbox_studio.text_preparation','chatterbox_studio.engine_lab',
+                  'chatterbox_studio.rocm',
+                  'writer_core.runtime','plagued_ai','chatterbox_studio.speak_as','chatterbox_studio.warm_client','chatterbox_studio.speak_as_export'}
+>       if not required.issubset(compared):raise RuntimeError('Missing owned modules: '+str(required-set(compared)))
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       RuntimeError: Missing owned modules: {'chatterbox_studio.speak_as_export'}
+
+scripts/verify_frozen_source.py:56: RuntimeError
+___ test_actual_standalone_files_must_match_bytes[missing-index_emotion.py] ____
+
+frozen_layout = (PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_actual_standalone_files_m2/distribution/studio'), PosixPath('/tmp/p...e 1>, 'chatterbox_studio.rocm_reference_fft': <code object <module> at 0x7f0f8532d6f0, file "<bundled>", line 1>, ...})
+name = 'index_emotion.py', change = 'missing'
+
+    @pytest.mark.parametrize('name', RAW_WORKERS)
+    @pytest.mark.parametrize('change', ['missing', 'tampered', 'line-endings'])
+    def test_actual_standalone_files_must_match_bytes(frozen_layout, name, change):
+        exe, internal, _ = frozen_layout
+        path = internal / 'chatterbox_studio' / name
+        if change == 'missing':
+            path.unlink()
+        elif change == 'tampered':
+            path.write_bytes(path.read_bytes() + b'# changed\n')
+        else:
+            path.write_bytes(path.read_bytes().replace(b'\r\n', b'\n'))
+>       report = verification.verify(exe)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_speak_as_packaging.py:88: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+exe = PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_actual_standalone_files_m2/distribution/studio')
+
+    def verify(exe: Path):
+        from PyInstaller.archive.readers import CArchiveReader,ZlibArchiveReader
+        archive=CArchiveReader(str(exe))
+        compared={}
+        with tempfile.TemporaryDirectory(prefix='pvs-source-check-') as temporary:
+            pyz=Path(temporary)/'payload.pyz';pyz.write_bytes(archive.extract('PYZ.pyz'))
+            reader=ZlibArchiveReader(str(pyz))
+            for folder,prefix in [(ROOT/'src/chatterbox_studio','chatterbox_studio'),
+                                  (ROOT/'src/plagued_ai','plagued_ai'),
+                                  (ROOT/'plugins/writer_core','writer_core')]:
+                for source in folder.rglob('*.py'):
+                    relative=source.relative_to(folder).with_suffix('')
+                    parts=list(relative.parts)
+                    if parts[-1]=='__init__':parts.pop()
+                    name='.'.join([prefix]+parts)
+                    if name not in reader.toc:continue
+                    compiled=compile(source.read_text(encoding='utf-8'),'<source>','exec',dont_inherit=True,optimize=0)
+                    compared[name]=normalized(reader.extract(name))==normalized(compiled)
+        launcher=compile((ROOT/'launcher.py').read_text(encoding='utf-8'),'<source>','exec',dont_inherit=True,optimize=0)
+        compared['launcher']=normalized(marshal.loads(archive.extract('launcher')))==normalized(launcher)
+        internal=exe.parent/'_internal'
+        compared['optional_engine_runner.py']=(internal/'optional_engine_runner.py').read_text(encoding='utf-8')==(ROOT/'optional_engine_runner.py').read_text(encoding='utf-8')
+        compared['chatterbox_rocm_runner.py']=(internal/'chatterbox_rocm_runner.py').read_text(encoding='utf-8')==(ROOT/'chatterbox_rocm_runner.py').read_text(encoding='utf-8')
+        for package in ('chatterbox_studio','plagued_ai'):
+            for source in (ROOT/'src'/package).rglob('*.py'):
+                relative=source.relative_to(ROOT/'src')
+                bundled=internal/'rocm_source'/relative
+                compared['rocm_source/'+str(relative)]=bundled.is_file() and bundled.read_bytes()==source.read_bytes()
+        for folder in ('promotional-writer','script-prep'):
+            for source in (ROOT/'plugins'/folder).rglob('*'):
+                if source.is_file() and source.suffix in ('.py','.json','.svg') and source.name!='build_plugin.py':
+                    relative=source.relative_to(ROOT/'plugins')
+                    bundled=internal/'plugins'/relative
+                    compared['plugins/'+str(relative)]=bundled.is_file() and bundled.read_text(encoding='utf-8')==source.read_text(encoding='utf-8')
+        required={'chatterbox_studio.engine','chatterbox_studio.speech_check','chatterbox_studio.tokenizer_assets',
+                  'chatterbox_studio.optional_engines','chatterbox_studio.native_vulkan',
+                  'chatterbox_studio.text_preparation','chatterbox_studio.engine_lab',
+                  'chatterbox_studio.rocm',
+                  'writer_core.runtime','plagued_ai','chatterbox_studio.speak_as','chatterbox_studio.warm_client','chatterbox_studio.speak_as_export'}
+>       if not required.issubset(compared):raise RuntimeError('Missing owned modules: '+str(required-set(compared)))
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       RuntimeError: Missing owned modules: {'chatterbox_studio.speak_as_export'}
+
+scripts/verify_frozen_source.py:56: RuntimeError
+____ test_actual_standalone_files_must_match_bytes[tampered-warm_worker.py] ____
+
+frozen_layout = (PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_actual_standalone_files_m3/distribution/studio'), PosixPath('/tmp/p...e 1>, 'chatterbox_studio.rocm_reference_fft': <code object <module> at 0x7f0f86fc70f0, file "<bundled>", line 1>, ...})
+name = 'warm_worker.py', change = 'tampered'
+
+    @pytest.mark.parametrize('name', RAW_WORKERS)
+    @pytest.mark.parametrize('change', ['missing', 'tampered', 'line-endings'])
+    def test_actual_standalone_files_must_match_bytes(frozen_layout, name, change):
+        exe, internal, _ = frozen_layout
+        path = internal / 'chatterbox_studio' / name
+        if change == 'missing':
+            path.unlink()
+        elif change == 'tampered':
+            path.write_bytes(path.read_bytes() + b'# changed\n')
+        else:
+            path.write_bytes(path.read_bytes().replace(b'\r\n', b'\n'))
+>       report = verification.verify(exe)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_speak_as_packaging.py:88: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+exe = PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_actual_standalone_files_m3/distribution/studio')
+
+    def verify(exe: Path):
+        from PyInstaller.archive.readers import CArchiveReader,ZlibArchiveReader
+        archive=CArchiveReader(str(exe))
+        compared={}
+        with tempfile.TemporaryDirectory(prefix='pvs-source-check-') as temporary:
+            pyz=Path(temporary)/'payload.pyz';pyz.write_bytes(archive.extract('PYZ.pyz'))
+            reader=ZlibArchiveReader(str(pyz))
+            for folder,prefix in [(ROOT/'src/chatterbox_studio','chatterbox_studio'),
+                                  (ROOT/'src/plagued_ai','plagued_ai'),
+                                  (ROOT/'plugins/writer_core','writer_core')]:
+                for source in folder.rglob('*.py'):
+                    relative=source.relative_to(folder).with_suffix('')
+                    parts=list(relative.parts)
+                    if parts[-1]=='__init__':parts.pop()
+                    name='.'.join([prefix]+parts)
+                    if name not in reader.toc:continue
+                    compiled=compile(source.read_text(encoding='utf-8'),'<source>','exec',dont_inherit=True,optimize=0)
+                    compared[name]=normalized(reader.extract(name))==normalized(compiled)
+        launcher=compile((ROOT/'launcher.py').read_text(encoding='utf-8'),'<source>','exec',dont_inherit=True,optimize=0)
+        compared['launcher']=normalized(marshal.loads(archive.extract('launcher')))==normalized(launcher)
+        internal=exe.parent/'_internal'
+        compared['optional_engine_runner.py']=(internal/'optional_engine_runner.py').read_text(encoding='utf-8')==(ROOT/'optional_engine_runner.py').read_text(encoding='utf-8')
+        compared['chatterbox_rocm_runner.py']=(internal/'chatterbox_rocm_runner.py').read_text(encoding='utf-8')==(ROOT/'chatterbox_rocm_runner.py').read_text(encoding='utf-8')
+        for package in ('chatterbox_studio','plagued_ai'):
+            for source in (ROOT/'src'/package).rglob('*.py'):
+                relative=source.relative_to(ROOT/'src')
+                bundled=internal/'rocm_source'/relative
+                compared['rocm_source/'+str(relative)]=bundled.is_file() and bundled.read_bytes()==source.read_bytes()
+        for folder in ('promotional-writer','script-prep'):
+            for source in (ROOT/'plugins'/folder).rglob('*'):
+                if source.is_file() and source.suffix in ('.py','.json','.svg') and source.name!='build_plugin.py':
+                    relative=source.relative_to(ROOT/'plugins')
+                    bundled=internal/'plugins'/relative
+                    compared['plugins/'+str(relative)]=bundled.is_file() and bundled.read_text(encoding='utf-8')==source.read_text(encoding='utf-8')
+        required={'chatterbox_studio.engine','chatterbox_studio.speech_check','chatterbox_studio.tokenizer_assets',
+                  'chatterbox_studio.optional_engines','chatterbox_studio.native_vulkan',
+                  'chatterbox_studio.text_preparation','chatterbox_studio.engine_lab',
+                  'chatterbox_studio.rocm',
+                  'writer_core.runtime','plagued_ai','chatterbox_studio.speak_as','chatterbox_studio.warm_client','chatterbox_studio.speak_as_export'}
+>       if not required.issubset(compared):raise RuntimeError('Missing owned modules: '+str(required-set(compared)))
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       RuntimeError: Missing owned modules: {'chatterbox_studio.speak_as_export'}
+
+scripts/verify_frozen_source.py:56: RuntimeError
+_ test_actual_standalone_files_must_match_bytes[tampered-voice_conversion.py] __
+
+frozen_layout = (PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_actual_standalone_files_m4/distribution/studio'), PosixPath('/tmp/p...e 1>, 'chatterbox_studio.rocm_reference_fft': <code object <module> at 0x7f0f8532c850, file "<bundled>", line 1>, ...})
+name = 'voice_conversion.py', change = 'tampered'
+
+    @pytest.mark.parametrize('name', RAW_WORKERS)
+    @pytest.mark.parametrize('change', ['missing', 'tampered', 'line-endings'])
+    def test_actual_standalone_files_must_match_bytes(frozen_layout, name, change):
+        exe, internal, _ = frozen_layout
+        path = internal / 'chatterbox_studio' / name
+        if change == 'missing':
+            path.unlink()
+        elif change == 'tampered':
+            path.write_bytes(path.read_bytes() + b'# changed\n')
+        else:
+            path.write_bytes(path.read_bytes().replace(b'\r\n', b'\n'))
+>       report = verification.verify(exe)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_speak_as_packaging.py:88: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+exe = PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_actual_standalone_files_m4/distribution/studio')
+
+    def verify(exe: Path):
+        from PyInstaller.archive.readers import CArchiveReader,ZlibArchiveReader
+        archive=CArchiveReader(str(exe))
+        compared={}
+        with tempfile.TemporaryDirectory(prefix='pvs-source-check-') as temporary:
+            pyz=Path(temporary)/'payload.pyz';pyz.write_bytes(archive.extract('PYZ.pyz'))
+            reader=ZlibArchiveReader(str(pyz))
+            for folder,prefix in [(ROOT/'src/chatterbox_studio','chatterbox_studio'),
+                                  (ROOT/'src/plagued_ai','plagued_ai'),
+                                  (ROOT/'plugins/writer_core','writer_core')]:
+                for source in folder.rglob('*.py'):
+                    relative=source.relative_to(folder).with_suffix('')
+                    parts=list(relative.parts)
+                    if parts[-1]=='__init__':parts.pop()
+                    name='.'.join([prefix]+parts)
+                    if name not in reader.toc:continue
+                    compiled=compile(source.read_text(encoding='utf-8'),'<source>','exec',dont_inherit=True,optimize=0)
+                    compared[name]=normalized(reader.extract(name))==normalized(compiled)
+        launcher=compile((ROOT/'launcher.py').read_text(encoding='utf-8'),'<source>','exec',dont_inherit=True,optimize=0)
+        compared['launcher']=normalized(marshal.loads(archive.extract('launcher')))==normalized(launcher)
+        internal=exe.parent/'_internal'
+        compared['optional_engine_runner.py']=(internal/'optional_engine_runner.py').read_text(encoding='utf-8')==(ROOT/'optional_engine_runner.py').read_text(encoding='utf-8')
+        compared['chatterbox_rocm_runner.py']=(internal/'chatterbox_rocm_runner.py').read_text(encoding='utf-8')==(ROOT/'chatterbox_rocm_runner.py').read_text(encoding='utf-8')
+        for package in ('chatterbox_studio','plagued_ai'):
+            for source in (ROOT/'src'/package).rglob('*.py'):
+                relative=source.relative_to(ROOT/'src')
+                bundled=internal/'rocm_source'/relative
+                compared['rocm_source/'+str(relative)]=bundled.is_file() and bundled.read_bytes()==source.read_bytes()
+        for folder in ('promotional-writer','script-prep'):
+            for source in (ROOT/'plugins'/folder).rglob('*'):
+                if source.is_file() and source.suffix in ('.py','.json','.svg') and source.name!='build_plugin.py':
+                    relative=source.relative_to(ROOT/'plugins')
+                    bundled=internal/'plugins'/relative
+                    compared['plugins/'+str(relative)]=bundled.is_file() and bundled.read_text(encoding='utf-8')==source.read_text(encoding='utf-8')
+        required={'chatterbox_studio.engine','chatterbox_studio.speech_check','chatterbox_studio.tokenizer_assets',
+                  'chatterbox_studio.optional_engines','chatterbox_studio.native_vulkan',
+                  'chatterbox_studio.text_preparation','chatterbox_studio.engine_lab',
+                  'chatterbox_studio.rocm',
+                  'writer_core.runtime','plagued_ai','chatterbox_studio.speak_as','chatterbox_studio.warm_client','chatterbox_studio.speak_as_export'}
+>       if not required.issubset(compared):raise RuntimeError('Missing owned modules: '+str(required-set(compared)))
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       RuntimeError: Missing owned modules: {'chatterbox_studio.speak_as_export'}
+
+scripts/verify_frozen_source.py:56: RuntimeError
+___ test_actual_standalone_files_must_match_bytes[tampered-index_emotion.py] ___
+
+frozen_layout = (PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_actual_standalone_files_m5/distribution/studio'), PosixPath('/tmp/p...e 1>, 'chatterbox_studio.rocm_reference_fft': <code object <module> at 0x7f0f8532e250, file "<bundled>", line 1>, ...})
+name = 'index_emotion.py', change = 'tampered'
+
+    @pytest.mark.parametrize('name', RAW_WORKERS)
+    @pytest.mark.parametrize('change', ['missing', 'tampered', 'line-endings'])
+    def test_actual_standalone_files_must_match_bytes(frozen_layout, name, change):
+        exe, internal, _ = frozen_layout
+        path = internal / 'chatterbox_studio' / name
+        if change == 'missing':
+            path.unlink()
+        elif change == 'tampered':
+            path.write_bytes(path.read_bytes() + b'# changed\n')
+        else:
+            path.write_bytes(path.read_bytes().replace(b'\r\n', b'\n'))
+>       report = verification.verify(exe)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_speak_as_packaging.py:88: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+exe = PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_actual_standalone_files_m5/distribution/studio')
+
+    def verify(exe: Path):
+        from PyInstaller.archive.readers import CArchiveReader,ZlibArchiveReader
+        archive=CArchiveReader(str(exe))
+        compared={}
+        with tempfile.TemporaryDirectory(prefix='pvs-source-check-') as temporary:
+            pyz=Path(temporary)/'payload.pyz';pyz.write_bytes(archive.extract('PYZ.pyz'))
+            reader=ZlibArchiveReader(str(pyz))
+            for folder,prefix in [(ROOT/'src/chatterbox_studio','chatterbox_studio'),
+                                  (ROOT/'src/plagued_ai','plagued_ai'),
+                                  (ROOT/'plugins/writer_core','writer_core')]:
+                for source in folder.rglob('*.py'):
+                    relative=source.relative_to(folder).with_suffix('')
+                    parts=list(relative.parts)
+                    if parts[-1]=='__init__':parts.pop()
+                    name='.'.join([prefix]+parts)
+                    if name not in reader.toc:continue
+                    compiled=compile(source.read_text(encoding='utf-8'),'<source>','exec',dont_inherit=True,optimize=0)
+                    compared[name]=normalized(reader.extract(name))==normalized(compiled)
+        launcher=compile((ROOT/'launcher.py').read_text(encoding='utf-8'),'<source>','exec',dont_inherit=True,optimize=0)
+        compared['launcher']=normalized(marshal.loads(archive.extract('launcher')))==normalized(launcher)
+        internal=exe.parent/'_internal'
+        compared['optional_engine_runner.py']=(internal/'optional_engine_runner.py').read_text(encoding='utf-8')==(ROOT/'optional_engine_runner.py').read_text(encoding='utf-8')
+        compared['chatterbox_rocm_runner.py']=(internal/'chatterbox_rocm_runner.py').read_text(encoding='utf-8')==(ROOT/'chatterbox_rocm_runner.py').read_text(encoding='utf-8')
+        for package in ('chatterbox_studio','plagued_ai'):
+            for source in (ROOT/'src'/package).rglob('*.py'):
+                relative=source.relative_to(ROOT/'src')
+                bundled=internal/'rocm_source'/relative
+                compared['rocm_source/'+str(relative)]=bundled.is_file() and bundled.read_bytes()==source.read_bytes()
+        for folder in ('promotional-writer','script-prep'):
+            for source in (ROOT/'plugins'/folder).rglob('*'):
+                if source.is_file() and source.suffix in ('.py','.json','.svg') and source.name!='build_plugin.py':
+                    relative=source.relative_to(ROOT/'plugins')
+                    bundled=internal/'plugins'/relative
+                    compared['plugins/'+str(relative)]=bundled.is_file() and bundled.read_text(encoding='utf-8')==source.read_text(encoding='utf-8')
+        required={'chatterbox_studio.engine','chatterbox_studio.speech_check','chatterbox_studio.tokenizer_assets',
+                  'chatterbox_studio.optional_engines','chatterbox_studio.native_vulkan',
+                  'chatterbox_studio.text_preparation','chatterbox_studio.engine_lab',
+                  'chatterbox_studio.rocm',
+                  'writer_core.runtime','plagued_ai','chatterbox_studio.speak_as','chatterbox_studio.warm_client','chatterbox_studio.speak_as_export'}
+>       if not required.issubset(compared):raise RuntimeError('Missing owned modules: '+str(required-set(compared)))
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       RuntimeError: Missing owned modules: {'chatterbox_studio.speak_as_export'}
+
+scripts/verify_frozen_source.py:56: RuntimeError
+__ test_actual_standalone_files_must_match_bytes[line-endings-warm_worker.py] __
+
+frozen_layout = (PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_actual_standalone_files_m6/distribution/studio'), PosixPath('/tmp/p...e 1>, 'chatterbox_studio.rocm_reference_fft': <code object <module> at 0x7f0f86f8f910, file "<bundled>", line 1>, ...})
+name = 'warm_worker.py', change = 'line-endings'
+
+    @pytest.mark.parametrize('name', RAW_WORKERS)
+    @pytest.mark.parametrize('change', ['missing', 'tampered', 'line-endings'])
+    def test_actual_standalone_files_must_match_bytes(frozen_layout, name, change):
+        exe, internal, _ = frozen_layout
+        path = internal / 'chatterbox_studio' / name
+        if change == 'missing':
+            path.unlink()
+        elif change == 'tampered':
+            path.write_bytes(path.read_bytes() + b'# changed\n')
+        else:
+            path.write_bytes(path.read_bytes().replace(b'\r\n', b'\n'))
+>       report = verification.verify(exe)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_speak_as_packaging.py:88: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+exe = PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_actual_standalone_files_m6/distribution/studio')
+
+    def verify(exe: Path):
+        from PyInstaller.archive.readers import CArchiveReader,ZlibArchiveReader
+        archive=CArchiveReader(str(exe))
+        compared={}
+        with tempfile.TemporaryDirectory(prefix='pvs-source-check-') as temporary:
+            pyz=Path(temporary)/'payload.pyz';pyz.write_bytes(archive.extract('PYZ.pyz'))
+            reader=ZlibArchiveReader(str(pyz))
+            for folder,prefix in [(ROOT/'src/chatterbox_studio','chatterbox_studio'),
+                                  (ROOT/'src/plagued_ai','plagued_ai'),
+                                  (ROOT/'plugins/writer_core','writer_core')]:
+                for source in folder.rglob('*.py'):
+                    relative=source.relative_to(folder).with_suffix('')
+                    parts=list(relative.parts)
+                    if parts[-1]=='__init__':parts.pop()
+                    name='.'.join([prefix]+parts)
+                    if name not in reader.toc:continue
+                    compiled=compile(source.read_text(encoding='utf-8'),'<source>','exec',dont_inherit=True,optimize=0)
+                    compared[name]=normalized(reader.extract(name))==normalized(compiled)
+        launcher=compile((ROOT/'launcher.py').read_text(encoding='utf-8'),'<source>','exec',dont_inherit=True,optimize=0)
+        compared['launcher']=normalized(marshal.loads(archive.extract('launcher')))==normalized(launcher)
+        internal=exe.parent/'_internal'
+        compared['optional_engine_runner.py']=(internal/'optional_engine_runner.py').read_text(encoding='utf-8')==(ROOT/'optional_engine_runner.py').read_text(encoding='utf-8')
+        compared['chatterbox_rocm_runner.py']=(internal/'chatterbox_rocm_runner.py').read_text(encoding='utf-8')==(ROOT/'chatterbox_rocm_runner.py').read_text(encoding='utf-8')
+        for package in ('chatterbox_studio','plagued_ai'):
+            for source in (ROOT/'src'/package).rglob('*.py'):
+                relative=source.relative_to(ROOT/'src')
+                bundled=internal/'rocm_source'/relative
+                compared['rocm_source/'+str(relative)]=bundled.is_file() and bundled.read_bytes()==source.read_bytes()
+        for folder in ('promotional-writer','script-prep'):
+            for source in (ROOT/'plugins'/folder).rglob('*'):
+                if source.is_file() and source.suffix in ('.py','.json','.svg') and source.name!='build_plugin.py':
+                    relative=source.relative_to(ROOT/'plugins')
+                    bundled=internal/'plugins'/relative
+                    compared['plugins/'+str(relative)]=bundled.is_file() and bundled.read_text(encoding='utf-8')==source.read_text(encoding='utf-8')
+        required={'chatterbox_studio.engine','chatterbox_studio.speech_check','chatterbox_studio.tokenizer_assets',
+                  'chatterbox_studio.optional_engines','chatterbox_studio.native_vulkan',
+                  'chatterbox_studio.text_preparation','chatterbox_studio.engine_lab',
+                  'chatterbox_studio.rocm',
+                  'writer_core.runtime','plagued_ai','chatterbox_studio.speak_as','chatterbox_studio.warm_client','chatterbox_studio.speak_as_export'}
+>       if not required.issubset(compared):raise RuntimeError('Missing owned modules: '+str(required-set(compared)))
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       RuntimeError: Missing owned modules: {'chatterbox_studio.speak_as_export'}
+
+scripts/verify_frozen_source.py:56: RuntimeError
+_ test_actual_standalone_files_must_match_bytes[line-endings-voice_conversion.py] _
+
+frozen_layout = (PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_actual_standalone_files_m7/distribution/studio'), PosixPath('/tmp/p...e 1>, 'chatterbox_studio.rocm_reference_fft': <code object <module> at 0x7f0f86fc79e0, file "<bundled>", line 1>, ...})
+name = 'voice_conversion.py', change = 'line-endings'
+
+    @pytest.mark.parametrize('name', RAW_WORKERS)
+    @pytest.mark.parametrize('change', ['missing', 'tampered', 'line-endings'])
+    def test_actual_standalone_files_must_match_bytes(frozen_layout, name, change):
+        exe, internal, _ = frozen_layout
+        path = internal / 'chatterbox_studio' / name
+        if change == 'missing':
+            path.unlink()
+        elif change == 'tampered':
+            path.write_bytes(path.read_bytes() + b'# changed\n')
+        else:
+            path.write_bytes(path.read_bytes().replace(b'\r\n', b'\n'))
+>       report = verification.verify(exe)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_speak_as_packaging.py:88: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+exe = PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_actual_standalone_files_m7/distribution/studio')
+
+    def verify(exe: Path):
+        from PyInstaller.archive.readers import CArchiveReader,ZlibArchiveReader
+        archive=CArchiveReader(str(exe))
+        compared={}
+        with tempfile.TemporaryDirectory(prefix='pvs-source-check-') as temporary:
+            pyz=Path(temporary)/'payload.pyz';pyz.write_bytes(archive.extract('PYZ.pyz'))
+            reader=ZlibArchiveReader(str(pyz))
+            for folder,prefix in [(ROOT/'src/chatterbox_studio','chatterbox_studio'),
+                                  (ROOT/'src/plagued_ai','plagued_ai'),
+                                  (ROOT/'plugins/writer_core','writer_core')]:
+                for source in folder.rglob('*.py'):
+                    relative=source.relative_to(folder).with_suffix('')
+                    parts=list(relative.parts)
+                    if parts[-1]=='__init__':parts.pop()
+                    name='.'.join([prefix]+parts)
+                    if name not in reader.toc:continue
+                    compiled=compile(source.read_text(encoding='utf-8'),'<source>','exec',dont_inherit=True,optimize=0)
+                    compared[name]=normalized(reader.extract(name))==normalized(compiled)
+        launcher=compile((ROOT/'launcher.py').read_text(encoding='utf-8'),'<source>','exec',dont_inherit=True,optimize=0)
+        compared['launcher']=normalized(marshal.loads(archive.extract('launcher')))==normalized(launcher)
+        internal=exe.parent/'_internal'
+        compared['optional_engine_runner.py']=(internal/'optional_engine_runner.py').read_text(encoding='utf-8')==(ROOT/'optional_engine_runner.py').read_text(encoding='utf-8')
+        compared['chatterbox_rocm_runner.py']=(internal/'chatterbox_rocm_runner.py').read_text(encoding='utf-8')==(ROOT/'chatterbox_rocm_runner.py').read_text(encoding='utf-8')
+        for package in ('chatterbox_studio','plagued_ai'):
+            for source in (ROOT/'src'/package).rglob('*.py'):
+                relative=source.relative_to(ROOT/'src')
+                bundled=internal/'rocm_source'/relative
+                compared['rocm_source/'+str(relative)]=bundled.is_file() and bundled.read_bytes()==source.read_bytes()
+        for folder in ('promotional-writer','script-prep'):
+            for source in (ROOT/'plugins'/folder).rglob('*'):
+                if source.is_file() and source.suffix in ('.py','.json','.svg') and source.name!='build_plugin.py':
+                    relative=source.relative_to(ROOT/'plugins')
+                    bundled=internal/'plugins'/relative
+                    compared['plugins/'+str(relative)]=bundled.is_file() and bundled.read_text(encoding='utf-8')==source.read_text(encoding='utf-8')
+        required={'chatterbox_studio.engine','chatterbox_studio.speech_check','chatterbox_studio.tokenizer_assets',
+                  'chatterbox_studio.optional_engines','chatterbox_studio.native_vulkan',
+                  'chatterbox_studio.text_preparation','chatterbox_studio.engine_lab',
+                  'chatterbox_studio.rocm',
+                  'writer_core.runtime','plagued_ai','chatterbox_studio.speak_as','chatterbox_studio.warm_client','chatterbox_studio.speak_as_export'}
+>       if not required.issubset(compared):raise RuntimeError('Missing owned modules: '+str(required-set(compared)))
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       RuntimeError: Missing owned modules: {'chatterbox_studio.speak_as_export'}
+
+scripts/verify_frozen_source.py:56: RuntimeError
+_ test_actual_standalone_files_must_match_bytes[line-endings-index_emotion.py] _
+
+frozen_layout = (PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_actual_standalone_files_m8/distribution/studio'), PosixPath('/tmp/p...e 1>, 'chatterbox_studio.rocm_reference_fft': <code object <module> at 0x7f0f8532edb0, file "<bundled>", line 1>, ...})
+name = 'index_emotion.py', change = 'line-endings'
+
+    @pytest.mark.parametrize('name', RAW_WORKERS)
+    @pytest.mark.parametrize('change', ['missing', 'tampered', 'line-endings'])
+    def test_actual_standalone_files_must_match_bytes(frozen_layout, name, change):
+        exe, internal, _ = frozen_layout
+        path = internal / 'chatterbox_studio' / name
+        if change == 'missing':
+            path.unlink()
+        elif change == 'tampered':
+            path.write_bytes(path.read_bytes() + b'# changed\n')
+        else:
+            path.write_bytes(path.read_bytes().replace(b'\r\n', b'\n'))
+>       report = verification.verify(exe)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_speak_as_packaging.py:88: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+exe = PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_actual_standalone_files_m8/distribution/studio')
+
+    def verify(exe: Path):
+        from PyInstaller.archive.readers import CArchiveReader,ZlibArchiveReader
+        archive=CArchiveReader(str(exe))
+        compared={}
+        with tempfile.TemporaryDirectory(prefix='pvs-source-check-') as temporary:
+            pyz=Path(temporary)/'payload.pyz';pyz.write_bytes(archive.extract('PYZ.pyz'))
+            reader=ZlibArchiveReader(str(pyz))
+            for folder,prefix in [(ROOT/'src/chatterbox_studio','chatterbox_studio'),
+                                  (ROOT/'src/plagued_ai','plagued_ai'),
+                                  (ROOT/'plugins/writer_core','writer_core')]:
+                for source in folder.rglob('*.py'):
+                    relative=source.relative_to(folder).with_suffix('')
+                    parts=list(relative.parts)
+                    if parts[-1]=='__init__':parts.pop()
+                    name='.'.join([prefix]+parts)
+                    if name not in reader.toc:continue
+                    compiled=compile(source.read_text(encoding='utf-8'),'<source>','exec',dont_inherit=True,optimize=0)
+                    compared[name]=normalized(reader.extract(name))==normalized(compiled)
+        launcher=compile((ROOT/'launcher.py').read_text(encoding='utf-8'),'<source>','exec',dont_inherit=True,optimize=0)
+        compared['launcher']=normalized(marshal.loads(archive.extract('launcher')))==normalized(launcher)
+        internal=exe.parent/'_internal'
+        compared['optional_engine_runner.py']=(internal/'optional_engine_runner.py').read_text(encoding='utf-8')==(ROOT/'optional_engine_runner.py').read_text(encoding='utf-8')
+        compared['chatterbox_rocm_runner.py']=(internal/'chatterbox_rocm_runner.py').read_text(encoding='utf-8')==(ROOT/'chatterbox_rocm_runner.py').read_text(encoding='utf-8')
+        for package in ('chatterbox_studio','plagued_ai'):
+            for source in (ROOT/'src'/package).rglob('*.py'):
+                relative=source.relative_to(ROOT/'src')
+                bundled=internal/'rocm_source'/relative
+                compared['rocm_source/'+str(relative)]=bundled.is_file() and bundled.read_bytes()==source.read_bytes()
+        for folder in ('promotional-writer','script-prep'):
+            for source in (ROOT/'plugins'/folder).rglob('*'):
+                if source.is_file() and source.suffix in ('.py','.json','.svg') and source.name!='build_plugin.py':
+                    relative=source.relative_to(ROOT/'plugins')
+                    bundled=internal/'plugins'/relative
+                    compared['plugins/'+str(relative)]=bundled.is_file() and bundled.read_text(encoding='utf-8')==source.read_text(encoding='utf-8')
+        required={'chatterbox_studio.engine','chatterbox_studio.speech_check','chatterbox_studio.tokenizer_assets',
+                  'chatterbox_studio.optional_engines','chatterbox_studio.native_vulkan',
+                  'chatterbox_studio.text_preparation','chatterbox_studio.engine_lab',
+                  'chatterbox_studio.rocm',
+                  'writer_core.runtime','plagued_ai','chatterbox_studio.speak_as','chatterbox_studio.warm_client','chatterbox_studio.speak_as_export'}
+>       if not required.issubset(compared):raise RuntimeError('Missing owned modules: '+str(required-set(compared)))
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       RuntimeError: Missing owned modules: {'chatterbox_studio.speak_as_export'}
+
+scripts/verify_frozen_source.py:56: RuntimeError
+________________ test_actual_speak_as_button_smoke_is_isolated _________________
+
+tmp_path = PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_actual_speak_as_button_sm0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f0f86f77e60>
+
+    def test_actual_speak_as_button_smoke_is_isolated(tmp_path, monkeypatch):
+        qt_app = QApplication.instance() or QApplication([])
+        host = QWidget()
+        host.storage = tmp_path
+        host.voices = SimpleNamespace(list_voices=lambda: [], resolve=lambda _: None)
+        host.voice = SimpleNamespace(currentData=lambda: '')
+        host.settings = SimpleNamespace(value=lambda key, default='': default)
+        host.thread = None
+        for field in ('plugins', 'engine_lab', 'model_manager', 'bethesda_tab'):
+            setattr(host, field, SimpleNamespace(is_busy=False))
+        host.player = SimpleNamespace(stop=lambda: None)
+        button = QPushButton('Speak as…', host)
+        button.setObjectName('speak_as_button')
+        button.clicked.connect(lambda: app.MainWindow._speak_as(host))
+        original = (speak_as.SpeakAsDialog, speak_as.QMediaPlayer, speak_as.QAudioOutput,
+                    speak_as.QAudioSource, speak_as.QMediaDevices)
+        config = str(tmp_path / 'never-read-user-config.json')
+        monkeypatch.setenv('PVS_SPEAK_AS_CONFIG', config)
+>       report = ui_smoke_test._check_speak_as_dialog(host)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'chatterbox_studio.ui_smoke_test' has no attribute '_check_speak_as_dialog'
+
+tests/test_speak_as_smoke.py:31: AttributeError
+___________ test_smoke_rejects_missing_worker_before_opening_dialog ____________
+
+tmp_path = PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_smoke_rejects_missing_wor0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f0f85357380>
+
+    def test_smoke_rejects_missing_worker_before_opening_dialog(tmp_path, monkeypatch):
+>       monkeypatch.setattr(warm_client, 'worker_script_path', lambda: tmp_path / 'missing.py')
+E       AttributeError: <module 'chatterbox_studio.warm_client' from '/tmp/sync-batch4/voice-git/src/chatterbox_studio/warm_client.py'> has no attribute 'worker_script_path'
+
+tests/test_speak_as_smoke.py:44: AttributeError
+_______________ test_worker_path_matches_frozen_package_location _______________
+
+tmp_path = PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_worker_path_matches_froze0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f0f85355b20>
+
+    def test_worker_path_matches_frozen_package_location(tmp_path, monkeypatch):
+        package = tmp_path / '_internal/chatterbox_studio'
+        monkeypatch.setattr(warm_client, '__file__', str(package / 'warm_client.py'))
+>       assert warm_client.worker_script_path() == package / 'warm_worker.py'
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'chatterbox_studio.warm_client' has no attribute 'worker_script_path'
+
+tests/test_speak_as_smoke.py:52: AttributeError
+____ test_diagnostic_mode_is_explicit_and_restores_media_and_settings[True] ____
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f0f85355010>
+tmp_path = PosixPath('/tmp/pytest-of-kaotickj/pytest-14/test_diagnostic_mode_is_explic1')
+no_audio = True
+
+    @pytest.mark.parametrize('no_audio', [False, True])
+    def test_diagnostic_mode_is_explicit_and_restores_media_and_settings(monkeypatch, tmp_path, no_audio):
+        from PyQt6.QtCore import QSettings, QUrl
+        from PyQt6.QtWidgets import QApplication
+        from chatterbox_studio import app, ui_smoke_test
+    
+        qt_app = QApplication.instance() or QApplication([])
+        previous_name = qt_app.applicationName()
+        previous_organization = qt_app.organizationName()
+        previous_format = QSettings.defaultFormat()
+    
+        class ForbiddenPlayer:
+            PlaybackState = app.QMediaPlayer.PlaybackState
+    
+            def __init__(self, *_):
+                raise AssertionError('Test attempted real media initialization')
+    
+        class ForbiddenOutput:
+            def __init__(self, *_):
+                raise AssertionError('Test attempted real audio output initialization')
+    
+        def forbidden_native_settings(*args):
+            raise AssertionError('Diagnostic accessed normal application settings')
+    
+        def inspect_without_constructing_mainwindow():
+            settings = app.QSettings('KaotickJay', 'PlaguesVoiceStudio')
+            assert settings.format() == QSettings.Format.IniFormat
+            assert not settings.fallbacksEnabled()
+            assert settings.value('updates/check_on_startup', False) is False
+            assert Path(settings.fileName()).suffix == '.ini'
+            settings.setValue('diagnostic-only', 'temporary')
+            settings.sync()
+            assert Path(settings.fileName()).is_file()
+            if no_audio:
+                assert app.QMediaPlayer is not ForbiddenPlayer
+                assert app.QAudioOutput is not ForbiddenOutput
+                player = app.QMediaPlayer()
+                output = app.QAudioOutput()
+                player.setAudioOutput(output)
+                output.setVolume(.85)
+                assert output.volume() == .85
+                stopped = []
+                player.playbackStateChanged.connect(stopped.append)
+                player.stop()
+                assert stopped == [ForbiddenPlayer.PlaybackState.StoppedState]
+                assert player.playbackState() == ForbiddenPlayer.PlaybackState.StoppedState
+                player.setSource(QUrl())  # Clearing the source must stay audio-free.
+                assert hasattr(player, 'errorOccurred')
+                with pytest.raises(RuntimeError, match='forbids loading audio sources'):
+                    player.setSource(QUrl.fromLocalFile(str(tmp_path / 'never-opened.wav')))
+                with pytest.raises(RuntimeError, match='forbids audio playback'):
+                    player.play()
+            else:
+                assert app.QMediaPlayer is ForbiddenPlayer
+                assert app.QAudioOutput is ForbiddenOutput
+            raise RuntimeError('Intentional stop after diagnostic isolation check')
+    
+        monkeypatch.setattr(app, 'QSettings', forbidden_native_settings)
+        monkeypatch.setattr(app, 'QMediaPlayer', ForbiddenPlayer)
+        monkeypatch.setattr(app, 'QAudioOutput', ForbiddenOutput)
+        monkeypatch.setattr(app, 'MainWindow', inspect_without_constructing_mainwindow)
+        monkeypatch.setenv('PLAGUES_VOICE_STUDIO_030_HOME', str(tmp_path / 'original'))
+        report_path = tmp_path / 'report.json'
+        try:
+            result = (ui_smoke_test.run(report_path, no_audio=True) if no_audio
+                      else ui_smoke_test.run(report_path))
+            assert result == 1
+            report = json.loads(report_path.read_text())
+            assert report['mode'] == ('no_audio' if no_audio else 'standard')
+            assert report['real_audio'] is (not no_audio)
+            assert report['playback'] is False
+>           assert 'Intentional stop after diagnostic isolation check' in report['errors'][0]
+E           assert 'Intentional stop after diagnostic isolation check' in 'Traceback (most recent call last):\n  File "/tmp/sync-batch4/voice-git/src/chatterbox_studio/ui_smoke_test.py", line ...UI diagnostic forbids loading audio sources.\')\nRuntimeError: No-audio UI diagnostic forbids loading audio sources.\n'
+
+tests/test_ui_smoke_no_audio.py:86: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_speak_as_launchers.py::test_shared_checkpoints_ignore_legacy_gpu_lock[False]
+FAILED tests/test_speak_as_launchers.py::test_shared_checkpoints_ignore_legacy_gpu_lock[True]
+FAILED tests/test_speak_as_packaging.py::test_matching_standalone_sources_and_compiled_modules_pass
+FAILED tests/test_speak_as_packaging.py::test_actual_standalone_files_must_match_bytes[missing-warm_worker.py]
+FAILED tests/test_speak_as_packaging.py::test_actual_standalone_files_must_match_bytes[missing-voice_conversion.py]
+FAILED tests/test_speak_as_packaging.py::test_actual_standalone_files_must_match_bytes[missing-index_emotion.py]
+FAILED tests/test_speak_as_packaging.py::test_actual_standalone_files_must_match_bytes[tampered-warm_worker.py]
+FAILED tests/test_speak_as_packaging.py::test_actual_standalone_files_must_match_bytes[tampered-voice_conversion.py]
+FAILED tests/test_speak_as_packaging.py::test_actual_standalone_files_must_match_bytes[tampered-index_emotion.py]
+FAILED tests/test_speak_as_packaging.py::test_actual_standalone_files_must_match_bytes[line-endings-warm_worker.py]
+FAILED tests/test_speak_as_packaging.py::test_actual_standalone_files_must_match_bytes[line-endings-voice_conversion.py]
+FAILED tests/test_speak_as_packaging.py::test_actual_standalone_files_must_match_bytes[line-endings-index_emotion.py]
+FAILED tests/test_speak_as_smoke.py::test_actual_speak_as_button_smoke_is_isolated
+FAILED tests/test_speak_as_smoke.py::test_smoke_rejects_missing_worker_before_opening_dialog
+FAILED tests/test_speak_as_smoke.py::test_worker_path_matches_frozen_package_location
+FAILED tests/test_ui_smoke_no_audio.py::test_diagnostic_mode_is_explicit_and_restores_media_and_settings[True]
+16 failed, 72 passed in 3.17s

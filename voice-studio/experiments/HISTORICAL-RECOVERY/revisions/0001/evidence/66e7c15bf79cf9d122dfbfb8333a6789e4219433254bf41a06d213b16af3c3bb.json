@@ -1,0 +1,59 @@
+{
+  "status": "inflection_comparison_prepared",
+  "engine": {
+    "binary": "/home/kaotickj/Documents/ChatGPT/D and D Game Manager 4/reading-room-johnny/runtime/build/bin/audiocpp_cli",
+    "binary_sha256": "2a86d9acd03393aab3ab61ead9d8aad8b8970b4fbb9af3c1f60a7a5f2608be2d",
+    "family": "qwen3_tts",
+    "model": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/models/native-audio/qwen-tts-1.7B",
+    "backend": "vulkan",
+    "device": 0,
+    "threads": 4,
+    "request_options": {
+      "x_vector_only_mode": false
+    },
+    "pace": 1.0,
+    "pace_method": "native natural timing; no time stretching, pitch shift or synthetic speed option",
+    "shared_gpu_lock": "/run/lock/gnb-ai-gpu.lock",
+    "model_config_sha256": "b4f01752d15a488abde3e1ab44723ae4f4b9e68a4037257b098b3737893cc1f9",
+    "model_weights_bytes": 3857413744,
+    "conditioning": "reference_transcript"
+  },
+  "voices": {
+    "tal": {
+      "name": "Tal Conroy",
+      "identity_note": "Tal Conroy female; original DJ commercial provided by user; use in comparison without overwriting accepted registry reference.",
+      "source": "/media/kaotickj/Seagate-Recovery-4TB/Music/Goodneigbor Blues/Dj_bits/Tal_Bobrovs-best-drink-local-see-less.wav",
+      "source_sha256": "5c8fc89dcf74fc574d1961995bf4613efa0202c99257f30f6140b8ef777b9235",
+      "reference": "/home/kaotickj/Documents/ChatGPT/D and D Game Manager 4/dj-voice-resources/inflection-review/tal-dj-reference/private/tal-bobrovs-reference.wav",
+      "reference_sha256": "bf3864a2c291acf77621bf1cc2196dd0727a6a613ba760f9106f67fbd772c17f",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "119.888333"
+        }
+      },
+      "reference_text": "I'm Tal, hanging out in the Commonwealth with Goodneighbor Blues.\nGot a long night ahead of you?\nThen you need Bobrov's Best, distilled right here in Goodneighbor and strong enough to\nmake you forget what that noise was outside your window.\nBobrov's Best.\nDrink local.\nSee less."
+    }
+  },
+  "production_changed": false,
+  "generation_started": false,
+  "pair_receipt": "pair-20261023T042218Z.json",
+  "comparison": {
+    "changed_method": "User-supplied Tal DJ commercial reference with matched transcript, same1.7B/seed/script/native pace",
+    "script_unchanged": true,
+    "seed_unchanged": true,
+    "pace": 1.0,
+    "model_unchanged_from_latest_listened_take": true,
+    "reference_transcription": "Existing Whisper large-v3 CPU recognition; no script prompt",
+    "requires_human_listening_review": true,
+    "reference_transcript_normalization": "Proper-noun spelling Bobrovs from original file title and Goodneighbor from provided station identity; source spoken words otherwise retained."
+  }
+}

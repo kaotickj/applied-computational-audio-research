@@ -1,0 +1,382 @@
+{
+  "source": "perth",
+  "repository": "resemble-ai/Perth",
+  "revision": "ff1c8ac55a976971245cdd53c18d6131ca00d993",
+  "git_tree_sha1": "517f372122cb6de2bcaae10da0927a4089191e67",
+  "tree_verification": "all recursive trees reconstructed and verified",
+  "commit_metadata": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/source-evidence/perth-commit.json",
+  "tree_metadata": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/source-evidence/perth-tree.json",
+  "file_count": 36,
+  "source_bytes_expected": 636764,
+  "excluded": [
+    {
+      "path": "src/perth/perth_net/pretrained/implicit/perth_net_250000.pth.tar",
+      "size": 37429684,
+      "git_blob_sha1": "22fbc47e03a4df700425819e9b5a1f81304f3a60"
+    }
+  ],
+  "files": [
+    {
+      "path": ".github/workflows/perth.yaml",
+      "size": 2141,
+      "git_blob_sha1": "96e4078561d7127d5f6c21cd9c00ec9a302264e1",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/.github/workflows/perth.yaml",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/.github/workflows/perth.yaml",
+      "sha256": "4b470f454551a63282fbb0ed10145995fd4b1e6ad6b0e3a80366e8a0dfd2748f",
+      "verified": true
+    },
+    {
+      "path": ".gitignore",
+      "size": 1449,
+      "git_blob_sha1": "bebebd84e87a1dacf371d0e6162f1c1482159d37",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/.gitignore",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/.gitignore",
+      "sha256": "1e0a294f0e0a48f0dce5ab1b268d9b2276132de78988c9fa6a87823eee0a9e8a",
+      "verified": true
+    },
+    {
+      "path": ".pre-commit-config.yaml",
+      "size": 254,
+      "git_blob_sha1": "52235922665caa7e14a24ad04c83faa38e99b4b2",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/.pre-commit-config.yaml",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/.pre-commit-config.yaml",
+      "sha256": "9d8dda198ff1fe1914b376732b949cb31cab316da936b490f028573447e450de",
+      "verified": true
+    },
+    {
+      "path": ".python-version",
+      "size": 5,
+      "git_blob_sha1": "c8cfe3959183f8e9a50f83f54cd723f2dc9c252d",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/.python-version",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/.python-version",
+      "sha256": "7a41a41354ab8049091ef1a00253ca00567f5a1d3f9aef5502c0b4b5ce9ae707",
+      "verified": true
+    },
+    {
+      "path": "LICENSE",
+      "size": 1068,
+      "git_blob_sha1": "4dfc4991c7c565ea00520f520238b8018dcd4715",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/LICENSE",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/LICENSE",
+      "sha256": "4543f6777abede354f09bc2ba6580bd475c364e7d6f39315bf9d315d033b48f4",
+      "verified": true
+    },
+    {
+      "path": "README.md",
+      "size": 3613,
+      "git_blob_sha1": "dce15b35998917e97f08364882349c7960553d45",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/README.md",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/README.md",
+      "sha256": "9a744dcb3f99f75e0e291b29845d6e9df1d462ccee59f1e71b3ce4f19a44f8c9",
+      "verified": true
+    },
+    {
+      "path": "docs/api_reference.md",
+      "size": 5037,
+      "git_blob_sha1": "0319f689915fd879c8bda859246f6006d083ae03",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/docs/api_reference.md",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/docs/api_reference.md",
+      "sha256": "994e421ebdc0c86458a4943fc5c9f126b84321c6bfde2be8c84b83da125e9627",
+      "verified": true
+    },
+    {
+      "path": "docs/getting_started.md",
+      "size": 2011,
+      "git_blob_sha1": "27293b11477239d9c53492d3b178f0c4a29a9491",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/docs/getting_started.md",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/docs/getting_started.md",
+      "sha256": "57a177138fcce37ab455826052949a6e0bb790ff1f915c978a7f1f3df648a415",
+      "verified": true
+    },
+    {
+      "path": "examples/advanced/robustness_test.py",
+      "size": 7223,
+      "git_blob_sha1": "ae21cbdc20af639bb8d58dc2bd846cde22387357",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/examples/advanced/robustness_test.py",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/examples/advanced/robustness_test.py",
+      "sha256": "c4d30f7d87cbb0e1df5d3dadb2f8dba147aac530b38af83f03d8f9ac9acf7427",
+      "verified": true
+    },
+    {
+      "path": "examples/basic/watermark_audio.py",
+      "size": 2336,
+      "git_blob_sha1": "fdee839839462431388ed10f79d77b0e17f636fe",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/examples/basic/watermark_audio.py",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/examples/basic/watermark_audio.py",
+      "sha256": "3ec1c059e2bba1c13d7ee98ab03c23c7764296a8c207093a0ca1e58b2c05270f",
+      "verified": true
+    },
+    {
+      "path": "makefile",
+      "size": 243,
+      "git_blob_sha1": "73a403a63c86e2c5a3d862d94f07259263872f87",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/makefile",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/makefile",
+      "sha256": "7b731deb8bd8b37f92fbf2a2d6392eb79a647792c340ee491ac9a2577c3cd3a6",
+      "verified": true
+    },
+    {
+      "path": "pyproject.toml",
+      "size": 2106,
+      "git_blob_sha1": "b5b296bd76c2ce163a78aa412c0db2ebc747e2f8",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/pyproject.toml",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/pyproject.toml",
+      "sha256": "09655d2deecc8e8257e440640e7062169158be804121737608754e0cb1723ac1",
+      "verified": true
+    },
+    {
+      "path": "src/perth/__init__.py",
+      "size": 856,
+      "git_blob_sha1": "a2a390c9e320a4f1320e426f1f6cddceade1fc86",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/src/perth/__init__.py",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/src/perth/__init__.py",
+      "sha256": "9608dbd3ad783d7cfa5e455f4c0f4b55c232339f5c78b12fa35033928b90b6a1",
+      "verified": true
+    },
+    {
+      "path": "src/perth/cli/__init__.py",
+      "size": 107,
+      "git_blob_sha1": "29ccd4edf8a0e28f2c91fe88a0226f66ac878c43",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/src/perth/cli/__init__.py",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/src/perth/cli/__init__.py",
+      "sha256": "878c345d2efabb0f93b36eb57fa86e325b5aeabf28ed54cf11b702d88477498a",
+      "verified": true
+    },
+    {
+      "path": "src/perth/cli/watermark_cli.py",
+      "size": 5143,
+      "git_blob_sha1": "6cffc1e23be57ded3bcb472d52f8777f30b41cf8",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/src/perth/cli/watermark_cli.py",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/src/perth/cli/watermark_cli.py",
+      "sha256": "071efea826d41b67ebe2c3695f6055c62e7db74f2fffebc01467303b9ceadc32",
+      "verified": true
+    },
+    {
+      "path": "src/perth/config.py",
+      "size": 4561,
+      "git_blob_sha1": "85b73cdce816e3966215b2bab625226d4fcf8315",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/src/perth/config.py",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/src/perth/config.py",
+      "sha256": "d7d16a15c53087c895345da7522ee4ca4e3354bad44c0de6871d80aa7ef6a492",
+      "verified": true
+    },
+    {
+      "path": "src/perth/dummy_watermarker.py",
+      "size": 1794,
+      "git_blob_sha1": "c488c7b056d09f33256448422fae28f37d7b13c3",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/src/perth/dummy_watermarker.py",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/src/perth/dummy_watermarker.py",
+      "sha256": "11645acda37fbc70c481e1f034a0ae62099f222783d0859c611a721f43b5a407",
+      "verified": true
+    },
+    {
+      "path": "src/perth/perth_net/__init__.py",
+      "size": 211,
+      "git_blob_sha1": "582d6fbd4c4071bf5894cfaf7c40ef274ca3da6a",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/src/perth/perth_net/__init__.py",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/src/perth/perth_net/__init__.py",
+      "sha256": "57cb1f06014a3c1828fe16569b8d2cddb0776672e12ab4df42ddf04d5ca91572",
+      "verified": true
+    },
+    {
+      "path": "src/perth/perth_net/perth_net_implicit/__init__.py",
+      "size": 0,
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/src/perth/perth_net/perth_net_implicit/__init__.py",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/src/perth/perth_net/perth_net_implicit/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "verified": true
+    },
+    {
+      "path": "src/perth/perth_net/perth_net_implicit/audio_processor.py",
+      "size": 1635,
+      "git_blob_sha1": "b37cd82af7689e5094c3ea6556d6e3541514f410",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/src/perth/perth_net/perth_net_implicit/audio_processor.py",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/src/perth/perth_net/perth_net_implicit/audio_processor.py",
+      "sha256": "54a725918961f0c468503a9c34eec8722643a90dcdbefff941b41b97db607793",
+      "verified": true
+    },
+    {
+      "path": "src/perth/perth_net/perth_net_implicit/checkpoint_manager.py",
+      "size": 2224,
+      "git_blob_sha1": "ed66c14a95cb3fb704795cbda5c67055216e2aa6",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/src/perth/perth_net/perth_net_implicit/checkpoint_manager.py",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/src/perth/perth_net/perth_net_implicit/checkpoint_manager.py",
+      "sha256": "ea3e1a016ec654b630f85f11840d6b1a23388a794dff7d1d23437f32ef40691e",
+      "verified": true
+    },
+    {
+      "path": "src/perth/perth_net/perth_net_implicit/config.py",
+      "size": 756,
+      "git_blob_sha1": "660de4c74c9c0963ecaa2955c58e9029846376c8",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/src/perth/perth_net/perth_net_implicit/config.py",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/src/perth/perth_net/perth_net_implicit/config.py",
+      "sha256": "e2f001e114e516f11cc2b8c093d12f3b186a7881f3a3fcd7d81c6ae9fbdf5b58",
+      "verified": true
+    },
+    {
+      "path": "src/perth/perth_net/perth_net_implicit/model/__init__.py",
+      "size": 894,
+      "git_blob_sha1": "28d1c0ac4ec4ab4dcd0a29a5740ba812e127adcc",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/src/perth/perth_net/perth_net_implicit/model/__init__.py",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/src/perth/perth_net/perth_net_implicit/model/__init__.py",
+      "sha256": "1c8f62c99bc6c6bfddb9255f2101fb3c8219bd2df73f182da64fad607d5d5362",
+      "verified": true
+    },
+    {
+      "path": "src/perth/perth_net/perth_net_implicit/model/decoder.py",
+      "size": 2879,
+      "git_blob_sha1": "794adb846c85f22605499f05ff66bd45c0c6325f",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/src/perth/perth_net/perth_net_implicit/model/decoder.py",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/src/perth/perth_net/perth_net_implicit/model/decoder.py",
+      "sha256": "17e36a21196a801bc920cc4d0a7fb5a4b0811ccd6793fbb849423379e9ee9b4d",
+      "verified": true
+    },
+    {
+      "path": "src/perth/perth_net/perth_net_implicit/model/encoder.py",
+      "size": 981,
+      "git_blob_sha1": "50d04e23ab951611a88f976760a9de9c1d92e9b1",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/src/perth/perth_net/perth_net_implicit/model/encoder.py",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/src/perth/perth_net/perth_net_implicit/model/encoder.py",
+      "sha256": "d08b893760666c46e6497ed63c80e054702329c151f7ee96c5bb908412888bb5",
+      "verified": true
+    },
+    {
+      "path": "src/perth/perth_net/perth_net_implicit/model/perth_net.py",
+      "size": 4144,
+      "git_blob_sha1": "2a06e4bf216f672b7b2eb7d43cfc5c67ac201883",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/src/perth/perth_net/perth_net_implicit/model/perth_net.py",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/src/perth/perth_net/perth_net_implicit/model/perth_net.py",
+      "sha256": "0679ea14ac124d350eb3dfc213dd8d9829b449cbd2da1acb06c030661565e33a",
+      "verified": true
+    },
+    {
+      "path": "src/perth/perth_net/perth_net_implicit/perth_watermarker.py",
+      "size": 2730,
+      "git_blob_sha1": "e0edc841f26d38c0ee217698b0f2295b1f2011a3",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/src/perth/perth_net/perth_net_implicit/perth_watermarker.py",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/src/perth/perth_net/perth_net_implicit/perth_watermarker.py",
+      "sha256": "7bd8c5fd1ac5dac577f6d8f5f23ea7cbad7f28b449c1864996b2c4162fa2b417",
+      "verified": true
+    },
+    {
+      "path": "src/perth/perth_net/perth_net_implicit/utils.py",
+      "size": 5104,
+      "git_blob_sha1": "e0d0cfb338bba328721a74fd52b95ef9f896127c",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/src/perth/perth_net/perth_net_implicit/utils.py",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/src/perth/perth_net/perth_net_implicit/utils.py",
+      "sha256": "55bf374a355124dedf7f9bd5ee3535d8d65dba41f0a6363c7e3cb881da3c1eac",
+      "verified": true
+    },
+    {
+      "path": "src/perth/perth_net/pretrained/implicit/hparams.yaml",
+      "size": 257,
+      "git_blob_sha1": "03e9a300ef13c03bc039ac5412c1b3f59686db1e",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/src/perth/perth_net/pretrained/implicit/hparams.yaml",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/src/perth/perth_net/pretrained/implicit/hparams.yaml",
+      "sha256": "c66e8f8ce5b09d100e719843a064d37a97c5aec13510824343bf4e096b3184db",
+      "verified": true
+    },
+    {
+      "path": "src/perth/perth_net/pretrained/implicit/id.txt",
+      "size": 22,
+      "git_blob_sha1": "f32f156dace7da3369e38d5bec5056f565edd285",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/src/perth/perth_net/pretrained/implicit/id.txt",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/src/perth/perth_net/pretrained/implicit/id.txt",
+      "sha256": "f4129d0cce1fcd76a01c778dd46aeecc84130e38d83c98402abf2e1b9c49770d",
+      "verified": true
+    },
+    {
+      "path": "src/perth/utils.py",
+      "size": 6768,
+      "git_blob_sha1": "fdb0767b8d4c22531df9fd20bfff654c934cf310",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/src/perth/utils.py",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/src/perth/utils.py",
+      "sha256": "6bf68c94d9a470dded54544e4ee9d63c3256455c1a1ffa280b1223297a83154d",
+      "verified": true
+    },
+    {
+      "path": "src/perth/watermarker.py",
+      "size": 2392,
+      "git_blob_sha1": "88ebc0e2a2d10e2bb79027915c1f254c956c7558",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/src/perth/watermarker.py",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/src/perth/watermarker.py",
+      "sha256": "3e8587c30a4063c7b065ab415190fd5185d04f99f974b0cc47f338ecaa55446e",
+      "verified": true
+    },
+    {
+      "path": "src/perth/waveform.py",
+      "size": 2523,
+      "git_blob_sha1": "e17da5349270180c6e874103ce04dbd851733e82",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/src/perth/waveform.py",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/src/perth/waveform.py",
+      "sha256": "fb14829df176df64514eb510a6f3a40f5d379d836939df97db7a0ee5543ae8ca",
+      "verified": true
+    },
+    {
+      "path": "tests/pytest.ini",
+      "size": 113,
+      "git_blob_sha1": "7aa90b9564e932d2d3a179f9b81f4e449d56d1ed",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/tests/pytest.ini",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/tests/pytest.ini",
+      "sha256": "f30e64fc8941132b1a53668db27fc469be43d4dcd28bea2a7cd7cb660cb51c21",
+      "verified": true
+    },
+    {
+      "path": "tests/test_basic.py",
+      "size": 3033,
+      "git_blob_sha1": "9a391bdcb6a86de58ff14ccdf5c9d77cbda77f08",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/tests/test_basic.py",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/tests/test_basic.py",
+      "sha256": "acc3fa79f060375288afcd4778d59098abd15150d9dc772e9d69502b22a05eb7",
+      "verified": true
+    },
+    {
+      "path": "uv.lock",
+      "size": 560151,
+      "git_blob_sha1": "4194bbd0839cf11f4d2dd50ebf923c0c310ed8b4",
+      "mode": "100644",
+      "url": "https://raw.githubusercontent.com/resemble-ai/Perth/ff1c8ac55a976971245cdd53c18d6131ca00d993/uv.lock",
+      "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/src/perth/uv.lock",
+      "sha256": "493b145c2de5c13c923b8cef8922f521854f477cf6d022318ea8b1cf83ad3357",
+      "verified": true
+    }
+  ],
+  "all_blobs_verified": true,
+  "source_bytes_verified": 636764
+}

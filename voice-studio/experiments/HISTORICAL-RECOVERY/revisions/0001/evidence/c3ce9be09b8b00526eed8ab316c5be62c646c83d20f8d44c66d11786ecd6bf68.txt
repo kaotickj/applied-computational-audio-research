@@ -1,0 +1,18 @@
+........................................................................ [ 60%]
+...........................................F....                         [100%]
+=================================== FAILURES ===================================
+_________ test_model_manager_is_available_and_preserves_existing_views _________
+
+    def test_model_manager_is_available_and_preserves_existing_views():
+        app = (SRC / 'app.py').read_text(encoding='utf-8')
+        manager = (SRC / 'model_manager.py').read_text(encoding='utf-8')
+        smoke = (SRC / 'ui_smoke_test.py').read_text(encoding='utf-8')
+        engine = (SRC / 'engine.py').read_text(encoding='utf-8')
+        assert 'self.tabs.addTab(self.model_manager, "Model Manager")' in app
+>       assert 'or self.model_manager.is_busy' in app
+E       assert 'or self.model_manager.is_busy' in '"""PyQt6 GUI for Plague\'s Voice Studio."""\nfrom __future__ import annotations\nimport sys\nimport re\nfrom datetime....setStyle("Fusion")\n    app.setStyleSheet(CSS)\n    window = MainWindow()\n    window.show()\n    return app.exec()\n'
+
+voice-studio-rc/tests/test_ui_redesign.py:67: AssertionError
+=========================== short test summary info ============================
+FAILED voice-studio-rc/tests/test_ui_redesign.py::test_model_manager_is_available_and_preserves_existing_views
+1 failed, 119 passed in 1.00s

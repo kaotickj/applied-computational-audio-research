@@ -1,0 +1,328 @@
+{
+  "observed_utc": "2026-10-23T22:37:44.133719+00:00",
+  "method": "read-only shallow path/stat and selected safe configuration/distribution/source metadata; no interpreter imports or model operations",
+  "search_bounds": {
+    "top_level_name_filters_roots": [
+      "/opt",
+      "/var/lib",
+      "/home/kaotickj/.local/share/PlaguedAI",
+      "/home/kaotickj/Documents/Codex/builds",
+      "/home/kaotickj/Documents/ChatGPT/D and D Game Manager 4",
+      "/home/kaotickj/git",
+      "/home/kaotickj/.cache/huggingface",
+      "/home/kaotickj"
+    ],
+    "filters": [
+      "qwen",
+      "index",
+      "voice",
+      "tts",
+      "python",
+      "venv",
+      "model",
+      "audio",
+      "plaguedai",
+      "engine"
+    ],
+    "service_runtime_roots": [
+      "/opt/gnb-voice",
+      "/opt/gnb-reading-voice",
+      "/opt/gnb-song-audio"
+    ],
+    "exact_suffix_source_roots": [
+      "/home/kaotickj/Documents/Codex/builds/plagues-voice-studio",
+      "/home/kaotickj/git/plagues-voice-studio",
+      "/home/kaotickj/Documents/ChatGPT/D and D Game Manager 4/dj-voice-resources"
+    ],
+    "exact_suffixes": [
+      "engines/qwen3/bin/python",
+      "engines/qwen3/Scripts/python.exe",
+      "engines/index-tts/.venv/bin/python",
+      "engines/index-tts/indextts/infer_v2_5.py",
+      ".venv-qwen/bin/python",
+      ".venv-index/bin/python",
+      "qwen3/.venv/bin/python",
+      "index-tts/indextts/infer_v2_5.py",
+      "models/native-audio/qwen-tts-0.6B/config.json"
+    ],
+    "model_contexts_max_depth_one": [
+      "/var/lib/gnb-reading-voice",
+      "/var/lib/gnb-voice",
+      "/var/lib/gnb-song-audio/models",
+      "/home/kaotickj/Documents/ChatGPT/D and D Game Manager 4/dj-voice-resources"
+    ],
+    "ordinary_mount_exact_suffix_checks": [
+      {
+        "path": "/media/kaotickj/My Passport/PlaguedAI",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": "/media/kaotickj/My Passport/models",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": "/media/kaotickj/My Passport/ai_models",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": "/media/kaotickj/My Passport/Voice Studio",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": "/media/kaotickj/My Passport/Users/warha_fx/AppData/Local/PlaguedAI",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": "/media/kaotickj/My Passport/Users/warha_fx/AppData/Local/PlaguesVoiceStudio-v030-Experimental",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": "/media/kaotickj/My Passport/Users/warha_fx/AppData/Local/PlaguesVoiceStudio",
+        "exists": false,
+        "symlink": false
+      }
+    ],
+    "recovery_drives_excluded_from_traversal": [
+      "/media/kaotickj/Voice-Recovery-4TB",
+      "/media/kaotickj/Seagate-Recovery-4TB"
+    ],
+    "not_exhaustive": true,
+    "disk_health_not_assessed": true
+  },
+  "linux_qwen_python_candidate": {
+    "interpreter": {
+      "path": "/opt/gnb-reading-voice/bin/python",
+      "exists": true,
+      "symlink": true,
+      "symlink_target": "python3",
+      "is_file": true,
+      "is_dir": false,
+      "bytes": 6832784
+    },
+    "resolved_interpreter": "/usr/bin/python3.13",
+    "executable_bit": true,
+    "pyvenv_cfg": "home = /usr/bin\ninclude-system-site-packages = false\nversion = 3.13.5\nexecutable = /usr/bin/python3.13\ncommand = /usr/bin/python3 -m venv /opt/gnb-reading-voice\n",
+    "package_distribution_metadata": [
+      {
+        "Name": "qwen-tts",
+        "Version": "0.1.1",
+        "Requires-Python": ">=3.9"
+      },
+      {
+        "Name": "torch",
+        "Version": "2.10.0+rocm7.1",
+        "Requires-Python": ">=3.10"
+      },
+      {
+        "Name": "torchaudio",
+        "Version": "2.10.0+rocm7.1"
+      },
+      {
+        "Name": "transformers",
+        "Version": "4.57.3",
+        "Requires-Python": ">=3.9.0"
+      }
+    ],
+    "torch_native_binding_candidates": [
+      {
+        "path": "/opt/gnb-reading-voice/lib/python3.13/site-packages/torch/_C.cpython-313-x86_64-linux-gnu.so",
+        "exists": true,
+        "symlink": false,
+        "is_file": true,
+        "is_dir": false,
+        "bytes": 22944
+      }
+    ],
+    "qwen_api_source": "/opt/gnb-reading-voice/lib/python3.13/site-packages/qwen_tts/inference/qwen3_tts_model.py",
+    "imports_or_effective_rocm_support_verified": false,
+    "production_runtime_owner": "existing reading-voice runtime; preserve dependencies and services",
+    "possible_reuse": "candidate interpreter for a later explicit isolated import probe; not automatic path substitution"
+  },
+  "available_qwen_customvoice_model": {
+    "directory": "/var/lib/gnb-reading-voice/models/qwen3-tts-1.7b-customvoice",
+    "selected_config": {
+      "model_type": "qwen3_tts",
+      "tts_model_type": "custom_voice",
+      "architectures": [
+        "Qwen3TTSForConditionalGeneration"
+      ],
+      "transformers_version": "4.57.3"
+    },
+    "files": [
+      {
+        "path": "/var/lib/gnb-reading-voice/models/qwen3-tts-1.7b-customvoice/.gitattributes",
+        "exists": true,
+        "symlink": false,
+        "is_file": true,
+        "is_dir": false,
+        "bytes": 1519
+      },
+      {
+        "path": "/var/lib/gnb-reading-voice/models/qwen3-tts-1.7b-customvoice/README.md",
+        "exists": true,
+        "symlink": false,
+        "is_file": true,
+        "is_dir": false,
+        "bytes": 57846
+      },
+      {
+        "path": "/var/lib/gnb-reading-voice/models/qwen3-tts-1.7b-customvoice/config.json",
+        "exists": true,
+        "symlink": false,
+        "is_file": true,
+        "is_dir": false,
+        "bytes": 4908
+      },
+      {
+        "path": "/var/lib/gnb-reading-voice/models/qwen3-tts-1.7b-customvoice/generation_config.json",
+        "exists": true,
+        "symlink": false,
+        "is_file": true,
+        "is_dir": false,
+        "bytes": 245
+      },
+      {
+        "path": "/var/lib/gnb-reading-voice/models/qwen3-tts-1.7b-customvoice/merges.txt",
+        "exists": true,
+        "symlink": false,
+        "is_file": true,
+        "is_dir": false,
+        "bytes": 1671839
+      },
+      {
+        "path": "/var/lib/gnb-reading-voice/models/qwen3-tts-1.7b-customvoice/model.safetensors",
+        "exists": true,
+        "symlink": false,
+        "is_file": true,
+        "is_dir": false,
+        "bytes": 3833402552
+      },
+      {
+        "path": "/var/lib/gnb-reading-voice/models/qwen3-tts-1.7b-customvoice/preprocessor_config.json",
+        "exists": true,
+        "symlink": false,
+        "is_file": true,
+        "is_dir": false,
+        "bytes": 127
+      },
+      {
+        "path": "/var/lib/gnb-reading-voice/models/qwen3-tts-1.7b-customvoice/tokenizer_config.json",
+        "exists": true,
+        "symlink": false,
+        "is_file": true,
+        "is_dir": false,
+        "bytes": 7344
+      },
+      {
+        "path": "/var/lib/gnb-reading-voice/models/qwen3-tts-1.7b-customvoice/vocab.json",
+        "exists": true,
+        "symlink": false,
+        "is_file": true,
+        "is_dir": false,
+        "bytes": 2776833
+      },
+      {
+        "path": "/var/lib/gnb-reading-voice/models/qwen3-tts-1.7b-customvoice/speech_tokenizer/config.json",
+        "exists": true,
+        "symlink": false,
+        "is_file": true,
+        "is_dir": false,
+        "bytes": 2336
+      },
+      {
+        "path": "/var/lib/gnb-reading-voice/models/qwen3-tts-1.7b-customvoice/speech_tokenizer/configuration.json",
+        "exists": true,
+        "symlink": false,
+        "is_file": true,
+        "is_dir": false,
+        "bytes": 76
+      },
+      {
+        "path": "/var/lib/gnb-reading-voice/models/qwen3-tts-1.7b-customvoice/speech_tokenizer/model.safetensors",
+        "exists": true,
+        "symlink": false,
+        "is_file": true,
+        "is_dir": false,
+        "bytes": 682293092
+      },
+      {
+        "path": "/var/lib/gnb-reading-voice/models/qwen3-tts-1.7b-customvoice/speech_tokenizer/preprocessor_config.json",
+        "exists": true,
+        "symlink": false,
+        "is_file": true,
+        "is_dir": false,
+        "bytes": 234
+      }
+    ],
+    "file_bytes_total": 4520218951,
+    "provenance_manifest": "/var/lib/gnb-reading-voice/models/qwen3-tts-installation.json",
+    "selected_manifest": {
+      "repo": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+      "revision": "0c0e3051f131929182e2c023b9537f8b1c68adfe",
+      "path": "/var/lib/gnb-reading-voice/models/qwen3-tts-1.7b-customvoice",
+      "runtime": "/opt/gnb-reading-voice"
+    },
+    "upstream_python_layout_present": true,
+    "validity_or_load_not_verified": true,
+    "host_base_cloning_drop_in_compatible": false,
+    "incompatibility_evidence": {
+      "installed_qwen_api": "/opt/gnb-reading-voice/lib/python3.13/site-packages/qwen_tts/inference/qwen3_tts_model.py:548",
+      "api": "generate_voice_clone",
+      "required_tts_model_type": "base",
+      "actual_tts_model_type": "custom_voice",
+      "host_runner": "/home/kaotickj/Documents/Codex/2026-10-23/task-2/voice-studio-rc/optional_engine_runner.py:226"
+    }
+  },
+  "index_candidate": {
+    "found_in_search_bounds": false,
+    "global_absence_claim": false,
+    "known_shared_repo_and_settings_status": "earlier safe persistent-key read: interpreter/repository blank; shared checkpoints absent"
+  },
+  "native_dj_candidates": {
+    "existing_native_cli": {
+      "path": "/home/kaotickj/Documents/ChatGPT/D and D Game Manager 4/reading-room-johnny/runtime/build/bin/audiocpp_cli",
+      "exists": true,
+      "symlink": false,
+      "is_file": true,
+      "is_dir": false,
+      "bytes": 64953720
+    },
+    "model_path_from_source_resource": {
+      "path": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/models/native-audio/qwen-tts-0.6B",
+      "exists": false,
+      "symlink": false
+    },
+    "model_found_elsewhere_in_search_bounds": false,
+    "other_native_components_not_substitutes": [
+      "/var/lib/gnb-song-audio/models/Qwen3-Embedding-0.6B-Q8_0.gguf",
+      "/var/lib/gnb-reading-voice/models/qwen3-tts-1.7b-customvoice"
+    ],
+    "preset_precedence": {
+      "panel_context_rule": "context.data_dir / preset.json",
+      "worker_rule": "--preset chosen path is loaded fresh for generation; native command explicitly uses engine.model",
+      "additional_persistent_model_override_found_in_installed_panel_runtime": false,
+      "canonical_persistent_preset_paths": [
+        "/home/kaotickj/.local/share/PlaguedAI/apps/voice-studio/plugins/mama-mire-vulkan/preset.json",
+        "/home/kaotickj/.local/share/PlaguedAI/apps/voice-studio/plugins/mister-plague-vulkan/preset.json"
+      ],
+      "actual_running_context_data_dir": "unknown; host process environment/active memory not inspected",
+      "claim_limit": "Canonical default preset model paths are unavailable; not proof these are the running instance effective paths."
+    }
+  },
+  "actions_performed": {
+    "settings_changes": false,
+    "mounts": false,
+    "downloads": false,
+    "package_imports": false,
+    "inference": false,
+    "services_or_process_changes": false,
+    "installed_modifications": false,
+    "large_file_hashing": false
+  }
+}

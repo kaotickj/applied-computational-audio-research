@@ -1,0 +1,42 @@
+{
+  "completed_at_utc": "2026-10-25T15:51:04.629942+00:00",
+  "source_transfer_bytes_charged": 2544108,
+  "source_transfer_cap": 10000000,
+  "source_files_verified": 102,
+  "source_bytes_verified": 2506807,
+  "downloaded_source_executed": false,
+  "model_blob_downloaded": false,
+  "repositories": [
+    {
+      "source": "chatterbox",
+      "repository": "resemble-ai/chatterbox",
+      "revision": "5de7a54aa4e5e2baadb0182dde554908b48b85c2",
+      "git_tree_sha1": "b2a176d0663471e9543e0f0e55e45b171ebb94c7",
+      "file_count": 66,
+      "source_bytes_verified": 1870043,
+      "all_blobs_verified": true,
+      "excluded": [],
+      "manifest": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/source-evidence/chatterbox-verified.json",
+      "manifest_sha256": "c6ac644dc1899e56178870bf4fb21833a6d55b266de98c388c546808689e0b71"
+    },
+    {
+      "source": "perth",
+      "repository": "resemble-ai/Perth",
+      "revision": "ff1c8ac55a976971245cdd53c18d6131ca00d993",
+      "git_tree_sha1": "517f372122cb6de2bcaae10da0927a4089191e67",
+      "file_count": 36,
+      "source_bytes_verified": 636764,
+      "all_blobs_verified": true,
+      "excluded": [
+        {
+          "path": "src/perth/perth_net/pretrained/implicit/perth_net_250000.pth.tar",
+          "size": 37429684,
+          "git_blob_sha1": "22fbc47e03a4df700425819e9b5a1f81304f3a60"
+        }
+      ],
+      "manifest": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/source-evidence/perth-verified.json",
+      "manifest_sha256": "ae1f3796f533723ed8cd96e5340d20369993bce301889b9a43f9b03f0e6ee423"
+    }
+  ],
+  "resolved_interruption": "Shared downloader atomic-rename lstat race repaired by root; completed files reverified and reused without redownload."
+}

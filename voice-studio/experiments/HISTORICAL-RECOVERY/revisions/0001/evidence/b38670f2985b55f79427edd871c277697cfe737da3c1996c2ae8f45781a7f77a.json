@@ -1,0 +1,76 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "/var/lib/gnb-lyrics/models/whisper-vulkan/ggml-large-v3-q5_0.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,460"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2460
+			},
+			"text": " First, we'll try something calm and conversational."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,960",
+				"to": "00:00:06,120"
+			},
+			"offsets": {
+				"from": 2960,
+				"to": 6120
+			},
+			"text": " Imagine sitting on the front porch on a cool October evening."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,800",
+				"to": "00:00:10,660"
+			},
+			"offsets": {
+				"from": 6800,
+				"to": 10660
+			},
+			"text": " The sun is setting behind the mountains, the air smells like autumn leaves,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,660",
+				"to": "00:00:15,480"
+			},
+			"offsets": {
+				"from": 10660,
+				"to": 15480
+			},
+			"text": " and somewhere in the distance an old dog is barking at absolutely nothing."
+		}
+	]
+}

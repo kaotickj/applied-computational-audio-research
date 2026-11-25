@@ -1,0 +1,98 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "/var/lib/gnb-lyrics/models/whisper-vulkan/ggml-large-v3-q5_0.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,280"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2280
+			},
+			"text": " Long day dodging super mutant sugar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,900",
+				"to": "00:00:05,220"
+			},
+			"offsets": {
+				"from": 2900,
+				"to": 5220
+			},
+			"text": " Come on down to Good Neighbor, pull up a chair,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,380",
+				"to": "00:00:07,720"
+			},
+			"offsets": {
+				"from": 5380,
+				"to": 7720
+			},
+			"text": " and let Mama Mia put a little blues in your bones."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,220",
+				"to": "00:00:12,360"
+			},
+			"offsets": {
+				"from": 8220,
+				"to": 12360
+			},
+			"text": " Cold drinks, warm company, and only a reasonable chance of trouble."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,020",
+				"to": "00:00:15,120"
+			},
+			"offsets": {
+				"from": 13020,
+				"to": 15120
+			},
+			"text": " Good Neighbor, we don't ask where you've been."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,620",
+				"to": "00:00:17,140"
+			},
+			"offsets": {
+				"from": 15620,
+				"to": 17140
+			},
+			"text": " Just don't bleed on the jukebox."
+		}
+	]
+}

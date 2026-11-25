@@ -1,0 +1,12 @@
+{
+  "observed_utc": "2026-10-23T22:31:45.215492+00:00",
+  "python312_on_path": null,
+  "bounded_known_runtime_matches": [],
+  "build_script_network_steps": [
+    "pip bootstrap pinned tools",
+    "requirements-release.txt including CPU PyTorch",
+    "editable project build/test dependencies"
+  ],
+  "build_started": false,
+  "reason": "No conventional Python3.12 build environment established; build script unconditionally invokes network-capable pip installs. Embedded source overlay is not a build environment."
+}

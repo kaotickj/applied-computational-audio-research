@@ -1,0 +1,1583 @@
+....F.............................FFFFFFFFFFFFFFF....................... [ 20%]
+..................F................................................. [ 40%]
+...............F...........................sFFFFF.......F......F..FF.... [ 61%]
+........................................................................ [ 82%]
+...........................................................              [100%]
+=================================== FAILURES ===================================
+_______________________ test_mod_export_with_mock_tools ________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-kaotickj/pytest-60/test_mod_export_with_mock_tool0')
+xwma_bytes = <function xwma_bytes.<locals>.make at 0x7f60d65d14e0>
+
+    @pytest.mark.skipif(sys.platform == "win32", reason="POSIX test fake executable; Windows supports real .exe")
+    def test_mod_export_with_mock_tools(tmp_path, xwma_bytes):
+        """Uses real FFmpeg + synthetic WAV, but no copyrighted external programs."""
+        import imageio_ffmpeg
+>       _ = imageio_ffmpeg.get_ffmpeg_exe()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+voice-studio-rc/tests/test_bethesda_export.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+imageio_ffmpeg/_utils.py:28: in get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:44: in _get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:71: in _get_bin_dir
+    ???
+contextlib.py:137: in __enter__
+    ???
+importlib/resources/_common.py:133: in _tempfile
+    ???
+importlib/resources/abc.py:82: in read_bytes
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <importlib.resources._adapters.CompatibilityFiles.OrphanPath object at 0x7f60d65b1310>
+mode = 'rb', args = (), kwargs = {}
+
+>   ???
+E   FileNotFoundError: Can't open orphan path
+
+importlib/resources/_adapters.py:139: FileNotFoundError
+_____ test_complete_pipeline_all_games_and_encoders[wmaencoders-fallout4] ______
+
+configured_export = (BethesdaExportSettings(source_audio='/tmp/pytest-of-kaotickj/pytest-60/test_complete_pipeline_all_gam0/reference spee...0\x00data\x08\x00\x00\x00\x11\x11\x11\x11\x11\x11\x11\x11', 'lip': b'LIP fixture', 'game': 'Fallout4', 'fail': ''}, [])
+game = 'fallout4', encoder = 'wmaencoders'
+
+    @pytest.mark.parametrize('game', ['fallout4', 'skyrim', 'skyrimse'])
+    @pytest.mark.parametrize('encoder', ['wmaencoders', 'xwmaencode'])
+    def test_complete_pipeline_all_games_and_encoders(configured_export, game, encoder):
+        config, state, calls = configured_export
+        state['game'] = 'Fallout4' if game == 'fallout4' else 'Skyrim'
+        config = replace(config, game=game, encoder_type=encoder)
+>       path = be.export_dialogue(config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+voice-studio-rc/tests/test_bethesda_validation.py:145: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:299: in export_dialogue
+    ffmpeg = _ffmpeg_path(setting)
+             ^^^^^^^^^^^^^^^^^^^^^
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:239: in _ffmpeg_path
+    return imageio_ffmpeg.get_ffmpeg_exe()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+imageio_ffmpeg/_utils.py:28: in get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:44: in _get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:71: in _get_bin_dir
+    ???
+contextlib.py:137: in __enter__
+    ???
+importlib/resources/_common.py:133: in _tempfile
+    ???
+importlib/resources/abc.py:82: in read_bytes
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <importlib.resources._adapters.CompatibilityFiles.OrphanPath object at 0x7f60d6588d70>
+mode = 'rb', args = (), kwargs = {}
+
+>   ???
+E   FileNotFoundError: Can't open orphan path
+
+importlib/resources/_adapters.py:139: FileNotFoundError
+______ test_complete_pipeline_all_games_and_encoders[wmaencoders-skyrim] _______
+
+configured_export = (BethesdaExportSettings(source_audio='/tmp/pytest-of-kaotickj/pytest-60/test_complete_pipeline_all_gam1/reference spee...x00\x00data\x08\x00\x00\x00\x11\x11\x11\x11\x11\x11\x11\x11', 'lip': b'LIP fixture', 'game': 'Skyrim', 'fail': ''}, [])
+game = 'skyrim', encoder = 'wmaencoders'
+
+    @pytest.mark.parametrize('game', ['fallout4', 'skyrim', 'skyrimse'])
+    @pytest.mark.parametrize('encoder', ['wmaencoders', 'xwmaencode'])
+    def test_complete_pipeline_all_games_and_encoders(configured_export, game, encoder):
+        config, state, calls = configured_export
+        state['game'] = 'Fallout4' if game == 'fallout4' else 'Skyrim'
+        config = replace(config, game=game, encoder_type=encoder)
+>       path = be.export_dialogue(config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+voice-studio-rc/tests/test_bethesda_validation.py:145: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:299: in export_dialogue
+    ffmpeg = _ffmpeg_path(setting)
+             ^^^^^^^^^^^^^^^^^^^^^
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:239: in _ffmpeg_path
+    return imageio_ffmpeg.get_ffmpeg_exe()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+imageio_ffmpeg/_utils.py:28: in get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:44: in _get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:71: in _get_bin_dir
+    ???
+contextlib.py:137: in __enter__
+    ???
+importlib/resources/_common.py:133: in _tempfile
+    ???
+importlib/resources/abc.py:82: in read_bytes
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <importlib.resources._adapters.CompatibilityFiles.OrphanPath object at 0x7f60d658b950>
+mode = 'rb', args = (), kwargs = {}
+
+>   ???
+E   FileNotFoundError: Can't open orphan path
+
+importlib/resources/_adapters.py:139: FileNotFoundError
+_____ test_complete_pipeline_all_games_and_encoders[wmaencoders-skyrimse] ______
+
+configured_export = (BethesdaExportSettings(source_audio='/tmp/pytest-of-kaotickj/pytest-60/test_complete_pipeline_all_gam2/reference spee...x00\x00data\x08\x00\x00\x00\x11\x11\x11\x11\x11\x11\x11\x11', 'lip': b'LIP fixture', 'game': 'Skyrim', 'fail': ''}, [])
+game = 'skyrimse', encoder = 'wmaencoders'
+
+    @pytest.mark.parametrize('game', ['fallout4', 'skyrim', 'skyrimse'])
+    @pytest.mark.parametrize('encoder', ['wmaencoders', 'xwmaencode'])
+    def test_complete_pipeline_all_games_and_encoders(configured_export, game, encoder):
+        config, state, calls = configured_export
+        state['game'] = 'Fallout4' if game == 'fallout4' else 'Skyrim'
+        config = replace(config, game=game, encoder_type=encoder)
+>       path = be.export_dialogue(config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+voice-studio-rc/tests/test_bethesda_validation.py:145: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:299: in export_dialogue
+    ffmpeg = _ffmpeg_path(setting)
+             ^^^^^^^^^^^^^^^^^^^^^
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:239: in _ffmpeg_path
+    return imageio_ffmpeg.get_ffmpeg_exe()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+imageio_ffmpeg/_utils.py:28: in get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:44: in _get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:71: in _get_bin_dir
+    ???
+contextlib.py:137: in __enter__
+    ???
+importlib/resources/_common.py:133: in _tempfile
+    ???
+importlib/resources/abc.py:82: in read_bytes
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <importlib.resources._adapters.CompatibilityFiles.OrphanPath object at 0x7f60d658aa50>
+mode = 'rb', args = (), kwargs = {}
+
+>   ???
+E   FileNotFoundError: Can't open orphan path
+
+importlib/resources/_adapters.py:139: FileNotFoundError
+______ test_complete_pipeline_all_games_and_encoders[xwmaencode-fallout4] ______
+
+configured_export = (BethesdaExportSettings(source_audio='/tmp/pytest-of-kaotickj/pytest-60/test_complete_pipeline_all_gam3/reference spee...0\x00data\x08\x00\x00\x00\x11\x11\x11\x11\x11\x11\x11\x11', 'lip': b'LIP fixture', 'game': 'Fallout4', 'fail': ''}, [])
+game = 'fallout4', encoder = 'xwmaencode'
+
+    @pytest.mark.parametrize('game', ['fallout4', 'skyrim', 'skyrimse'])
+    @pytest.mark.parametrize('encoder', ['wmaencoders', 'xwmaencode'])
+    def test_complete_pipeline_all_games_and_encoders(configured_export, game, encoder):
+        config, state, calls = configured_export
+        state['game'] = 'Fallout4' if game == 'fallout4' else 'Skyrim'
+        config = replace(config, game=game, encoder_type=encoder)
+>       path = be.export_dialogue(config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+voice-studio-rc/tests/test_bethesda_validation.py:145: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:299: in export_dialogue
+    ffmpeg = _ffmpeg_path(setting)
+             ^^^^^^^^^^^^^^^^^^^^^
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:239: in _ffmpeg_path
+    return imageio_ffmpeg.get_ffmpeg_exe()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+imageio_ffmpeg/_utils.py:28: in get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:44: in _get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:71: in _get_bin_dir
+    ???
+contextlib.py:137: in __enter__
+    ???
+importlib/resources/_common.py:133: in _tempfile
+    ???
+importlib/resources/abc.py:82: in read_bytes
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <importlib.resources._adapters.CompatibilityFiles.OrphanPath object at 0x7f60d6589190>
+mode = 'rb', args = (), kwargs = {}
+
+>   ???
+E   FileNotFoundError: Can't open orphan path
+
+importlib/resources/_adapters.py:139: FileNotFoundError
+_______ test_complete_pipeline_all_games_and_encoders[xwmaencode-skyrim] _______
+
+configured_export = (BethesdaExportSettings(source_audio='/tmp/pytest-of-kaotickj/pytest-60/test_complete_pipeline_all_gam4/reference spee...x00\x00data\x08\x00\x00\x00\x11\x11\x11\x11\x11\x11\x11\x11', 'lip': b'LIP fixture', 'game': 'Skyrim', 'fail': ''}, [])
+game = 'skyrim', encoder = 'xwmaencode'
+
+    @pytest.mark.parametrize('game', ['fallout4', 'skyrim', 'skyrimse'])
+    @pytest.mark.parametrize('encoder', ['wmaencoders', 'xwmaencode'])
+    def test_complete_pipeline_all_games_and_encoders(configured_export, game, encoder):
+        config, state, calls = configured_export
+        state['game'] = 'Fallout4' if game == 'fallout4' else 'Skyrim'
+        config = replace(config, game=game, encoder_type=encoder)
+>       path = be.export_dialogue(config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+voice-studio-rc/tests/test_bethesda_validation.py:145: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:299: in export_dialogue
+    ffmpeg = _ffmpeg_path(setting)
+             ^^^^^^^^^^^^^^^^^^^^^
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:239: in _ffmpeg_path
+    return imageio_ffmpeg.get_ffmpeg_exe()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+imageio_ffmpeg/_utils.py:28: in get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:44: in _get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:71: in _get_bin_dir
+    ???
+contextlib.py:137: in __enter__
+    ???
+importlib/resources/_common.py:133: in _tempfile
+    ???
+importlib/resources/abc.py:82: in read_bytes
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <importlib.resources._adapters.CompatibilityFiles.OrphanPath object at 0x7f60d659cef0>
+mode = 'rb', args = (), kwargs = {}
+
+>   ???
+E   FileNotFoundError: Can't open orphan path
+
+importlib/resources/_adapters.py:139: FileNotFoundError
+______ test_complete_pipeline_all_games_and_encoders[xwmaencode-skyrimse] ______
+
+configured_export = (BethesdaExportSettings(source_audio='/tmp/pytest-of-kaotickj/pytest-60/test_complete_pipeline_all_gam5/reference spee...x00\x00data\x08\x00\x00\x00\x11\x11\x11\x11\x11\x11\x11\x11', 'lip': b'LIP fixture', 'game': 'Skyrim', 'fail': ''}, [])
+game = 'skyrimse', encoder = 'xwmaencode'
+
+    @pytest.mark.parametrize('game', ['fallout4', 'skyrim', 'skyrimse'])
+    @pytest.mark.parametrize('encoder', ['wmaencoders', 'xwmaencode'])
+    def test_complete_pipeline_all_games_and_encoders(configured_export, game, encoder):
+        config, state, calls = configured_export
+        state['game'] = 'Fallout4' if game == 'fallout4' else 'Skyrim'
+        config = replace(config, game=game, encoder_type=encoder)
+>       path = be.export_dialogue(config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+voice-studio-rc/tests/test_bethesda_validation.py:145: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:299: in export_dialogue
+    ffmpeg = _ffmpeg_path(setting)
+             ^^^^^^^^^^^^^^^^^^^^^
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:239: in _ffmpeg_path
+    return imageio_ffmpeg.get_ffmpeg_exe()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+imageio_ffmpeg/_utils.py:28: in get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:44: in _get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:71: in _get_bin_dir
+    ???
+contextlib.py:137: in __enter__
+    ???
+importlib/resources/_common.py:133: in _tempfile
+    ???
+importlib/resources/abc.py:82: in read_bytes
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <importlib.resources._adapters.CompatibilityFiles.OrphanPath object at 0x7f60d659e4e0>
+mode = 'rb', args = (), kwargs = {}
+
+>   ???
+E   FileNotFoundError: Can't open orphan path
+
+importlib/resources/_adapters.py:139: FileNotFoundError
+______________________ test_mo2_and_existing_file_backup _______________________
+
+configured_export = (BethesdaExportSettings(source_audio='/tmp/pytest-of-kaotickj/pytest-60/test_mo2_and_existing_file_bac0/reference spee...0\x00data\x08\x00\x00\x00\x11\x11\x11\x11\x11\x11\x11\x11', 'lip': b'LIP fixture', 'game': 'Fallout4', 'fail': ''}, [])
+tmp_path = PosixPath('/tmp/pytest-of-kaotickj/pytest-60/test_mo2_and_existing_file_bac0')
+
+    def test_mo2_and_existing_file_backup(configured_export, tmp_path):
+        config, state, calls = configured_export
+        mod = tmp_path / 'MO2 mod'
+        mod.mkdir()
+        config = replace(config, output_root=str(mod), destination_mode='mod_root', keep_intermediate=False)
+        target = be.expected_fuz_path(config)
+        target.parent.mkdir(parents=True)
+        target.write_bytes(b'original installed FUZ')
+        with pytest.raises(be.BethesdaExportError, match='Output exists'):
+            be.export_dialogue(config)
+        assert not calls
+>       assert be.export_dialogue(replace(config, overwrite_existing=True)) == target
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+voice-studio-rc/tests/test_bethesda_validation.py:165: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:299: in export_dialogue
+    ffmpeg = _ffmpeg_path(setting)
+             ^^^^^^^^^^^^^^^^^^^^^
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:239: in _ffmpeg_path
+    return imageio_ffmpeg.get_ffmpeg_exe()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+imageio_ffmpeg/_utils.py:28: in get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:44: in _get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:71: in _get_bin_dir
+    ???
+contextlib.py:137: in __enter__
+    ???
+importlib/resources/_common.py:133: in _tempfile
+    ???
+importlib/resources/abc.py:82: in read_bytes
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <importlib.resources._adapters.CompatibilityFiles.OrphanPath object at 0x7f60d659ea50>
+mode = 'rb', args = (), kwargs = {}
+
+>   ???
+E   FileNotFoundError: Can't open orphan path
+
+importlib/resources/_adapters.py:139: FileNotFoundError
+_________ test_failed_export_preserves_existing_assets[corrupt_audio] __________
+
+configured_export = (BethesdaExportSettings(source_audio='/tmp/pytest-of-kaotickj/pytest-60/test_failed_export_preserves_e0/reference spee...sources'), {'audio': b'RIFF\x10\x00\x00\x00XWMAfmt broken', 'lip': b'LIP fixture', 'game': 'Fallout4', 'fail': ''}, [])
+kind = 'corrupt_audio'
+
+    @pytest.mark.parametrize('kind', ['corrupt_audio', 'empty_audio', 'missing_audio', 'empty_lip', 'missing_lip', 'tool_failure'])
+    def test_failed_export_preserves_existing_assets(configured_export, kind):
+        config, state, calls = configured_export
+        config = replace(config, overwrite_existing=True)
+        target = be.expected_fuz_path(config)
+        target.parent.mkdir(parents=True)
+        target.write_bytes(b'original installed FUZ')
+        source = Path(config.sidecar_root) / 'My Mod.esp' / 'MyVoice' / '00000001_1.wav'
+        source.parent.mkdir(parents=True)
+        source.write_bytes(b'original source WAV')
+        if kind == 'corrupt_audio': state['audio'] = b'RIFF' + struct.pack('<I', 16) + b'XWMAfmt broken'
+        elif kind == 'empty_audio': state['audio'] = b''
+        elif kind == 'missing_audio': state['audio'] = None
+        elif kind == 'empty_lip': state['lip'] = b''
+        elif kind == 'missing_lip': state['lip'] = None
+        else: state['fail'] = 'FaceFX LIP generation'
+        with pytest.raises(be.BethesdaExportError):
+>           be.export_dialogue(config)
+
+voice-studio-rc/tests/test_bethesda_validation.py:189: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:299: in export_dialogue
+    ffmpeg = _ffmpeg_path(setting)
+             ^^^^^^^^^^^^^^^^^^^^^
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:239: in _ffmpeg_path
+    return imageio_ffmpeg.get_ffmpeg_exe()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+imageio_ffmpeg/_utils.py:28: in get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:44: in _get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:71: in _get_bin_dir
+    ???
+contextlib.py:137: in __enter__
+    ???
+importlib/resources/_common.py:133: in _tempfile
+    ???
+importlib/resources/abc.py:82: in read_bytes
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <importlib.resources._adapters.CompatibilityFiles.OrphanPath object at 0x7f60d654f0e0>
+mode = 'rb', args = (), kwargs = {}
+
+>   ???
+E   FileNotFoundError: Can't open orphan path
+
+importlib/resources/_adapters.py:139: FileNotFoundError
+__________ test_failed_export_preserves_existing_assets[empty_audio] ___________
+
+configured_export = (BethesdaExportSettings(source_audio='/tmp/pytest-of-kaotickj/pytest-60/test_failed_export_preserves_e1/reference spee...ailed_export_preserves_e1/project sources'), {'audio': b'', 'lip': b'LIP fixture', 'game': 'Fallout4', 'fail': ''}, [])
+kind = 'empty_audio'
+
+    @pytest.mark.parametrize('kind', ['corrupt_audio', 'empty_audio', 'missing_audio', 'empty_lip', 'missing_lip', 'tool_failure'])
+    def test_failed_export_preserves_existing_assets(configured_export, kind):
+        config, state, calls = configured_export
+        config = replace(config, overwrite_existing=True)
+        target = be.expected_fuz_path(config)
+        target.parent.mkdir(parents=True)
+        target.write_bytes(b'original installed FUZ')
+        source = Path(config.sidecar_root) / 'My Mod.esp' / 'MyVoice' / '00000001_1.wav'
+        source.parent.mkdir(parents=True)
+        source.write_bytes(b'original source WAV')
+        if kind == 'corrupt_audio': state['audio'] = b'RIFF' + struct.pack('<I', 16) + b'XWMAfmt broken'
+        elif kind == 'empty_audio': state['audio'] = b''
+        elif kind == 'missing_audio': state['audio'] = None
+        elif kind == 'empty_lip': state['lip'] = b''
+        elif kind == 'missing_lip': state['lip'] = None
+        else: state['fail'] = 'FaceFX LIP generation'
+        with pytest.raises(be.BethesdaExportError):
+>           be.export_dialogue(config)
+
+voice-studio-rc/tests/test_bethesda_validation.py:189: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:299: in export_dialogue
+    ffmpeg = _ffmpeg_path(setting)
+             ^^^^^^^^^^^^^^^^^^^^^
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:239: in _ffmpeg_path
+    return imageio_ffmpeg.get_ffmpeg_exe()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+imageio_ffmpeg/_utils.py:28: in get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:44: in _get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:71: in _get_bin_dir
+    ???
+contextlib.py:137: in __enter__
+    ???
+importlib/resources/_common.py:133: in _tempfile
+    ???
+importlib/resources/abc.py:82: in read_bytes
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <importlib.resources._adapters.CompatibilityFiles.OrphanPath object at 0x7f60d654e990>
+mode = 'rb', args = (), kwargs = {}
+
+>   ???
+E   FileNotFoundError: Can't open orphan path
+
+importlib/resources/_adapters.py:139: FileNotFoundError
+_________ test_failed_export_preserves_existing_assets[missing_audio] __________
+
+configured_export = (BethesdaExportSettings(source_audio='/tmp/pytest-of-kaotickj/pytest-60/test_failed_export_preserves_e2/reference spee...iled_export_preserves_e2/project sources'), {'audio': None, 'lip': b'LIP fixture', 'game': 'Fallout4', 'fail': ''}, [])
+kind = 'missing_audio'
+
+    @pytest.mark.parametrize('kind', ['corrupt_audio', 'empty_audio', 'missing_audio', 'empty_lip', 'missing_lip', 'tool_failure'])
+    def test_failed_export_preserves_existing_assets(configured_export, kind):
+        config, state, calls = configured_export
+        config = replace(config, overwrite_existing=True)
+        target = be.expected_fuz_path(config)
+        target.parent.mkdir(parents=True)
+        target.write_bytes(b'original installed FUZ')
+        source = Path(config.sidecar_root) / 'My Mod.esp' / 'MyVoice' / '00000001_1.wav'
+        source.parent.mkdir(parents=True)
+        source.write_bytes(b'original source WAV')
+        if kind == 'corrupt_audio': state['audio'] = b'RIFF' + struct.pack('<I', 16) + b'XWMAfmt broken'
+        elif kind == 'empty_audio': state['audio'] = b''
+        elif kind == 'missing_audio': state['audio'] = None
+        elif kind == 'empty_lip': state['lip'] = b''
+        elif kind == 'missing_lip': state['lip'] = None
+        else: state['fail'] = 'FaceFX LIP generation'
+        with pytest.raises(be.BethesdaExportError):
+>           be.export_dialogue(config)
+
+voice-studio-rc/tests/test_bethesda_validation.py:189: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:299: in export_dialogue
+    ffmpeg = _ffmpeg_path(setting)
+             ^^^^^^^^^^^^^^^^^^^^^
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:239: in _ffmpeg_path
+    return imageio_ffmpeg.get_ffmpeg_exe()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+imageio_ffmpeg/_utils.py:28: in get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:44: in _get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:71: in _get_bin_dir
+    ???
+contextlib.py:137: in __enter__
+    ???
+importlib/resources/_common.py:133: in _tempfile
+    ???
+importlib/resources/abc.py:82: in read_bytes
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <importlib.resources._adapters.CompatibilityFiles.OrphanPath object at 0x7f60d659f440>
+mode = 'rb', args = (), kwargs = {}
+
+>   ???
+E   FileNotFoundError: Can't open orphan path
+
+importlib/resources/_adapters.py:139: FileNotFoundError
+___________ test_failed_export_preserves_existing_assets[empty_lip] ____________
+
+configured_export = (BethesdaExportSettings(source_audio='/tmp/pytest-of-kaotickj/pytest-60/test_failed_export_preserves_e3/reference spee...x00\x00 \x00\x00data\x08\x00\x00\x00\x11\x11\x11\x11\x11\x11\x11\x11', 'lip': b'', 'game': 'Fallout4', 'fail': ''}, [])
+kind = 'empty_lip'
+
+    @pytest.mark.parametrize('kind', ['corrupt_audio', 'empty_audio', 'missing_audio', 'empty_lip', 'missing_lip', 'tool_failure'])
+    def test_failed_export_preserves_existing_assets(configured_export, kind):
+        config, state, calls = configured_export
+        config = replace(config, overwrite_existing=True)
+        target = be.expected_fuz_path(config)
+        target.parent.mkdir(parents=True)
+        target.write_bytes(b'original installed FUZ')
+        source = Path(config.sidecar_root) / 'My Mod.esp' / 'MyVoice' / '00000001_1.wav'
+        source.parent.mkdir(parents=True)
+        source.write_bytes(b'original source WAV')
+        if kind == 'corrupt_audio': state['audio'] = b'RIFF' + struct.pack('<I', 16) + b'XWMAfmt broken'
+        elif kind == 'empty_audio': state['audio'] = b''
+        elif kind == 'missing_audio': state['audio'] = None
+        elif kind == 'empty_lip': state['lip'] = b''
+        elif kind == 'missing_lip': state['lip'] = None
+        else: state['fail'] = 'FaceFX LIP generation'
+        with pytest.raises(be.BethesdaExportError):
+>           be.export_dialogue(config)
+
+voice-studio-rc/tests/test_bethesda_validation.py:189: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:299: in export_dialogue
+    ffmpeg = _ffmpeg_path(setting)
+             ^^^^^^^^^^^^^^^^^^^^^
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:239: in _ffmpeg_path
+    return imageio_ffmpeg.get_ffmpeg_exe()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+imageio_ffmpeg/_utils.py:28: in get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:44: in _get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:71: in _get_bin_dir
+    ???
+contextlib.py:137: in __enter__
+    ???
+importlib/resources/_common.py:133: in _tempfile
+    ???
+importlib/resources/abc.py:82: in read_bytes
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <importlib.resources._adapters.CompatibilityFiles.OrphanPath object at 0x7f60d65894c0>
+mode = 'rb', args = (), kwargs = {}
+
+>   ???
+E   FileNotFoundError: Can't open orphan path
+
+importlib/resources/_adapters.py:139: FileNotFoundError
+__________ test_failed_export_preserves_existing_assets[missing_lip] ___________
+
+configured_export = (BethesdaExportSettings(source_audio='/tmp/pytest-of-kaotickj/pytest-60/test_failed_export_preserves_e4/reference spee...00\x00 \x00\x00data\x08\x00\x00\x00\x11\x11\x11\x11\x11\x11\x11\x11', 'lip': None, 'game': 'Fallout4', 'fail': ''}, [])
+kind = 'missing_lip'
+
+    @pytest.mark.parametrize('kind', ['corrupt_audio', 'empty_audio', 'missing_audio', 'empty_lip', 'missing_lip', 'tool_failure'])
+    def test_failed_export_preserves_existing_assets(configured_export, kind):
+        config, state, calls = configured_export
+        config = replace(config, overwrite_existing=True)
+        target = be.expected_fuz_path(config)
+        target.parent.mkdir(parents=True)
+        target.write_bytes(b'original installed FUZ')
+        source = Path(config.sidecar_root) / 'My Mod.esp' / 'MyVoice' / '00000001_1.wav'
+        source.parent.mkdir(parents=True)
+        source.write_bytes(b'original source WAV')
+        if kind == 'corrupt_audio': state['audio'] = b'RIFF' + struct.pack('<I', 16) + b'XWMAfmt broken'
+        elif kind == 'empty_audio': state['audio'] = b''
+        elif kind == 'missing_audio': state['audio'] = None
+        elif kind == 'empty_lip': state['lip'] = b''
+        elif kind == 'missing_lip': state['lip'] = None
+        else: state['fail'] = 'FaceFX LIP generation'
+        with pytest.raises(be.BethesdaExportError):
+>           be.export_dialogue(config)
+
+voice-studio-rc/tests/test_bethesda_validation.py:189: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:299: in export_dialogue
+    ffmpeg = _ffmpeg_path(setting)
+             ^^^^^^^^^^^^^^^^^^^^^
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:239: in _ffmpeg_path
+    return imageio_ffmpeg.get_ffmpeg_exe()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+imageio_ffmpeg/_utils.py:28: in get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:44: in _get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:71: in _get_bin_dir
+    ???
+contextlib.py:137: in __enter__
+    ???
+importlib/resources/_common.py:133: in _tempfile
+    ???
+importlib/resources/abc.py:82: in read_bytes
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <importlib.resources._adapters.CompatibilityFiles.OrphanPath object at 0x7f60d654fec0>
+mode = 'rb', args = (), kwargs = {}
+
+>   ???
+E   FileNotFoundError: Can't open orphan path
+
+importlib/resources/_adapters.py:139: FileNotFoundError
+__________ test_failed_export_preserves_existing_assets[tool_failure] __________
+
+configured_export = (BethesdaExportSettings(source_audio='/tmp/pytest-of-kaotickj/pytest-60/test_failed_export_preserves_e5/reference spee...\x00\x11\x11\x11\x11\x11\x11\x11\x11', 'lip': b'LIP fixture', 'game': 'Fallout4', 'fail': 'FaceFX LIP generation'}, [])
+kind = 'tool_failure'
+
+    @pytest.mark.parametrize('kind', ['corrupt_audio', 'empty_audio', 'missing_audio', 'empty_lip', 'missing_lip', 'tool_failure'])
+    def test_failed_export_preserves_existing_assets(configured_export, kind):
+        config, state, calls = configured_export
+        config = replace(config, overwrite_existing=True)
+        target = be.expected_fuz_path(config)
+        target.parent.mkdir(parents=True)
+        target.write_bytes(b'original installed FUZ')
+        source = Path(config.sidecar_root) / 'My Mod.esp' / 'MyVoice' / '00000001_1.wav'
+        source.parent.mkdir(parents=True)
+        source.write_bytes(b'original source WAV')
+        if kind == 'corrupt_audio': state['audio'] = b'RIFF' + struct.pack('<I', 16) + b'XWMAfmt broken'
+        elif kind == 'empty_audio': state['audio'] = b''
+        elif kind == 'missing_audio': state['audio'] = None
+        elif kind == 'empty_lip': state['lip'] = b''
+        elif kind == 'missing_lip': state['lip'] = None
+        else: state['fail'] = 'FaceFX LIP generation'
+        with pytest.raises(be.BethesdaExportError):
+>           be.export_dialogue(config)
+
+voice-studio-rc/tests/test_bethesda_validation.py:189: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:299: in export_dialogue
+    ffmpeg = _ffmpeg_path(setting)
+             ^^^^^^^^^^^^^^^^^^^^^
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:239: in _ffmpeg_path
+    return imageio_ffmpeg.get_ffmpeg_exe()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+imageio_ffmpeg/_utils.py:28: in get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:44: in _get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:71: in _get_bin_dir
+    ???
+contextlib.py:137: in __enter__
+    ???
+importlib/resources/_common.py:133: in _tempfile
+    ???
+importlib/resources/abc.py:82: in read_bytes
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <importlib.resources._adapters.CompatibilityFiles.OrphanPath object at 0x7f60d654d760>
+mode = 'rb', args = (), kwargs = {}
+
+>   ???
+E   FileNotFoundError: Can't open orphan path
+
+importlib/resources/_adapters.py:139: FileNotFoundError
+________________ test_empty_prepared_audio_stops_before_facefx _________________
+
+configured_export = (BethesdaExportSettings(source_audio='/tmp/pytest-of-kaotickj/pytest-60/test_empty_prepared_audio_stop0/reference spee...0\x00data\x08\x00\x00\x00\x11\x11\x11\x11\x11\x11\x11\x11', 'lip': b'LIP fixture', 'game': 'Fallout4', 'fail': ''}, [])
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f60d65310d0>
+
+    def test_empty_prepared_audio_stops_before_facefx(configured_export, monkeypatch):
+        config, state, calls = configured_export
+        monkeypatch.setattr(be, '_call', lambda *_: None)
+        with pytest.raises(be.BethesdaExportError, match='readable PCM WAV'):
+>           be.export_dialogue(config)
+
+voice-studio-rc/tests/test_bethesda_validation.py:200: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:299: in export_dialogue
+    ffmpeg = _ffmpeg_path(setting)
+             ^^^^^^^^^^^^^^^^^^^^^
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:239: in _ffmpeg_path
+    return imageio_ffmpeg.get_ffmpeg_exe()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+imageio_ffmpeg/_utils.py:28: in get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:44: in _get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:71: in _get_bin_dir
+    ???
+contextlib.py:137: in __enter__
+    ???
+importlib/resources/_common.py:133: in _tempfile
+    ???
+importlib/resources/abc.py:82: in read_bytes
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <importlib.resources._adapters.CompatibilityFiles.OrphanPath object at 0x7f60d6532450>
+mode = 'rb', args = (), kwargs = {}
+
+>   ???
+E   FileNotFoundError: Can't open orphan path
+
+importlib/resources/_adapters.py:139: FileNotFoundError
+___________ test_target_created_during_final_copy_is_not_overwritten ___________
+
+configured_export = (BethesdaExportSettings(source_audio='/tmp/pytest-of-kaotickj/pytest-60/test_target_created_during_fin0/reference spee...0\x00data\x08\x00\x00\x00\x11\x11\x11\x11\x11\x11\x11\x11', 'lip': b'LIP fixture', 'game': 'Fallout4', 'fail': ''}, [])
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f60d6533ce0>
+
+    def test_target_created_during_final_copy_is_not_overwritten(configured_export, monkeypatch):
+        config, state, calls = configured_export
+        target = be.expected_fuz_path(config)
+        copy = be.shutil.copy2
+        def competing_copy(source, destination, *args, **kwargs):
+            result = copy(source, destination, *args, **kwargs)
+            if str(destination).endswith('.pvs-partial'):
+                target.write_bytes(b'created by another application')
+            return result
+        monkeypatch.setattr(be.shutil, 'copy2', competing_copy)
+        with pytest.raises(be.BethesdaExportError, match='existing file was preserved'):
+>           be.export_dialogue(config)
+
+voice-studio-rc/tests/test_bethesda_validation.py:215: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:299: in export_dialogue
+    ffmpeg = _ffmpeg_path(setting)
+             ^^^^^^^^^^^^^^^^^^^^^
+voice-studio-rc/src/chatterbox_studio/bethesda_export.py:239: in _ffmpeg_path
+    return imageio_ffmpeg.get_ffmpeg_exe()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+imageio_ffmpeg/_utils.py:28: in get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:44: in _get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:71: in _get_bin_dir
+    ???
+contextlib.py:137: in __enter__
+    ???
+importlib/resources/_common.py:133: in _tempfile
+    ???
+importlib/resources/abc.py:82: in read_bytes
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <importlib.resources._adapters.CompatibilityFiles.OrphanPath object at 0x7f60d6532420>
+mode = 'rb', args = (), kwargs = {}
+
+>   ???
+E   FileNotFoundError: Can't open orphan path
+
+importlib/resources/_adapters.py:139: FileNotFoundError
+_______ test_preset_generation_needs_no_reference_and_retains_provenance _______
+
+kokoro_request = {'engine': 'kokoro', 'model': 'Kokoro-82M/v1.0-INT8', 'model_dir': '/tmp/pytest-of-kaotickj/pytest-60/test_preset_generation_needs_n0/kokoro', 'preset_voice': 'am_michael', ...}
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f60b3e8d040>
+tmp_path = PosixPath('/tmp/pytest-of-kaotickj/pytest-60/test_preset_generation_needs_n0')
+
+    def test_preset_generation_needs_no_reference_and_retains_provenance(kokoro_request, monkeypatch, tmp_path):
+        request = oe.clean_request(kokoro_request)
+        assert request['voice_path'] == '' and request['preset_voice'] == 'am_michael'
+        runner = tmp_path / 'runner.py'
+        runner.write_text("""import json,sys,wave
+    from pathlib import Path
+    r=json.loads(Path(sys.argv[2]).read_text())
+    assert not r['voice_path'] and r['preset_voice']=='am_michael'
+    with wave.open(r['output_path'],'wb') as f:
+        f.setnchannels(1);f.setsampwidth(2);f.setframerate(24000);f.writeframes(b'\\0\\0'*2400)
+    Path(sys.argv[3]).write_text(json.dumps({'ok':True}))
+    """, encoding='utf-8')
+        monkeypatch.setattr(oe, 'runtime_script_path', lambda: runner)
+>       audio = oe.execute_generation(request, sys.executable)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+voice-studio-rc/tests/test_kokoro.py:38: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+request = {'engine': 'kokoro', 'model': 'Kokoro-82M/v1.0-INT8', 'text': 'An ordinary voice test.', 'language': 'English (US)', ...}
+python_exe = '/home/kaotickj/Documents/Codex/2026-10-23/task-2/voice-studio-evidence/qa/python312-overlay'
+cancelled = None, log = None, timeout_seconds = 2700, diagnostic_dir = None
+
+    def execute_generation(request: dict, python_exe: str, cancelled: Event | None = None,
+                           log=None, timeout_seconds: int = 2700,
+                           diagnostic_dir: Path | None = None) -> Path:
+        """Single-shot optional engine, live diagnostics and controlled cancellation."""
+        request = clean_request(request)
+        engine = request['engine']
+        check_configuration(engine, python_exe, request.get('repo', ''), request.get('model_dir', ''))
+        output = Path(request['output_path'])
+        output.parent.mkdir(parents=True, exist_ok=True)
+        if cancelled is not None and cancelled.is_set():
+            raise EngineCancelled('Cancelled')
+        with tempfile.TemporaryDirectory(prefix='pvs-engine-') as temporary:
+            root = Path(temporary)
+            source, response = root / 'request.json', root / 'result.json'
+            logfile = (_diagnostic_path(engine + '-generate', diagnostic_dir)
+                       if diagnostic_dir is not None else root / 'process.log')
+            source.write_text(json.dumps(request, ensure_ascii=False), encoding='utf-8')
+            command = [python_exe, '-I', '-u', '-X', 'faulthandler', str(runtime_script_path()), '--run', str(source), str(response)]
+            kwargs = {'cwd': str(Path(request['repo']).resolve())} if engine == 'index25' else {}
+            start = time.monotonic()
+            if log:
+                log(f'Starting {ENGINES[engine]["label"]}. Generation limit: {timeout_seconds // 60} minutes.')
+                if diagnostic_dir is not None:
+                    log(f'Diagnostic file: {logfile}')
+            with logfile.open('wb') as sink:
+                proc = _spawn_optional_interpreter(command, stdout=sink,
+                                                   stderr=subprocess.STDOUT, **kwargs)
+                try:
+                    _watch_engine_process(proc, logfile, start, timeout_seconds, cancelled, log)
+                finally:
+                    if proc.poll() is None:
+                        _stop_process(proc)
+            detail = logfile.read_text(encoding='utf-8', errors='replace')[-7000:]
+            if proc.returncode != 0:
+>               raise EngineError(f'{ENGINES[engine]["label"]} exited {proc.returncode}'
+                                  f'{native_exit_hint(proc.returncode)}:\n{detail}\nLog: {logfile}')
+E               chatterbox_studio.optional_engines.EngineError: Kokoro exited 1:
+E               Traceback (most recent call last):
+E                 File "/tmp/pytest-of-kaotickj/pytest-60/test_preset_generation_needs_n0/runner.py", line 1, in <module>
+E                   import json,sys,wave
+E               ModuleNotFoundError: No module named 'json'
+E               
+E               Log: /tmp/pvs-engine-jzy2ekp0/process.log
+
+voice-studio-rc/src/chatterbox_studio/optional_engines.py:506: EngineError
+_________ test_rate_processor_changes_duration_preserving_basic_pitch __________
+
+    def test_rate_processor_changes_duration_preserving_basic_pitch():
+        sr = 8000
+        t = np.arange(8000) / sr
+        tone = np.sin(2 * np.pi * 300 * t).astype('float32') * .25
+>       slowed = apply_local_effects(tone, sr, rate=.8)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+voice-studio-rc/tests/test_narration_markup.py:87: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+voice-studio-rc/src/chatterbox_studio/engine.py:88: in apply_local_effects
+    executable = imageio_ffmpeg.get_ffmpeg_exe()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+imageio_ffmpeg/_utils.py:28: in get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:44: in _get_ffmpeg_exe
+    ???
+imageio_ffmpeg/_utils.py:71: in _get_bin_dir
+    ???
+contextlib.py:137: in __enter__
+    ???
+importlib/resources/_common.py:133: in _tempfile
+    ???
+importlib/resources/abc.py:82: in read_bytes
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <importlib.resources._adapters.CompatibilityFiles.OrphanPath object at 0x7f60b3f27c50>
+mode = 'rb', args = (), kwargs = {}
+
+>   ???
+E   FileNotFoundError: Can't open orphan path
+
+importlib/resources/_adapters.py:139: FileNotFoundError
+_______________ test_live_generation_logs_and_saved_diagnostics ________________
+
+tmp_path = PosixPath('/tmp/pytest-of-kaotickj/pytest-60/test_live_generation_logs_and_0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f60b3ebbad0>
+
+    def test_live_generation_logs_and_saved_diagnostics(tmp_path, monkeypatch):
+        monkeypatch.setattr(oe, 'runtime_script_path', lambda: runner(tmp_path))
+        lines = []
+>       path = oe.execute_generation(req(tmp_path), sys.executable, log=lines.append,
+                                     diagnostic_dir=tmp_path/'logs')
+
+voice-studio-rc/tests/test_optional_engine_alpha4.py:56: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+request = {'engine': 'qwen3', 'model': 'Qwen/Qwen3-TTS-12Hz-0.6B-Base', 'text': 'howdy pardner', 'language': 'English', ...}
+python_exe = '/home/kaotickj/Documents/Codex/2026-10-23/task-2/voice-studio-evidence/qa/python312-overlay'
+cancelled = None
+log = <built-in method append of list object at 0x7f60b3eca700>
+timeout_seconds = 2700
+diagnostic_dir = PosixPath('/tmp/pytest-of-kaotickj/pytest-60/test_live_generation_logs_and_0/logs')
+
+    def execute_generation(request: dict, python_exe: str, cancelled: Event | None = None,
+                           log=None, timeout_seconds: int = 2700,
+                           diagnostic_dir: Path | None = None) -> Path:
+        """Single-shot optional engine, live diagnostics and controlled cancellation."""
+        request = clean_request(request)
+        engine = request['engine']
+        check_configuration(engine, python_exe, request.get('repo', ''), request.get('model_dir', ''))
+        output = Path(request['output_path'])
+        output.parent.mkdir(parents=True, exist_ok=True)
+        if cancelled is not None and cancelled.is_set():
+            raise EngineCancelled('Cancelled')
+        with tempfile.TemporaryDirectory(prefix='pvs-engine-') as temporary:
+            root = Path(temporary)
+            source, response = root / 'request.json', root / 'result.json'
+            logfile = (_diagnostic_path(engine + '-generate', diagnostic_dir)
+                       if diagnostic_dir is not None else root / 'process.log')
+            source.write_text(json.dumps(request, ensure_ascii=False), encoding='utf-8')
+            command = [python_exe, '-I', '-u', '-X', 'faulthandler', str(runtime_script_path()), '--run', str(source), str(response)]
+            kwargs = {'cwd': str(Path(request['repo']).resolve())} if engine == 'index25' else {}
+            start = time.monotonic()
+            if log:
+                log(f'Starting {ENGINES[engine]["label"]}. Generation limit: {timeout_seconds // 60} minutes.')
+                if diagnostic_dir is not None:
+                    log(f'Diagnostic file: {logfile}')
+            with logfile.open('wb') as sink:
+                proc = _spawn_optional_interpreter(command, stdout=sink,
+                                                   stderr=subprocess.STDOUT, **kwargs)
+                try:
+                    _watch_engine_process(proc, logfile, start, timeout_seconds, cancelled, log)
+                finally:
+                    if proc.poll() is None:
+                        _stop_process(proc)
+            detail = logfile.read_text(encoding='utf-8', errors='replace')[-7000:]
+            if proc.returncode != 0:
+>               raise EngineError(f'{ENGINES[engine]["label"]} exited {proc.returncode}'
+                                  f'{native_exit_hint(proc.returncode)}:\n{detail}\nLog: {logfile}')
+E               chatterbox_studio.optional_engines.EngineError: Qwen3-TTS exited 1:
+E               Traceback (most recent call last):
+E                 File "/tmp/pytest-of-kaotickj/pytest-60/test_live_generation_logs_and_0/mini_runner.py", line 1, in <module>
+E                   import sys, json, time, wave
+E               ModuleNotFoundError: No module named 'json'
+E               
+E               Log: /tmp/pytest-of-kaotickj/pytest-60/test_live_generation_logs_and_0/logs/qwen3-generate-20261023-175835-bd7617f9.log
+
+voice-studio-rc/src/chatterbox_studio/optional_engines.py:506: EngineError
+_________________ test_probe_live_output_and_saved_diagnostics _________________
+
+tmp_path = PosixPath('/tmp/pytest-of-kaotickj/pytest-60/test_probe_live_output_and_sav0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f60b3ebb230>
+
+    def test_probe_live_output_and_saved_diagnostics(tmp_path, monkeypatch):
+        monkeypatch.setattr(oe, 'runtime_script_path', lambda: runner(tmp_path))
+        lines = []
+>       result = oe.execute_probe('qwen3', sys.executable, log=lines.append,
+                                  diagnostic_dir=tmp_path/'logs')
+
+voice-studio-rc/tests/test_optional_engine_alpha4.py:70: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+engine = 'qwen3'
+python_exe = '/home/kaotickj/Documents/Codex/2026-10-23/task-2/voice-studio-evidence/qa/python312-overlay'
+repo = '', timeout = 120, cancelled = None
+log = <built-in method append of list object at 0x7f60b3eb7800>
+diagnostic_dir = PosixPath('/tmp/pytest-of-kaotickj/pytest-60/test_probe_live_output_and_sav0/logs')
+model_dir = ''
+
+    def execute_probe(engine: str, python_exe: str, repo: str = '', timeout: int = 120,
+                      cancelled: Event | None = None, log=None,
+                      diagnostic_dir: Path | None = None, model_dir: str = '') -> dict:
+        check_configuration(engine, python_exe, repo, model_dir)
+        if cancelled is not None and cancelled.is_set():
+            raise EngineCancelled('Cancelled')
+        kwargs = {'cwd': str(Path(repo).resolve())} if engine == 'index25' else {}
+        command = [python_exe, '-I', '-u', '-X', 'faulthandler', str(runtime_script_path()), '--probe', engine]
+        if engine == 'kokoro':
+            command.append(model_dir)
+        with tempfile.TemporaryDirectory(prefix='pvs-probe-') as temp:
+            logfile = (_diagnostic_path(engine + '-probe', diagnostic_dir)
+                       if diagnostic_dir is not None else Path(temp) / 'probe.log')
+            if log:
+                log(f'Checking {ENGINES[engine]["label"]} imports (timeout {timeout}s).')
+                if diagnostic_dir is not None:
+                    log(f'Diagnostic file: {logfile}')
+            start = time.monotonic()
+            with logfile.open('wb') as sink:
+                proc = _spawn_optional_interpreter(command, stdout=sink,
+                                                   stderr=subprocess.STDOUT, **kwargs)
+                try:
+                    _watch_engine_process(proc, logfile, start, timeout, cancelled, log)
+                finally:
+                    if proc.poll() is None:
+                        _stop_process(proc)
+            output = logfile.read_text(encoding='utf-8', errors='replace')
+            if proc.returncode != 0:
+>               raise EngineError(f'Engine probe exited {proc.returncode}'
+                                  f'{native_exit_hint(proc.returncode)}:\n{output[-4000:]}\nLog: {logfile}')
+E               chatterbox_studio.optional_engines.EngineError: Engine probe exited 1:
+E               Traceback (most recent call last):
+E                 File "/tmp/pytest-of-kaotickj/pytest-60/test_probe_live_output_and_sav0/mini_runner.py", line 1, in <module>
+E                   import sys, json, time, wave
+E               ModuleNotFoundError: No module named 'json'
+E               
+E               Log: /tmp/pytest-of-kaotickj/pytest-60/test_probe_live_output_and_sav0/logs/qwen3-probe-20261023-175836-b883e15c.log
+
+voice-studio-rc/src/chatterbox_studio/optional_engines.py:458: EngineError
+________________________ test_cancel_during_generation _________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-kaotickj/pytest-60/test_cancel_during_generation0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f60b3eb01a0>
+
+    def test_cancel_during_generation(tmp_path, monkeypatch):
+        monkeypatch.setattr(oe, 'runtime_script_path', lambda: runner(tmp_path))
+        flag = threading.Event()
+        t = threading.Timer(.2, flag.set)
+        t.start()
+        try:
+            with pytest.raises(oe.EngineCancelled):
+>               oe.execute_generation(req(tmp_path), sys.executable, cancelled=flag,
+                                      diagnostic_dir=tmp_path/'logs')
+
+voice-studio-rc/tests/test_optional_engine_alpha4.py:84: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+request = {'engine': 'qwen3', 'model': 'Qwen/Qwen3-TTS-12Hz-0.6B-Base', 'text': 'howdy pardner', 'language': 'English', ...}
+python_exe = '/home/kaotickj/Documents/Codex/2026-10-23/task-2/voice-studio-evidence/qa/python312-overlay'
+cancelled = <threading.Event at 0x7f60b3eb18e0: set>, log = None
+timeout_seconds = 2700
+diagnostic_dir = PosixPath('/tmp/pytest-of-kaotickj/pytest-60/test_cancel_during_generation0/logs')
+
+    def execute_generation(request: dict, python_exe: str, cancelled: Event | None = None,
+                           log=None, timeout_seconds: int = 2700,
+                           diagnostic_dir: Path | None = None) -> Path:
+        """Single-shot optional engine, live diagnostics and controlled cancellation."""
+        request = clean_request(request)
+        engine = request['engine']
+        check_configuration(engine, python_exe, request.get('repo', ''), request.get('model_dir', ''))
+        output = Path(request['output_path'])
+        output.parent.mkdir(parents=True, exist_ok=True)
+        if cancelled is not None and cancelled.is_set():
+            raise EngineCancelled('Cancelled')
+        with tempfile.TemporaryDirectory(prefix='pvs-engine-') as temporary:
+            root = Path(temporary)
+            source, response = root / 'request.json', root / 'result.json'
+            logfile = (_diagnostic_path(engine + '-generate', diagnostic_dir)
+                       if diagnostic_dir is not None else root / 'process.log')
+            source.write_text(json.dumps(request, ensure_ascii=False), encoding='utf-8')
+            command = [python_exe, '-I', '-u', '-X', 'faulthandler', str(runtime_script_path()), '--run', str(source), str(response)]
+            kwargs = {'cwd': str(Path(request['repo']).resolve())} if engine == 'index25' else {}
+            start = time.monotonic()
+            if log:
+                log(f'Starting {ENGINES[engine]["label"]}. Generation limit: {timeout_seconds // 60} minutes.')
+                if diagnostic_dir is not None:
+                    log(f'Diagnostic file: {logfile}')
+            with logfile.open('wb') as sink:
+                proc = _spawn_optional_interpreter(command, stdout=sink,
+                                                   stderr=subprocess.STDOUT, **kwargs)
+                try:
+                    _watch_engine_process(proc, logfile, start, timeout_seconds, cancelled, log)
+                finally:
+                    if proc.poll() is None:
+                        _stop_process(proc)
+            detail = logfile.read_text(encoding='utf-8', errors='replace')[-7000:]
+            if proc.returncode != 0:
+>               raise EngineError(f'{ENGINES[engine]["label"]} exited {proc.returncode}'
+                                  f'{native_exit_hint(proc.returncode)}:\n{detail}\nLog: {logfile}')
+E               chatterbox_studio.optional_engines.EngineError: Qwen3-TTS exited 1:
+E               Traceback (most recent call last):
+E                 File "/tmp/pytest-of-kaotickj/pytest-60/test_cancel_during_generation0/mini_runner.py", line 1, in <module>
+E                   import sys, json, time, wave
+E               ModuleNotFoundError: No module named 'json'
+E               
+E               Log: /tmp/pytest-of-kaotickj/pytest-60/test_cancel_during_generation0/logs/qwen3-generate-20261023-175836-9b0ec397.log
+
+voice-studio-rc/src/chatterbox_studio/optional_engines.py:506: EngineError
+___________________________ test_cancel_during_probe ___________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-kaotickj/pytest-60/test_cancel_during_probe0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f60b3eb1220>
+
+    def test_cancel_during_probe(tmp_path, monkeypatch):
+        monkeypatch.setattr(oe, 'runtime_script_path', lambda: runner(tmp_path))
+        flag = threading.Event()
+        t = threading.Timer(.1, flag.set)
+        t.start()
+        try:
+            with pytest.raises(oe.EngineCancelled):
+>               oe.execute_probe('qwen3', sys.executable, cancelled=flag)
+
+voice-studio-rc/tests/test_optional_engine_alpha4.py:99: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+engine = 'qwen3'
+python_exe = '/home/kaotickj/Documents/Codex/2026-10-23/task-2/voice-studio-evidence/qa/python312-overlay'
+repo = '', timeout = 120, cancelled = <threading.Event at 0x7f60b3eb35f0: set>
+log = None, diagnostic_dir = None, model_dir = ''
+
+    def execute_probe(engine: str, python_exe: str, repo: str = '', timeout: int = 120,
+                      cancelled: Event | None = None, log=None,
+                      diagnostic_dir: Path | None = None, model_dir: str = '') -> dict:
+        check_configuration(engine, python_exe, repo, model_dir)
+        if cancelled is not None and cancelled.is_set():
+            raise EngineCancelled('Cancelled')
+        kwargs = {'cwd': str(Path(repo).resolve())} if engine == 'index25' else {}
+        command = [python_exe, '-I', '-u', '-X', 'faulthandler', str(runtime_script_path()), '--probe', engine]
+        if engine == 'kokoro':
+            command.append(model_dir)
+        with tempfile.TemporaryDirectory(prefix='pvs-probe-') as temp:
+            logfile = (_diagnostic_path(engine + '-probe', diagnostic_dir)
+                       if diagnostic_dir is not None else Path(temp) / 'probe.log')
+            if log:
+                log(f'Checking {ENGINES[engine]["label"]} imports (timeout {timeout}s).')
+                if diagnostic_dir is not None:
+                    log(f'Diagnostic file: {logfile}')
+            start = time.monotonic()
+            with logfile.open('wb') as sink:
+                proc = _spawn_optional_interpreter(command, stdout=sink,
+                                                   stderr=subprocess.STDOUT, **kwargs)
+                try:
+                    _watch_engine_process(proc, logfile, start, timeout, cancelled, log)
+                finally:
+                    if proc.poll() is None:
+                        _stop_process(proc)
+            output = logfile.read_text(encoding='utf-8', errors='replace')
+            if proc.returncode != 0:
+>               raise EngineError(f'Engine probe exited {proc.returncode}'
+                                  f'{native_exit_hint(proc.returncode)}:\n{output[-4000:]}\nLog: {logfile}')
+E               chatterbox_studio.optional_engines.EngineError: Engine probe exited 1:
+E               Traceback (most recent call last):
+E                 File "/tmp/pytest-of-kaotickj/pytest-60/test_cancel_during_probe0/mini_runner.py", line 1, in <module>
+E                   import sys, json, time, wave
+E               ModuleNotFoundError: No module named 'json'
+E               
+E               Log: /tmp/pvs-probe-_57x27w6/probe.log
+
+voice-studio-rc/src/chatterbox_studio/optional_engines.py:458: EngineError
+_____________ test_engine_commands_use_isolated_unbuffered_python ______________
+
+tmp_path = PosixPath('/tmp/pytest-of-kaotickj/pytest-60/test_engine_commands_use_isola0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f60b3eb2330>
+
+    def test_engine_commands_use_isolated_unbuffered_python(tmp_path, monkeypatch):
+        monkeypatch.setattr(oe, 'runtime_script_path', lambda: runner(tmp_path))
+        before = oe._spawn_optional_interpreter
+        captured = []
+        def spawn(cmd, **kwargs):
+            captured.append(cmd)
+            return before(cmd, **kwargs)
+        monkeypatch.setattr(oe, '_spawn_optional_interpreter', spawn)
+>       oe.execute_probe('qwen3', sys.executable)
+
+voice-studio-rc/tests/test_optional_engine_alpha4.py:112: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+engine = 'qwen3'
+python_exe = '/home/kaotickj/Documents/Codex/2026-10-23/task-2/voice-studio-evidence/qa/python312-overlay'
+repo = '', timeout = 120, cancelled = None, log = None, diagnostic_dir = None
+model_dir = ''
+
+    def execute_probe(engine: str, python_exe: str, repo: str = '', timeout: int = 120,
+                      cancelled: Event | None = None, log=None,
+                      diagnostic_dir: Path | None = None, model_dir: str = '') -> dict:
+        check_configuration(engine, python_exe, repo, model_dir)
+        if cancelled is not None and cancelled.is_set():
+            raise EngineCancelled('Cancelled')
+        kwargs = {'cwd': str(Path(repo).resolve())} if engine == 'index25' else {}
+        command = [python_exe, '-I', '-u', '-X', 'faulthandler', str(runtime_script_path()), '--probe', engine]
+        if engine == 'kokoro':
+            command.append(model_dir)
+        with tempfile.TemporaryDirectory(prefix='pvs-probe-') as temp:
+            logfile = (_diagnostic_path(engine + '-probe', diagnostic_dir)
+                       if diagnostic_dir is not None else Path(temp) / 'probe.log')
+            if log:
+                log(f'Checking {ENGINES[engine]["label"]} imports (timeout {timeout}s).')
+                if diagnostic_dir is not None:
+                    log(f'Diagnostic file: {logfile}')
+            start = time.monotonic()
+            with logfile.open('wb') as sink:
+                proc = _spawn_optional_interpreter(command, stdout=sink,
+                                                   stderr=subprocess.STDOUT, **kwargs)
+                try:
+                    _watch_engine_process(proc, logfile, start, timeout, cancelled, log)
+                finally:
+                    if proc.poll() is None:
+                        _stop_process(proc)
+            output = logfile.read_text(encoding='utf-8', errors='replace')
+            if proc.returncode != 0:
+>               raise EngineError(f'Engine probe exited {proc.returncode}'
+                                  f'{native_exit_hint(proc.returncode)}:\n{output[-4000:]}\nLog: {logfile}')
+E               chatterbox_studio.optional_engines.EngineError: Engine probe exited 1:
+E               Traceback (most recent call last):
+E                 File "/tmp/pytest-of-kaotickj/pytest-60/test_engine_commands_use_isola0/mini_runner.py", line 1, in <module>
+E                   import sys, json, time, wave
+E               ModuleNotFoundError: No module named 'json'
+E               
+E               Log: /tmp/pvs-probe-uzqputvr/probe.log
+
+voice-studio-rc/src/chatterbox_studio/optional_engines.py:458: EngineError
+_________________ test_subprocess_and_json_sidecar_without_ml __________________
+
+tmp_path = PosixPath('/tmp/pytest-of-kaotickj/pytest-60/test_subprocess_and_json_sidec0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f60b3eb2900>
+
+    def test_subprocess_and_json_sidecar_without_ml(tmp_path, monkeypatch):
+        runner = fake_runner(tmp_path)
+        monkeypatch.setattr(oe, 'runtime_script_path', lambda: runner)
+        r = sample(tmp_path)
+>       probe = oe.execute_probe('qwen3', sys.executable)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+voice-studio-rc/tests/test_optional_engines.py:95: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+engine = 'qwen3'
+python_exe = '/home/kaotickj/Documents/Codex/2026-10-23/task-2/voice-studio-evidence/qa/python312-overlay'
+repo = '', timeout = 120, cancelled = None, log = None, diagnostic_dir = None
+model_dir = ''
+
+    def execute_probe(engine: str, python_exe: str, repo: str = '', timeout: int = 120,
+                      cancelled: Event | None = None, log=None,
+                      diagnostic_dir: Path | None = None, model_dir: str = '') -> dict:
+        check_configuration(engine, python_exe, repo, model_dir)
+        if cancelled is not None and cancelled.is_set():
+            raise EngineCancelled('Cancelled')
+        kwargs = {'cwd': str(Path(repo).resolve())} if engine == 'index25' else {}
+        command = [python_exe, '-I', '-u', '-X', 'faulthandler', str(runtime_script_path()), '--probe', engine]
+        if engine == 'kokoro':
+            command.append(model_dir)
+        with tempfile.TemporaryDirectory(prefix='pvs-probe-') as temp:
+            logfile = (_diagnostic_path(engine + '-probe', diagnostic_dir)
+                       if diagnostic_dir is not None else Path(temp) / 'probe.log')
+            if log:
+                log(f'Checking {ENGINES[engine]["label"]} imports (timeout {timeout}s).')
+                if diagnostic_dir is not None:
+                    log(f'Diagnostic file: {logfile}')
+            start = time.monotonic()
+            with logfile.open('wb') as sink:
+                proc = _spawn_optional_interpreter(command, stdout=sink,
+                                                   stderr=subprocess.STDOUT, **kwargs)
+                try:
+                    _watch_engine_process(proc, logfile, start, timeout, cancelled, log)
+                finally:
+                    if proc.poll() is None:
+                        _stop_process(proc)
+            output = logfile.read_text(encoding='utf-8', errors='replace')
+            if proc.returncode != 0:
+>               raise EngineError(f'Engine probe exited {proc.returncode}'
+                                  f'{native_exit_hint(proc.returncode)}:\n{output[-4000:]}\nLog: {logfile}')
+E               chatterbox_studio.optional_engines.EngineError: Engine probe exited 1:
+E               Traceback (most recent call last):
+E                 File "/tmp/pytest-of-kaotickj/pytest-60/test_subprocess_and_json_sidec0/runner.py", line 1, in <module>
+E                   import json,sys,wave
+E               ModuleNotFoundError: No module named 'json'
+E               
+E               Log: /tmp/pvs-probe-1t5lr6v8/probe.log
+
+voice-studio-rc/src/chatterbox_studio/optional_engines.py:458: EngineError
+________ test_frozen_windows_dll_directory_restored_after_engine_launch ________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f60b3eb2030>
+tmp_path = PosixPath('/tmp/pytest-of-kaotickj/pytest-60/test_frozen_windows_dll_direct0')
+
+    def test_frozen_windows_dll_directory_restored_after_engine_launch(monkeypatch, tmp_path):
+        """Regression for python311.dll conflict when a bundled app launches 3.12."""
+        runner = fake_runner(tmp_path)
+        monkeypatch.setattr(oe, 'runtime_script_path', lambda: runner)
+        monkeypatch.setattr(oe, '_is_frozen_windows', lambda: True)
+        monkeypatch.setattr(oe.sys, '_MEIPASS', str(tmp_path / '_internal'), raising=False)
+        observed = []
+        monkeypatch.setattr(oe, '_set_windows_dll_directory', lambda path: observed.append(path))
+>       probe = oe.execute_probe('qwen3', sys.executable)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+voice-studio-rc/tests/test_optional_engines.py:192: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+engine = 'qwen3'
+python_exe = '/home/kaotickj/Documents/Codex/2026-10-23/task-2/voice-studio-evidence/qa/python312-overlay'
+repo = '', timeout = 120, cancelled = None, log = None, diagnostic_dir = None
+model_dir = ''
+
+    def execute_probe(engine: str, python_exe: str, repo: str = '', timeout: int = 120,
+                      cancelled: Event | None = None, log=None,
+                      diagnostic_dir: Path | None = None, model_dir: str = '') -> dict:
+        check_configuration(engine, python_exe, repo, model_dir)
+        if cancelled is not None and cancelled.is_set():
+            raise EngineCancelled('Cancelled')
+        kwargs = {'cwd': str(Path(repo).resolve())} if engine == 'index25' else {}
+        command = [python_exe, '-I', '-u', '-X', 'faulthandler', str(runtime_script_path()), '--probe', engine]
+        if engine == 'kokoro':
+            command.append(model_dir)
+        with tempfile.TemporaryDirectory(prefix='pvs-probe-') as temp:
+            logfile = (_diagnostic_path(engine + '-probe', diagnostic_dir)
+                       if diagnostic_dir is not None else Path(temp) / 'probe.log')
+            if log:
+                log(f'Checking {ENGINES[engine]["label"]} imports (timeout {timeout}s).')
+                if diagnostic_dir is not None:
+                    log(f'Diagnostic file: {logfile}')
+            start = time.monotonic()
+            with logfile.open('wb') as sink:
+                proc = _spawn_optional_interpreter(command, stdout=sink,
+                                                   stderr=subprocess.STDOUT, **kwargs)
+                try:
+                    _watch_engine_process(proc, logfile, start, timeout, cancelled, log)
+                finally:
+                    if proc.poll() is None:
+                        _stop_process(proc)
+            output = logfile.read_text(encoding='utf-8', errors='replace')
+            if proc.returncode != 0:
+>               raise EngineError(f'Engine probe exited {proc.returncode}'
+                                  f'{native_exit_hint(proc.returncode)}:\n{output[-4000:]}\nLog: {logfile}')
+E               chatterbox_studio.optional_engines.EngineError: Engine probe exited 1:
+E               Traceback (most recent call last):
+E                 File "/tmp/pytest-of-kaotickj/pytest-60/test_frozen_windows_dll_direct0/runner.py", line 1, in <module>
+E                   import json,sys,wave
+E               ModuleNotFoundError: No module named 'json'
+E               
+E               Log: /tmp/pvs-probe-gnqyji0m/probe.log
+
+voice-studio-rc/src/chatterbox_studio/optional_engines.py:458: EngineError
+_________ test_external_runner_does_not_import_from_pyinstaller_bundle _________
+
+tmp_path = PosixPath('/tmp/pytest-of-kaotickj/pytest-60/test_external_runner_does_not_0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f60b3eb2360>
+
+    def test_external_runner_does_not_import_from_pyinstaller_bundle(tmp_path, monkeypatch):
+        """A 3.12 child must not import extensions next to the bundled 3.11 runner.
+    
+        Normally Python places the script directory on sys.path[0]. That directory
+        is PyInstaller's _internal/ in the Windows frozen build. Isolated Python -I
+        prevents that path from entering the external interpreter's import search.
+        """
+        internal = tmp_path / '_internal'
+        internal.mkdir()
+        (internal / 'pvs_bundle_poison_0312.py').write_text(
+            'raise RuntimeError("Bundled host module leaked into external engine")\n')
+        script = internal / 'optional_engine_runner.py'
+        script.write_text("""import json,sys,wave
+    from pathlib import Path
+    try:
+        import pvs_bundle_poison_0312
+    except ModuleNotFoundError:
+        pass
+    else:
+        raise RuntimeError('host module imported')
+    if sys.argv[1] == '--probe':
+        print(json.dumps({'ready':True,'torch':'test','cuda_available':False}))
+    else:
+        data=json.loads(Path(sys.argv[2]).read_text())
+        with wave.open(data['output_path'], 'wb') as wf:
+            wf.setnchannels(1);wf.setsampwidth(2);wf.setframerate(16000);wf.writeframes(b'\\x00\\x00'*1600)
+        Path(sys.argv[3]).write_text(json.dumps({'ok':True}))
+    """)
+        monkeypatch.setattr(oe, 'runtime_script_path', lambda: script)
+>       assert oe.execute_probe('qwen3', sys.executable)['ready']
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+voice-studio-rc/tests/test_optional_engines.py:255: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+engine = 'qwen3'
+python_exe = '/home/kaotickj/Documents/Codex/2026-10-23/task-2/voice-studio-evidence/qa/python312-overlay'
+repo = '', timeout = 120, cancelled = None, log = None, diagnostic_dir = None
+model_dir = ''
+
+    def execute_probe(engine: str, python_exe: str, repo: str = '', timeout: int = 120,
+                      cancelled: Event | None = None, log=None,
+                      diagnostic_dir: Path | None = None, model_dir: str = '') -> dict:
+        check_configuration(engine, python_exe, repo, model_dir)
+        if cancelled is not None and cancelled.is_set():
+            raise EngineCancelled('Cancelled')
+        kwargs = {'cwd': str(Path(repo).resolve())} if engine == 'index25' else {}
+        command = [python_exe, '-I', '-u', '-X', 'faulthandler', str(runtime_script_path()), '--probe', engine]
+        if engine == 'kokoro':
+            command.append(model_dir)
+        with tempfile.TemporaryDirectory(prefix='pvs-probe-') as temp:
+            logfile = (_diagnostic_path(engine + '-probe', diagnostic_dir)
+                       if diagnostic_dir is not None else Path(temp) / 'probe.log')
+            if log:
+                log(f'Checking {ENGINES[engine]["label"]} imports (timeout {timeout}s).')
+                if diagnostic_dir is not None:
+                    log(f'Diagnostic file: {logfile}')
+            start = time.monotonic()
+            with logfile.open('wb') as sink:
+                proc = _spawn_optional_interpreter(command, stdout=sink,
+                                                   stderr=subprocess.STDOUT, **kwargs)
+                try:
+                    _watch_engine_process(proc, logfile, start, timeout, cancelled, log)
+                finally:
+                    if proc.poll() is None:
+                        _stop_process(proc)
+            output = logfile.read_text(encoding='utf-8', errors='replace')
+            if proc.returncode != 0:
+>               raise EngineError(f'Engine probe exited {proc.returncode}'
+                                  f'{native_exit_hint(proc.returncode)}:\n{output[-4000:]}\nLog: {logfile}')
+E               chatterbox_studio.optional_engines.EngineError: Engine probe exited 1:
+E               Traceback (most recent call last):
+E                 File "/tmp/pytest-of-kaotickj/pytest-60/test_external_runner_does_not_0/_internal/optional_engine_runner.py", line 1, in <module>
+E                   import json,sys,wave
+E               ModuleNotFoundError: No module named 'json'
+E               
+E               Log: /tmp/pvs-probe-1701109g/probe.log
+
+voice-studio-rc/src/chatterbox_studio/optional_engines.py:458: EngineError
+________ test_both_optional_engine_commands_enable_python_isolated_mode ________
+
+tmp_path = PosixPath('/tmp/pytest-of-kaotickj/pytest-60/test_both_optional_engine_comm0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f60b3ebf1a0>
+
+    def test_both_optional_engine_commands_enable_python_isolated_mode(tmp_path, monkeypatch):
+        """Assert -I is used in BOTH probe and generation paths."""
+        original = oe._spawn_optional_interpreter
+        commands = []
+        def record_spawn(cmd, **kwargs):
+            commands.append(list(cmd))
+            return original(cmd, **kwargs)
+        monkeypatch.setattr(oe, '_spawn_optional_interpreter', record_spawn)
+        monkeypatch.setattr(oe, 'runtime_script_path', lambda: fake_runner(tmp_path))
+>       oe.execute_probe('qwen3', sys.executable)
+
+voice-studio-rc/tests/test_optional_engines.py:269: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+engine = 'qwen3'
+python_exe = '/home/kaotickj/Documents/Codex/2026-10-23/task-2/voice-studio-evidence/qa/python312-overlay'
+repo = '', timeout = 120, cancelled = None, log = None, diagnostic_dir = None
+model_dir = ''
+
+    def execute_probe(engine: str, python_exe: str, repo: str = '', timeout: int = 120,
+                      cancelled: Event | None = None, log=None,
+                      diagnostic_dir: Path | None = None, model_dir: str = '') -> dict:
+        check_configuration(engine, python_exe, repo, model_dir)
+        if cancelled is not None and cancelled.is_set():
+            raise EngineCancelled('Cancelled')
+        kwargs = {'cwd': str(Path(repo).resolve())} if engine == 'index25' else {}
+        command = [python_exe, '-I', '-u', '-X', 'faulthandler', str(runtime_script_path()), '--probe', engine]
+        if engine == 'kokoro':
+            command.append(model_dir)
+        with tempfile.TemporaryDirectory(prefix='pvs-probe-') as temp:
+            logfile = (_diagnostic_path(engine + '-probe', diagnostic_dir)
+                       if diagnostic_dir is not None else Path(temp) / 'probe.log')
+            if log:
+                log(f'Checking {ENGINES[engine]["label"]} imports (timeout {timeout}s).')
+                if diagnostic_dir is not None:
+                    log(f'Diagnostic file: {logfile}')
+            start = time.monotonic()
+            with logfile.open('wb') as sink:
+                proc = _spawn_optional_interpreter(command, stdout=sink,
+                                                   stderr=subprocess.STDOUT, **kwargs)
+                try:
+                    _watch_engine_process(proc, logfile, start, timeout, cancelled, log)
+                finally:
+                    if proc.poll() is None:
+                        _stop_process(proc)
+            output = logfile.read_text(encoding='utf-8', errors='replace')
+            if proc.returncode != 0:
+>               raise EngineError(f'Engine probe exited {proc.returncode}'
+                                  f'{native_exit_hint(proc.returncode)}:\n{output[-4000:]}\nLog: {logfile}')
+E               chatterbox_studio.optional_engines.EngineError: Engine probe exited 1:
+E               Traceback (most recent call last):
+E                 File "/tmp/pytest-of-kaotickj/pytest-60/test_both_optional_engine_comm0/runner.py", line 1, in <module>
+E                   import json,sys,wave
+E               ModuleNotFoundError: No module named 'json'
+E               
+E               Log: /tmp/pvs-probe-ux3jkfvx/probe.log
+
+voice-studio-rc/src/chatterbox_studio/optional_engines.py:458: EngineError
+=============================== warnings summary ===============================
+tests/test_engine.py::test_render_and_chunk_progress
+  torch/_jit_internal.py:999: UserWarning: Unable to retrieve source for @torch.jit._overload function: <function upsample at 0x7f60b55e4400>.
+    warnings.warn(
+
+tests/test_engine.py::test_render_and_chunk_progress
+  torch/_jit_internal.py:999: UserWarning: Unable to retrieve source for @torch.jit._overload function: <function upsample at 0x7f60b55e44a0>.
+    warnings.warn(
+
+tests/test_engine.py::test_render_and_chunk_progress
+  torch/_jit_internal.py:999: UserWarning: Unable to retrieve source for @torch.jit._overload function: <function interpolate at 0x7f60b55e4680>.
+    warnings.warn(
+
+tests/test_engine.py::test_render_and_chunk_progress
+  torch/_jit_internal.py:999: UserWarning: Unable to retrieve source for @torch.jit._overload function: <function interpolate at 0x7f60b55e4720>.
+    warnings.warn(
+
+tests/test_engine.py::test_render_and_chunk_progress
+  torch/_jit_internal.py:999: UserWarning: Unable to retrieve source for @torch.jit._overload function: <function interpolate at 0x7f60b55e47c0>.
+    warnings.warn(
+
+tests/test_engine.py::test_render_and_chunk_progress
+  torch/_jit_internal.py:999: UserWarning: Unable to retrieve source for @torch.jit._overload function: <function interpolate at 0x7f60b55e4860>.
+    warnings.warn(
+
+tests/test_engine.py::test_render_and_chunk_progress
+  torch/_jit_internal.py:999: UserWarning: Unable to retrieve source for @torch.jit._overload function: <function upsample_nearest at 0x7f60b55e49a0>.
+    warnings.warn(
+
+tests/test_engine.py::test_render_and_chunk_progress
+  torch/_jit_internal.py:999: UserWarning: Unable to retrieve source for @torch.jit._overload function: <function upsample_nearest at 0x7f60b55e4ae0>.
+    warnings.warn(
+
+tests/test_engine.py::test_render_and_chunk_progress
+  torch/_jit_internal.py:999: UserWarning: Unable to retrieve source for @torch.jit._overload function: <function upsample_bilinear at 0x7f60b55e4cc0>.
+    warnings.warn(
+
+tests/test_engine.py::test_render_and_chunk_progress
+  torch/_jit_internal.py:999: UserWarning: Unable to retrieve source for @torch.jit._overload function: <function upsample_bilinear at 0x7f60b55e4e00>.
+    warnings.warn(
+
+tests/test_engine.py::test_render_and_chunk_progress
+  torch/_jit_internal.py:999: UserWarning: Unable to retrieve source for @torch.jit._overload function: <function upsample_bilinear at 0x7f60b55e4f40>.
+    warnings.warn(
+
+tests/test_engine.py::test_render_and_chunk_progress
+  torch/_jit_internal.py:999: UserWarning: Unable to retrieve source for @torch.jit._overload function: <function upsample_bilinear at 0x7f60b55e5080>.
+    warnings.warn(
+
+tests/test_engine.py::test_render_and_chunk_progress
+  torch/_jit_internal.py:999: UserWarning: Unable to retrieve source for @torch.jit._overload function: <function RNN.forward at 0x7f60b54f11c0>.
+    warnings.warn(
+
+tests/test_engine.py::test_render_and_chunk_progress
+  torch/_jit_internal.py:999: UserWarning: Unable to retrieve source for @torch.jit._overload function: <function RNN.forward at 0x7f60b54f1440>.
+    warnings.warn(
+
+tests/test_engine.py::test_render_and_chunk_progress
+  torch/_jit_internal.py:999: UserWarning: Unable to retrieve source for @torch.jit._overload function: <function LSTM.forward at 0x7f60b54f1b20>.
+    warnings.warn(
+
+tests/test_engine.py::test_render_and_chunk_progress
+  torch/_jit_internal.py:999: UserWarning: Unable to retrieve source for @torch.jit._overload function: <function LSTM.forward at 0x7f60b54f1c60>.
+    warnings.warn(
+
+tests/test_engine.py::test_render_and_chunk_progress
+  torch/_jit_internal.py:999: UserWarning: Unable to retrieve source for @torch.jit._overload function: <function GRU.forward at 0x7f60b54f2020>.
+    warnings.warn(
+
+tests/test_engine.py::test_render_and_chunk_progress
+  torch/_jit_internal.py:999: UserWarning: Unable to retrieve source for @torch.jit._overload function: <function GRU.forward at 0x7f60b54f2160>.
+    warnings.warn(
+
+tests/test_engine.py::test_render_and_chunk_progress
+  torch/_jit_internal.py:999: UserWarning: Unable to retrieve source for @torch.jit._overload function: <function tensordot at 0x7f60b51e4b80>.
+    warnings.warn(
+
+tests/test_engine.py::test_render_and_chunk_progress
+  torch/_jit_internal.py:999: UserWarning: Unable to retrieve source for @torch.jit._overload function: <function tensordot at 0x7f60b51e4c20>.
+    warnings.warn(
+
+tests/test_engine.py::test_render_and_chunk_progress
+  torch/_jit_internal.py:999: UserWarning: Unable to retrieve source for @torch.jit._overload function: <function tensordot at 0x7f60b51e4cc0>.
+    warnings.warn(
+
+tests/test_engine.py::test_render_and_chunk_progress
+  torch/_jit_internal.py:999: UserWarning: Unable to retrieve source for @torch.jit._overload function: <function tensordot at 0x7f60b51e4d60>.
+    warnings.warn(
+
+tests/test_engine.py::test_render_and_chunk_progress
+  torch/_jit_internal.py:999: UserWarning: Unable to retrieve source for @torch.jit._overload function: <function norm at 0x7f60b51e5260>.
+    warnings.warn(
+
+tests/test_engine.py::test_render_and_chunk_progress
+  torch/_jit_internal.py:999: UserWarning: Unable to retrieve source for @torch.jit._overload function: <function norm at 0x7f60b51e5300>.
+    warnings.warn(
+
+tests/test_engine.py::test_render_and_chunk_progress
+  torch/_jit_internal.py:999: UserWarning: Unable to retrieve source for @torch.jit._overload function: <function norm at 0x7f60b51e53a0>.
+    warnings.warn(
+
+tests/test_engine.py::test_render_and_chunk_progress
+  torch/_jit_internal.py:999: UserWarning: Unable to retrieve source for @torch.jit._overload function: <function norm at 0x7f60b51e5440>.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED voice-studio-rc/tests/test_bethesda_export.py::test_mod_export_with_mock_tools
+FAILED voice-studio-rc/tests/test_bethesda_validation.py::test_complete_pipeline_all_games_and_encoders[wmaencoders-fallout4]
+FAILED voice-studio-rc/tests/test_bethesda_validation.py::test_complete_pipeline_all_games_and_encoders[wmaencoders-skyrim]
+FAILED voice-studio-rc/tests/test_bethesda_validation.py::test_complete_pipeline_all_games_and_encoders[wmaencoders-skyrimse]
+FAILED voice-studio-rc/tests/test_bethesda_validation.py::test_complete_pipeline_all_games_and_encoders[xwmaencode-fallout4]
+FAILED voice-studio-rc/tests/test_bethesda_validation.py::test_complete_pipeline_all_games_and_encoders[xwmaencode-skyrim]
+FAILED voice-studio-rc/tests/test_bethesda_validation.py::test_complete_pipeline_all_games_and_encoders[xwmaencode-skyrimse]
+FAILED voice-studio-rc/tests/test_bethesda_validation.py::test_mo2_and_existing_file_backup
+FAILED voice-studio-rc/tests/test_bethesda_validation.py::test_failed_export_preserves_existing_assets[corrupt_audio]
+FAILED voice-studio-rc/tests/test_bethesda_validation.py::test_failed_export_preserves_existing_assets[empty_audio]
+FAILED voice-studio-rc/tests/test_bethesda_validation.py::test_failed_export_preserves_existing_assets[missing_audio]
+FAILED voice-studio-rc/tests/test_bethesda_validation.py::test_failed_export_preserves_existing_assets[empty_lip]
+FAILED voice-studio-rc/tests/test_bethesda_validation.py::test_failed_export_preserves_existing_assets[missing_lip]
+FAILED voice-studio-rc/tests/test_bethesda_validation.py::test_failed_export_preserves_existing_assets[tool_failure]
+FAILED voice-studio-rc/tests/test_bethesda_validation.py::test_empty_prepared_audio_stops_before_facefx
+FAILED voice-studio-rc/tests/test_bethesda_validation.py::test_target_created_during_final_copy_is_not_overwritten
+FAILED voice-studio-rc/tests/test_kokoro.py::test_preset_generation_needs_no_reference_and_retains_provenance
+FAILED voice-studio-rc/tests/test_narration_markup.py::test_rate_processor_changes_duration_preserving_basic_pitch
+FAILED voice-studio-rc/tests/test_optional_engine_alpha4.py::test_live_generation_logs_and_saved_diagnostics
+FAILED voice-studio-rc/tests/test_optional_engine_alpha4.py::test_probe_live_output_and_saved_diagnostics
+FAILED voice-studio-rc/tests/test_optional_engine_alpha4.py::test_cancel_during_generation
+FAILED voice-studio-rc/tests/test_optional_engine_alpha4.py::test_cancel_during_probe
+FAILED voice-studio-rc/tests/test_optional_engine_alpha4.py::test_engine_commands_use_isolated_unbuffered_python
+FAILED voice-studio-rc/tests/test_optional_engines.py::test_subprocess_and_json_sidecar_without_ml
+FAILED voice-studio-rc/tests/test_optional_engines.py::test_frozen_windows_dll_directory_restored_after_engine_launch
+FAILED voice-studio-rc/tests/test_optional_engines.py::test_external_runner_does_not_import_from_pyinstaller_bundle
+FAILED voice-studio-rc/tests/test_optional_engines.py::test_both_optional_engine_commands_enable_python_isolated_mode
+27 failed, 315 passed, 1 skipped, 26 warnings, 4 subtests passed in 6.86s

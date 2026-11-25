@@ -1,0 +1,58 @@
+ggml_vulkan: No devices found.
+whisper_init_from_file_with_params_no_state: loading model from '/var/lib/gnb-lyrics/models/whisper-vulkan/ggml-large-v3-q5_0.bin'
+whisper_init_with_params_no_state: use gpu    = 0
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 1
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 32
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 8
+whisper_model_load: qntvr         = 2
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:          CPU total size =  1080.47 MB
+whisper_model_load: model size    = 1080.47 MB
+whisper_backend_init_gpu: no GPU found
+whisper_init_state: kv self size  =   83.89 MB
+whisper_init_state: kv cross size =  251.66 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   36.15 MB
+whisper_init_state: compute buffer (encode) =   55.35 MB
+whisper_init_state: compute buffer (cross)  =    9.27 MB
+whisper_init_state: compute buffer (decode) =   99.12 MB
+read_audio_data: reading audio data from 'inflection-review/private/tal-asr.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 2 / 12 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'inflection-review/private/tal-asr.wav' (253600 samples, 15.9 sec), 2 threads, 1 processors, 1 beams + best of 1, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:02.460]   First, we'll try something calm and conversational.
+[00:00:02.960 --> 00:00:06.120]   Imagine sitting on the front porch on a cool October evening.
+[00:00:06.800 --> 00:00:10.660]   The sun is setting behind the mountains, the air smells like autumn leaves,
+[00:00:10.660 --> 00:00:15.480]   and somewhere in the distance an old dog is barking at absolutely nothing.
+output_txt: saving output to 'inflection-review/private/tal-reference-asr.txt'
+output_json: saving output to 'inflection-review/private/tal-reference-asr.json'
+
+whisper_print_timings:     load time =   225.66 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =    28.41 ms
+whisper_print_timings:   sample time =    20.52 ms /     1 runs (    20.52 ms per run)
+whisper_print_timings:   encode time = 31736.20 ms /     1 runs ( 31736.20 ms per run)
+whisper_print_timings:   decode time =  4328.71 ms /    60 runs (    72.15 ms per run)
+whisper_print_timings:   batchd time =   147.37 ms /     3 runs (    49.12 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 36541.21 ms

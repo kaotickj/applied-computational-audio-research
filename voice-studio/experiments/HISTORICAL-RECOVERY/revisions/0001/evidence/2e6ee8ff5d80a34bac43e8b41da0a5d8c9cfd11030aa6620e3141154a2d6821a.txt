@@ -1,0 +1,58 @@
+{
+  "status": "staged_not_installed",
+  "version": "1.0.0rc1",
+  "baseline_commit": "e07bbf8362d14dcd3d7c78feb78a69949bbd022e",
+  "python": "3.12.15 (main, Oct  1 2026, 02:35:59) [GCC 13.3.0]",
+  "installed_executable": "/usr/lib/plagues-voice-studio/PlaguesVoiceStudio030Experimental",
+  "installed_sha256": "4cfa499945024a0f48776e148f6f39fcb88f4d2b09ee6b808df1aa58f3411e25",
+  "candidate_executable": "/home/kaotickj/Documents/Codex/2026-10-23/task-2/voice-studio-evidence/focused-install/payload/PlaguesVoiceStudio030Experimental",
+  "candidate_sha256": "7cfa834d73291f136bb471ac4d0fef10bc78ec815ff7e308ac79c1b56c58e9d1",
+  "original_bytes": 74565280,
+  "candidate_bytes": 75102660,
+  "added_bytes": 537380,
+  "changed_modules": [
+    "chatterbox_studio.model_downloads",
+    "chatterbox_studio.model_manager",
+    "chatterbox_studio.optional_engines"
+  ],
+  "unchanged_pyz_entries": 9606,
+  "all_non_target_pyz_payload_bytes_identical": true,
+  "original_elf_and_archive_bytes_identical_except_pyz_toc_pointer": true,
+  "changed_original_byte_range": [
+    97115,
+    97119
+  ],
+  "runtime_and_external_plugins": "Read-only references to original installation; not copied or modified",
+  "excluded": [
+    "cross-tab operation guards",
+    "Nano/Turbo safetensors allowlist changes",
+    "new Export Library GUI smoke changes",
+    "new release metadata"
+  ],
+  "modules": {
+    "chatterbox_studio.model_manager": {
+      "source_sha256": "a8ceafae5c1d662de4309e52b3496d946228dba3feaae82f0feeb2c3dc76f522",
+      "normalized_code_sha256": "1c5b573a94fd5b8ada1dcd230bd8296d1ac37401e93591f40681fb6e8215e3b0",
+      "compiled_filename": "chatterbox_studio/model_manager.py",
+      "focused_source_sha256": "6e3bc225c6a504b0cf7dbd0855aec3b43a4e798dac18cb17c3d672c3d58b2c4c",
+      "focused_normalized_code_sha256": "87223209596ebf4201b614f50ad50d529e1ef22f1e64f170675f33c4d806da83"
+    },
+    "chatterbox_studio.model_downloads": {
+      "source_sha256": "3c97f39d701da76902ca5394a1c3388db5b009918f11f9c7644754167e875d49",
+      "normalized_code_sha256": "120c60321f2082c36a0bf2324bdd18715d509d0b663be56eeed76869b3a90068",
+      "compiled_filename": "chatterbox_studio/model_downloads.py",
+      "focused_source_sha256": "223173f600abfc71f7bfcb36e388a249f9e86db6ced0d46549f284570a5ff53e",
+      "focused_normalized_code_sha256": "c12070c05a6d79bd5f6d0f5e67a83c26c6255ffc962e839dfe8fa6591409378b"
+    },
+    "chatterbox_studio.optional_engines": {
+      "source_sha256": "288aa75360739fcf4c468a0c1001d3f9a5c9d60e2d22061d9a72722b7934afc5",
+      "normalized_code_sha256": "08a54076fb91c2bffec699c14449c6149ad687bdf5e6125992c8a048e21751c1",
+      "compiled_filename": "chatterbox_studio/optional_engines.py",
+      "focused_source_sha256": "ccd57befbd5d3cab65fa0233bc3d87bba6701d7f39e3208d151fe8cf4cd964e9",
+      "focused_normalized_code_sha256": "7abb9203c35f40e015937bb06a7310d70e079858b1384e1e046af53bd47d1f2c"
+    }
+  },
+  "production_modified": false,
+  "inference": false,
+  "playback": false
+}

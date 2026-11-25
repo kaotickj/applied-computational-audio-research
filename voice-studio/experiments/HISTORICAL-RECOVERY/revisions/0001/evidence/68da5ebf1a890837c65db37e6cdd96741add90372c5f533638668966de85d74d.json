@@ -1,0 +1,80 @@
+{
+  "status": "rendered_awaiting_comparison",
+  "original_timer_state": "active",
+  "original_service_state": "activating",
+  "pause_authorization": "Existing human authorization for temporary lyric pause during voice tests",
+  "pace": 1.0,
+  "outputs": [
+    {
+      "status": "rendered_needs_transcript_and_listening_review",
+      "voice": "tal",
+      "pace": 1.0,
+      "source_sha256": "3c9a3f6cc272afa191735cc2bfd596a5815da5f3c3a8c6011fd8c76886b02464",
+      "script_sha256": "55279dee88dfe595cdd55a56777030a9a9536c7be1d91b6b573b4b025c29460b",
+      "engine_binary_sha256": "2a86d9acd03393aab3ab61ead9d8aad8b8970b4fbb9af3c1f60a7a5f2608be2d",
+      "requested_backend": "vulkan",
+      "audition_approved": false,
+      "conditioning": "reference_transcript",
+      "reference_sha256": "c9064fe7dbe6fc440179220bb8246eb81484d228d950bf5460266906b795afe8",
+      "actual_backend": "vulkan",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "14.160000"
+        }
+      },
+      "audio": "/home/kaotickj/Documents/ChatGPT/D and D Game Manager 4/dj-voice-resources/inflection-review/tal/auditions/20261023T043831Z-tal-fccb8fd2/audition.wav",
+      "audio_sha256": "307a409dfed8e8f769030e23d9a277a967f5ae56b08dc3c8f34a16d7a04ef526",
+      "elapsed_seconds": 20.84,
+      "transcript_check": {
+        "recognized_text": "Slocum's Joe, now with 44% fewer rads, start your morning with a hot cup of coffee and\na donut that glows almost as brightly as your future.\nSlocum's Joe, because the world's already ended, your coffee break doesn't have to",
+        "normalized_words_match": true,
+        "audition_quality_accepted": false
+      }
+    },
+    {
+      "status": "rendered_needs_transcript_and_listening_review",
+      "voice": "mama-mire",
+      "pace": 1.0,
+      "source_sha256": "2ffff96cfe0279b7e2d4b57835758c088674030877de89ce34d37ff79459cf6e",
+      "script_sha256": "7e751f29c9faddfdd33ee545695056c7096337a9d14a5da3ed92c500ca75d02b",
+      "engine_binary_sha256": "2a86d9acd03393aab3ab61ead9d8aad8b8970b4fbb9af3c1f60a7a5f2608be2d",
+      "requested_backend": "vulkan",
+      "audition_approved": false,
+      "conditioning": "reference_transcript",
+      "reference_sha256": "03ae90b3cd60b019e8515be30a5ad86c2d9e452183a7ef00dfa5680293ba22f7",
+      "actual_backend": "vulkan",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "17.280000"
+        }
+      },
+      "audio": "/home/kaotickj/Documents/ChatGPT/D and D Game Manager 4/dj-voice-resources/inflection-review/mama-mire/auditions/20261023T043856Z-mama-mire-aabf4a85/audition.wav",
+      "audio_sha256": "e465552c2a10177461bb47dc6801a1dae628501d7dfef4c10fd733909aee64a4",
+      "elapsed_seconds": 15.74,
+      "transcript_check": {
+        "recognized_text": "Long day dodging super mutant sugar?\nCome on down to Good Neighbor, pull up a chair,\nand let Mama Mia put a little blues in your bones.\nCold drinks, warm company, and only a reasonable chance of trouble.\nGood Neighbor, we don't ask where you've been.\nJust don't bleed on the jukebox.",
+        "normalized_words_match": false,
+        "audition_quality_accepted": false
+      }
+    }
+  ],
+  "restored_timer_state": "active",
+  "restored_service_state": "activating",
+  "restoration_errors": []
+}

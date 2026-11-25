@@ -1,0 +1,885 @@
+[
+  {
+    "url": "https://huggingface.co/api/models/Serveurperso/ACE-Step-1.5-GGUF/revision/666ac70204440867d8c01ba4b119cc79c95b370a?blobs=true",
+    "data": {
+      "_id": "6998ac31c055587af21a8186",
+      "id": "Serveurperso/ACE-Step-1.5-GGUF",
+      "private": false,
+      "tags": [
+        "gguf",
+        "music-generation",
+        "text-to-music",
+        "ggml",
+        "cpp",
+        "ace-step",
+        "diffusion",
+        "flow-matching",
+        "en",
+        "fr",
+        "zh",
+        "ja",
+        "ko",
+        "de",
+        "es",
+        "it",
+        "pt",
+        "ru",
+        "base_model:ACE-Step/Ace-Step1.5",
+        "base_model:quantized:ACE-Step/Ace-Step1.5",
+        "license:mit",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "downloads": 1985465,
+      "likes": 109,
+      "modelId": "Serveurperso/ACE-Step-1.5-GGUF",
+      "author": "Serveurperso",
+      "sha": "666ac70204440867d8c01ba4b119cc79c95b370a",
+      "lastModified": "2026-09-12T22:19:02.000Z",
+      "gated": false,
+      "disabled": false,
+      "model-index": null,
+      "config": {},
+      "cardData": {
+        "language": [
+          "en",
+          "fr",
+          "zh",
+          "ja",
+          "ko",
+          "de",
+          "es",
+          "it",
+          "pt",
+          "ru"
+        ],
+        "tags": [
+          "music-generation",
+          "text-to-music",
+          "ggml",
+          "gguf",
+          "cpp",
+          "ace-step",
+          "diffusion",
+          "flow-matching"
+        ],
+        "license": "mit",
+        "base_model": [
+          "ACE-Step/Ace-Step1.5"
+        ]
+      },
+      "gguf": {
+        "total": 662884352,
+        "architecture": "acestep-lm",
+        "context_length": 40960,
+        "totalFileSize": 1331108128
+      },
+      "siblings": [
+        {
+          "rfilename": ".gitattributes",
+          "blobId": "8bde00ddc00c584727eda6d8ef5a74103e8e776b",
+          "size": 5783
+        },
+        {
+          "rfilename": "LICENSE",
+          "blobId": "600451d484a555c1273baa2602f32a37fdd0d0ab",
+          "size": 1064
+        },
+        {
+          "rfilename": "Qwen3-Embedding-0.6B-BF16.gguf",
+          "blobId": "8cb93ca2435e3f5ed735fea419335b5f95743e18",
+          "size": 1196890592,
+          "lfs": {
+            "sha256": "6f57900773fbd447b2943bc8126e2dc68ed009151ba89a47c14d1be05d4c73df",
+            "size": 1196890592,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "Qwen3-Embedding-0.6B-Q8_0.gguf",
+          "blobId": "1d3bc4fb98111a4433e7483b16ae497ea0bb2a44",
+          "size": 784144960,
+          "lfs": {
+            "sha256": "972f23255e46adfe744a0eb9a0039f3c63988f65753b0968d776e8b27168c321",
+            "size": 784144960,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "README.md",
+          "blobId": "d2bcd33ee116771825277629a547568e55852855",
+          "size": 5478
+        },
+        {
+          "rfilename": "acestep-5Hz-lm-0.6B-BF16.gguf",
+          "blobId": "6b01d9460fb13734579cac0676e8dcdaa01344ed",
+          "size": 1331108128,
+          "lfs": {
+            "sha256": "8bc3e1de50fc91751ab893965c78c17589323bf4d2a9c1be2750ada7c7fabfaa",
+            "size": 1331108128,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-5Hz-lm-0.6B-Q8_0.gguf",
+          "blobId": "9ea049e7432ac47397d54422c43a59a7393910ec",
+          "size": 709846656,
+          "lfs": {
+            "sha256": "bdaf9e292d4470f31c19cafeaca1b74936a114667e3a85e5d33b65247e9908ec",
+            "size": 709846656,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "acestep-5Hz-lm-1.7B-BF16.gguf",
+          "blobId": "7f677369e2868db16d20cbed9e7aa3f55b243bc9",
+          "size": 3713827104,
+          "lfs": {
+            "sha256": "6e1b625ca8dc0bfe912fa7e16a563ec6e8c44e4199b612e3157e1e320a7d3077",
+            "size": 3713827104,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-5Hz-lm-1.7B-Q8_0.gguf",
+          "blobId": "3324815c3f6477faf294f071672b1b82ce17e79a",
+          "size": 1975837568,
+          "lfs": {
+            "sha256": "726f99a82f050b32ebc5c5e36acaa9d7acd06bfe5e579a62b00e0d0d6d0b7ec6",
+            "size": 1975837568,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-5Hz-lm-4B-BF16.gguf",
+          "blobId": "ee4712b20be38e665047233088f022e2fd0c50e9",
+          "size": 8384454592,
+          "lfs": {
+            "sha256": "9fca9915919a1108da33d8d98fbe6c1a07bfee101d27098416650dcbde037b72",
+            "size": 8384454592,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-5Hz-lm-4B-Q5_K_M.gguf",
+          "blobId": "0549515bce7e92f3d966c0a0af273495b6c4deb0",
+          "size": 3025965984,
+          "lfs": {
+            "sha256": "938ed7067c8897f66acf4c3a86fc1fa8113d5cd1a5f13e6edec2e03207514e2d",
+            "size": 3025965984,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-5Hz-lm-4B-Q6_K.gguf",
+          "blobId": "430abc237ba665d2403885210c875c7e25926067",
+          "size": 3442713504,
+          "lfs": {
+            "sha256": "d39b8b5070fa617a0f57dcc26e710f8096a293c21721c5f714318bab7b40cfdb",
+            "size": 3442713504,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-5Hz-lm-4B-Q8_0.gguf",
+          "blobId": "44b5ba4cd77ecc3cc1cd14a006cd6e1e7fe0cdef",
+          "size": 4457323648,
+          "lfs": {
+            "sha256": "972f91147a167f0c041f1b158d67985a82c0f6a852e68cdf70e46030cf08b1bc",
+            "size": 4457323648,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-base-BF16.gguf",
+          "blobId": "d3520f7b5bc7a60ac00065ea2a0278d23960f9a6",
+          "size": 4791642016,
+          "lfs": {
+            "sha256": "ef880d77ffec8e6638f268c6237b73a8965af24bdd10fd5cfc27432c9d19ee57",
+            "size": 4791642016,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-base-Q4_K_M.gguf",
+          "blobId": "5027c847936e4a6214267443b821322829c3b490",
+          "size": 1445710208,
+          "lfs": {
+            "sha256": "942ec6a7bc11a40809af5f337063f2af2acc63e4fcd4a92b0cb42dc2bc7c41e8",
+            "size": 1445710208,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-base-Q5_K_M.gguf",
+          "blobId": "4e9aca6406bbe3788c851ea6e7f9747d0cdb1b1b",
+          "size": 1700140160,
+          "lfs": {
+            "sha256": "b7a5c6d1b0729ab8630c96fabc14a47640a708e9bddff60666d8d07279aa57a7",
+            "size": 1700140160,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-base-Q6_K.gguf",
+          "blobId": "37bcb57faf89ccea968d0be35a4dfa69047246d1",
+          "size": 1970472000,
+          "lfs": {
+            "sha256": "08cf80fcc73f518c9eddfdc1e0ddcb786dc04f7d260479482794f371925b0207",
+            "size": 1970472000,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-base-Q8_0.gguf",
+          "blobId": "088342cad27494288ac5a08d0ee0cd6dea904b56",
+          "size": 2549527936,
+          "lfs": {
+            "sha256": "10329f321010cedc3571c24b6371d002ce49238f48be47def4a1c76bf27ee150",
+            "size": 2549527936,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-sft-BF16.gguf",
+          "blobId": "38e76cfb5843f9c04d1d6a848d77ac02b98d750e",
+          "size": 4791642016,
+          "lfs": {
+            "sha256": "82db4849bfa9fd6438f049a5bce3fbd57b70f57e7433238db2d97becd0eee282",
+            "size": 4791642016,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-sft-Q4_K_M.gguf",
+          "blobId": "cdba4574b022e38d618cff76a237e3d002a68844",
+          "size": 1445710208,
+          "lfs": {
+            "sha256": "2531bb61b9e5017fbc8875446e02f54b052eeec41ba3200dd72c6061b59b33d0",
+            "size": 1445710208,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-sft-Q5_K_M.gguf",
+          "blobId": "8ef2d8f5fc685178dbcd9c5eb2bb6784d1f79f8b",
+          "size": 1700140160,
+          "lfs": {
+            "sha256": "ad8fd75d58c53b3e6a6b23c2660df8f65d96603118a2a5e3c67a744c470efb82",
+            "size": 1700140160,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-sft-Q6_K.gguf",
+          "blobId": "36d02487a6b6b043a4cefa1053fd8fe26f156740",
+          "size": 1970472000,
+          "lfs": {
+            "sha256": "8ebf354d21058283fc65f377ceb3488901159cfc96866dd23f2c49347535061b",
+            "size": 1970472000,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-sft-Q8_0.gguf",
+          "blobId": "2c644cd7e25836a22a61a84f2f6e290cdc707c34",
+          "size": 2549527936,
+          "lfs": {
+            "sha256": "17f1984e48aaab27b3eb8ccbf0b754a6656e677884c60ea7003845cfc0059b70",
+            "size": 2549527936,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-sftturbo50-BF16.gguf",
+          "blobId": "2b55c38f655cf7f60a6c6be22949af4ff92ed06d",
+          "size": 4791642016,
+          "lfs": {
+            "sha256": "af24191ae7748e16e5d1860dbe37e581baea5a5d39a7bd479ca09c84fa023fc7",
+            "size": 4791642016,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-sftturbo50-Q8_0.gguf",
+          "blobId": "5fea307e41c1b7ddcd7ba3be5c3cf6284b2a783f",
+          "size": 2549527936,
+          "lfs": {
+            "sha256": "3fab14cf0d8efa249edf49b6fd0392bac54f1a80514567a5ae4164853339ecb3",
+            "size": 2549527936,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-turbo-BF16.gguf",
+          "blobId": "0b12fb6f0f69e024b766665e17b1a83f9fe01fa8",
+          "size": 4791642080,
+          "lfs": {
+            "sha256": "c7b463b728cdce2f3d4e5205fc5747d0344ebfea37f19542f5236cd8a76cf462",
+            "size": 4791642080,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-turbo-Q4_K_M.gguf",
+          "blobId": "f2abb9dfdce842df134649eb7dd6d5ef7052d8a3",
+          "size": 1445710272,
+          "lfs": {
+            "sha256": "55b4d8514850f3d0f82536f37e99673aaf48df802b5ae5b153eea32a2e2daa5e",
+            "size": 1445710272,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-turbo-Q5_K_M.gguf",
+          "blobId": "10c81e4f690c8a3927920e3778ff7a226d901325",
+          "size": 1700140224,
+          "lfs": {
+            "sha256": "a241c9a721e3704cb04b17ce6a40c9aa714d3ee5cf49c2219972020eb761f5a4",
+            "size": 1700140224,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-turbo-Q6_K.gguf",
+          "blobId": "bf584f7a4456152646c846fe05921bc52f202b2a",
+          "size": 1970472064,
+          "lfs": {
+            "sha256": "693fc82977d9af2b5569238e363c11ae9b055d464f036d51127fba4eab016693",
+            "size": 1970472064,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-turbo-Q8_0.gguf",
+          "blobId": "b9e4d195b26493f858b48aac1e31e964ad7c63eb",
+          "size": 2549528000,
+          "lfs": {
+            "sha256": "288f708a61cfc241013a98a62f98ba331f83fe34d0d3559acdd9b0f6a2f7cd6b",
+            "size": 2549528000,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-turbo-continuous-BF16.gguf",
+          "blobId": "07d3e0d7607b4c6e86f9ec1ece4601191391021b",
+          "size": 4791642080,
+          "lfs": {
+            "sha256": "ead4b8717f7297f96cda6dc3d37d69504b007cbb6d79e1c8c931337019bfc377",
+            "size": 4791642080,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-turbo-continuous-Q4_K_M.gguf",
+          "blobId": "a92f58b7aaff8fea2b05ac0b62f14d5da0d67164",
+          "size": 1445710240,
+          "lfs": {
+            "sha256": "695a304965672025cb55574ff3c78f4da2ad5239fc7ff678a275b93aecac26b5",
+            "size": 1445710240,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-turbo-continuous-Q5_K_M.gguf",
+          "blobId": "87e2dda9fa5607e05a5396a7c819b3ee8536d00e",
+          "size": 1700140192,
+          "lfs": {
+            "sha256": "23d66597916bc9da2a214481dadb2bb301e12b7e50bac59372486e2ff7fc4f6b",
+            "size": 1700140192,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-turbo-continuous-Q6_K.gguf",
+          "blobId": "43737c933d14e0af2f0e3fc13c6dc5cd001de0fc",
+          "size": 1970472032,
+          "lfs": {
+            "sha256": "84fcd2612530ad1d8ec57a46e786db378f6af78e1071c3ee70d4396fc8909282",
+            "size": 1970472032,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-turbo-continuous-Q8_0.gguf",
+          "blobId": "5e72428c049a86d483de4df87950a75ffab7b5d0",
+          "size": 2549527968,
+          "lfs": {
+            "sha256": "ed50670ad55ab53bd1c753529e3b6a8e58512e1c5f4df15426948c73fd407abf",
+            "size": 2549527968,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-turbo-shift1-BF16.gguf",
+          "blobId": "7f331073a141c134c7b888493114cdca364fa62b",
+          "size": 4791642048,
+          "lfs": {
+            "sha256": "6c626ac0c282961f1494e6cfa5f1c79956e4fc4b1000e51f29cdc048a06f512c",
+            "size": 4791642048,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-turbo-shift1-Q4_K_M.gguf",
+          "blobId": "614469e0644c8d9ee760e1310368bcf2282dfd6f",
+          "size": 1445710240,
+          "lfs": {
+            "sha256": "a65d44d12fb88ce99cf3e93197a02592bb3065121417a3d3efced254b63ca6bd",
+            "size": 1445710240,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-turbo-shift1-Q5_K_M.gguf",
+          "blobId": "06a3b2bcf085f55606c501f3851cce11904f7b29",
+          "size": 1700140192,
+          "lfs": {
+            "sha256": "b68ae397c326b92316c967e0cb9deea904c0d10e16321052376aa9cef988f033",
+            "size": 1700140192,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-turbo-shift1-Q6_K.gguf",
+          "blobId": "aba21a7bcc6563f801169d822e0c93291c062fd8",
+          "size": 1970472032,
+          "lfs": {
+            "sha256": "4c8bb2652ea5bbd28b716059757e9789627d16424f73c0a3374e872e7c12ee5d",
+            "size": 1970472032,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-turbo-shift1-Q8_0.gguf",
+          "blobId": "4f8c4987021676a91a7c4442b3a56f9100795ded",
+          "size": 2549527968,
+          "lfs": {
+            "sha256": "3cc621a46b0d4906c0bce09c7b8d563bdc1aa39a4b4856271045bae12287027c",
+            "size": 2549527968,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-turbo-shift3-BF16.gguf",
+          "blobId": "01cfed6f573a598b8c77a77149782a6f8c50f4c0",
+          "size": 4791642048,
+          "lfs": {
+            "sha256": "8e4c08ccb89030a5be5c21a24d59109341aa79b2fb17d04f790e169705eb112c",
+            "size": 4791642048,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-turbo-shift3-Q4_K_M.gguf",
+          "blobId": "37bcd66884794001fb70e2905cf54967189d7107",
+          "size": 1445710240,
+          "lfs": {
+            "sha256": "0d1facb7069f1ad2236408ca8018a21d38424d2526ef488dc3775261c19a9b03",
+            "size": 1445710240,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-turbo-shift3-Q5_K_M.gguf",
+          "blobId": "41aea27b0847084233a30504acdff5259382858d",
+          "size": 1700140192,
+          "lfs": {
+            "sha256": "33a15a34f90fbdf1d161d3d1a760cd064cd4a454b2103f108123c0e6a3abd404",
+            "size": 1700140192,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-turbo-shift3-Q6_K.gguf",
+          "blobId": "d56c9a9cf3c9e3bd7994886b0ab49f69586ca273",
+          "size": 1970472032,
+          "lfs": {
+            "sha256": "ef550c4441b1a39ff89e79f6cf5f88676b4a5766f6b684b618763f1de7a1e0a9",
+            "size": 1970472032,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-turbo-shift3-Q8_0.gguf",
+          "blobId": "9eeddff1abb8ea2b0b19bc1e765a02c2eea80ee6",
+          "size": 2549527968,
+          "lfs": {
+            "sha256": "21cc9ec83378c71a28aef4a5c1bacab3fe5025e9de8f76487656b6f9de330d21",
+            "size": 2549527968,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-xl-base-BF16.gguf",
+          "blobId": "3ee2403dd95c2884b1c47a89f9adcd2445624e88",
+          "size": 9978530784,
+          "lfs": {
+            "sha256": "3ebd8e3ff0951dfe9f424a7f7a8e829f05875669b5939bde5c16cf09a940d982",
+            "size": 9978530784,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-xl-base-Q4_K_M.gguf",
+          "blobId": "ea12c5cf35a7dc1f9ac833e6d8ee7da1fc258747",
+          "size": 2989922656,
+          "lfs": {
+            "sha256": "13b08ac84e0cdca8ac770d6bc12842046113c9479ddcedd2672ac87ac458ff78",
+            "size": 2989922656,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-xl-base-Q5_K_M.gguf",
+          "blobId": "eaa5b96e36ece03d0515081db9378680d144e584",
+          "size": 3527566432,
+          "lfs": {
+            "sha256": "c8d639af9f37dca6b02255ef736e6ebbac9318287c9d043db4a30dddc3a2fc3c",
+            "size": 3527566432,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-xl-base-Q6_K.gguf",
+          "blobId": "310567db3eeb62a5e493c82ab25b6a68b2b2cdc2",
+          "size": 4098812960,
+          "lfs": {
+            "sha256": "44f14805faffa9ee3a28ba02a69915dcc0f0d44218c91292d1e2c0896ac4ee82",
+            "size": 4098812960,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-xl-base-Q8_0.gguf",
+          "blobId": "1f88c3163fcdb790ac53c578694bbf4dad17daab",
+          "size": 5305828704,
+          "lfs": {
+            "sha256": "45d05b88ccbfa0ea27208ea618d7f0749b2be040b457cfa661d37646ea39f207",
+            "size": 5305828704,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-xl-sft-BF16.gguf",
+          "blobId": "bdbf7a70a2957e1c06e830a1908453d66c0befbf",
+          "size": 9978530784,
+          "lfs": {
+            "sha256": "c998effb0c3b447202c49242fd9ebf55ea7afccf766d4b4dd4ecedaed92bcbbb",
+            "size": 9978530784,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-xl-sft-Q4_K_M.gguf",
+          "blobId": "0ca88a4c29549b00853c75458f9ba9952c57aca4",
+          "size": 2989922656,
+          "lfs": {
+            "sha256": "fa144d3ea8a892a11a43753070e40bb2105c5bfddb57c99d542fda22297bb1b5",
+            "size": 2989922656,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-xl-sft-Q5_K_M.gguf",
+          "blobId": "d481660d2df39891aee075a42cc960d6dc6d0349",
+          "size": 3527566432,
+          "lfs": {
+            "sha256": "e7c5fdfa5075d666def2585b76f6537bba478ceedc54eec4d041538ce2fe3842",
+            "size": 3527566432,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-xl-sft-Q6_K.gguf",
+          "blobId": "7233f314c0fd8b38beaafb97a3d56a140d000e15",
+          "size": 4098812960,
+          "lfs": {
+            "sha256": "b7af16f54b3181c5f0e4558410245cfa4d73dd2f0635cd7d14a76668fc49660c",
+            "size": 4098812960,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-xl-sft-Q8_0.gguf",
+          "blobId": "e25b374c226c03462d39a2a97ec17f3c261e2621",
+          "size": 5305828704,
+          "lfs": {
+            "sha256": "d7b06fadab214375ef5ebcfa44bf4a10489ea364b119f5b9ecbcd870408bdab9",
+            "size": 5305828704,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-xl-sftturbo50-BF16.gguf",
+          "blobId": "1d836c4f695a6f67493cb9565adc87c0fc58c9f9",
+          "size": 9978530816,
+          "lfs": {
+            "sha256": "aef16e967740eeb1f91e145504fe9699fb31c423759fd4bc190683e535f3ba2c",
+            "size": 9978530816,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-xl-sftturbo50-Q4_K_M.gguf",
+          "blobId": "a7de993185c6432671dde3b5c55533fce35f0cf3",
+          "size": 2989922720,
+          "lfs": {
+            "sha256": "7f7619d78037f9cfbe7b7816f758dc99f2841f48010da12eed732a8faef2eb0d",
+            "size": 2989922720,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-xl-sftturbo50-Q5_K_M.gguf",
+          "blobId": "6a5fc473acad44e3412ae782a59cfde4866f1a29",
+          "size": 3527566496,
+          "lfs": {
+            "sha256": "3d4db8b6ec02c1fd15889bb61be65ce474e3b291fa0ff53fe7be90cd819d3e6b",
+            "size": 3527566496,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-xl-sftturbo50-Q6_K.gguf",
+          "blobId": "e80001094ebd3ff1a2a361b0bd3aa7168fe277bd",
+          "size": 4098813024,
+          "lfs": {
+            "sha256": "d43bad21c85c7a250815367b4c5f7fafdf6b8f7d21f9f27d8a3c47171cf79e7f",
+            "size": 4098813024,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-xl-sftturbo50-Q8_0.gguf",
+          "blobId": "4a6c782795730e7062815e444b74ac9b7aeab955",
+          "size": 5305828768,
+          "lfs": {
+            "sha256": "ec6bef50f2aec3176aafa4836401394913f567ceb7a4d53a459948a8b5294e51",
+            "size": 5305828768,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-xl-turbo-BF16.gguf",
+          "blobId": "9160f9a7cf0fca083a884d658f3fa01ebd2b053c",
+          "size": 9978530816,
+          "lfs": {
+            "sha256": "10d445a71653a8fef9a16a8457d9fb66da432ac500b357cce028f36c489c1b63",
+            "size": 9978530816,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-xl-turbo-Q4_K_M.gguf",
+          "blobId": "88c9699efc6c3bcd88f694d211a945099745c545",
+          "size": 2989922688,
+          "lfs": {
+            "sha256": "475e60e8644b1f91eebc0cd25f24c060bed06e64a862b4e60ffafe634c740478",
+            "size": 2989922688,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-xl-turbo-Q5_K_M.gguf",
+          "blobId": "a45dae53c6a040a73cc79394b2b617bd13cefe9e",
+          "size": 3527566464,
+          "lfs": {
+            "sha256": "108dbf1b1a5cfe41c46b23ee7481a1c6f6d21f7254bed4ac15ff8f307df69d3d",
+            "size": 3527566464,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-xl-turbo-Q6_K.gguf",
+          "blobId": "a1ebfbd5862b200920a00b59c4c65076f4c1f6e2",
+          "size": 4098812992,
+          "lfs": {
+            "sha256": "e1f6665567e9bc0331b8dfd95c2b43a84e8bf114075c9b16abdd25ae97dc58fe",
+            "size": 4098812992,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "acestep-v15-xl-turbo-Q8_0.gguf",
+          "blobId": "7f31be6bc0c36ac217c2bf9c1a40823e47d4ab4a",
+          "size": 5305828736,
+          "lfs": {
+            "sha256": "4f1044fb646374fb5730e10f64325766883eb2fc02a643c1b403f2d61f39dc19",
+            "size": 5305828736,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "vae-BF16.gguf",
+          "blobId": "10a01a944349ba7fc42b53aefda89f8673000df7",
+          "size": 337420928,
+          "lfs": {
+            "sha256": "0599862ac5d15cd308e1d2e368373aea6c02e25ebd1737ad4a4562a0901b0ef8",
+            "size": 337420928,
+            "pointerSize": 134
+          }
+        }
+      ],
+      "spaces": [],
+      "createdAt": "2026-02-20T18:47:13.000Z",
+      "usedStorage": 220737965920
+    }
+  },
+  {
+    "release": "model-files-v1.1",
+    "asset": {
+      "url": "https://api.github.com/repos/thewh1teagle/kokoro-onnx/releases/assets/520133701",
+      "id": 520133701,
+      "node_id": "RA_kwDONlbsPc4fAJxF",
+      "name": "kokoro-v1.0.int8.onnx",
+      "label": "",
+      "uploader": {
+        "login": "thewh1teagle",
+        "id": 61390950,
+        "node_id": "MDQ6VXNlcjYxMzkwOTUw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/61390950?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/thewh1teagle",
+        "html_url": "https://github.com/thewh1teagle",
+        "followers_url": "https://api.github.com/users/thewh1teagle/followers",
+        "following_url": "https://api.github.com/users/thewh1teagle/following{/other_user}",
+        "gists_url": "https://api.github.com/users/thewh1teagle/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/thewh1teagle/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/thewh1teagle/subscriptions",
+        "organizations_url": "https://api.github.com/users/thewh1teagle/orgs",
+        "repos_url": "https://api.github.com/users/thewh1teagle/repos",
+        "events_url": "https://api.github.com/users/thewh1teagle/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/thewh1teagle/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "content_type": "application/octet-stream",
+      "state": "uploaded",
+      "size": 114119327,
+      "digest": "sha256:ae315a79b623f244700e4afb9246c46a26066782e049ba174bf3ba433970ee9c",
+      "download_count": 30366,
+      "created_at": "2026-08-18T23:55:30Z",
+      "updated_at": "2026-08-18T23:56:37Z",
+      "browser_download_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.int8.onnx"
+    }
+  },
+  {
+    "release": "model-files-v1.1",
+    "asset": {
+      "url": "https://api.github.com/repos/thewh1teagle/kokoro-onnx/releases/assets/520134664",
+      "id": 520134664,
+      "node_id": "RA_kwDONlbsPc4fAKAI",
+      "name": "voices-v1.0.bin",
+      "label": "",
+      "uploader": {
+        "login": "thewh1teagle",
+        "id": 61390950,
+        "node_id": "MDQ6VXNlcjYxMzkwOTUw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/61390950?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/thewh1teagle",
+        "html_url": "https://github.com/thewh1teagle",
+        "followers_url": "https://api.github.com/users/thewh1teagle/followers",
+        "following_url": "https://api.github.com/users/thewh1teagle/following{/other_user}",
+        "gists_url": "https://api.github.com/users/thewh1teagle/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/thewh1teagle/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/thewh1teagle/subscriptions",
+        "organizations_url": "https://api.github.com/users/thewh1teagle/orgs",
+        "repos_url": "https://api.github.com/users/thewh1teagle/repos",
+        "events_url": "https://api.github.com/users/thewh1teagle/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/thewh1teagle/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "content_type": "application/octet-stream",
+      "state": "uploaded",
+      "size": 28214398,
+      "digest": "sha256:bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+      "download_count": 141400,
+      "created_at": "2026-08-18T23:56:37Z",
+      "updated_at": "2026-08-18T23:56:44Z",
+      "browser_download_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin"
+    }
+  },
+  {
+    "release": "model-files-v1.0",
+    "asset": {
+      "url": "https://api.github.com/repos/thewh1teagle/kokoro-onnx/releases/assets/224416159",
+      "id": 224416159,
+      "node_id": "RA_kwDONlbsPc4NYFGf",
+      "name": "kokoro-v1.0.int8.onnx",
+      "label": null,
+      "uploader": {
+        "login": "thewh1teagle",
+        "id": 61390950,
+        "node_id": "MDQ6VXNlcjYxMzkwOTUw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/61390950?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/thewh1teagle",
+        "html_url": "https://github.com/thewh1teagle",
+        "followers_url": "https://api.github.com/users/thewh1teagle/followers",
+        "following_url": "https://api.github.com/users/thewh1teagle/following{/other_user}",
+        "gists_url": "https://api.github.com/users/thewh1teagle/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/thewh1teagle/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/thewh1teagle/subscriptions",
+        "organizations_url": "https://api.github.com/users/thewh1teagle/orgs",
+        "repos_url": "https://api.github.com/users/thewh1teagle/repos",
+        "events_url": "https://api.github.com/users/thewh1teagle/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/thewh1teagle/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "content_type": "application/octet-stream",
+      "state": "uploaded",
+      "size": 92361271,
+      "digest": null,
+      "download_count": 229857,
+      "created_at": "2025-01-28T21:49:37Z",
+      "updated_at": "2025-01-28T21:55:40Z",
+      "browser_download_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx"
+    }
+  },
+  {
+    "release": "model-files-v1.0",
+    "asset": {
+      "url": "https://api.github.com/repos/thewh1teagle/kokoro-onnx/releases/assets/227558528",
+      "id": 227558528,
+      "node_id": "RA_kwDONlbsPc4NkESA",
+      "name": "voices-v1.0.bin",
+      "label": "",
+      "uploader": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "content_type": "application/octet-stream",
+      "state": "uploaded",
+      "size": 28214398,
+      "digest": null,
+      "download_count": 1058577,
+      "created_at": "2025-02-09T06:23:00Z",
+      "updated_at": "2025-02-09T06:23:03Z",
+      "browser_download_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin"
+    }
+  }
+]

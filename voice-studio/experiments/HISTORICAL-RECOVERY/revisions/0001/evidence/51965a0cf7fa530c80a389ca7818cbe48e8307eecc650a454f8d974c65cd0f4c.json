@@ -1,0 +1,23 @@
+{
+  "python": "/opt/gnb-reading-voice/bin/python",
+  "python_version": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "pytest": "9.1.1",
+  "project": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio",
+  "software_only": true,
+  "speech_models": "fake only; no weights loaded",
+  "gpu_devices": "hidden",
+  "qt": "offscreen; media startup mocked only in UI fixtures",
+  "real_playback_tested": false,
+  "real_model_quality_tested": false,
+  "imageio_ffmpeg_discovery_shim": true,
+  "real_ffmpeg_executable": "/usr/lib/plagues-voice-studio/_internal/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v7.0.2",
+  "read_only_package_sources": [
+    "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/.venv/lib/python3.13/site-packages",
+    "/home/kaotickj/Documents/Codex/builds/plagues-voice-studio/plugins/dj-writer/.venv-linux-build/lib/python3.13/site-packages"
+  ],
+  "tests": [
+    "tests/test_narration_profile_ui.py",
+    "tests/test_clear_narration_acceptance.py"
+  ],
+  "pytest_exit_code": 0
+}

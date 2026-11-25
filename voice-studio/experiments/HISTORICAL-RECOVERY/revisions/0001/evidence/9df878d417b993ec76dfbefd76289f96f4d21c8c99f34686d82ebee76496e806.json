@@ -1,0 +1,189 @@
+{
+  "baseline_sha": "5b3ed5e7a811e7950820359a3b91ce45dcb810aa",
+  "baseline_tree": "b911e255b37b12db84f348bf29aa2ab7a08a58f5",
+  "version": "1.0.0rc1",
+  "candidate_path": "/home/kaotickj/Documents/Codex/2026-10-23/task-2/voice-studio-rc",
+  "branch": "codex/voice-studio-release-audit",
+  "ownership": {
+    "root": "release audit, Qwen cache readiness validation",
+    "voice_engine_audit": "tokenizer repair, operation coordination, engine/setup audit",
+    "voice_export_gate": "selective Export Library GUI acceptance port; completed",
+    "voice_local_qa": "isolated validation harness and evidence"
+  },
+  "confirmed_defects": [
+    {
+      "issue": "Multilingual tokenizer repair action disabled",
+      "status": "patched; actual Qt targeted tests pass under supported Python3.12"
+    },
+    {
+      "issue": "Qwen readiness accepts missing offline processor/tokenizer files",
+      "status": "patched; missing-file check/download cases fail before repair and pass after; supported3.12 full-suite pending"
+    },
+    {
+      "issue": "Cross-tab narration/model/engine/Bethesda operations can overlap",
+      "status": "patched; 24 entrypoint cases passed under supported3.12"
+    },
+    {
+      "issue": "Index default setup downloads shared checkpoints then readiness rejects them",
+      "status": "patched; 3 shared/local/missing cases passed supported3.12"
+    },
+    {
+      "issue": "Nano/Turbo wildcard download includes unused legacy s3gen weights",
+      "status": "allowlist patched; actual installed from_local loader uses meanflow; 2 fixture regressions failed before and pass after"
+    }
+  ],
+  "test_gap": {
+    "issue": "Frozen Export Library exact preview/copy/stale-clear gate absent",
+    "status": "new Export Library workflow passed real supported3.12 source-overlay GUI smoke; freshly frozen candidate still pending"
+  },
+  "ci": {
+    "windows": {
+      "run": 39868121743,
+      "sha": "5b3ed5e7a811e7950820359a3b91ce45dcb810aa",
+      "result": "build, isolated install/reinstall preservation, fresh installer runtime+GUI all succeeded; five artifacts still present"
+    },
+    "linux": {
+      "main_run": 39868121845,
+      "result": "build and Debian installer acceptance succeeded; fresh portable extraction cancelled during artifact download, startup skipped",
+      "prior_green_run": 39558162073,
+      "prior_sha": "1b906cb7756821f73f3948fa7fbf55eb24b0833c",
+      "identical_tree_to_main": true
+    }
+  },
+  "real_speech_evidence": {
+    "windows": "historical published RC tests for Nano, MultilingualV3, Qwen0.6+1.7B, Index2.5,Kokoro; not fresh candidate validation",
+    "linux": "installed-Kokoro CPU actual inference report from2026-10-21 retained; nativeMister/Mama Vulkan successful but separate plugins and does not validate Python host engines"
+  },
+  "pending_gates": [
+    "Supported Python3.12 source/frozen validation of new patches",
+    "Economical real clean-user model acquisition+load by supported engines, with approval/space plan; mocks/cache do not satisfy",
+    "Linux Chatterbox/Qwen/Index real engine+fresh optional runtime acceptance",
+    "Windows exact final revision CI/install/rollback/data-preservation after Actions capacity clears",
+    "IndexTTS complete graphical onboarding currently absent; user wants more automaticsetup",
+    "Bethesda real licensed-tool/in-game validation or explicit separate experimental scope",
+    "Final candidate human listening/workflow acceptance"
+  ],
+  "constraints": {
+    "pushes": "held; Actions artifact cleanup still requires specific batch approval, $0 budget; no new triggers",
+    "downloads": "no new model downloads approved",
+    "gpu": "no inference while security work active",
+    "production": "preserve installed app, plugins, settings, projects; no publication/tag/merge/release"
+  },
+  "proposed_scope": "Preserve existing1.0.0rc1 engine/product identity and supported Windows/Linux modes; repair reproduced blockers and complete setup/export/install acceptance; keep standalone DJ Writer and native voice plugins separately versioned; do not revive old0.3release metadata or imply nativeexperimental backends are integrated host engines",
+  "source_overlay_gui": {
+    "status": "passed",
+    "python": "3.12.15",
+    "qt": "6.11.0",
+    "method": "candidate owned source + existing installed frozen dependencies; no fresh package built",
+    "report": "voice-studio-evidence/qa/source-overlay-ui-312.json",
+    "environment_note": "restricted sandbox audio-server access blocked first attempt; normal authorized connection allowed identical offscreen test, no playback"
+  },
+  "workflow_local_change": "Linux workflow auto push/PR triggers removed locally; manual historical recovery retained. No push executed.",
+  "model_download_plan": {
+    "repository": "ResembleAI/chatterbox-nano",
+    "revision": "71ccd1d0081b430592cea481f4307e764e07bc64",
+    "metadata_url": "https://huggingface.co/api/models/ResembleAI/chatterbox-nano?blobs=true",
+    "metadata_bytes_read": 2899,
+    "old_catalog_bytes": 2998584368,
+    "patched_catalog_bytes": 1942099748,
+    "unused_legacy_file_bytes": 1056484620,
+    "proposed_disposable_budget_gib": 4,
+    "free_workspace_bytes_at_check": 86807982080,
+    "acquisition_and_load_executed": false,
+    "approval_needed": "bounded real model acquisition and coordinated sequential load/render; no model files fetched"
+  },
+  "onboarding_scope": {
+    "currently_automatic": "Chatterbox and Qwen model downloads through Model Manager; Qwen requires separate interpreter first; default Index shared path validation now repaired",
+    "currently_manual": "fresh optional runtime/dependency setup, Linux interpreter configuration, Index/Kokoro setup helpers; custom Index model directory lacks automatic host discovery",
+    "release_proposal": "explicit engine/model choice, existing asset/runtime detection, measured free-space preflight, consent before downloads/terms, cancellation/retry and actionable paths/errors; prove actual first-use setup before claiming automated installation"
+  },
+  "model_free_suite": {
+    "status": "passed",
+    "python": "3.12.15",
+    "passed": 342,
+    "skipped": 1,
+    "subtests_passed": 4,
+    "seconds": 11.43,
+    "junit": "qa/source-overlay-suite-312-final.xml",
+    "method": "Source overlay using existing installed dependencies, not fresh frozen package"
+  },
+  "candidate_commit": "2ca0f765b6c88a38d662e872d47b9012b08ffe4c",
+  "candidate_tree": "f47cc580a85d980395aef34f011afd57b6ae1f41",
+  "candidate_committed_locally": true,
+  "candidate_pushed": false,
+  "bethesda_current": {
+    "candidate_sha": "486d618ca016d22b4d433687faa595b5c297a3a1",
+    "python": "3.12.15",
+    "case_count": 65,
+    "module_counts": {
+      "tests.test_bethesda_export": 6,
+      "tests.test_bethesda_validation": 47,
+      "tests.test_bethesda_widget": 12
+    },
+    "actual": "Real FFmpeg input conversion using synthetic valid WAVs; real application FUZ reader/writer and preservation behavior; actual Qt widgets and handoff logic. One integration case executes Python stand-ins as external subprocesses.",
+    "simulated": "FaceFX, Fonix data, LIP content, WMAEncodeRS/xwmaencode encoded packets. Structural xWMA fixtures are not real codec audio.",
+    "not_verified": [
+      "Real FaceFXWrapper + licensed Fonix assets",
+      "Real WMAEncodeRS or Creation Kit xwmaencode conversion",
+      "Real LIP motion synchronization",
+      "Playable XWM/FUZ speech",
+      "Creation Kit or actual game playback/lip-sync"
+    ]
+  },
+  "focused_install_request": {
+    "status": "blocked_before_installer_execution",
+    "blocker": "sudo requires interactive administrator password; approval review permitted the command",
+    "installed_executable_unchanged": true,
+    "actual_installed_sha256": "4cfa499945024a0f48776e148f6f39fcb88f4d2b09ee6b808df1aa58f3411e25",
+    "focused_source_commit": "b072544b1326c0959b77654c406d9c969c00428b",
+    "prepared_payload_sha256": "7cfa834d73291f136bb471ac4d0fef10bc78ec815ff7e308ac79c1b56c58e9d1",
+    "focused_tests_passed": 53,
+    "frozen_gui": "passed",
+    "frozen_runtime": "passed with writable private XDG cache",
+    "rollback_rehearsal": "passed in workspace; production backup created and verified by installer before replacement",
+    "run_locally": "sudo /usr/bin/python3 /home/kaotickj/Documents/Codex/2026-10-23/task-2/voice-studio-evidence/install_focused_fixes.py --install",
+    "rollback": "same command with --rollback",
+    "user_app_restarted": false,
+    "inference_or_playback": false
+  },
+  "wiki": {
+    "target": "native GitHub Wiki",
+    "draft": "/home/kaotickj/Documents/Codex/2026-10-23/task-6/draft/wiki",
+    "published": false,
+    "needs_reconciliation_with_local_commit": false,
+    "reconciled_local_draft_files": 8,
+    "archive_and_library_refreshed": false
+  },
+  "platform_gating": {
+    "source_commit": "2ca0f765b6c88a38d662e872d47b9012b08ffe4c",
+    "targeted_unique_tests_passed": 121,
+    "source_gui": "passed under Python3.12",
+    "fresh_package": false,
+    "native_windows_tested": false,
+    "real_external_tools_tested": false,
+    "focused_install_payload_unchanged": true
+  },
+  "usage_latest": {
+    "weekly_used_percent": 26,
+    "weekly_remaining_percent": 74,
+    "reset_unix": 1793394064
+  },
+  "remaining_gates_plan": "plans/REMAINING_RELEASE_GATES.md",
+  "discovery_followup": {
+    "observed_utc": "2026-10-23T22:37:56.769461+00:00",
+    "managed_interpreter": "/home/kaotickj/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3.12",
+    "managed_python_version": "3.12.14",
+    "complete_pinned_build_environment": false,
+    "isolated_env_plan": "plans/ISOLATED_LINUX_BUILD_PLAN.md",
+    "additional_qwen_interpreter_candidate": "/opt/gnb-reading-voice/bin/python",
+    "additional_qwen_model_variant": "custom_voice; incompatible with host Base cloning API",
+    "index_candidate_found_in_bounded_search": false,
+    "dj_canonical_preset_path_unavailable": true,
+    "dj_active_runtime_override_state": "unknown; running host environment and context storage not inspected",
+    "managed_runtime_mutated": false,
+    "dependency_or_model_downloads": false,
+    "source_mutations": false,
+    "app_restarted": false,
+    "docker_image_inventory": "OS permission denied on /var/run/docker.sock; no retry/container/pull"
+  }
+}

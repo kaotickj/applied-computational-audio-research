@@ -1,0 +1,110 @@
+........................................................................ [  7%]
+........................................................................ [ 15%]
+........................................................................ [ 23%]
+....................................................... [ 29%]
+........................................................................ [ 37%]
+........................................................................ [ 45%]
+............................................s........................... [ 53%]
+........................................................................ [ 61%]
+........................................................................ [ 68%]
+........................................................................ [ 76%]
+.....................FF................................................. [ 84%]
+........................................................................ [ 92%]
+...................................ss................................    [100%]
+=================================== FAILURES ===================================
+____________ test_shared_checkpoints_ignore_legacy_gpu_lock[False] _____________
+
+inputs = {'destination': PosixPath('/tmp/sync-batch4/voice-integrated-tests/test_shared_checkpoints_ignore0/stage with spaces')...python': '/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/.venv-linux-build/bin/python', ...}
+tmp_path = PosixPath('/tmp/sync-batch4/voice-integrated-tests/test_shared_checkpoints_ignore0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f05a04812b0>
+explicit = False
+
+    @pytest.mark.parametrize('explicit', [False, True])
+    def test_shared_checkpoints_ignore_legacy_gpu_lock(inputs, tmp_path, monkeypatch, explicit):
+        (inputs['index_repo'] / 'checkpoints/config.yaml').unlink()
+        shared = tmp_path / 'shared checkpoints'
+        shared.mkdir()
+        (shared / 'config.yaml').write_text('model config')
+        lock = tmp_path / 'missing legacy gpu.lock'
+        monkeypatch.setenv('PVS_GPU_LOCK', str(lock))
+        options = dict(inputs)
+        if explicit:
+            options['index_checkpoints'] = shared
+        else:
+            monkeypatch.setenv('PLAGUED_INDEX_CHECKPOINTS', str(shared))
+>       config = staging.stage(**options)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_speak_as_launchers.py:102: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+destination = PosixPath('/tmp/sync-batch4/voice-integrated-tests/test_shared_checkpoints_ignore0/stage with spaces')
+index_runtime = PosixPath('/tmp/sync-batch4/voice-integrated-tests/test_shared_checkpoints_ignore0/dependencies with spaces/recovered runtime')
+index_repo = PosixPath('/tmp/sync-batch4/voice-integrated-tests/test_shared_checkpoints_ignore0/dependencies with spaces/index repository')
+chatterbox_python = '/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/.venv-linux-build/bin/python'
+chatterbox_overlay = PosixPath('/tmp/sync-batch4/voice-integrated-tests/test_shared_checkpoints_ignore0/dependencies with spaces/chatterbox overlay')
+whisper_bin = PosixPath('/tmp/sync-batch4/voice-integrated-tests/test_shared_checkpoints_ignore0/dependencies with spaces/whisper bin')
+whisper_model = PosixPath('/tmp/sync-batch4/voice-integrated-tests/test_shared_checkpoints_ignore0/dependencies with spaces/whisper model.bin')
+ui_python = '/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/.venv-linux-build/bin/python'
+source_root = PosixPath('/tmp/sync-batch4/voice-integrated-tests/test_shared_checkpoints_ignore0/dependencies with spaces/studio source')
+fast_asr_python = None, fast_asr_site = None, fast_asr_model = None
+
+    def stage(destination, index_runtime, index_repo, chatterbox_python, chatterbox_overlay,
+              whisper_bin, whisper_model, ui_python, source_root,
+              fast_asr_python=None, fast_asr_site=None, fast_asr_model=None):
+        destination = Path(destination).resolve()
+        if destination.exists():
+            raise ValueError('Choose a new staging directory; existing files are never overwritten.')
+        index_runtime, index_repo = Path(index_runtime).resolve(), Path(index_repo).resolve()
+        whisper_bin = Path(whisper_bin).resolve()
+        dependencies = dict(index_python=str(index_runtime/'python/bin/python3.11'),
+            index_site=str(index_runtime/'.venv/lib/python3.11/site-packages'),
+            index_repo=str(index_repo), chatterbox_python=str(Path(chatterbox_python).absolute()),
+            chatterbox_overlay=str(Path(chatterbox_overlay).resolve()),
+            whisper_bin=str(whisper_bin), whisper_model=str(Path(whisper_model).resolve()),
+            ui_python=str(Path(ui_python).absolute()), source_root=str(Path(source_root).resolve()))
+        fast = (fast_asr_python, fast_asr_site, fast_asr_model)
+        if any(fast):
+            if not all(fast):
+                raise ValueError('Fast English ASR requires all three existing Python, site and model paths.')
+            dependencies.update(fast_asr_python=str(Path(fast_asr_python).absolute()),
+                                fast_asr_site=str(Path(fast_asr_site).resolve()),
+                                fast_asr_model=str(Path(fast_asr_model).resolve()))
+        for value in dependencies.values():
+            if not Path(value).exists():
+                raise ValueError('Missing local dependency: ' + value)
+        for file in (whisper_bin/'whisper-cli', whisper_bin/'libwhisper.so.1', index_repo/'checkpoints/config.yaml'):
+            if not file.is_file():
+>               raise ValueError('Missing local dependency: ' + str(file))
+E               ValueError: Missing local dependency: /tmp/sync-batch4/voice-integrated-tests/test_shared_checkpoints_ignore0/dependencies with spaces/index repository/checkpoints/config.yaml
+
+scripts/stage_speak_as_launchers.py:35: ValueError
+_____________ test_shared_checkpoints_ignore_legacy_gpu_lock[True] _____________
+
+inputs = {'destination': PosixPath('/tmp/sync-batch4/voice-integrated-tests/test_shared_checkpoints_ignore1/stage with spaces')...python': '/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/.venv-linux-build/bin/python', ...}
+tmp_path = PosixPath('/tmp/sync-batch4/voice-integrated-tests/test_shared_checkpoints_ignore1')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f05a0480ef0>
+explicit = True
+
+    @pytest.mark.parametrize('explicit', [False, True])
+    def test_shared_checkpoints_ignore_legacy_gpu_lock(inputs, tmp_path, monkeypatch, explicit):
+        (inputs['index_repo'] / 'checkpoints/config.yaml').unlink()
+        shared = tmp_path / 'shared checkpoints'
+        shared.mkdir()
+        (shared / 'config.yaml').write_text('model config')
+        lock = tmp_path / 'missing legacy gpu.lock'
+        monkeypatch.setenv('PVS_GPU_LOCK', str(lock))
+        options = dict(inputs)
+        if explicit:
+            options['index_checkpoints'] = shared
+        else:
+            monkeypatch.setenv('PLAGUED_INDEX_CHECKPOINTS', str(shared))
+>       config = staging.stage(**options)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: stage() got an unexpected keyword argument 'index_checkpoints'
+
+tests/test_speak_as_launchers.py:102: TypeError
+=========================== short test summary info ============================
+FAILED tests/test_speak_as_launchers.py::test_shared_checkpoints_ignore_legacy_gpu_lock[False]
+FAILED tests/test_speak_as_launchers.py::test_shared_checkpoints_ignore_legacy_gpu_lock[True]
+2 failed, 911 passed, 3 skipped, 17 subtests passed in 53.73s

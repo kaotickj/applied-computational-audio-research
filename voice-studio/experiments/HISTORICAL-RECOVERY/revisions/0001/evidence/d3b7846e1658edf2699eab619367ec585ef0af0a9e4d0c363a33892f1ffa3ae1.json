@@ -1,0 +1,759 @@
+{
+  "observed_utc": "2026-10-23T22:21:41.709955+00:00",
+  "method": "stat/path/config/distribution metadata only; no model contents hashed/read, imports, inference, acquisition or changes",
+  "source_revisions": {
+    "full_candidate": "486d618ca016d22b4d433687faa595b5c297a3a1",
+    "focused_candidate": "b072544b1326c0959b77654c406d9c969c00428b"
+  },
+  "claim_limit": "File layout and metadata presence do not prove checkpoint integrity or actual loading.",
+  "host_chatterbox_models": [
+    {
+      "key": "nano",
+      "label": "Chatterbox Nano",
+      "repo": "ResembleAI/chatterbox-nano",
+      "directory": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/nano",
+      "required_file_layout_present": true,
+      "required_files": [
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/nano/ve.safetensors",
+          "exists": true,
+          "symlink": false,
+          "bytes": 5695784,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/nano/t3_nano_v1.safetensors",
+          "exists": true,
+          "symlink": false,
+          "bytes": 869899204,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/nano/s3gen_meanflow.safetensors",
+          "exists": true,
+          "symlink": false,
+          "bytes": 1064875036,
+          "regular_file": true,
+          "directory": false
+        }
+      ],
+      "all_files": [
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/nano/added_tokens.json",
+          "exists": true,
+          "symlink": false,
+          "bytes": 418,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/nano/conds.pt",
+          "exists": true,
+          "symlink": false,
+          "bytes": 169454,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/nano/merges.txt",
+          "exists": true,
+          "symlink": false,
+          "bytes": 456318,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/nano/s3gen.safetensors",
+          "exists": true,
+          "symlink": false,
+          "bytes": 1056484620,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/nano/s3gen_meanflow.safetensors",
+          "exists": true,
+          "symlink": false,
+          "bytes": 1064875036,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/nano/special_tokens_map.json",
+          "exists": true,
+          "symlink": false,
+          "bytes": 470,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/nano/t3_nano_v1.safetensors",
+          "exists": true,
+          "symlink": false,
+          "bytes": 869899204,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/nano/tokenizer_config.json",
+          "exists": true,
+          "symlink": false,
+          "bytes": 3878,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/nano/ve.safetensors",
+          "exists": true,
+          "symlink": false,
+          "bytes": 5695784,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/nano/vocab.json",
+          "exists": true,
+          "symlink": false,
+          "bytes": 999186,
+          "regular_file": true,
+          "directory": false
+        }
+      ],
+      "existing_directory_bytes": 2998584368,
+      "full_candidate_pattern_names": [
+        "ve.safetensors",
+        "t3_nano_v1.safetensors",
+        "s3gen_meanflow.safetensors",
+        "*.json",
+        "*.txt",
+        "*.pt",
+        "*.model"
+      ],
+      "actual_load_tested_in_this_inventory": false
+    },
+    {
+      "key": "turbo",
+      "label": "Chatterbox Turbo",
+      "repo": "ResembleAI/chatterbox-turbo",
+      "directory": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/turbo",
+      "required_file_layout_present": true,
+      "required_files": [
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/turbo/ve.safetensors",
+          "exists": true,
+          "symlink": false,
+          "bytes": 5695784,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/turbo/t3_turbo_v1.safetensors",
+          "exists": true,
+          "symlink": false,
+          "bytes": 1915480052,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/turbo/s3gen_meanflow.safetensors",
+          "exists": true,
+          "symlink": false,
+          "bytes": 1064875036,
+          "regular_file": true,
+          "directory": false
+        }
+      ],
+      "all_files": [
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/turbo/added_tokens.json",
+          "exists": true,
+          "symlink": false,
+          "bytes": 418,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/turbo/conds.pt",
+          "exists": true,
+          "symlink": false,
+          "bytes": 169454,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/turbo/merges.txt",
+          "exists": true,
+          "symlink": false,
+          "bytes": 456318,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/turbo/s3gen.safetensors",
+          "exists": true,
+          "symlink": false,
+          "bytes": 1056484620,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/turbo/s3gen_meanflow.safetensors",
+          "exists": true,
+          "symlink": false,
+          "bytes": 1064875036,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/turbo/special_tokens_map.json",
+          "exists": true,
+          "symlink": false,
+          "bytes": 470,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/turbo/t3_turbo_v1.safetensors",
+          "exists": true,
+          "symlink": false,
+          "bytes": 1915480052,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/turbo/tokenizer_config.json",
+          "exists": true,
+          "symlink": false,
+          "bytes": 3878,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/turbo/ve.safetensors",
+          "exists": true,
+          "symlink": false,
+          "bytes": 5695784,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/turbo/vocab.json",
+          "exists": true,
+          "symlink": false,
+          "bytes": 999186,
+          "regular_file": true,
+          "directory": false
+        }
+      ],
+      "existing_directory_bytes": 4044165216,
+      "full_candidate_pattern_names": [
+        "ve.safetensors",
+        "t3_turbo_v1.safetensors",
+        "s3gen_meanflow.safetensors",
+        "*.json",
+        "*.txt",
+        "*.pt",
+        "*.model"
+      ],
+      "actual_load_tested_in_this_inventory": false
+    },
+    {
+      "key": "english",
+      "label": "Chatterbox Original English",
+      "repo": "ResembleAI/chatterbox",
+      "directory": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/english",
+      "required_file_layout_present": true,
+      "required_files": [
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/english/ve.safetensors",
+          "exists": true,
+          "symlink": false,
+          "bytes": 5695784,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/english/t3_cfg.safetensors",
+          "exists": true,
+          "symlink": false,
+          "bytes": 2129653744,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/english/s3gen.safetensors",
+          "exists": true,
+          "symlink": false,
+          "bytes": 1056484620,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/english/tokenizer.json",
+          "exists": true,
+          "symlink": false,
+          "bytes": 25470,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/english/conds.pt",
+          "exists": true,
+          "symlink": false,
+          "bytes": 107374,
+          "regular_file": true,
+          "directory": false
+        }
+      ],
+      "all_files": [
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/english/conds.pt",
+          "exists": true,
+          "symlink": false,
+          "bytes": 107374,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/english/s3gen.safetensors",
+          "exists": true,
+          "symlink": false,
+          "bytes": 1056484620,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/english/t3_cfg.safetensors",
+          "exists": true,
+          "symlink": false,
+          "bytes": 2129653744,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/english/tokenizer.json",
+          "exists": true,
+          "symlink": false,
+          "bytes": 25470,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/english/ve.safetensors",
+          "exists": true,
+          "symlink": false,
+          "bytes": 5695784,
+          "regular_file": true,
+          "directory": false
+        }
+      ],
+      "existing_directory_bytes": 3191966992,
+      "full_candidate_pattern_names": [
+        "ve.safetensors",
+        "t3_cfg.safetensors",
+        "s3gen.safetensors",
+        "tokenizer.json",
+        "conds.pt"
+      ],
+      "actual_load_tested_in_this_inventory": false
+    },
+    {
+      "key": "multilingual-v3",
+      "label": "Chatterbox Multilingual V3",
+      "repo": "ResembleAI/chatterbox",
+      "directory": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/multilingual-v3",
+      "required_file_layout_present": true,
+      "required_files": [
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/multilingual-v3/ve.pt",
+          "exists": true,
+          "symlink": false,
+          "bytes": 5698626,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/multilingual-v3/s3gen.pt",
+          "exists": true,
+          "symlink": false,
+          "bytes": 1057165844,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/multilingual-v3/conds.pt",
+          "exists": true,
+          "symlink": false,
+          "bytes": 107374,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/multilingual-v3/t3_mtl23ls_v3.safetensors",
+          "exists": true,
+          "symlink": false,
+          "bytes": 2143989928,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/multilingual-v3/grapheme_mtl_merged_expanded_v1.json",
+          "exists": true,
+          "symlink": false,
+          "bytes": 69989,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/multilingual-v3/Cangjie5_TC.json",
+          "exists": true,
+          "symlink": false,
+          "bytes": 1920163,
+          "regular_file": true,
+          "directory": false
+        }
+      ],
+      "all_files": [
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/multilingual-v3/Cangjie5_TC.json",
+          "exists": true,
+          "symlink": false,
+          "bytes": 1920163,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/multilingual-v3/conds.pt",
+          "exists": true,
+          "symlink": false,
+          "bytes": 107374,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/multilingual-v3/grapheme_mtl_merged_expanded_v1.json",
+          "exists": true,
+          "symlink": false,
+          "bytes": 69989,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/multilingual-v3/s3gen.pt",
+          "exists": true,
+          "symlink": false,
+          "bytes": 1057165844,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/multilingual-v3/t3_mtl23ls_v3.safetensors",
+          "exists": true,
+          "symlink": false,
+          "bytes": 2143989928,
+          "regular_file": true,
+          "directory": false
+        },
+        {
+          "path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/multilingual-v3/ve.pt",
+          "exists": true,
+          "symlink": false,
+          "bytes": 5698626,
+          "regular_file": true,
+          "directory": false
+        }
+      ],
+      "existing_directory_bytes": 3208951924,
+      "full_candidate_pattern_names": [
+        "ve.pt",
+        "s3gen.pt",
+        "conds.pt",
+        "t3_mtl23ls_v3.safetensors",
+        "grapheme_mtl_merged_expanded_v1.json",
+        "Cangjie5_TC.json"
+      ],
+      "actual_load_tested_in_this_inventory": false
+    }
+  ],
+  "multilingual_tokenizer": {
+    "directory": "/home/kaotickj/.local/share/PlaguedAI/models/tokenizers/pkuseg/spacy_ontonotes",
+    "files": [
+      {
+        "path": "/home/kaotickj/.local/share/PlaguedAI/models/tokenizers/pkuseg/spacy_ontonotes/features.msgpack",
+        "exists": true,
+        "symlink": false,
+        "bytes": 22685181,
+        "regular_file": true,
+        "directory": false
+      },
+      {
+        "path": "/home/kaotickj/.local/share/PlaguedAI/models/tokenizers/pkuseg/spacy_ontonotes/weights.npz",
+        "exists": true,
+        "symlink": false,
+        "bytes": 37508754,
+        "regular_file": true,
+        "directory": false
+      },
+      {
+        "path": "/home/kaotickj/.local/share/PlaguedAI/models/tokenizers/pkuseg/spacy_ontonotes/source.json",
+        "exists": true,
+        "symlink": false,
+        "bytes": 446,
+        "regular_file": true,
+        "directory": false
+      }
+    ],
+    "hashes_not_rechecked": true
+  },
+  "optional_saved_paths": {
+    "qwen3": {
+      "python": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/apps/dj-writer/ai_studio.json",
+      "repo": ""
+    },
+    "index25": {
+      "python": "",
+      "repo": ""
+    },
+    "kokoro": {
+      "python": "/opt/gnb-voice/bin/python",
+      "model_dir": "/var/lib/gnb-voice"
+    }
+  },
+  "qwen_status": {
+    "saved_python": {
+      "path": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/apps/dj-writer/ai_studio.json",
+      "exists": false,
+      "symlink": false
+    },
+    "saved_python_points_to_json_not_interpreter": true,
+    "expected_shared_python_runtime_directory": {
+      "path": "/home/kaotickj/.local/share/PlaguedAI/runtimes/python",
+      "exists": false,
+      "symlink": false
+    },
+    "known_python_model_cache_repositories_found": [],
+    "known_upstream_cache_roots": [
+      {
+        "path": "/home/kaotickj/.cache/huggingface/hub",
+        "exists": true,
+        "symlink": false,
+        "bytes": 4096,
+        "regular_file": false,
+        "directory": true
+      },
+      {
+        "path": "/home/kaotickj/.local/share/PlaguedAI/models/huggingface/hub",
+        "exists": false,
+        "symlink": false
+      }
+    ],
+    "current_configuration_usable": false
+  },
+  "index_status": {
+    "python_configured": false,
+    "repository_configured": false,
+    "shared_checkpoint_root": {
+      "path": "/home/kaotickj/.local/share/PlaguedAI/models/index-tts/2.5",
+      "exists": false,
+      "symlink": false
+    },
+    "current_configuration_usable": false
+  },
+  "kokoro_status": {
+    "python": {
+      "path": "/opt/gnb-voice/bin/python",
+      "exists": true,
+      "symlink": true,
+      "link_target": "python3",
+      "bytes": 6832784,
+      "regular_file": true,
+      "directory": false
+    },
+    "python_resolved_path": "/usr/bin/python3.13",
+    "interpreter_executable_bit": true,
+    "pyvenv_cfg": "home = /usr/bin\ninclude-system-site-packages = false\nversion = 3.13.5\nexecutable = /usr/bin/python3.13\ncommand = /usr/bin/python3 -m venv /opt/gnb-voice\n",
+    "distribution_metadata": [
+      {
+        "Name": "kokoro-onnx",
+        "Version": "0.6.1",
+        "Requires-Python": "<3.14,>=3.10"
+      },
+      {
+        "Name": "onnxruntime",
+        "Version": "1.31.0",
+        "Requires-Python": ">=3.11"
+      },
+      {
+        "Name": "soundfile",
+        "Version": "0.14.0",
+        "Requires-Python": ">=3.10"
+      },
+      {
+        "Name": "numpy",
+        "Version": "2.5.4",
+        "Requires-Python": ">=3.12"
+      }
+    ],
+    "models": [
+      {
+        "path": "/var/lib/gnb-voice/kokoro-v1.0.int8.onnx",
+        "exists": true,
+        "symlink": false,
+        "bytes": 114119327,
+        "regular_file": true,
+        "directory": false
+      },
+      {
+        "path": "/var/lib/gnb-voice/voices-v1.0.bin",
+        "exists": true,
+        "symlink": false,
+        "bytes": 28214398,
+        "regular_file": true,
+        "directory": false
+      }
+    ],
+    "metadata_compatible_with_configured_python": true,
+    "imports_not_run_now": true,
+    "historical_frozen_cpu_acceptance_report": "/home/kaotickj/Documents/Codex/builds/voice-studio-artifacts/validation/installed-kokoro-self-test.json",
+    "fresh_candidate_acceptance_not_established": true
+  },
+  "separate_native_dj_plugins": [
+    {
+      "id": "mama-mire-vulkan",
+      "engine_family": "qwen3_tts",
+      "backend": "vulkan",
+      "model_directory": {
+        "path": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/models/native-audio/qwen-tts-0.6B",
+        "exists": false,
+        "symlink": false
+      },
+      "native_binary": {
+        "path": "/home/kaotickj/.local/share/PlaguedAI/apps/voice-studio/plugins/mama-mire-vulkan/audiocpp_cli",
+        "exists": true,
+        "symlink": false,
+        "bytes": 64953720,
+        "regular_file": true,
+        "directory": false
+      },
+      "conditioning_reference": {
+        "path": "/home/kaotickj/.local/share/PlaguedAI/apps/voice-studio/plugins/mama-mire-vulkan/conditioning-reference.wav",
+        "exists": true,
+        "symlink": false,
+        "bytes": 472878,
+        "regular_file": true,
+        "directory": false
+      },
+      "upstream_python_checkpoint_compatibility_verified": false,
+      "current_model_path_usable": false
+    },
+    {
+      "id": "mister-plague-vulkan",
+      "engine_family": "qwen3_tts",
+      "backend": "vulkan",
+      "model_directory": {
+        "path": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/models/native-audio/qwen-tts-0.6B",
+        "exists": false,
+        "symlink": false
+      },
+      "native_binary": {
+        "path": "/home/kaotickj/.local/share/PlaguedAI/apps/voice-studio/plugins/mister-plague-vulkan/audiocpp_cli",
+        "exists": true,
+        "symlink": false,
+        "bytes": 64953720,
+        "regular_file": true,
+        "directory": false
+      },
+      "conditioning_reference": {
+        "path": "/home/kaotickj/.local/share/PlaguedAI/apps/voice-studio/plugins/mister-plague-vulkan/conditioning-reference.wav",
+        "exists": true,
+        "symlink": false,
+        "bytes": 4006170,
+        "regular_file": true,
+        "directory": false
+      },
+      "upstream_python_checkpoint_compatibility_verified": false,
+      "current_model_path_usable": false
+    }
+  ],
+  "previous_windows_model_drive": {
+    "path": "/media/kaotickj/A6D66C5AD66C2CAD",
+    "directory_exists": false,
+    "mountpoint_present": false,
+    "status": "absent/unmounted in this observation; not proof files were deleted"
+  },
+  "disk_snapshots": [
+    {
+      "path": "/home/kaotickj/Documents/Codex/2026-10-23/task-2",
+      "total_bytes": 932583014400,
+      "used_bytes": 798444998656,
+      "available_bytes": 86689951744,
+      "available_gib": 80.74
+    },
+    {
+      "path": "/home/kaotickj/.local/share/PlaguedAI",
+      "total_bytes": 932583014400,
+      "used_bytes": 798444998656,
+      "available_bytes": 86689951744,
+      "available_gib": 80.74
+    },
+    {
+      "path": "/var/lib/gnb-voice",
+      "total_bytes": 932583014400,
+      "used_bytes": 798444998656,
+      "available_bytes": 86689951744,
+      "available_gib": 80.74
+    },
+    {
+      "path": "/media/kaotickj/My Passport",
+      "device": "/dev/sdd1",
+      "filesystem": "ntfs3",
+      "total_bytes": 5000945201152,
+      "used_bytes": 4950393212928,
+      "available_bytes": 50551988224,
+      "available_gib": 47.08,
+      "acquisition_target_authorized": false
+    },
+    {
+      "path": "/media/kaotickj/Voice-Recovery-4TB",
+      "device": "/dev/sdc2",
+      "filesystem": "fuseblk",
+      "total_bytes": 4000734769152,
+      "used_bytes": 3997553979392,
+      "available_bytes": 3180789760,
+      "available_gib": 2.96,
+      "acquisition_target_authorized": false
+    },
+    {
+      "path": "/media/kaotickj/Seagate-Recovery-4TB",
+      "device": "/dev/sda2",
+      "filesystem": "fuseblk",
+      "total_bytes": 4000768323584,
+      "used_bytes": 3562384826368,
+      "available_bytes": 438383497216,
+      "available_gib": 408.28,
+      "acquisition_target_authorized": false
+    }
+  ],
+  "nano_acquisition_planning": {
+    "full_candidate": {
+      "commit": "486d618ca016d22b4d433687faa595b5c297a3a1",
+      "payload_bytes": 1942099748,
+      "payload_gib": 1.809,
+      "planning_allowance_gib": 4,
+      "has_nano_filename_allowlist": true
+    },
+    "focused_candidate": {
+      "commit": "b072544b1326c0959b77654c406d9c969c00428b",
+      "payload_bytes": 2998584368,
+      "payload_gib": 2.793,
+      "planning_allowance_gib": 6,
+      "has_nano_filename_allowlist": false
+    },
+    "existing_nano_directory_bytes": 2998584368,
+    "allowance_is_planning_not_enforced_quota": true,
+    "fresh_acquisition_authorized": false,
+    "inference_authorized_by_this_task": false
+  }
+}
