@@ -6,3 +6,10 @@
 - Recorded research scope, repository identities, publication restrictions, data retention policy and methodological standards.
 - Added provisional status summaries; primary records and reproduction scripts remain to be imported.
 - No new experiment executed, no publication made, no audio deleted, and no application repository modified.
+
+## 2026-11-25 — cross-repository synchronization policy
+
+- Verified Voice Studio repository ID 1421759542 and public visibility.
+- Made academic synchronization mandatory alongside application maintenance for both projects.
+- Established commit traceability, pending-sync reporting and public/private disclosure boundaries.
+- No application repository modified; no historical evidence imported and no background service installed.

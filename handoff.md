@@ -6,7 +6,7 @@ Updated 2026-11-25. This file is the authoritative research-program continuation
 
 Principal researcher: Kaotick Jay. Research repository: https://github.com/kaotickj/applied-computational-audio-research (ID 1472274998, private, main). Keep private until explicit owner authorization. Read AGENTS.md and PUBLICATION_POLICY.md before any changes.
 
-Broadcast Station source: https://github.com/kaotickj/plagues-broadcast-station-handy (ID 1471026644). Original public repository https://github.com/kaotickj/plagues-broadcast-station is prohibited for Handy development. A separate recovery integration was in progress; this research initialization does not change either application. Voice Studio source repository and canonical local checkout need verification.
+Broadcast Station source: https://github.com/kaotickj/plagues-broadcast-station-handy (ID 1471026644). Original public repository https://github.com/kaotickj/plagues-broadcast-station is prohibited for Handy development. A separate recovery integration was in progress; this research initialization does not change either application. Voice Studio source: https://github.com/kaotickj/plagues-voice-studio (ID 1421759542, public, default main); active development branch and local checkout need verification.
 
 ## Scope
 
@@ -36,3 +36,7 @@ Debian 13; AMD Radeon RX 7600 XT; ROCm 7.1. Independent GPU safety thresholds: p
 ## Maintenance
 
 For every meaningful milestone, update this file and CHANGELOG.md with exact source references, status, commands, results, blockers, deviations and next actions. Keep the working application handoffs distinct. No dependence on chat history should remain after the evidence migration. Do not claim records have been imported until they actually exist here.
+
+## Standing synchronization requirement (2026-11-25)
+
+Follow [SYNCHRONIZATION.md](SYNCHRONIZATION.md). Every research milestone from both projects must be synchronized into this private academic repository while continuing to maintain the respective application repositories. Record failures, evidence, application revisions, research revisions and pending legs. No unpublished findings may be pushed to public Voice Studio. Historical imports are still pending. Application recovery branch heads were not modified when this policy was adopted, to avoid disrupting the ongoing local reconciliation.

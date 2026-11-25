@@ -23,3 +23,7 @@ The intended outputs are a comprehensive academic monograph and two focused rese
 - [Change history](CHANGELOG.md): milestones.
 
 This private repository is not the production application repository. Research does not imply authorization to deploy experimental classifiers or modify other repositories.
+
+## Cross-project synchronization
+
+All research from both application projects must be kept synchronized here, in addition to maintaining their own repositories. See [SYNCHRONIZATION.md](SYNCHRONIZATION.md) for the mandatory workflow and privacy boundaries.
