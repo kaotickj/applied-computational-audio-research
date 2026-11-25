@@ -1,0 +1,57 @@
+{
+  "experiment": 32,
+  "prepared_recordings": 80,
+  "instrumentals": 50,
+  "vocal_controls": 20,
+  "archive_integrity_verified": true,
+  "independent_labels_verified": false,
+  "runtimes": [
+    {
+      "python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+      "returncode": 0,
+      "output": "{\"demucs\": false, \"torch\": true, \"torchaudio\": true, \"numpy\": true, \"onnxruntime\": true, \"ai_edge_litert\": false}",
+      "error": ""
+    },
+    {
+      "python": "/opt/gnb-reading-voice/bin/python",
+      "returncode": 0,
+      "output": "{\"demucs\": false, \"torch\": true, \"torchaudio\": true, \"numpy\": true, \"onnxruntime\": true, \"ai_edge_litert\": false}",
+      "error": ""
+    },
+    {
+      "python": "/home/kaotickj/.local/share/music-benchmark/venv/bin/python",
+      "returncode": 0,
+      "output": "{\"demucs\": false, \"torch\": true, \"torchaudio\": true, \"numpy\": true, \"onnxruntime\": true, \"ai_edge_litert\": false}",
+      "error": ""
+    },
+    {
+      "python": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/user-data-plague-radio/model-setup/versions/quality-5e8a362920674aab9a8d97bd63a589c5/runtime/bin/python",
+      "returncode": 0,
+      "output": "{\"demucs\": true, \"torch\": true, \"torchaudio\": true, \"numpy\": true, \"onnxruntime\": true, \"ai_edge_litert\": false}",
+      "error": ""
+    },
+    {
+      "python": "/home/kaotickj/.local/share/lyrics-research/yamnet/venv/bin/python",
+      "returncode": 0,
+      "output": "{\"demucs\": false, \"torch\": false, \"torchaudio\": false, \"numpy\": true, \"onnxruntime\": false, \"ai_edge_litert\": true}",
+      "error": ""
+    }
+  ],
+  "separation_checkpoints": [
+    {
+      "path": "/srv/ai/models/transcription/htdemucs/955717e8-8726e21a.th",
+      "bytes": 84141911
+    },
+    {
+      "path": "/srv/ai/models/transcription/htdemucs/model.safetensors",
+      "bytes": 167993600
+    },
+    {
+      "path": "/srv/ai/models/transcription/htdemucs/spec.json",
+      "bytes": 1734
+    }
+  ],
+  "yamnet_exists": true,
+  "yamnet_sha256": "4d8b4a53282dc83ef04e3e7dbc4fbc98082e34e44ed798e16c3a0cdd4c584faf",
+  "inference_performed": false
+}
