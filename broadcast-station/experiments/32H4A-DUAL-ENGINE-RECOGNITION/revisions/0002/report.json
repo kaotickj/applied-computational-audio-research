@@ -1,0 +1,57 @@
+{
+  "experiment": "32H4A",
+  "revision": 2,
+  "recorded_at": "2026-11-25T23:03:54.384346+00:00",
+  "status": "completed",
+  "process_exit_status": 0,
+  "expected_attempts": 96,
+  "accounted_attempts": 96,
+  "successful_transcriptions": 46,
+  "successful_by_engine": {
+    "cohere": 16,
+    "qwen": 30
+  },
+  "decoder_repetition_failures": 50,
+  "repetition_failures_by_engine": {
+    "cohere": 32,
+    "qwen": 18
+  },
+  "nonempty_transcriptions_by_engine": {
+    "cohere": 16,
+    "qwen": 23
+  },
+  "maximum_recorded_gpu_c": 90.0,
+  "thermal_receipts": 96,
+  "thermal_pauses": 0,
+  "original_runner_sha256": "78ebb174709a07325a31ee36b4b9b683c0d5903049d6f8f887a8a72a9e810c99",
+  "revised_runner_sha256": "1b43fef869d49bc7c82bb1b7624b2e2a0fe52b9eda35d88a5f6dbb69c6559877",
+  "local_receipt_index_sha256": "2233c4a002112119eb31fe809563706d721c5eb3318bafc772a354e682eb66cb",
+  "configuration": {
+    "inputs_sha256": "b922953f8b1c9506badf7fb03e0db90305e9d74a53ff980d40cdb26bb9bb0eb6",
+    "launcher_sha256": "a0fe167979725f0d00ffc0fe2effa613086b6d6d9d9b15f231774647503d7d5a",
+    "runner_sha256": "1b43fef869d49bc7c82bb1b7624b2e2a0fe52b9eda35d88a5f6dbb69c6559877",
+    "models": {
+      "qwen": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+      "cohere": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf"
+    },
+    "device_index": 0,
+    "expected_attempts": 96,
+    "decoder_repetition_policy": "Record unavailable evidence and continue",
+    "decoder_repetition_status": 19,
+    "thermal_pause_c": 95,
+    "thermal_resume_c": 85,
+    "thermal_cutoff_c": 105,
+    "poll_interval_seconds": 0.25,
+    "acoustic_predictions_consulted": false,
+    "embedded_lyrics_consulted": false
+  },
+  "original_audio_used": true,
+  "repetition_failure_means_instrumental": false,
+  "acoustic_predictions_consulted": false,
+  "embedded_lyrics_consulted": false,
+  "model_weights_independently_hashed": false,
+  "transcriptions_exported": false,
+  "reference_labels_established": false,
+  "accuracy_claimed": false,
+  "production_certified": false
+}
