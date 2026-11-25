@@ -1,0 +1,12 @@
+[PVS] Importing IndexTTS and PyTorch
+[PVS] Generation failed; traceback follows
+Traceback (most recent call last):
+  File "/usr/lib/plagues-voice-studio/_internal/optional_engine_runner.py", line 356, in main
+    index_run(req)
+  File "/usr/lib/plagues-voice-studio/_internal/optional_engine_runner.py", line 235, in index_run
+    device = _device(req.get('device', 'cpu'), torch)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/plagues-voice-studio/_internal/optional_engine_runner.py", line 128, in _device
+    raise RuntimeError('CUDA requested but unavailable in this isolated engine.')
+RuntimeError: CUDA requested but unavailable in this isolated engine.
+

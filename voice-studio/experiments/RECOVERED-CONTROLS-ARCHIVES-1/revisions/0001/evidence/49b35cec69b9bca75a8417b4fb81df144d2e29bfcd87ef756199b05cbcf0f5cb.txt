@@ -1,0 +1,27 @@
+[PVS] Importing Qwen3-TTS and PyTorch; this may take some time on CPU
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+/bin/sh: 1: sox: not found
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+[PVS] Compute device: cpu; PyTorch: 2.10.0+rocm7.1
+[PVS] Available disk space on model-cache volume: 173.1 GiB
+[PVS] Loading model. First use may download gigabytes of weights from Hugging Face.
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  5.22it/s]Fetching 4 files:  75%|███████▌  | 3/4 [00:00<00:00, 15.65it/s]Fetching 4 files:  75%|███████▌  | 3/4 [00:10<00:03,  3.59s/it]Fetching 4 files: 100%|██████████| 4/4 [00:27<00:00,  6.77s/it]Fetching 4 files: 100%|██████████| 4/4 [00:27<00:00,  6.77s/it]
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+[PVS] Model loaded successfully; preparing speaker reference
+[PVS] Generating speech; CPU inference may take several minutes
+[WARNING] Min value of input waveform signal is -1.1012253761291504
+[WARNING] Max value of input waveform signal is 1.0710680484771729
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[PVS] Generation finished; writing WAV file
+[PVS] WAV saved successfully
