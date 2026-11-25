@@ -1,0 +1,27 @@
+{
+  "experiment": "32D",
+  "script_sha256": "3da2b120e157b13570c9317437cb16306d37badf8cc994236e0088512cd62b10",
+  "inputs_sha256": "faa0d1a28e21cc4a2218ddc19d95ee6f736edbed3a62dc202f13e4318b97e84f",
+  "experiment32a_sha256": "53b8a407da081ca83be7cdbb6359c77a850998e6af99d71dcacfbba97e5b35d4",
+  "experiment32b_sha256": "4439de1a941d6764e7cd5805283028e0f958ce34b03894fab7ad9e7096f4223d",
+  "experiment32c_sha256": "6fe5c90417e67a89ac4664b1b5c277c0d1d1a3b9b00cbd19a5616c5ba9204a5b",
+  "numpy_version": "2.5.5",
+  "sample_rate": 16000,
+  "frame_samples": 1024,
+  "hop_samples": 512,
+  "pitch_search_hz": [
+    70,
+    500
+  ],
+  "periodicity_threshold": 0.7,
+  "pitch_continuity_semitones": 1.0,
+  "relative_activity_thresholds_db": [
+    -30,
+    -20,
+    -10
+  ],
+  "reference_active_floor": 1e-05,
+  "reference_relative_peak_floor": 0.01,
+  "execution_device": "cpu",
+  "ground_truth_consulted_during_extraction": false
+}
