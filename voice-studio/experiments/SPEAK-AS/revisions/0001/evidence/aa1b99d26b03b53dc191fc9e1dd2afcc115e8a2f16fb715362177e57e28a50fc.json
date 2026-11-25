@@ -1,0 +1,77 @@
+{
+  "status": "installed and verified",
+  "source_root": "/home/kaotickj/git/plagues-voice-studio-linux-bethesda",
+  "artifacts": {
+    "installer": {
+      "path": "/home/kaotickj/git/plagues-voice-studio-linux-bethesda/dist/speak-as-20261111/debian/plagues-voice-studio_1.0.0~rc4-1_amd64.deb",
+      "bytes": 393127024,
+      "sha256": "e7dce04836816e6e09415dbd37cda64386ac934e452c60d3308ae8b41934c223"
+    },
+    "portable": {
+      "path": "/home/kaotickj/git/plagues-voice-studio-linux-bethesda/dist/speak-as-20261111/portable/PlaguesVoiceStudio-1.0.0rc4-Linux-x86_64-Portable.tar.gz",
+      "bytes": 547869033,
+      "sha256": "08abeb7c8c0ecdcff313a4304644d72adeb0817cdbaa3043e10e30f6adf9b76b"
+    },
+    "source": {
+      "path": "/home/kaotickj/git/plagues-voice-studio-linux-bethesda/dist/speak-as-20261111/PlaguesVoiceStudio-RC4-SpeakAs-source.tar.gz",
+      "bytes": 11112148,
+      "sha256": "3cfc901db156a7795567161cecb5ad892fc61f1a7c8e54c642b7c68e95920331"
+    }
+  },
+  "installed_state_unchanged": {
+    "/usr/bin/plagues-voice-studio": true,
+    "/usr/share/applications/plagues-voice-studio.desktop": true,
+    "/usr/lib/plagues-voice-studio/PlaguesVoiceStudio030Experimental": true,
+    "/home/kaotickj/.config/KaotickJay/PlaguesVoiceStudio.conf": true,
+    "/home/kaotickj/.local/share/PlaguedAI/voices.json": true,
+    "/home/kaotickj/.local/share/PlaguedAI/apps/voice-studio/optional_engines.json": true
+  },
+  "runtime_config_source": "/home/kaotickj/Documents/Codex/2026-11-03/task-8/staged-launchers-v2/speak-as.json",
+  "rollback_installer": "/home/kaotickj/git/plagues-voice-studio-linux-bethesda/dist/local-install/debian/plagues-voice-studio_1.0.0~rc4-1_amd64.deb",
+  "checks": {
+    "suite": "848 passed, 3 skipped, 17 subtests passed",
+    "frozen_runtime": "passed",
+    "frozen_ui": "passed, including Speak As open/close twice",
+    "frozen_source": 115,
+    "archive_payload": 4001,
+    "main_app_real_asr_gpu": "passed: cold 45.63s, warm 6.27s including ASR, cancel 0.20s",
+    "fast_reference_sample": "byte-identical to user-reviewed sample",
+    "packaged_worker_real_gpu": "passed twice; exact words and no clipping",
+    "live_microphone": "not accessed or tested"
+  },
+  "no_commit_push_or_publication": true,
+  "runtime_config_created": "/home/kaotickj/.local/share/PlaguedAI/apps/voice-studio/speak_as.json",
+  "runtime_config_sha256": "95a13d1d06f9a9adae558dfbacaca6c8d0bb133381a24f56e8bc37241c80ad7a",
+  "existing_state_unchanged": {
+    "/usr/bin/plagues-voice-studio": true,
+    "/usr/share/applications/plagues-voice-studio.desktop": true,
+    "/usr/lib/plagues-voice-studio/PlaguesVoiceStudio030Experimental": true,
+    "/home/kaotickj/.config/KaotickJay/PlaguesVoiceStudio.conf": true,
+    "/home/kaotickj/.local/share/PlaguedAI/voices.json": true,
+    "/home/kaotickj/.local/share/PlaguedAI/apps/voice-studio/optional_engines.json": true
+  },
+  "post_install_verification": {
+    "status": "passed",
+    "runtime_config": "/home/kaotickj/.local/share/PlaguedAI/apps/voice-studio/speak_as.json",
+    "dependencies": {
+      "index_python": true,
+      "chatterbox_python": true,
+      "index_repo": true,
+      "whisper_executable": true,
+      "whisper_model": true,
+      "gpu_lock": true,
+      "fast_asr_executable": true,
+      "fast_asr_model": true
+    },
+    "existing_settings_voices_menu_preserved": {
+      "/usr/bin/plagues-voice-studio": true,
+      "/usr/share/applications/plagues-voice-studio.desktop": true,
+      "/home/kaotickj/.config/KaotickJay/PlaguesVoiceStudio.conf": true,
+      "/home/kaotickj/.local/share/PlaguedAI/voices.json": true,
+      "/home/kaotickj/.local/share/PlaguedAI/apps/voice-studio/optional_engines.json": true
+    },
+    "installed_executable_sha256": "653a2711db530073585ce11d9ef0923b4f85b5971e0d6b60f177a28d15b6a007",
+    "microphone_accessed": false,
+    "remaining_acceptance": "Live user microphone and broader voice/emotion listening, other platforms/hardware."
+  }
+}

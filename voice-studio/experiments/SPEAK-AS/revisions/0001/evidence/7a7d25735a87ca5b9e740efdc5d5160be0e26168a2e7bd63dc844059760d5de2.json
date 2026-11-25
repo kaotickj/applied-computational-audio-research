@@ -1,0 +1,47 @@
+{
+  "version": "1.0.0rc4",
+  "test": "Qt main-window and About dialog lifecycle (NO AUDIO)",
+  "mode": "no_audio",
+  "real_audio": false,
+  "playback": false,
+  "audio_note": "Real audio is disabled. Inert media objects are used; audio source loading and playback are forbidden.",
+  "status": "passed",
+  "errors": [],
+  "speak_as": {
+    "opened_twice": true,
+    "fast_full_controls": true,
+    "temporary_cleanup": true,
+    "microphone_opened": false,
+    "model_started": false
+  },
+  "plugin_menu": [
+    {
+      "id": "kaotick-jay-vulkan",
+      "label": "Kaotick Jay\u2026"
+    },
+    {
+      "id": "mama-mire-vulkan",
+      "label": "Mama Mire \u2014 Vulkan DJ\u2026"
+    },
+    {
+      "id": "mister-plague-vulkan",
+      "label": "Mister The Plague \u2014 Vulkan DJ\u2026"
+    },
+    {
+      "id": "promotional-writer",
+      "label": "Promotional Writer\u2026"
+    },
+    {
+      "id": "script-prep",
+      "label": "Pronunciation & Script Prep\u2026"
+    }
+  ],
+  "native_vulkan_choice_present": true,
+  "gpu_controls": {
+    "processor": "AMD ROCm \u2014 external Chatterbox (experimental, Linux)",
+    "python_field": "ROCm Python",
+    "overlay_field": "Chatterbox overlay",
+    "saved_and_reloaded": true,
+    "settings_scope": "isolated test profile"
+  }
+}

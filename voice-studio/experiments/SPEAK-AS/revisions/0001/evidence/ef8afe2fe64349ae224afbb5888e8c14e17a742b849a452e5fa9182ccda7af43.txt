@@ -1,0 +1,14 @@
+{"name": "preflight-passed", "seconds": 0.142}
+{"name": "asr-start", "seconds": 0.142}
+{"name": "asr-complete", "seconds": 2.003, "seconds_in_stage": 1.861361079994822}
+{"name": "index-start", "seconds": 2.145}
+{"name": "stage", "seconds": 9.137, "message": "HSA queue confirmed physical CUs 0-3"}
+{"name": "stage", "seconds": 9.137, "message": "Importing IndexTTS and PyTorch"}
+{"name": "stage", "seconds": 11.894, "message": "IndexTTS runtime: Python 3.11.17, PyTorch 2.8.0+rocm6.4, device cuda:0, CPU inference threads 2"}
+{"name": "stage", "seconds": 11.894, "message": "Loading IndexTTS model and checkpoints (conservative backend)"}
+{"name": "stage", "seconds": 19.92, "message": "Materializing Index semantic weights in CPU memory before GPU transfer"}
+{"name": "stage", "seconds": 20.32, "message": "Index semantic CPU materialization finished; transferring to GPU"}
+{"name": "stage", "seconds": 24.861, "message": "IndexTTS model initialization finished"}
+{"name": "stage", "seconds": 24.861, "message": "Generating IndexTTS speech"}
+{"name": "stopped", "seconds": 27.387, "error": "GPU junction is 85.0\u00b0C; allow cooling before retrying."}
+{"name": "cleanup", "seconds": 27.708, "worker_stopped": true, "lock_free": true, "remaining_compute_holders": []}

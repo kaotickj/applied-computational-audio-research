@@ -1,0 +1,484 @@
+{
+  "method": {
+    "pitch": "librosa.pyin 16 kHz, 1024 frame, 160 hop, 50\u2013500 Hz; voiced probability >0.3",
+    "cadence": "RMS envelope correlation at the same timestamps, no time warping; best \u00b150 ms lag also recorded",
+    "speaker_similarity": "CAMPPlus cosine, the model\u2019s conditioning encoder; not an independent perceptual identity score",
+    "limits": "Generated controls and artificial pitch shifts only. No natural microphone acceptance or subjective listening verdict. F0 is pitch, not speaker identity."
+  },
+  "references": {
+    "mama-mire": {
+      "seconds": 10.0,
+      "f0_voiced_frames": 607,
+      "f0_median_hz": 174.11011265922482,
+      "f0_p10_hz": 136.60402567543954,
+      "f0_p90_hz": 194.30638823072118,
+      "f0_p10_p90_semitones": 6.100000000000001,
+      "rms": 0.12831422686576843
+    },
+    "johnny-boom-boom": {
+      "seconds": 10.0,
+      "f0_voiced_frames": 450,
+      "f0_median_hz": 73.62835290502629,
+      "f0_p10_hz": 64.84197773255048,
+      "f0_p90_hz": 73.62835290502629,
+      "f0_p10_p90_semitones": 2.200000000000003,
+      "rms": 0.09719352424144745
+    }
+  },
+  "sources": {
+    "low": {
+      "seconds": 4.2260625,
+      "f0_voiced_frames": 215,
+      "f0_median_hz": 115.5352696872273,
+      "f0_p10_hz": 100.57929410678534,
+      "f0_p90_hz": 148.28333011138315,
+      "f0_p10_p90_semitones": 6.7202770439834705,
+      "rms": 0.1127762496471405
+    },
+    "normal": {
+      "seconds": 4.2260625,
+      "f0_voiced_frames": 237,
+      "f0_median_hz": 161.5148333600084,
+      "f0_p10_hz": 140.60682916223496,
+      "f0_p90_hz": 214.85139014778358,
+      "f0_p10_p90_semitones": 7.340069341325006,
+      "rms": 0.12627242505550385
+    },
+    "high": {
+      "seconds": 4.2260625,
+      "f0_voiced_frames": 259,
+      "f0_median_hz": 228.41646786215435,
+      "f0_p10_hz": 201.15858821357068,
+      "f0_p90_hz": 296.90789144091764,
+      "f0_p10_p90_semitones": 6.740185266397102,
+      "rms": 0.10501468181610107
+    },
+    "paused": {
+      "seconds": 4.024125,
+      "f0_voiced_frames": 157,
+      "f0_median_hz": 155.11447618337345,
+      "f0_p10_hz": 133.48398541700342,
+      "f0_p90_hz": 265.4303484677136,
+      "f0_p10_p90_semitones": 11.900000000000002,
+      "rms": 0.07438185065984726
+    }
+  },
+  "runs": [
+    {
+      "mode": "v1-f0-auto",
+      "tag": "01-mama-mire-low-cold",
+      "output_metrics": {
+        "seconds": 4.2260625,
+        "f0_voiced_frames": 280,
+        "f0_median_hz": 167.6949623542224,
+        "f0_p10_hz": 145.48147883020064,
+        "f0_p90_hz": 213.36773395398427,
+        "f0_p10_p90_semitones": 6.630078339896061,
+        "rms": 0.15111194550991058
+      },
+      "duration_delta_ms": 0.0,
+      "f0_common_frames": 205,
+      "f0_contour_correlation": 0.9881659405435932,
+      "median_pitch_shift_semitones": 6.700000000000003,
+      "centered_pitch_mae_semitones": 0.31073170731707417,
+      "rms_envelope_correlation": 0.9409515137803407,
+      "best_rms_correlation_and_lag_seconds": [
+        0.9539757029427681,
+        0.01
+      ],
+      "campplus_cosine_target": 0.8535094857215881,
+      "campplus_cosine_source": 0.357708215713501,
+      "elapsed_seconds": 132.1733312560027,
+      "realtime_factor": 31.27576349285007
+    },
+    {
+      "mode": "v1-f0-auto",
+      "tag": "02-mama-mire-low-warm",
+      "output_metrics": {
+        "seconds": 4.2260625,
+        "f0_voiced_frames": 280,
+        "f0_median_hz": 167.6949623542224,
+        "f0_p10_hz": 145.48147883020064,
+        "f0_p90_hz": 213.36773395398427,
+        "f0_p10_p90_semitones": 6.630078339896061,
+        "rms": 0.15111194550991058
+      },
+      "duration_delta_ms": 0.0,
+      "f0_common_frames": 205,
+      "f0_contour_correlation": 0.9881659405435932,
+      "median_pitch_shift_semitones": 6.700000000000003,
+      "centered_pitch_mae_semitones": 0.31073170731707417,
+      "rms_envelope_correlation": 0.9409515137803407,
+      "best_rms_correlation_and_lag_seconds": [
+        0.9539757029427681,
+        0.01
+      ],
+      "campplus_cosine_target": 0.8535094857215881,
+      "campplus_cosine_source": 0.357708215713501,
+      "elapsed_seconds": 13.080368265000288,
+      "realtime_factor": 3.09516678113499
+    },
+    {
+      "mode": "v1-f0-auto",
+      "tag": "03-mama-mire-normal-warm",
+      "output_metrics": {
+        "seconds": 4.2260625,
+        "f0_voiced_frames": 251,
+        "f0_median_hz": 166.24757922855756,
+        "f0_p10_hz": 146.40856959456255,
+        "f0_p90_hz": 213.12010032569688,
+        "f0_p10_p90_semitones": 6.500000000000001,
+        "rms": 0.14625675976276398
+      },
+      "duration_delta_ms": 0.0,
+      "f0_common_frames": 210,
+      "f0_contour_correlation": 0.9912459583761184,
+      "median_pitch_shift_semitones": 0.7999999999999972,
+      "centered_pitch_mae_semitones": 0.2757142857142858,
+      "rms_envelope_correlation": 0.9394963421846283,
+      "best_rms_correlation_and_lag_seconds": [
+        0.9591943828707121,
+        0.01
+      ],
+      "campplus_cosine_target": 0.8728913068771362,
+      "campplus_cosine_source": 0.9186751842498779,
+      "elapsed_seconds": 13.166904212004738,
+      "realtime_factor": 3.115643512608897
+    },
+    {
+      "mode": "v1-f0-auto",
+      "tag": "04-mama-mire-high-warm",
+      "output_metrics": {
+        "seconds": 4.2260625,
+        "f0_voiced_frames": 262,
+        "f0_median_hz": 166.24757922855756,
+        "f0_p10_hz": 148.1097552286564,
+        "f0_p90_hz": 216.72048031511244,
+        "f0_p10_p90_semitones": 6.590025953014772,
+        "rms": 0.14582374691963196
+      },
+      "duration_delta_ms": 0.0,
+      "f0_common_frames": 234,
+      "f0_contour_correlation": 0.9827601098230356,
+      "median_pitch_shift_semitones": -5.299999999999997,
+      "centered_pitch_mae_semitones": 0.3547008547008547,
+      "rms_envelope_correlation": 0.9553818843349082,
+      "best_rms_correlation_and_lag_seconds": [
+        0.9681021580966132,
+        0.01
+      ],
+      "campplus_cosine_target": 0.8872403502464294,
+      "campplus_cosine_source": 0.2769041359424591,
+      "elapsed_seconds": 13.01475592499628,
+      "realtime_factor": 3.0796411375828634
+    },
+    {
+      "mode": "v1-f0-auto",
+      "tag": "05-mama-mire-paused-warm",
+      "output_metrics": {
+        "seconds": 4.0170625,
+        "f0_voiced_frames": 120,
+        "f0_median_hz": 168.1792830507429,
+        "f0_p10_hz": 155.11447618337345,
+        "f0_p90_hz": 292.81713918912504,
+        "f0_p10_p90_semitones": 10.999999999999998,
+        "rms": 0.11521273851394653
+      },
+      "duration_delta_ms": -7.062499999999972,
+      "f0_common_frames": 96,
+      "f0_contour_correlation": 0.9956643317071531,
+      "median_pitch_shift_semitones": 2.799999999999997,
+      "centered_pitch_mae_semitones": 0.27187500000000187,
+      "rms_envelope_correlation": 0.9643016460737744,
+      "best_rms_correlation_and_lag_seconds": [
+        0.9654772822226385,
+        0.01
+      ],
+      "campplus_cosine_target": 0.7848522067070007,
+      "campplus_cosine_source": 0.40926915407180786,
+      "elapsed_seconds": 85.01785684200149,
+      "realtime_factor": 21.127041740005964,
+      "paused_source": {
+        "second_vs_first_db": -4.436970188668228,
+        "pause_rms": 0.0
+      },
+      "paused_output": {
+        "second_vs_first_db": -1.6733902630194586,
+        "pause_rms": 3.052601823583245e-05
+      }
+    },
+    {
+      "mode": "v1-f0-auto",
+      "tag": "06-johnny-boom-boom-low-warm",
+      "output_metrics": {
+        "seconds": 4.2260625,
+        "f0_voiced_frames": 43,
+        "f0_median_hz": 79.829838635665,
+        "f0_p10_hz": 66.43446823524307,
+        "f0_p90_hz": 96.03729450510042,
+        "f0_p10_p90_semitones": 6.3799537367992345,
+        "rms": 0.17891250550746918
+      },
+      "duration_delta_ms": 0.0,
+      "f0_common_frames": 32,
+      "f0_contour_correlation": 0.9826324130670987,
+      "median_pitch_shift_semitones": -9.449999999999989,
+      "centered_pitch_mae_semitones": 0.399999999999999,
+      "rms_envelope_correlation": 0.8650517249220332,
+      "best_rms_correlation_and_lag_seconds": [
+        0.8705475948002441,
+        0.01
+      ],
+      "campplus_cosine_target": 0.8642685413360596,
+      "campplus_cosine_source": 0.4066781997680664,
+      "elapsed_seconds": 13.228762104001362,
+      "realtime_factor": 3.1302807528287526
+    },
+    {
+      "mode": "v1-f0-auto",
+      "tag": "07-johnny-boom-boom-high-warm",
+      "output_metrics": {
+        "seconds": 4.2260625,
+        "f0_voiced_frames": 57,
+        "f0_median_hz": 78.91291473386416,
+        "f0_p10_hz": 70.79354637836543,
+        "f0_p90_hz": 94.38743126816934,
+        "f0_p10_p90_semitones": 4.979722956016525,
+        "rms": 0.170800119638443
+      },
+      "duration_delta_ms": 0.0,
+      "f0_common_frames": 48,
+      "f0_contour_correlation": 0.9788594434684978,
+      "median_pitch_shift_semitones": -21.39999999999999,
+      "centered_pitch_mae_semitones": 0.3229166666666661,
+      "rms_envelope_correlation": 0.8788488431111722,
+      "best_rms_correlation_and_lag_seconds": [
+        0.8814111645678039,
+        0.01
+      ],
+      "campplus_cosine_target": 0.8638763427734375,
+      "campplus_cosine_source": 0.22379422187805176,
+      "elapsed_seconds": 13.211232016001304,
+      "realtime_factor": 3.126132662733053
+    },
+    {
+      "mode": "v2-timbre-only",
+      "tag": "01-mama-mire-low-cold",
+      "output_metrics": {
+        "seconds": 4.2260625,
+        "f0_voiced_frames": 235,
+        "f0_median_hz": 155.11447618337345,
+        "f0_p10_hz": 133.6431023870417,
+        "f0_p90_hz": 176.1331747192297,
+        "f0_p10_p90_semitones": 4.779375453746837,
+        "rms": 0.15574094653129578
+      },
+      "duration_delta_ms": 0.0,
+      "f0_common_frames": 171,
+      "f0_contour_correlation": 0.8779699383835519,
+      "median_pitch_shift_semitones": 5.3999999999999915,
+      "centered_pitch_mae_semitones": 1.106432748538011,
+      "rms_envelope_correlation": 0.9007102994247261,
+      "best_rms_correlation_and_lag_seconds": [
+        0.9492467247777873,
+        -0.02
+      ],
+      "campplus_cosine_target": 0.7954986691474915,
+      "campplus_cosine_source": 0.3497673273086548,
+      "elapsed_seconds": 66.17264215499745,
+      "realtime_factor": 15.658226104085646
+    },
+    {
+      "mode": "v2-timbre-only",
+      "tag": "02-mama-mire-low-warm",
+      "output_metrics": {
+        "seconds": 4.2260625,
+        "f0_voiced_frames": 235,
+        "f0_median_hz": 155.11447618337345,
+        "f0_p10_hz": 133.6431023870417,
+        "f0_p90_hz": 176.1331747192297,
+        "f0_p10_p90_semitones": 4.779375453746837,
+        "rms": 0.15574094653129578
+      },
+      "duration_delta_ms": 0.0,
+      "f0_common_frames": 171,
+      "f0_contour_correlation": 0.8779699383835519,
+      "median_pitch_shift_semitones": 5.3999999999999915,
+      "centered_pitch_mae_semitones": 1.106432748538011,
+      "rms_envelope_correlation": 0.9007102994247261,
+      "best_rms_correlation_and_lag_seconds": [
+        0.9492467247777873,
+        -0.02
+      ],
+      "campplus_cosine_target": 0.7954986691474915,
+      "campplus_cosine_source": 0.3497673273086548,
+      "elapsed_seconds": 12.826739226002246,
+      "realtime_factor": 3.0351513320028385
+    },
+    {
+      "mode": "v2-timbre-only",
+      "tag": "03-mama-mire-normal-warm",
+      "output_metrics": {
+        "seconds": 4.2260625,
+        "f0_voiced_frames": 230,
+        "f0_median_hz": 156.0130452026747,
+        "f0_p10_hz": 138.99182198423372,
+        "f0_p90_hz": 189.86842419010387,
+        "f0_p10_p90_semitones": 5.399999999999999,
+        "rms": 0.15130820870399475
+      },
+      "duration_delta_ms": 0.0,
+      "f0_common_frames": 188,
+      "f0_contour_correlation": 0.8863305688919408,
+      "median_pitch_shift_semitones": -0.09999999999999432,
+      "centered_pitch_mae_semitones": 1.0218085106382977,
+      "rms_envelope_correlation": 0.8918466458935584,
+      "best_rms_correlation_and_lag_seconds": [
+        0.9503741990292414,
+        -0.02
+      ],
+      "campplus_cosine_target": 0.8190274238586426,
+      "campplus_cosine_source": 0.907997727394104,
+      "elapsed_seconds": 12.752992519002873,
+      "realtime_factor": 3.0177008785371426
+    },
+    {
+      "mode": "v2-timbre-only",
+      "tag": "04-mama-mire-high-warm",
+      "output_metrics": {
+        "seconds": 4.2260625,
+        "f0_voiced_frames": 253,
+        "f0_median_hz": 156.0130452026747,
+        "f0_p10_hz": 139.79699341790194,
+        "f0_p90_hz": 188.5574098959167,
+        "f0_p10_p90_semitones": 5.180046156433591,
+        "rms": 0.1585594266653061
+      },
+      "duration_delta_ms": 0.0,
+      "f0_common_frames": 214,
+      "f0_contour_correlation": 0.8682514498747892,
+      "median_pitch_shift_semitones": -6.200000000000003,
+      "centered_pitch_mae_semitones": 0.9831775700934575,
+      "rms_envelope_correlation": 0.9194092785145207,
+      "best_rms_correlation_and_lag_seconds": [
+        0.9687677759321174,
+        -0.02
+      ],
+      "campplus_cosine_target": 0.8015658259391785,
+      "campplus_cosine_source": 0.29225224256515503,
+      "elapsed_seconds": 12.681826143998478,
+      "realtime_factor": 3.000861000990515
+    },
+    {
+      "mode": "v2-timbre-only",
+      "tag": "05-mama-mire-paused-warm",
+      "output_metrics": {
+        "seconds": 4.0170625,
+        "f0_voiced_frames": 98,
+        "f0_median_hz": 158.74010519681997,
+        "f0_p10_hz": 143.893358001082,
+        "f0_p90_hz": 171.11900513652043,
+        "f0_p10_p90_semitones": 2.999999999999999,
+        "rms": 0.12434525787830353
+      },
+      "duration_delta_ms": -7.062499999999972,
+      "f0_common_frames": 69,
+      "f0_contour_correlation": 0.22250385542683138,
+      "median_pitch_shift_semitones": 1.4999999999999858,
+      "centered_pitch_mae_semitones": 1.5246376811594213,
+      "rms_envelope_correlation": 0.9225409796803344,
+      "best_rms_correlation_and_lag_seconds": [
+        0.9262403846708992,
+        -0.01
+      ],
+      "campplus_cosine_target": 0.7697321176528931,
+      "campplus_cosine_source": 0.47330519556999207,
+      "elapsed_seconds": 50.88432090499555,
+      "realtime_factor": 12.644816178671277,
+      "paused_source": {
+        "second_vs_first_db": -4.436970188668228,
+        "pause_rms": 0.0
+      },
+      "paused_output": {
+        "second_vs_first_db": 0.4837882792679663,
+        "pause_rms": 3.0254715966293588e-05
+      }
+    },
+    {
+      "mode": "v2-timbre-only",
+      "tag": "06-johnny-boom-boom-low-warm",
+      "output_metrics": {
+        "seconds": 4.2260625,
+        "f0_voiced_frames": 162,
+        "f0_median_hz": 74.48387315613512,
+        "f0_p10_hz": 71.12030090986407,
+        "f0_p90_hz": 80.7574166800042,
+        "f0_p10_p90_semitones": 2.1999999999999993,
+        "rms": 0.283925861120224
+      },
+      "duration_delta_ms": 0.0,
+      "f0_common_frames": 104,
+      "f0_contour_correlation": 0.42203115999655444,
+      "median_pitch_shift_semitones": -7.699999999999989,
+      "centered_pitch_mae_semitones": 1.6894230769230751,
+      "rms_envelope_correlation": 0.8460168916021942,
+      "best_rms_correlation_and_lag_seconds": [
+        0.8700185930758311,
+        -0.02
+      ],
+      "campplus_cosine_target": 0.8576711416244507,
+      "campplus_cosine_source": 0.4688887596130371,
+      "elapsed_seconds": 12.958861218001402,
+      "realtime_factor": 3.066414947247326
+    },
+    {
+      "mode": "v2-timbre-only",
+      "tag": "07-johnny-boom-boom-high-warm",
+      "output_metrics": {
+        "seconds": 4.2260625,
+        "f0_voiced_frames": 196,
+        "f0_median_hz": 74.26937538523165,
+        "f0_p10_hz": 68.30201283771977,
+        "f0_p90_hz": 80.99132815781388,
+        "f0_p10_p90_semitones": 2.950072202730935,
+        "rms": 0.30368319153785706
+      },
+      "duration_delta_ms": 0.0,
+      "f0_common_frames": 162,
+      "f0_contour_correlation": 0.27804023873231176,
+      "median_pitch_shift_semitones": -19.599999999999994,
+      "centered_pitch_mae_semitones": 1.843209876543208,
+      "rms_envelope_correlation": 0.8786992390940704,
+      "best_rms_correlation_and_lag_seconds": [
+        0.9106174411506788,
+        -0.02
+      ],
+      "campplus_cosine_target": 0.833690345287323,
+      "campplus_cosine_source": 0.24005842208862305,
+      "elapsed_seconds": 12.906555095003569,
+      "realtime_factor": 3.054037912360162
+    }
+  ],
+  "chatterbox_previous_control": {
+    "low": {
+      "seconds": 4.24,
+      "f0_voiced_frames": 226,
+      "f0_median_hz": 147.25670581005258,
+      "f0_p10_hz": 126.72196982870621,
+      "f0_p90_hz": 178.17974362806785,
+      "f0_p10_p90_semitones": 5.9,
+      "rms": 0.10552635043859482,
+      "campplus_cosine_target": 0.8054836988449097
+    },
+    "high": {
+      "seconds": 4.24,
+      "f0_voiced_frames": 241,
+      "f0_median_hz": 172.11028744886602,
+      "f0_p10_hz": 148.1097552286564,
+      "f0_p90_hz": 243.40070273411817,
+      "f0_p10_p90_semitones": 8.600000000000001,
+      "rms": 0.11438951641321182,
+      "campplus_cosine_target": 0.8520919680595398
+    }
+  }
+}

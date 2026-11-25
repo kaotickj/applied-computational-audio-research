@@ -1,0 +1,52 @@
+........................................................................ [  8%]
+........................................................................ [ 17%]
+............................................................................................................................... [ 32%]
+........................................................................ [ 41%]
+.......F................................................................ [ 50%]
+.................s...................................................... [ 58%]
+........................................................................ [ 67%]
+........................................................................ [ 76%]
+........................................................................ [ 84%]
+........................................................................ [ 93%]
+.....................................................                    [100%]
+=================================== FAILURES ===================================
+_____ test_launcher_exit_cannot_leave_owned_descendant_after_lock_release ______
+
+native_case = (<module 'chatterbox_studio.native_vulkan' from '/home/kaotickj/Documents/Codex/2026-11-09/speak-as-rc4/src/chatterbox...est-5/test_launcher_exit_cannot_leav0/stub-request.json'), <function native_case.<locals>.configure at 0x7f35d4190900>)
+
+    def test_launcher_exit_cannot_leave_owned_descendant_after_lock_release(native_case):
+        nv, request, capture, configure = native_case
+        request['native_sha256'] = configure('orphan')
+        try:
+            nv.execute_native_generation(request, timeout_seconds=3)
+            owned = json.loads(capture.read_text())
+            assert not running(owned['child']), 'Owned native descendant survived launcher success/GPU-lock release'
+        finally:
+>           stop_stub_descendant(capture)
+
+tests/test_native_vulkan_acceptance.py:258: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_native_vulkan_acceptance.py:212: in stop_stub_descendant
+    if pid and running(pid):
+               ^^^^^^^^^^^^
+tests/test_native_vulkan_acceptance.py:202: in running
+    return Path(f'/proc/{pid}/stat').read_text().split(') ', 1)[1][0] != 'Z'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/proc/258445/stat'), encoding = 'locale', errors = None
+
+    def read_text(self, encoding=None, errors=None):
+        """
+        Open the file in text mode, read it, and close the file.
+        """
+        encoding = io.text_encoding(encoding)
+        with self.open(mode='r', encoding=encoding, errors=errors) as f:
+>           return f.read()
+                   ^^^^^^^^
+E           ProcessLookupError: [Errno 3] No such process
+
+../../../../.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1028: ProcessLookupError
+=========================== short test summary info ============================
+FAILED tests/test_native_vulkan_acceptance.py::test_launcher_exit_cannot_leave_owned_descendant_after_lock_release
+1 failed, 826 passed, 1 skipped, 17 subtests passed in 33.69s

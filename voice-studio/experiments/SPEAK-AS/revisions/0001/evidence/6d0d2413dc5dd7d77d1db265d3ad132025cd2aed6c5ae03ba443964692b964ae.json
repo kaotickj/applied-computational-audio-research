@@ -1,0 +1,68 @@
+{
+  "zip": "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/deliverables/Seed-voice-comparison-complete.zip",
+  "zip_entries": 32,
+  "zip_bytes": 5646614,
+  "attachments": [
+    "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/deliverables/01-Deep-source-generated-control.wav",
+    "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/deliverables/02-Mama-Mire-reference.wav",
+    "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/deliverables/03-Seed-V1-F0-auto-Mama-Mire.wav",
+    "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/deliverables/04-Seed-V2-timbre-only-Mama-Mire.wav",
+    "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/deliverables/Seed-voice-comparison-complete.zip"
+  ],
+  "all_originals_unchanged": true,
+  "all_audio_hashes_verified": true,
+  "all_outputs_finite": true,
+  "preservation": {
+    "working_files_unchanged": {
+      "/home/kaotickj/.local/share/PlaguedAI/apps/voice-studio/speak_as.json": true,
+      "/home/kaotickj/.local/share/PlaguedAI/apps/voice-studio/optional_engines.json": true,
+      "/home/kaotickj/.local/share/PlaguedAI/voices.json": true,
+      "/home/kaotickj/.config/KaotickJay/PlaguesVoiceStudio.conf": true,
+      "/home/kaotickj/Documents/Codex/2026-11-03/task-8/staged-launchers-v2/bootstrap.py": true,
+      "/home/kaotickj/git/plagues-voice-studio-linux-bethesda/src/chatterbox_studio/speak_as.py": true
+    },
+    "gpu_setting_readbacks_unchanged": {
+      "/sys/class/drm/card0/device/power_dpm_force_performance_level": true,
+      "/sys/class/drm/card0/device/hwmon/hwmon0/power1_cap": true,
+      "/sys/class/drm/card0/device/pp_od_clk_voltage": true
+    },
+    "original_fixtures_unchanged": {
+      "/home/kaotickj/Documents/Codex/2026-11-03/task-8/evidence/target-register-20261111/rubber-source--6.wav": true,
+      "/home/kaotickj/Documents/Codex/2026-11-03/task-8/evidence/target-register-20261111/source-+0.wav": true,
+      "/home/kaotickj/Documents/Codex/2026-11-03/task-8/evidence/target-register-20261111/rubber-source-+6.wav": true,
+      "/home/kaotickj/Documents/Codex/2026-11-03/task-8/evidence/performance-recording-20261111/paused-source.wav": true,
+      "/home/kaotickj/Documents/Codex/2026-11-03/task-8/evidence/target-register-20261111/rubber-raw-direct--6.wav": true,
+      "/home/kaotickj/Documents/Codex/2026-11-03/task-8/evidence/target-register-20261111/rubber-raw-direct-+6.wav": true
+    }
+  },
+  "pcm_rail_hits": [
+    {
+      "mode": "v1-f0-auto",
+      "tag": "06-johnny-boom-boom-low-warm",
+      "exact_negative_rail_samples": 1,
+      "exact_positive_rail_samples": 179,
+      "samples": 186368
+    },
+    {
+      "mode": "v1-f0-auto",
+      "tag": "07-johnny-boom-boom-high-warm",
+      "exact_negative_rail_samples": 0,
+      "exact_positive_rail_samples": 44,
+      "samples": 186368
+    },
+    {
+      "mode": "v2-timbre-only",
+      "tag": "06-johnny-boom-boom-low-warm",
+      "exact_negative_rail_samples": 445,
+      "exact_positive_rail_samples": 91,
+      "samples": 93184
+    },
+    {
+      "mode": "v2-timbre-only",
+      "tag": "07-johnny-boom-boom-high-warm",
+      "exact_negative_rail_samples": 406,
+      "exact_positive_rail_samples": 30,
+      "samples": 93184
+    }
+  ]
+}

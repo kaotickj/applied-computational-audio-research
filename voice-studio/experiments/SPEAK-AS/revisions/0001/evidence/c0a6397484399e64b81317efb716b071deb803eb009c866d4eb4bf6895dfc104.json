@@ -1,0 +1,163 @@
+{
+  "worker_pid": 970213,
+  "exit_code": 0,
+  "results": [
+    {
+      "output_path": "/home/kaotickj/Documents/Codex/2026-11-11/speak-as-reference-cache-stage/results-4ojoup7i/cold.wav",
+      "seconds": 71.27227205000236,
+      "warm": false,
+      "conversion_metadata": {
+        "f0_condition": true,
+        "auto_f0_adjust": true,
+        "length_adjust": 1.0,
+        "semi_tone_shift": 0,
+        "seed_diffusion_steps": 30,
+        "inference_cfg_rate": 0.7,
+        "seed_random_seed": 1709,
+        "reference_duration": 10.0,
+        "output_peak": 0.605367124080658,
+        "output_gain_db": 0.0,
+        "output_sample_rate": 44100,
+        "reference_cache_hits": 0,
+        "reference_cache_misses": 4
+      },
+      "conversion_note": "Seed V1: source inflection shifted toward reference register (first 10 seconds); saved at 44.1 kHz.",
+      "id": "1",
+      "ok": true
+    },
+    {
+      "output_path": "/home/kaotickj/Documents/Codex/2026-11-11/speak-as-reference-cache-stage/results-4ojoup7i/warm.wav",
+      "seconds": 12.899954930995591,
+      "warm": true,
+      "conversion_metadata": {
+        "f0_condition": true,
+        "auto_f0_adjust": true,
+        "length_adjust": 1.0,
+        "semi_tone_shift": 0,
+        "seed_diffusion_steps": 30,
+        "inference_cfg_rate": 0.7,
+        "seed_random_seed": 1709,
+        "reference_duration": 10.0,
+        "output_peak": 0.605367124080658,
+        "output_gain_db": 0.0,
+        "output_sample_rate": 44100,
+        "reference_cache_hits": 4,
+        "reference_cache_misses": 4
+      },
+      "conversion_note": "Seed V1: source inflection shifted toward reference register (first 10 seconds); saved at 44.1 kHz.",
+      "id": "2",
+      "ok": true
+    },
+    {
+      "output_path": "/home/kaotickj/Documents/Codex/2026-11-11/speak-as-reference-cache-stage/results-4ojoup7i/changed-source.wav",
+      "seconds": 12.747711047006305,
+      "warm": true,
+      "conversion_metadata": {
+        "f0_condition": true,
+        "auto_f0_adjust": true,
+        "length_adjust": 1.0,
+        "semi_tone_shift": 0,
+        "seed_diffusion_steps": 30,
+        "inference_cfg_rate": 0.7,
+        "seed_random_seed": 1709,
+        "reference_duration": 10.0,
+        "output_peak": 0.6175406575202942,
+        "output_gain_db": 0.0,
+        "output_sample_rate": 44100,
+        "reference_cache_hits": 8,
+        "reference_cache_misses": 4
+      },
+      "conversion_note": "Seed V1: source inflection shifted toward reference register (first 10 seconds); saved at 44.1 kHz.",
+      "id": "3",
+      "ok": true
+    },
+    {
+      "output_path": "/home/kaotickj/Documents/Codex/2026-11-11/speak-as-reference-cache-stage/results-4ojoup7i/changed-reference.wav",
+      "seconds": 12.95032743900083,
+      "warm": true,
+      "conversion_metadata": {
+        "f0_condition": true,
+        "auto_f0_adjust": true,
+        "length_adjust": 1.0,
+        "semi_tone_shift": 0,
+        "seed_diffusion_steps": 30,
+        "inference_cfg_rate": 0.7,
+        "seed_random_seed": 1709,
+        "reference_duration": 10.0,
+        "output_peak": 1.0,
+        "output_gain_db": -0.008690235480353834,
+        "output_sample_rate": 44100,
+        "reference_cache_hits": 8,
+        "reference_cache_misses": 8
+      },
+      "conversion_note": "Seed V1: source inflection shifted toward reference register (first 10 seconds); saved at 44.1 kHz. Output attenuated 0.0 dB to avoid PCM clipping.",
+      "id": "4",
+      "ok": true
+    },
+    {
+      "output_path": "/home/kaotickj/Documents/Codex/2026-11-11/speak-as-reference-cache-stage/results-4ojoup7i/returned-reference.wav",
+      "seconds": 12.95659179300128,
+      "warm": true,
+      "conversion_metadata": {
+        "f0_condition": true,
+        "auto_f0_adjust": true,
+        "length_adjust": 1.0,
+        "semi_tone_shift": 0,
+        "seed_diffusion_steps": 30,
+        "inference_cfg_rate": 0.7,
+        "seed_random_seed": 1709,
+        "reference_duration": 10.0,
+        "output_peak": 0.605367124080658,
+        "output_gain_db": 0.0,
+        "output_sample_rate": 44100,
+        "reference_cache_hits": 8,
+        "reference_cache_misses": 12
+      },
+      "conversion_note": "Seed V1: source inflection shifted toward reference register (first 10 seconds); saved at 44.1 kHz.",
+      "id": "5",
+      "ok": true
+    }
+  ],
+  "audio_checks": [
+    {
+      "file": "/home/kaotickj/Documents/Codex/2026-11-11/speak-as-reference-cache-stage/results-4ojoup7i/cold.wav",
+      "sample_rate": 44100,
+      "duration": 4.2260317460317465,
+      "finite": true,
+      "peak": 0.6053466796875,
+      "sha256": "bc8e047174e68863b25526d0f614faeee784d9445aedd32ba4b5092d7414a227"
+    },
+    {
+      "file": "/home/kaotickj/Documents/Codex/2026-11-11/speak-as-reference-cache-stage/results-4ojoup7i/warm.wav",
+      "sample_rate": 44100,
+      "duration": 4.2260317460317465,
+      "finite": true,
+      "peak": 0.6053466796875,
+      "sha256": "bc8e047174e68863b25526d0f614faeee784d9445aedd32ba4b5092d7414a227"
+    },
+    {
+      "file": "/home/kaotickj/Documents/Codex/2026-11-11/speak-as-reference-cache-stage/results-4ojoup7i/changed-source.wav",
+      "sample_rate": 44100,
+      "duration": 4.2260317460317465,
+      "finite": true,
+      "peak": 0.617523193359375,
+      "sha256": "62b123cdd813b9b56afe1ea8589633af2ed13f680d0d51d5b3960722bf703404"
+    },
+    {
+      "file": "/home/kaotickj/Documents/Codex/2026-11-11/speak-as-reference-cache-stage/results-4ojoup7i/changed-reference.wav",
+      "sample_rate": 44100,
+      "duration": 4.2260317460317465,
+      "finite": true,
+      "peak": 0.9990234375,
+      "sha256": "bb5e336b95a3049463341fcb7d4e2d73e78a5b4796161ce6200964e2db05515b"
+    },
+    {
+      "file": "/home/kaotickj/Documents/Codex/2026-11-11/speak-as-reference-cache-stage/results-4ojoup7i/returned-reference.wav",
+      "sample_rate": 44100,
+      "duration": 4.2260317460317465,
+      "finite": true,
+      "peak": 0.6053466796875,
+      "sha256": "bc8e047174e68863b25526d0f614faeee784d9445aedd32ba4b5092d7414a227"
+    }
+  ]
+}

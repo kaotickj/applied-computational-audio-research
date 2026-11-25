@@ -1,0 +1,24 @@
+{
+  "qwen3": {
+    "python": "/opt/gnb-reading-voice/bin/python",
+    "repo": "",
+    "backend": "python"
+  },
+  "index25": {
+    "python": "/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5-py311/bin/python",
+    "repo": "/home/kaotickj/.local/share/PlaguedAI/engines/index-tts",
+    "backend": "python"
+  },
+  "kokoro": {
+    "python": "/opt/gnb-voice/bin/python",
+    "model_dir": "/srv/ai/models/speech/kokoro"
+  },
+  "native": {
+    "native_executable": "/home/kaotickj/.local/share/PlaguedAI/apps/voice-studio/plugins/mister-plague-vulkan/audiocpp_cli",
+    "native_sha256": "2a86d9acd03393aab3ab61ead9d8aad8b8970b4fbb9af3c1f60a7a5f2608be2d",
+    "qwen_06_model_dir": "/srv/ai/models/native-audio/qwen-tts-0.6B",
+    "qwen_17_model_dir": "/srv/ai/models/native-audio/qwen-tts-1.7B",
+    "index_model_dir": "/srv/ai/models/native-audio/index25",
+    "native_gpu_lock": "/run/lock/gnb-ai-gpu.lock"
+  }
+}

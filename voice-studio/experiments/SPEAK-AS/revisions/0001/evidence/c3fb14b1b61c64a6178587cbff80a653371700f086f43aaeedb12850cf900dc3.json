@@ -1,0 +1,16 @@
+{
+  "utc": "2026-11-10T17:55:07.697389+00:00",
+  "gpu_busy_percent": 0,
+  "temperatures_C": {
+    "mem": 36.0,
+    "edge": 37.0,
+    "junction": 38.0
+  },
+  "lock_holders": [],
+  "related_processes": [
+    "1804742 llama-server    /home/kaotickj/Documents/ChatGPT/D and D Game Manager 4/dj-writer-repair/runtime/llama-vulkan/llama-server --model /srv/ai/models/coding/qwen2.5-coder-1.5b-base-q4_k_m.gguf --alias qwen2.5-coder-1.5b-base --host 127.0.0.1 --port 11436 --device none --gpu-layers 0 --fit off --threads 2 --threads-batch 2 --ctx-size 4096 --parallel 1 --n-predict 128 --temp 0 --cors-origins localhost --no-cors-credentials --no-webui --no-slots",
+    "2001280 llama-server    /usr/lib/ollama/llama-server --model /models/blobs/sha256-c8b507e4fefe67c9322b387d513ceca9b4fcb40b774d8d5660b3d84c4bd2e9b6 --port 39311 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj /models/blobs/sha256-f836f08f921193f4d6b6a6952dba0a6fb116759d26a757bcb395d570d73976ca --no-mmproj-offload --load-mode none --flash-attn auto -b 512 -ub 512 -ngl 0 -t 4 --context-shift --keep 4"
+  ],
+  "kfd_holders": "",
+  "read_only": true
+}

@@ -1,0 +1,31 @@
+[PVS] HSA queue confirmed physical CUs 0-3
+[PVS] Importing IndexTTS and PyTorch
+[PVS] IndexTTS runtime: Python 3.11.17, PyTorch 2.8.0+rocm6.4, device cuda:0, CPU inference threads 2
+[PVS] Loading IndexTTS model and checkpoints (conservative backend)
+>> QwenEmotion not loaded (use_qwen_emo=False)
+>> GPT weights restored from: /home/kaotickj/Documents/Codex/2026-11-03/task-8/staged-launchers-v2/index-repo/checkpoints/gpt.pth
+GPT2InferenceModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+[PVS] Materializing Index semantic weights in CPU memory before GPU transfer
+[PVS] Index semantic CPU materialization finished; transferring to GPU
+>> semantic_codec weights restored from: /home/kaotickj/Documents/Codex/2026-11-03/task-8/staged-launchers-v2/index-repo/checkpoints/codec.pth
+>> semantic_codec weights restored cost:  0.8140962030156516
+cfm loaded
+length_regulator loaded
+>> s2mel weights restored from: /home/kaotickj/Documents/Codex/2026-11-03/task-8/staged-launchers-v2/index-repo/checkpoints/s2mel.pth
+>> campplus_model weights restored from: /home/kaotickj/Documents/Codex/2026-11-03/task-8/staged-launchers-v2/index-repo/checkpoints/hf_cache/campplus_cn_common.bin
+Loading config.json from local directory
+Loading weights from local directory
+Removing weight norm...
+>> bigvgan weights restored from: /home/kaotickj/Documents/Codex/2026-11-03/task-8/staged-launchers-v2/index-repo/checkpoints/hf_cache/bigvgan
+2026-11-10 14:15:42,775 WETEXT INFO found existing fst: /home/kaotickj/Documents/Codex/2026-11-03/task-8/staged-launchers-v2/index-repo/indextts/utils/tagger_cache/zh_tn_tagger.fst
+2026-11-10 14:15:42,775 WETEXT INFO                     /home/kaotickj/Documents/Codex/2026-11-03/task-8/staged-launchers-v2/index-repo/indextts/utils/tagger_cache/zh_tn_verbalizer.fst
+2026-11-10 14:15:42,775 WETEXT INFO skip building fst for zh_normalizer ...
+2026-11-10 14:15:42,969 WETEXT INFO found existing fst: /home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/tn/en_tn_tagger.fst
+2026-11-10 14:15:42,969 WETEXT INFO                     /home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/tn/en_tn_verbalizer.fst
+2026-11-10 14:15:42,969 WETEXT INFO skip building fst for en_normalizer ...
+[PVS] IndexTTS model initialization finished
+[PVS] Generating IndexTTS speech
+>> starting inference...

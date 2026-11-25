@@ -1,0 +1,874 @@
+32 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.8
+32 INFO: Python: 3.12.14
+33 INFO: Platform: Linux-6.12.116+deb13-amd64-x86_64-with-glibc2.41
+33 INFO: Python environment: /home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build
+16392 INFO: Module search paths (PYTHONPATH):
+['/home/kaotickj/git/plagues-voice-studio-linux-bethesda',
+ '/home/kaotickj/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python312.zip',
+ '/home/kaotickj/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12',
+ '/home/kaotickj/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/lib-dynload',
+ '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages',
+ '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/src',
+ '/home/kaotickj/git/plagues-voice-studio-linux-bethesda',
+ '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/src',
+ '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/plugins']
+16536 INFO: Appending 'datas' from .spec
+16541 INFO: checking Analysis
+16541 INFO: Building Analysis because Analysis-00.toc is non existent
+16541 INFO: Looking for Python shared library...
+16546 INFO: Using Python shared library: /home/kaotickj/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/libpython3.12.so.1.0
+16546 INFO: Running Analysis Analysis-00.toc
+16546 INFO: Target bytecode optimization level: 0
+16546 INFO: Initializing module dependency graph...
+16547 INFO: Initializing module graph hook caches...
+16552 INFO: Analyzing modules for base_library.zip ...
+16903 INFO: Processing standard module hook 'hook-encodings.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+17154 INFO: Processing standard module hook 'hook-math.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+17705 INFO: Processing standard module hook 'hook-pickle.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+18243 INFO: Processing standard module hook 'hook-heapq.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+18474 INFO: Caching module dependency graph...
+18503 INFO: Analyzing /home/kaotickj/git/plagues-voice-studio-linux-bethesda/launcher.py
+18529 INFO: Processing standard module hook 'hook-transformers.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+20339 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+20340 INFO: SetuptoolsInfo: initializing cached setuptools info...
+20567 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+20891 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+20979 INFO: Processing standard module hook 'hook-xml.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+21097 INFO: Processing standard module hook 'hook-_ctypes.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+21670 INFO: Processing standard module hook 'hook-regex.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+21804 INFO: Processing standard module hook 'hook-numpy.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+22134 INFO: Processing standard module hook 'hook-difflib.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+22200 INFO: Processing standard module hook 'hook-platform.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+22211 INFO: Processing standard module hook 'hook-sysconfig.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+22437 INFO: Processing standard module hook 'hook-webbrowser.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+23452 INFO: Processing standard module hook 'hook-certifi.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+23525 INFO: Processing standard module hook 'hook-anyio.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+24122 INFO: Processing standard module hook 'hook-pygments.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+24487 INFO: Processing standard module hook 'hook-rich.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+25193 INFO: Processing standard module hook 'hook-sqlite3.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+25401 INFO: Processing standard module hook 'hook-pydantic.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+25763 INFO: Processing standard module hook 'hook-zoneinfo.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+26287 INFO: Processing standard module hook 'hook-pandas.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+26892 INFO: Processing standard module hook 'hook-scipy.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+26917 INFO: Processing standard module hook 'hook-pytest.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+27102 INFO: Processing standard module hook 'hook-py.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+27253 INFO: Processing pre-safe-import-module hook 'hook-tomli.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+27253 INFO: Setuptools: 'tomli' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.tomli'!
+27258 INFO: Processing standard module hook 'hook-setuptools.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+27310 INFO: Processing pre-safe-import-module hook 'hook-distutils.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+27324 INFO: Processing pre-safe-import-module hook 'hook-jaraco.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+27324 INFO: Setuptools: 'jaraco' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco'!
+27329 INFO: Processing pre-safe-import-module hook 'hook-more_itertools.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+27330 INFO: Setuptools: 'more_itertools' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.more_itertools'!
+27398 INFO: Processing standard module hook 'hook-_osx_support.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+27557 INFO: Processing standard module hook 'hook-setuptools._vendor.jaraco.text.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+27558 INFO: Processing pre-safe-import-module hook 'hook-importlib_resources.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+27562 INFO: Processing pre-safe-import-module hook 'hook-backports.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+27562 INFO: Setuptools: 'backports' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.backports'!
+28147 INFO: Processing pre-safe-import-module hook 'hook-wheel.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+28663 INFO: Processing standard module hook 'hook-pycparser.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+29206 INFO: Processing standard module hook 'hook-torch.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+826 WARNING: Failed to collect submodules for 'torch.utils.tensorboard' because importing 'torch.utils.tensorboard' raised: ModuleNotFoundError: No module named 'tensorboard'
+/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/utils/hooks/__init__.py:665: DeprecationWarning: `torch.distributed._sharding_spec` will be deprecated, use `torch.distributed._shard.sharding_spec` instead
+  __import__(name)
+/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/utils/hooks/__init__.py:665: DeprecationWarning: `torch.distributed._sharded_tensor` will be deprecated, use `torch.distributed._shard.sharded_tensor` instead
+  __import__(name)
+/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/utils/hooks/__init__.py:665: DeprecationWarning: `torch.distributed._shard.checkpoint` will be deprecated, use `torch.distributed.checkpoint` instead
+  __import__(name)
+/home/kaotickj/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/tempfile.py:940: ResourceWarning: Implicitly cleaning up <TemporaryDirectory '/tmp/tmpi1wii_l5'>
+  _warnings.warn(warn_message, ResourceWarning)
+33370 INFO: hook-torch: inferred hidden imports for CUDA libraries: []
+39154 INFO: Processing standard module hook 'hook-scipy.linalg.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+39239 INFO: Processing standard module hook 'hook-scipy.special._ufuncs.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+39511 INFO: Processing standard module hook 'hook-PIL.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+39573 INFO: Processing standard module hook 'hook-PIL.Image.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+39724 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+39855 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+48057 INFO: Processing standard module hook 'hook-jinja2.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+50672 INFO: Processing pre-safe-import-module hook 'hook-win32com.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/pre_safe_import_module'
+51399 INFO: Processing pre-safe-import-module hook 'hook-tensorflow.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/pre_safe_import_module'
+51869 INFO: Processing standard module hook 'hook-fsspec.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+54687 INFO: Processing standard module hook 'hook-sklearn.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+54861 INFO: Processing standard module hook 'hook-sklearn.utils.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+54943 INFO: Processing standard module hook 'hook-cloudpickle.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+55132 INFO: Processing standard module hook 'hook-narwhals.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+56024 INFO: Processing standard module hook 'hook-scipy.spatial._ckdtree.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+56175 INFO: Processing standard module hook 'hook-scipy.spatial.transform.rotation.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+58030 INFO: Processing standard module hook 'hook-scipy.stats._stats.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+58307 INFO: Processing standard module hook 'hook-scipy.sparse.csgraph.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+59036 INFO: Processing standard module hook 'hook-pandas.io.formats.style.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+59752 INFO: Processing standard module hook 'hook-numba.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+59762 INFO: Processing standard module hook 'hook-llvmlite.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+63813 INFO: Processing standard module hook 'hook-pandas.plotting.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+64162 INFO: Processing standard module hook 'hook-dateutil.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+64234 INFO: Processing pre-safe-import-module hook 'hook-six.moves.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+64854 INFO: Processing standard module hook 'hook-pandas.io.clipboard.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+64949 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+66243 INFO: Processing standard module hook 'hook-sklearn.externals.array_api_compat.numpy.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+66268 INFO: Processing standard module hook 'hook-sklearn.externals.array_api_compat.cupy.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+66275 INFO: Processing standard module hook 'hook-sklearn.externals.array_api_compat.torch.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+66294 INFO: Processing standard module hook 'hook-sklearn.externals.array_api_compat.dask.array.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+66571 INFO: Processing standard module hook 'hook-sklearn.metrics.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+68341 INFO: Processing standard module hook 'hook-sklearn.metrics.cluster.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+68384 INFO: Processing standard module hook 'hook-sklearn.metrics.pairwise.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+68482 INFO: Processing standard module hook 'hook-sklearn.cluster.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+68669 INFO: Processing standard module hook 'hook-sklearn.neighbors.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+68729 INFO: Processing standard module hook 'hook-sklearn.linear_model.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+69585 INFO: Processing standard module hook 'hook-opentelemetry.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+70482 INFO: Processing standard module hook 'hook-soundfile.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+70485 INFO: Processing standard module hook 'hook-librosa.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+71538 INFO: Processing standard module hook 'hook-torchaudio.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+74061 INFO: Processing standard module hook 'hook-scipy.io.matlab.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+86163 INFO: Processing standard module hook 'hook-scipy.special._ellip_harm_2.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+91061 INFO: Processing pre-safe-import-module hook 'hook-importlib_metadata.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+91075 INFO: Processing standard module hook 'hook-importlib_metadata.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+91086 INFO: Processing pre-safe-import-module hook 'hook-zipp.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+92035 INFO: Processing pre-safe-import-module hook 'hook-platformdirs.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+92043 INFO: Processing standard module hook 'hook-platformdirs.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+92244 INFO: Processing standard module hook 'hook-urllib3.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+92569 INFO: Processing standard module hook 'hook-charset_normalizer.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+96419 INFO: Processing standard module hook 'hook-PyQt6.QtCore.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+96485 INFO: Processing standard module hook 'hook-PyQt6.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+96845 INFO: Processing standard module hook 'hook-PyQt6.QtWidgets.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+97147 INFO: Processing standard module hook 'hook-PyQt6.QtGui.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+97581 INFO: Processing standard module hook 'hook-PyQt6.QtMultimedia.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+97872 INFO: Processing standard module hook 'hook-PyQt6.QtNetwork.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+98045 INFO: Processing standard module hook 'hook-imageio_ffmpeg.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+98173 INFO: Analyzing hidden import 'imageio_ffmpeg.binaries'
+98174 INFO: Analyzing hidden import 's3tokenizer.cli'
+98177 INFO: Analyzing hidden import 'perth.cli'
+98184 INFO: Analyzing hidden import 'perth.waveform'
+98191 INFO: Processing pre-safe-import-module hook 'hook-gi.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/pydub/utils.py:300: SyntaxWarning: invalid escape sequence '\('
+  m = re.match('([su]([0-9]{1,2})p?) \(([0-9]{1,2}) bit\)$', token)
+/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/pydub/utils.py:301: SyntaxWarning: invalid escape sequence '\('
+  m2 = re.match('([su]([0-9]{1,2})p?)( \(default\))?$', token)
+/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/pydub/utils.py:310: SyntaxWarning: invalid escape sequence '\('
+  elif re.match('(flt)p?( \(default\))?$', token):
+/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/pydub/utils.py:314: SyntaxWarning: invalid escape sequence '\('
+  elif re.match('(dbl)p?( \(default\))?$', token):
+98285 INFO: Analyzing hidden import 'spacy_pkuseg.dicts'
+98285 INFO: Analyzing hidden import 'spacy_pkuseg.tests'
+98285 INFO: Analyzing hidden import 'spacy_pkuseg.tests.test_import'
+98286 INFO: Analyzing hidden import 'srsly'
+98309 INFO: Processing standard module hook 'hook-srsly.msgpack._packer.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+98532 INFO: Analyzing hidden import 'srsly.cloudpickle.cloudpickle_fast'
+98532 INFO: Analyzing hidden import 'srsly.msgpack.fallback'
+98547 INFO: Analyzing hidden import 'srsly.msgpack.util'
+98547 INFO: Analyzing hidden import 'srsly.ruamel_yaml.configobjwalker'
+98548 INFO: Analyzing hidden import 'srsly.ruamel_yaml.cyaml'
+98550 INFO: Analyzing hidden import 'srsly.tests'
+98550 INFO: Analyzing hidden import 'srsly.tests.cloudpickle'
+98551 INFO: Analyzing hidden import 'srsly.tests.cloudpickle.cloudpickle_file_test'
+98553 INFO: Analyzing hidden import 'srsly.tests.cloudpickle.cloudpickle_test'
+98603 INFO: Analyzing hidden import 'srsly.tests.msgpack'
+98603 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_buffer'
+98604 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_case'
+98606 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_except'
+98609 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_extension'
+98611 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_format'
+98612 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_limits'
+98614 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_memoryview'
+98616 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_newspec'
+98618 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_numpy'
+98625 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_pack'
+98629 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_read_size'
+98631 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_seq'
+98631 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_sequnpack'
+98635 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_stricttype'
+98636 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_subtype'
+98637 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_unpack'
+98639 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml'
+98639 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.roundtrip'
+98644 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_a_dedent'
+98645 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_add_xxx'
+98648 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_anchor'
+98655 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_api_change'
+98660 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_appliance'
+98664 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_class_register'
+98666 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_collections'
+98666 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_comment_manipulation'
+98671 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_comments'
+98677 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_contextmanager'
+98679 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_copy'
+98681 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_datetime'
+98683 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_deprecation'
+98683 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_documents'
+98684 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_fail'
+98686 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_float'
+98688 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_flowsequencekey'
+98688 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_indentation'
+98691 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_int'
+98692 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_issues'
+98703 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_json_numbers'
+98704 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_line_col'
+98705 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_literal'
+98709 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_none'
+98710 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_numpy'
+98710 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_program_config'
+98711 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_spec_examples'
+98713 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_string'
+98716 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_tag'
+98717 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_version'
+98719 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_yamlfile'
+98722 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_yamlobject'
+98723 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_z_check_debug_leftovers'
+98724 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_z_data'
+98728 INFO: Analyzing hidden import 'srsly.tests.test_json_api'
+98734 INFO: Analyzing hidden import 'srsly.tests.test_msgpack_api'
+98737 INFO: Analyzing hidden import 'srsly.tests.test_pickle_api'
+98738 INFO: Analyzing hidden import 'srsly.tests.test_yaml_api'
+98740 INFO: Analyzing hidden import 'srsly.tests.ujson'
+98740 INFO: Analyzing hidden import 'srsly.tests.ujson.test_ujson'
+98759 INFO: Analyzing hidden import 'writer_core'
+98760 INFO: Analyzing hidden import 'writer_core.downloads'
+98766 INFO: Analyzing hidden import 'writer_core.runtime'
+98775 INFO: Analyzing hidden import 'writer_core.settings'
+98777 INFO: Analyzing hidden import 'writer_core.setup_dialog'
+98785 INFO: Analyzing hidden import 'PyQt6.QtSvg'
+98789 INFO: Processing standard module hook 'hook-PyQt6.QtSvg.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+98822 INFO: Analyzing hidden import 'PyQt6.QtMultimediaWidgets'
+98824 INFO: Processing standard module hook 'hook-PyQt6.QtMultimediaWidgets.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+98869 INFO: Processing module hooks (post-graph stage)...
+98954 INFO: Processing standard module hook 'hook-sklearn.tree.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+98985 WARNING: Hidden import "pycparser.lextab" not found!
+98985 WARNING: Hidden import "pycparser.yacctab" not found!
+103845 INFO: Processing standard module hook 'hook-PyQt6.QtDBus.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+103895 WARNING: Hidden import "scipy.special._cdflib" not found!
+105263 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+105375 INFO: Performing binary vs. data reclassification (1038 entries)
+105800 INFO: Looking for ctypes DLLs
+105841 WARNING: Library ntdll required via ctypes not found
+105932 WARNING: Ignoring /usr/lib64/libgomp.so.1 imported from /home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/torch/_inductor/codecache.py - only basenames are supported with ctypes imports!
+106119 WARNING: Library user32 required via ctypes not found
+106128 WARNING: Library msvcrt required via ctypes not found
+106176 WARNING: Library ole32 required via ctypes not found
+106183 WARNING: Library shell32 required via ctypes not found
+106260 INFO: Analyzing run-time hooks ...
+106294 INFO: Including run-time hook 'pyi_rth_inspect.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/rthooks'
+106295 INFO: Including run-time hook 'pyi_rth_pyqt6.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/rthooks'
+106296 INFO: Processing pre-find-module-path hook 'hook-_pyi_rth_utils.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_find_module_path'
+106297 INFO: Processing standard module hook 'hook-_pyi_rth_utils.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+106299 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/rthooks'
+106300 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/rthooks'
+106301 INFO: Including run-time hook 'pyi_rth_setuptools.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/rthooks'
+106417 INFO: Creating base_library.zip...
+106432 INFO: Looking for dynamic libraries
+109224 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch_cpu.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+109224 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libc10.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+109224 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+109224 WARNING: Library not found: could not resolve 'libsox.so', dependency of '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/torchaudio/lib/libtorchaudio_sox.so'.
+109224 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch_cpu.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+109224 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libc10.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+109224 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+109224 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch_cpu.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+109224 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libc10.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+109224 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch_python.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+109224 INFO: Missing dependency handling: adding symbolic link from 'torchaudio/lib/libtorchaudio_sox.so' to top-level application directory.
+109224 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+109224 INFO: Missing dependency handling: adding symbolic link from 'torchaudio/lib/libtorchaudio.so' to top-level application directory.
+109224 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch_cpu.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+109224 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libc10.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+109224 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch_python.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+109225 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+109339 INFO: Warnings written to /home/kaotickj/git/plagues-voice-studio-linux-bethesda/build/speak-as-20261111/ChatterboxStudio/warn-ChatterboxStudio.txt
+109647 INFO: Graph cross-reference written to /home/kaotickj/git/plagues-voice-studio-linux-bethesda/build/speak-as-20261111/ChatterboxStudio/xref-ChatterboxStudio.html
+109805 INFO: checking PYZ
+109805 INFO: Building PYZ because PYZ-00.toc is non existent
+109805 INFO: Building PYZ (ZlibArchive) /home/kaotickj/git/plagues-voice-studio-linux-bethesda/build/speak-as-20261111/ChatterboxStudio/PYZ-00.pyz
+114521 INFO: Building PYZ (ZlibArchive) /home/kaotickj/git/plagues-voice-studio-linux-bethesda/build/speak-as-20261111/ChatterboxStudio/PYZ-00.pyz completed successfully.
+114614 INFO: checking PKG
+114614 INFO: Building PKG because PKG-00.toc is non existent
+114614 INFO: Building PKG (CArchive) PlaguesVoiceStudio030Experimental.pkg
+114667 INFO: Building PKG (CArchive) PlaguesVoiceStudio030Experimental.pkg completed successfully.
+114667 INFO: Bootloader /home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/bootloader/Linux-64bit-intel/run
+114667 INFO: checking EXE
+114667 INFO: Building EXE because EXE-00.toc is non existent
+114667 INFO: Building EXE from EXE-00.toc
+114667 INFO: Copying bootloader EXE to /home/kaotickj/git/plagues-voice-studio-linux-bethesda/build/speak-as-20261111/ChatterboxStudio/PlaguesVoiceStudio030Experimental
+114668 INFO: Appending PKG archive to custom ELF section in EXE
+114968 INFO: Building EXE from EXE-00.toc completed successfully.
+114994 INFO: checking COLLECT
+114995 INFO: Building COLLECT because COLLECT-00.toc is non existent
+114995 INFO: Building COLLECT COLLECT-00.toc
+118332 INFO: Building COLLECT COLLECT-00.toc completed successfully.
+118382 INFO: Build complete! The results are available in: /home/kaotickj/git/plagues-voice-studio-linux-bethesda/dist/speak-as-20261111
+31 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.8
+31 INFO: Python: 3.12.14
+32 INFO: Platform: Linux-6.12.116+deb13-amd64-x86_64-with-glibc2.41
+32 INFO: Python environment: /home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build
+14355 INFO: Module search paths (PYTHONPATH):
+['/home/kaotickj/git/plagues-voice-studio-linux-bethesda',
+ '/home/kaotickj/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python312.zip',
+ '/home/kaotickj/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12',
+ '/home/kaotickj/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/lib-dynload',
+ '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages',
+ '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/src',
+ '/home/kaotickj/git/plagues-voice-studio-linux-bethesda',
+ '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/src',
+ '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/plugins']
+14503 INFO: Appending 'datas' from .spec
+14508 INFO: checking Analysis
+14594 INFO: Building because excludes changed
+14594 INFO: Looking for Python shared library...
+14599 INFO: Using Python shared library: /home/kaotickj/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/libpython3.12.so.1.0
+14599 INFO: Running Analysis Analysis-00.toc
+14599 INFO: Target bytecode optimization level: 0
+14599 INFO: Initializing module dependency graph...
+14600 INFO: Initializing module graph hook caches...
+14604 INFO: Analyzing modules for base_library.zip ...
+15059 INFO: Processing standard module hook 'hook-encodings.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+15201 INFO: Processing standard module hook 'hook-math.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+15743 INFO: Processing standard module hook 'hook-pickle.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+16299 INFO: Processing standard module hook 'hook-heapq.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+16485 INFO: Caching module dependency graph...
+16512 INFO: Analyzing /home/kaotickj/git/plagues-voice-studio-linux-bethesda/launcher.py
+16538 INFO: Processing standard module hook 'hook-transformers.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+18328 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+18329 INFO: SetuptoolsInfo: initializing cached setuptools info...
+18532 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+18858 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+18944 INFO: Processing standard module hook 'hook-xml.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+19062 INFO: Processing standard module hook 'hook-_ctypes.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+19632 INFO: Processing standard module hook 'hook-regex.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+19760 INFO: Processing standard module hook 'hook-numpy.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+20074 INFO: Processing standard module hook 'hook-difflib.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+20140 INFO: Processing standard module hook 'hook-platform.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+20151 INFO: Processing standard module hook 'hook-sysconfig.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+20370 INFO: Processing standard module hook 'hook-webbrowser.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+21358 INFO: Processing standard module hook 'hook-certifi.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+21429 INFO: Processing standard module hook 'hook-anyio.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+22008 INFO: Processing standard module hook 'hook-pygments.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+22372 INFO: Processing standard module hook 'hook-rich.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+23054 INFO: Processing standard module hook 'hook-sqlite3.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+23255 INFO: Processing standard module hook 'hook-pydantic.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+23596 INFO: Processing standard module hook 'hook-zoneinfo.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+24159 INFO: Processing standard module hook 'hook-pandas.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+24782 INFO: Processing standard module hook 'hook-scipy.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+24808 INFO: Processing standard module hook 'hook-pytest.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+24994 INFO: Processing standard module hook 'hook-py.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+25149 INFO: Processing pre-safe-import-module hook 'hook-tomli.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+25149 INFO: Setuptools: 'tomli' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.tomli'!
+25154 INFO: Processing standard module hook 'hook-setuptools.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+25204 INFO: Processing pre-safe-import-module hook 'hook-distutils.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+25216 INFO: Processing pre-safe-import-module hook 'hook-jaraco.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+25217 INFO: Setuptools: 'jaraco' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco'!
+25222 INFO: Processing pre-safe-import-module hook 'hook-more_itertools.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+25222 INFO: Setuptools: 'more_itertools' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.more_itertools'!
+25289 INFO: Processing standard module hook 'hook-_osx_support.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+25444 INFO: Processing standard module hook 'hook-setuptools._vendor.jaraco.text.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+25445 INFO: Processing pre-safe-import-module hook 'hook-importlib_resources.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+25449 INFO: Processing pre-safe-import-module hook 'hook-backports.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+25449 INFO: Setuptools: 'backports' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.backports'!
+26038 INFO: Processing pre-safe-import-module hook 'hook-wheel.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+26570 INFO: Processing standard module hook 'hook-pycparser.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+27112 INFO: Processing standard module hook 'hook-torch.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+842 WARNING: Failed to collect submodules for 'torch.utils.tensorboard' because importing 'torch.utils.tensorboard' raised: ModuleNotFoundError: No module named 'tensorboard'
+/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/utils/hooks/__init__.py:665: DeprecationWarning: `torch.distributed._sharding_spec` will be deprecated, use `torch.distributed._shard.sharding_spec` instead
+  __import__(name)
+/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/utils/hooks/__init__.py:665: DeprecationWarning: `torch.distributed._sharded_tensor` will be deprecated, use `torch.distributed._shard.sharded_tensor` instead
+  __import__(name)
+/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/utils/hooks/__init__.py:665: DeprecationWarning: `torch.distributed._shard.checkpoint` will be deprecated, use `torch.distributed.checkpoint` instead
+  __import__(name)
+/home/kaotickj/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/tempfile.py:940: ResourceWarning: Implicitly cleaning up <TemporaryDirectory '/tmp/tmpg7byuyri'>
+  _warnings.warn(warn_message, ResourceWarning)
+30956 INFO: hook-torch: inferred hidden imports for CUDA libraries: []
+36591 INFO: Processing standard module hook 'hook-scipy.linalg.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+36669 INFO: Processing standard module hook 'hook-scipy.special._ufuncs.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+36925 INFO: Processing standard module hook 'hook-PIL.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+36986 INFO: Processing standard module hook 'hook-PIL.Image.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+37123 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+37246 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+45084 INFO: Processing standard module hook 'hook-jinja2.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+47641 INFO: Processing pre-safe-import-module hook 'hook-win32com.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/pre_safe_import_module'
+48344 INFO: Processing pre-safe-import-module hook 'hook-tensorflow.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/pre_safe_import_module'
+48802 INFO: Processing standard module hook 'hook-fsspec.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+51601 INFO: Processing standard module hook 'hook-sklearn.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+51771 INFO: Processing standard module hook 'hook-sklearn.utils.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+51842 INFO: Processing standard module hook 'hook-cloudpickle.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+52026 INFO: Processing standard module hook 'hook-narwhals.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+52881 INFO: Processing standard module hook 'hook-scipy.spatial._ckdtree.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+53028 INFO: Processing standard module hook 'hook-scipy.spatial.transform.rotation.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+54888 INFO: Processing standard module hook 'hook-scipy.stats._stats.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+55161 INFO: Processing standard module hook 'hook-scipy.sparse.csgraph.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+55882 INFO: Processing standard module hook 'hook-pandas.io.formats.style.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+56613 INFO: Processing standard module hook 'hook-numba.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+56623 INFO: Processing standard module hook 'hook-llvmlite.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+60689 INFO: Processing standard module hook 'hook-pandas.plotting.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+61028 INFO: Processing standard module hook 'hook-dateutil.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+61098 INFO: Processing pre-safe-import-module hook 'hook-six.moves.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+61704 INFO: Processing standard module hook 'hook-pandas.io.clipboard.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+61797 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+63090 INFO: Processing standard module hook 'hook-sklearn.externals.array_api_compat.numpy.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+63113 INFO: Processing standard module hook 'hook-sklearn.externals.array_api_compat.cupy.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+63119 INFO: Processing standard module hook 'hook-sklearn.externals.array_api_compat.torch.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+63138 INFO: Processing standard module hook 'hook-sklearn.externals.array_api_compat.dask.array.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+63412 INFO: Processing standard module hook 'hook-sklearn.metrics.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+65210 INFO: Processing standard module hook 'hook-sklearn.metrics.cluster.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+65251 INFO: Processing standard module hook 'hook-sklearn.metrics.pairwise.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+65349 INFO: Processing standard module hook 'hook-sklearn.cluster.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+65540 INFO: Processing standard module hook 'hook-sklearn.neighbors.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+65602 INFO: Processing standard module hook 'hook-sklearn.linear_model.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+66451 INFO: Processing standard module hook 'hook-opentelemetry.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+67369 INFO: Processing standard module hook 'hook-soundfile.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+67371 INFO: Processing standard module hook 'hook-librosa.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+68442 INFO: Processing standard module hook 'hook-torchaudio.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+71040 INFO: Processing standard module hook 'hook-scipy.io.matlab.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+83251 INFO: Processing standard module hook 'hook-scipy.special._ellip_harm_2.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+88156 INFO: Processing pre-safe-import-module hook 'hook-importlib_metadata.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+88169 INFO: Processing standard module hook 'hook-importlib_metadata.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+88179 INFO: Processing pre-safe-import-module hook 'hook-zipp.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+89075 INFO: Processing pre-safe-import-module hook 'hook-platformdirs.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+89082 INFO: Processing standard module hook 'hook-platformdirs.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+89270 INFO: Processing standard module hook 'hook-urllib3.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+89578 INFO: Processing standard module hook 'hook-charset_normalizer.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+93359 INFO: Processing standard module hook 'hook-PyQt6.QtCore.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+93423 INFO: Processing standard module hook 'hook-PyQt6.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+93776 INFO: Processing standard module hook 'hook-PyQt6.QtWidgets.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+94081 INFO: Processing standard module hook 'hook-PyQt6.QtGui.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+94465 INFO: Processing standard module hook 'hook-PyQt6.QtMultimedia.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+94739 INFO: Processing standard module hook 'hook-PyQt6.QtNetwork.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+94875 INFO: Processing standard module hook 'hook-imageio_ffmpeg.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+95054 INFO: Analyzing hidden import 'imageio_ffmpeg.binaries'
+95054 INFO: Analyzing hidden import 's3tokenizer.cli'
+95057 INFO: Analyzing hidden import 'perth.cli'
+95063 INFO: Analyzing hidden import 'perth.waveform'
+95070 INFO: Processing pre-safe-import-module hook 'hook-gi.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/pydub/utils.py:300: SyntaxWarning: invalid escape sequence '\('
+  m = re.match('([su]([0-9]{1,2})p?) \(([0-9]{1,2}) bit\)$', token)
+/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/pydub/utils.py:301: SyntaxWarning: invalid escape sequence '\('
+  m2 = re.match('([su]([0-9]{1,2})p?)( \(default\))?$', token)
+/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/pydub/utils.py:310: SyntaxWarning: invalid escape sequence '\('
+  elif re.match('(flt)p?( \(default\))?$', token):
+/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/pydub/utils.py:314: SyntaxWarning: invalid escape sequence '\('
+  elif re.match('(dbl)p?( \(default\))?$', token):
+95163 INFO: Analyzing hidden import 'spacy_pkuseg.dicts'
+95163 INFO: Analyzing hidden import 'spacy_pkuseg.tests'
+95163 INFO: Analyzing hidden import 'spacy_pkuseg.tests.test_import'
+95163 INFO: Analyzing hidden import 'srsly'
+95185 INFO: Processing standard module hook 'hook-srsly.msgpack._packer.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+95402 INFO: Analyzing hidden import 'srsly.cloudpickle.cloudpickle_fast'
+95403 INFO: Analyzing hidden import 'srsly.msgpack.fallback'
+95417 INFO: Analyzing hidden import 'srsly.msgpack.util'
+95418 INFO: Analyzing hidden import 'srsly.ruamel_yaml.configobjwalker'
+95418 INFO: Analyzing hidden import 'srsly.ruamel_yaml.cyaml'
+95420 INFO: Analyzing hidden import 'srsly.tests'
+95420 INFO: Analyzing hidden import 'srsly.tests.cloudpickle'
+95421 INFO: Analyzing hidden import 'srsly.tests.cloudpickle.cloudpickle_file_test'
+95423 INFO: Analyzing hidden import 'srsly.tests.cloudpickle.cloudpickle_test'
+95476 INFO: Analyzing hidden import 'srsly.tests.msgpack'
+95477 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_buffer'
+95477 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_case'
+95479 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_except'
+95482 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_extension'
+95484 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_format'
+95485 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_limits'
+95487 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_memoryview'
+95489 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_newspec'
+95491 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_numpy'
+95498 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_pack'
+95502 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_read_size'
+95503 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_seq'
+95504 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_sequnpack'
+95508 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_stricttype'
+95509 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_subtype'
+95510 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_unpack'
+95511 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml'
+95511 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.roundtrip'
+95517 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_a_dedent'
+95517 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_add_xxx'
+95520 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_anchor'
+95527 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_api_change'
+95533 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_appliance'
+95536 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_class_register'
+95538 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_collections'
+95539 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_comment_manipulation'
+95543 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_comments'
+95550 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_contextmanager'
+95552 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_copy'
+95554 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_datetime'
+95555 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_deprecation'
+95556 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_documents'
+95557 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_fail'
+95559 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_float'
+95560 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_flowsequencekey'
+95561 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_indentation'
+95564 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_int'
+95565 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_issues'
+95575 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_json_numbers'
+95576 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_line_col'
+95578 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_literal'
+95582 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_none'
+95583 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_numpy'
+95583 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_program_config'
+95584 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_spec_examples'
+95586 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_string'
+95588 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_tag'
+95590 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_version'
+95592 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_yamlfile'
+95595 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_yamlobject'
+95596 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_z_check_debug_leftovers'
+95597 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_z_data'
+95601 INFO: Analyzing hidden import 'srsly.tests.test_json_api'
+95607 INFO: Analyzing hidden import 'srsly.tests.test_msgpack_api'
+95609 INFO: Analyzing hidden import 'srsly.tests.test_pickle_api'
+95610 INFO: Analyzing hidden import 'srsly.tests.test_yaml_api'
+95612 INFO: Analyzing hidden import 'srsly.tests.ujson'
+95612 INFO: Analyzing hidden import 'srsly.tests.ujson.test_ujson'
+95632 INFO: Analyzing hidden import 'writer_core'
+95633 INFO: Analyzing hidden import 'writer_core.downloads'
+95640 INFO: Analyzing hidden import 'writer_core.runtime'
+95649 INFO: Analyzing hidden import 'writer_core.settings'
+95652 INFO: Analyzing hidden import 'writer_core.setup_dialog'
+95661 INFO: Analyzing hidden import 'PyQt6.QtSvg'
+95664 INFO: Processing standard module hook 'hook-PyQt6.QtSvg.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+95697 INFO: Analyzing hidden import 'PyQt6.QtMultimediaWidgets'
+95699 INFO: Processing standard module hook 'hook-PyQt6.QtMultimediaWidgets.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+95738 INFO: Processing module hooks (post-graph stage)...
+95820 INFO: Processing standard module hook 'hook-sklearn.tree.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+95849 WARNING: Hidden import "pycparser.lextab" not found!
+95849 WARNING: Hidden import "pycparser.yacctab" not found!
+100512 INFO: Processing standard module hook 'hook-PyQt6.QtDBus.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+100559 WARNING: Hidden import "scipy.special._cdflib" not found!
+101839 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+101945 INFO: Performing binary vs. data reclassification (1038 entries)
+102216 INFO: Looking for ctypes DLLs
+102257 WARNING: Library ntdll required via ctypes not found
+102350 WARNING: Ignoring /usr/lib64/libgomp.so.1 imported from /home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/torch/_inductor/codecache.py - only basenames are supported with ctypes imports!
+102538 WARNING: Library user32 required via ctypes not found
+102548 WARNING: Library msvcrt required via ctypes not found
+102596 WARNING: Library ole32 required via ctypes not found
+102603 WARNING: Library shell32 required via ctypes not found
+102680 INFO: Analyzing run-time hooks ...
+102713 INFO: Including run-time hook 'pyi_rth_inspect.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/rthooks'
+102714 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/rthooks'
+102715 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/rthooks'
+102716 INFO: Including run-time hook 'pyi_rth_setuptools.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/rthooks'
+102717 INFO: Including run-time hook 'pyi_rth_pyqt6.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/rthooks'
+102718 INFO: Processing pre-find-module-path hook 'hook-_pyi_rth_utils.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_find_module_path'
+102719 INFO: Processing standard module hook 'hook-_pyi_rth_utils.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+102830 INFO: Creating base_library.zip...
+102845 INFO: Looking for dynamic libraries
+105390 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch_cpu.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+105390 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libc10.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+105390 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+105390 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch_cpu.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+105390 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libc10.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+105390 WARNING: Library not found: could not resolve 'libsox.so', dependency of '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/torchaudio/lib/libtorchaudio_sox.so'.
+105390 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+105390 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch_python.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+105390 INFO: Missing dependency handling: adding symbolic link from 'torchaudio/lib/libtorchaudio_sox.so' to top-level application directory.
+105390 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch_cpu.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+105390 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libc10.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+105391 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+105391 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch_python.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+105391 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch_cpu.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+105391 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libc10.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+105391 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+105391 INFO: Missing dependency handling: adding symbolic link from 'torchaudio/lib/libtorchaudio.so' to top-level application directory.
+105499 INFO: Warnings written to /home/kaotickj/git/plagues-voice-studio-linux-bethesda/build/speak-as-20261111/ChatterboxStudio/warn-ChatterboxStudio.txt
+105809 INFO: Graph cross-reference written to /home/kaotickj/git/plagues-voice-studio-linux-bethesda/build/speak-as-20261111/ChatterboxStudio/xref-ChatterboxStudio.html
+106054 INFO: checking PYZ
+106115 INFO: Building because /home/kaotickj/git/plagues-voice-studio-linux-bethesda/src/chatterbox_studio/ui_smoke_test.py changed
+106115 INFO: Building PYZ (ZlibArchive) /home/kaotickj/git/plagues-voice-studio-linux-bethesda/build/speak-as-20261111/ChatterboxStudio/PYZ-00.pyz
+110991 INFO: Building PYZ (ZlibArchive) /home/kaotickj/git/plagues-voice-studio-linux-bethesda/build/speak-as-20261111/ChatterboxStudio/PYZ-00.pyz completed successfully.
+111087 INFO: checking PKG
+111087 INFO: Building because toc changed
+111087 INFO: Building PKG (CArchive) PlaguesVoiceStudio030Experimental.pkg
+111272 INFO: Building PKG (CArchive) PlaguesVoiceStudio030Experimental.pkg completed successfully.
+111272 INFO: Bootloader /home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/bootloader/Linux-64bit-intel/run
+111272 INFO: checking EXE
+111273 INFO: Building because toc changed
+111273 INFO: Building EXE from EXE-00.toc
+111282 INFO: Copying bootloader EXE to /home/kaotickj/git/plagues-voice-studio-linux-bethesda/build/speak-as-20261111/ChatterboxStudio/PlaguesVoiceStudio030Experimental
+111282 INFO: Appending PKG archive to custom ELF section in EXE
+111572 INFO: Building EXE from EXE-00.toc completed successfully.
+111751 INFO: checking COLLECT
+111781 INFO: Removing dir /home/kaotickj/git/plagues-voice-studio-linux-bethesda/dist/speak-as-20261111/PlaguesVoiceStudio030Experimental
+112095 INFO: Building COLLECT COLLECT-00.toc
+113283 INFO: Building COLLECT COLLECT-00.toc completed successfully.
+113334 INFO: Build complete! The results are available in: /home/kaotickj/git/plagues-voice-studio-linux-bethesda/dist/speak-as-20261111
+31 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.8
+31 INFO: Python: 3.12.14
+32 INFO: Platform: Linux-6.12.116+deb13-amd64-x86_64-with-glibc2.41
+32 INFO: Python environment: /home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build
+14537 INFO: Module search paths (PYTHONPATH):
+['/home/kaotickj/git/plagues-voice-studio-linux-bethesda',
+ '/home/kaotickj/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python312.zip',
+ '/home/kaotickj/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12',
+ '/home/kaotickj/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/lib-dynload',
+ '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages',
+ '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/src',
+ '/home/kaotickj/git/plagues-voice-studio-linux-bethesda',
+ '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/src',
+ '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/plugins']
+14665 INFO: Appending 'datas' from .spec
+14670 INFO: checking Analysis
+14757 INFO: Building because excludes changed
+14757 INFO: Looking for Python shared library...
+14762 INFO: Using Python shared library: /home/kaotickj/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/libpython3.12.so.1.0
+14762 INFO: Running Analysis Analysis-00.toc
+14762 INFO: Target bytecode optimization level: 0
+14762 INFO: Initializing module dependency graph...
+14762 INFO: Initializing module graph hook caches...
+14766 INFO: Analyzing modules for base_library.zip ...
+15224 INFO: Processing standard module hook 'hook-encodings.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+15368 INFO: Processing standard module hook 'hook-math.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+15893 INFO: Processing standard module hook 'hook-pickle.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+16395 INFO: Processing standard module hook 'hook-heapq.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+16579 INFO: Caching module dependency graph...
+16607 INFO: Analyzing /home/kaotickj/git/plagues-voice-studio-linux-bethesda/launcher.py
+16633 INFO: Processing standard module hook 'hook-transformers.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+18371 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+18372 INFO: SetuptoolsInfo: initializing cached setuptools info...
+18574 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+18893 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+18978 INFO: Processing standard module hook 'hook-xml.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+19094 INFO: Processing standard module hook 'hook-_ctypes.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+19672 INFO: Processing standard module hook 'hook-regex.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+19803 INFO: Processing standard module hook 'hook-numpy.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+20122 INFO: Processing standard module hook 'hook-difflib.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+20187 INFO: Processing standard module hook 'hook-platform.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+20198 INFO: Processing standard module hook 'hook-sysconfig.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+20418 INFO: Processing standard module hook 'hook-webbrowser.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+21410 INFO: Processing standard module hook 'hook-certifi.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+21480 INFO: Processing standard module hook 'hook-anyio.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+22064 INFO: Processing standard module hook 'hook-pygments.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+22428 INFO: Processing standard module hook 'hook-rich.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+23118 INFO: Processing standard module hook 'hook-sqlite3.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+23322 INFO: Processing standard module hook 'hook-pydantic.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+23663 INFO: Processing standard module hook 'hook-zoneinfo.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+24179 INFO: Processing standard module hook 'hook-pandas.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+24776 INFO: Processing standard module hook 'hook-scipy.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+24801 INFO: Processing standard module hook 'hook-pytest.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+24982 INFO: Processing standard module hook 'hook-py.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+25134 INFO: Processing pre-safe-import-module hook 'hook-tomli.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+25134 INFO: Setuptools: 'tomli' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.tomli'!
+25139 INFO: Processing standard module hook 'hook-setuptools.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+25195 INFO: Processing pre-safe-import-module hook 'hook-distutils.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+25208 INFO: Processing pre-safe-import-module hook 'hook-jaraco.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+25208 INFO: Setuptools: 'jaraco' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco'!
+25213 INFO: Processing pre-safe-import-module hook 'hook-more_itertools.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+25213 INFO: Setuptools: 'more_itertools' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.more_itertools'!
+25282 INFO: Processing standard module hook 'hook-_osx_support.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+25440 INFO: Processing standard module hook 'hook-setuptools._vendor.jaraco.text.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+25440 INFO: Processing pre-safe-import-module hook 'hook-importlib_resources.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+25444 INFO: Processing pre-safe-import-module hook 'hook-backports.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+25444 INFO: Setuptools: 'backports' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.backports'!
+26020 INFO: Processing pre-safe-import-module hook 'hook-wheel.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+26533 INFO: Processing standard module hook 'hook-pycparser.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+27074 INFO: Processing standard module hook 'hook-torch.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+819 WARNING: Failed to collect submodules for 'torch.utils.tensorboard' because importing 'torch.utils.tensorboard' raised: ModuleNotFoundError: No module named 'tensorboard'
+/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/utils/hooks/__init__.py:665: DeprecationWarning: `torch.distributed._sharding_spec` will be deprecated, use `torch.distributed._shard.sharding_spec` instead
+  __import__(name)
+/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/utils/hooks/__init__.py:665: DeprecationWarning: `torch.distributed._sharded_tensor` will be deprecated, use `torch.distributed._shard.sharded_tensor` instead
+  __import__(name)
+/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/utils/hooks/__init__.py:665: DeprecationWarning: `torch.distributed._shard.checkpoint` will be deprecated, use `torch.distributed.checkpoint` instead
+  __import__(name)
+/home/kaotickj/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/tempfile.py:940: ResourceWarning: Implicitly cleaning up <TemporaryDirectory '/tmp/tmpbs80enan'>
+  _warnings.warn(warn_message, ResourceWarning)
+30878 INFO: hook-torch: inferred hidden imports for CUDA libraries: []
+36500 INFO: Processing standard module hook 'hook-scipy.linalg.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+36577 INFO: Processing standard module hook 'hook-scipy.special._ufuncs.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+36831 INFO: Processing standard module hook 'hook-PIL.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+36891 INFO: Processing standard module hook 'hook-PIL.Image.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+37025 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+37146 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+44946 INFO: Processing standard module hook 'hook-jinja2.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+47497 INFO: Processing pre-safe-import-module hook 'hook-win32com.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/pre_safe_import_module'
+48200 INFO: Processing pre-safe-import-module hook 'hook-tensorflow.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/pre_safe_import_module'
+48652 INFO: Processing standard module hook 'hook-fsspec.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+51393 INFO: Processing standard module hook 'hook-sklearn.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+51558 INFO: Processing standard module hook 'hook-sklearn.utils.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+51628 INFO: Processing standard module hook 'hook-cloudpickle.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+51810 INFO: Processing standard module hook 'hook-narwhals.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+52670 INFO: Processing standard module hook 'hook-scipy.spatial._ckdtree.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+52815 INFO: Processing standard module hook 'hook-scipy.spatial.transform.rotation.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+54646 INFO: Processing standard module hook 'hook-scipy.stats._stats.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+54913 INFO: Processing standard module hook 'hook-scipy.sparse.csgraph.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+55619 INFO: Processing standard module hook 'hook-pandas.io.formats.style.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+56310 INFO: Processing standard module hook 'hook-numba.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+56319 INFO: Processing standard module hook 'hook-llvmlite.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+60288 INFO: Processing standard module hook 'hook-pandas.plotting.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+60624 INFO: Processing standard module hook 'hook-dateutil.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+60693 INFO: Processing pre-safe-import-module hook 'hook-six.moves.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+61296 INFO: Processing standard module hook 'hook-pandas.io.clipboard.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+61387 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+62659 INFO: Processing standard module hook 'hook-sklearn.externals.array_api_compat.numpy.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+62682 INFO: Processing standard module hook 'hook-sklearn.externals.array_api_compat.cupy.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+62688 INFO: Processing standard module hook 'hook-sklearn.externals.array_api_compat.torch.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+62707 INFO: Processing standard module hook 'hook-sklearn.externals.array_api_compat.dask.array.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+62971 INFO: Processing standard module hook 'hook-sklearn.metrics.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+64738 INFO: Processing standard module hook 'hook-sklearn.metrics.cluster.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+64778 INFO: Processing standard module hook 'hook-sklearn.metrics.pairwise.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+64873 INFO: Processing standard module hook 'hook-sklearn.cluster.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+65052 INFO: Processing standard module hook 'hook-sklearn.neighbors.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+65109 INFO: Processing standard module hook 'hook-sklearn.linear_model.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+65931 INFO: Processing standard module hook 'hook-opentelemetry.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+66859 INFO: Processing standard module hook 'hook-soundfile.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+66864 INFO: Processing standard module hook 'hook-librosa.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+67937 INFO: Processing standard module hook 'hook-torchaudio.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+70506 INFO: Processing standard module hook 'hook-scipy.io.matlab.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+82612 INFO: Processing standard module hook 'hook-scipy.special._ellip_harm_2.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+87429 INFO: Processing pre-safe-import-module hook 'hook-importlib_metadata.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+87442 INFO: Processing standard module hook 'hook-importlib_metadata.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+87452 INFO: Processing pre-safe-import-module hook 'hook-zipp.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+88333 INFO: Processing pre-safe-import-module hook 'hook-platformdirs.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+88340 INFO: Processing standard module hook 'hook-platformdirs.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+88540 INFO: Processing standard module hook 'hook-urllib3.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+88853 INFO: Processing standard module hook 'hook-charset_normalizer.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+92613 INFO: Processing standard module hook 'hook-PyQt6.QtCore.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+92677 INFO: Processing standard module hook 'hook-PyQt6.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+93039 INFO: Processing standard module hook 'hook-PyQt6.QtWidgets.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+93336 INFO: Processing standard module hook 'hook-PyQt6.QtGui.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+93723 INFO: Processing standard module hook 'hook-PyQt6.QtMultimedia.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+93997 INFO: Processing standard module hook 'hook-PyQt6.QtNetwork.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+94136 INFO: Processing standard module hook 'hook-imageio_ffmpeg.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+94313 INFO: Analyzing hidden import 'imageio_ffmpeg.binaries'
+94314 INFO: Analyzing hidden import 's3tokenizer.cli'
+94317 INFO: Analyzing hidden import 'perth.cli'
+94323 INFO: Analyzing hidden import 'perth.waveform'
+94330 INFO: Processing pre-safe-import-module hook 'hook-gi.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_safe_import_module'
+/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/pydub/utils.py:300: SyntaxWarning: invalid escape sequence '\('
+  m = re.match('([su]([0-9]{1,2})p?) \(([0-9]{1,2}) bit\)$', token)
+/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/pydub/utils.py:301: SyntaxWarning: invalid escape sequence '\('
+  m2 = re.match('([su]([0-9]{1,2})p?)( \(default\))?$', token)
+/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/pydub/utils.py:310: SyntaxWarning: invalid escape sequence '\('
+  elif re.match('(flt)p?( \(default\))?$', token):
+/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/pydub/utils.py:314: SyntaxWarning: invalid escape sequence '\('
+  elif re.match('(dbl)p?( \(default\))?$', token):
+94422 INFO: Analyzing hidden import 'spacy_pkuseg.dicts'
+94422 INFO: Analyzing hidden import 'spacy_pkuseg.tests'
+94422 INFO: Analyzing hidden import 'spacy_pkuseg.tests.test_import'
+94423 INFO: Analyzing hidden import 'srsly'
+94444 INFO: Processing standard module hook 'hook-srsly.msgpack._packer.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+94671 INFO: Analyzing hidden import 'srsly.cloudpickle.cloudpickle_fast'
+94671 INFO: Analyzing hidden import 'srsly.msgpack.fallback'
+94687 INFO: Analyzing hidden import 'srsly.msgpack.util'
+94687 INFO: Analyzing hidden import 'srsly.ruamel_yaml.configobjwalker'
+94688 INFO: Analyzing hidden import 'srsly.ruamel_yaml.cyaml'
+94690 INFO: Analyzing hidden import 'srsly.tests'
+94690 INFO: Analyzing hidden import 'srsly.tests.cloudpickle'
+94690 INFO: Analyzing hidden import 'srsly.tests.cloudpickle.cloudpickle_file_test'
+94693 INFO: Analyzing hidden import 'srsly.tests.cloudpickle.cloudpickle_test'
+94745 INFO: Analyzing hidden import 'srsly.tests.msgpack'
+94745 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_buffer'
+94746 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_case'
+94748 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_except'
+94751 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_extension'
+94753 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_format'
+94754 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_limits'
+94756 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_memoryview'
+94758 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_newspec'
+94760 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_numpy'
+94767 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_pack'
+94771 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_read_size'
+94772 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_seq'
+94773 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_sequnpack'
+94776 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_stricttype'
+94778 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_subtype'
+94778 INFO: Analyzing hidden import 'srsly.tests.msgpack.test_unpack'
+94780 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml'
+94780 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.roundtrip'
+94785 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_a_dedent'
+94786 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_add_xxx'
+94789 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_anchor'
+94796 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_api_change'
+94801 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_appliance'
+94805 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_class_register'
+94807 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_collections'
+94808 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_comment_manipulation'
+94812 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_comments'
+94819 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_contextmanager'
+94821 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_copy'
+94823 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_datetime'
+94824 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_deprecation'
+94824 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_documents'
+94826 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_fail'
+94828 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_float'
+94829 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_flowsequencekey'
+94829 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_indentation'
+94832 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_int'
+94833 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_issues'
+94844 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_json_numbers'
+94845 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_line_col'
+94846 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_literal'
+94850 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_none'
+94851 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_numpy'
+94851 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_program_config'
+94852 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_spec_examples'
+94854 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_string'
+94857 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_tag'
+94858 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_version'
+94860 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_yamlfile'
+94863 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_yamlobject'
+94864 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_z_check_debug_leftovers'
+94865 INFO: Analyzing hidden import 'srsly.tests.ruamel_yaml.test_z_data'
+94869 INFO: Analyzing hidden import 'srsly.tests.test_json_api'
+94875 INFO: Analyzing hidden import 'srsly.tests.test_msgpack_api'
+94877 INFO: Analyzing hidden import 'srsly.tests.test_pickle_api'
+94878 INFO: Analyzing hidden import 'srsly.tests.test_yaml_api'
+94880 INFO: Analyzing hidden import 'srsly.tests.ujson'
+94880 INFO: Analyzing hidden import 'srsly.tests.ujson.test_ujson'
+94900 INFO: Analyzing hidden import 'writer_core'
+94901 INFO: Analyzing hidden import 'writer_core.downloads'
+94907 INFO: Analyzing hidden import 'writer_core.runtime'
+94916 INFO: Analyzing hidden import 'writer_core.settings'
+94918 INFO: Analyzing hidden import 'writer_core.setup_dialog'
+94926 INFO: Analyzing hidden import 'PyQt6.QtSvg'
+94930 INFO: Processing standard module hook 'hook-PyQt6.QtSvg.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+94963 INFO: Analyzing hidden import 'PyQt6.QtMultimediaWidgets'
+94965 INFO: Processing standard module hook 'hook-PyQt6.QtMultimediaWidgets.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+95003 INFO: Processing module hooks (post-graph stage)...
+95086 INFO: Processing standard module hook 'hook-sklearn.tree.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+95115 WARNING: Hidden import "pycparser.lextab" not found!
+95115 WARNING: Hidden import "pycparser.yacctab" not found!
+99809 INFO: Processing standard module hook 'hook-PyQt6.QtDBus.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+99857 WARNING: Hidden import "scipy.special._cdflib" not found!
+101155 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+101266 INFO: Performing binary vs. data reclassification (1038 entries)
+101534 INFO: Looking for ctypes DLLs
+101575 WARNING: Library ntdll required via ctypes not found
+101668 WARNING: Ignoring /usr/lib64/libgomp.so.1 imported from /home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/torch/_inductor/codecache.py - only basenames are supported with ctypes imports!
+101858 WARNING: Library user32 required via ctypes not found
+101868 WARNING: Library msvcrt required via ctypes not found
+101915 WARNING: Library shell32 required via ctypes not found
+101922 WARNING: Library ole32 required via ctypes not found
+101999 INFO: Analyzing run-time hooks ...
+102035 INFO: Including run-time hook 'pyi_rth_inspect.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/rthooks'
+102037 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/rthooks'
+102038 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/rthooks'
+102039 INFO: Including run-time hook 'pyi_rth_setuptools.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/rthooks'
+102040 INFO: Including run-time hook 'pyi_rth_pyqt6.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/rthooks'
+102041 INFO: Processing pre-find-module-path hook 'hook-_pyi_rth_utils.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks/pre_find_module_path'
+102042 INFO: Processing standard module hook 'hook-_pyi_rth_utils.py' from '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/hooks'
+102167 INFO: Creating base_library.zip...
+102182 INFO: Looking for dynamic libraries
+104724 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+104724 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch_cpu.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+104724 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libc10.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+104724 WARNING: Library not found: could not resolve 'libsox.so', dependency of '/home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/torchaudio/lib/libtorchaudio_sox.so'.
+104724 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+104725 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch_cpu.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+104725 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libc10.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+104725 INFO: Missing dependency handling: adding symbolic link from 'torchaudio/lib/libtorchaudio_sox.so' to top-level application directory.
+104725 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch_python.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+104725 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+104725 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch_cpu.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+104725 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libc10.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+104725 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch_python.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+104725 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+104725 INFO: Missing dependency handling: adding symbolic link from 'torchaudio/lib/libtorchaudio.so' to top-level application directory.
+104725 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libtorch_cpu.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+104725 INFO: Missing dependency handling: skipping symbolic link from 'torch/lib/libc10.so' to top-level application directory due to source path matching one of symlink suppression path patterns.
+104836 INFO: Warnings written to /home/kaotickj/git/plagues-voice-studio-linux-bethesda/build/speak-as-20261111/ChatterboxStudio/warn-ChatterboxStudio.txt
+105145 INFO: Graph cross-reference written to /home/kaotickj/git/plagues-voice-studio-linux-bethesda/build/speak-as-20261111/ChatterboxStudio/xref-ChatterboxStudio.html
+105361 INFO: checking PYZ
+105452 INFO: checking PKG
+105452 INFO: Bootloader /home/kaotickj/git/plagues-voice-studio-linux-bethesda/.venv-linux-build/lib/python3.12/site-packages/PyInstaller/bootloader/Linux-64bit-intel/run
+105452 INFO: checking EXE
+105627 INFO: checking COLLECT
+105657 INFO: Removing dir /home/kaotickj/git/plagues-voice-studio-linux-bethesda/dist/speak-as-20261111/PlaguesVoiceStudio030Experimental
+105975 INFO: Building COLLECT COLLECT-00.toc
+107162 INFO: Building COLLECT COLLECT-00.toc completed successfully.
+107213 INFO: Build complete! The results are available in: /home/kaotickj/git/plagues-voice-studio-linux-bethesda/dist/speak-as-20261111

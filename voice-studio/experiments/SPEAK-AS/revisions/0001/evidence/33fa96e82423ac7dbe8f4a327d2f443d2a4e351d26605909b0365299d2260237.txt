@@ -1,0 +1,51 @@
+PROPOSED NEXT GPU DIAGNOSTIC — NOT EXECUTED / NOT PROVEN THERMALLY SAFE
+
+The prior model-loading stall has a tested opt-in mitigation, but synthesis
+raised junction temperature to99C. Keep GPU speech tests paused until the parent
+coordinates a fresh window and accepts the bounded diagnostic plan. CPU operation
+and optional fast English ASR remain available independently.
+
+Least-disruptive candidate: restrict the diagnostic worker's compute units with
+process-local HSA_CU_MASK=0:0-3 (four CUs, complete adjacent WGP pairs), together
+with PVS_INDEX_EAGER_SEMANTIC=1 for the tested materialization mitigation. Do not
+set either in the live launcher yet. Do not change global fan/power/clock settings.
+
+Primary source matching the installed ROCm6.4 runtime:
+https://rocm.docs.amd.com/en/docs-6.4.0/how-to/setting-cus.html
+AMD documents HSA_CU_MASK for lower-level queue creation, GPU indices after
+ROCR_VISIBLE_DEVICES reordering, and that these masks affect ROCm compute rather
+than graphics. Some masks are invalid on some devices; WGP-mode pairs must stay
+enabled together. The restriction is a candidate for lower compute activity,
+not a documented power/temperature cap or a guarantee all libraries honor it.
+
+Before any load:
+1. Confirm actual target GPU/mask support and visibility mapping without silently
+   broadening to another GPU. Check the shared /run/lock/gnb-ai-gpu.lock, /dev/kfd
+   compute holders, available system/GPU memory and temperatures. Never kill
+   other holders. Exit if busy/held or unsupported, and report the blocker.
+2. Require edge/junction/memory below60/60/65C and GPU utilization below15%.
+   Require at least16GiB available RAM and8GiB VRAM. No GPU reservation during ASR.
+   Reuse saved synthetic speech with its exact transcript and accepted Mama
+   reference; no microphone. Generate only one very short utterance.
+3. Let the existing worker own the shared lock for the GPU stage. Apply existing
+   diagnostic service MemoryMax14G, bounded total deadline (at most120s for GPU
+   load+single generation), and separate parent watchdog. No parallel inference.
+
+During the bounded trial:
+- Read temperatures every250ms nominally; stop our worker at early75/85/85C or
+  hard80/95/90C, missing telemetry, competing compute holder, RAM<4GiB or free
+  VRAM<0.5GiB. Retain independent process timeout. Do not raise thresholds on a
+  failed run. A stopped/slow run is evidence, not a reason for automatic retries.
+- Record fanRPM, average power, temperatures, GPU use, memory, stage times and
+  effective environment. Verify the mask was accepted if the runtime exposes a
+  reliable check; absent that, do not claim reduced thermal load merely from env.
+- Failure to verify a useful safe full render leaves CPU as the usable option;
+  consider a user-managed cooling inspection if needed, not automatic hardware
+  reconfiguration. A four-CU mask may materially worsen latency.
+
+Afterward:
+- Release only our worker and lock, verify no remaining owned compute process,
+  log cooled temperatures. Validate nonempty finite audible audio and duration.
+- Only after one safe full render, separately consider warm reuse/cancellation
+  testing under the same limits. Keep user review of voice and expression distinct
+  from successful execution. No installed-app replacement until validation.

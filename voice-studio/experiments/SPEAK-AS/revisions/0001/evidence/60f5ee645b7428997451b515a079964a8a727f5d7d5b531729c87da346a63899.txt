@@ -1,0 +1,17 @@
+CANDIDATE GPU TEST + LATENCY — NOVEMBER 10, 2026
+
+User reports the standalone Speak As window produced simple speech but was very slow. Playback log independently shows 1.11s and1.51s output WAVs. Window and worker had exited before our preflight, and temp request files were removed by normal cleanup. Exact user-request elapsed time/device cannot be reconstructed. CPU was the default and earlier worker had no GPU lock, consistent with CPU execution; do not state this as definitive request telemetry.
+
+Host preflight:0%GPU, no compute holders or shared-lock holder. CPU-only llama-server remained; not modified. Candidate diagnostic used existing shared GPU lock, no microphone, saved synthetic1.637s speech and existing Mama reference. It watched temperature/resources and new compute holders throughout. No overlap detected.
+
+RESULT: candidate fixed the tested model-loading stage, but full GPU audio is NOT verified. CPU ASR34.189s, exact transcript. GPU request at34.329s; imports done44.208s; CPU semantic-copy52.206–52.588s; model initialized57.030s. Thus22.701s from GPU request to model-ready,12.822s for constructor, versus previous240s load timeout. Speech generation started57.030s and was aborted70.197s when sampled junction99C exceeded95C guard. Peakedge53C/memory50C. No output WAV; no success/quality claim. Service MainPID0, worker stopped, shared lock released. MemoryPeak9,001,885,696B. Post-cleanup0%GPU, no compute holders, junction44C. No further GPU runs.
+
+LATENCY IMPROVEMENTS (CPU verified):
+- Existing local Whisper large-v3 only; no smaller local model in its configured directory. No download attempted.
+- Same saved sentence at4threads:17.5925s. Repeat with UI OMP_NUM_THREADS=2 environment:19.8302s, same exact transcript. Compared with2threads34.189s in candidate run. Small illustrative comparison, not statistical benchmark. Speak As now passes -ng -t4; model inference thread setting remains2.
+- Model idle timer now pauses during recording/transcription of the next line, and resumes on idle/rejected recording. This prevents60s model expiry while preparing next utterance; existing20s recording and120s ASR bounds/cancel remain. Regression tested with fake process.
+- Standalone logs ASR and conversion durations, device, warm status and output duration. No transcript or recording content added to diagnostic logs. Next launch needed for updated UI code; existing settings untouched.
+
+Candidate materialization remains opt-in (PVS_INDEX_EAGER_SEMANTIC=1), not enabled in live launcher because end-to-end GPU audio failed thermal guard. Installed application/packages/plugins/references unchanged. CPU operation has user-reported actual output but remains slow; cannot call GPU path ready.
+
+NEXT: review cooling/per-process power-safe execution before any further GPU synthesis; do not raise guard or force repeated hot tests. Coordinate fresh idle window, retain guard, verify actual output and listener acceptance. The separate launcher remains staged-launchers-v2/speak-as; it defaults to CPU and incorporates CPU latency changes on next launch.

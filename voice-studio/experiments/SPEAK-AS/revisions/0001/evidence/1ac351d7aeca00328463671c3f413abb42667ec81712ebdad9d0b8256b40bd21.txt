@@ -1,0 +1,73 @@
+SEED VOICE CONVERSION TRIALS — 11 NOVEMBER 2026
+
+RESULT
+Audition V1 F0-conditioned 44.1 kHz with auto-F0-adjust first for the stated goal: reducing source register influence while retaining inflection. It was much stronger on measured pitch-contour preservation than V2 timbre-only. Neither is a validated exact performance transfer, and neither has been integrated into Voice Studio.
+
+These are generated-speech controls, not a natural human microphone take. The main source is itself a previous generated self-conversion control. Results do not establish how either model will handle your actual deep voice, nor prove perceived speaker identity. No subjective listening judgment is claimed. Use the WAVs to compare, then test a dry natural recording against the desired reference before adopting either engine.
+
+WHAT RAN
+Both modes used the exact same source copies and 10-second target clips, 30 diffusion steps, length adjustment 1.0, CFG 0.7, random seed 1709, and no style conversion or post-conversion pitch/loudness correction.
+- V1: F0 condition on, auto-F0-adjust on, semitone shift 0, FP16 diffusion, output 44100 Hz.
+- V2: convert_style false, anonymization_only false, intelligibility/similarity CFG 0.7, compilation off, output 22050 Hz. Its small CAMPPlus speaker encoder ran in FP32 for ROCm compatibility; content/diffusion retained FP16 autocast.
+- Seven runs per mode: low source cold and repeated warm, normal source, high source, paused/softer-line source, then low/high source to a distinct male reference.
+
+MAIN MEASUREMENTS
+The normal fixture is 4.2260625 seconds. Low/high versions are formant-preserving artificial pitch shifts of -6/+6 semitones, not different natural speakers.
+- Low/high source median pitch: 115.5 / 228.4 Hz.
+- Previous Chatterbox control to Mama Mire: 147.3 / 172.1 Hz.
+- V1 to Mama Mire: 167.7 / 166.2 Hz.
+- V2 to Mama Mire: 155.1 / 156.0 Hz.
+Thus both Seed modes greatly reduced source-register dependence in this control. Pitch is not speaker identity. The common Mama Mire reference measured 174.1 Hz median pitch.
+- V1 pitch-contour correlations across nonduplicate cases: 0.979–0.996, with centered pitch error about 0.27–0.40 semitones.
+- V2: 0.223–0.886, with centered pitch error about 0.98–1.84 semitones. The distinct male target and paused example retained much less source inflection.
+- Both preserved overall duration within 7.1 ms. This alone does not prove exact cadence/inflection preservation.
+- The deliberately softer second line was -4.44 dB relative to the first in the source. It became -1.67 dB in V1 and +0.48 dB in V2. V1 weakened the contrast; V2 reversed it. The inserted pause remained near silent.
+- Both had PCM rail hits in the Johnny Boom Boom cases. Mama Mire cases had none. No output normalization or limiter was added. Inspect pcm-rail-check.json and audition the raw files before treating either as production-ready.
+
+WORDS / AUDIO QUALITY LIMITS
+Offline small.en ASR read both low-source V1 conversions correctly. It confused words in both low-source V2 conversions (e.g. the ticket-ready phrase). Some V1 normal/high outputs and V2 high output were recognized with an extra “Now.” Treat these as intelligibility warning signs, not proof of exact acoustic word substitutions.
+The recognizer also dropped a repeated line from the ORIGINAL paused source, although it recognized both lines in converted outputs. That control failure is why ASR numbers are not a listening verdict. Full transcripts are included.
+CAMPPlus cosine measurements are included only as diagnostics. CAMPPlus is the models’ conditioning encoder, so these are not independent perceptual identity scores.
+
+LATENCY / GPU
+Hardware: AMD Navi 33 / RX 7600 XT-class GPU, Linux 6.12.116+deb13-amd64. Tests used the existing cooperative GPU lock, with no concurrent Seed model inference and no power, clock, fan, utilization or temperature settings changed.
+- Same-length warm 4.226-second cases: V1 13.0–13.2 s; V2 12.7–13.0 s. At these quality settings both take about three times the clip duration, not real-time.
+- First successful runs: V1 132.2 s; patched V2 66.2 s. These are NOT a clean cold-to-cold speed comparison: V2 had prior failed attempts and shared library/kernel caches.
+- First use of the new 4.024-second paused shape: V1 85.0 s, V2 50.9 s despite warm models. New shapes can still trigger substantial ROCm setup.
+- Peak allocated model memory: about 2.63 GiB V1 and 3.33 GiB V2; this is PyTorch allocation, not whole-desktop VRAM use.
+- Read-only thermal peaks: V1 51 C edge / 109 C hotspot; V2 52 C edge / 110 C hotspot, maximum reported board power 165 W. This approached/reached the usual junction ceiling. Throttling was not independently established. Card cooled after completion; no GPU restrictions were added.
+
+ISOLATION / COMPATIBILITY
+A new Python 3.11.17 venv was used, with Torch 2.8.0+rocm6.4 and torchaudio/torchvision matching that stack. These official cached wheels were verified against PyTorch’s published SHA-256 values before installation. The existing Torch 2.10/ROCm 7.1 application runtime and drivers were not changed. This is NOT a claim that a fresh Torch 2.10/ROCm 7.1 Seed installation was validated; its 5.4 GB wheel download was superseded because of slow transfer.
+The upstream requirements mix NVIDIA CUDA-nightly lines with Torch 2.4 pins and were not installed wholesale. Core inference dependencies were pinned where compatible; installed-requirements.txt records the actual environment. GUI/training-only requirements were not installed.
+V1 needed a cache-path-only change and a PCM16 SoundFile output adapter. Its model was retained for warm comparisons. Upstream warned about unused checkpoint keys.
+V2 was not plug-and-play on this trial stack:
+1. Unmodified loading stalled in model-to-GPU transfer. Materializing all CPU parameters/buffers before transfer fixed it; exact equality and dtype were checked.
+2. FP16 CAMPPlus convolution then segfaulted in ROCm. Running that small encoder in FP32, as V1 does, allowed all seven cases to complete.
+No CPU inference fallback was used. No microphone capture, playback, or recording upload occurred during inference. Original audio hashes, working application/settings/source hashes, and GPU power/performance/clock readbacks remained unchanged.
+The trial folder occupies about 21 GB, including the venv, models, caches, and an unused partial ROCm 7.1 wheel. Main model weight size alone is not the full installation footprint.
+
+REFERENCES / INPUTS
+Mama Mire: first 10 seconds of the existing approved reference.
+Johnny Boom Boom: existing registered MP3, 13.5–23.5 seconds selected by audio activity for a distinct male-target control. This was not identified as the target of the reported complaint. The segment contains recognized narration; selection by RMS does not certify a perfectly clean reference.
+All original reference files were left untouched. The bundle includes the exact reference clips and source copies used.
+
+LICENSE / MAINTENANCE
+Official source: https://github.com/Plachtaa/seed-vc
+Tested commit: 51383efd921027683c89e5348211d93ff12ac2a8
+Seed source and Seed/ASTRAL model cards: GPL-3.0.
+Hubert, Whisper, CAMPPlus model-card licenses: Apache-2.0.
+NVIDIA BigVGAN and the RMVPE distribution model-card licenses: MIT.
+This local experiment is separate from app redistribution. GPL obligations and the exact integration/distribution architecture need review before bundling it into a differently licensed product; a local test is not license clearance for distribution.
+Official model sources:
+https://huggingface.co/Plachta/Seed-VC
+https://huggingface.co/Plachta/ASTRAL-quantization
+https://huggingface.co/facebook/hubert-large-ll60k
+https://huggingface.co/openai/whisper-small
+https://huggingface.co/funasr/campplus
+https://huggingface.co/lj1995/VoiceConversionWebUI
+https://huggingface.co/nvidia/bigvgan_v2_22khz_80band_256x
+https://huggingface.co/nvidia/bigvgan_v2_44khz_128band_512x
+
+NEXT DECISION
+V1 F0-auto is the stronger candidate to audition for this particular performance-preservation goal. Do not replace the working engine based only on these controls. A natural dry source take plus the actual desired reference is the next meaningful acceptance test. Address target-dependent PCM rail hits and the altered loudness contrast before app integration.

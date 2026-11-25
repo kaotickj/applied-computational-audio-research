@@ -1,0 +1,17 @@
+BOUNDED REAL INDEXTTS TEST — NOVEMBER 10, 2026
+
+Outcome: failed to complete model loading. This is separate from the 68 passing CPU/model-free integration tests. No output WAV was produced.
+
+Authorization: Jay explicitly cleared GPU for this bounded saved-audio test. An existing Speak As request was allowed to finish/be cancelled first; device was clear before this test. No microphone capture by the agent.
+
+Actual path: current WarmClient -> isolated python-index25 launcher -> instrumented wrapper -> actual warm_worker.py/optional_engine_runner.py, ROCm2.8.0+6.4, cuda:0. CPU Whisper transcribed saved synthetic1.637s speech exactly as 'This is a short local test.' in35.888s. GPU request began36.046s after test start; imports finished47.759s. GPT restored; no Index model initialization-finished event or synthesis stage reached.
+
+Three repeated 60-second faulthandler traces identify the same stack: indextts/infer_v2_5.py line176, self.semantic_model.to(self.device), inside torch Module._apply/convert/tensor.to. This is Wav2Vec2-BERT semantic-model transfer to GPU. It is not an import failure, transcript mismatch or the UI waiting without a worker. Exact underlying driver/tensor-transfer cause is not established. The Nov8 Engine Lab CPU-only interpreter is a separate runtime mismatch, not proof of this hang's cause.
+
+Stopped at276.063s total /240s GPU-stage deadline; cleanup276.975s. Worker stopped=true; shared lock free=true. systemd service MainPID=0. No GPU test worker remains. Max measured temperatures: edge48C, junction54C, memory52C (guards80/95/90C); no thermal breach. Peak GPU allocation observed by sysfs6,035,079,168 bytes including desktop. Service MemoryPeak8,039,342,080 bytes, zero swap;14GiB cap not reached.
+
+A NEW request from the standalone Speak As window appeared during the latter part of the diagnostic and remained after cleanup (PID1949830,parent1921565,~10GiBRAM). First stall trace preceded that new request. It was not killed. Final5% GPU busy/~1.87GBVRAM and no shared lock holder; do not claim global GPU idle. Future diagnostic supervision should also abort on newly appearing compute holders, not just check holders at startup.
+
+Next repair investigation: in an isolated bounded worker, identify the tensor that stalls and compare GPU transfers from eagerly copied CPU tensors versus safetensors-backed storage; inspect ROCm/HIP compatibility using existing environments. Those are hypotheses, not applied fixes. Do not alter installed packages or silently replace model/runtime. Keep the live Speak As window cancelled/idle during any further coordinated diagnostic. Another GPU run is not active.
+
+Files: result.json (timestamps/resource samples), worker.log (real loading progress and repeated stacks), asr.log/transcript.txt (exact saved-audio transcription), run.py and worker_diagnostic.py (executed harness). Installed application/plugins/references/settings unchanged.

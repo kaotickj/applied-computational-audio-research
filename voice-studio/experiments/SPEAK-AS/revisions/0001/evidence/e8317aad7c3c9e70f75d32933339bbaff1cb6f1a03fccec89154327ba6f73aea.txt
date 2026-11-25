@@ -1,0 +1,11 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.15, pytest-9.1.1, pluggy-1.7.0 -- /home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/.venv-linux-build/bin/python
+cachedir: .pytest_cache
+rootdir: /home/kaotickj/Documents/Codex/2026-11-03/task-8/voice-studio
+configfile: pyproject.toml
+collecting ... collected 9 items
+
+voice-studio/tests/test_speak_as.py::test_open_never_opens_microphone qt.multimedia.ffmpeg: Using Qt multimedia with FFmpeg version 7.1.5 LGPL version 2.1 or later
+Failed to connect to pipewire instance "Operation not permitted"
+PulseAudioService: pa_context_connect() failed
+pa_write() failed while trying to wake up the mainloop: Operation not permitted

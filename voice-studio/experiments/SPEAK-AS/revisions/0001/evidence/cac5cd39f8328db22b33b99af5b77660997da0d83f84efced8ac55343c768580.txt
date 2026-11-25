@@ -1,0 +1,81 @@
+[PVS] Importing IndexTTS and PyTorch
+[PVS] IndexTTS runtime: Python 3.11.17, PyTorch 2.8.0+rocm6.4, device cuda:0, CPU inference threads 2
+[PVS] Loading IndexTTS model and checkpoints (conservative backend)
+>> QwenEmotion not loaded (use_qwen_emo=False)
+>> GPT weights restored from: /home/kaotickj/Documents/Codex/2026-11-03/task-8/staged-launchers-v2/index-repo/checkpoints/gpt.pth
+GPT2InferenceModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+Timeout (0:01:00)!
+Thread 0x00007fd7ab8f5740 (most recent call first):
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1355 in convert
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 955 in _apply
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 928 in _apply
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 928 in _apply
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 928 in _apply
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 928 in _apply
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 928 in _apply
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1369 in to
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/transformers/modeling_utils.py", line 3848 in to
+  File "/home/kaotickj/Documents/Codex/2026-11-03/task-8/staged-launchers-v2/index-repo/indextts/infer_v2_5.py", line 176 in __init__
+  File "/home/kaotickj/Documents/Codex/2026-11-03/task-8/voice-studio/optional_engine_runner.py", line 250 in index_run
+  File "/home/kaotickj/Documents/Codex/2026-11-03/task-8/voice-studio/src/chatterbox_studio/warm_worker.py", line 86 in __call__
+  File "/home/kaotickj/Documents/Codex/2026-11-03/task-8/voice-studio/src/chatterbox_studio/warm_worker.py", line 102 in serve
+  File "/home/kaotickj/Documents/Codex/2026-11-03/task-8/voice-studio/src/chatterbox_studio/warm_worker.py", line 117 in <module>
+  File "<frozen runpy>", line 88 in _run_code
+  File "<frozen runpy>", line 98 in _run_module_code
+  File "<frozen runpy>", line 291 in run_path
+  File "/home/kaotickj/Documents/Codex/2026-11-03/task-8/evidence/usable-speak-as-20261110/gpu-test/worker_diagnostic.py", line 15 in <module>
+  File "<frozen runpy>", line 88 in _run_code
+  File "<frozen runpy>", line 98 in _run_module_code
+  File "<frozen runpy>", line 291 in run_path
+  File "/home/kaotickj/Documents/Codex/2026-11-03/task-8/staged-launchers-v2/bootstrap.py", line 29 in <module>
+Timeout (0:01:00)!
+Thread 0x00007fd7ab8f5740 (most recent call first):
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1355 in convert
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 955 in _apply
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 928 in _apply
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 928 in _apply
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 928 in _apply
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 928 in _apply
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 928 in _apply
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1369 in to
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/transformers/modeling_utils.py", line 3848 in to
+  File "/home/kaotickj/Documents/Codex/2026-11-03/task-8/staged-launchers-v2/index-repo/indextts/infer_v2_5.py", line 176 in __init__
+  File "/home/kaotickj/Documents/Codex/2026-11-03/task-8/voice-studio/optional_engine_runner.py", line 250 in index_run
+  File "/home/kaotickj/Documents/Codex/2026-11-03/task-8/voice-studio/src/chatterbox_studio/warm_worker.py", line 86 in __call__
+  File "/home/kaotickj/Documents/Codex/2026-11-03/task-8/voice-studio/src/chatterbox_studio/warm_worker.py", line 102 in serve
+  File "/home/kaotickj/Documents/Codex/2026-11-03/task-8/voice-studio/src/chatterbox_studio/warm_worker.py", line 117 in <module>
+  File "<frozen runpy>", line 88 in _run_code
+  File "<frozen runpy>", line 98 in _run_module_code
+  File "<frozen runpy>", line 291 in run_path
+  File "/home/kaotickj/Documents/Codex/2026-11-03/task-8/evidence/usable-speak-as-20261110/gpu-test/worker_diagnostic.py", line 15 in <module>
+  File "<frozen runpy>", line 88 in _run_code
+  File "<frozen runpy>", line 98 in _run_module_code
+  File "<frozen runpy>", line 291 in run_path
+  File "/home/kaotickj/Documents/Codex/2026-11-03/task-8/staged-launchers-v2/bootstrap.py", line 29 in <module>
+Timeout (0:01:00)!
+Thread 0x00007fd7ab8f5740 (most recent call first):
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1355 in convert
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 955 in _apply
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 928 in _apply
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 928 in _apply
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 928 in _apply
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 928 in _apply
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 928 in _apply
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1369 in to
+  File "/home/kaotickj/Recovery-Batch-4/home/kaotickj/.local/share/PlaguedAI/runtimes/index-tts-2.5/.venv/lib/python3.11/site-packages/transformers/modeling_utils.py", line 3848 in to
+  File "/home/kaotickj/Documents/Codex/2026-11-03/task-8/staged-launchers-v2/index-repo/indextts/infer_v2_5.py", line 176 in __init__
+  File "/home/kaotickj/Documents/Codex/2026-11-03/task-8/voice-studio/optional_engine_runner.py", line 250 in index_run
+  File "/home/kaotickj/Documents/Codex/2026-11-03/task-8/voice-studio/src/chatterbox_studio/warm_worker.py", line 86 in __call__
+  File "/home/kaotickj/Documents/Codex/2026-11-03/task-8/voice-studio/src/chatterbox_studio/warm_worker.py", line 102 in serve
+  File "/home/kaotickj/Documents/Codex/2026-11-03/task-8/voice-studio/src/chatterbox_studio/warm_worker.py", line 117 in <module>
+  File "<frozen runpy>", line 88 in _run_code
+  File "<frozen runpy>", line 98 in _run_module_code
+  File "<frozen runpy>", line 291 in run_path
+  File "/home/kaotickj/Documents/Codex/2026-11-03/task-8/evidence/usable-speak-as-20261110/gpu-test/worker_diagnostic.py", line 15 in <module>
+  File "<frozen runpy>", line 88 in _run_code
+  File "<frozen runpy>", line 98 in _run_module_code
+  File "<frozen runpy>", line 291 in run_path
+  File "/home/kaotickj/Documents/Codex/2026-11-03/task-8/staged-launchers-v2/bootstrap.py", line 29 in <module>

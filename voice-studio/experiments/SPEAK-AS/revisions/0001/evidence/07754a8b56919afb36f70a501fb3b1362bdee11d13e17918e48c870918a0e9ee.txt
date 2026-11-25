@@ -1,0 +1,226 @@
+DOWNLOAD Plachta/Seed-VC README.md
+READY Plachta/Seed-VC README.md 53
+DOWNLOAD Plachta/Seed-VC DiT_seed_v2_uvit_whisper_base_f0_44k_bigvgan_pruned_ft_ema_v2.pth
+DOWNLOAD facebook/hubert-large-ll60k README.md
+READY facebook/hubert-large-ll60k README.md 2687
+DOWNLOAD facebook/hubert-large-ll60k config.json
+READY facebook/hubert-large-ll60k config.json 1600
+DOWNLOAD facebook/hubert-large-ll60k preprocessor_config.json
+READY facebook/hubert-large-ll60k preprocessor_config.json 212
+DOWNLOAD facebook/hubert-large-ll60k pytorch_model.bin
+DOWNLOAD lj1995/VoiceConversionWebUI README.md
+READY lj1995/VoiceConversionWebUI README.md 21
+DOWNLOAD lj1995/VoiceConversionWebUI rmvpe.pt
+READY lj1995/VoiceConversionWebUI rmvpe.pt 181184272
+DOWNLOAD openai/whisper-small README.md
+READY openai/whisper-small README.md 20153
+DOWNLOAD openai/whisper-small added_tokens.json
+READY openai/whisper-small added_tokens.json 34604
+DOWNLOAD openai/whisper-small config.json
+READY openai/whisper-small config.json 1967
+DOWNLOAD openai/whisper-small generation_config.json
+READY openai/whisper-small generation_config.json 3868
+DOWNLOAD openai/whisper-small merges.txt
+READY openai/whisper-small merges.txt 493869
+DOWNLOAD openai/whisper-small model.safetensors
+READY Plachta/Seed-VC DiT_seed_v2_uvit_whisper_base_f0_44k_bigvgan_pruned_ft_ema_v2.pth 820865494
+DOWNLOAD Plachta/Seed-VC config_dit_mel_seed_uvit_whisper_base_f0_44k.yml
+READY Plachta/Seed-VC config_dit_mel_seed_uvit_whisper_base_f0_44k.yml 2408
+DOWNLOAD Plachta/Seed-VC v2/ar_base.pth
+READY Plachta/Seed-VC v2/ar_base.pth 358846893
+DOWNLOAD Plachta/Seed-VC v2/cfm_small.pth
+READY openai/whisper-small model.safetensors 966995080
+DOWNLOAD openai/whisper-small normalizer.json
+READY openai/whisper-small normalizer.json 52666
+DOWNLOAD openai/whisper-small preprocessor_config.json
+READY openai/whisper-small preprocessor_config.json 184990
+DOWNLOAD openai/whisper-small special_tokens_map.json
+READY openai/whisper-small special_tokens_map.json 2194
+DOWNLOAD openai/whisper-small tokenizer.json
+READY openai/whisper-small tokenizer.json 2480466
+DOWNLOAD openai/whisper-small tokenizer_config.json
+READY openai/whisper-small tokenizer_config.json 282683
+DOWNLOAD openai/whisper-small vocab.json
+READY openai/whisper-small vocab.json 835550
+DOWNLOAD nvidia/bigvgan_v2_22khz_80band_256x README.md
+READY nvidia/bigvgan_v2_22khz_80band_256x README.md 8038
+DOWNLOAD nvidia/bigvgan_v2_22khz_80band_256x LICENSE
+READY nvidia/bigvgan_v2_22khz_80band_256x LICENSE 1076
+DOWNLOAD nvidia/bigvgan_v2_22khz_80band_256x config.json
+READY nvidia/bigvgan_v2_22khz_80band_256x config.json 1405
+DOWNLOAD nvidia/bigvgan_v2_22khz_80band_256x bigvgan_generator.pt
+READY Plachta/Seed-VC v2/cfm_small.pth 353349694
+DOWNLOAD nvidia/bigvgan_v2_44khz_128band_512x README.md
+READY nvidia/bigvgan_v2_44khz_128band_512x README.md 8041
+DOWNLOAD nvidia/bigvgan_v2_44khz_128band_512x LICENSE
+READY nvidia/bigvgan_v2_44khz_128band_512x LICENSE 1076
+DOWNLOAD nvidia/bigvgan_v2_44khz_128band_512x config.json
+READY nvidia/bigvgan_v2_44khz_128band_512x config.json 1403
+DOWNLOAD nvidia/bigvgan_v2_44khz_128band_512x bigvgan_generator.pt
+READY nvidia/bigvgan_v2_22khz_80band_256x bigvgan_generator.pt 449228171
+READY nvidia/bigvgan_v2_44khz_128band_512x bigvgan_generator.pt 489041291
+READY facebook/hubert-large-ll60k pytorch_model.bin 1261920069
+Traceback (most recent call last):
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/urllib3/connection.py", line 878, in connect
+    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<14 lines>...
+        assert_fingerprint=self.assert_fingerprint,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/urllib3/connection.py", line 1080, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+        sock=sock,
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+    )
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/urllib3/util/ssl_.py", line 437, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/urllib3/util/ssl_.py", line 481, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.13/ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/urllib3/util/retry.py", line 510, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/urllib3/util/util.py", line 38, in reraise
+    raise value.with_traceback(tb)
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/urllib3/connection.py", line 878, in connect
+    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<14 lines>...
+        assert_fingerprint=self.assert_fingerprint,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/urllib3/connection.py", line 1080, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+        sock=sock,
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+    )
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/urllib3/util/ssl_.py", line 437, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/urllib3/util/ssl_.py", line 481, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.13/ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+urllib3.exceptions.ProtocolError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/download_models.py", line 28, in <module>
+    for out in pool.map(download,specs.items()):
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/download_models.py", line 19, in download
+    repo,files=item; info=api.model_info(repo); cache=B/'seed-vc/checkpoints'
+                          ~~~~~~~~~~~~~~^^^^^^
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/huggingface_hub/hf_api.py", line 2660, in model_info
+    r = get_session().get(path, headers=headers, timeout=timeout, params=params)
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/requests/sessions.py", line 671, in get
+    return self.request("GET", url, params=params, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/huggingface_hub/utils/_http.py", line 96, in send
+    return super().send(request, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/requests/adapters.py", line 711, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: (ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')), '(Request ID: 3931dc65-97bd-4fdd-8d6f-8f4d63de5210)')

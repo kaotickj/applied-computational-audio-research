@@ -1,0 +1,17 @@
+[PVS] Materializing Index semantic weights in CPU memory before GPU transfer
+[PVS] Index semantic CPU materialization finished; transferring to GPU
+{
+  "torch": "2.8.0+rocm6.4",
+  "cpu_only": true,
+  "model_load_seconds": 0.3912548660009634,
+  "parameter_count": 773,
+  "parameter_bytes": 2321972480,
+  "first_parameter": "masked_spec_embed",
+  "first_mapping_before": "7faf10600000-7faf9ac7f000 rw-p 00000000 fe:00 7340088                    /srv/ai/models/index-tts/2.5/hf_cache/w2v-bert-2.0/model.safetensors",
+  "all_cpu": true,
+  "copy_seconds": 1.3516168170026504,
+  "first_mapping_after": "558934a78000-5589cae57000 rw-p 00000000 00:00 0                          [heap]",
+  "all_parameter_hashes_equal": true,
+  "loader_restored": true,
+  "total_seconds": 5.834980390995042
+}

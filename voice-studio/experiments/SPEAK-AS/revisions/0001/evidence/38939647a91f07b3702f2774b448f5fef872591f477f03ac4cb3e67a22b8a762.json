@@ -1,0 +1,22 @@
+{
+  "status": "failed",
+  "no_microphone": true,
+  "worker": "/home/kaotickj/Documents/Codex/2026-11-09/speak-as-build-resumed/dist/PlaguesVoiceStudio030Experimental/_internal/chatterbox_studio/warm_worker.py",
+  "runs": [],
+  "peak_celsius": [
+    44.0,
+    65.0,
+    46.0
+  ],
+  "baseline_celsius": [
+    39.0,
+    40.0,
+    39.0
+  ],
+  "baseline_vram": 1275777024,
+  "error": "Bounded test deadline exceeded",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/kaotickj/Documents/Codex/2026-11-09/speak-as-evidence/test-frozen-startup-diagnostic.py\", line 34, in <module>\n    wait(lambda:len(done)>n,300)\n  File \"/home/kaotickj/Documents/Codex/2026-11-09/speak-as-evidence/test-frozen-startup-diagnostic.py\", line 27, in wait\n    raise TimeoutError('Bounded test deadline exceeded')\nTimeoutError: Bounded test deadline exceeded\n",
+  "worker_exited": true,
+  "total_seconds": 300.34828020699206,
+  "final_vram": 5311205376
+}

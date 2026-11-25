@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-03/task-8/evidence/implemented-speak-as-20261111/check_packaged_worker.py", line 15, in <module>
+    line=p.stdout.readline();r=json.loads(line);assert r['ok'],r
+                                                       ~^^^^^^
+AssertionError: {'id': '1', 'ok': False, 'error': "No module named 'torch._C'"}

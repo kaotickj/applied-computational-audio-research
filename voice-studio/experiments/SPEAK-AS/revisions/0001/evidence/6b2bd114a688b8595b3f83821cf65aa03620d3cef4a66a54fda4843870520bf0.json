@@ -1,0 +1,3403 @@
+{
+  "utc": "2026-11-10T16:52:12.813132+00:00",
+  "no_microphone": true,
+  "events": [
+    {
+      "name": "asr-start",
+      "seconds": 0.168
+    },
+    {
+      "name": "asr-complete",
+      "seconds": 35.888,
+      "transcript": "This is a short local test."
+    },
+    {
+      "name": "index-start",
+      "seconds": 36.046
+    },
+    {
+      "name": "stage",
+      "seconds": 36.108,
+      "message": "Importing IndexTTS and PyTorch"
+    },
+    {
+      "name": "stage",
+      "seconds": 47.759,
+      "message": "IndexTTS runtime: Python 3.11.17, PyTorch 2.8.0+rocm6.4, device cuda:0, CPU inference threads 2"
+    },
+    {
+      "name": "stage",
+      "seconds": 47.759,
+      "message": "Loading IndexTTS model and checkpoints (conservative backend)"
+    },
+    {
+      "name": "stopped",
+      "seconds": 276.063,
+      "error": "Bounded test deadline reached"
+    }
+  ],
+  "samples": [
+    {
+      "elapsed": 0.1651093359978404,
+      "busy": 0,
+      "vram": 1916088320,
+      "vram_total": 17163091968,
+      "ram_available": 33407361024,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 45.0,
+        "junction": 46.0
+      }
+    },
+    {
+      "elapsed": 0.16842200100654736,
+      "busy": 0,
+      "vram": 1916088320,
+      "vram_total": 17163091968,
+      "ram_available": 33406697472,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 45.0,
+        "junction": 46.0
+      }
+    },
+    {
+      "elapsed": 1.1755472639924847,
+      "busy": 1,
+      "vram": 1913454592,
+      "vram_total": 17163091968,
+      "ram_available": 31901577216,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 46.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 2.180955763993552,
+      "busy": 0,
+      "vram": 1913454592,
+      "vram_total": 17163091968,
+      "ram_available": 31883509760,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 45.0,
+        "junction": 46.0
+      }
+    },
+    {
+      "elapsed": 3.1865443370188586,
+      "busy": 2,
+      "vram": 1913454592,
+      "vram_total": 17163091968,
+      "ram_available": 31882145792,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 45.0,
+        "junction": 46.0
+      }
+    },
+    {
+      "elapsed": 4.19208084201091,
+      "busy": 5,
+      "vram": 1913454592,
+      "vram_total": 17163091968,
+      "ram_available": 31894831104,
+      "temperatures": {
+        "mem": 46.0,
+        "edge": 45.0,
+        "junction": 46.0
+      }
+    },
+    {
+      "elapsed": 5.19750177001697,
+      "busy": 0,
+      "vram": 1913454592,
+      "vram_total": 17163091968,
+      "ram_available": 31867621376,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 45.0,
+        "junction": 46.0
+      }
+    },
+    {
+      "elapsed": 6.203818444017088,
+      "busy": 0,
+      "vram": 1906081792,
+      "vram_total": 17163091968,
+      "ram_available": 31812837376,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 45.0,
+        "junction": 46.0
+      }
+    },
+    {
+      "elapsed": 7.209415087010711,
+      "busy": 2,
+      "vram": 1928187904,
+      "vram_total": 17163091968,
+      "ram_available": 31844397056,
+      "temperatures": {
+        "mem": 45.0,
+        "edge": 45.0,
+        "junction": 46.0
+      }
+    },
+    {
+      "elapsed": 8.220970152993686,
+      "busy": 1,
+      "vram": 1928187904,
+      "vram_total": 17163091968,
+      "ram_available": 31839318016,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 45.0,
+        "junction": 46.0
+      }
+    },
+    {
+      "elapsed": 9.226083376008319,
+      "busy": 0,
+      "vram": 1928187904,
+      "vram_total": 17163091968,
+      "ram_available": 31788433408,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 45.0,
+        "junction": 46.0
+      }
+    },
+    {
+      "elapsed": 10.232089574012207,
+      "busy": 0,
+      "vram": 1928187904,
+      "vram_total": 17163091968,
+      "ram_available": 31777157120,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 45.0,
+        "junction": 46.0
+      }
+    },
+    {
+      "elapsed": 11.23817771099857,
+      "busy": 0,
+      "vram": 1926082560,
+      "vram_total": 17163091968,
+      "ram_available": 31787433984,
+      "temperatures": {
+        "mem": 43.0,
+        "edge": 45.0,
+        "junction": 46.0
+      }
+    },
+    {
+      "elapsed": 12.243933863996062,
+      "busy": 100,
+      "vram": 1915564032,
+      "vram_total": 17163091968,
+      "ram_available": 31786524672,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 46.0,
+        "junction": 54.0
+      }
+    },
+    {
+      "elapsed": 13.249575127993012,
+      "busy": 0,
+      "vram": 1911353344,
+      "vram_total": 17163091968,
+      "ram_available": 31798001664,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 45.0,
+        "junction": 46.0
+      }
+    },
+    {
+      "elapsed": 14.256144940998638,
+      "busy": 4,
+      "vram": 1911353344,
+      "vram_total": 17163091968,
+      "ram_available": 31784275968,
+      "temperatures": {
+        "mem": 45.0,
+        "edge": 45.0,
+        "junction": 46.0
+      }
+    },
+    {
+      "elapsed": 15.26160601299489,
+      "busy": 0,
+      "vram": 1911353344,
+      "vram_total": 17163091968,
+      "ram_available": 31795458048,
+      "temperatures": {
+        "mem": 43.0,
+        "edge": 45.0,
+        "junction": 46.0
+      }
+    },
+    {
+      "elapsed": 16.267191206017742,
+      "busy": 0,
+      "vram": 1911353344,
+      "vram_total": 17163091968,
+      "ram_available": 31807090688,
+      "temperatures": {
+        "mem": 43.0,
+        "edge": 45.0,
+        "junction": 46.0
+      }
+    },
+    {
+      "elapsed": 17.27273772301851,
+      "busy": 4,
+      "vram": 1911353344,
+      "vram_total": 17163091968,
+      "ram_available": 31813767168,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 45.0,
+        "junction": 46.0
+      }
+    },
+    {
+      "elapsed": 18.27853739800048,
+      "busy": 0,
+      "vram": 1911353344,
+      "vram_total": 17163091968,
+      "ram_available": 31813730304,
+      "temperatures": {
+        "mem": 43.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 19.284347217006143,
+      "busy": 3,
+      "vram": 1911353344,
+      "vram_total": 17163091968,
+      "ram_available": 31809400832,
+      "temperatures": {
+        "mem": 43.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 20.290094719006447,
+      "busy": 4,
+      "vram": 1915936768,
+      "vram_total": 17163091968,
+      "ram_available": 31811706880,
+      "temperatures": {
+        "mem": 46.0,
+        "edge": 45.0,
+        "junction": 46.0
+      }
+    },
+    {
+      "elapsed": 21.297870882001007,
+      "busy": 0,
+      "vram": 1966653440,
+      "vram_total": 17163091968,
+      "ram_available": 31767445504,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 22.303950883011566,
+      "busy": 1,
+      "vram": 1966653440,
+      "vram_total": 17163091968,
+      "ram_available": 31757914112,
+      "temperatures": {
+        "mem": 45.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 23.30965532499249,
+      "busy": 0,
+      "vram": 1966653440,
+      "vram_total": 17163091968,
+      "ram_available": 31716581376,
+      "temperatures": {
+        "mem": 46.0,
+        "edge": 45.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 24.316176696011098,
+      "busy": 0,
+      "vram": 1956110336,
+      "vram_total": 17163091968,
+      "ram_available": 31730499584,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 25.322288418014068,
+      "busy": 65,
+      "vram": 1940807680,
+      "vram_total": 17163091968,
+      "ram_available": 31746789376,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 45.0,
+        "junction": 47.0
+      }
+    },
+    {
+      "elapsed": 26.327873381000245,
+      "busy": 0,
+      "vram": 1936596992,
+      "vram_total": 17163091968,
+      "ram_available": 31746457600,
+      "temperatures": {
+        "mem": 43.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 27.3335656360141,
+      "busy": 0,
+      "vram": 1936596992,
+      "vram_total": 17163091968,
+      "ram_available": 31753277440,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 28.339492414001143,
+      "busy": 0,
+      "vram": 1936596992,
+      "vram_total": 17163091968,
+      "ram_available": 31756664832,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 45.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 29.34559058601735,
+      "busy": 0,
+      "vram": 1936596992,
+      "vram_total": 17163091968,
+      "ram_available": 31763894272,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 30.351407256006496,
+      "busy": 0,
+      "vram": 1936596992,
+      "vram_total": 17163091968,
+      "ram_available": 31771611136,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 31.357993019017158,
+      "busy": 1,
+      "vram": 1935519744,
+      "vram_total": 17163091968,
+      "ram_available": 31743889408,
+      "temperatures": {
+        "mem": 45.0,
+        "edge": 45.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 32.364376473997254,
+      "busy": 2,
+      "vram": 1935519744,
+      "vram_total": 17163091968,
+      "ram_available": 31754756096,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 33.370371983008226,
+      "busy": 2,
+      "vram": 1935519744,
+      "vram_total": 17163091968,
+      "ram_available": 31749021696,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 34.37720478599658,
+      "busy": 0,
+      "vram": 1938698240,
+      "vram_total": 17163091968,
+      "ram_available": 31236145152,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 45.0,
+        "junction": 46.0
+      }
+    },
+    {
+      "elapsed": 35.38361760400585,
+      "busy": 1,
+      "vram": 1938698240,
+      "vram_total": 17163091968,
+      "ram_available": 31241445376,
+      "temperatures": {
+        "mem": 43.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 36.04429893800989,
+      "busy": 0,
+      "vram": 1938698240,
+      "vram_total": 17163091968,
+      "ram_available": 33312899072,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 36.0472430959926,
+      "busy": 0,
+      "vram": 1938698240,
+      "vram_total": 17163091968,
+      "ram_available": 33312899072,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 37.05244469101308,
+      "busy": 12,
+      "vram": 1919791104,
+      "vram_total": 17163091968,
+      "ram_available": 33052340224,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 45.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 38.05925598699832,
+      "busy": 0,
+      "vram": 1919827968,
+      "vram_total": 17163091968,
+      "ram_available": 32729214976,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 39.06494117400143,
+      "busy": 0,
+      "vram": 1914015744,
+      "vram_total": 17163091968,
+      "ram_available": 32529383424,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 40.07082367700059,
+      "busy": 0,
+      "vram": 1914015744,
+      "vram_total": 17163091968,
+      "ram_available": 32434110464,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 41.07749399199383,
+      "busy": 0,
+      "vram": 1914015744,
+      "vram_total": 17163091968,
+      "ram_available": 32321265664,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 42.08348336600466,
+      "busy": 0,
+      "vram": 1914015744,
+      "vram_total": 17163091968,
+      "ram_available": 32372400128,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 43.08944381499896,
+      "busy": 0,
+      "vram": 1914015744,
+      "vram_total": 17163091968,
+      "ram_available": 32227721216,
+      "temperatures": {
+        "mem": 43.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 44.09525173899601,
+      "busy": 0,
+      "vram": 1914015744,
+      "vram_total": 17163091968,
+      "ram_available": 32240943104,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 45.101164521998726,
+      "busy": 0,
+      "vram": 1914015744,
+      "vram_total": 17163091968,
+      "ram_available": 32199745536,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 46.10698934199172,
+      "busy": 0,
+      "vram": 1914015744,
+      "vram_total": 17163091968,
+      "ram_available": 32164577280,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 47.11369436001405,
+      "busy": 0,
+      "vram": 1914015744,
+      "vram_total": 17163091968,
+      "ram_available": 31608147968,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 48.123258320993045,
+      "busy": 0,
+      "vram": 1914015744,
+      "vram_total": 17163091968,
+      "ram_available": 30991089664,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 49.13132271001814,
+      "busy": 0,
+      "vram": 1914015744,
+      "vram_total": 17163091968,
+      "ram_available": 30327033856,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 50.13758384800167,
+      "busy": 0,
+      "vram": 1898225664,
+      "vram_total": 17163091968,
+      "ram_available": 31387025408,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 51.14348718500696,
+      "busy": 0,
+      "vram": 1898225664,
+      "vram_total": 17163091968,
+      "ram_available": 30498566144,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 52.14930341701256,
+      "busy": 2,
+      "vram": 1898225664,
+      "vram_total": 17163091968,
+      "ram_available": 30487060480,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 53.15488879100303,
+      "busy": 0,
+      "vram": 1898225664,
+      "vram_total": 17163091968,
+      "ram_available": 30498111488,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 54.1612116570177,
+      "busy": 0,
+      "vram": 1898225664,
+      "vram_total": 17163091968,
+      "ram_available": 29250707456,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 55.16724195299321,
+      "busy": 2,
+      "vram": 1898225664,
+      "vram_total": 17163091968,
+      "ram_available": 26668445696,
+      "temperatures": {
+        "mem": 43.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 56.17323540800135,
+      "busy": 4,
+      "vram": 2584158208,
+      "vram_total": 17163091968,
+      "ram_available": 29817450496,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 57.17754856601823,
+      "busy": 0,
+      "vram": 5863755776,
+      "vram_total": 17163091968,
+      "ram_available": 30981054464,
+      "temperatures": {
+        "mem": 46.0,
+        "edge": 45.0,
+        "junction": 46.0
+      }
+    },
+    {
+      "elapsed": 58.18166363800992,
+      "busy": 1,
+      "vram": 5863755776,
+      "vram_total": 17163091968,
+      "ram_available": 30956175360,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 59.18622501299251,
+      "busy": 2,
+      "vram": 5863759872,
+      "vram_total": 17163091968,
+      "ram_available": 30959345664,
+      "temperatures": {
+        "mem": 43.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 60.19087467101053,
+      "busy": 1,
+      "vram": 5863759872,
+      "vram_total": 17163091968,
+      "ram_available": 30941839360,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 61.19533065301948,
+      "busy": 7,
+      "vram": 5863759872,
+      "vram_total": 17163091968,
+      "ram_available": 31033409536,
+      "temperatures": {
+        "mem": 43.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 62.20023718700395,
+      "busy": 1,
+      "vram": 5863759872,
+      "vram_total": 17163091968,
+      "ram_available": 31034191872,
+      "temperatures": {
+        "mem": 43.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 63.2047449760139,
+      "busy": 1,
+      "vram": 5863759872,
+      "vram_total": 17163091968,
+      "ram_available": 31044816896,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 64.20954852900468,
+      "busy": 0,
+      "vram": 5863759872,
+      "vram_total": 17163091968,
+      "ram_available": 31045124096,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 65.21405889000744,
+      "busy": 3,
+      "vram": 5863759872,
+      "vram_total": 17163091968,
+      "ram_available": 31044599808,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 66.21877059701364,
+      "busy": 1,
+      "vram": 5857460224,
+      "vram_total": 17163091968,
+      "ram_available": 31056216064,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 67.22400888201082,
+      "busy": 3,
+      "vram": 5857460224,
+      "vram_total": 17163091968,
+      "ram_available": 31057702912,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 68.22890879400074,
+      "busy": 1,
+      "vram": 5857460224,
+      "vram_total": 17163091968,
+      "ram_available": 31063728128,
+      "temperatures": {
+        "mem": 43.0,
+        "edge": 44.0,
+        "junction": 44.0
+      }
+    },
+    {
+      "elapsed": 69.2341663390107,
+      "busy": 2,
+      "vram": 5857460224,
+      "vram_total": 17163091968,
+      "ram_available": 31039627264,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 70.23895970999729,
+      "busy": 3,
+      "vram": 5857460224,
+      "vram_total": 17163091968,
+      "ram_available": 31022841856,
+      "temperatures": {
+        "mem": 43.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 71.24391843599733,
+      "busy": 2,
+      "vram": 5857460224,
+      "vram_total": 17163091968,
+      "ram_available": 31015985152,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 44.0
+      }
+    },
+    {
+      "elapsed": 72.24893156200415,
+      "busy": 13,
+      "vram": 5846941696,
+      "vram_total": 17163091968,
+      "ram_available": 30994259968,
+      "temperatures": {
+        "mem": 46.0,
+        "edge": 44.0,
+        "junction": 47.0
+      }
+    },
+    {
+      "elapsed": 73.25358101801248,
+      "busy": 1,
+      "vram": 5901189120,
+      "vram_total": 17163091968,
+      "ram_available": 30990340096,
+      "temperatures": {
+        "mem": 46.0,
+        "edge": 45.0,
+        "junction": 47.0
+      }
+    },
+    {
+      "elapsed": 74.25800143700326,
+      "busy": 1,
+      "vram": 5901189120,
+      "vram_total": 17163091968,
+      "ram_available": 30975000576,
+      "temperatures": {
+        "mem": 45.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 75.26254670001799,
+      "busy": 2,
+      "vram": 5899083776,
+      "vram_total": 17163091968,
+      "ram_available": 30989983744,
+      "temperatures": {
+        "mem": 45.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 76.26676868399954,
+      "busy": 1,
+      "vram": 5899083776,
+      "vram_total": 17163091968,
+      "ram_available": 30981148672,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 77.275406966015,
+      "busy": 5,
+      "vram": 5887426560,
+      "vram_total": 17163091968,
+      "ram_available": 30935687168,
+      "temperatures": {
+        "mem": 43.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 78.28048286901321,
+      "busy": 1,
+      "vram": 5883232256,
+      "vram_total": 17163091968,
+      "ram_available": 30940389376,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 79.28915765599231,
+      "busy": 5,
+      "vram": 6029123584,
+      "vram_total": 17163091968,
+      "ram_available": 30865395712,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 80.295118576003,
+      "busy": 4,
+      "vram": 6033977344,
+      "vram_total": 17163091968,
+      "ram_available": 30512087040,
+      "temperatures": {
+        "mem": 46.0,
+        "edge": 45.0,
+        "junction": 47.0
+      }
+    },
+    {
+      "elapsed": 81.30314619399724,
+      "busy": 3,
+      "vram": 6035079168,
+      "vram_total": 17163091968,
+      "ram_available": 29120380928,
+      "temperatures": {
+        "mem": 45.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 82.3075405159907,
+      "busy": 0,
+      "vram": 6034948096,
+      "vram_total": 17163091968,
+      "ram_available": 28671795200,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 83.31236053301836,
+      "busy": 1,
+      "vram": 6024069120,
+      "vram_total": 17163091968,
+      "ram_available": 28172079104,
+      "temperatures": {
+        "mem": 45.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 84.31721405099961,
+      "busy": 1,
+      "vram": 5997223936,
+      "vram_total": 17163091968,
+      "ram_available": 28145598464,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 85.32225811501849,
+      "busy": 2,
+      "vram": 5927886848,
+      "vram_total": 17163091968,
+      "ram_available": 27655389184,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 86.32768626400502,
+      "busy": 2,
+      "vram": 5899120640,
+      "vram_total": 17163091968,
+      "ram_available": 27193589760,
+      "temperatures": {
+        "mem": 45.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 87.33265163900796,
+      "busy": 1,
+      "vram": 5899120640,
+      "vram_total": 17163091968,
+      "ram_available": 26767929344,
+      "temperatures": {
+        "mem": 43.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 88.33788999399985,
+      "busy": 2,
+      "vram": 5901217792,
+      "vram_total": 17163091968,
+      "ram_available": 26277122048,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 89.34286955100833,
+      "busy": 1,
+      "vram": 5901230080,
+      "vram_total": 17163091968,
+      "ram_available": 25657315328,
+      "temperatures": {
+        "mem": 43.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 90.35252240701811,
+      "busy": 1,
+      "vram": 5901230080,
+      "vram_total": 17163091968,
+      "ram_available": 23991885824,
+      "temperatures": {
+        "mem": 43.0,
+        "edge": 44.0,
+        "junction": 44.0
+      }
+    },
+    {
+      "elapsed": 91.35804191301577,
+      "busy": 1,
+      "vram": 5901230080,
+      "vram_total": 17163091968,
+      "ram_available": 23625830400,
+      "temperatures": {
+        "mem": 43.0,
+        "edge": 44.0,
+        "junction": 44.0
+      }
+    },
+    {
+      "elapsed": 92.36354382199352,
+      "busy": 0,
+      "vram": 5901230080,
+      "vram_total": 17163091968,
+      "ram_available": 23167475712,
+      "temperatures": {
+        "mem": 43.0,
+        "edge": 43.0,
+        "junction": 44.0
+      }
+    },
+    {
+      "elapsed": 93.36941585101886,
+      "busy": 1,
+      "vram": 5901230080,
+      "vram_total": 17163091968,
+      "ram_available": 22753615872,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 43.0,
+        "junction": 44.0
+      }
+    },
+    {
+      "elapsed": 94.37470157301868,
+      "busy": 1,
+      "vram": 5986164736,
+      "vram_total": 17163091968,
+      "ram_available": 22680870912,
+      "temperatures": {
+        "mem": 46.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 95.38349542900687,
+      "busy": 2,
+      "vram": 5993549824,
+      "vram_total": 17163091968,
+      "ram_available": 22557392896,
+      "temperatures": {
+        "mem": 45.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 96.38843158300733,
+      "busy": 1,
+      "vram": 5993549824,
+      "vram_total": 17163091968,
+      "ram_available": 22491721728,
+      "temperatures": {
+        "mem": 42.0,
+        "edge": 43.0,
+        "junction": 44.0
+      }
+    },
+    {
+      "elapsed": 97.3934998960176,
+      "busy": 2,
+      "vram": 5965664256,
+      "vram_total": 17163091968,
+      "ram_available": 22450479104,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 44.0,
+        "junction": 44.0
+      }
+    },
+    {
+      "elapsed": 98.39889013799257,
+      "busy": 1,
+      "vram": 5882613760,
+      "vram_total": 17163091968,
+      "ram_available": 22262796288,
+      "temperatures": {
+        "mem": 45.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 99.40389853899251,
+      "busy": 2,
+      "vram": 5876289536,
+      "vram_total": 17163091968,
+      "ram_available": 22081146880,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 100.4090300980024,
+      "busy": 18,
+      "vram": 5874192384,
+      "vram_total": 17163091968,
+      "ram_available": 22112862208,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 101.4141474670032,
+      "busy": 1,
+      "vram": 5870505984,
+      "vram_total": 17163091968,
+      "ram_available": 22122172416,
+      "temperatures": {
+        "mem": 43.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 102.41922416599118,
+      "busy": 20,
+      "vram": 5870505984,
+      "vram_total": 17163091968,
+      "ram_available": 22152888320,
+      "temperatures": {
+        "mem": 44.0,
+        "edge": 44.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 103.42420069599757,
+      "busy": 1,
+      "vram": 5895184384,
+      "vram_total": 17163091968,
+      "ram_available": 22038884352,
+      "temperatures": {
+        "mem": 43.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 104.42995850101579,
+      "busy": 5,
+      "vram": 5895184384,
+      "vram_total": 17163091968,
+      "ram_available": 21688209408,
+      "temperatures": {
+        "mem": 43.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 105.43621142301708,
+      "busy": 5,
+      "vram": 5997191168,
+      "vram_total": 17163091968,
+      "ram_available": 21334802432,
+      "temperatures": {
+        "mem": 45.0,
+        "edge": 44.0,
+        "junction": 46.0
+      }
+    },
+    {
+      "elapsed": 106.44182809701306,
+      "busy": 3,
+      "vram": 6008782848,
+      "vram_total": 17163091968,
+      "ram_available": 21235015680,
+      "temperatures": {
+        "mem": 46.0,
+        "edge": 44.0,
+        "junction": 45.0
+      }
+    },
+    {
+      "elapsed": 107.46588386001531,
+      "busy": 5,
+      "vram": 6004563968,
+      "vram_total": 17163091968,
+      "ram_available": 21374885888,
+      "temperatures": {
+        "mem": 46.0,
+        "edge": 44.0,
+        "junction": 46.0
+      }
+    },
+    {
+      "elapsed": 108.47658755700104,
+      "busy": 4,
+      "vram": 5999804416,
+      "vram_total": 17163091968,
+      "ram_available": 21102178304,
+      "temperatures": {
+        "mem": 47.0,
+        "edge": 45.0,
+        "junction": 47.0
+      }
+    },
+    {
+      "elapsed": 109.4826994400064,
+      "busy": 4,
+      "vram": 5983985664,
+      "vram_total": 17163091968,
+      "ram_available": 21231828992,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 47.0
+      }
+    },
+    {
+      "elapsed": 110.48790824101889,
+      "busy": 4,
+      "vram": 5979791360,
+      "vram_total": 17163091968,
+      "ram_available": 20962484224,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 47.0
+      }
+    },
+    {
+      "elapsed": 111.49479359399993,
+      "busy": 5,
+      "vram": 5969240064,
+      "vram_total": 17163091968,
+      "ram_available": 20873277440,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 47.0
+      }
+    },
+    {
+      "elapsed": 112.50052405599854,
+      "busy": 3,
+      "vram": 5965045760,
+      "vram_total": 17163091968,
+      "ram_available": 20731584512,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 47.0
+      }
+    },
+    {
+      "elapsed": 113.50631038099527,
+      "busy": 4,
+      "vram": 5965045760,
+      "vram_total": 17163091968,
+      "ram_available": 20564422656,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 47.0
+      }
+    },
+    {
+      "elapsed": 114.51329235601588,
+      "busy": 4,
+      "vram": 5928341504,
+      "vram_total": 17163091968,
+      "ram_available": 20414464000,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 47.0
+      }
+    },
+    {
+      "elapsed": 115.51845355599653,
+      "busy": 4,
+      "vram": 5956812800,
+      "vram_total": 17163091968,
+      "ram_available": 20318027776,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 47.0
+      }
+    },
+    {
+      "elapsed": 116.52471466301358,
+      "busy": 3,
+      "vram": 5956812800,
+      "vram_total": 17163091968,
+      "ram_available": 20167577600,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 47.0
+      }
+    },
+    {
+      "elapsed": 117.53038559501874,
+      "busy": 4,
+      "vram": 5943566336,
+      "vram_total": 17163091968,
+      "ram_available": 20100145152,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 47.0
+      }
+    },
+    {
+      "elapsed": 118.53810842201347,
+      "busy": 5,
+      "vram": 5943316480,
+      "vram_total": 17163091968,
+      "ram_available": 19857981440,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 47.0
+      }
+    },
+    {
+      "elapsed": 119.54171868599951,
+      "busy": 6,
+      "vram": 5943308288,
+      "vram_total": 17163091968,
+      "ram_available": 19748646912,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 47.0
+      }
+    },
+    {
+      "elapsed": 120.55631531099789,
+      "busy": 6,
+      "vram": 5902397440,
+      "vram_total": 17163091968,
+      "ram_available": 19778846720,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 121.56226766199688,
+      "busy": 4,
+      "vram": 5889187840,
+      "vram_total": 17163091968,
+      "ram_available": 19757940736,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 47.0
+      }
+    },
+    {
+      "elapsed": 122.56869501099573,
+      "busy": 4,
+      "vram": 5880791040,
+      "vram_total": 17163091968,
+      "ram_available": 19765669888,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 47.0
+      }
+    },
+    {
+      "elapsed": 123.57637361099478,
+      "busy": 5,
+      "vram": 5842358272,
+      "vram_total": 17163091968,
+      "ram_available": 19761479680,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 124.58737109601498,
+      "busy": 5,
+      "vram": 5838147584,
+      "vram_total": 17163091968,
+      "ram_available": 19749761024,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 125.593589755008,
+      "busy": 5,
+      "vram": 5824466944,
+      "vram_total": 17163091968,
+      "ram_available": 19708715008,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 126.60076642801869,
+      "busy": 5,
+      "vram": 5824466944,
+      "vram_total": 17163091968,
+      "ram_available": 19644391424,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 127.6071107799944,
+      "busy": 4,
+      "vram": 5824466944,
+      "vram_total": 17163091968,
+      "ram_available": 19623383040,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 128.61318851599935,
+      "busy": 3,
+      "vram": 5824466944,
+      "vram_total": 17163091968,
+      "ram_available": 19588243456,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 47.0
+      }
+    },
+    {
+      "elapsed": 129.61912421000306,
+      "busy": 3,
+      "vram": 5824466944,
+      "vram_total": 17163091968,
+      "ram_available": 19622551552,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 47.0
+      }
+    },
+    {
+      "elapsed": 130.6250087179942,
+      "busy": 3,
+      "vram": 5824466944,
+      "vram_total": 17163091968,
+      "ram_available": 19626479616,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 47.0
+      }
+    },
+    {
+      "elapsed": 131.6305493969994,
+      "busy": 4,
+      "vram": 5824466944,
+      "vram_total": 17163091968,
+      "ram_available": 19590205440,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 47.0
+      }
+    },
+    {
+      "elapsed": 132.63648866300355,
+      "busy": 4,
+      "vram": 5824466944,
+      "vram_total": 17163091968,
+      "ram_available": 19585572864,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 133.64207466100925,
+      "busy": 3,
+      "vram": 5824466944,
+      "vram_total": 17163091968,
+      "ram_available": 19601039360,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 134.65012342701084,
+      "busy": 3,
+      "vram": 5813882880,
+      "vram_total": 17163091968,
+      "ram_available": 19576967168,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 135.66696366399992,
+      "busy": 4,
+      "vram": 5813882880,
+      "vram_total": 17163091968,
+      "ram_available": 19568820224,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 136.67327246401692,
+      "busy": 3,
+      "vram": 5813882880,
+      "vram_total": 17163091968,
+      "ram_available": 19568680960,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 137.67908428399824,
+      "busy": 4,
+      "vram": 5842165760,
+      "vram_total": 17163091968,
+      "ram_available": 19573989376,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 138.6955053890124,
+      "busy": 4,
+      "vram": 5883240448,
+      "vram_total": 17163091968,
+      "ram_available": 19559976960,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 139.70136716600973,
+      "busy": 4,
+      "vram": 5883236352,
+      "vram_total": 17163091968,
+      "ram_available": 19524321280,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 140.7071781269915,
+      "busy": 3,
+      "vram": 5874839552,
+      "vram_total": 17163091968,
+      "ram_available": 19506458624,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 141.71788277800079,
+      "busy": 4,
+      "vram": 5864321024,
+      "vram_total": 17163091968,
+      "ram_available": 19550502912,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 142.7242278479971,
+      "busy": 3,
+      "vram": 5864321024,
+      "vram_total": 17163091968,
+      "ram_available": 19543298048,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 45.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 143.72958665899932,
+      "busy": 3,
+      "vram": 5852737536,
+      "vram_total": 17163091968,
+      "ram_available": 19539714048,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 144.7350644330145,
+      "busy": 3,
+      "vram": 5842153472,
+      "vram_total": 17163091968,
+      "ram_available": 19554365440,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 145.75090373601415,
+      "busy": 4,
+      "vram": 5927510016,
+      "vram_total": 17163091968,
+      "ram_available": 19621961728,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 146.75974087999202,
+      "busy": 3,
+      "vram": 5927510016,
+      "vram_total": 17163091968,
+      "ram_available": 19611652096,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 147.76547825700254,
+      "busy": 3,
+      "vram": 5909618688,
+      "vram_total": 17163091968,
+      "ram_available": 19614920704,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 148.77102027100045,
+      "busy": 4,
+      "vram": 5911724032,
+      "vram_total": 17163091968,
+      "ram_available": 19602780160,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 149.77694648099714,
+      "busy": 3,
+      "vram": 5911719936,
+      "vram_total": 17163091968,
+      "ram_available": 19599937536,
+      "temperatures": {
+        "mem": 49.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 150.78458811499877,
+      "busy": 4,
+      "vram": 5911773184,
+      "vram_total": 17163091968,
+      "ram_available": 19601588224,
+      "temperatures": {
+        "mem": 49.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 151.79013877201942,
+      "busy": 3,
+      "vram": 5879193600,
+      "vram_total": 17163091968,
+      "ram_available": 19597705216,
+      "temperatures": {
+        "mem": 49.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 152.79577204599627,
+      "busy": 3,
+      "vram": 5870739456,
+      "vram_total": 17163091968,
+      "ram_available": 19609382912,
+      "temperatures": {
+        "mem": 49.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 153.8049000799947,
+      "busy": 4,
+      "vram": 5866528768,
+      "vram_total": 17163091968,
+      "ram_available": 19584651264,
+      "temperatures": {
+        "mem": 49.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 154.81494286601082,
+      "busy": 3,
+      "vram": 5852270592,
+      "vram_total": 17163091968,
+      "ram_available": 19530022912,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 155.82147347199498,
+      "busy": 4,
+      "vram": 5841686528,
+      "vram_total": 17163091968,
+      "ram_available": 19528052736,
+      "temperatures": {
+        "mem": 49.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 156.82729280699277,
+      "busy": 3,
+      "vram": 5821829120,
+      "vram_total": 17163091968,
+      "ram_available": 19564908544,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 157.83417336299317,
+      "busy": 4,
+      "vram": 5821829120,
+      "vram_total": 17163091968,
+      "ram_available": 19536007168,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 158.83978805399965,
+      "busy": 3,
+      "vram": 5821829120,
+      "vram_total": 17163091968,
+      "ram_available": 19510575104,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 159.84539680799935,
+      "busy": 4,
+      "vram": 5821829120,
+      "vram_total": 17163091968,
+      "ram_available": 19523211264,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 160.85094803600805,
+      "busy": 3,
+      "vram": 5821829120,
+      "vram_total": 17163091968,
+      "ram_available": 19506688000,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 161.8565564120072,
+      "busy": 4,
+      "vram": 5821829120,
+      "vram_total": 17163091968,
+      "ram_available": 19505221632,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 162.86218721300247,
+      "busy": 3,
+      "vram": 5821829120,
+      "vram_total": 17163091968,
+      "ram_available": 19499110400,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 163.8676758740039,
+      "busy": 3,
+      "vram": 5821829120,
+      "vram_total": 17163091968,
+      "ram_available": 19489378304,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 164.8771548900113,
+      "busy": 4,
+      "vram": 5832413184,
+      "vram_total": 17163091968,
+      "ram_available": 19437862912,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 165.8897431740188,
+      "busy": 4,
+      "vram": 5832413184,
+      "vram_total": 17163091968,
+      "ram_available": 19456823296,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 166.90097715999582,
+      "busy": 4,
+      "vram": 5832413184,
+      "vram_total": 17163091968,
+      "ram_available": 19459211264,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 167.90687773600803,
+      "busy": 4,
+      "vram": 5834510336,
+      "vram_total": 17163091968,
+      "ram_available": 19223064576,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 168.90981274700607,
+      "busy": 4,
+      "vram": 5834510336,
+      "vram_total": 17163091968,
+      "ram_available": 19213959168,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 169.92901511499076,
+      "busy": 4,
+      "vram": 5834510336,
+      "vram_total": 17163091968,
+      "ram_available": 19408490496,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 170.94486089001293,
+      "busy": 4,
+      "vram": 5834510336,
+      "vram_total": 17163091968,
+      "ram_available": 18905944064,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 171.95997642699513,
+      "busy": 4,
+      "vram": 5834510336,
+      "vram_total": 17163091968,
+      "ram_available": 18909888512,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 172.9704483030073,
+      "busy": 4,
+      "vram": 5834510336,
+      "vram_total": 17163091968,
+      "ram_available": 18915594240,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 173.98460175999207,
+      "busy": 1,
+      "vram": 5834510336,
+      "vram_total": 17163091968,
+      "ram_available": 18924593152,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 174.9990661640186,
+      "busy": 6,
+      "vram": 5834510336,
+      "vram_total": 17163091968,
+      "ram_available": 20818583552,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 176.00930285800132,
+      "busy": 5,
+      "vram": 5834498048,
+      "vram_total": 17163091968,
+      "ram_available": 20797181952,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 177.0208735880151,
+      "busy": 4,
+      "vram": 5834498048,
+      "vram_total": 17163091968,
+      "ram_available": 20750262272,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 178.03186650201678,
+      "busy": 5,
+      "vram": 5834498048,
+      "vram_total": 17163091968,
+      "ram_available": 20714782720,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 179.04244598199148,
+      "busy": 4,
+      "vram": 5834498048,
+      "vram_total": 17163091968,
+      "ram_available": 20665704448,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 180.05292202500277,
+      "busy": 4,
+      "vram": 5832400896,
+      "vram_total": 17163091968,
+      "ram_available": 20643012608,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 181.0633497640083,
+      "busy": 4,
+      "vram": 5832400896,
+      "vram_total": 17163091968,
+      "ram_available": 20624179200,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 182.07376548601314,
+      "busy": 4,
+      "vram": 5832400896,
+      "vram_total": 17163091968,
+      "ram_available": 20509085696,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 183.0957291520026,
+      "busy": 4,
+      "vram": 5832400896,
+      "vram_total": 17163091968,
+      "ram_available": 20512149504,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 184.10772344199358,
+      "busy": 4,
+      "vram": 5832400896,
+      "vram_total": 17163091968,
+      "ram_available": 20487864320,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 185.11926621300518,
+      "busy": 4,
+      "vram": 5832400896,
+      "vram_total": 17163091968,
+      "ram_available": 20441468928,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 186.1327845090127,
+      "busy": 4,
+      "vram": 5832400896,
+      "vram_total": 17163091968,
+      "ram_available": 20378112000,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 187.14406528501422,
+      "busy": 5,
+      "vram": 5832433664,
+      "vram_total": 17163091968,
+      "ram_available": 20395806720,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 188.16371558301034,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 20212097024,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 189.17975343900616,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 20125216768,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 190.19104720299947,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 20093079552,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 191.2037735740014,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 20072505344,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 192.21473629001412,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 19980357632,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 193.22550987801515,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 20059619328,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 46.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 194.2377168830135,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 19978559488,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 195.24984302101075,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 19959660544,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 196.2619377230003,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 19959156736,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 197.2769868200121,
+      "busy": 3,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 19761278976,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 198.28790961299092,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 19951169536,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 199.29892331300653,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 19823435776,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 200.3118036359956,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 19771994112,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 201.32243385000038,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 19814027264,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 202.33537940701353,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 19763490816,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 203.34668783299276,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 19807285248,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 204.3582929460099,
+      "busy": 4,
+      "vram": 5862940672,
+      "vram_total": 17163091968,
+      "ram_available": 19562434560,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 205.37025566300144,
+      "busy": 4,
+      "vram": 5862936576,
+      "vram_total": 17163091968,
+      "ram_available": 19747323904,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 206.38797241300927,
+      "busy": 4,
+      "vram": 5862936576,
+      "vram_total": 17163091968,
+      "ram_available": 19716276224,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 207.39850475400453,
+      "busy": 4,
+      "vram": 5854539776,
+      "vram_total": 17163091968,
+      "ram_available": 19766554624,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 208.41004902101122,
+      "busy": 4,
+      "vram": 5844021248,
+      "vram_total": 17163091968,
+      "ram_available": 19766677504,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 209.42308538701036,
+      "busy": 4,
+      "vram": 5844021248,
+      "vram_total": 17163091968,
+      "ram_available": 19750182912,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 210.43375599299907,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 19691982848,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 211.4490811790165,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 19605078016,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 212.46501622800133,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 19628404736,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 213.47794475901173,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 18893606912,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 214.48965180199593,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 18431406080,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 215.51175073700142,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 17954213888,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 216.52997761999723,
+      "busy": 3,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 17464758272,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 217.54567578900605,
+      "busy": 3,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 16858288128,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 218.55643820299883,
+      "busy": 3,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 16714956800,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 219.5706888840068,
+      "busy": 3,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 16648302592,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 220.58563121201587,
+      "busy": 3,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 16679370752,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 221.5994188740151,
+      "busy": 3,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 16553451520,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 222.6110814519925,
+      "busy": 3,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 16214065152,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 223.62199615800637,
+      "busy": 3,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 16208228352,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 224.63307391799754,
+      "busy": 3,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 16048316416,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 225.64512800099328,
+      "busy": 3,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 15965052928,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 226.65618302300572,
+      "busy": 3,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 15665864704,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 227.67309362901142,
+      "busy": 4,
+      "vram": 5854392320,
+      "vram_total": 17163091968,
+      "ram_available": 15544504320,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 228.69014622599934,
+      "busy": 4,
+      "vram": 5854392320,
+      "vram_total": 17163091968,
+      "ram_available": 15233937408,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 229.6953675970144,
+      "busy": 3,
+      "vram": 5854392320,
+      "vram_total": 17163091968,
+      "ram_available": 15315243008,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 230.7157766649907,
+      "busy": 4,
+      "vram": 5854392320,
+      "vram_total": 17163091968,
+      "ram_available": 15224832000,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 231.72734407000826,
+      "busy": 3,
+      "vram": 5854392320,
+      "vram_total": 17163091968,
+      "ram_available": 15108579328,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 232.73801716801245,
+      "busy": 4,
+      "vram": 5854392320,
+      "vram_total": 17163091968,
+      "ram_available": 15029383168,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 233.75017232701066,
+      "busy": 3,
+      "vram": 5854392320,
+      "vram_total": 17163091968,
+      "ram_available": 14945984512,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 234.761303553998,
+      "busy": 3,
+      "vram": 5834534912,
+      "vram_total": 17163091968,
+      "ram_available": 14968668160,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 235.77131336700404,
+      "busy": 8,
+      "vram": 5834534912,
+      "vram_total": 17163091968,
+      "ram_available": 15043678208,
+      "temperatures": {
+        "mem": 48.0,
+        "edge": 46.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 236.79580870401696,
+      "busy": 4,
+      "vram": 5834534912,
+      "vram_total": 17163091968,
+      "ram_available": 15157686272,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 237.81602223101072,
+      "busy": 4,
+      "vram": 5834534912,
+      "vram_total": 17163091968,
+      "ram_available": 15281000448,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 238.8290119220037,
+      "busy": 4,
+      "vram": 5834534912,
+      "vram_total": 17163091968,
+      "ram_available": 15887519744,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 239.84312307299115,
+      "busy": 4,
+      "vram": 5834534912,
+      "vram_total": 17163091968,
+      "ram_available": 18657812480,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 240.8542375480174,
+      "busy": 4,
+      "vram": 5834534912,
+      "vram_total": 17163091968,
+      "ram_available": 18538336256,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 241.86907197599066,
+      "busy": 3,
+      "vram": 5834534912,
+      "vram_total": 17163091968,
+      "ram_available": 18246365184,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 242.88316381099867,
+      "busy": 4,
+      "vram": 5834534912,
+      "vram_total": 17163091968,
+      "ram_available": 17849380864,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 243.89341909601353,
+      "busy": 3,
+      "vram": 5834534912,
+      "vram_total": 17163091968,
+      "ram_available": 18284154880,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 244.90836912201485,
+      "busy": 3,
+      "vram": 5834534912,
+      "vram_total": 17163091968,
+      "ram_available": 17965666304,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 245.92030716201407,
+      "busy": 3,
+      "vram": 5834534912,
+      "vram_total": 17163091968,
+      "ram_available": 17691463680,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 246.9311173990136,
+      "busy": 3,
+      "vram": 5834534912,
+      "vram_total": 17163091968,
+      "ram_available": 17453350912,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 247.94443627400324,
+      "busy": 3,
+      "vram": 5834534912,
+      "vram_total": 17163091968,
+      "ram_available": 16977047552,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 248.9559179370117,
+      "busy": 3,
+      "vram": 5834534912,
+      "vram_total": 17163091968,
+      "ram_available": 16611184640,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 249.96838463601307,
+      "busy": 3,
+      "vram": 5834534912,
+      "vram_total": 17163091968,
+      "ram_available": 16682303488,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 250.9810184079979,
+      "busy": 3,
+      "vram": 5834534912,
+      "vram_total": 17163091968,
+      "ram_available": 16774111232,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 251.98320881900145,
+      "busy": 3,
+      "vram": 5834534912,
+      "vram_total": 17163091968,
+      "ram_available": 17011572736,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 48.0
+      }
+    },
+    {
+      "elapsed": 252.9959302819916,
+      "busy": 1,
+      "vram": 5834534912,
+      "vram_total": 17163091968,
+      "ram_available": 16966062080,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 254.00898753199726,
+      "busy": 5,
+      "vram": 5834534912,
+      "vram_total": 17163091968,
+      "ram_available": 16971247616,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 50.0
+      }
+    },
+    {
+      "elapsed": 255.0241057969979,
+      "busy": 4,
+      "vram": 5834534912,
+      "vram_total": 17163091968,
+      "ram_available": 16945467392,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 50.0
+      }
+    },
+    {
+      "elapsed": 256.03485072101466,
+      "busy": 5,
+      "vram": 5834534912,
+      "vram_total": 17163091968,
+      "ram_available": 16939122688,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 50.0
+      }
+    },
+    {
+      "elapsed": 257.0487672430172,
+      "busy": 4,
+      "vram": 5854392320,
+      "vram_total": 17163091968,
+      "ram_available": 16951177216,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 50.0
+      }
+    },
+    {
+      "elapsed": 258.06298957800027,
+      "busy": 3,
+      "vram": 5854392320,
+      "vram_total": 17163091968,
+      "ram_available": 16945737728,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 49.0
+      }
+    },
+    {
+      "elapsed": 259.07364227599464,
+      "busy": 4,
+      "vram": 5854392320,
+      "vram_total": 17163091968,
+      "ram_available": 16915816448,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 50.0
+      }
+    },
+    {
+      "elapsed": 260.08835211599944,
+      "busy": 4,
+      "vram": 5854392320,
+      "vram_total": 17163091968,
+      "ram_available": 17101537280,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 50.0
+      }
+    },
+    {
+      "elapsed": 261.10337557201274,
+      "busy": 4,
+      "vram": 5852295168,
+      "vram_total": 17163091968,
+      "ram_available": 17088708608,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 50.0
+      }
+    },
+    {
+      "elapsed": 262.11474597701454,
+      "busy": 4,
+      "vram": 5852295168,
+      "vram_total": 17163091968,
+      "ram_available": 17075892224,
+      "temperatures": {
+        "mem": 52.0,
+        "edge": 47.0,
+        "junction": 50.0
+      }
+    },
+    {
+      "elapsed": 263.1280645549996,
+      "busy": 3,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 17070137344,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 50.0
+      }
+    },
+    {
+      "elapsed": 264.1417850420112,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 17073389568,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 50.0
+      }
+    },
+    {
+      "elapsed": 265.15834377799183,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 17070473216,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 50.0
+      }
+    },
+    {
+      "elapsed": 266.1720188840118,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 17058451456,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 50.0
+      }
+    },
+    {
+      "elapsed": 267.176074884017,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 17060511744,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 50.0
+      }
+    },
+    {
+      "elapsed": 268.1884939930169,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 17044447232,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 50.0
+      }
+    },
+    {
+      "elapsed": 269.19294393400196,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 17040351232,
+      "temperatures": {
+        "mem": 52.0,
+        "edge": 47.0,
+        "junction": 50.0
+      }
+    },
+    {
+      "elapsed": 270.2084869980172,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 17059516416,
+      "temperatures": {
+        "mem": 51.0,
+        "edge": 47.0,
+        "junction": 50.0
+      }
+    },
+    {
+      "elapsed": 271.2245735049946,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 17018814464,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 50.0
+      }
+    },
+    {
+      "elapsed": 272.2416845810076,
+      "busy": 4,
+      "vram": 5832437760,
+      "vram_total": 17163091968,
+      "ram_available": 17052717056,
+      "temperatures": {
+        "mem": 52.0,
+        "edge": 48.0,
+        "junction": 50.0
+      }
+    },
+    {
+      "elapsed": 273.2563780689961,
+      "busy": 4,
+      "vram": 5834534912,
+      "vram_total": 17163091968,
+      "ram_available": 17048723456,
+      "temperatures": {
+        "mem": 52.0,
+        "edge": 47.0,
+        "junction": 50.0
+      }
+    },
+    {
+      "elapsed": 274.2744851800089,
+      "busy": 4,
+      "vram": 5834534912,
+      "vram_total": 17163091968,
+      "ram_available": 17014210560,
+      "temperatures": {
+        "mem": 51.0,
+        "edge": 48.0,
+        "junction": 50.0
+      }
+    },
+    {
+      "elapsed": 275.2913143960177,
+      "busy": 3,
+      "vram": 5834539008,
+      "vram_total": 17163091968,
+      "ram_available": 16558039040,
+      "temperatures": {
+        "mem": 51.0,
+        "edge": 48.0,
+        "junction": 50.0
+      }
+    },
+    {
+      "elapsed": 276.9679946099932,
+      "busy": 3,
+      "vram": 5834539008,
+      "vram_total": 17163091968,
+      "ram_available": 16465448960,
+      "temperatures": {
+        "mem": 50.0,
+        "edge": 47.0,
+        "junction": 50.0
+      }
+    }
+  ],
+  "transcript": "This is a short local test.",
+  "status": "blocked-or-failed",
+  "error": "Bounded test deadline reached",
+  "worker_stopped": true,
+  "final": {
+    "elapsed": 276.9679946099932,
+    "busy": 3,
+    "vram": 5834539008,
+    "vram_total": 17163091968,
+    "ram_available": 16465448960,
+    "temperatures": {
+      "mem": 50.0,
+      "edge": 47.0,
+      "junction": 50.0
+    }
+  },
+  "lock_free": true,
+  "total_seconds": 276.968885394017,
+  "post_cleanup_host": {
+    "utc": "2026-11-10T16:57:15.925623+00:00",
+    "lock_holders": [],
+    "gpu_busy": 5,
+    "vram": 1868963840,
+    "device_holders": " 1949830  3840 201753 202015 202041 911849 912074 1018191 1804742 1949830                     USER        PID ACCESS COMMAND\n/dev/kfd:            kaotickj  F...m python3.11\n/dev/dri/renderD128: kaotickj  F...m xfwm4\n                     kaotickj  F...m steam\n                     kaotickj  F...m steamwebhelper\n                     kaotickj  F...m steamwebhelper\n                     kaotickj  F...m firefox-esr\n                     kaotickj  F...m RDD Process\n                     kaotickj  F...m ChatGPT\n                     kaotickj  F.... llama-server\n                     kaotickj  F...m python3.11\n",
+    "temperatures": {
+      "mem": 50.0,
+      "edge": 48.0,
+      "junction": 50.0
+    }
+  },
+  "peak_temperatures": {
+    "edge": 48.0,
+    "junction": 54.0,
+    "mem": 52.0
+  },
+  "peak_vram_bytes": 6035079168,
+  "output_exists": false,
+  "cleanup_note": "Diagnostic MainPID=0 and its worker exited; shared lock free. A separate new worker PID1949830 from the open Speak As window (parent1921565) was observed after cleanup, so GPU is NOT claimed globally idle. That worker was not stopped."
+}

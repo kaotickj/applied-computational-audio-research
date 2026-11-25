@@ -1,0 +1,32 @@
+Speak As resumed checkpoint
+
+Live installation and /home/kaotickj/git/plagues-voice-studio-linux-bethesda remain unchanged. No commits, push, publication, microphone capture, or new downloads.
+
+Source: /home/kaotickj/Documents/Codex/2026-11-09/speak-as-rc4
+Isolated build: /home/kaotickj/Documents/Codex/2026-11-09/speak-as-build-resumed/dist/PlaguesVoiceStudio030Experimental
+Portable test archive: speak-as-build-resumed/artifacts/PlaguesVoiceStudio-1.0.0rc4-Linux-x86_64-Portable.tar.gz (523 MiB)
+SHA256: f5b0717f53bda9b8f6927c03e73a8895ffcc0b6ba23562acc6862ac568dee597
+This is a TEST-ONLY, UNQUALIFIED package from dirty staging source. BUILD-INFO commit identifies the base, not all uncommitted changes. Do not install or distribute it as accepted.
+
+Completed this resume:
+- Full model-free suite after fix: 845 passed, 3 skipped, 17 subtests passed.
+- Frozen source verification: 111 checks passed.
+- Actual frozen no-audio UI test passed, including two Speak As dialog open/close cycles, temporary-audio cleanup, Index default, and standalone worker presence. No real microphone/playback.
+- Found frozen worker import precedence bug: inserting _internal before external Python 3.11 site-packages shadowed its torch with frozen Python 3.12 torch and raised No module named torch._C. Fixed isolated warm_worker.py to append helper root, added regression in test_warm_worker.py. Rebuilt and reverified.
+- git diff --check passes. Live checkout clean.
+
+Real-audio blocker:
+First corrected test timed out at 180 seconds during IndexTTS initialization. Final authorized 300-second startup diagnostic repeatedly captured the same stack: Wav2Vec2BertModel.to(self.device), infer_v2_5.py:176, torch.nn.modules.module.convert. Runtime correctly identifies Python 3.11.17, torch 2.8.0+rocm6.4, cuda:0. This is before generation; no current audio produced. Do not describe it as a quality failure or successful synthesis.
+Last test peak edge/junction/memory: 44/65/46 C. Worker killed cleanly at deadline. Verified no test worker remains; GPU VRAM returned to 1.32GB baseline, temperatures 41/42/41 C. GPU window released to parent.
+No persistent GPU lock added. Historical Nov3 checkpoints contain obsolete shared locks; do not restore.
+
+Evidence:
+full-tests-after-import-fix.log
+frozen-source-fixed.json
+frozen-ui-fixed.json, frozen-ui-fixed.log
+frozen-conversion-resumed/result.json (initial import error)
+frozen-conversion-fixed/result.json (180s deadline)
+frozen-startup-diagnostic/result.json and final-worker.log (300s deadline and stack)
+package-build-resumed.log, package-rebuild-resumed.log
+
+Next: isolate the ROCm semantic-model transfer stall using targeted diagnostics in a fresh coordinated GPU window; compare source/frozen runner behavior and runtime compatibility. Do not change live runtimes, drivers or GPU settings blindly. Default IndexTTS CPU selection was preserved, but current CPU real audio has not been requalified either. Prior historical sample03 remains user-accepted Mama Mire voice baseline; no new quality claim. Only after real conversion/lifecycle acceptance consider installation with appropriate approval.

@@ -1,0 +1,70 @@
+CORRECTED MASK + BOUNDED GPU TEST — NOVEMBER 10, 2026
+
+RESULT: HSA mask verified and IndexTTS loading succeeded; synthesis was stopped
+at the unchanged85C junction cutoff. NO output WAV. Full GPU audio/quality and
+useful end-to-end latency remain unverified. No further GPU run was attempted.
+
+CORRECTION / VALIDATION
+The previous diagnostic incorrectly used HIP global-mask syntax/readback to
+verify an HSA-level restriction. The corrected diagnostic removes
+ROC_GLOBAL_CU_MASK entirely and retains process-local HSA_CU_MASK=0:0-3 with
+ROCR_VISIBLE_DEVICES=0. Under the existing shared lock it creates a disposable
+HSA queue, reads hsa_amd_queue_cu_get_mask in physical-CU bits, and destroys the
+queue without dispatching any kernel. It balances its own HSA init/shutdown.
+Only an exact gfx1102/32-physical-CU device and mask[15] permits model loading.
+
+Six CPU-only tests passed for the ctypes contract, mask rejection, and queue/
+runtime cleanup after success or failure. Real runtime readback confirmed:
+agent gfx1102;32 physical CUs;HSA mask[15];4 enabled physical CUs. HIP independently
+reports16 WGP units, which is not substituted for the HSA physical-CU mask.
+
+Primary API source:
+https://github.com/ROCm/ROCR-Runtime/blob/rocm-6.4.0/runtime/hsa-runtime/inc/hsa_ext_amd.h#L1333
+HSA queue masking applies the runtime-global mask to queue masks:
+https://github.com/ROCm/ROCR-Runtime/blob/rocm-6.4.0/runtime/hsa-runtime/core/runtime/amd_aql_queue.cpp#L1334
+
+ONE AUTHORIZED RETRY
+Started2026-11-10 19:15:18 UTC /14:15:18 EST. Idle preflight:GPU4%, no compute
+holder or shared lock holder;edge49C/junction51C/memory52C;~35.3GiB available RAM
+and14.4GiB free VRAM. One synthetic1.637-second sentence and the saved accepted
+Mama Mire speaker reference; microphone recording replaced by synthetic input
+for emotion guidance. No microphone or unrelated recordings accessed.
+
+Controls: existing shared lock owned by the worker, parent250ms temperature
+monitor,85C junction early cutoff and existing hard limits, competing-compute
+checks,120s GPU deadline, transient service170s deadline/14GiB memory/no swap.
+No permanent fan, clock, voltage or power settings changed. No overlap observed.
+
+MEASUREMENTS
+- CPU small.en transcription:1.861361s;exact "This is a short local test."
+- HSA verification complete9.137s after test start.
+- GPU request to model-ready22.716s;constructor12.967s. The semantic tensor
+  materialization mitigation again passed the previous loading stall.
+- Speech generation began24.861s after test start;thermal stop27.387s,2.526s
+  into synthesis. Overall service27.779s. No output.wav was written.
+- Peak sampled temperatures:edge52C/junction85C/memory52C. No sampled99C peak
+  as in the earlier test.111 samples;largest sample gap0.259226s. Sampling does
+  not establish an absolute hardware peak between observations.
+- Peak reported power114W;fan2391RPM;VRAM7,839,223,808 bytes.
+- Service MemoryPeak7,925,129,216 bytes;no swap. Memory cap was not reached.
+
+CLEANUP VERIFIED
+Owned worker stopped and shared lock released;no remaining /dev/kfd holder.
+Post-check19:16:37 UTC /14:16:37 EST:GPU3%,edge48C/junction50C/memory52C,
+VRAM1,709,957,120 bytes versus preflight1,707,655,168 bytes (desktop baseline).
+Service MainPID0 and empty control group;its completed transient failed-unit
+record was then cleared successfully. User sessions were not stopped.
+
+DELIVERABLES / LIMITATION
+Evidence and corrected diagnostic code:
+/home/kaotickj/Documents/Codex/2026-11-03/task-8/evidence/usable-speak-as-20261110/hsa4-gpu-test
+Files include hsa_mask.py,test_hsa_mask.py,cpu-tests.txt,worker_diagnostic.py,
+run.py,runtime-mask.json,result.json,summary.json,run.log,worker.log,
+post-cleanup.json,transient-unit-cleanup.json,input.wav,transcript.txt,asr.log.
+
+All installed Studio/plugins/voices/settings remain unchanged. No package or
+model downloaded, no audio uploaded, no new audition available. The staged CPU
+path with optional fast English ASR is still the usable fallback. The four-CU
+candidate is NOT enabled in the live launcher. Do not call it thermally qualified
+or a successful voice conversion. Next work must address the synthesis thermal
+load before another GPU render; do not raise the cutoff or repeat hot tests.

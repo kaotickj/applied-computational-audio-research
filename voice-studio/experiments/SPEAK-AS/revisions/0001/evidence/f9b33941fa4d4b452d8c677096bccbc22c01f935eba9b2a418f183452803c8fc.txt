@@ -1,0 +1,13 @@
+SPEAK AS — RESUMED NOVEMBER 10, 2026
+
+Jay requested coordination with root to finish. The historical parent ID 01a19ba6-583d-72cc-ab6c-b96a09b430fc returns no turns; send_message_to_thread returned "Some requested entity was not found: thread not found". No message delivered. Current local/durable thread listings do not identify a replacement root. Asked Jay for the current root thread. Do not silently contact unrelated tasks.
+
+This source remains authoritative: task-8/voice-studio (warm workers). Main git checkout has the older prototype; do not overwrite newer stage. All dependency paths from staged-launchers-v2/dependencies.json exist. Do not delete recovered runtimes; they are still live dependencies.
+
+Today's fixes: preserve conversion failure/cancel/timeout messages when worker exits; reject malformed worker timing/model metadata before completion/playback. New regression coverage. Existing behavior remains: IndexTTS local CPU ASR -> selected speaker TTS with mic emotion, Chatterbox direct VC, no Qwen. A microphone is opened only on the user's Hold to speak action.
+
+Focused tests including both actual isolated launchers with fake workers: 35 passed, zero skips. Broader integration report: evidence/speak-as-resume-20261110-tests.txt. All tests use fake models/synthetic audio; no microphone capture, real inference, or GPU reservation. git diff --check passed.
+
+Remaining coordination: identify active root; agree source promotion/activation route, preserving installed Mama Mire and Kaotick Jay plugins and consolidated voices. Existing preview launcher points at this staged source; source-only preview does not itself replace the installed app. No installation, main-checkout promotion, commit or push today. Fresh microphone acceptance should be a deliberate user action. Previous GPU authorization is not a current reservation.
+
+Prior real-model evidence remains checkpoint/RESUME.txt and evidence/REAL_WORKER_ACCEPTANCE.txt: warm reuse/cancellation/release passed. User preferred Index sample03 normal Mama Mire; Chatterbox02 odd inflections. No new claim of real-time or improved conversion quality.

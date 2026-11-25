@@ -1,0 +1,58 @@
+BOUNDED SPEAK AS TEST — 2026-11-10 19:08 UTC / 14:08 EST
+
+Outcome: the isolated test ran and stopped at runtime mask verification BEFORE
+IndexTTS model loading or speech synthesis. No output WAV was produced. This is
+a diagnostic/preflight blocker, not a new thermal failure or evidence that the
+voice model cannot generate. The prior 99C synthesis result remains unresolved.
+
+Authorization: Jay confirmed GPU free for the prepared short cool-start test.
+Preflight found no /dev/kfd compute holder or shared lock holder; GPU3%, junction
+44C, edge42C, memory45C, >35GiB RAM and >14GiB VRAM available. Target mapping was
+one gfx1102 GPU at renderD128, 32 physical CUs/16 reported WGP units.
+
+Executed unit: pvs-speak-as-cu4-20261110.service, MemoryMax14GiB, no swap,
+RuntimeMaxSec170; GPU stage deadline120s. Existing shared GPU lock held by owned
+worker. Temperature checks nominally250ms, early junction85C, cool-start check,
+nonblocking competing-compute checks. No microphone, other sessions, hardware
+settings, packages, installed Studio or profiles were changed. No second GPU test.
+
+Results:
+- CPU small.en ASR1.895685s, exact "This is a short local test."
+- GPU/runtime stage7.207656s including shutdown; total service9.611s.
+- Runtime torch2.8.0+rocm6.4 / HIP6.4.43482; gfx1102.
+- HSA_CU_MASK=0:0-3, plus diagnostic ROC_GLOBAL_CU_MASK=0:0-3.
+- hipExtStreamGetCUMask succeeded but returned0xFFFF, not expected0x000F;
+  the diagnostic therefore refused to enter Session's model load/synthesis.
+- Peak sampled edge46C, junction48C, memory48C; peak reported power23W.
+  39 samples, largest sample interval0.319s. No85C stop was needed.
+- Service MemoryPeak1,123,807,232 bytes. No competing compute appeared.
+- Worker stopped, shared lock released, no /dev/kfd holder. MainPID0 and empty
+  service control group. Post-cleanup19:09:37UTC: GPU3%, edge46C/junction48C/mem50C.
+
+CPU-only follow-up identified an issue with the diagnostic check itself:
+- The ROCm6.4 CLR getGlobalCUMask implementation parses ROC_GLOBAL_CU_MASK as
+  hexadecimal, unlike HSA_CU_MASK's GPU:list syntax. The passed0:0-3 becomes
+  zero in that parser and clears the HIP global mask, explaining0xFFFF.
+- hipExtStreamGetCUMask reports HIP stream/global mask state. It does not prove
+  that the lower-level HSA_CU_MASK was inactive. Do NOT describe this observation
+  as proof the GPU cannot be limited, or that unrestricted synthesis occurred.
+- WGP accounting also matters: topology says32 physical CUs but HIP reports16
+  units. The CLR queue path expands WGP bits to adjacent CU pairs; HSA intersects
+  with its global mask. Simply changing an expected integer without verifying
+  the layer/units could conceal a restriction mismatch.
+- Next diagnostic should verify the HSA queue's actual mask for the intended
+  four physical CUs, or establish a consistent explicit HIP/WGP mask. Fix this
+  check before a new bounded render; do not remove verification or thermal guard.
+  No replacement GPU trial was automatically started after this stopped test.
+
+Primary sources inspected (no packages/models downloaded):
+https://github.com/ROCm/clr/blob/rocm-6.4.0/rocclr/device/rocm/rocdevice.cpp#L3162
+https://github.com/ROCm/clr/blob/rocm-6.4.0/hipamd/src/hip_stream.cpp#L658
+https://github.com/ROCm/ROCR-Runtime/blob/rocm-6.4.0/runtime/hsa-runtime/core/runtime/amd_aql_queue.cpp#L1334
+
+Evidence directory:
+/home/kaotickj/Documents/Codex/2026-11-03/task-8/evidence/usable-speak-as-20261110/cu4-gpu-test
+Contains run.py, worker_diagnostic.py, run.log, asr.log, transcript.txt,
+runtime-mask.json, result.json, summary.json, post-cleanup.json and synthetic
+input.wav. No generated target-voice sample exists to attach. Prior CPU optional
+fast-English implementation/tests and installed user data remain unchanged.

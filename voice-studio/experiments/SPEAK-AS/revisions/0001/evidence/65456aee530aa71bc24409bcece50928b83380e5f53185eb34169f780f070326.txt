@@ -1,0 +1,84 @@
+SPEAK AS CPU LATENCY / THERMAL PREPARATION — 2026-11-10
+
+Outcome: staging now offers optional fast English CPU transcription and enforces
+an earlier parent-side temperature guard on owned GPU workers. No GPU synthesis,
+GPU reservation, microphone access, installation, package/model download, or user
+session termination occurred during this CPU-only follow-up.
+
+Authoritative source: task-8/voice-studio. Installed Studio, all plugins (including
+Kaotick Jay and Mama Mire), voice registry/references, models and runtime packages
+were preserved. Changes take effect on the next staged launcher start:
+/home/kaotickj/Documents/Codex/2026-11-03/task-8/staged-launchers-v2/speak-as
+It remains CPU by default. IndexTTS and Chatterbox remain; Qwen remains excluded.
+
+VERIFIED LATENCY
+- Found existing local small.en CTranslate2 weights under /srv/ai/models/transcription/small.en
+  and faster-whisper/CTranslate2 4.8.3 under the recovered gnb-lyrics Python 3.13 site.
+  Uses /usr/bin/python3.13, CPU/int8, four threads, local_files_only, hidden GPU
+  devices, offline flags and a network-connect guard. No new dependencies installed.
+- Known synthetic 1.637-second sentence, exact transcript: standalone probe cold
+  load/import 2.536s + transcription 3.767s; separate wrapper run 1.794s total.
+  Actual UI path to the synthesis request: 5.469s, exact text and emotion-reference
+  handoff. Synthesis and microphone were strict test doubles in that UI probe.
+- Prior configured Whisper four-thread runs were 17.592s and 19.830s for this same
+  short sentence. These are small illustrative runs, not statistically controlled
+  throughput results or end-to-end speech latency measurements.
+- 24-second verified Jay clip took 6.206s with an already loaded small.en model.
+  It changed "We got" to "We've got". Therefore fast English is explicit opt-in;
+  configured multilingual Whisper stays default. The original verified transcript
+  and profile were not edited. New dropdown labels its accuracy tradeoff.
+- Existing warm-worker reuse/idle-timer hold is retained. This improvement reduces
+  ASR delay; it does not prove that slow CPU IndexTTS generation is resolved.
+
+THERMAL GUARD
+- Every GPU request, including a warm next request, requires edge/junction/memory
+  below 60/60/65 C. Parent checks every 250ms nominally, including idle warm models.
+- Early stop at edge/junction/memory 75/85/85 C. Original hard limits 80/95/90 C
+  retained. Missing/bad telemetry fails closed. Only owned QProcess is killed;
+  another application's process is never killed or its lock forcibly removed.
+- Recorded previous trace crosses the new early limit at 64.436s (85 C junction),
+  versus old hard-stop sample 70.196s (99 C), a 5.760s earlier classification.
+  Replay is not a new GPU test or a guarantee against overshoot.
+- Read-only current host observation at 17:55:07 UTC (12:55 EST): GPU 0%, junction
+  38 C, edge 37 C, memory 36 C, no /dev/kfd holder, no shared GPU lock holder, no
+  Speak As worker/window. Two unrelated CPU llama-server processes were preserved.
+- Idle fan reading 0RPM/pwm0, automatic mode2, reported average power2W, existing
+  cap165W at 17:56:17 UTC. Idle values alone cannot diagnose the prior heat rise;
+  no fan, clock, voltage or power configuration was changed.
+
+VALIDATION / DELIVERABLES
+- Focused regression command: QT_QPA_PLATFORM=offscreen PYTHONPATH=src
+  PVS_TEST_LAUNCHER_DIR=<task-8>/staged-launchers-v2 <ui-python> -m pytest -q
+  tests/test_speak_as.py tests/test_speak_as_staging.py tests/test_warm_client.py
+  tests/test_warm_worker.py tests/test_index_materialization.py tests/test_fast_asr.py
+  tests/test_gpu_safety.py tests/test_index_compat.py tests/test_gui_wiring.py
+  Result: 63 passed in2.59s. Covers cancellation, stale-result prevention, model
+  reuse, warm/hot-request rejection, missing telemetry, fake thermal shutdown,
+  optional ASR settings isolation, CPU/offline forcing, and launcher generation.
+- UI smoke: 13 voices, IndexTTS/CPU default, configured paths exist, microphone
+  unopened, worker stopped. Inspected normal and fast-English screenshots.
+- git diff --check passed. No full frozen build or installed-app deployment.
+- stage_speak_as_launchers.py accepts optional existing --fast-asr-python,
+  --fast-asr-site, --fast-asr-model paths as an all-or-none group. Dependencies are
+  recorded; existing stage directories are never overwritten. Fast ASR script is
+  included in the package data list; no native faster-whisper runtime is bundled.
+- Evidence: evidence/usable-speak-as-20261110/cpu-asr-small/{result.json,
+  cli-result.json,ui-asr-result.json,tests-final.txt,ui-smoke.txt,ui.png,
+  ui-fast-english.png,host-status.json,cooling-readback.json,thermal-replay.json}.
+- Earlier 84-pass/1-fail run was a test trying to create a socket prohibited by
+  the sandbox. Test now uses a simulated socket to verify both connect guards;
+  no permission bypass and no network access occurred.
+
+REMAINING BLOCKER / NEXT STEP
+Prior opt-in Index semantic tensor materialization fixed the tested ROCm loading
+stall: model-ready22.701s after request versus previous240s timeout. The subsequent
+GPU render reached99C junction and stopped with NO WAV. The candidate remains
+opt-in, not enabled in the live launcher. Do not conflate import/unit tests or
+load success with verified full GPU audio. Existing user-reported CPU output is
+real but was slow; no fresh CPU TTS benchmark in this follow-up.
+
+GPU synthesis is still unqualified and was not attempted. Read THERMAL-PLAN.txt
+for the proposed bounded four-CU trial with unchanged shared guard and stricter
+temperature limits. Coordinate a fresh exclusive window with the parent before
+executing; do not infer permission from today's idle snapshot. A successful full
+audio test, cleanup/reuse/cancel validation and user listening review remain.

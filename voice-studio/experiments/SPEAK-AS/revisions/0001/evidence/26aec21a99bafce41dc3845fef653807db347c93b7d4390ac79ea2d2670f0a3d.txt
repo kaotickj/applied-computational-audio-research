@@ -1,0 +1,25 @@
+SPEAK AS STANDALONE — NOVEMBER 10, 2026
+
+RUNNING WINDOW
+Launched staged-launchers-v2/speak-as on host desktop. window.log confirms window-ready, 13 saved voices, microphone_open=false, worker_running=false. Native QMediaPlayer/QAudioOutput initialized on host. This is the standalone dialog, not a replacement installed app. Session 71461 was left open for Jay; no model or microphone was started by the agent. Subsequent user interaction/closing may change that state.
+
+REOPEN
+/home/kaotickj/Documents/Codex/2026-11-03/task-8/staged-launchers-v2/speak-as
+Defaults to IndexTTS, CPU, read-only shared reference library. User chooses voice/device and deliberately holds the record button. Record cap20sec; ASR CPU120sec; Index300sec; Cancel releases owned worker; model idle release60sec. Chatterbox direct conversion remains available. Qwen excluded. Existing installed Kaotick Jay/Mama/other plugins, profiles and saved runtime settings were not changed.
+
+LATEST VALIDATION
+68 passed, 1 skipped (evidence/usable-speak-as-20261110/tests.txt), including both actual launchers running fake protocol workers. These are not real ROCm model tests. Standalone UI smoke:13 voices,Index paths exist,no mic/no worker. Offscreen smoke intentionally mocks audio playback because sandbox PulseAudio initialization stalled; stalled task-owned PID1919305 was terminated. Host GUI then opened successfully with actual playback objects. No hardware mic test performed.
+
+RUNTIME INVESTIGATION
+Nov8 installed Engine Lab logs: first index25 probe failed ModuleNotFoundError indextts; second succeeded with torch2.8.0+cpu,cuda_available=false. Saved Engine Lab Python is ~/.local/share/PlaguedAI/runtimes/index-tts-2.5-py311/bin/python. Do not equate that CPU interpreter with the Speak As isolated ROCm runtime.
+Speak As launcher still uses recovered standalone Python plus recovered site-packages: torch2.8.0+rocm6.4. Fresh offline/GPU-hidden import of IndexTTS2 succeeded in17.016s. No model constructor invoked. Exact proof in evidence/usable-speak-as-20261110/import-probe.log. This narrows import/runtime-path issues but DOES NOT resolve/prove absence of the reported ROCm model-loading hang. Historical Nov3 real model/warm tests passed but are not a current test.
+
+DIAGNOSTICS FIXES
+Worker import/load/generation stage messages now reach UI status while busy. Final failure/timeout/cancel messages survive worker release. Invalid timing/model-state protocol metadata is rejected before playback. Automatic stage timeout and Cancel remain available. Read-only standalone avoids starting full app, migrating settings or touching installed plugin directory.
+
+NEXT GATE
+Asked Jay whether GPU is available for a short bounded saved/synthetic-audio test. No reply received yet. Do not infer availability from prior Nov4 permission. No GPU query, lock or inference this turn. Once cleared: host process/memory/temperature preflight, existing shared lock, bounded actual warm-worker Index load plus one short saved-audio request, log exact stage and faulthandler trace on prolonged load, verify worker/lock/memory release. User microphone test requires deliberate user action; do not press Hold to speak automatically. No need to reconnect old root; report here per latest delegation.
+
+UPDATE: GPU was subsequently cleared by Jay. Real bounded test reproduced semantic-model GPU-transfer stall and was stopped; see GPU-TEST-RESULT.txt. No audio output. GPU readiness unresolved. Another user-window request remains, so no global GPU-idle claim.
+
+Latest CPU-only investigation prepared opt-in semantic materialization candidate. See ../index-loading-candidate-20261110/STATUS.txt. 75 tests passed/1 skipped; GPU fix not yet verified. No new GPU run or change to active request.

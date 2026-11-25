@@ -1,0 +1,33 @@
+SUPERSEDED: This checkpoint incorrectly reintroduced shared GPU locking. Use ../checkpoint-lock-free/RESUME.txt and its manifest/archive. Do not restore lock requirements from this historical checkpoint.
+
+SPEAK AS RC4 RESUME — 2026-11-09
+
+CURRENT SOURCE AND PREVIEW
+Source: /home/kaotickj/Documents/Codex/2026-11-09/speak-as-rc4
+Branch: feature/speak-as-rc4
+Base: fa33c43586dfc754f38841a90947db0ba98da125 (latest main checked at task start; includes merged Linux Bethesda export).
+Preview launcher: /home/kaotickj/Documents/Codex/2026-11-09/speak-as-preview/preview-studio
+Preview has NOT been launched for user interaction or real inference. No installed application rebuilt/replaced. No commits or pushes.
+Original Nov 3 staged and main prototype file hashes still match their checkpoint exactly. Existing Linux/Bethesda checkout is unchanged.
+
+CHANGES
+Forward-integrated Speak As push-to-talk, warm subprocess and isolated launcher implementation into current RC4, preserving newer code.
+IndexTTS is default; Chatterbox is explicitly experimental. CPU remains the default device.
+Accepted IndexTTS sample 03 remains the historical Mama Mire identity/normal-delivery baseline; emotion transfer is not yet assessed. Do not ask which old sample was wrong: sample 02 Chatterbox had odd inflections/accent.
+Fixed shared Index checkpoint compatibility, error/timeout messages being overwritten after worker exit, malformed success metadata, unavailable GPU choices, missing Chatterbox prerequisites, and non-Bethesda platform handling. Added visible runtime field labels.
+Staging supports explicit/shared checkpoint paths and existing GPU-lock paths, while retaining recovered Linux Python 3.11 scope.
+A pre-existing native Vulkan test-helper race reading a disappearing /proc task was exposed twice. Fixed only the test helper (ProcessLookupError handling) with regressions; no native inference implementation changed.
+
+VERIFICATION
+Final complete suite: 829 passed, 1 Windows-only skip, 17 subtests passed. Includes real local launcher subprocesses processing fake/model-free requests.
+Source app --ui-self-test-no-audio: passed. Uses inert media objects and isolated test settings; no playback.
+Speak As dialog: Index default, two open/reject cycles, temporary-file removal, screenshot visually inspected. Microphone constructor forbidden by test stub.
+git diff --check passed. Release identity remains 1.0.0rc4. Syntax checked all 14 changed Python files.
+No actual microphone access, model inference, GPU reservation, model download, package installation, or service changes performed. No task-owned warm worker remains.
+Logs and screenshot are in the parent speak-as-evidence directory. Older failed test-run logs are retained, with passing full-tests-verified.txt authoritative for final source.
+
+NEXT
+Arrange a fresh, explicit live-input/GPU testing window before running real audio validation. Do not auto-resume the older GPU reservation. Preview defaults to CPU; choosing GPU still requires the existing shared lock and an available device.
+The preview references existing runtimes/models listed in speak-as-preview/dependencies.json. Those recovery paths are active dependencies, not disposable backups.
+Real audio quality, current GPU latency, packaged executable and installer acceptance have NOT been revalidated for this integration. Build/install/publication are separate next steps; do not claim installed or shipped.
+Checkpoint manifest and uncommitted-source.tar.gz cover every modified/untracked source file; compare hashes before restoring anything.

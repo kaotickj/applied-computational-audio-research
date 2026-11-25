@@ -1,0 +1,22 @@
+{
+  "status": "failed",
+  "no_microphone": true,
+  "worker": "/home/kaotickj/Documents/Codex/2026-11-09/speak-as-build-resumed/dist/PlaguesVoiceStudio030Experimental/_internal/chatterbox_studio/warm_worker.py",
+  "runs": [],
+  "peak_celsius": [
+    38.0,
+    40.0,
+    37.0
+  ],
+  "baseline_celsius": [
+    38.0,
+    40.0,
+    37.0
+  ],
+  "baseline_vram": 1256230912,
+  "error": "No module named 'torch._C'",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/kaotickj/Documents/Codex/2026-11-09/speak-as-evidence/test-frozen-conversion-resumed.py\", line 34, in <module>\n    wait(lambda:len(done)>n,180)\n  File \"/home/kaotickj/Documents/Codex/2026-11-09/speak-as-evidence/test-frozen-conversion-resumed.py\", line 24, in wait\n    if errors: raise RuntimeError(errors[-1])\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: No module named 'torch._C'\n",
+  "worker_exited": true,
+  "total_seconds": 0.15616694001073483,
+  "final_vram": 1256230912
+}

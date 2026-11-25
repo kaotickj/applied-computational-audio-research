@@ -1,0 +1,73 @@
+{
+  "status": "passed",
+  "elapsed_seconds": 88.26811261200055,
+  "worker_pid": 956417,
+  "worker_exit_code": 0,
+  "timed_out": false,
+  "source_seconds": 4.2260625,
+  "results": [
+    {
+      "output_path": "/home/kaotickj/Documents/Codex/2026-11-11/speak-as-speed-0ngm48q4/cold.wav",
+      "seconds": 73.57663241800037,
+      "warm": false,
+      "conversion_metadata": {
+        "f0_condition": true,
+        "auto_f0_adjust": true,
+        "length_adjust": 1.0,
+        "semi_tone_shift": 0,
+        "seed_diffusion_steps": 30,
+        "inference_cfg_rate": 0.7,
+        "seed_random_seed": 1709,
+        "reference_duration": 10.0,
+        "output_peak": 0.605367124080658,
+        "output_gain_db": 0.0,
+        "output_sample_rate": 44100
+      },
+      "conversion_note": "Seed V1: source inflection shifted toward reference register (first 10 seconds); saved at 44.1 kHz.",
+      "id": "1",
+      "ok": true,
+      "realtime_factor": 17.41020924749702
+    },
+    {
+      "output_path": "/home/kaotickj/Documents/Codex/2026-11-11/speak-as-speed-0ngm48q4/warm.wav",
+      "seconds": 12.962640238998574,
+      "warm": true,
+      "conversion_metadata": {
+        "f0_condition": true,
+        "auto_f0_adjust": true,
+        "length_adjust": 1.0,
+        "semi_tone_shift": 0,
+        "seed_diffusion_steps": 30,
+        "inference_cfg_rate": 0.7,
+        "seed_random_seed": 1709,
+        "reference_duration": 10.0,
+        "output_peak": 0.605367124080658,
+        "output_gain_db": 0.0,
+        "output_sample_rate": 44100
+      },
+      "conversion_note": "Seed V1: source inflection shifted toward reference register (first 10 seconds); saved at 44.1 kHz.",
+      "id": "2",
+      "ok": true,
+      "realtime_factor": 3.0673091652095947
+    }
+  ],
+  "audio_checks": [
+    {
+      "file": "/home/kaotickj/Documents/Codex/2026-11-11/speak-as-speed-0ngm48q4/cold.wav",
+      "sample_rate": 44100,
+      "duration": 4.2260317460317465,
+      "finite": true,
+      "peak": 0.6053466796875,
+      "sha256": "bc8e047174e68863b25526d0f614faeee784d9445aedd32ba4b5092d7414a227"
+    },
+    {
+      "file": "/home/kaotickj/Documents/Codex/2026-11-11/speak-as-speed-0ngm48q4/warm.wav",
+      "sample_rate": 44100,
+      "duration": 4.2260317460317465,
+      "finite": true,
+      "peak": 0.6053466796875,
+      "sha256": "bc8e047174e68863b25526d0f614faeee784d9445aedd32ba4b5092d7414a227"
+    }
+  ],
+  "gpu_settings_changed": false
+}

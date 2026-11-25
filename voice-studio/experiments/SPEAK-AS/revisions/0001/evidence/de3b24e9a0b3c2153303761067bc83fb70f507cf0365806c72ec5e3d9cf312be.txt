@@ -1,0 +1,59 @@
+...F.................................................................s.. [ 83%]
+..............                                                           [100%]
+=================================== FAILURES ===================================
+_______________ test_forces_cpu_offline_english_and_writes_text ________________
+
+tmp_path = PosixPath('/tmp/pytest-of-kaotickj/pytest-71/test_forces_cpu_offline_englis0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f470ef327e0>
+
+    def test_forces_cpu_offline_english_and_writes_text(tmp_path,monkeypatch):
+        arguments=args(tmp_path);calls=[]
+        for key in ('CUDA_VISIBLE_DEVICES','HIP_VISIBLE_DEVICES','ROCR_VISIBLE_DEVICES','HF_HUB_OFFLINE','TRANSFORMERS_OFFLINE'):
+            monkeypatch.setenv(key,'original')
+        monkeypatch.setattr(sys,'path',list(sys.path))
+        original=socket.socket.connect
+        def create(model,**kwargs):
+            calls.append(kwargs)
+            assert os.environ['CUDA_VISIBLE_DEVICES']==''
+            with socket.socket() as sock:
+                with pytest.raises(OSError,match='local-only'):sock.connect(('127.0.0.1',9))
+            def transcribe(source,**opts):
+                assert opts['language']=='en'
+                return iter([SimpleNamespace(text=' Test words. ')]),None
+            return SimpleNamespace(transcribe=transcribe)
+        monkeypatch.setitem(sys.modules,'faster_whisper',SimpleNamespace(WhisperModel=create))
+>       assert fast_asr.main(arguments)==0
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_fast_asr.py:28: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/chatterbox_studio/fast_asr.py:43: in main
+    model = WhisperModel(str(args.model), device='cpu', compute_type='int8',
+tests/test_fast_asr.py:21: in create
+    with socket.socket() as sock:
+         ^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <socket.socket fd=-1, family=0, type=0, proto=0>
+family = <AddressFamily.AF_INET: 2>, type = <SocketKind.SOCK_STREAM: 1>
+proto = 0, fileno = None
+
+    def __init__(self, family=-1, type=-1, proto=-1, fileno=None):
+        # For user code address family and type values are IntEnum members, but
+        # for the underlying _socket.socket they're just integers. The
+        # constructor of _socket.socket converts the given argument to an
+        # integer automatically.
+        if fileno is None:
+            if family == -1:
+                family = AF_INET
+            if type == -1:
+                type = SOCK_STREAM
+            if proto == -1:
+                proto = 0
+>       _socket.socket.__init__(self, family, type, proto, fileno)
+E       PermissionError: [Errno 1] Operation not permitted
+
+../../../2026-10-25/task/voice-studio-build-env/python/lib/python3.12/socket.py:233: PermissionError
+=========================== short test summary info ============================
+FAILED tests/test_fast_asr.py::test_forces_cpu_offline_english_and_writes_text
+1 failed, 84 passed, 1 skipped in 8.85s
