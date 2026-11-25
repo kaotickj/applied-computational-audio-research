@@ -1,0 +1,21 @@
+0.00.031.005 I srv  llama_server: initializing ...
+0.00.031.015 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.031.136 W srv  llama_server: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.032.642 I srv    load_model: loading model '/srv/ai/models/ollama/blobs/sha256-047dae1d7894b9de8f08141e841544e007243290c02df8b39872991d1940c795'
+0.00.886.168 W load: control-looking token:    212 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.00.886.518 W load: control-looking token:     50 '<|tool_response>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.00.904.260 W load: '</s>' is a normal token here, removing it from EOG list
+0.04.345.966 I cmn          init: llama threadpool init, n_threads = 6
+0.04.476.971 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 2048, kv_unified = 'false'
+0.04.477.014 W srv          init: --cache-idle-slots requires --cache-ram, disabling
+0.04.482.689 I srv  llama_server: model loaded
+0.04.482.695 I srv  llama_server: listening on http://127.0.0.1:45465
+0.04.560.010 I slot get_availabl: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.04.560.047 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.06.474.439 I slot print_timing: id  0 | task 0 | prompt eval time =     814.39 ms /   133 tokens (    6.12 ms per token,   163.31 tokens per second)
+0.06.474.442 I slot print_timing: id  0 | task 0 |        eval time =    1099.98 ms /    21 tokens (   55.00 ms per token,    18.18 tokens per second)
+0.06.474.443 I slot print_timing: id  0 | task 0 |       total time =    1914.37 ms /   154 tokens
+0.06.474.446 I slot print_timing: id  0 | task 0 |    graphs reused =         20
+0.06.474.447 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.06.474.484 I slot      release: id  0 | task 0 | stop processing: n_tokens = 153, truncated = 0
+0.06.475.673 I srv    operator(): operator(): cleaning up before exit...

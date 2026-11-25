@@ -1,0 +1,120 @@
+{
+  "status": "first screen is not a usable six-chorus quality comparison",
+  "original_calls": 6,
+  "additional_calls_launched": 0,
+  "rows": [
+    {
+      "model": "12b",
+      "angle": 1,
+      "finish_reason": "length",
+      "completion_tokens": 160,
+      "has_separate_reasoning_field": false,
+      "thought_markers_in_content": false,
+      "complete_standalone_refrain": false,
+      "assessment": "incomplete longer narrative/song; not a completed chorus"
+    },
+    {
+      "model": "12b",
+      "angle": 2,
+      "finish_reason": "length",
+      "completion_tokens": 160,
+      "has_separate_reasoning_field": false,
+      "thought_markers_in_content": false,
+      "complete_standalone_refrain": false,
+      "assessment": "incomplete longer narrative/song; not a completed chorus"
+    },
+    {
+      "model": "12b",
+      "angle": 3,
+      "finish_reason": "length",
+      "completion_tokens": 160,
+      "has_separate_reasoning_field": false,
+      "thought_markers_in_content": false,
+      "complete_standalone_refrain": false,
+      "assessment": "incomplete longer narrative/song; not a completed chorus"
+    },
+    {
+      "model": "31b",
+      "angle": 1,
+      "finish_reason": "stop",
+      "completion_tokens": 21,
+      "has_separate_reasoning_field": false,
+      "thought_markers_in_content": false,
+      "complete_standalone_refrain": true,
+      "assessment": "complete two-line output; human quality acceptance pending"
+    },
+    {
+      "model": "31b",
+      "angle": 2,
+      "finish_reason": "length",
+      "completion_tokens": 160,
+      "has_separate_reasoning_field": false,
+      "thought_markers_in_content": false,
+      "complete_standalone_refrain": false,
+      "assessment": "incomplete longer narrative/song; not a completed chorus"
+    },
+    {
+      "model": "31b",
+      "angle": 3,
+      "finish_reason": "stop",
+      "completion_tokens": 20,
+      "has_separate_reasoning_field": false,
+      "thought_markers_in_content": false,
+      "complete_standalone_refrain": true,
+      "assessment": "complete two-line output; human quality acceptance pending"
+    }
+  ],
+  "thinking": "Both launches used --jinja --reasoning off; all requests set enable_thinking=false. Native templates append an empty, closed thought channel. Responses contain first-person creative text, no separate reasoning field and no thought markers. No evidence these are truncated hidden-thinking outputs.",
+  "prompt_issue": "The prompt begins by asking for a full blues lyric with discovery, argument memory, and decision, then asks for only a short refrain. This competing scope plausibly encouraged full-song/prose output. Cause is not proven by one small screen.",
+  "validity_limit": "Four outputs stopped at exactly 160 tokens, mid-sentence. Do not treat them as complete lyrics, cherry-pick internal refrain passages, or rank creative quality from truncation.",
+  "minimal_proposed_rerun": {
+    "calls": 2,
+    "models": [
+      "gemma4:12b-it-q8_0",
+      "gemma4:31b-it-q4_K_M"
+    ],
+    "angle": 2,
+    "seed": 202,
+    "max_output_tokens_each": 256,
+    "total_output_token_ceiling": 512,
+    "context_tokens": 2048,
+    "thinking": false,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "top_k": 64,
+    "min_p": 0,
+    "repeat_penalty": 1,
+    "prompt_change": "Replace full-song instructions with declarative background; put the 2\u20134-line refrain-only requirement in a system message. Same corrected input for both models.",
+    "stop": "One call per model only. Stop and inspect any format/truncation failure; no automatic retries or full songs.",
+    "meaning": "This is a prompt/completion check, not a replacement three-angle quality comparison. A clean new six-call screen would require separate approval."
+  },
+  "offline_native_template_check": [
+    {
+      "angle": 1,
+      "offline_rendered_prompts_identical": true,
+      "sha256": {
+        "12b": "d9b1778e916a8f5b2729c86f98d0a0ab82cfd64c46442762ca3709a4e3f4eb96",
+        "31b": "d9b1778e916a8f5b2729c86f98d0a0ab82cfd64c46442762ca3709a4e3f4eb96"
+      },
+      "note": "Offline Jinja rendering of captured native templates; no server launch or inference."
+    },
+    {
+      "angle": 2,
+      "offline_rendered_prompts_identical": true,
+      "sha256": {
+        "12b": "8f716481b6de9661d4460a0319dca898c82d999f647836613b9934649f9fe609",
+        "31b": "8f716481b6de9661d4460a0319dca898c82d999f647836613b9934649f9fe609"
+      },
+      "note": "Offline Jinja rendering of captured native templates; no server launch or inference."
+    },
+    {
+      "angle": 3,
+      "offline_rendered_prompts_identical": true,
+      "sha256": {
+        "12b": "1dd95d73ea305265f167a6e00542fb67a2d8c325bd529baeebd78522f5eaffe3",
+        "31b": "1dd95d73ea305265f167a6e00542fb67a2d8c325bd529baeebd78522f5eaffe3"
+      },
+      "note": "Offline Jinja rendering of captured native templates; no server launch or inference."
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0095-i-buried-men-like-you.mp3",
+  "source_sha256": "7811ae46c99e1745125aa397a6b8fde20c2e984cdeff970e046aa53012ed7507",
+  "title": "I Buried Men Like You",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "You walked in when trouble like a suit you couldn't hide. Had that look of a man who thought he'd never met his match inside. You bought me one cheap whiskey Said mama you look fine I said son I've heard that line before And I've buried better men than you In my time I buried men like you Long before the bombs came down I buried men like you When there was still a town around, you ain't the first fool to think you could break what love made strong. I buried men like you, baby, and I carried on. You thought I'd fall for promises. You thought I'd need your name, but I've watched good men turn to dust and bad men die the same. You raised your voice across my bar like you own the whole damn room. I just poured myself another drink and watched your cumber meet strong. I buried men like you long before the bombs came down. I buried men like you when there was still a town around. You ain't the first fool to think you could break what light made strong. I buried men. I buried husbands. I buried friends. I buried promises that never reached their end. I buried men beneath the dirt and some beneath the lies. I've seen a lot of tough men begging underneath my eyes. So don't confuse me. My kindness, oh woman you can tame. I've survived the end of everything, and I ain't scared of your name. I bury men like you, and I'll bury more if I must. I've watched whole cities disappear and turn their ashes into dust. You think you're something special. You think you're 10 feet tall. I've buried men like you down, and I don't remember them at all. So finish up your whiskey and take your trouble out that door. I've got a bar to run tonight, and I've heard your kind before. The world may end tomorrow. Hell, it might end tonight. But if you're looking for somebody scared, baby, you picked the wrong thing. I buried men like you long before the bombs came down. I buried men like you. When there was still a town around, you ain't the first fool to think you could break what life made strong. I buried men like you, baby. And I'm still standing here singing this song.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T03:17:01.433177+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/7811ae46c99e1745125aa397a6b8fde20c2e984cdeff970e046aa53012ed7507/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/7811ae46c99e1745125aa397a6b8fde20c2e984cdeff970e046aa53012ed7507/vocals-cache/cee733673fabbb28e55f2f1839173fc4425a6df267af3c7474d946f3f5d17929/vocals.wav",
+  "decoded_duration": 350.87675,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/7811ae46c99e1745125aa397a6b8fde20c2e984cdeff970e046aa53012ed7507/vocals-cache/cee733673fabbb28e55f2f1839173fc4425a6df267af3c7474d946f3f5d17929/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/7811ae46c99e1745125aa397a6b8fde20c2e984cdeff970e046aa53012ed7507/runs/7c8e01a5f3e84411b43b2e902982c10b/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "7811ae46c99e1745125aa397a6b8fde20c2e984cdeff970e046aa53012ed7507",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "932cedc39c79c64b80eba49239250550f461401d7638f2e499be5a2b74faf34c",
+    "duration": 350.87675,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/7811ae46c99e1745125aa397a6b8fde20c2e984cdeff970e046aa53012ed7507/vocals-cache/cee733673fabbb28e55f2f1839173fc4425a6df267af3c7474d946f3f5d17929/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 350.87675,
+      "text": "You walked in when trouble like a suit you couldn't hide. Had that look of a man who thought he'd never met his match inside. You bought me one cheap whiskey Said mama you look fine I said son I've heard that line before And I've buried better men than you In my time I buried men like you Long before the bombs came down I buried men like you When there was still a town around, you ain't the first fool to think you could break what love made strong. I buried men like you, baby, and I carried on. You thought I'd fall for promises. You thought I'd need your name, but I've watched good men turn to dust and bad men die the same. You raised your voice across my bar like you own the whole damn room. I just poured myself another drink and watched your cumber meet strong. I buried men like you long before the bombs came down. I buried men like you when there was still a town around. You ain't the first fool to think you could break what light made strong. I buried men. I buried husbands. I buried friends. I buried promises that never reached their end. I buried men beneath the dirt and some beneath the lies. I've seen a lot of tough men begging underneath my eyes. So don't confuse me. My kindness, oh woman you can tame. I've survived the end of everything, and I ain't scared of your name. I bury men like you, and I'll bury more if I must. I've watched whole cities disappear and turn their ashes into dust. You think you're something special. You think you're 10 feet tall. I've buried men like you down, and I don't remember them at all. So finish up your whiskey and take your trouble out that door. I've got a bar to run tonight, and I've heard your kind before. The world may end tomorrow. Hell, it might end tonight. But if you're looking for somebody scared, baby, you picked the wrong thing. I buried men like you long before the bombs came down. I buried men like you. When there was still a town around, you ain't the first fool to think you could break what life made strong. I buried men like you, baby. And I'm still standing here singing this song.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 350.87675,
+      "text": "You walked in when trouble like a suit you couldn't hide. Had that look of a man who thought he'd never met his match inside. You bought me one cheap whiskey Said mama you look fine I said son I've heard that line before And I've buried better men than you In my time I buried men like you Long before the bombs came down I buried men like you When there was still a town around, you ain't the first fool to think you could break what love made strong. I buried men like you, baby, and I carried on. You thought I'd fall for promises. You thought I'd need your name, but I've watched good men turn to dust and bad men die the same. You raised your voice across my bar like you own the whole damn room. I just poured myself another drink and watched your cumber meet strong. I buried men like you long before the bombs came down. I buried men like you when there was still a town around. You ain't the first fool to think you could break what light made strong. I buried men. I buried husbands. I buried friends. I buried promises that never reached their end. I buried men beneath the dirt and some beneath the lies. I've seen a lot of tough men begging underneath my eyes. So don't confuse me. My kindness, oh woman you can tame. I've survived the end of everything, and I ain't scared of your name. I bury men like you, and I'll bury more if I must. I've watched whole cities disappear and turn their ashes into dust. You think you're something special. You think you're 10 feet tall. I've buried men like you down, and I don't remember them at all. So finish up your whiskey and take your trouble out that door. I've got a bar to run tonight, and I've heard your kind before. The world may end tomorrow. Hell, it might end tonight. But if you're looking for somebody scared, baby, you picked the wrong thing. I buried men like you long before the bombs came down. I buried men like you. When there was still a town around, you ain't the first fool to think you could break what life made strong. I buried men like you, baby. And I'm still standing here singing this song.",
+      "raw_text": "You walked in when trouble like a suit you couldn't hide. Had that look of a man who thought he'd never met his match inside. You bought me one cheap whiskey Said mama you look fine I said son I've heard that line before And I've buried better men than you In my time I buried men like you Long before the bombs came down I buried men like you When there was still a town around, you ain't the first fool to think you could break what love made strong. I buried men like you, baby, and I carried on. You thought I'd fall for promises. You thought I'd need your name, but I've watched good men turn to dust and bad men die the same. You raised your voice across my bar like you own the whole damn room. I just poured myself another drink and watched your cumber meet strong. I buried men like you long before the bombs came down. I buried men like you when there was still a town around. You ain't the first fool to think you could break what light made strong. I buried men. I buried husbands. I buried friends. I buried promises that never reached their end. I buried men beneath the dirt and some beneath the lies. I've seen a lot of tough men begging underneath my eyes. So don't confuse me. My kindness, oh woman you can tame. I've survived the end of everything, and I ain't scared of your name. I bury men like you, and I'll bury more if I must. I've watched whole cities disappear and turn their ashes into dust. You think you're something special. You think you're 10 feet tall. I've buried men like you down, and I don't remember them at all. So finish up your whiskey and take your trouble out that door. I've got a bar to run tonight, and I've heard your kind before. The world may end tomorrow. Hell, it might end tonight. But if you're looking for somebody scared, baby, you picked the wrong thing. I buried men like you long before the bombs came down. I buried men like you. When there was still a town around, you ain't the first fool to think you could break what life made strong. I buried men like you, baby. And I'm still standing here singing this song.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

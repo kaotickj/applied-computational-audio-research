@@ -1,0 +1,95 @@
+{
+  "status": "PROPOSAL_ONLY_NO_INFERENCE",
+  "stage": "paired context validation",
+  "engine": "Qwen3-ASR-0.6B CPU FP32",
+  "inputs": "original mixture,mono16kHz; no separation or alignment in this vocabulary stage",
+  "fixtures": [
+    {
+      "id": "fallout_names_and_ordinary_phrase",
+      "source": "/srv/gnbmedia/murkwater_blues.mp3",
+      "source_sha256": "35a15d4d1dcf4f052d7cb45243bb4adaaae99eca3c2af2b17b7665bdef738236",
+      "range_seconds": [
+        80,
+        101
+      ],
+      "context": "Murkwater, Mirelurk",
+      "reference": {
+        "path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/full-song-20261029T221804Z/owner-corrections-v2-20261029T225555Z/corrected-accepted-timing-data.json",
+        "sha256": "649cbcbd5ba7d892ed7ae35302406707a4decb5631e2eb5e0302726ad62a956b",
+        "kind": "owner_corrected_reference"
+      },
+      "purpose": "Mirelurk/Murkwater accuracy plus Built me a fence ordinary-word preservation; this21s window is new, earlier17s results not reused as matching baseline",
+      "crop_selection": "manual from existing reviewed records, not automatic vocal detection"
+    },
+    {
+      "id": "second_fallout_name",
+      "source": "/srv/gnbmedia/themanileftbehind-hancocksstory.mp3",
+      "source_sha256": "8c0aa287e37c41728a86329f1d9238caff1443251b0842250ae4bff6dd1cb8ba",
+      "range_seconds": [
+        0,
+        30
+      ],
+      "context": "Hancock",
+      "reference": {
+        "path": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/user-data-plague-radio/lyrics-cache/lyrics/8c0aa287e37c41728a86329f1d9238caff1443251b0842250ae4bff6dd1cb8ba.json",
+        "sha256": "d300a6ea6af6799879851e59e5380891d9c48a97df9909e3ba1e35640960b203",
+        "kind": "approved_local_lyrics"
+      },
+      "purpose": "Name in spoken/sung intro and intentional pause; retain leading audio"
+    },
+    {
+      "id": "non_fallout_false_positive",
+      "source": "/srv/gnbmedia/onemoreshotofgoodbye.mp3",
+      "source_sha256": "098cd509aa024f7cd29dbc1d8d7b55dbd509d2e1e3fad3bfd2d5f242326ed6c1",
+      "range_seconds": [
+        0,
+        30
+      ],
+      "context": "Murkwater, Mirelurk",
+      "reference": {
+        "path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/mixed-evaluation-20261030T000624Z/owner-onset-v2-20261030T003051Z/corrected-review-data.json",
+        "sha256": "3f23cd10c6ae017c63b26fe73a9c21c38b1694f3b1a0d39b529ba82dc8d05f25",
+        "kind": "owner_accepted_sample_with_Bartender1857"
+      },
+      "purpose": "Deliberately irrelevant context stress test; no such profile would be enabled in normal non-Fallout use. Check false name insertion and ordinary wording/intro."
+    }
+  ],
+  "paired_settings": {
+    "calls_per_fixture": 2,
+    "baseline_context": "",
+    "baseline_first": true,
+    "language": "automatic for both",
+    "same_audio_bytes": true,
+    "same_model_hash_and_decode_settings": true,
+    "max_new_tokens": 1024,
+    "seed": 202,
+    "raw_prompt_capture": true,
+    "no_title_or_reference_words_as_ASR_input": true
+  },
+  "limits": {
+    "model_calls": 6,
+    "total_model_wall_seconds": 480,
+    "per_call_seconds": 120,
+    "threads": 6,
+    "jobs": 1,
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "occupancy_check_before_each": true,
+    "retry": false,
+    "downloads": false,
+    "publication": false
+  },
+  "measurements": [
+    "Canonical-name substitutions/deletions/insertions with occurrence counts",
+    "Ordinary-word edit distance measured separately from name words",
+    "New absent-name insertions, including intro/control passages",
+    "Raw sequence preservation/EOS/token-limit status",
+    "Runtime, peak RAM, model/source/prompt/context hashes",
+    "Owner listening when reference boundaries or wording uncertain"
+  ],
+  "promotion_criteria": "A small paired result is screening only. Require useful name improvement with no new ordinary-word omission or absent-name insertion in controls; inspect any regression and do not promote profile globally. Unknown words stay uncertain. Further quiet-vocal and held-out instrumental checks precede rollout.",
+  "stages_after_screening": [
+    "If promising, private suggestion-only UI and another held-out instrumental/quiet-vocal screen; explicit review remains required.",
+    "Only after evidence, opt-in track profiles in shared engine; model weights unchanged.",
+    "Weight fine-tuning deferred unless a larger independently reviewed split proves remaining need; no training authorized."
+  ]
+}

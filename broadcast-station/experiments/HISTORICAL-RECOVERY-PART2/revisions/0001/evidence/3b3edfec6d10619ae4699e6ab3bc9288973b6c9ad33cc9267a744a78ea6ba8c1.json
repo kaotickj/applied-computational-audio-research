@@ -1,0 +1,61 @@
+{
+  "prepared_date": "2026-10-29",
+  "status": "researched_candidates_not_locally_tested",
+  "installed_models_policy": "retain_all",
+  "models": [
+    {
+      "role": "extraction_first_challenger",
+      "id": "HeartMuLa/HeartTranscriptor-oss",
+      "approx_checkpoint_gb": 3.06,
+      "license_reported": "Apache-2.0",
+      "source": "https://huggingface.co/HeartMuLa/HeartTranscriptor-oss",
+      "revision": null,
+      "runtime_verified_on_user_machine": false,
+      "note": "Music-finetuned Whisper. Do not assume conversion to whisper.cpp works without validating conversion and output. Official example CUDA use does not prove AMD compatibility."
+    },
+    {
+      "role": "extraction_second_challenger",
+      "id": "Qwen/Qwen3-ASR-1.7B",
+      "approx_repository_files_gb": 4.7,
+      "license_reported": "Apache-2.0",
+      "source": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B",
+      "revision": null,
+      "runtime_verified_on_user_machine": false,
+      "note": "Officially documents singing support. ASR quality and singing alignment must be evaluated separately."
+    },
+    {
+      "role": "generation_control",
+      "id": "gemma4:12b-it-q8_0",
+      "source": "https://ollama.com/library/gemma4/tags",
+      "revision": null,
+      "note": "Previously strongest local verses. Prior Vulkan test worked; re-inventory exact artifact, template, and configuration. Not a new installation requirement."
+    },
+    {
+      "role": "generation_first_challenger",
+      "id": "gemma4:31b-it-q4_K_M",
+      "approx_ollama_artifact_gb": 20,
+      "source": "https://ollama.com/library/gemma4/tags",
+      "revision": null,
+      "runtime_verified_on_user_machine": false,
+      "note": "Partial GPU offload required with 16 GB VRAM. Published artifact size excludes runtime overhead. Do not silently substitute another quantization."
+    },
+    {
+      "role": "generation_second_challenger",
+      "id": "qwen3.5:27b-q4_K_M",
+      "approx_ollama_artifact_gb": 17,
+      "source": "https://ollama.com/library/qwen3.5/tags",
+      "revision": null,
+      "runtime_verified_on_user_machine": false,
+      "note": "Budget partial GPU offload and system RAM. Audit native chat template and thinking control; do not assume Qwen3 /nothink works on Qwen3.5."
+    }
+  ],
+  "evidence_sources": [
+    "https://github.com/openai/whisper/blob/main/model-card.md",
+    "https://arxiv.org/html/2506.15514v1",
+    "https://arxiv.org/html/2601.10547v2#S5",
+    "https://github.com/ggml-org/whisper.cpp",
+    "https://arxiv.org/abs/2303.17651",
+    "https://arxiv.org/abs/2507.00769",
+    "https://www.ijcai.org/proceedings/2024/872"
+  ]
+}

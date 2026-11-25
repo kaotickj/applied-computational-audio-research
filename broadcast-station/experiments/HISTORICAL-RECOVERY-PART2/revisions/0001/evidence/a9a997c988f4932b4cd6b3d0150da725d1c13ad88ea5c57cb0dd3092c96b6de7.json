@@ -1,0 +1,72 @@
+{
+  "completed_utc": "2026-11-02T01:43:37.726381+00:00",
+  "status": "COMPLETE_NO_FURTHER_CALLS",
+  "decision": "DO_NOT_ENABLE_AUTOMATIC_CONTEXT",
+  "model_calls": 6,
+  "model_seconds": 86.6171377630053,
+  "overall_seconds": 89.19321177299935,
+  "peak_rss_kib": 6095108,
+  "backend": "Qwen3-ASR-0.6B CPU FP32",
+  "threads": 6,
+  "weight_sha256": "79d6cbd4c98c7bbffe9db2edac07f56cd6637d0d5944b27f6c2b8353840323ea",
+  "positive_name_targets": {
+    "baseline_correct": 0,
+    "hinted_correct": 2,
+    "total": 3,
+    "scope": "these excerpts only"
+  },
+  "negative_control_false_names": {
+    "baseline": 0,
+    "hinted": 2
+  },
+  "ordinary_control_regression": "Bartender -> Bartend",
+  "timing_assessed": false,
+  "real_playback_unverified": true,
+  "preview": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-d-vocabulary/vocabulary-review.html",
+  "results": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-d-vocabulary/VOCABULARY-RESULTS.json",
+  "run_receipt": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-d-vocabulary/receipt.json",
+  "stop_verification": {
+    "checked_utc": "2026-11-02T01:42:32.340171+00:00",
+    "recorded_workers": [
+      {
+        "pid": 179568,
+        "process_exists": false
+      },
+      {
+        "pid": 179710,
+        "process_exists": false
+      },
+      {
+        "pid": 179848,
+        "process_exists": false
+      },
+      {
+        "pid": 180021,
+        "process_exists": false
+      },
+      {
+        "pid": 180178,
+        "process_exists": false
+      },
+      {
+        "pid": 180288,
+        "process_exists": false
+      }
+    ],
+    "all_recorded_workers_absent": true,
+    "shared_lock_path": "/run/lock/gnb-ai-gpu.lock",
+    "shared_lock_inode": 10,
+    "shared_lock_records_at_check": [],
+    "shared_lock_unheld_at_check": true,
+    "no_lock_acquisition_or_mutation": true,
+    "stage_receipt_workers_stopped": true
+  },
+  "review_logic_checks": 164,
+  "raw_outputs_preserved": true,
+  "source_profile_unchanged": true,
+  "production_changes": false,
+  "remaining_blockers": [
+    "Real browser listening not performed because prior file:// access denial remains; owner can open the local page normally."
+  ],
+  "next_recommendation": "Keep context off by default; use track-scoped, owner-confirmed vocabulary suggestions with raw ASR preserved. No automatic substitution. No additional inference in this completed stage."
+}

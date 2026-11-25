@@ -1,0 +1,16 @@
+{
+  "started_utc": "2026-10-29T02:03:42.358543+00:00",
+  "target": "/dev/kfd",
+  "user": "kaotickj",
+  "original_acl": "# file: /dev/kfd\n# owner: root\n# group: render\nuser::rw-\ngroup::rw-\nother::---\n\n",
+  "acl_granted": true,
+  "acl_restored_exactly": true,
+  "child_running_as_root": false,
+  "temporary_acl": "# file: /dev/kfd\n# owner: root\n# group: render\nuser::rw-\nuser:kaotickj:rw-\ngroup::rw-\nmask::rw-\nother::---\n\n",
+  "child_pid": 15543,
+  "child_exit_code": 139,
+  "child_stopped": true,
+  "restore_exit_code": 0,
+  "restored_acl": "# file: /dev/kfd\n# owner: root\n# group: render\nuser::rw-\ngroup::rw-\nother::---\n\n",
+  "finished_utc": "2026-10-29T02:03:48.389359+00:00"
+}

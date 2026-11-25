@@ -1,0 +1,46 @@
+EXTRACTION TEST PACK — OFF-SERVER PREPARATION ONLY
+
+Current state
+[ ] Audio paths and exact track identities resolved. None are available in this pack.
+[ ] Memtest/server availability and permission established by parent task before any server work.
+[ ] Do not download models, run inference, modify runtime or delete existing models from this preparation.
+
+Inputs and truth
+[ ] Preserve original audio, metadata and published lyrics; compute hashes when available.
+[ ] Verify SmokyBlues candidate spelling/recording and MurkwaterBlues recording identity.
+[ ] Identify accepted trusted-lyrics track; no title invented.
+[ ] Annotate actual vocal/instrumental regions. Approximate 13.6s Murkwater onset is not ground truth.
+[ ] Maintain section/line/word IDs and unique IDs for each repeated chorus occurrence.
+[ ] Preserve raw bracket notes and reversible normalized-text mapping.
+[ ] Label source, annotator, certainty and unresolved words; avoid treating model output as truth.
+[ ] Use original audio timeline and record every crop/resampling offset.
+
+Model and runtime checks — before later execution
+[ ] Retain existing Whisper baseline and capture revision/configuration/backend/device/dtype.
+[ ] First challenger HeartTranscriptor-oss; optional Qwen extension only later.
+[ ] Pin model/checkpoint and code revisions; record hashes and all dependency licenses.
+[ ] HeartTranscriptor declared Apache-2.0; checkpoint ~3.06GB, not total runtime memory.
+[ ] Qwen3-ASR-1.7B declared Apache-2.0; files ~4.7GB, not total runtime memory.
+[ ] Verify exact Debian version, kernel, RX7600XT architecture, driver and framework compatibility.
+[ ] CUDA example code is not AMD compatibility evidence; upstream faster-whisper GPU path requires NVIDIA libraries.
+[ ] whisper.cpp Vulkan is documented cross-vendor but exact-machine performance remains unverified.
+[ ] Current AMD matrix has gfx1102 support, but this does not establish Radeon-on-Debian support.
+[ ] No speculative driver/runtime changes to production; runtime verification needs an isolated authorized test.
+[ ] SOFA MIT code does not establish separately supplied checkpoint license.
+[ ] Exclude SingAlign released CC-BY-NC-SA-4.0 checkpoints from commercial website deployment unless separately licensed.
+[ ] Model licenses do not establish rights to input recordings, lyrics or public redistribution.
+
+Evaluation and safe acceptance
+[ ] Freeze development/held-out split before tuning; eight categories are not a library-wide validation set.
+[ ] Separate model factor from preprocessing factor and transcription from trusted-text alignment.
+[ ] Compare original mix and stem-derived segmentation; do not assume separation always helps.
+[ ] Score false instrumental words AND falsely rejected singing, not only average WER.
+[ ] Score later choruses, all line occurrences, boundary accuracy AND alignment coverage.
+[ ] Missing alignment remains unresolved, never interpolated into apparently verified timing.
+[ ] Count separation and alignment cost in end-to-end runtime; collect peak RAM/VRAM.
+[ ] Treat proposed zero-instrumental-error and 500ms timing targets as goals, not validated thresholds.
+[ ] Calibrate acceptance on independent human-checked data, not raw model confidence alone.
+[ ] Send only problem spans plus context/alternatives for review where possible; whole-track review only for global failure.
+[ ] Do not force manual whole-library transcription and do not silently publish candidates.
+[ ] Report tested local results separately from external benchmark claims and proposals.
+[ ] Stop after paired results, candidate decision and identified problem spans; no unbounded model shopping.

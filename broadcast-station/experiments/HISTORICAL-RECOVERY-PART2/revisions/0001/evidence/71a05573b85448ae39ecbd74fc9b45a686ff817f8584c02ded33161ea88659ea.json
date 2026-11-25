@@ -1,0 +1,150 @@
+{
+  "recorded_utc": "2026-11-02T01:52:17.122075+00:00",
+  "phase": "Matched-minute review and native import guard complete; isolated candidate only",
+  "new_model_calls_during_this_code_phase": 0,
+  "software_tests": {
+    "tests": 77,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "multimedia_tests_deselected": 30,
+  "multimedia_block": "QMediaPlayer initializes; QAudioOutput construction stalls after sandbox PipeWire/PulseAudio Operation not permitted. Bounded probe terminated. No permission bypass; packaged multimedia/UI validation remains unverified.",
+  "development_changes": [
+    {
+      "file": "PlaguesBroadcastStation.spec",
+      "sha256": "b8bcf5a54febb4aa47f737c728ef26c4ca37d0b02ea5bde7818d514b3ae9780f",
+      "new": false
+    },
+    {
+      "file": "docs/SHARED-LYRICS-ENGINE-PILOT.md",
+      "sha256": "cadbe478f326c91e059c6245bb9caefb5ca6d6d2a8e7b5ac071cac8d8f871355",
+      "new": true
+    },
+    {
+      "file": "docs/VOCABULARY-REVIEW-CANDIDATE.md",
+      "sha256": "1bbb6f262de2cec0e35299607df4e49177ffa3843a3e491b5e328e52afd4cb92",
+      "new": true
+    },
+    {
+      "file": "pyproject.toml",
+      "sha256": "966673021355b03a9a7dce1df9bc445f0ce0b779d2b771404429dad9c5d2dd09",
+      "new": false
+    },
+    {
+      "file": "src/gnb_player/alignment_contract.py",
+      "sha256": "3d05010e183dfb475793bc256d180b3571efae3c204ac5a504b795fc885dce5f",
+      "new": true
+    },
+    {
+      "file": "src/gnb_player/lyric_review.py",
+      "sha256": "a66d1242725d2886b85ebde6d7bd65e7168cc8352ff3ab7079bb2cd6d8a6361c",
+      "new": false
+    },
+    {
+      "file": "src/gnb_player/lyrics.py",
+      "sha256": "578c3c9989b06868a27a23dafeec7de95941d356ca814f66789be7cb0a6587b5",
+      "new": false
+    },
+    {
+      "file": "src/gnb_player/recognition_policy.py",
+      "sha256": "3459f0b3c3c89a54c0637fc24bc05c1a5a9800395cd0b4430056e19ebcdc0eeb",
+      "new": true
+    },
+    {
+      "file": "src/gnb_player/review_backend.py",
+      "sha256": "8e43eb88386e8e113d1b5aba0c04c1d42e9c328a06c289846f3b3876dfc171bf",
+      "new": false
+    },
+    {
+      "file": "src/gnb_player/review_core.py",
+      "sha256": "aa395dbca1f55699f37e9f55c72753c343dc2c71d44bdf9b2de3dd0937a77837",
+      "new": false
+    },
+    {
+      "file": "src/gnb_player/review_dialog.py",
+      "sha256": "50ebdb19ffa132ba74d5585ff21e0903ce0b29630778d94a8a7dea8b1e37bdb6",
+      "new": false
+    },
+    {
+      "file": "src/gnb_player/review_vocabulary.py",
+      "sha256": "64c01f7d62337bff448433c3df5cf4290101be6e4ce2691b3782e604ed124d5a",
+      "new": true
+    },
+    {
+      "file": "src/gnb_player/review_worker.py",
+      "sha256": "d4cf54149a660894b442a868e5f0371c39c1962ecab3c63f5e7d320a03592165",
+      "new": false
+    },
+    {
+      "file": "tests/test_alignment_contract.py",
+      "sha256": "ce6c9db879e0eed6396041e13f68a063c0d40ddaf961fc02ec8fa4b6bee2b8db",
+      "new": true
+    },
+    {
+      "file": "tests/test_native_timing_review.py",
+      "sha256": "eb013ec443b877e5e4a64cfc31250e75169b2a8bbd889be4eb6b7e3834317082",
+      "new": true
+    },
+    {
+      "file": "tests/test_review_vocabulary.py",
+      "sha256": "6767ec8ddb678967b71180406843fb27694d7453ef22ef2e771ee9cdbcff8e2a",
+      "new": true
+    }
+  ],
+  "production_and_recovered_checkout_changes": 0,
+  "raw_review_audio": [
+    {
+      "path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-a-separation/murkwater/original-16k.wav",
+      "frames": 272000,
+      "sample_rate": 16000,
+      "channels": 1
+    },
+    {
+      "path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-a-separation/murkwater/vocals-16k.wav",
+      "frames": 272000,
+      "sample_rate": 16000,
+      "channels": 1
+    },
+    {
+      "path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-a-separation/instrumental/original-16k.wav",
+      "frames": 480000,
+      "sample_rate": 16000,
+      "channels": 1
+    },
+    {
+      "path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-a-separation/instrumental/vocals-16k.wav",
+      "frames": 480000,
+      "sample_rate": 16000,
+      "channels": 1
+    }
+  ],
+  "no_autoplay_verified_by_source": true,
+  "browser_open_attempted": false,
+  "remaining_model_allowance": {
+    "stage_a_calls": 0,
+    "stage_b_calls": 0
+  },
+  "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+  "shared_lock_protocol": "exclusive nonblocking flock; close releases; preserve file/inode; never stale-unlink or chmod; check actual occupancy separately",
+  "awaiting": "No existing calls pending. Next model stage needs a concrete bounded comparison scope. No installation or publication approved.",
+  "preview_tests": {
+    "runtime": "functions V8; no browser or external file execution; test sources supplied from saved artifacts",
+    "assertions": 119,
+    "passed": true,
+    "browser_listening_performed": false,
+    "scope": "Saved frameAt logic, three timing variants, gaps, seeking, pauses, zero-duration word and source no-autoplay checks; not a DOM/audio integration test"
+  },
+  "source_baseline_verified_unchanged": true,
+  "stop_verification": "FINAL-STOP-VERIFICATION.json",
+  "additional_import_regressions": {
+    "tests": 53,
+    "subtests": 14,
+    "xml_total_cases": 67,
+    "failures": 0
+  },
+  "known_unknown_text_label": "Persistent review-dialog label from current document provenance; pure logic tested, real multimedia dialog unverified",
+  "native_span_handling": "Invalid native word spans preserved as unresolved evidence and block approval; no automatic line-only conversion. Genuine line-only subtitles unchanged.",
+  "minute_review": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-c-minute/minute-review.html",
+  "vocabulary_review_candidate": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/VOCABULARY-CANDIDATE-CHECKPOINT.json"
+}

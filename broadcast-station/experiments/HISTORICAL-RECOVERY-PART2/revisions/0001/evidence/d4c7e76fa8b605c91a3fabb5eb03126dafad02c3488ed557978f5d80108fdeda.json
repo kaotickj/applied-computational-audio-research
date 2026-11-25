@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0053-the-commonwealth-took-its-due.mp3",
+  "source_sha256": "ce7aed40e545fb9b94dea4a51d595898a83e5de9b595195d23073883fa2689be",
+  "title": "The Commonwealth Took Its Due",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "World ended a long time ago. Thing is, nobody told the Commonwealth. It was supposed to stop hurting. I had a house before the bombs fell. Had a woman by my side Had a little patch of green grass And a whole world I could hide Now the walls are made of scrap metal And the windows ain't got glass I keep a shotgun by the doorway For the things that want to pass, the Commonwealth took its due. Took a little piece of me. Took my home, took my love, took the man I used to be. I ain't asking for it back. I know better than to try. The Commonwealth took its due. I'm just thankful I'm alive. I saw a Brahmin by the roadside with a bullet through his head. Saw a little boy beside it trying not to cry for death. I had three caps in my pocket and a can of beans to spare. So I sat down beside that boy like somebody once said there. Funny thing about the wasteland, it'll teach you what you need. Sometimes being strong ain't shooting. Sometimes strength is letting somebody eat. The Commonwealth took its due. Took a little piece of me. Took a little piece. Took my home. Took the man I used to be. I ain't asking for it back. I know better than to try. I know better than to try. I'm just thankful I'm alive. There's a light up in Good Neighbor, burning red against the night. There's a goose behind the counter who still knows wrong from right. There's a singer at the third rail. Making broken people smile For three minutes every evening We forget this world's gone wild Maybe that's what keeps us breathing Not the walls or guns we own Maybe it's a song in the darkness Reminding us we're not alone. So if you find me at the ball store, my whiskey getting warm. Don't ask me what I've lost here. Don't ask me about the storm. Pour another for the living. Raise a glass for those who fell. Because the Commonwealth ain't heaven. But it ain't always hell. The Commonwealth took its due. Took a little pretty as a piece of me. Took a little piece of my home. Took my mind up to the man I used to be. But it left me something too. Something I forgot I knew. When the whole world's gone to hell, that you just find out who stands with you. The Commonwealth took its due. And I'm still here. Still here. Thank you.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T02:45:26.673741+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/ce7aed40e545fb9b94dea4a51d595898a83e5de9b595195d23073883fa2689be/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/ce7aed40e545fb9b94dea4a51d595898a83e5de9b595195d23073883fa2689be/vocals-cache/8291cd50a8be8a570fdb496a48a058d092a8cf07222f313f6513c7fcaab7cc3b/vocals.wav",
+  "decoded_duration": 360.4114375,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/ce7aed40e545fb9b94dea4a51d595898a83e5de9b595195d23073883fa2689be/vocals-cache/8291cd50a8be8a570fdb496a48a058d092a8cf07222f313f6513c7fcaab7cc3b/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/ce7aed40e545fb9b94dea4a51d595898a83e5de9b595195d23073883fa2689be/runs/84a3cee660d448bfa70817c7abba37da/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "ce7aed40e545fb9b94dea4a51d595898a83e5de9b595195d23073883fa2689be",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "3226880ab65728f710ebe91ce9c1de5467a08d58700b75357a43d0276e3a67fd",
+    "duration": 360.4114375,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/ce7aed40e545fb9b94dea4a51d595898a83e5de9b595195d23073883fa2689be/vocals-cache/8291cd50a8be8a570fdb496a48a058d092a8cf07222f313f6513c7fcaab7cc3b/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 360.4114375,
+      "text": "World ended a long time ago. Thing is, nobody told the Commonwealth. It was supposed to stop hurting. I had a house before the bombs fell. Had a woman by my side Had a little patch of green grass And a whole world I could hide Now the walls are made of scrap metal And the windows ain't got glass I keep a shotgun by the doorway For the things that want to pass, the Commonwealth took its due. Took a little piece of me. Took my home, took my love, took the man I used to be. I ain't asking for it back. I know better than to try. The Commonwealth took its due. I'm just thankful I'm alive. I saw a Brahmin by the roadside with a bullet through his head. Saw a little boy beside it trying not to cry for death. I had three caps in my pocket and a can of beans to spare. So I sat down beside that boy like somebody once said there. Funny thing about the wasteland, it'll teach you what you need. Sometimes being strong ain't shooting. Sometimes strength is letting somebody eat. The Commonwealth took its due. Took a little piece of me. Took a little piece. Took my home. Took the man I used to be. I ain't asking for it back. I know better than to try. I know better than to try. I'm just thankful I'm alive. There's a light up in Good Neighbor, burning red against the night. There's a goose behind the counter who still knows wrong from right. There's a singer at the third rail. Making broken people smile For three minutes every evening We forget this world's gone wild Maybe that's what keeps us breathing Not the walls or guns we own Maybe it's a song in the darkness Reminding us we're not alone. So if you find me at the ball store, my whiskey getting warm. Don't ask me what I've lost here. Don't ask me about the storm. Pour another for the living. Raise a glass for those who fell. Because the Commonwealth ain't heaven. But it ain't always hell. The Commonwealth took its due. Took a little pretty as a piece of me. Took a little piece of my home. Took my mind up to the man I used to be. But it left me something too. Something I forgot I knew. When the whole world's gone to hell, that you just find out who stands with you. The Commonwealth took its due. And I'm still here. Still here. Thank you.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 360.4114375,
+      "text": "World ended a long time ago. Thing is, nobody told the Commonwealth. It was supposed to stop hurting. I had a house before the bombs fell. Had a woman by my side Had a little patch of green grass And a whole world I could hide Now the walls are made of scrap metal And the windows ain't got glass I keep a shotgun by the doorway For the things that want to pass, the Commonwealth took its due. Took a little piece of me. Took my home, took my love, took the man I used to be. I ain't asking for it back. I know better than to try. The Commonwealth took its due. I'm just thankful I'm alive. I saw a Brahmin by the roadside with a bullet through his head. Saw a little boy beside it trying not to cry for death. I had three caps in my pocket and a can of beans to spare. So I sat down beside that boy like somebody once said there. Funny thing about the wasteland, it'll teach you what you need. Sometimes being strong ain't shooting. Sometimes strength is letting somebody eat. The Commonwealth took its due. Took a little piece of me. Took a little piece. Took my home. Took the man I used to be. I ain't asking for it back. I know better than to try. I know better than to try. I'm just thankful I'm alive. There's a light up in Good Neighbor, burning red against the night. There's a goose behind the counter who still knows wrong from right. There's a singer at the third rail. Making broken people smile For three minutes every evening We forget this world's gone wild Maybe that's what keeps us breathing Not the walls or guns we own Maybe it's a song in the darkness Reminding us we're not alone. So if you find me at the ball store, my whiskey getting warm. Don't ask me what I've lost here. Don't ask me about the storm. Pour another for the living. Raise a glass for those who fell. Because the Commonwealth ain't heaven. But it ain't always hell. The Commonwealth took its due. Took a little pretty as a piece of me. Took a little piece of my home. Took my mind up to the man I used to be. But it left me something too. Something I forgot I knew. When the whole world's gone to hell, that you just find out who stands with you. The Commonwealth took its due. And I'm still here. Still here. Thank you.",
+      "raw_text": "World ended a long time ago. Thing is, nobody told the Commonwealth. It was supposed to stop hurting. I had a house before the bombs fell. Had a woman by my side Had a little patch of green grass And a whole world I could hide Now the walls are made of scrap metal And the windows ain't got glass I keep a shotgun by the doorway For the things that want to pass, the Commonwealth took its due. Took a little piece of me. Took my home, took my love, took the man I used to be. I ain't asking for it back. I know better than to try. The Commonwealth took its due. I'm just thankful I'm alive. I saw a Brahmin by the roadside with a bullet through his head. Saw a little boy beside it trying not to cry for death. I had three caps in my pocket and a can of beans to spare. So I sat down beside that boy like somebody once said there. Funny thing about the wasteland, it'll teach you what you need. Sometimes being strong ain't shooting. Sometimes strength is letting somebody eat. The Commonwealth took its due. Took a little piece of me. Took a little piece. Took my home. Took the man I used to be. I ain't asking for it back. I know better than to try. I know better than to try. I'm just thankful I'm alive. There's a light up in Good Neighbor, burning red against the night. There's a goose behind the counter who still knows wrong from right. There's a singer at the third rail. Making broken people smile For three minutes every evening We forget this world's gone wild Maybe that's what keeps us breathing Not the walls or guns we own Maybe it's a song in the darkness Reminding us we're not alone. So if you find me at the ball store, my whiskey getting warm. Don't ask me what I've lost here. Don't ask me about the storm. Pour another for the living. Raise a glass for those who fell. Because the Commonwealth ain't heaven. But it ain't always hell. The Commonwealth took its due. Took a little pretty as a piece of me. Took a little piece of my home. Took my mind up to the man I used to be. But it left me something too. Something I forgot I knew. When the whole world's gone to hell, that you just find out who stands with you. The Commonwealth took its due. And I'm still here. Still here. Thank you.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

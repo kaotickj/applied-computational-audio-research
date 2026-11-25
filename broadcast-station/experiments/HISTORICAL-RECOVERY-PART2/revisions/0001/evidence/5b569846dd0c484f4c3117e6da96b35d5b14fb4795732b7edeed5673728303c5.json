@@ -1,0 +1,235 @@
+[
+  {
+    "id": "wordsmith",
+    "scope": "fresh recognition passage; earlier disjoint0-75s timing experiment on same song",
+    "reference_words": 85,
+    "reference_lines": 5,
+    "duration": 19.719619750999996,
+    "qwen_gate_state": "keep",
+    "qwen_cue_count": 0,
+    "qwen_cued_seconds": 0,
+    "repeated_lines": [
+      {
+        "text": "peace signs peace signs up put em in the air and go rise up yeah",
+        "positions": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "models": {
+      "ctc": {
+        "edits": {
+          "S": 66,
+          "D": 14,
+          "I": 0
+        },
+        "total_edits": 80,
+        "whole_lines_deleted": []
+      },
+      "ctc_stem": {
+        "edits": {
+          "S": 50,
+          "D": 21,
+          "I": 2
+        },
+        "total_edits": 73,
+        "whole_lines_deleted": []
+      },
+      "qwen_raw": {
+        "edits": {
+          "S": 12,
+          "D": 5,
+          "I": 1
+        },
+        "total_edits": 18,
+        "whole_lines_deleted": []
+      },
+      "qwen_gated": {
+        "edits": {
+          "S": 12,
+          "D": 5,
+          "I": 1
+        },
+        "total_edits": 18,
+        "whole_lines_deleted": []
+      }
+    }
+  },
+  {
+    "id": "puremids",
+    "scope": "fresh recognition passage; earlier disjoint0-75s timing experiment on same song",
+    "reference_words": 20,
+    "reference_lines": 3,
+    "duration": 17.1996383667,
+    "qwen_gate_state": "keep",
+    "qwen_cue_count": 0,
+    "qwen_cued_seconds": 0,
+    "repeated_lines": [],
+    "models": {
+      "ctc": {
+        "edits": {
+          "S": 2,
+          "D": 18,
+          "I": 0
+        },
+        "total_edits": 20,
+        "whole_lines_deleted": [
+          0,
+          1
+        ]
+      },
+      "ctc_stem": {
+        "edits": {
+          "S": 10,
+          "D": 4,
+          "I": 0
+        },
+        "total_edits": 14,
+        "whole_lines_deleted": []
+      },
+      "qwen_raw": {
+        "edits": {
+          "S": 2,
+          "D": 0,
+          "I": 0
+        },
+        "total_edits": 2,
+        "whole_lines_deleted": []
+      },
+      "qwen_gated": {
+        "edits": {
+          "S": 2,
+          "D": 0,
+          "I": 0
+        },
+        "total_edits": 2,
+        "whole_lines_deleted": []
+      }
+    }
+  },
+  {
+    "id": "guitar",
+    "scope": "owner-confirmed guitar-only historical negative",
+    "reference_words": 0,
+    "reference_lines": 0,
+    "duration": 5.024000000000001,
+    "qwen_gate_state": "suppress",
+    "qwen_cue_count": 0,
+    "qwen_cued_seconds": 0,
+    "repeated_lines": [],
+    "models": {
+      "ctc": {
+        "edits": {
+          "S": 0,
+          "D": 0,
+          "I": 3
+        },
+        "total_edits": 3,
+        "whole_lines_deleted": []
+      },
+      "ctc_stem": {
+        "edits": {
+          "S": 0,
+          "D": 0,
+          "I": 0
+        },
+        "total_edits": 0,
+        "whole_lines_deleted": []
+      },
+      "qwen_raw": {
+        "edits": {
+          "S": 0,
+          "D": 0,
+          "I": 2
+        },
+        "total_edits": 2,
+        "whole_lines_deleted": []
+      },
+      "qwen_gated": {
+        "edits": {
+          "S": 0,
+          "D": 0,
+          "I": 0
+        },
+        "total_edits": 0,
+        "whole_lines_deleted": []
+      }
+    }
+  },
+  {
+    "id": "repeat",
+    "scope": "historical Keep On repeated-line regression, not fresh holdout",
+    "reference_words": 55,
+    "reference_lines": 10,
+    "duration": 35.989999999999995,
+    "qwen_gate_state": "keep",
+    "qwen_cue_count": 0,
+    "qwen_cued_seconds": 0,
+    "repeated_lines": [
+      {
+        "text": "And when it's gonna rain\n",
+        "positions": [
+          4,
+          8
+        ]
+      },
+      {
+        "text": "So many close friends\n",
+        "positions": [
+          3,
+          7
+        ]
+      },
+      {
+        "text": "So many problems\n",
+        "positions": [
+          2,
+          6
+        ]
+      }
+    ],
+    "models": {
+      "ctc": {
+        "edits": {
+          "S": 26,
+          "D": 20,
+          "I": 0
+        },
+        "total_edits": 46,
+        "whole_lines_deleted": [
+          8
+        ]
+      },
+      "ctc_stem": {
+        "edits": {
+          "S": 28,
+          "D": 7,
+          "I": 1
+        },
+        "total_edits": 36,
+        "whole_lines_deleted": []
+      },
+      "qwen_raw": {
+        "edits": {
+          "S": 8,
+          "D": 0,
+          "I": 0
+        },
+        "total_edits": 8,
+        "whole_lines_deleted": []
+      },
+      "qwen_gated": {
+        "edits": {
+          "S": 8,
+          "D": 0,
+          "I": 0
+        },
+        "total_edits": 8,
+        "whole_lines_deleted": []
+      }
+    }
+  }
+]

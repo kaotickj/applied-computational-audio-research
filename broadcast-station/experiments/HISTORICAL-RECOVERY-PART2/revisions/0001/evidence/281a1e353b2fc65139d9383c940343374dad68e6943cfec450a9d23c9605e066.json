@@ -1,0 +1,208 @@
+{
+  "normalization": "Unicode lowercase; strip punctuation except internal apostrophes; no phonetic/name/contraction substitutions. DP ties prefer substitution then deletion then insertion.",
+  "scope": "One17second owner-reviewed vocal passage and one30second owner-confirmed instrumental; no population/full-song claim.",
+  "reference_limit": "Text frozen from owner-accepted final Murkwater candidate. No independent timestamp gold or new owner audition. Existing boundaries choose a complete phrase; no boundary-intersecting reference words.",
+  "results": [
+    {
+      "fixture": "murkwater",
+      "condition": "Heart original",
+      "source_sha256": "35a15d4d1dcf4f052d7cb45243bb4adaaae99eca3c2af2b17b7665bdef738236",
+      "original_seconds": [
+        83.5,
+        100.5
+      ],
+      "reference": "Got a Mirelurk nest right over there Built me a fence put a gate on top That queen knocked it sideways just last night Murkwater blues",
+      "output": "Got a mere luckness right over there Build me a fence Put a gate on tight That queen I did sideways just last night Merge water blues",
+      "metrics": {
+        "reference_words": 26,
+        "hypothesis_words": 27,
+        "substitutions": 7,
+        "deletions": 0,
+        "insertions": 1,
+        "errors": 8,
+        "wer": 0.3076923076923077
+      },
+      "exact_names": {
+        "Murkwater": false,
+        "Mirelurk": false
+      },
+      "repetition_guard_held_regions": 0,
+      "instrumentality_input": "owner-confirmed vocal passage",
+      "elapsed_inside_adapter_seconds": 36.14364127299996,
+      "peak_rss_kib": 5107396,
+      "evidence_path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-a-separation/murkwater/original-heart/heart.json",
+      "evidence_sha256": "5eaf0a6ba248b94d011c0365360b7aa0bb5275d46a72ec1757a1e5e6ee0235bc",
+      "whole_song_validated": false
+    },
+    {
+      "fixture": "murkwater",
+      "condition": "Heart separated",
+      "source_sha256": "35a15d4d1dcf4f052d7cb45243bb4adaaae99eca3c2af2b17b7665bdef738236",
+      "original_seconds": [
+        83.5,
+        100.5
+      ],
+      "reference": "Got a Mirelurk nest right over there Built me a fence put a gate on top That queen knocked it sideways just last night Murkwater blues",
+      "output": "Got a mere Loch Ness right over there Built me a fence Put a gate on tight That queen I did sideways just last night Merge water blue",
+      "metrics": {
+        "reference_words": 26,
+        "hypothesis_words": 28,
+        "substitutions": 7,
+        "deletions": 0,
+        "insertions": 2,
+        "errors": 9,
+        "wer": 0.34615384615384615
+      },
+      "exact_names": {
+        "Murkwater": false,
+        "Mirelurk": false
+      },
+      "repetition_guard_held_regions": 0,
+      "instrumentality_input": "owner-confirmed vocal passage",
+      "elapsed_inside_adapter_seconds": 20.27493021400005,
+      "peak_rss_kib": 5103552,
+      "evidence_path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-a-separation/murkwater/separated-heart/heart.json",
+      "evidence_sha256": "9737ab23ac99c74b4f8aaf5140e0521790052123a5f79ddfe84d875c8e634452",
+      "whole_song_validated": false
+    },
+    {
+      "fixture": "murkwater",
+      "condition": "Qwen0.6B original",
+      "source_sha256": "35a15d4d1dcf4f052d7cb45243bb4adaaae99eca3c2af2b17b7665bdef738236",
+      "original_seconds": [
+        83.5,
+        100.5
+      ],
+      "reference": "Got a Mirelurk nest right over there Built me a fence put a gate on top That queen knocked it sideways just last night Murkwater blues",
+      "output": "Got a mere luckiness right over there. Build me a fence, put a gate on tight. That queen not dissed sideways just last night. Mercury blue.",
+      "metrics": {
+        "reference_words": 26,
+        "hypothesis_words": 26,
+        "substitutions": 8,
+        "deletions": 0,
+        "insertions": 0,
+        "errors": 8,
+        "wer": 0.3076923076923077
+      },
+      "exact_names": {
+        "Murkwater": false,
+        "Mirelurk": false
+      },
+      "repetition_guard_held_regions": 0,
+      "instrumentality_input": "owner-confirmed vocal passage",
+      "elapsed_inside_adapter_seconds": 11.848984462998487,
+      "peak_rss_kib": 6091916,
+      "evidence_path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-b-alternative/murkwater-qwen/qwen.json",
+      "evidence_sha256": "749386b2155f4ef29fbb3229308116b290460f2f0a2d07c604dbb0b4ea44e6e9",
+      "whole_song_validated": false
+    },
+    {
+      "fixture": "murkwater",
+      "condition": "Qwen0.6B explicit names",
+      "source_sha256": "35a15d4d1dcf4f052d7cb45243bb4adaaae99eca3c2af2b17b7665bdef738236",
+      "original_seconds": [
+        83.5,
+        100.5
+      ],
+      "reference": "Got a Mirelurk nest right over there Built me a fence put a gate on top That queen knocked it sideways just last night Murkwater blues",
+      "output": "Got a miracle ness right over there. Build me a fence, put a gate on tight. That queen not dissed sideways just last night. Murkwater blue.",
+      "metrics": {
+        "reference_words": 26,
+        "hypothesis_words": 26,
+        "substitutions": 7,
+        "deletions": 0,
+        "insertions": 0,
+        "errors": 7,
+        "wer": 0.2692307692307692
+      },
+      "exact_names": {
+        "Murkwater": true,
+        "Mirelurk": false
+      },
+      "repetition_guard_held_regions": 0,
+      "instrumentality_input": "owner-confirmed vocal passage",
+      "elapsed_inside_adapter_seconds": 11.328243955998914,
+      "peak_rss_kib": 6092600,
+      "evidence_path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-b-alternative/murkwater-context-qwen/qwen.json",
+      "evidence_sha256": "cfa15d75fa05fe41b801ae10a9294f561c8cb8705fbb83eabe2b12fce08a7e7e",
+      "whole_song_validated": false
+    },
+    {
+      "fixture": "instrumental",
+      "condition": "Heart original",
+      "source_sha256": "4dac67cdb0bd4e4ebb2f748a61ed0fa9d95694e9d548da9bb0892071cc7345c7",
+      "original_seconds": [
+        30,
+        60
+      ],
+      "reference": "",
+      "output": " Oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh.",
+      "metrics": {
+        "reference_words": 0,
+        "hypothesis_words": 51,
+        "wer": null,
+        "inserted_tokens_on_empty_reference": 51
+      },
+      "exact_names": {},
+      "repetition_guard_held_regions": 1,
+      "instrumentality_input": "owner-known only, not a detector result",
+      "elapsed_inside_adapter_seconds": 35.1679380709993,
+      "peak_rss_kib": 5114592,
+      "evidence_path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-a-separation/instrumental/original-heart/heart.json",
+      "evidence_sha256": "4ca6bf39020b0b6be94d0d40288f8414db7fb35f7591988f07f647e8647b8e7c",
+      "whole_song_validated": false
+    },
+    {
+      "fixture": "instrumental",
+      "condition": "Heart separated",
+      "source_sha256": "4dac67cdb0bd4e4ebb2f748a61ed0fa9d95694e9d548da9bb0892071cc7345c7",
+      "original_seconds": [
+        30,
+        60
+      ],
+      "reference": "",
+      "output": "Na na na na na na na na Na na na na na na na Na na na na na na na Na na na na na na na na Na na na na na na na na Na na na na na na na na",
+      "metrics": {
+        "reference_words": 0,
+        "hypothesis_words": 46,
+        "wer": null,
+        "inserted_tokens_on_empty_reference": 46
+      },
+      "exact_names": {},
+      "repetition_guard_held_regions": 1,
+      "instrumentality_input": "owner-known only, not a detector result",
+      "elapsed_inside_adapter_seconds": 24.768554463000328,
+      "peak_rss_kib": 5116008,
+      "evidence_path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-a-separation/instrumental/separated-heart/heart.json",
+      "evidence_sha256": "ebf43deedb21d73c2d15c331bb732b8ba7269879d87213af2f2db0c04b49ad96",
+      "whole_song_validated": false
+    },
+    {
+      "fixture": "instrumental",
+      "condition": "Qwen0.6B original",
+      "source_sha256": "4dac67cdb0bd4e4ebb2f748a61ed0fa9d95694e9d548da9bb0892071cc7345c7",
+      "original_seconds": [
+        30,
+        60
+      ],
+      "reference": "",
+      "output": "You.",
+      "metrics": {
+        "reference_words": 0,
+        "hypothesis_words": 1,
+        "wer": null,
+        "inserted_tokens_on_empty_reference": 1
+      },
+      "exact_names": {},
+      "repetition_guard_held_regions": 0,
+      "instrumentality_input": "owner-known only, not a detector result",
+      "elapsed_inside_adapter_seconds": 8.172444587999053,
+      "peak_rss_kib": 6094588,
+      "evidence_path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-b-alternative/instrumental-qwen/qwen.json",
+      "evidence_sha256": "b3243bb14eb0d93a625df9d8fcb9e8b08c58e58af2365dd3c5b6378e542f685a",
+      "whole_song_validated": false
+    }
+  ],
+  "decision": "No default model switch or separation adoption supported. Neither recognizer is a reliable instrumental detector. Explicit names fix only one target in this sample.",
+  "alignment_status": "Unrun: deployment coordination hold after three Qwen ASR calls."
+}

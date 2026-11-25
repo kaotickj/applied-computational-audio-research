@@ -1,0 +1,708 @@
+LYRICS PILOT — RESUME CHECKPOINT
+Paused after the last authorized quick test. User has about 3% usage remaining; no additional work queued.
+
+LATEST NEGATIVE CONTROL
+Exactly one HeartTranscriptor CPU FP32 test, six threads, original Smoky Blues 30–60 s (existing 30-second crop). Completed in 49.099 s including loading, exit 0, no timeout (hard limit 120 s). Nonempty hallucination: 82 oh vocalizations. Exact output is a leading space followed by Oh, then 81 repetitions of a space plus oh,. This negative control failed on this owner-confirmed instrumental clip; no general quality claim. Raw tokens/output, source and crop hashes, exact text, receipt and summary: extraction/cpu-instrumental-1/. Existing Whisper Vulkan baseline on this same clip hallucinated Thank you.; neither is validated by this instrumental test.
+
+HEART STATUS
+Pinned revision 918f88917c17489c1f8dbae0165cd1019c4d5cd3; weights and CPU loading verified. Tiny GPU tensor probe passed, but first actual GPU transcription crashed with exit 139. Temporary /dev/kfd ACL was restored exactly and remains unchanged; no further GPU permissions, drivers or workarounds applied.
+Murkwater original 0–30 s CPU: first call lost output because of a wrapper capture error; explicitly authorized retry completed in 18.657 s with raw sequences saved first. Raw output preserved. Owner correction: They told me Murkwater was a piece of land Said I could build myself a house with my own two hands. Heart used I was told and split murk water; remainder owner-confirmed. Reference source message Sentinel_65ae1623f95481918913eb86ecb3bbd7. Reference: extraction/cpu-retry-1/owner-lexical-reference.json. Punctuation/line breaks unverified. Onset remains approximate 13.6 s from prior owner observation; whole-window fallback segment cannot establish word timing.
+
+WRITING / MODELS / INVENTORY
+Eight writing calls total: six initial outputs preserved, four truncated because of conflicting full-song/refrain prompt; not a valid completed-chorus ranking. Exactly two corrected refrain calls (one per model) completed normally. Anonymous pair: review/CORRECTED-PAIR.txt. Human creative-quality acceptance pending; no full songs or more writing calls.
+Gemma 12B Q8 control remains installed. Gemma 31B Q4_K_M downloaded/hash-verified and tested using existing Vulkan runtime with partial offload. Heart downloaded/hash-verified and CPU-tested as above. Optional Qwen3-ASR-1.7B and Qwen3.5 27B Q4_K_M remain planned only, not downloaded/loaded. All installed models preserved; no app model selections changed. Official sources, pins, hashes, actual paths, licenses and separate download/load/quality status: model-inventory.json and /home/kaotickj/AI-TOOLS-PATHS.txt (updated; unrelated entries preserved).
+
+FUTURE / SAFETY BOUNDARY
+Timing/alignment and shared Broadcast integration are deferred, not implemented or queued. Future work must preserve original timeline, repeated choruses, raw drafts/audio/tags/published lyrics, and distinguish word extraction from timing; resume with a fresh scope decision when usage permits. No benchmarking expansion, full-song work or deployment now.
+All task-owned inference jobs stopped; host postcheck found none. GPU ACL matches original exactly. Websites, services, networking, drivers and application settings untouched. Existing Library review pack remains version 4; the later owner annotation and this negative-control result are local only. No further inference or automatic retries.
+
+
+BACKLOG QUALITY PILOT PREP — 2026-10-29T19:54:07.757870+00:00
+Prepared /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/EXPERIMENT-PROPOSAL.txt
+Four source cases selected. Murkwater Blues published recording owns the corrected opening; Murkwater is a distinct held recording. Private held Ghoul catalog source remains ordinary-access blocked; station Ghoul is accepted/published and is not a second independent case. No inference/download/publication in this preparation. Proposed next run: negative-first HTDemucs CPU -> existing Whisper Vulkan; only if negative passes, corrected Murkwater Blues extraction plus mixture/stem CTC. At most 6 model calls, 6 CPU threads, one job, 480s total, no retries; requires run approval. See preparation-receipt.json and model/source hash evidence. Live underline confirmation remains separate.
+
+
+DISPLAY FIX ACCEPTANCE — Sentinel_50e69fe2f00481919426ceda931b4d3e
+User: "highlighting is working - even if the lyrics are wrong or not aligned."
+Accepted: advancing underline/highlighting display only. Text accuracy, alignment and heard-audio clock synchronization remain unresolved; no Ghoul-specific full-song acceptance inferred. Evidence: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/one-track-pilot/highlight-proposal/user-display-acceptance.json
+Separation/Whisper quality pilot remains paused pending explicit approval. This update was annotation only; no inference, downloads, deployment, queue or service actions.
+
+
+BOUNDED PILOT APPROVED BUT BLOCKED BEFORE INFERENCE — 2026-10-29T19:57:10.478406+00:00
+User approval Sentinel_271843a8cd248191a365ef1fb072c5d4 covers one job / six CPU threads / at most six model calls / eight minutes. Precheck: /run/lock/gnb-ai-gpu.lock missing (FileNotFoundError). Followed explicit stop instruction; did not create or bypass lock or alter permissions. Adequate resource snapshot does not satisfy coordination. Model calls 0; model-run wall time 0; no text/timing result; no task-owned workers started or remaining. No model, website, service, queue, permission or network changes. Exact evidence: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/run-precheck-blocked-20261029T195710Z.json
+Next: report missing lock for specifically approved coordination repair; preserve existing pilot authorization and do not request it redundantly after the blocker is resolved.
+
+
+GPU LOCK DIAGNOSIS — 2026-10-29T20:00:25.558365+00:00
+Found archived rule /home/kaotickj/Recovery-Batch-3/etc/tmpfiles.d/gnb-ai-gpu.conf: f /run/lock/gnb-ai-gpu.lock 0660 root video -. Active tmpfiles definitions lack it; /run/lock exists. Mama Mire/native Vulkan open existing file read-only; lyrics opens O_RDWR|O_NOFOLLOW; all use exclusive flock, none creates it. Minimal proposed admin repair: restore exact rule in /etc/tmpfiles.d/gnb-ai-gpu.conf (root:root 0644), apply that config only to create root:video 0660 lock now; existing boot setup provides persistence. No parent chmod/groups/ACL/device/service changes. Verify fresh unprivileged access and lock exclusion before authorized pilot resumes. Sandbox maps supplemental groups/ownership, so current host group/access verification is still required. No privileged read, repair, or inference executed. Details: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/gpu-lock-diagnosis.json
+
+
+GPU LOCK REPAIRED; BOUNDED QUALITY PILOT STOPPED ON NEGATIVE — 2026-10-29T20:09:06.905433+00:00
+Approved repair Sentinel_986855314b58819184700d314ec865ec completed: tmpfiles config root:root 0644, lock root:video 0660, actual kaotickj mutual exclusion verified. No group/device/service changes. Pilot approval Sentinel_271843a8cd248191a365ef1fb072c5d4 consumed 2 calls / 16.161s at six threads, one job. HTDemucs CPU separation 12.842s + Whisper Vulkan0 RX7600XT 3.011s on Smoky Blues original30–60s yielded exact raw "Thank you." Negative-control FAIL, same hallucination as saved mixture baseline. Stopped as required; Murkwater Blues and CTC alignment not run. All workers stopped, lock released, original sources/baseline fixtures unchanged. No publication/download/model removal. No further automatic test. Full result: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/run-20261029T200720Z/RESULT.txt
+
+
+SAVED-OUTPUT FOLLOW-UP — 2026-10-29T20:14:13.336087+00:00
+No inference/deployment. Confidence and duration can flag Smoky but cannot certify silence safely. Stem Thank p=.204406 and you p=.999355; min-p .5 would also reject owner-correct Murkwater Blues phrase (with p=.421115). Runtime no-speech requires nospeech>.6 AND decoder avglogprob<-1; both real diagnostics absent from saved JSON/logs. -nf did not disable that gate. Only local VAD-looking checkpoint found is a CI fixture, not a verified production model. Prepared unapplied/uncompiled diagnostic patch plus paired negative/quiet-vocal proposal; quiet-positive excerpt still needs one bounded listening/ground-truth selection. No automatic further model calls. Findings: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/saved-output-analysis/FINDINGS-AND-PAIRED-TEST.txt
+
+
+COMMERCIAL CONTROL CONCEPT — 2026-10-29T20:15:38.113404+00:00
+User proposes commercial-song comparison; parent awaits local file/path and specific hunch. Saved-output-only analysis complete. Prepared matched-processing concept at /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/saved-output-analysis/COMMERCIAL-CONTROL-CONCEPT.txt. No new inference/download/publication. Do not infer general AI-vs-commercial causation from one pair; require known references, fixed settings and quiet-vocal retention as well as negative rejection. Execution remains pending source and explicit bounded scope.
+
+
+COMMERCIAL COMPARISON SOURCE LOCAL — 2026-10-29T20:20:45.318362+00:00
+Library libfile_5f1e05f9abb88191903bcdf19c884a68 materialized through current Library helper to /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/commercial-control/source/Gorillaz -sunshine In A Bag.mp3. Actual bytes 7913472 SHA256 c2d9671a79e0ff9dbb6374cac944d347f71bec7db6deb849df175bfb46bae7c4 match parent evidence; Library identity/version metadata verified. ffprobe MP3 stereo44100Hz duration329.557333s. Filename is not canonical-title proof. No inference/crops/publication. Await hunch and specific bounded new comparison scope. Receipt: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/commercial-control/materialization-receipt.json
+
+
+NEW SIX-CALL COMPARISON PREPARED — 2026-10-29T20:29:44.261651+00:00
+Commercial uploaded file and Murkwater Blues proposed original0–30s each; hash-pinned original-mixture16k and separator-input44.1k crops prepared locally. Commercial vocal-content/reference not listening-verified; Murkwater21words owner-verified onset~13.6s only. Exact proposed6calls:2CPU separations+4VulkanWhisper,6threads1job480s total, no retries/downloads/publication. Approval pending, zero new inference. Known non-speech Whisper study independently confirms phrase transcript emily beynon; user EmilyBenyon is a reported near match, not raw local model evidence or music-training-poisoning proof. Preserve diagnostic phrases without automatic deletion. Full scope: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/commercial-control/SIX-CALL-COMPARISON-PROPOSAL.txt
+
+
+MODEL-CHOICE CORRECTION — USER REMINDED ALTERNATIVE MODEL DECISION
+Authoritative model-inventory.json identifies HeartMuLa/HeartTranscriptor-oss as first extraction challenger; Whisper was the baseline. The prepared commercial six-call Whisper-only proposal is superseded and must not run. Heart pinned918f88917c17489c1f8dbae0165cd1019c4d5cd3 remains installed; CPU FP32 six-thread tests completed18.657s and49.099s; GPU actual transcription crashed139 and ACL restored. Qwen3-ASR1.7B remains planned/notdownloaded. Correct minimum proposal: two30s original-mixture HeartCPU calls, one commercial and one MurkwaterBlues, one job/sixthreads/120s percall and480s total ceiling, raw output capture first. No separation or newWhisper call unless explicitly included in newapproval. Text only; no validatedwordtimes. No commercial inference run; no new inference from this correction.
+
+
+APPROVED HEART CPU COMMERCIAL PAIR COMPLETED — 2026-10-29T20:38:24.646230+00:00
+User approval Sentinel_4e969e7ed1848191b905535245a9a60f. Exactly2HeartCPU FP32 calls,6threads1job,original0–30s each; noWhisper/separation. Commercial25.903s produced refrain candidate (reference unverified); MurkwaterBlues17.820s repeated I was told / murk water vs owner They told me / Murkwater; rest words match supplied reference. Both native segment0–30s,decodedoffsets empty:no wordtiming claim. Completeattempt50.181s,peakRSS~4.87GiB;both exit0,no timeout/retry. Sources/fixtures unchanged,hostverifiedno taskworkers,locksreleased. No GPUpermissions/download/modelremoval/publication/services changes. Local inventory updated with evidence only. Pair neither establishes nor excludes training-sample poisoning. Stop; no further inference authorized. Result: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/commercial-control/heart-pair-20261029T203519Z/RESULT.txt
+
+
+ALIGNMENT-ONLY PREPARATION — 2026-10-29T20:47:48.963309+00:00
+One proposed wav2vec2 CTC CPU alignment of corrected21word MurkwaterBlues original0–30s, no ASR/separation. Installed model SHA488fd4f16...; preserved acceptedGhoul pipelineSHA93d0cc3f... with identicalalign_reference function tocurrentproduction verified. Proposed6threads1job60s call/90s overall,12GiB addressspace ceiling, no retries. Source/reference/model hashes checked; onset13.6s remainsapproximate; structuralwordbounds checks plus shortlistening needed,liveclock separate. No inference yet; approval pending. Scope: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/ALIGNMENT-ONLY-PROPOSAL.json
+
+
+ALIGNMENT-ONLY RESULT — 2026-10-29T20:55:08.410682+00:00
+Userapproved Sentinel_5f7a87f43b688191ae0ddc54f24664e9. One installed wav2vec2CTC CPUFP32 alignment,6threads, corrected21words MurkwaterBlues original0–30s. Completed2.977s,peakRSS960948KiB,no retry. First They at2.2625s vsapprox13.6s:~11.3375s EARLY, onsetnotinjected. All21words/98targettokens nativeCTC spans structurallyvalid, but opening forcedinto music; notusable accepted timing. They5.24s andMurkwater6.96s durations suspicious; told/me/of lowCTCscores; laterphrase unverified. No uniforminterpolation/manualshift. Previewlocal, no publication. Hostconfirmedworkerabsent andalllocksreleased; originalaudio/referenceunchanged. No extraASR/separation/download/permissions. Nextpossiblevocalstemalignmentneedsseparateapproval; no furthercallsqueued. Evidence/preview: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/run-20261029T205059Z/RESULT.txt and /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/run-20261029T205059Z/preview.html
+
+
+APPROVED TOLD / INTRO-CROP ALIGNMENT PAIR — 2026-10-29T21:10:40.374391+00:00
+Userapproved omitonlyfaintThey and comparefull0–30s vs vocalcrop. Same20wordToldreference both. Crop12.5–30s selectedwith1.1s paddingbeforeapprox13.6 vocalregion,notexactanchor; alltimestamps+12.5restored. FullToldstart2.2625s stillwrong; cropTold14.2225–14.5225,me14.6025–14.6425,Murkwater14.8425–15.5825. Afterfirst3words startdifferences<=.04s,end<=.10s. Croppingremovedgrossearlyplacement; omissionalone didnot. Supportsintro/contexteffect,notjawharpcausation. Cropme score.072; auditionpending,notgeneralacceptance. Exactly2CTC CPUFP32 sixthreadcalls2.727s+2.424s,paired5.790s,peakRAM~.92GiB,no retry. Hostworkersabsent,locksreleased,originals21wordreferenceandpreviousbaselinehashesunchanged;noASR/download/deploy/modelremove/securitychange. Preview/result: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/told-vs-crop-20261029T210600Z/preview.html ; /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/told-vs-crop-20261029T210600Z/RESULT.txt
+
+
+A/B PREVIEW BROWSER OPEN BLOCKED — 2026-10-29T21:12:32.074954+00:00
+Requested existing local preview open without autoplay. Browser tool denied file protocol (http/https only); no workaround/alternate browser/indirect launcher/server attempted. Preview remains intact for manual opening at /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/told-vs-crop-20261029T210600Z/preview.html. No model calls or production changes. Receipt: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/told-vs-crop-20261029T210600Z/preview-open-attempt.json
+
+
+2026-10-29T21:24:23.064822+00:00 — Preview audit after user rejected both A/B timings
+PREVIEW AUDIT — both model alignments remain rejected by user listening review.
+Original preview preserved with SHA256 655fc91d88902d4a0bc8de1bdba598e84a338ef302355af13db331eeca14a90d.
+No reused A/B arrays or double crop offset found. Both variants use identical original 0–30s audio; crop timestamps already have +12.5s once.
+Original UI always displayed both full lyric lines from time zero and had no A/B selector (buttons only sought audio). This was misleading, but does not explain or excuse rejected model timing.
+At 2.263s A=Told/B=none; 12.5s and 13.6s A=Murkwater/B=none; 14.223s A=Murkwater/B=Told. After first3 words the saved boundaries nearly coincide.
+Created preview-v2.html with explicit A/B selection, active word badges, waiting/finished states, lines hidden until their own first word, paused seek buttons, and visible v2 label. Same original audio and word times.
+Exact inline JS passed GJS DOM/audio-stub checks at requested times, forward/backward seeks, selection without playback changes, and all relevant audio events. No autoplay. No inference.
+Browser file:// route was previously denied; no bypass attempted. Cannot establish which old tab/version Jay auditioned or visually verify v2 in browser. User may manually open the new local file.
+Minimal next step: use v2 to identify the first audible word/time and which following word first diverges; retain both candidates as failed until listening agrees. Do not launch another alignment run merely to repair this display.
+Corrected preview: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/told-vs-crop-20261029T210600Z/preview-v2.html
+Audit receipts: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/told-vs-crop-20261029T210600Z/preview-audit
+
+
+2026-10-29T21:25:57.085100+00:00 — OWNER CLARIFICATION: BOTH ONSET ALIGNMENTS FAILED
+Jay: "14.22 is as wrong as 2 secs is what i meant. 14.22 misses the strt of lyrics by almost a second"
+A (full audio, ~2.263s) and B (crop restored to ~14.22s) both failed audible-onset alignment. Jay estimates B misses the lyric start by almost one second; retain this as an approximate listening estimate, not an exact reference timestamp. The preview fix did not address his substantive timing complaint. No global offset or new onset value inferred. Preserve all existing artifacts. Next work must independently locate the actual vocal onset, rather than present the crop result again. Annotation only; no inference, preview/production changes, or further work started.
+Clarification record: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/told-vs-crop-20261029T210600Z/preview-audit/owner-onset-rejection-clarification.json
+
+
+2026-10-29T21:58:14.235794+00:00 — CURRENT OWNER ASSESSMENT: B OPENING ONSET ACCEPTED
+Source: Sentinel_644536fa16888191ab4783744604aa0c. Jay: "upon several more reviews, I’ll accept 14.22 as accuate start. Almost exactly right."
+After repeated listening, Jay accepts cropped B opening Told at approximately 14.22s as almost exactly correct. This supersedes the earlier rejection of B opening onset; prior feedback remains history. Acceptance is limited to the opening onset, not the entire excerpt or all word timings. A remains failed audible-onset alignment. No publication authorization or new inference/production changes. All timings, previews, audio and original transcripts preserved.
+Acceptance record: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/told-vs-crop-20261029T210600Z/preview-audit/owner-onset-acceptance.json
+
+
+2026-10-29T22:10:35.201609+00:00 — B CLOCK AND HIGHLIGHT LISTENING TEST PREPARED
+B PLAYBACK CLOCK LISTENING PREVIEW
+Open murkwater-B-playback-clock-test.html manually in your browser. Close older preview tabs.
+B is selected and playback starts paused. Click Replay opening from12.5s, then watch the large playback clock, active word, span and underline. Play/Pause uses the same audio player. Small50ms/250ms seek buttons and slider pause for inspection.
+Audio is exactly the original0–30s PCM segment; B times retain the single+12.5s source offset. All native timings unchanged. The clock reads audio.currentTime to milliseconds; display precision is not sample-accuracy assurance.
+B opening Told around14.22s is accepted by Jay; the rest of the word timings are unverified. A remains failed and is optional comparison only.
+Deterministic tests passed all40words' starts/ends and adjacent instants(240boundary checks), waiting/gaps/end, forwards/backwards seeks, paused clock stability, smooth frame updates from currentTime, event updates, replay and no autoplay. Browser playback/listening unverified because prior file:// denial is respected. No new inference, server, deployment or production change.
+Preview: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/told-vs-crop-20261029T210600Z/murkwater-B-playback-clock-test.html
+Validation: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/told-vs-crop-20261029T210600Z/preview-audit/b-clock-preview-validation.json
+
+
+2026-10-29T22:13:32.717544+00:00 — B ENTIRE TESTED EXCERPT OWNER-LISTENING-ACCEPTED
+{
+  "recorded_utc": "2026-10-29T22:13:32.717544+00:00",
+  "source_message_id": "Sentinel_e689cc5c88c081919f898566ee2b3d97",
+  "owner_feedback": "The lyrics aligned throughout that sample.",
+  "current_assessment": "All displayed B lyric spans in the tested Murkwater Blues original 0\u201330-second excerpt are owner-listening-accepted. This supersedes remaining-word-unverified status for this excerpt only.",
+  "reference": "Told me Murkwater was a piece of land Said I could build myself a house with my own two hands",
+  "crop_original_timeline_seconds": [
+    12.5,
+    30
+  ],
+  "offset_restored_once_seconds": 12.5,
+  "timings": "Saved native CTC spans unchanged; no global shift applied.",
+  "limits": "Does not validate the full song, automatic crop selection, other tracks, or production publishing. A remains failed.",
+  "artifacts": {
+    "original_song": {
+      "path": "/srv/gnbmedia/murkwater_blues.mp3",
+      "sha256": "35a15d4d1dcf4f052d7cb45243bb4adaaae99eca3c2af2b17b7665bdef738236"
+    },
+    "original_0_30_audio": {
+      "path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/extraction/delayed-vocal.wav",
+      "sha256": "0f00b4714403dd0f4a648407d36e379f105cb27cdc38b21bc0a98cce996abd22"
+    },
+    "crop_12_5_30_audio": {
+      "path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/told-vs-crop-20261029T210600Z/murkwater-blues-original-12.5-30.wav",
+      "sha256": "224825b63892f4c77be64825d0103a95db476d04e14c582f902736e53e1288b3"
+    },
+    "reference": {
+      "path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/told-vs-crop-20261029T210600Z/told-reference.txt",
+      "sha256": "123a4d03009d326ed285d63877dc78a312cdd6ae086b6ace20d3fa2f35985e1c"
+    },
+    "saved_CTC_result": {
+      "path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/told-vs-crop-20261029T210600Z/crop-12.5-30/alignment-output.json",
+      "sha256": "9a11aa0696a073825e21e7e8df4049866b12ba9e57726cb374ce6d17ced9c88a"
+    },
+    "playback_test": {
+      "path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/told-vs-crop-20261029T210600Z/murkwater-B-playback-clock-test.html",
+      "sha256": "79cbd9609d01da3a5d31762c2010395afd6a5560182e3d1e3fda3d401d8b9655"
+    }
+  },
+  "actions": "Checkpoint update only; no inference, preview/timestamp/transcript edits, deployment, or production change."
+}
+
+
+2026-10-29T22:25:20.760636+00:00 — FULL-SONG PRIVATE CANDIDATE READY
+FULL-SONG PRIVATE LISTENING TEST — candidate ready, not full-song accepted
+
+Preview: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/full-song-20261029T221804Z/murkwater-full-song-listening-test.html
+Open this new local file manually, close older preview tabs, and press Play or Replay accepted opening. Seek new material starts at30s. The passage/gap selector and small seek controls pause playback. No autoplay.
+
+SOURCE AND COVERAGE
+Original Murkwater Blues MP3 SHA25635a15d4d1dcf4f052d7cb45243bb4adaaae99eca3c2af2b17b7665bdef738236. Metadata duration184.6053s; actual decoded PCM184.7640625s. The preview uses unchanged decodedPCM with no scaling; full audio matched a fresh decode byte-for-byte and its first30s matches the accepted sample.
+Pinned20 accepted Told… words and their saved B spans are identical to owner-accepted artifact; +12.5s crop offset already applied once. New remainder is30s to end:183 Heart/CTC candidate words in6 native decoder windows, with +30s applied once.203 displayed words total, no unplaced tokens. All later words/times UNREVIEWED.
+Prior203/175-word Whisper candidates were inspected and disagree/omit chorus content; they were not supplied to Heart, used as reference truth, or substituted into this preview. No new Whisper call.
+
+METHOD AND LIMITS
+HeartTranscriptor CPU FP32, eager attention,6 intraop threads/1 interop, English,beam2,max_new_tokens256 per native decoding window,temperature0,no previous-token conditioning; supported long-form processor without truncation. Installed revision918f88917c17489c1f8dbae0165cd1019c4d5cd3; weightsSHA9e09145b687c26330da96ad2d7ca1fe542d46247700a43a3156b924a6b6e6a07. Raw tokens/native segments/exact text retained.
+Installed wav2vec2 CTC CPU FP32 modelSHA488fd4f16de84438ffc945334278c1b9fb9b7159a806c1080b16111a958c945d. Shared emission pass, native character spans grouped to words separately within Heart decoder regions. Native regions are coarse machine window bounds, NOT independently validated vocal regions; this is not automatic instrumental detection. No uniform interpolation or global word shift. Raw CTC trace retained.
+Two top-level model-stage invocations: Heart110.479s, CTC8.624s including load;119.103s combined,120.971s controller including prechecks. Heart internally used6 decoder windows; CTC processed20s emission blocks. Sequential CPU only,6threads, no retry/timeouts, no downloads. PeakRSS Heart5359876KiB (~5.11GiB), CTC1040496KiB (~0.99GiB). Resource precheck ~38.2GiB RAM available, GPU3%, all coordination locks acquired.
+
+QUALITY CAUTIONS / REVIEW TARGETS
+79 candidate words carry one or more timing hints, including native-window boundary, low CTC score or long span; these are NOT accuracy scores or proven errors. Heart has inconsistent Murkwater spellings and suspect phrases such as 'Built me a fairytale' / 'Cadence' across the90s boundary. Raw generated words were preserved, not silently corrected.
+Particularly suspicious timings: Got70.922–74.082s (CTCscore~.029) and Merck104.762–107.983s (~.007). Coarse decoder boundaries can force words into the wrong part of a window; a full-song timing pass is NOT established. Review the60s/90s boundaries and the70–80s region especially. This test exposes that limitation rather than treating forced spans as correct.
+20 no-word gaps >=1s, including74.082–79.983s. All gaps clear highlighting; they are labelled possible instrumental OR omitted vocals, not claimed instrumental truth. The opening remains the only owner-accepted section.
+
+PREVIEW VALIDATION / STOP STATE
+currentTime-based millisecond display and underline; no independent timer. Display precision is not sample-accuracy assurance.1218 word-boundary checks plus20gap checks, forwards/backwards seek, pause, replay and end passed with exact inline JS in GJS/DOM stubs. Native audio bytes/source offsets checked. No browser rendering/listening verification: existing file:// policy denial respected, no retry, bypass or server.
+Host verified workerPIDs510081/510702 absent and all shared/local locks reacquired/released. Source and accepted spans unchanged. No production publication, service changes, permissions, model removal, or new inference queued.
+
+NEXT
+Private listening review of the new remainder. If problematic words or boundaries are confirmed, use that evidence to propose a bounded correction; do not bulk publish or infer automatic backlog success from the accepted opening.
+
+
+
+2026-10-29T22:42:32.602924+00:00 — OWNER TEXT CORRECTIONS AND SUNG-PHRASE TIMING ACCEPTANCE
+OWNER-CORRECTED PRIVATE MURKWATER CANDIDATE — NO MODEL RUN
+Preview: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/full-song-20261029T221804Z/owner-corrections-20261029T224002Z/murkwater-owner-corrected-accepted-timing-test.html
+Open the new local file manually. Passage selector offers the reported corrections and both instrumental breaks. Playback starts paused.
+
+CURRENT ACCEPTANCE
+Owner messageSentinel_d938cc3cedac81919a9683f1b48770db confirms sung-phrase timing aligned throughout, even where text was wrong. Preserve this acceptance, except the separately identified instrumental conflicts. Original0–30s text/native B spans remain pinned and unchanged. Other full-song text is not blanket-accepted.
+
+EXACT TEXT EDITS (Sentinel_43c55db455a08191aceab6d7ded48232)
+~50.06: Mergue water -> Murkwater.
+~84.68: mere Lochness -> Mirelurk nest.
+~90: Built me a fairytale Cadence -> Built me a fence; preserve Built/me/a and replace erroneous fairytale+Cadence with fence.
+~98.05: Merck water blues -> Murkwater blues.
+~104.91: Merck water -> Murkwater.
+Only these reported locations changed; no blind global replacement.
+
+TIMING AND INSTRUMENTAL BEHAVIOR
+No re-alignment or shifted anchors. All original constituent start/end values retained. Merged corrected tokens use their constituent intervals for underline, not interpolation through intervening gaps. Phrase endpoints are owner-accepted; the corrected internal word mapping is inherited, not independently measured.
+Owner-confirmed instrumental intervals approximately71–79.82 and105–108 override highlighting, show an explicit instrumental wait, and clear the active word/span immediately on seeking. These approximate display exclusions are not asserted as exact measured lyric boundaries.
+The old Got70.922–74.082 timing is withdrawn entirely from highlighting because the owner says the suspect region is instrumental. The transcript keeps Got untimed pending whether it belongs at the vocal return; no new onset invented. No wholly contained candidate token existed in either interval, so none was blindly deleted as a lexical word merely for overlapping a boundary.
+Murkwater near104.91 retains the original constituent anchors outside the105–108 exclusion. No highlight during the instrumental, nor during pre-existing108–108.542 gap. It can highlight at104.91 and108.6 using the pre-existing anchors; this does not fabricate an exact end at105 or restart at108. Exact boundary placement remains a separate review note.
+
+VALIDATION / RESOURCE USE
+Zero model calls; zero inference seconds; no new workers, downloads, models, production or permission changes. Source MP3, full audio, original full candidate/raw model results, accepted opening, and earlier preview copies preserved. Self-contained audio bytes identical.
+Exact corrected JavaScript executed underGJS with DOM/audio stubs: all word-envelope and constituent boundaries, both instrumental intervals, backwards/forwards seeking, pause/end, currentTime clock, corrected word labels and acceptance labels passed. Previous file:// policy denial respected; no browser retry/bypass/server; actual new-page rendering/listening not verified by tools.
+
+NEXT-TEST OBSERVATION ONLY
+Jay reports most errors cluster around fictional language, especially Murkwater. Record a future track-specific vocabulary/context test for Murkwater/Mirelurk, separate from the ordinary-language fence error. Verify installed Heart's actual conditioning support first; no claim of hotword/prompt support, no experiment started, no global replacements. Current correction work is stopped.
+
+
+
+2026-10-29T22:49:14.916488+00:00 — FOUR-CALL HEART VOCABULARY TEST COMPLETED
+HEART VOCABULARY CONTEXT TEST — COMPLETED; MIXED RESULT, NOT READY FOR AUTOMATIC USE
+
+Installed implementation verified: Transformers4.57.3 WhisperForConditionalGeneration loaded with HeartTranscriptor revision918f88917c17489c1f8dbae0165cd1019c4d5cd3 supports prompt_ids and WhisperProcessor.get_prompt_ids. Actual model decoder inputs captured the context prefix. This is real decoder-context conditioning, not a dedicated guaranteed hotword API, not a post-hoc replacement. Heart-specific accuracy support is not established merely by API availability.
+Exact context: Murkwater, Mirelurk.
+Condition first segment; previous-token conditioningFalse; same six-thread CPU FP32/eager model, seed202, beam2, max_new_tokens256, temperature0, return_timestampsTrue and all other generation settings across each pair. No title/lyrics/fence phrase supplied. Local-only fresh model load per call.
+
+Four calls: two fresh baseline/context pairs, same exact PCM within each pair. Previous full-song recognition was not a valid paired baseline because window boundaries differ.
+
+Original audio range [83.5, 100.5] seconds; PCM SHA256 6cfa94989a56a78a6752b4ba09053598d0e6e5c3bc7c0a368df272cae97a0e42
+baseline RAW EXACT JSON STRING: "Got a mere luckness right over there Build me a fence Put a gate on tight That queen I did sideways just last night Merge water blues"
+vocabulary RAW EXACT JSON STRING: " a mere luckness right over there Built me a fence Put a gate on tight That queen I did sideways just last night Murkwater blues"
+
+Original audio range [88.5, 93.2] seconds; PCM SHA256 c0d1ad7e9ffecf41fd30789c21b56886a99841b9f0113677977fa2e179f58460
+baseline RAW EXACT JSON STRING: "Build me a fence Put a gate on top"
+vocabulary RAW EXACT JSON STRING: "e a fence, put a gate on top"
+
+OBSERVATIONS AGAINST OWNER CORRECTIONS
+83.5–100.5s: Context changed Merge water to Murkwater and Build me a fence to Built me a fence. Mirelurk nest remained mere luckness in both. The contextual result lost initial Got, leaving a leading space before a mere luckness. Thus name improvement was accompanied by an omission.
+88.5–93.2s ordinary control: Baseline Build me a fence Put a gate on top; context e a fence, put a gate on top. Context lost/mangled the opening words. Neither output inserted Murkwater or Mirelurk in this control, but that alone does not establish safety.
+Missing opening material is present in native returned segment tokens and raw saved sequences, not introduced by postprocessing replacement. Returned token counts10–30, well below max_new_tokens256; no timeout. This experiment does not determine whether prefix/segment handling or model behavior causes that regression. No further inference run to investigate it.
+The earlier fairytale/Cadence error did not recur even in this fresh unconditioned crop (fence was present). Do not attribute that change to vocabulary conditioning; context/window selection is a separate factor.
+Only supplied phrases are verified references. No whole-excerpt WER/accuracy score, no timing claim, no generalization to other tracks or instrumental audio. No trained vocabulary, installs, new models or prompt-support claim beyond verified installed decoder-context path.
+
+RESOURCES / STOP STATE
+Four calls exactly;71.918s combined worker wall time including loads,73.601s controller elapsed. Six CPU threads, one job, no retry/timeouts. PeakRSS5259680KiB (~5.02GiB). All four task-owned worker PIDs absent; shared/local locks reacquired and released. Original source and accepted opening hashes unchanged. Owner corrections and accepted full-song phrase timings were not overwritten. No deployment, publication, model removal or permissions changed.
+
+NEXT MINIMAL INVESTIGATION
+Inspect decoder-prefix/segment trimming behavior before proposing another context-format pair; a further inference call would need a new bounded approval because all four authorized calls are used. Do not apply this context globally or replace the accepted correction with these outputs. Current test stopped.
+Evidence: manifest.json, conditioning-implementation-evidence.json, paired-comparison.json, EXACT-RAW-OUTPUTS.txt, each call's decoder-input-evidence.json/raw-token/native-segment/output/log, run-receipt.json and post-run-verification.json.
+Result directory: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/heart-vocabulary-20261029T224515Z
+
+
+2026-10-29T22:55:55.878492+00:00 — MURKWATER OWNER CORRECTIONS v2 / TIMING ACCEPTANCE RECONFIRMED
+MURKWATER PRIVATE CORRECTIONS v2 — NO INFERENCE
+Preview: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/full-song-20261029T221804Z/owner-corrections-v2-20261029T225555Z/murkwater-owner-corrections-v2.html
+Latest owner source: Sentinel_2227a090815081919a27ae43673fcb68. Lyrics aligned throughout: sung-phrase timing remains owner-listening-accepted, with previous instrumental exclusions retained.
+Exact requested changes: Mergue water -> Murkwater near41.1; the round is cheap -> the rent is cheap near117.7; here's to murk-water-dampin' me -> Here’s to Murkwater, damp and mean near153.5. Preceding So preserved because it was outside the quoted correction.
+Full displayed-transcript name audit additionally found two unambiguous sing the … blues refrains: murk-water171.98 and lowercase murkwater181.80 now both canonical Murkwater. No ambiguous alternate Murkwater spellings remain in current displayed lyrics; original historical text remains in evidence.
+Previously corrected Mirelurk nest, Built me a fence and other Murkwater occurrences verified present. Accepted opening text/native spans unchanged; original full audio identical. All original constituent highlight intervals preserved exactly in order. Murkwater, damp and mean uses a grouped corrected cue over original supported intervals; no precise individual new word boundaries invented. This inherited mapping is not newly verified native timing.
+currentTime clock, seek/pause/end callbacks and instrumental gating preserved. Exact-script deterministic tests passed new phrase checks, old corrections, all native/support boundaries, backward/forward seeks, gaps and no autoplay. Browser actual rendering/listening remains unverified; earlier file:// denial respected without retry or bypass.
+Zero model calls, zero inference seconds; no new jobs, downloads, model removal, publishing or production changes. Previous artifacts preserved.
+Remaining uncertainties: prior Got timing withdrawal and approximate105–108 boundary treatment remain; other full-song text not blanket-accepted. No further work running.
+
+
+
+2026-10-29T23:05:17.158789+00:00 — FINAL MURKWATER v2 FULL-SONG OWNER ACCEPTANCE; PUBLICATION PENDING
+{
+  "recorded_utc": "2026-10-29T23:05:17.158789+00:00",
+  "owner_message_id": "Sentinel_6c2cb581d2648191bade3a61e1b7e3ff",
+  "verbatim_owner_feedback": "that murkwater sample is right throughout.",
+  "accepted_artifact_version": "owner-corrections-v2",
+  "acceptance": "Full-song words and displayed timing are owner-listening-accepted for this exact final private preview and candidate. This supersedes earlier not-yet-accepted labels for the final candidate only.",
+  "provenance_limits": [
+    "Corrected phrase Murkwater, damp and mean retains grouped timing over existing supported intervals; individual new word boundaries were not independently inferred.",
+    "Instrumental exclusions71\u201379.82s and105\u2013108s retain approximate owner-provided boundaries.",
+    "The accepted display retains the documented Got timing withdrawal and original support intervals outside instrumental exclusions; no new boundary anchors were invented.",
+    "Acceptance is specific to this source and preview, not automatic pipeline or other-song validation."
+  ],
+  "artifacts": {
+    "final_preview": {
+      "path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/full-song-20261029T221804Z/owner-corrections-v2-20261029T225555Z/murkwater-owner-corrections-v2.html",
+      "sha256": "9123d625344e04a341516f66f96cb7bffb3e90c5f29e020e5c3423decc4dceda",
+      "bytes": 8047988
+    },
+    "final_candidate": {
+      "path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/full-song-20261029T221804Z/owner-corrections-v2-20261029T225555Z/corrected-accepted-timing-data.json",
+      "sha256": "649cbcbd5ba7d892ed7ae35302406707a4decb5631e2eb5e0302726ad62a956b",
+      "bytes": 204188
+    },
+    "candidate_validation": {
+      "path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/full-song-20261029T221804Z/owner-corrections-v2-20261029T225555Z/corrections-v2-validation.json",
+      "sha256": "3e252efd00dadadee604b07de37a0cd5b8a7dc8bc42cf72b5fca1f578ee0d22b",
+      "bytes": 8730
+    },
+    "source_mp3": {
+      "path": "/srv/gnbmedia/murkwater_blues.mp3",
+      "sha256": "35a15d4d1dcf4f052d7cb45243bb4adaaae99eca3c2af2b17b7665bdef738236",
+      "bytes": 7384556
+    },
+    "full_preview_audio": {
+      "path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/full-song-20261029T221804Z/original-full-16k-mono.wav",
+      "sha256": "ceae10122c1d5ada675bb746c9b6150c2bd6866e0c2111bcd19c31775ab8fd5d",
+      "bytes": 5912686
+    },
+    "pinned_opening": {
+      "path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/full-song-20261029T221804Z/accepted-opening-pinned.json",
+      "sha256": "9a11aa0696a073825e21e7e8df4049866b12ba9e57726cb374ce6d17ced9c88a",
+      "bytes": 8324
+    }
+  },
+  "publication": "NOT AUTHORIZED by this acceptance. Parent is awaiting a separate reply for backup and live publication.",
+  "actions": "Acceptance annotation/checkpoint only. No inference, candidate/preview edits, publishing, or production changes."
+}
+Acceptance manifest: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/full-song-20261029T221804Z/owner-corrections-v2-20261029T225555Z/FINAL-OWNER-ACCEPTANCE.json
+
+
+2026-10-29T23:10:41.700593+00:00 — APPROVED MURKWATER PUBLICATION BLOCKED BY LIVE TIMING CONTRACT
+MURKWATER PUBLICATION PREFLIGHT — BLOCKED BEFORE WRITES
+User approval Sentinel_ff815cccd7d48191a83dc721368320e1 authorizes exact one-track backup/publication. All final acceptance artifact hashes and tested source SHA verified unchanged. Source: /srv/gnbmedia/murkwater_blues.mp3, SHA35a15d4d1dcf4f052d7cb45243bb4adaaae99eca3c2af2b17b7665bdef738236. Last-audited lyricIDb36abc2a2550972cc0f34eca521b41b6; current private index read needs authorized administrator authentication and has not yet been completed.
+Current live blues-history.js words() discards highlight_intervals and highlight_allowed, retaining only start/end. highlight() therefore underlines Got at71.5/73s and Murkwater at106s and108.3s, although accepted preview suppresses them. Multiword grouped phrase text itself is supported, but its separate supported intervals are ignored. Actual current functions reproduced these mismatches in GJS tests; this is not a hypothetical concern.
+The PHP public serializer can transmit optional fields nested in word objects. Minimum additional live-code scope is interval-aware/disabled-word support with backward-compatible legacy behavior in blues-history.js plus its cache version in app/radio_player.php; exact cue handling must prevent held words from appearing as sung through instrumental periods. No code deployed or production candidate written. Respect parent instruction to stop if frontend changes beyond one-track publication are required.
+No backup or publication yet; no radio/queue/service/model/permission changes, no inference, no administrator prompt. Current lyrics remain untouched, so rollback is unnecessary. After separate approval for the concrete frontend scope, complete metadata verification and the authorized byte-exact backup/publication/rollback transaction. No automatic approval denial; ordinary private-index read was PermissionError and no privileged retry was attempted because frontend scope is independently blocked.
+Evidence: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/murkwater-publication-preflight/COMPATIBILITY-BLOCKER.json
+
+
+2026-10-29T23:26:39.071750+00:00 — MURKWATER BLUES — ACCEPTED v2 PUBLISHED AND VERIFIED
+Completed UTC: 2026-10-29T23:26:12.558592+00:00
+Approval: Sentinel_fc07d483d33881919b0c136cee27ddb4
+This supersedes the prior publication-pending / compatibility-blocked checkpoint. The original acceptance records remain unchanged as history.
+
+Identity: b36abc2a2550972cc0f34eca521b41b6, exact single index mapping to /srv/gnbmedia/murkwater_blues.mp3.
+Source SHA256: 35a15d4d1dcf4f052d7cb45243bb4adaaae99eca3c2af2b17b7665bdef738236
+Accepted candidate SHA256: 649cbcbd5ba7d892ed7ae35302406707a4decb5631e2eb5e0302726ad62a956b
+Accepted preview SHA256: 9123d625344e04a341516f66f96cb7bffb3e90c5f29e020e5c3423decc4dceda
+
+Changed paths (only these four production files):
+- /home/goodneighborblues/releases/grand-opening-20261019/public/assets/blues-history.js
+- /home/goodneighborblues/releases/grand-opening-20261019/app/radio_player.php
+- /home/goodneighborblues/releases/grand-opening-20261019/private/lyrics/drafts/b36abc2a2550972cc0f34eca521b41b6.json
+- /home/goodneighborblues/releases/grand-opening-20261019/private/lyrics/published/b36abc2a2550972cc0f34eca521b41b6.json
+
+Renderer honors optional highlight_intervals and highlight_allowed, preserving original behavior for legacy cues. Cache version: word-intervals-20261029. No clock changes. All unrelated file bytes, ownership and modes preserved.
+Local exact-function tests: 3378 assertions passed, including 2111 legacy checks and 812 accepted interval checks. Clear highlight at 71.5, 73, 106, 108.3, 154.82 and end; forward/backward time changes, gaps and legacy text fallbacks tested. PHP syntax passed.
+Live JS HTTP200 exactly matched tested asset; radio page HTTP200 references new version.
+Public endpoint HTTP200: https://goodneighborblues.com/radio/lyrics?song=b36abc2a2550972cc0f34eca521b41b6
+Live parsed JSON exactly matched accepted words, spans, interval and grouping metadata: 47 segments, 197 timed entries, 200 lexical words, one grouped corrected phrase. No individual word boundaries invented for the grouped phrase. Approximate instrumental exclusions and original withdrawn Got timing retained. 81 historical review windows retained alongside prior draft/publication evidence. Reviewed publication is human acceptance, not automatic quality-pass.
+Public response byte SHA256: 49d02c473daf5f5206faa76061e18c9868a42db9afc4073900892e26032381b3
+
+Byte-exact old draft, publication and both frontend files backed up at:
+/root/gnb-murkwater-publication-backups/20261029T232612Z-356d8817
+Guarded rollback script: /root/gnb-murkwater-publication-backups/20261029T232612Z-356d8817/rollback.py
+Backup manifest: /root/gnb-murkwater-publication-backups/20261029T232612Z-356d8817/manifest.json
+Receipt: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/murkwater-approved-publication-20261029T231950Z/publication-receipt.json
+Rollback was not needed. Admin transaction completed through authorized pkexec, process exit0. No task-owned process remains from this transaction.
+
+Source audio, lyric index, target job and unrelated serving code unchanged. No other songs, queue changes, service restarts, inference, downloads, model removal or permission changes.
+Verification limit: source-level renderer behavior and actual live delivery verified. User previously accepted private full-song words/displayed timing; natural live-stream audible synchronization was not tested by this publication transaction. Reload the radio page to use the new asset version. No further work running or blocked.
+
+
+2026-10-29T23:45:55.195882+00:00 — SECOND TRACK SELECTION — PREPARATION ONLY
+Candidate: Whiskey in My Bones; source /srv/gnbmedia/whiskeyinmybones.mp3; duration196.8984s (3:16.9); songID b596993389852af198ebf8619be1ce9b.
+SHA256 2ecb07e9e61bdad42f3322fa9439858823fd734cc3c62a218757a2c616d6ab53; 7876072bytes. One matching record in saved18:09:42UTC audit. It was held for model_warning, uncertain and word_timing, with no publication or trusted reference. This is not a fresh private index/status audit.
+Fresh ffprobe and ID3 checks: stereo44.1kHzMP3; only WXXX/TENC ID3frames, noUSLT/SYLT lyrics. Shortest of ten bounded candidate metadata probes. No dedicated prior experiment artifacts found. Existing198-word draft is untrusted and does not prove vocals.
+Vocal presence and lack of fictional vocabulary remain unconfirmed: audition0–35s before approving/starting inference; manual crop boundary not yet selected. No audio audition or model inference performed here.
+Proposed after audition and approval: one full-song HeartCPUFP32 extraction (180s limit), then one installed CTC alignment (120s limit), sixCPUthreads, onejob, no retry, <=300s combinedmodelwallclock and480soverall. Use manual pre-vocal crop and restore offset once; distinguish this from automatic segmentation. Stop if no clear vocals/unusable candidate. Private listening preview only, text versus timing assessed separately, rawoutputs retained; no publication/modelchanges.
+Murkwater required ownercorrectedtext and manualcropping; do not credit those as automaticresults or generalize accepted timing to this track.
+Evidence/proposal: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/second-track-selection/selection-and-proposed-test.json
+No running jobs, production changes, administrator requests or access denials. Pending: brief vocal audition and scoped model-run approval.
+
+
+2026-10-29T23:53:41.214027+00:00 — WHISKEY IN MY BONES — SECOND-TRACK LISTENING CANDIDATE
+
+Preview: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/whiskey-in-my-bones-20261029T234825Z/whiskey-in-my-bones-listening-test.html
+Preview SHA256: 83583eea804c3faec623f6473a1a339acb5be1ab3243c3ae1fd68a197211f270
+Open the local file manually. No autoplay. Priority buttons seek to 11.5, 102, 120 and 181 seconds and pause; press Play to resume.
+
+Identity: song ID b596993389852af198ebf8619be1ce9b, /srv/gnbmedia/whiskeyinmybones.mp3.
+Source SHA256: 2ecb07e9e61bdad42f3322fa9439858823fd734cc3c62a218757a2c616d6ab53; 7,876,072 bytes.
+Owner confirmed vocals in Sentinel_745c086faf3c8191af872f09c064b850. No trusted embedded lyrics; the old 198-word draft was not used as reference or model input.
+Container duration: 196.8984 seconds. Decoded PCM/model input/preview: 197.06775 seconds, original timeline from zero, no scaling or crop. Source hash unchanged.
+
+EXECUTION
+Exactly two sequential calls, six CPU threads, ordinary uid 1000, CPU FP32. Existing coordination locks acquired; over 36 GiB RAM available at precheck, no conflicting model processes.
+HeartTranscriptor revision 918f88917c17489c1f8dbae0165cd1019c4d5cd3: 139.501 seconds including load; peak RSS 5.11 GiB; exit 0.
+Installed wav2vec2 CTC: 11.947 seconds including load; peak RSS 1.02 GiB; exit 0.
+Combined model time: 151.448 seconds; overall controller time: 158.186 seconds. Within the 180-second Heart, 120-second CTC, 300-second model and 480-second overall limits. No retries. Both worker PIDs are absent; all coordination locks were reacquired and released. No jobs remain.
+
+CANDIDATE AND LISTENING PRIORITIES
+245 candidate words, 36 display lines, seven native Heart regions; zero unplaced CTC tokens. All words and timings are unreviewed. A successful forced alignment does not prove the words were sung.
+Heart's flattened raw decode has 239 whitespace tokens because six segment boundaries join adjacent words. The preview uses the 245 words from individual native segments, preserving both original forms separately.
+The regions are coarse 30-second decoder blocks, not verified vocal regions. No audition or vocal-onset detector was used; no manual crop or Murkwater timing was copied. Native CTC spans were retained without interpolation or shifting.
+51 unique words have review hints: 44 low scores, 14 region boundaries and five spans longer than two seconds (categories overlap). There are 23 gaps of at least one second; they may contain instruments or omitted vocals, and are not independently classified.
+The opening is suspect: I appears at 0.3825–0.4025 seconds with score 0.056, followed by a 12.78-second gap before left at 13.1825 seconds. This is not an accepted onset.
+Also review alone at 103.8225–114.9825 seconds, the next verse near 122.3 seconds, and final humming at 182.06–194.50 seconds. Long spans may be sustained singing or alignment errors; listening must decide. The preview marks them without fabricating corrections.
+
+VERIFICATION AND LIMITS
+The exact saved JavaScript passed 1,470 word-boundary checks, 23 gap checks, all six seek buttons, backward/forward seeking, pause, end, no-autoplay and currentTime clock tests. Embedded WAV bytes equal the model input; displayed text and native spans equal the saved model output.
+These were source-level GJS checks. The prior browser file:// denial was respected; no browser listening or rendering claim. The millisecond display reads playback time, not guaranteed sample-accurate output.
+No production writes, publication, queue changes, downloads, model removal, vocabulary context, service or permission changes. Murkwater remains unchanged. Stop here: the two-call budget is used, and listening acceptance is pending.
+
+Evidence: manifest.json, run-receipt.json, Heart raw tokens/native segments/output, alignment/alignment-output.json, native-region-ctc-traces.json, candidate-review-flags.json, preview-validation.json and post-run-verification.json in this directory.
+
+
+2026-10-29T23:59:47.633068+00:00 — WHISKEY IN MY BONES — OWNER LISTENING ACCEPTANCE RECORDED
+Message Sentinel_8e5a5dbc38dc81919f736ba3f57b30f4: "lyrics were aligned throughout. There were two minor pronunciation errors that I will ignore."
+Latest full-song preview is owner-accepted as-is: displayed alignment throughout accepted; two minor errors tolerated, not localized. Do not claim every word is exact or alter accepted spans based solely on heuristic warnings.
+Preview SHA256: 83583eea804c3faec623f6473a1a339acb5be1ab3243c3ae1fd68a197211f270
+Candidate SHA256: 6cd09d2fd30c24cec6a727d70eafe221db267385617d3b795d9d22d28a0494e1
+Source SHA256: 2ecb07e9e61bdad42f3322fa9439858823fd734cc3c62a218757a2c616d6ab53
+Manifest: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/alignment-only/whiskey-in-my-bones-20261029T234825Z/OWNER-LISTENING-ACCEPTANCE.json
+Raw text/tokens, native timing, flags, audio and preview are preserved unchanged. Earlier unreviewed labels remain as history and are superseded only for this exact accepted candidate. Publication remains pending separate explicit approval. No inference, corrections or production changes; no new jobs.
+
+
+2026-10-30T00:05:18.828512+00:00 — WHISKEY IN MY BONES — PUBLISHED AND VERIFIED
+Completed 2026-10-30T00:04:21.195987+00:00; approval Sentinel_84388029dc688191b0a91ff46a8569a0.
+Exact source /srv/gnbmedia/whiskeyinmybones.mp3; song ID b596993389852af198ebf8619be1ce9b; source SHA256 2ecb07e9e61bdad42f3322fa9439858823fd734cc3c62a218757a2c616d6ab53.
+Accepted candidate 6cd09d2fd30c24cec6a727d70eafe221db267385617d3b795d9d22d28a0494e1; accepted preview 83583eea804c3faec623f6473a1a339acb5be1ab3243c3ae1fd68a197211f270.
+Published 245 native timed words / 36 display lines exactly as owner accepted, with two unlocalized minor errors tolerated. All 51 flagged windows and prior draft evidence retained privately. No heuristic retiming or text correction.
+Only target draft/publication changed. Old draft byte-exact backup and absence of old publication recorded in /root/gnb-whiskey-publication-backups/20261030T000421Z-9082a86b/manifest.json.
+Backup: /root/gnb-whiskey-publication-backups/20261030T000421Z-9082a86b
+Guarded rollback: /root/gnb-whiskey-publication-backups/20261030T000421Z-9082a86b/rollback.py
+HTTP200 endpoint exactly matches accepted text, timing and highlight interval metadata: https://goodneighborblues.com/radio/lyrics?song=b596993389852af198ebf8619be1ce9b
+Current interval-aware renderer HTTP200 verified unchanged. Source, media index, job, frontend, ownership/modes and unrelated code unchanged. No queue/service/model changes. Admin transaction exit0, no jobs remain. No natural live-stream audible synchronization test.
+Receipt: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/whiskey-approved-publication-20261030T000341Z/publication-receipt.json
+
+
+2026-10-30T00:13:20.762791+00:00 — MIXED LYRICS EVALUATION — COMPLETE; PRIVATE REVIEW PENDING
+
+Review entry: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/mixed-evaluation-20261030T000624Z/mixed-lyrics-review.html
+Review SHA256: b13f02d0c41919df608f8aa2dc1277e7257f119cd377e091b0c60729d7250305
+Open the file manually. Choose a track, press Play, and use the review dropdown or next/previous review buttons. Jumps pause playback. The clock shows original-song seconds; instrumental excerpt starts at 30s, vocals at 0s. No autoplay.
+
+WHISKEY PUBLICATION COMPLETED FIRST
+Publication receipt and rollback details: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/whiskey-approved-publication-20261030T000341Z/publication-receipt.json
+Accepted 245 words / 36 lines published exactly as accepted, with two unlocalized minor errors tolerated and all 51 private review windows retained. Source mapping/hash and public endpoint verified. Only Whiskey draft/publication changed. Old draft backed up; no previous publication existed. Frontend, other tracks and queue unchanged.
+
+USER-SELECTED BATCH
+When the Saxophone Cries [instrumental], song ID b5e74f8b95f7efa59b1625a18a7b635e
+Source: /srv/gnbmedia/when_the_saxophone_cries.mp3
+SHA256: 4dac67cdb0bd4e4ebb2f748a61ed0fa9d95694e9d548da9bb0892071cc7345c7
+Tested original 30–60 seconds of 382.991 seconds. No embedded USLT/SYLT or trusted reference lyrics.
+Raw native text tokens 51; timed words 0; flagged words 0; unplaced tokens 0.
+Outcome: FAILED: nonempty raw transcription (51 whitespace tokens). No CTC call; no invented words timed.
+
+One More Shot of Goodbye [ordinary], song ID 6a5fcf20f4304250d9b52e1dd63317b3
+Source: /srv/gnbmedia/onemoreshotofgoodbye.mp3
+SHA256: 098cd509aa024f7cd29dbc1d8d7b55dbd509d2e1e3fad3bfd2d5f242326ed6c1
+Tested original 0–60 seconds of 382.443 seconds. No embedded USLT/SYLT or trusted reference lyrics.
+Raw native text tokens 53; timed words 52; flagged words 15; unplaced tokens 1.
+Outcome: Extraction/alignment completed; 1 unplaced tokens. No trusted lyric reference or listening acceptance.
+
+Diamond City Blues [fallout], song ID 2d4ce6966b834787c1667419047f27fd
+Source: /srv/gnbmedia/diamond_city_blues.mp3
+SHA256: 08b78068dcb8d9027b832baf3164348fc80973cbbd45a1dc48bc87f0fd91efaf
+Tested original 0–60 seconds of 479.509 seconds. No embedded USLT/SYLT or trusted reference lyrics.
+Raw native text tokens 22; timed words 22; flagged words 4; unplaced tokens 0.
+Outcome: Extraction/alignment completed; 0 unplaced tokens. No trusted lyric reference or listening acceptance.
+
+The ordinary variant is exact-title onemoreshotofgoodbye.mp3, not the MacCready song or alternate googbye-named file. User labels in Sentinel_0ba8c073e30481919467243049f66cb9 establish the categories. No provisional Payday/Mole Rats/Smoky model calls ran. All three source hashes match the selected files; old transcripts/publication states are not references.
+
+EVIDENCE AND LIMITS
+Instrumental: exact raw output is 51 repetitions of Oh/oh with punctuation. This is a failed negative control. No alignment call was made. The absence of timed words in the review is a deliberate owner-label guard, not an automatic detection success.
+Ordinary: raw opening is "? I tend to pour me one? Don? t put that bottle down?". One standalone ? has no CTC letters and remains unplaced, preserved in raw output. Native timing puts I at 2.523s, tend at 4.143–8.663s and to at 14.782–19.222s. These are suspect passages, not verified transcription errors or verified onset.
+Fallout: raw text contains two occurrences of "I got diamond city blues Ain’t got nobody on my side" (original capitalization/apostrophes preserved in raw file). Native timing places first I at 3.783s, then got at 17.563s. The early isolated word and later long spans require listening. This excerpt only samples Diamond City vocabulary; it does not test the whole song’s rarer fictional terms.
+No trusted sung-word reference was supplied for either vocal excerpt, so no accuracy score or general improvement claim. All 74 timed vocal entries are unreviewed, including unflagged words. Everything outside the tested windows is unprocessed.
+No auditory crop or independent onset detector was used. The fixed excerpt boundaries are budget choices; Heart decoder regions are coarse machine estimates. CTC character/frame traces and native word spans are preserved, with no interpolation, global shift, vocabulary conditioning or fabricated gap classification.
+
+RESOURCES / STOP STATE
+instrumental Heart transcription: 35.699s including load, peak sampled RSS 4.87GiB, exit 0, worker stopped.
+ordinary Heart transcription: 40.537s including load, peak sampled RSS 5.08GiB, exit 0, worker stopped.
+ordinary CTC alignment: 4.526s including load, peak sampled RSS 0.98GiB, exit 0, worker stopped.
+fallout Heart transcription: 31.108s including load, peak sampled RSS 4.88GiB, exit 0, worker stopped.
+fallout CTC alignment: 4.534s including load, peak sampled RSS 1.00GiB, exit 0, worker stopped.
+Exactly five sequential calls, six CPU threads, CPU FP32.116.404s combined model wall time; 118.311s controller time. Below six-call/eight-minute caps; zero retries. Peak RSS 5.08GiB. All five worker PIDs absent and all coordination locks reacquired/released.
+Heart revision 918f88917c17489c1f8dbae0165cd1019c4d5cd3, installed wav2vec2 CTC model SHA256 488fd4f16de84438ffc945334278c1b9fb9b7159a806c1080b16111a958c945d. Runtime versions/settings, raw token sequences, native segments and traces saved per track. No model changes/downloads/training.
+
+REVIEW VERIFICATION
+Exact saved JavaScript passed 13,165 assertions, including 444 word-boundary checks, all markers, gaps, original offsets once, backward/forward seeking, pause, replay, end and switching from a playing vocal track to the instrumental. Every embedded audio clip matches model input bytes. Displayed text/start/end/score exactly match saved CTC outputs. Extra question-mark review hints change no text or timing.
+Browser listening/rendering was not performed. Earlier file:// denial was respected without retry, bypass or server setup. Accepted Whiskey and Murkwater reference artifacts are linked separately and their hashes remain unchanged.
+No new batch publication, production UI change, radio queue modification, permission change or lingering job. Further inference is stopped; review is the next step.
+
+Machine-readable evidence: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/mixed-evaluation-20261030T000624Z/batch-results.json
+Stop/source/UI verification: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/mixed-evaluation-20261030T000624Z/post-run-verification.json
+
+
+2026-10-30T00:24:18.538885+00:00 — MIXED REVIEW — PAUSED FOR OWNER RECHECK
+Owner message Sentinel_7767f22180b08191ad638c0faf9ab5b0: "let me look at that again".
+Original preview unchanged: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/mixed-evaluation-20261030T000624Z/mixed-lyrics-review.html
+Original SHA256: b13f02d0c41919df608f8aa2dc1277e7257f119cd377e091b0c60729d7250305
+Separate correction copy was already written: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/mixed-evaluation-20261030T000624Z/owner-feedback-v1-20261030T002353Z/mixed-lyrics-review-owner-corrections-v1.html
+The copy removes tend and groups Bartender pour me one using inherited intervals; no new exact boundaries were inferred. Original audio, raw text and timings remain preserved. Updated UI tests were not yet run when pause arrived, so do not describe this copy as finalized or accepted.
+No inference, publication, production changes or running jobs. Await owner clarification; no further corrections/tests now.
+Pause receipt: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/mixed-evaluation-20261030T000624Z/owner-feedback-v1-20261030T002353Z/PAUSED-PENDING-OWNER-RECHECK.json
+
+
+2026-10-30T00:26:10.674771+00:00 — MIXED REVIEW — OWNER CORRECTIONS v1 VALIDATED; PRIVATE ONLY
+Updated review: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/mixed-evaluation-20261030T000624Z/owner-feedback-v1-20261030T002353Z/mixed-lyrics-review-owner-corrections-v1.html
+Preview SHA256: d5578ad966ee3fd0040b81120a16c5d77211e3d3df21574df63f8bc8af14aa6f
+Corrected data SHA256: 9a69855ca7fdde4295d78cd41b4cd0789e736570dee935db6a9bde8e626e575b
+Original review preserved: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/mixed-evaluation-20261030T000624Z/mixed-lyrics-review.html
+
+Owner feedback Sentinel_a7b0061f2010819185b0da14fc470788 and clarification Sentinel_b80dbd0d72a081919c5ae332050f1609 supersede the temporary pause.
+Diamond City Blues: text and displayed timing owner-accepted for original 0–60 seconds only. All 22 native entries and historical flags unchanged. Full song untested.
+One More Shot of Goodbye: removed only stray tend at 4.1425–8.6625 seconds. Corrected to/pour/me/one? to exact text Bartender pour me one as one grouped display unit. All 47 surrounding entries preserve text, times, scores and flags and are owner-accepted for this 0–60-second sample. No global intro deletion or shift.
+Group support retains four original intervals: 14.7824995422–19.2224996185,19.8824999237–20.1825006104,20.3824999237–20.4624993896,20.7824995422–20.8625009155 seconds. Native pour/me/one anchors are recorded separately. No stray tend time is borrowed; individual new boundaries are null. The user’s approximately 19.2-second observation is not converted into a precise onset.
+ONLY UNRESOLVED CHECK: the new grouped Bartender phrase timing/start, especially inherited support beginning 14.783 seconds. Corrected words are owner-supplied; new group timing has not been auditioned. No request to re-review already accepted Diamond or the ordinary remainder.
+When the Saxophone Cries: blank lyric display on original 30–60 seconds is owner-confirmed. Original and corrected pages contain zero timed words and no underline. The 51 repeated Oh/oh tokens remain in a raw-transcription details section, collapsed by default. Safe display resulted from the owner’s instrumental label and skipping alignment, not automatic detection. The recognizer negative control still failed.
+
+Validation: 12,399 exact-script assertions, 438 support-boundary checks, all seeks, gaps, pause/end and track switching passed. Explicit checks cover blank 4.16/8s intro, corrected phrase, unsupported within-group gaps, unchanged Diamond and raw instrumental output. Browser rendering/listening unverified; prior file:// denial respected.
+Original audio, raw model outputs, initial preview, unmodified timing evidence and all source hashes preserved. New ordinary candidate has 48 timed display entries representing 51 lexical words. No inference, production changes, publication or running jobs.
+Evidence: /home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/mixed-evaluation-20261030T000624Z/owner-feedback-v1-20261030T002353Z/owner-feedback-and-corrections.json
+
+
+OWNER BARTENDER START:18.570s, Sentinel_590e2a65935881918bd7eb15cbecd393. Applied to private v2 group support; no conflict with following pour19.8825s. Other accepted anchors unchanged, no global shift. UI tests passed, zero inference/publication. Preview:/home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/mixed-evaluation-20261030T000624Z/owner-onset-v2-20261030T003051Z/mixed-lyrics-review-owner-onset-v2.html
+
+
+2026-10-30 Broadcast Studio integration completed: version 0.2.4rc11.dev3, installed via existing per-user launcher; app left closed. Matching recovered source /home/kaotickj/Recovered-Projects-20261027/broadcast updated. Private review Heart CPU + CTC workflow, six threads/one job, cancellation/deadline, embedded-first provenance, explicit approval with existing reversible cache. No inference/download/model removal, playback, broadcast, website or service changes. Settings/session byte hashes unchanged. 19 new tests and final90 focused tests passed, packaged silent UI/approval/seek check passed. Full evidence: /home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-review-integration/INTEGRATION-CHECKPOINT.json. Backups: /home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-review-integration/installation/20261030T005525Z. One More Shot sampled Bartender start18.57 and rest acceptance recorded; no publication.
+
+2026-10-30 timing-editor follow-up: dev4 prepared/tested (105 focused tests plus packaged UI), install pending user closing active dev3 PID601458. No process terminated or active installation/source changed. Exact checkpoint: /home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-timing-editor/TIMING-EDITOR-CHECKPOINT.json
+
+
+2026-10-30T02:10:54.521846+00:00 — Broadcast Studio dev5 software fixes ready (not installed).
+Current draft/supplied text alignment separated; timing replacement explicit and revision guarded. Repetition holds preserve raw evidence and block approval until deliberate review. Adjacent-word line flicker fixed in shared renderer, manual timing editor combined. 152 tests + 14 subtests; packaged silent workflow and 4s H264 frame fixture passed. No inference or live writes.
+Details: /home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-timing-editor/DEV5-CHECKPOINT.json
+Installation preflight: no running Studio, source hashes match; prepared backed-up installer, recheck at installation.
+Under the Lights of Diamond City is a separate owner-reported successful extraction (Sentinel_e49a336595f48191a185bbbe67a62160), not Diamond City Blues. Guard did not hold it; no blanket timing acceptance.
+
+2026-10-30T02:13:51.896277+00:00 — Dev5 installed and verified after explicit parent authorization. Studio was closed; no process interrupted. Source/launcher backups verified; old release retained. 29 protected settings/session/draft/cache files unchanged. Post-install isolated package smoke passed without inference/playback/broadcast. Receipt: /home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-timing-editor/installation/20261030T021228Z/receipt.json
+
+2026-10-30T02:20:47.529647+00:00 — Green Glow comparison paused with zero agent model calls. Source221.093s, hash697a215faf3942bc70874b390d5f0261ad19a7179f0fe202b7795481bf77e2e7. Existing cache5thank-you occurrences/11tokens; originals copied only. User found extraction controls behind preparation toggle; no app redesign, new build or installation. Checkpoint /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/green-glow-heart-20261030T021826Z/CHECKPOINT.json
+
+2026-10-30T02:31:26.894274+00:00 — User Green Glow run completed371.97s,2modelcalls,6CPUthreads. English explicitly requested, yet0–30s Koreanrepeat;7holds cover0–210s;210–221.28s promotional hallucination escaped repetition guard and got18CTCwordspans. No usable transcription established. Signal check no gross mono cancellation; exactsource equalsstation file. No new agent inference/appchanges. Diagnosis: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/green-glow-heart-20261030T021826Z/KOREAN-HOLD-DIAGNOSIS.json
+
+2026-10-30T02:34:22.879851+00:00 — Actual owner screenshot inspected (libfile_4342fca5cbc08191bd1c0c468d1a2622; PNGsha111f5df958c5f56fbd7f27ea7b787eedd458fbc7d6fe0feba81e7c63f6c85684). ReviewGreenGlow clock5.537, lefttablepromotionaltail210–219; rightheld0–30rawKorean/fontboxes. BothsameNEWHeartjob. Oldthank-youcache stillseparate/sessionreferenced; newdraftunreviewed andnotattachedoutput. Noagentinference/appchanges. Detail: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/green-glow-heart-20261030T021826Z/VISIBLE-RESULT-PROVENANCE.json
+
+
+2026-10-30T02:57:49.609521+00:00 — Broadcast Studio mandatory local publication gate, dev6
+Tested candidate ready; NOT installed. Host Studio dev5 remains open PID 631490; precheck stopped before any live writes. Source baseline unchanged. Ask owner to save and close, then use prepared backed-up transaction.
+Only exact-recording saved human-approved current lyric revision can reach shared Program Output/recording renderer; private drafts stay private, unresolved holds/stale/revoked/wrong-track records fail closed; legacy preview preference cannot bypass. Separate private edits preserve existing approved artifact; main-library edits need reapproval.
+165 focused tests + 14 subtests passed. Frozen packaged UI/approval smoke passed eight state cases; 192 encoded H.264 frames verified. No model runs, playback, stream, website changes or user-data writes.
+Owner Hancock assessment now TWO name errors: Anker and Sangkai should be Hancock; no draft edits made. Intentional 3.14-second gap qualifies for >=1-second jump reminder, not low CTC score.
+Full evidence and next step: /home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-publication-gate/DEV6-CHECKPOINT.json
+
+2026-10-30T03:16:17.811689+00:00 — Dev6 installed after owner closure; launcher/source/release verified. 724 settings, session, lyric-cache and private review JSON files preserved byte-exact. Post-install isolated packaged approval gate smoke passed eight states. Backup: /home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-publication-gate/installation/20261030T031308Z. No inference, user playback or live broadcast for installation.
+
+
+2026-10-30T03:23:19.627027+00:00 — THREE HELD WEBSITE SONGS: COMPLETE, PRIVATE ONLY
+Selected current-held/unpublished exact tracks: Payday Blues9811d5885ff86de978f97d10cbe5262e; I Got Mole Rats in My Basementd4e2afdaed773a122780ff35f6120458; Nuka-Cola Woman6abd4f3c376fca8a07fc9e0f1c6b133c. Read-only scoped pkexec lookup completed; preserved exact old draft/publication records. No trusted embedded lyrics. Categories supported by current catalog/sustained old verse, not independently auditioned before inference. Old lyrics remain untrusted.
+User Whiskey in My Cup extraction finished first. Six sequential HeartCPU+CTC calls, six threads,636.111s modeltime642.998s controller. Calls and sources verified; all workers exited and shared/private locks available. No downloads/retries/model removals.
+Payday Blues: 209 timed candidate words, 64 flagged, 180.5s. No automatic repetition holds, no listening acceptance.
+I Got Mole Rats in My Basement: 380 timed candidate words, 126 flagged, 210.95s. No automatic repetition holds, no listening acceptance.
+Nuka-Cola Woman: 391 timed candidate words, 142 flagged, 244.66s. No automatic repetition holds, no listening acceptance.
+Payday Blues: short repeated yeah opening and Guitar Solo/ahhh ending are suspect, not automatically held. First Woke30.163s vs old34.183s needs listening; do not use old text as truth.
+I Got Mole Rats in My Basement: opening Mmm, ending repeated oh, and repeated more rats require listening. Both old and new use more rats; title alone is not verified lyric text.
+Nuka-Cola Woman: first0–30s generated unrelated-looking biography (born1992/actress/crown) with repeated sentences. Serious candidate failure; repetition guard missed it and CTC assigned spans anyway. Later output alternates Coca-Cola/Nuka-Cola and has suspect outro filler.
+Zero automatic holds across all three does not mean trustworthy extraction. Current guard requires at least20 tokens and four consecutive copies covering80percent; short filler and some repeated prose escape. No guard changes or phrase deletion made.
+No song is owner-listening-accepted, approved, or published. All words and timings remain candidates. Counts and scores are not accuracy measures.
+Private full-song review contains original decoded audio timeline, currentTime clock, interval-aware underline, stable within-phrase text, gap/priority jumps, raw/model and old draft text.5880word-boundary checks and812within-phrase gaps passed; browser listening/rendering unverified and prior file:// denial not retried.
+Preview: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/held-three-track-pilot-20261030T030745Z/held-songs-review.html
+Checkpoint: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/held-three-track-pilot-20261030T030745Z/FINAL-CHECKPOINT.json
+Dev6 installed and post-install verified; backup /home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-publication-gate/installation/20261030T031308Z/receipt.json;724appdataJSON unchanged. No website changes, radio queue, stream or playback started. Stop pending owner listening.
+
+
+2026-10-30T03:54:14.030227+00:00 — OWNER STOP / WEBSITE READINESS BLOCKED
+Owner Sentinel_9ad37ad39d388191b279040a02290407: "alright. checkpoint this. Honestly, this is a bar to the website readiness." No inference, lyric edits, publication, installs or new experiments may start from this checkpoint alone.
+I Got Mole Rats in My Basement [d4e2afdaed773a122780ff35f6120458]: Owner accepts words except more rats must be mole rats. Owner accepts alignment throughout tested full-song candidate. Words/timing accepted with one specified vocabulary correction outstanding; correction NOT applied. Candidate unchanged/unpublished.
+Nuka-Cola Woman [6abd4f3c376fca8a07fc9e0f1c6b133c]: Owner rejects irrelevant biography about the first American woman wearing a crown. CTC spans do not validate that text. Rejected; not usable for publication. Candidate unchanged/unpublished.
+Payday Blues [9811d5885ff86de978f97d10cbe5262e]: Owner says words are right. Rejected opening: lyrics begin during instrumental intro; vocals begin several seconds later. Exact onset unknown. Text accepted; opening timing not accepted. Candidate unchanged/unpublished.
+Dev6 publication gate installed and validated with software/package/encoded fixtures only. End-to-end owner recording acceptance not yet verified; safeguard success is not recognition accuracy.
+Green Glow in the Sky: Every tried model failed to supply actual lyrics according to owner. Heart produced Korean repetition and promotional like/subscribe boilerplate despite forced English. This is not a diagnosis that the song is instrumental. Parked.
+Radioactive Rain: Heart produced19 sunshine repetitions in30seconds; failed extraction. Preserve distinct source/job provenance. Parked.
+One More Shot — MacCready’s Story: Owner reports successful extraction and alignment. Distinct from One More Shot of Goodbye and its60second Bartender18.57s sample.
+Under the Lights of Diamond City: Owner reports flawless extraction; full timing acceptance was not explicitly claimed. Distinct from Diamond City Blues.
+The Man I Left Behind — Hancock’s Story: Two owner-reported name errors: Anker→Hancock and Sangkai→Hancock. Intentional3.14second pause after Yeah. Do not label flawless or change draft automatically.
+Future proposals only: establish actual Payday onset then bounded opening alignment repair without global shift; private Mole Rats correction preserving accepted timing, review then separate explicit publication approval; investigate rejected transcriptions and false-negative guards separately. No bulk approvals.
+Verified no task-owned controller/model workers remain; private/shared locks were available and released after check. Existing artifacts and all models preserved.
+Readiness state: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/WEBSITE-READINESS.json
+Owner checkpoint: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/held-three-track-pilot-20261030T030745Z/OWNER-LISTENING-CHECKPOINT.json
+Stop verification: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/held-three-track-pilot-20261030T030745Z/stop-checkpoint-verification.json
+
+
+2026-10-30T04:02:09.956967+00:00 — MOLE RATS COMPLETED: CORRECTED, BACKED UP, PUBLISHED AND VERIFIED
+Explicit authorization Sentinel_6fbc43fa815481918e9025c8a24108e8 supersedes stop only for this one-track completion. IDd4e2afdaed773a122780ff35f6120458; source/srv/gnbmedia/igotmoleratsinmybasement.mp3 SHA256605084edbd7c78e6c5f2c15c2bf99c20bc25b6deb6ac70b2c8e9d0cc236c4490.
+Corrected seven actual more rats references to mole rats, kept one more whiskey and every other accepted token.380words/53lines; all native timings/intervals/scores/word flags preserved;126review windows retained. No regeneration or realignment.
+Fresh indexed identity/hash and unchanged pre-pilot draft verified before atomic writes. Byte-exact old draft backup; prior publication absent recorded. Created reviewed human publication, verified real site-user public serializer and HTTPS200 endpoint exact JSON including intervals.259non-target lyric records, serving code, source, index and target job unchanged.
+Only target website draft/publication changed. Backup: /root/gnb-mole-rats-publication-backups/20261030T040032Z-9ff38b84; rollback: /root/gnb-mole-rats-publication-backups/20261030T040032Z-9ff38b84/rollback.py
+Public endpoint: https://goodneighborblues.com/radio/lyrics?song=d4e2afdaed773a122780ff35f6120458
+Receipt: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/mole-rats-approved-publication-20261030T035919Z/publication-receipt.json
+Completion checkpoint: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/mole-rats-approved-publication-20261030T035919Z/COMPLETION-CHECKPOINT.json
+All other work remains stopped. Payday opening unresolved, Nuka rejected, GreenGlow/RadioactiveRain parked. Overall website readiness remains BLOCKED. No models, Studio install, live queue, service or frontend changes. Source-preview timing accepted; live-stream audible synchronization not newly tested.
+
+
+READ-ONLY RESEARCH INVENTORY 2026-11-01 — PAUSED
+2026-11-01T16:24:36.877962+00:00
+Assessment: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-assessment-20261101/ASSESSMENT.txt
+Manifest: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-assessment-20261101/reference-corpus.json
+Current Studio remains0.2.4rc11.dev6-publication; HeartCPUFP32/6threads +wav2vec2CTC, no separation in Heart path. Ten audio hashes verified; MacCready and Under Lights current approvals validate. QwenASR0.6B/1.7B and forced-aligner0.6B files present, exact provenance/runtime/load status not established. Current render membership/kfd access differs from old denial, but HeartGPU139 crash unresolved. Readiness remains BLOCKED. No inference/download/install/publication/permissions changes. Research and staged bounded benchmark saved; no task-owned jobs or locks created. Await server/security completion and explicit parent lyrics resumption.
+
+
+2026-11-02 LYRICS RESEARCH PILOT — AZURA COORDINATION PAUSE
+/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/RESUME-CHECKPOINT.txt
+No task inference running; no new model jobs until parent clears Azura deployment.
+
+
+CURRENT COMPLETION 2026-11-02T00:50:25.183421+00:00 — SUPERSEDES DEPLOYMENT PAUSE ABOVE
+Both authorized model stages complete. Stage A: 6calls/142.251s. Stage B: 6calls/48.099s. CPU FP32, six threads, sequential shared /run/lock/gnb-ai-gpu.lock. No GPU inference. Recorded workers gone; shared lock unheld, unchanged. No remaining calls within these stages; no retries.
+14.24 Told was Qwen3-ForcedAligner using KNOWN corrected words, original0–30s audio. No vocal crop, prior onset or context hint supplied. Raw14240ms predated owner acceptance, unrepaired. Owner accepts this onset only, superseding14.22. Later Qwen boundaries remain unreviewed; four repairs, zero-duration own invalidates complete timed candidate. Previous approved website/app lyrics untouched. CTC full intro2.2625 fails; manual12.5crop reproduces previous accepted spans.
+Recognition: Heart original8/26 errors vs separated9/26; Qwen original8/26 vs name-context7/26 in one17s reference passage. Instrumental Heart51oh/separated46na held; Qwen You. unheld false positive. No engine switch or automatic instrumental detector justified.
+Isolated development candidate now enforces supplied-text coverage before candidate_ready, ordered native word/support spans, explicit evidence windows and exactly-once crop offsets. Two read-only reviewers identified defects now fixed; 65software tests pass,119saved-preview assertions pass. Package source inputs restored; no build/install. QAudioOutput (not QMediaPlayer) stalls after sandbox audio permission errors; real multimedia/package testing remains unverified and no bypass attempted.
+Owner acceptance: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/OWNER-TOLD-ONSET-20261102.json
+Private audition: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/alignment-comparison.html (owner opens locally; prior browser file access denial respected).
+Final evidence: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/FINAL-CHECKPOINT.json
+Patch: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/development-candidate.patch
+Recovered checkout/source baselines unchanged. No downloads, models removed, app settings changed, publication or website edits. Overall singalong readiness remains BLOCKED. Next proposal only: Qwen-guided uncertain vocal windows plus CTC with fixed text and positive/negative controls; no additional run begun.
+
+
+2026-11-02T01:06:38.395782+00:00 — NEW AUTHORIZED 60-SECOND COMPARISON READY
+Exact MurkwaterBlues original0–60s, SHA35a15d4d1dcf4f052d7cb45243bb4adaaae99eca3c2af2b17b7665bdef738236. B audio-only Qwen0.6B ASR ran FIRST with no lyric/title/context/name/onset hints and automatic language selection. Then A Qwenforcedaligner with55owner-corrected words, then B aligner with exact newlygenerated text. Neither aligner received timing hints. No chunking, offsets0, no separation. Raw inputtokens/outputsequences/pre-repairtimes preserved.
+Three calls, 51.937s modelwall, 54.067s overall. CPUFP32 sixthreads,onejob; existingGPUlock released;workers stopped. No GPU inference/download/API/upload. ASR81generatedtokens endedonEOS. StrictWER7/55=12.73percent (6substitutions,1extra,0missing). Merkwater3times, mud/article instead of a murder, No,but instead of Lord. Both Told14.24. A6zero-durationwords/B8;9repairedboundarieseach. Completealignmentsunapproved. Invalidwordsremainvisiblewithoutsubstitutetiming. Historicalownerdisplaytimingsarenotindependentwordgold; faintThey/60sboundary caveats retained.
+REVIEW READY: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-c-minute/minute-review.html
+Open normally: xdg-open '/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-c-minute/minute-review.html'
+272saveddata/mockDOM-playerassertions passed;audio60s/hash/links verified. Realbrowser/audio not attempted because priorfilebrowserdenial; no server or bypass. Sameaudio,simultaneousA/B,currentTimeclock,wordjumps,raw/repairedtable,noinventedunderline,privatenotes only.
+Isolatedcode: invalidnativewordimports now retain evidence and block approval instead of silently becoming line-only subtitles; genuine subtitle imports retained. Persistent supplied-versus-recognized provenance label.77lightweighttests +53importtests/14subtests passed;30multimediaexcluded. QAudioOutput sandboxblock remains, not retried. No recoveredcheckout,installedStudio,website,media,model orapproval changes. Updatedpatch and CODE-CHECKPOINT.
+Completion: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-c-minute/COMPLETION-CHECKPOINT.json
+No further inference scheduled; nextactionownerlistens to NEWminute review.
+
+
+2026-11-02T01:12:41.516258+00:00 — OWNER REVIEW OF NEW 60-SECOND A/B
+Owner: Both kept timing well. The inference only made one error: Merkwater[sic]. Record BOTH displayed timings owner-listening-accepted for0–60s only. Native zero-duration/repaired-span diagnostics remain; no full-song/publication approval.
+Unchanged machineWER7/55 comprises3Murkwater→Merkwater occurrences(one repeated errorclass),2word differences a murder→the mud, and2edits Lord→No,but. No case/punctuation errors. Last two phrases are unresolved reference disagreements given owner's newer report; don't count them as established listening errors or silently change the reference/score. Prior reference hashverifiedunchanged. Need exact wording confirmation around38–41s and44–46s.
+Reconciliation: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-c-minute/OWNER-LISTENING-RECONCILIATION-20261102T011241Z.json
+Proposal only: confirm/reference-version those phrases, then private3occurrence owner-spelling correction preserving raw ASR/timing. Zero inference needed. No data/model/production changes beyond annotations/checkpoint.
+
+
+2026-11-02T01:13:54.333695+00:00 — OWNER SECOND ERROR CLARIFICATION
+Latest supersedes earlier one-error count: B Merkwater→Murkwater(3occurrences) AND mud→murder in her eyes(1occurrence). Both A/B first-minute displayed timing accepted; words accepted subject to explicit B corrections. Do not extend to full song/publication or fabricate missing native intervals.
+OriginalWER7/55 unchanged:4human-confirmed token substitutions(two error types),1article difference(a/the)not explicitly adjudicated,2Lord/No,but edits unresolved. No punctuation/case errors. Separate text-only correction copy saved; timestamps/rawfiles untouched, even zero-duration mud/murder.
+Owner record: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-c-minute/OWNER-CORRECTIONS-20261102T011354Z.json
+Annotated review: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-c-minute/minute-review-owner-notes-v1.html
+No inference, installed changes or publication.
+
+
+2026-11-02T01:14:55.004787+00:00 — THIRD OWNER INFERENCE ERROR
+Lord what have I done became No but what have I done. Currentownerassessment:3errorclasses(Merkwater,Mud/murder,No,but/Lord),notoneortwo. Bothdisplayedtimingsacceptedforfirstminute. Machine7edits:3nameoccurrences+2a murder/the mud phrase+2Lord/No,but. Articlea/the isstoredreferencecomparison,notseparatelysingledout. Six tokenedits explicitlyconfirmed,article1remaining; no punctuation/caseerrors.
+Separatecorrectedtextupdated; rawoutputs/timingsandmachineWERunchanged. No,but→LordwordcountchangehasNONEWinventedwordinterval. No modelrun/publication/fullsongapproval.
+Currentownerrecord: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-c-minute/OWNER-CORRECTIONS-20261102T011455Z.json
+Currentannotatedreview: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-c-minute/minute-review-owner-notes-v2.html
+
+2026-11-02T01:15:39.201339+00:00 — Owner says remaining wording/timing accurate. Recorded only for confirmed0–60s review with3explicitwordingissues. Parent is clarifying ambiguous rest-of-song wording; nofullsongacceptance/publicationinferred. Evidence /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-c-minute/OWNER-SCOPE-20261102T011539Z.json
+
+
+2026-11-02T01:17:10.659086+00:00 — FINAL OWNER SCOPE CONFIRMED
+Several playthroughs of FIRST60SECONDS only. A words/displaytiming accepted. B remainingwords/displaytiming accepted with3reported problemareas: Merkwater/Murkwater, mud/murder eyesphrase, No,but/Lord lead-in. No fullsong/publication approval. Original7/55tokenmetric unchanged:3nameoccurrences+2eyesphraseedits(a/the,murder/mud)+2leadinedits. Article counted insideeyesphrase basedonacceptedA; not a separatelyreportedfourthissue. Case/punctuationexcluded.
+Separatehuman-correctedprivate text matchesA'swords; no modelaccuracyrelabel,rawtimingsunchanged. SixA/eightBzero-duration flags remain technical limitations, no inventedpositiveinterval.
+Finalownerrecord /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-c-minute/OWNER-FINAL-MINUTE-REVIEW-20261102T011710Z.json
+Latestannotatedreview /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-c-minute/minute-review-owner-accepted-v3.html
+Recommended NEXT only: matchedoriginal60–120s,3plannedcalls/max6/480s,6CPUthreads,onejob,existinglock; pureASRfirst,known/selftextalignment, instrumentalgap/propername/zero-span metrics. Not run. No installedchanges/publication.
+
+
+2026-11-02T01:25:58.044804+00:00 — FALLOUT PROFILE DRAFT PREPARED, NO MODEL CALLS
+Five canonical terms sourced:Murkwater/Mirelurk ownerreviewed;Hancock/Goodneighbor validlocalapprovals+matchedaudio;Nuka-Cola catalogtitleonly,nottrustedlyrics. Qwencontext andHeartdecoderprefix verifiedlocally;priorhints mixed,Heartordinarywordregression. No globalreplacement ormodeltraining. Proposed3pairedshortfixtures6calls/max480s/6threads/1job/sharedlock, includesordinaryword/nonFalloutfalsepositivecontrols. 107hownerlibrary requiresprioritized/cachedevaluation,nobulkjob. Proposal /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/fallout-vocabulary-profile-20261102/PROPOSAL.txt; lexicon /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/fallout-vocabulary-profile-20261102/draft-lexicon.json; checkpoint /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/fallout-vocabulary-profile-20261102/CHECKPOINT.json. No inference/download/install/publication.
+
+
+2026-11-02T01:43:37.726381+00:00 — STAGE D VOCABULARY COMPARISON COMPLETE; AUTOMATIC CONTEXT REJECTED
+Exactly 6 Qwen3-ASR-0.6B CPU FP32 calls, 6 threads, sequential, existing shared lock; 86.617 s model / 89.193 s overall; no retries, alignment, GPU inference, download, install or publication. Raw prompts/output retained. Murkwater and Hancock names improved; Mirelurk still wrong. Irrelevant-context Goodbye control inserted Murkwater/Mirelurk and changed Bartender to Bartend. Positive targets 0/3 -> 2/3 in these clips only; no broad accuracy claim. Timing untested; limited references mean no aggregate WER. Original profile/plan unchanged; decision overlay keeps automatic hints disabled. Recommend explicit review suggestions with owner confirmation rather than global conditioning or replacement.
+Review: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-d-vocabulary/vocabulary-review.html
+Results: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-d-vocabulary/VOCABULARY-RESULTS.json
+Completion: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-d-vocabulary/COMPLETION-CHECKPOINT.json
+164 mock-DOM clock/seek/pause/switch checks and local audio/assets/hash checks passed. Actual browser audition unverified; no file:// retry or server. All 6 recorded worker PIDs absent; shared lock unheld at final check. Stage stopped; no further inference.
+
+
+2026-11-02T01:52:17.122075+00:00 — OWNER DECISION IMPLEMENTED IN ISOLATED CANDIDATE
+Automatic vocabulary injection disabled; explicit exact-recording name suggestions with accept/reject, unchanged raw evidence, honest grouped timings, undo and versioned drafts. Pending decisions block alignment/approval; accepting never publishes. 75 software tests passed (real Qt controls use fake media); no inference. Installed app/website unchanged. Actual multimedia and package gate remains. Candidate checkpoint: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/VOCABULARY-CANDIDATE-CHECKPOINT.json
+
+
+2026-11-02T01:59:46.711774+00:00 — SEVEN HOURS SHORT FIRST-MINUTE REVIEW READY
+User approved0–60seconds only. Exactupload3171308bytes,SHA2562029cf0ffa730acdad1d2f006de28f4721d843a5d7c26a009c9ff008f4772432,duration198.192s,Librarymetadata preserved.3Qwencalls CPUFP32/6threads/onejob/sharedlock,59.192smodel139.946soverall. Bpureaudiofirst,nohints/title/reference,thenAuserwordsalignmentandBunchangedwordsalignment. No extra calls. Both openingMy0–29.28s suspicious;17repaired boundaries and2zero-durationwords each. Wording8literal edits/63referencewords excludingterminalnobody/no cutoff; not verifiedaudibleaccuracy. SuppliedrepeatAABpreserved, prefixselectedafterB,noASRcorrection. No timingacceptance yet.294mockpreviewchecks plusassets/hashchecks passed,actualbrowserlisteningunverified. Allworkersgone/sharedlockfree.
+Review /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-e-seven-hours/minute-review.html
+Checkpoint /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-e-seven-hours/COMPLETION-CHECKPOINT.json
+No installedapp/website/publicationchanges;nofullsongtests.
+
+
+2026-11-02T02:11:44.646460+00:00 — SEVEN HOURS SHORT OWNER REVIEW RECORDED (FIRST MINUTE ONLY)
+Owner confirms noted B wording errors, remaining words/display timing accepted; vocal onset29.28s with instrumental before it. Raw My0–29.28 unchanged. Separate correction copy uses displayMy29.28–29.36, bounded by existing accepted check start; end explicitly derived, not acoustically measured. All other native anchors/support unchanged; new The stub said/Ask the phrase groups retain inherited support, no fabricated internal boundaries. Terminalno/nobodyuncertainty and2zero-durationwords each retained.323mockUIchecks+121word/group preservationchecks andlinks passed; no actualbrowserplaybacktest. No inference/install/publication.
+Review /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-e-seven-hours/owner-review-v1/reviewed-minute.html
+Checkpoint /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-e-seven-hours/owner-review-v1/CHECKPOINT.json
+
+
+2026-11-02T02:19:15.086018+00:00 — CORRECTED SEVEN HOURS PREVIEW TIMING FEEDBACK
+Owner says alignment slightly off; corrected-copy timing not accepted. No further timestamp/preview edits or inference. Read-only audit: sameaudiohash/source0offset, directcurrentTime,no playbackRate writes, roundingdisplayonly,119nonopeningword/group supports unchanged. Bcuegrouping changed linepaginationafter52s; line nowvisible54.56–55.36 whereoriginalblank (wordhighlightsstilloff). Bgroupunderlines52.40–53.12 and56.32–56.64;openingMy80msderivedinterval notindependentwordend. Causenotestablished;awaitearly/late+phrase/time beforefix/globalshift.
+Audit /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-e-seven-hours/owner-review-v1/ALIGNMENT-FEEDBACK-AUDIT.json
+
+
+2026-11-02T02:20:57.943183+00:00 — SEVEN HOURS TIMING SCOPE NARROWED
+Latest owner: only I laid it on my knee is off; everything else aligns. Prior direction slightlylate. First/second/both repetitions not yet specified. Renderer already RAF/currentTime; no doubleoffset/rate/rounding change. Phrasewords unchanged versus rawreview. First32.56–33.968 has heavilyrepaired16mswordspans; second35.92–37.52 has zero-durationon. Differentdataissues,notproofexactcause. LaterBlinepagination after52s unrelated. Do not shift globally or chooseoccurrenceuntilclarified. No inference/preview/timestamp edits.
+Audit /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-e-seven-hours/owner-review-v1/PHRASE-LOCAL-TIMING-AUDIT.json
+
+2026-11-02 Studio Qwen integration: user authorized install; retain familiar controls. dev7 candidate complete, final package checks then scoped backup/install pending. New inference0. Do not restart completed comparisons. Seven Hours29.28s remains owner-reported approximate onset, not objective gold; phrase-local experiment not started and parked for app integration. Current details: /home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-qwen-upgrade/UPGRADE-CHECKPOINT.json
+
+2026-11-02 INSTALL CHECKPOINT: dev7 Qwen candidate built and48packaged checks passed; installed app STILLdev6. Installation stopped in host idle precheck before ANY production/source/data changes. First protectedsystemdPID2649 safelyrecognized withpublicidentity; retry hitprotected(sd-pam)PID2651exe. Publicmetadata identifiesit aschildof2649UID1000; no deniedsymlinkretries, permissions/securitychanges or furtherinstallattempt. All24sourcepaths retainbeforehash; no txdir/installationreceipt. Exact blocker and nextstep /home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-qwen-upgrade/UPGRADE-CHECKPOINT.json. No inferencejobs/newmodelcalls.
+
+2026-11-02 update:30installer tests passed including activeStudio/model,unknownreadabledenial,PIDreuse/races,andexactpublicidentities. Installation remainsNOTEXECUTED; newblocker/proc/220923/exe publicidentityphp-fpm poolwww parent146952. No protectedlinkretry,permissionchange orservicechange. Testeddev7directlaunchhandoff /home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-qwen-upgrade/try-dev7.sh. Installeddev6unchanged; no newmodelcalls/jobs. /home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-qwen-upgrade/UPGRADE-CHECKPOINT.json

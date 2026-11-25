@@ -1,0 +1,57 @@
+{
+  "mode": "v2-timbre-only",
+  "status": "completed",
+  "torch": "2.8.0+rocm6.4",
+  "hip": "6.4.43482-0f2d60242",
+  "device": "AMD Radeon Graphics",
+  "gpu_settings_changed": false,
+  "microphone_accessed": false,
+  "network_inference": false,
+  "runs": [
+    {
+      "tag": "natural-source-to-mama-mire",
+      "source": "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/natural-tests/6109c30f000219bb/source-original.wav",
+      "reference": "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/fixtures/reference-mama-mire-10s.wav",
+      "output": "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/natural-tests/6109c30f000219bb/v2-timbre-only/natural-source-to-mama-mire.wav",
+      "elapsed_seconds": 143.0400450980087,
+      "source_seconds": 11.603333333333333,
+      "output_seconds": 11.598367346938776,
+      "sample_rate": 22050,
+      "realtime_factor": 12.327495986613792,
+      "peak_allocated_mib": 3150.8095703125,
+      "peak_reserved_mib": 3466.0,
+      "finite": true,
+      "clipped_samples": 0,
+      "peak": 0.910247802734375,
+      "sha256": "1aa7972f896aaf20c29205ca4a591a667fb58c17c4979cdd89267ed64644debc"
+    }
+  ],
+  "settings": {
+    "diffusion_steps": 30,
+    "length_adjust": 1.0,
+    "seed": 1709,
+    "cfg": 0.7,
+    "convert_style": false,
+    "anonymization_only": false,
+    "compile": false,
+    "style_encoder_precision": "float32 for ROCm compatibility"
+  },
+  "compatibility": [
+    "Materialize CPU parameters and buffers before GPU transfer, verified exact equality.",
+    "CAMPPlus style encoder in float32 to avoid observed ROCm FP16 convolution segfault; content and diffusion remain FP16 autocast."
+  ],
+  "raw_model_peak": 0.9102280139923096,
+  "raw_model_samples_outside_pcm_range": 0,
+  "original_source_unchanged": true,
+  "source_metadata": {
+    "original": "/home/kaotickj/Downloads/Seed-natural-source.wav",
+    "original_sha256": "6109c30f000219bbf8fedfced0390f44a1a1c4dab7d55ec6f5e9537aaa050b5d",
+    "sample_rate": 44100,
+    "channels": 2,
+    "duration_seconds": 11.603333333333333,
+    "peak": 0.39410400390625,
+    "input_pcm_rail_samples": 0,
+    "recording_method": "Supplied local WAV; this runner never accesses the microphone"
+  },
+  "telemetry_samples": 285
+}

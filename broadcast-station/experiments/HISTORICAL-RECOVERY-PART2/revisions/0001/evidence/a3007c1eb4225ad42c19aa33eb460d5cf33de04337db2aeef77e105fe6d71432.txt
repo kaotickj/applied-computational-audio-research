@@ -1,0 +1,12 @@
+READ CORRECTED-PAIR.txt FIRST
+
+The authorized correction ran exactly one call per model, angle 2 and seed 202, with a 256-token cap and identical refrain-only prompts. Both outputs ended normally and contain complete short refrains. Rate the anonymous pair before reading technical evidence. This checks prompt/completion validity for one sample each; it does not establish comparative creative quality.
+
+The original six outputs remain unchanged in BLIND-REVIEW.txt. Four were truncated and cannot be treated as completed choruses. Original diagnosis and runtime evidence remain under AFTER-REVIEW. The private model-to-ID keys are not included.
+
+Heart GPU testing stopped after a native crash; its temporary device ACL was restored exactly. The first CPU attempt lost its generated output because the wrapper mishandled a dictionary return. That failed attempt is preserved. The explicitly authorized single retry now completed in 18.657 seconds including load, using CPU float32 and six threads, and durably saved raw tokens and text.
+
+Murkwater Blues, original 0–30 seconds, exact Heart text:
+I was told murk water was a piece of land Said I could build myself a house with my own two hands
+
+The returned segment covers 0–30 seconds through a runtime fallback, with no word timestamps. It cannot establish whether words precede the reported ~13.6-second vocal onset. No trusted Murkwater lyric reference or accuracy score. The existing Whisper result is included for review. See AFTER-REVIEW/heart-cpu-retry-1/summary.json for identity, hashes, limits and measurements. All inference jobs stopped; device ACL unchanged. No further tests or full songs queued.

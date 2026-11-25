@@ -1,0 +1,432 @@
+{
+  "schema_version": "1.0",
+  "created_utc_date": "2026-10-29",
+  "status": "off-server preparation only; no audio available; no benchmark executed",
+  "scope": {
+    "server_access": false,
+    "model_downloads": false,
+    "runtime_changes": false,
+    "script_artifacts": false,
+    "preserve_existing_models": true,
+    "preserve_original_audio_and_tags": true,
+    "published_lyrics_mutation": false
+  },
+  "objective": "Improve automatic extraction and timing while routing only uncertain spans for review; avoid manual whole-library transcription. This small pack cannot establish safety for all 150 songs.",
+  "fixtures": [
+    {
+      "case_id": "EXT-001",
+      "category": "instrumental_sax",
+      "candidate_title": "SmokyBlues",
+      "title_verified": false,
+      "audio_path_ref": null,
+      "audio_sha256": null,
+      "source_tags_path_ref": null,
+      "trusted_lyrics_path_ref": null,
+      "reference_annotation_path_ref": null,
+      "duration_seconds": null,
+      "language": null,
+      "license_or_user_rights_verified": false,
+      "provenance": {
+        "source": "prior user-reported test history",
+        "notes": "Title spelling and exact recording unverified; prior reported Whisper output repeated Thank you on instrumental sax.",
+        "label_source": null,
+        "annotator": null,
+        "annotation_status": "unresolved",
+        "confidence": "unverified report, not ground truth"
+      },
+      "vocal_truth": {
+        "status": "unannotated",
+        "regions_original_seconds": [],
+        "instrumental_regions_original_seconds": [],
+        "first_sung_word_start_seconds": null
+      },
+      "lyric_truth": {
+        "status": "unannotated",
+        "lines": [],
+        "annotation_policy_ref": null
+      }
+    },
+    {
+      "case_id": "EXT-002",
+      "category": "long_instrumental_intro",
+      "candidate_title": "MurkwaterBlues",
+      "title_verified": false,
+      "audio_path_ref": null,
+      "audio_sha256": null,
+      "source_tags_path_ref": null,
+      "trusted_lyrics_path_ref": null,
+      "reference_annotation_path_ref": null,
+      "duration_seconds": null,
+      "language": null,
+      "license_or_user_rights_verified": false,
+      "provenance": {
+        "source": "prior user-reported test history",
+        "notes": "Prior reported singing onset approximately 13.6 seconds; not exact annotated ground truth. Prior alignment first word 2.263 seconds; separated-vocal onset 13.44 seconds, neither verified truth.",
+        "label_source": null,
+        "annotator": null,
+        "annotation_status": "unresolved",
+        "confidence": "unverified report, not ground truth"
+      },
+      "vocal_truth": {
+        "status": "unannotated",
+        "regions_original_seconds": [],
+        "instrumental_regions_original_seconds": [],
+        "first_sung_word_start_seconds": null
+      },
+      "lyric_truth": {
+        "status": "unannotated",
+        "lines": [],
+        "annotation_policy_ref": null
+      }
+    },
+    {
+      "case_id": "EXT-003",
+      "category": "trusted_supplied_lyrics",
+      "candidate_title": null,
+      "title_verified": false,
+      "audio_path_ref": null,
+      "audio_sha256": null,
+      "source_tags_path_ref": null,
+      "trusted_lyrics_path_ref": null,
+      "reference_annotation_path_ref": null,
+      "duration_seconds": null,
+      "language": null,
+      "license_or_user_rights_verified": false,
+      "provenance": {
+        "source": "prior user-reported test history",
+        "notes": "Prior supplied-lyrics example accepted across full song and seeking after UI fix; track identity unknown.",
+        "label_source": null,
+        "annotator": null,
+        "annotation_status": "unresolved",
+        "confidence": "unverified report, not ground truth"
+      },
+      "vocal_truth": {
+        "status": "unannotated",
+        "regions_original_seconds": [],
+        "instrumental_regions_original_seconds": [],
+        "first_sung_word_start_seconds": null
+      },
+      "lyric_truth": {
+        "status": "unannotated",
+        "lines": [],
+        "annotation_policy_ref": null
+      }
+    },
+    {
+      "case_id": "EXT-004",
+      "category": "repeated_chorus",
+      "candidate_title": null,
+      "title_verified": false,
+      "audio_path_ref": null,
+      "audio_sha256": null,
+      "source_tags_path_ref": null,
+      "trusted_lyrics_path_ref": null,
+      "reference_annotation_path_ref": null,
+      "duration_seconds": null,
+      "language": null,
+      "license_or_user_rights_verified": false,
+      "provenance": {
+        "source": "fixture selection proposal",
+        "notes": "Select recording with multiple distinct occurrences of the same chorus.",
+        "label_source": null,
+        "annotator": null,
+        "annotation_status": "unresolved",
+        "confidence": "not selected"
+      },
+      "vocal_truth": {
+        "status": "unannotated",
+        "regions_original_seconds": [],
+        "instrumental_regions_original_seconds": [],
+        "first_sung_word_start_seconds": null
+      },
+      "lyric_truth": {
+        "status": "unannotated",
+        "lines": [],
+        "annotation_policy_ref": null
+      }
+    },
+    {
+      "case_id": "EXT-005",
+      "category": "dense_accompaniment",
+      "candidate_title": null,
+      "title_verified": false,
+      "audio_path_ref": null,
+      "audio_sha256": null,
+      "source_tags_path_ref": null,
+      "trusted_lyrics_path_ref": null,
+      "reference_annotation_path_ref": null,
+      "duration_seconds": null,
+      "language": null,
+      "license_or_user_rights_verified": false,
+      "provenance": {
+        "source": "fixture selection proposal",
+        "notes": "Select recording with masking instruments and audible lead singing.",
+        "label_source": null,
+        "annotator": null,
+        "annotation_status": "unresolved",
+        "confidence": "not selected"
+      },
+      "vocal_truth": {
+        "status": "unannotated",
+        "regions_original_seconds": [],
+        "instrumental_regions_original_seconds": [],
+        "first_sung_word_start_seconds": null
+      },
+      "lyric_truth": {
+        "status": "unannotated",
+        "lines": [],
+        "annotation_policy_ref": null
+      }
+    },
+    {
+      "case_id": "EXT-006",
+      "category": "quiet_or_breathy_singing",
+      "candidate_title": null,
+      "title_verified": false,
+      "audio_path_ref": null,
+      "audio_sha256": null,
+      "source_tags_path_ref": null,
+      "trusted_lyrics_path_ref": null,
+      "reference_annotation_path_ref": null,
+      "duration_seconds": null,
+      "language": null,
+      "license_or_user_rights_verified": false,
+      "provenance": {
+        "source": "fixture selection proposal",
+        "notes": "Select quiet singing to measure false abstention.",
+        "label_source": null,
+        "annotator": null,
+        "annotation_status": "unresolved",
+        "confidence": "not selected"
+      },
+      "vocal_truth": {
+        "status": "unannotated",
+        "regions_original_seconds": [],
+        "instrumental_regions_original_seconds": [],
+        "first_sung_word_start_seconds": null
+      },
+      "lyric_truth": {
+        "status": "unannotated",
+        "lines": [],
+        "annotation_policy_ref": null
+      }
+    },
+    {
+      "case_id": "EXT-007",
+      "category": "backing_vocals_and_vocables",
+      "candidate_title": null,
+      "title_verified": false,
+      "audio_path_ref": null,
+      "audio_sha256": null,
+      "source_tags_path_ref": null,
+      "trusted_lyrics_path_ref": null,
+      "reference_annotation_path_ref": null,
+      "duration_seconds": null,
+      "language": null,
+      "license_or_user_rights_verified": false,
+      "provenance": {
+        "source": "fixture selection proposal",
+        "notes": "Select harmonies, overlapping vocals and nonlexical sung syllables; define annotation policy.",
+        "label_source": null,
+        "annotator": null,
+        "annotation_status": "unresolved",
+        "confidence": "not selected"
+      },
+      "vocal_truth": {
+        "status": "unannotated",
+        "regions_original_seconds": [],
+        "instrumental_regions_original_seconds": [],
+        "first_sung_word_start_seconds": null
+      },
+      "lyric_truth": {
+        "status": "unannotated",
+        "lines": [],
+        "annotation_policy_ref": null
+      }
+    },
+    {
+      "case_id": "EXT-008",
+      "category": "instrumental_breaks_and_outro",
+      "candidate_title": null,
+      "title_verified": false,
+      "audio_path_ref": null,
+      "audio_sha256": null,
+      "source_tags_path_ref": null,
+      "trusted_lyrics_path_ref": null,
+      "reference_annotation_path_ref": null,
+      "duration_seconds": null,
+      "language": null,
+      "license_or_user_rights_verified": false,
+      "provenance": {
+        "source": "fixture selection proposal",
+        "notes": "Select vocal song with internal breaks and instrumental ending.",
+        "label_source": null,
+        "annotator": null,
+        "annotation_status": "unresolved",
+        "confidence": "not selected"
+      },
+      "vocal_truth": {
+        "status": "unannotated",
+        "regions_original_seconds": [],
+        "instrumental_regions_original_seconds": [],
+        "first_sung_word_start_seconds": null
+      },
+      "lyric_truth": {
+        "status": "unannotated",
+        "lines": [],
+        "annotation_policy_ref": null
+      }
+    }
+  ],
+  "reference_schema": {
+    "timebase": "seconds from original untrimmed decoded audio; record resampling and crop offset separately",
+    "line_fields": [
+      "line_id",
+      "section_id",
+      "occurrence_id",
+      "original_text",
+      "normalized_text",
+      "start_seconds",
+      "end_seconds",
+      "label_source",
+      "annotator",
+      "certainty",
+      "review_status"
+    ],
+    "word_fields": [
+      "word_id",
+      "line_id",
+      "occurrence_id",
+      "original_text",
+      "normalized_text",
+      "start_seconds",
+      "end_seconds",
+      "label_source",
+      "certainty"
+    ],
+    "rules": [
+      "Each repeated chorus receives a distinct occurrence_id; identical text must not be deduplicated.",
+      "Preserve original raw lyrics and tags. Reversible Suno bracket-note normalization requires raw-to-normalized mapping.",
+      "Audible vocals, supplied metadata, ASR hypotheses and alignment output are separate evidence sources.",
+      "Unknown words remain marked uncertain; no invented transcript. User-reported approximate onset is an observation, not gold boundary.",
+      "Define lead/backing/overlap/vocables annotation policy before scoring."
+    ]
+  },
+  "candidates": {
+    "baseline": {
+      "model": "existing Whisper large-v3",
+      "revision": null,
+      "backend": null,
+      "dtype": null,
+      "role": "retain exact current baseline configuration; capture it before test"
+    },
+    "first_challenger": {
+      "model": "HeartMuLa/HeartTranscriptor-oss",
+      "revision": null,
+      "role": "singing-specialized challenger",
+      "published_checkpoint_gb": 3.06,
+      "license_declared": "Apache-2.0",
+      "local_runtime_verified": false
+    },
+    "optional_extension": {
+      "model": "Qwen/Qwen3-ASR-1.7B",
+      "revision": null,
+      "role": "independent challenger only after first comparison",
+      "published_files_gb": 4.7,
+      "license_declared": "Apache-2.0",
+      "local_runtime_verified": false
+    }
+  },
+  "experiment": {
+    "phase_0": "After server authorization/availability, identify fixtures, preserve originals, capture exact baseline and annotate references; no execution is authorized by this document.",
+    "phase_1_model_factor": "Run baseline and Heart on identical original-mix audio with identical supported segmentation, language and annotation policy. Log unavoidable model-specific differences. Do not compare a stem challenger against a mix baseline as a model-only result.",
+    "phase_2_preprocessing_factor": "For finalists, compare original-mix/native processing, original mix with stem-derived vocal segmentation, and separated vocals with the same segmentation. Record separation cost and all original-time offsets. Preserve long-context regions; tune padding only on development fixtures.",
+    "phase_3_alignment": "Test trusted supplied text independently from audio-only transcription. Preserve every lyric occurrence; failed alignment produces null/uncertain timing, never deleted words or fabricated interpolation.",
+    "phase_4_extension": "Only if Heart comparison warrants it, add Qwen using same inputs, then evaluate alignment separately.",
+    "split": "Predeclare development vs held-out fixtures before tuning. Add independent held-out tracks before library-wide automatic publication. Do not tune and certify on the same eight fixtures.",
+    "stopping_condition": "Produce paired per-fixture metrics and failure spans, select/reject candidate, and state unresolved runtime/license/generalization limits. No unbounded model search.",
+    "runtime_controls": [
+      "one job at a time initially",
+      "record cold/warm runtime separately",
+      "record peak RAM/VRAM and backend/device actually used",
+      "exclude unavailable or failed runs rather than treating as empty correct output",
+      "retain raw hypotheses and configuration hashes"
+    ]
+  },
+  "metrics": [
+    "word_error_rate and separate substitutions/deletions/insertions; use only audibly annotated reference regions",
+    "false words per instrumental minute; WER undefined for an empty reference",
+    "falsely rejected sung words and vocal-region recall",
+    "line/chorus occurrence recall, including later repeats",
+    "median and p95 word-boundary error, fractions within 250ms and 500ms; report aligned coverage too",
+    "first-sung-word error against manually annotated boundary",
+    "total runtime including separation/alignment; peak RAM/VRAM; failures",
+    "review minutes and fraction of song sent for review"
+  ],
+  "acceptance": {
+    "status": "all thresholds below are proposals, not calibrated guarantees",
+    "fixture_goals": [
+      "zero fabricated lyric words on annotated instrumental fixtures",
+      "no lost chorus occurrences in trusted-lyrics mode",
+      "better paired WER without increased material omissions",
+      "provisional target: at least 95 percent of annotated word boundaries within 500ms, with coverage reported"
+    ],
+    "publication_policy": "Keep candidate results unpublished until separate held-out calibration supports an acceptance rule. Model confidence alone does not authorize publication. Validate vocal evidence, occurrence coverage, time plausibility and transcript/aligner disagreement. Route uncertain spans with surrounding audio and candidate alternatives for review, not whole songs by default. Escalate entire track only for global mismatch.",
+    "instrumental_policy": "Distinguish confirmed instrumental, insufficient vocal evidence and candidate lyrics. Neither empty ASR nor low stem RMS proves instrumental. Tune singing-aware evidence on sax, quiet vocals and breaks; retain false-abstention measurements.",
+    "review_payload_fields": [
+      "case_id",
+      "original_start_seconds",
+      "original_end_seconds",
+      "reason_codes",
+      "candidate_words",
+      "alternative_words",
+      "vocal_evidence",
+      "alignment_evidence",
+      "neighboring_line_ids",
+      "occurrence_id"
+    ],
+    "reasons": [
+      "text_without_vocal_evidence",
+      "missing_vocal_region",
+      "lost_chorus_occurrence",
+      "implausible_time",
+      "candidate_disagreement",
+      "low_calibrated_support",
+      "untrusted_metadata"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://huggingface.co/HeartMuLa/HeartTranscriptor-oss/tree/main",
+      "purpose": "checkpoint size and license metadata"
+    },
+    {
+      "url": "https://arxiv.org/html/2601.10547v2#S5",
+      "purpose": "external Heart transcription benchmark; not local evidence"
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B",
+      "purpose": "songs supported, model terms and documented backend examples"
+    },
+    {
+      "url": "https://arxiv.org/html/2506.15514v1",
+      "purpose": "segmentation/source-separation tradeoffs"
+    },
+    {
+      "url": "https://github.com/ggml-org/whisper.cpp",
+      "purpose": "CPU/Vulkan backend documentation, not exact-machine verification"
+    },
+    {
+      "url": "https://github.com/SYSTRAN/faster-whisper",
+      "purpose": "CPU int8 and NVIDIA GPU requirements"
+    },
+    {
+      "url": "https://rocm.docs.amd.com/en/latest/compatibility/compatibility-matrix.html",
+      "purpose": "verify exact GPU/OS/framework combination at execution time; Debian Radeon path unverified"
+    },
+    {
+      "url": "https://huggingface.co/pymaster/SingAlign",
+      "purpose": "noncommercial checkpoint exclusion despite MIT toolkit code"
+    }
+  ]
+}

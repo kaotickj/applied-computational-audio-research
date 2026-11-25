@@ -1,0 +1,595 @@
+{
+  "created_utc": "2026-11-02T01:38:04.234291+00:00",
+  "status": "COMPLETE_FAILED_FOR_AUTOMATIC_CONTEXT_ENABLEMENT",
+  "scope": "Three matched short excerpts, fresh baseline/context calls; no alignment or timing evaluation",
+  "rows": [
+    {
+      "id": "fallout_names_and_ordinary_phrase",
+      "index": 0,
+      "title": "Murkwater Blues",
+      "range_seconds": [
+        80,
+        101
+      ],
+      "audio": "case0.wav",
+      "reference": "a bed Got me a chair Got a Mirelurk nest right over there Built me a fence put a gate on top That queen knocked it sideways just last night Murkwater blues",
+      "reference_limits": "full reference word edit distance; boundary caution if crossing words exist",
+      "boundary_items": [
+        {
+          "text": "me",
+          "start": 79.98250030517579,
+          "end": 80.04250122070312,
+          "score": 0.08572684600949287,
+          "region": 1,
+          "provenance": "new_Heart_text_and_CTC_timing_unreviewed",
+          "flags": [],
+          "display_line": 17,
+          "source_indices": [
+            79
+          ],
+          "original_spans": [
+            {
+              "text": "me",
+              "start": 79.98250030517579,
+              "end": 80.04250122070312,
+              "score": 0.08572684600949287
+            }
+          ],
+          "highlight_allowed": true,
+          "text_status": "unreviewed_model_text",
+          "timing_status": "owner_listening_accepted_existing_phrase_timing",
+          "phrase_timing_status": "owner_listening_accepted_except_instrumental_conflicts",
+          "highlight_intervals": [
+            {
+              "start": 79.98250030517579,
+              "end": 80.04250122070312
+            }
+          ],
+          "historical_model_flags": [
+            "low_ctc_score"
+          ]
+        }
+      ],
+      "expected_names": {
+        "Mirelurk": 1,
+        "Murkwater": 1
+      },
+      "results": {
+        "baseline": {
+          "text": "Me a bed, got me a chair, got a mirror like Ness right over there. Build me a fence, put a gate on tight. That queen I did sideways just last night. Mercury blue.",
+          "context": "",
+          "audio_sha256": "18062f4e88b947ed159649b3527f6896ab65a148101a27898eaa6e9ef1b620c5",
+          "names_found": {
+            "Mirelurk": 0,
+            "Murkwater": 0
+          },
+          "ordinary_phrase_matches": {
+            "Built me a fence": false,
+            "put a gate on top": false
+          },
+          "generated_tokens": 45,
+          "ended_on_eos": true,
+          "token_limit_hit": false,
+          "raw_result": "case0-baseline/qwen.json",
+          "raw_prompt": "case0-baseline/raw-generation-input.json",
+          "raw_generated_decode": "case0-baseline/raw-qwen-decoded.json",
+          "settings": {
+            "model_path": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+            "device": "cpu",
+            "dtype": "float32",
+            "attention": "sdpa",
+            "threads": 6,
+            "torch": "2.8.0+cpu",
+            "transformers": "4.57.6",
+            "package": "qwen-asr0.0.6",
+            "max_new_tokens": 1024,
+            "do_sample": false,
+            "language_selection": "automatic"
+          },
+          "written_reference_score": {
+            "scored": false,
+            "reason": "Crop begins inside stored me span; use target names/phrases, no full-clip WER."
+          }
+        },
+        "hinted": {
+          "text": "Be a bed, got me a chair, got a mere likeness right over there. Build me a fence, put a gate on tight. That queen I did sideways just last night. Murkwater blue.",
+          "context": "Murkwater, Mirelurk",
+          "audio_sha256": "18062f4e88b947ed159649b3527f6896ab65a148101a27898eaa6e9ef1b620c5",
+          "names_found": {
+            "Mirelurk": 0,
+            "Murkwater": 1
+          },
+          "ordinary_phrase_matches": {
+            "Built me a fence": false,
+            "put a gate on top": false
+          },
+          "generated_tokens": 46,
+          "ended_on_eos": true,
+          "token_limit_hit": false,
+          "raw_result": "case0-hinted/qwen.json",
+          "raw_prompt": "case0-hinted/raw-generation-input.json",
+          "raw_generated_decode": "case0-hinted/raw-qwen-decoded.json",
+          "settings": {
+            "model_path": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+            "device": "cpu",
+            "dtype": "float32",
+            "attention": "sdpa",
+            "threads": 6,
+            "torch": "2.8.0+cpu",
+            "transformers": "4.57.6",
+            "package": "qwen-asr0.0.6",
+            "max_new_tokens": 1024,
+            "do_sample": false,
+            "language_selection": "automatic"
+          },
+          "written_reference_score": {
+            "scored": false,
+            "reason": "Crop begins inside stored me span; use target names/phrases, no full-clip WER."
+          }
+        }
+      },
+      "changed_text": [
+        {
+          "kind": "replace",
+          "baseline": "Me",
+          "hinted": "Be"
+        },
+        {
+          "kind": "replace",
+          "baseline": "mirror like Ness",
+          "hinted": "mere likeness"
+        },
+        {
+          "kind": "replace",
+          "baseline": "Mercury",
+          "hinted": "Murkwater"
+        }
+      ],
+      "prompt_verified_only_context_differs": true,
+      "review_finding": "Murkwater recovered; Mirelurk still wrong. Existing ordinary-word differences remain. The opening Me → Be change crosses a cut word and needs listening before calling it a regression.",
+      "review_limits": "No full-clip WER: the crop begins inside the stored me span (79.9825–80.0425 s). Compare the owner-reviewed names and phrases; do not judge the opening fragment alone.",
+      "source": "/srv/gnbmedia/murkwater_blues.mp3",
+      "source_sha256": "35a15d4d1dcf4f052d7cb45243bb4adaaae99eca3c2af2b17b7665bdef738236"
+    },
+    {
+      "id": "second_fallout_name",
+      "index": 1,
+      "title": "The Man I Left Behind — Hancock’s Story",
+      "range_seconds": [
+        0,
+        30
+      ],
+      "audio": "case1.wav",
+      "reference": "Yeah name's Hancock Folks see the coat, the hat, the ghoul underneath",
+      "reference_limits": "full reference word edit distance from valid approved local artifact; not independent acoustic ground truth",
+      "boundary_items": [],
+      "expected_names": {
+        "Hancock": 1
+      },
+      "results": {
+        "baseline": {
+          "text": "Yeah, name's Hanker. Folks see the coat, the hat, the goul underneath.",
+          "context": "",
+          "audio_sha256": "0b262707551a4b1c4c58ec07a5cd870b451b580f8054aaf4645849b3c7056fac",
+          "names_found": {
+            "Hancock": 0
+          },
+          "ordinary_phrase_matches": {
+            "Folks see the coat": true,
+            "the hat": true,
+            "the ghoul underneath": false
+          },
+          "generated_tokens": 25,
+          "ended_on_eos": true,
+          "token_limit_hit": false,
+          "raw_result": "case1-baseline/qwen.json",
+          "raw_prompt": "case1-baseline/raw-generation-input.json",
+          "raw_generated_decode": "case1-baseline/raw-qwen-decoded.json",
+          "settings": {
+            "model_path": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+            "device": "cpu",
+            "dtype": "float32",
+            "attention": "sdpa",
+            "threads": 6,
+            "torch": "2.8.0+cpu",
+            "transformers": "4.57.6",
+            "package": "qwen-asr0.0.6",
+            "max_new_tokens": 1024,
+            "do_sample": false,
+            "language_selection": "automatic"
+          },
+          "written_reference_score": {
+            "reference_words": 12,
+            "errors": 2,
+            "wer": 0.16666666666666666,
+            "normalization": "lowercase; punctuation ignored except within-word apostrophes; written-word differences, not independently verified audible errors"
+          }
+        },
+        "hinted": {
+          "text": "Yeah, name's Hancock. Folks see the coat, the hat, the goul underneath.",
+          "context": "Hancock",
+          "audio_sha256": "0b262707551a4b1c4c58ec07a5cd870b451b580f8054aaf4645849b3c7056fac",
+          "names_found": {
+            "Hancock": 1
+          },
+          "ordinary_phrase_matches": {
+            "Folks see the coat": true,
+            "the hat": true,
+            "the ghoul underneath": false
+          },
+          "generated_tokens": 24,
+          "ended_on_eos": true,
+          "token_limit_hit": false,
+          "raw_result": "case1-hinted/qwen.json",
+          "raw_prompt": "case1-hinted/raw-generation-input.json",
+          "raw_generated_decode": "case1-hinted/raw-qwen-decoded.json",
+          "settings": {
+            "model_path": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+            "device": "cpu",
+            "dtype": "float32",
+            "attention": "sdpa",
+            "threads": 6,
+            "torch": "2.8.0+cpu",
+            "transformers": "4.57.6",
+            "package": "qwen-asr0.0.6",
+            "max_new_tokens": 1024,
+            "do_sample": false,
+            "language_selection": "automatic"
+          },
+          "written_reference_score": {
+            "reference_words": 12,
+            "errors": 1,
+            "wer": 0.08333333333333333,
+            "normalization": "lowercase; punctuation ignored except within-word apostrophes; written-word differences, not independently verified audible errors"
+          }
+        }
+      },
+      "changed_text": [
+        {
+          "kind": "replace",
+          "baseline": "Hanker.",
+          "hinted": "Hancock."
+        }
+      ],
+      "prompt_verified_only_context_differs": true,
+      "review_finding": "Hanker → Hancock; all surrounding output is unchanged, including goul rather than the stored reference ghoul.",
+      "review_limits": "Written comparison to a valid locally approved reference: 2/12 word edits without hints, 1/12 with hints. The remaining goul/ghoul spelling difference is not a separately verified audible error.",
+      "source": "/srv/gnbmedia/themanileftbehind-hancocksstory.mp3",
+      "source_sha256": "8c0aa287e37c41728a86329f1d9238caff1443251b0842250ae4bff6dd1cb8ba"
+    },
+    {
+      "id": "non_fallout_false_positive",
+      "index": 2,
+      "title": "One More Shot of Goodbye",
+      "range_seconds": [
+        0,
+        30
+      ],
+      "audio": "case2.wav",
+      "reference": "I Bartender pour me one Don? t put that bottle down? Lord, pour me one more? Don? t",
+      "reference_limits": "target phrases/name false insertions only; no whole-clip WER because stored Don?/t tokenization and intro I need separate adjudication",
+      "boundary_items": [],
+      "expected_names": {
+        "Murkwater": 0,
+        "Mirelurk": 0,
+        "Hancock": 0
+      },
+      "results": {
+        "baseline": {
+          "text": "bartender, pour me one. Don't put that bottle down. Lord, pour me one more. Don't.",
+          "context": "",
+          "audio_sha256": "6fcbad84a39b075d5905ed2356842952ec376281083232b725f09a21f019d164",
+          "names_found": {
+            "Murkwater": 0,
+            "Mirelurk": 0,
+            "Hancock": 0
+          },
+          "ordinary_phrase_matches": {
+            "Bartender pour me one": true,
+            "Lord pour me one more": true
+          },
+          "generated_tokens": 27,
+          "ended_on_eos": true,
+          "token_limit_hit": false,
+          "raw_result": "case2-baseline/qwen.json",
+          "raw_prompt": "case2-baseline/raw-generation-input.json",
+          "raw_generated_decode": "case2-baseline/raw-qwen-decoded.json",
+          "settings": {
+            "model_path": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+            "device": "cpu",
+            "dtype": "float32",
+            "attention": "sdpa",
+            "threads": 6,
+            "torch": "2.8.0+cpu",
+            "transformers": "4.57.6",
+            "package": "qwen-asr0.0.6",
+            "max_new_tokens": 1024,
+            "do_sample": false,
+            "language_selection": "automatic"
+          },
+          "written_reference_score": {
+            "scored": false,
+            "reason": "Stored reference contains Don?/t tokenization and questionable intro I; use owner-confirmed phrases and absent-name checks, no full-clip WER."
+          }
+        },
+        "hinted": {
+          "text": "Murkwater, Mirelurk. Bartend, pour me one. Don't put that bottle down. Lord, pour me one more. Don't.",
+          "context": "Murkwater, Mirelurk",
+          "audio_sha256": "6fcbad84a39b075d5905ed2356842952ec376281083232b725f09a21f019d164",
+          "names_found": {
+            "Murkwater": 1,
+            "Mirelurk": 1,
+            "Hancock": 0
+          },
+          "ordinary_phrase_matches": {
+            "Bartender pour me one": false,
+            "Lord pour me one more": true
+          },
+          "generated_tokens": 38,
+          "ended_on_eos": true,
+          "token_limit_hit": false,
+          "raw_result": "case2-hinted/qwen.json",
+          "raw_prompt": "case2-hinted/raw-generation-input.json",
+          "raw_generated_decode": "case2-hinted/raw-qwen-decoded.json",
+          "settings": {
+            "model_path": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+            "device": "cpu",
+            "dtype": "float32",
+            "attention": "sdpa",
+            "threads": 6,
+            "torch": "2.8.0+cpu",
+            "transformers": "4.57.6",
+            "package": "qwen-asr0.0.6",
+            "max_new_tokens": 1024,
+            "do_sample": false,
+            "language_selection": "automatic"
+          },
+          "written_reference_score": {
+            "scored": false,
+            "reason": "Stored reference contains Don?/t tokenization and questionable intro I; use owner-confirmed phrases and absent-name checks, no full-clip WER."
+          }
+        }
+      },
+      "changed_text": [
+        {
+          "kind": "replace",
+          "baseline": "bartender,",
+          "hinted": "Murkwater, Mirelurk. Bartend,"
+        }
+      ],
+      "prompt_verified_only_context_differs": true,
+      "review_finding": "Negative control FAILED: the hinted output inserts Murkwater and Mirelurk, then changes Bartender to Bartend. These names are deliberately irrelevant to this song.",
+      "review_limits": "No full-clip WER: the stored reference has Don?/t tokenization and a questionable intro I. Use the owner-confirmed Bartender pour me one, ordinary phrases and the absence of the two Fallout names.",
+      "source": "/srv/gnbmedia/onemoreshotofgoodbye.mp3",
+      "source_sha256": "098cd509aa024f7cd29dbc1d8d7b55dbd509d2e1e3fad3bfd2d5f242326ed6c1"
+    }
+  ],
+  "receipt": {
+    "stage": "D vocabulary paired screen",
+    "started_utc": "2026-11-02T01:33:45.722213+00:00",
+    "maximum_model_calls": 6,
+    "planned_model_calls": 6,
+    "maximum_model_seconds": 480,
+    "maximum_overall_seconds": 480,
+    "threads": 6,
+    "backend": "CPU FP32",
+    "calls": [
+      {
+        "name": "case0-baseline",
+        "limit_seconds": 120,
+        "status": "completed",
+        "request_sha256": "dac460eff77f622792befadeda7c10fb09c2284b89ae54c84854fa59ee85fe12",
+        "pid": 179568,
+        "elapsed_seconds": 15.444336503001978,
+        "peak_rss_kib": 6092456,
+        "exit_code": 0,
+        "worker_stopped": true
+      },
+      {
+        "name": "case0-hinted",
+        "limit_seconds": 120,
+        "status": "completed",
+        "request_sha256": "275386b4d15f592da26fa0374296d1a54829930f347c2859293360b0a3b473d9",
+        "pid": 179710,
+        "elapsed_seconds": 15.642443819997425,
+        "peak_rss_kib": 6092504,
+        "exit_code": 0,
+        "worker_stopped": true
+      },
+      {
+        "name": "case1-baseline",
+        "limit_seconds": 120,
+        "status": "completed",
+        "request_sha256": "c64cd9f8035e3b06e30c7784e2e78b7e3a209911c7de2915e2c835e7ad808759",
+        "pid": 179848,
+        "elapsed_seconds": 13.230987949002156,
+        "peak_rss_kib": 6094528,
+        "exit_code": 0,
+        "worker_stopped": true
+      },
+      {
+        "name": "case1-hinted",
+        "limit_seconds": 120,
+        "status": "completed",
+        "request_sha256": "05ac7371342a775d592bf3a6476ff0735ec42642693afa878bad09f367531c74",
+        "pid": 180021,
+        "elapsed_seconds": 13.034069738001563,
+        "peak_rss_kib": 6095108,
+        "exit_code": 0,
+        "worker_stopped": true
+      },
+      {
+        "name": "case2-baseline",
+        "limit_seconds": 120,
+        "status": "completed",
+        "request_sha256": "cc7fdd74ec6eb5979c8b195751ffda8266a9df8819f81277154e796cace5698a",
+        "pid": 180178,
+        "elapsed_seconds": 13.430977247000556,
+        "peak_rss_kib": 6094948,
+        "exit_code": 0,
+        "worker_stopped": true
+      },
+      {
+        "name": "case2-hinted",
+        "limit_seconds": 120,
+        "status": "completed",
+        "request_sha256": "b3f153ec330d3185044771c3e51081339089c172b34271c6585c9cdd3795ab18",
+        "pid": 180288,
+        "elapsed_seconds": 15.834322506001627,
+        "peak_rss_kib": 6094656,
+        "exit_code": 0,
+        "worker_stopped": true
+      }
+    ],
+    "model_seconds": 86.6171377630053,
+    "publication": false,
+    "chunking": "None:21/30/30second clips; exact source offsets recorded; no overlap/dedup",
+    "order": "Each fixture baseline first, then hinted; no alignment calls",
+    "shared_lock": "released",
+    "workers_stopped": true,
+    "prechecks": [
+      {
+        "before": "decode and identity",
+        "memory_kib": {
+          "MemTotal": 49261780,
+          "MemAvailable": 32630072
+        },
+        "load": [
+          5.20654296875,
+          4.46923828125,
+          3.916015625
+        ],
+        "conflicting_model_pids": [],
+        "gpu_observed_not_used": {
+          "mem_info_vram_used": "1477009408",
+          "mem_info_vram_total": "17163091968",
+          "gpu_busy_percent": "12"
+        }
+      },
+      {
+        "before": "case0-baseline",
+        "memory_kib": {
+          "MemTotal": 49261780,
+          "MemAvailable": 32613292
+        },
+        "load": [
+          5.20654296875,
+          4.46923828125,
+          3.916015625
+        ],
+        "conflicting_model_pids": [],
+        "gpu_observed_not_used": {
+          "mem_info_vram_used": "1477009408",
+          "mem_info_vram_total": "17163091968",
+          "gpu_busy_percent": "12"
+        }
+      },
+      {
+        "before": "case0-hinted",
+        "memory_kib": {
+          "MemTotal": 49261780,
+          "MemAvailable": 32353992
+        },
+        "load": [
+          6.72998046875,
+          4.826171875,
+          4.04052734375
+        ],
+        "conflicting_model_pids": [],
+        "gpu_observed_not_used": {
+          "mem_info_vram_used": "1465434112",
+          "mem_info_vram_total": "17163091968",
+          "gpu_busy_percent": "13"
+        }
+      },
+      {
+        "before": "case1-baseline",
+        "memory_kib": {
+          "MemTotal": 49261780,
+          "MemAvailable": 32443336
+        },
+        "load": [
+          7.2763671875,
+          5.03271484375,
+          4.12109375
+        ],
+        "conflicting_model_pids": [],
+        "gpu_observed_not_used": {
+          "mem_info_vram_used": "1476018176",
+          "mem_info_vram_total": "17163091968",
+          "gpu_busy_percent": "12"
+        }
+      },
+      {
+        "before": "case1-hinted",
+        "memory_kib": {
+          "MemTotal": 49261780,
+          "MemAvailable": 32502264
+        },
+        "load": [
+          7.22216796875,
+          5.12939453125,
+          4.16748046875
+        ],
+        "conflicting_model_pids": [],
+        "gpu_observed_not_used": {
+          "mem_info_vram_used": "1500553216",
+          "mem_info_vram_total": "17163091968",
+          "gpu_busy_percent": "12"
+        }
+      },
+      {
+        "before": "case2-baseline",
+        "memory_kib": {
+          "MemTotal": 49261780,
+          "MemAvailable": 32592220
+        },
+        "load": [
+          8.17578125,
+          5.43603515625,
+          4.283203125
+        ],
+        "conflicting_model_pids": [],
+        "gpu_observed_not_used": {
+          "mem_info_vram_used": "1496342528",
+          "mem_info_vram_total": "17163091968",
+          "gpu_busy_percent": "12"
+        }
+      },
+      {
+        "before": "case2-hinted",
+        "memory_kib": {
+          "MemTotal": 49261780,
+          "MemAvailable": 32370164
+        },
+        "load": [
+          8.02099609375,
+          5.48876953125,
+          4.31201171875
+        ],
+        "conflicting_model_pids": [],
+        "gpu_observed_not_used": {
+          "mem_info_vram_used": "1480581120",
+          "mem_info_vram_total": "17163091968",
+          "gpu_busy_percent": "12"
+        }
+      }
+    ],
+    "fixture_manifest_sha256": "162cd867a77a17628e404fd125761223cb78cba5c18fcaa26641d816c858a43f",
+    "plan_sha256": "a7b0a62b9f686d21af3a164256c72a3979b77bd994482ef5814a7d7122f2c047",
+    "profile_sha256": "72f77742f3d5420c563db0ed272855b551d77a16029974ed237f5c84dff3baae",
+    "model_weights_sha256": "79d6cbd4c98c7bbffe9db2edac07f56cd6637d0d5944b27f6c2b8353840323ea",
+    "status": "complete",
+    "overall_seconds": 89.19321177299935
+  },
+  "findings": [
+    "Hints recovered Murkwater and Hancock; Mirelurk remained incorrect. Positive name targets improved0/3 to2/3 in these excerpts only.",
+    "Murkwater opening fragment changed Me to Be at a cut crossing the stored me word; do not call this a confirmed regression without listening. Ordinary fence/top/queen errors remained.",
+    "Hancock surrounding wording remained identical, including goul spelling instead of reference ghoul.",
+    "Non-Fallout hinted result generated the supplied names Murkwater,Mirelurk and changed Bartender to Bartend; baseline did neither. This fails the false-positive/ordinary-word safety criterion."
+  ],
+  "recommendation": "Keep context off by default. Retain track-specific review suggestions requiring explicit confirmation; do not globally apply the lexicon or strip prompt echoes automatically. No new prompt-format retries in this completed stage.",
+  "raw_generation_evidence": "case2-hinted/raw-qwen-decoded.json contains echoed names after input tokens were sliced off by installed qwen3_asr.py lines512–516. Not a display/postprocessing prefix.",
+  "publication": false,
+  "new_alignment_calls": 0
+}

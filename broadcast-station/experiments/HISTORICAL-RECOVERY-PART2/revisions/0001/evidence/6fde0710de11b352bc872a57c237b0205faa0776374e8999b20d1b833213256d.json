@@ -1,0 +1,47 @@
+{
+  "cases": [
+    {
+      "case": "ending-first",
+      "start": 168.6,
+      "end": 174.0,
+      "greedy": "KI AN SING UM THAR WA TE BLUE ",
+      "scores": [
+        {
+          "candidate": "and sing the murkwater blues",
+          "ctc_nll": 54.2005500793457,
+          "ctc_nll_per_character": 1.9357339314052038,
+          "source": "existing recognizer hypothesis; not reference lyric"
+        }
+      ]
+    },
+    {
+      "case": "ending-second",
+      "start": 178.0,
+      "end": 184.8,
+      "greedy": " WA AND SAMMUMBER WALDE BOOTS ",
+      "scores": [
+        {
+          "candidate": "and sing the murkwater blues",
+          "ctc_nll": 91.49681854248047,
+          "ctc_nll_per_character": 3.2677435193743025,
+          "source": "existing recognizer hypothesis; not reference lyric"
+        }
+      ]
+    },
+    {
+      "case": "opening-comparison",
+      "start": 0,
+      "end": 6.8,
+      "greedy": "",
+      "scores": [
+        {
+          "candidate": "and sing the murkwater blues",
+          "ctc_nll": 99.01238250732422,
+          "ctc_nll_per_character": 3.5361565181187222,
+          "source": "existing recognizer hypothesis; not reference lyric"
+        }
+      ]
+    }
+  ],
+  "caveat": "Acoustic model ranking is not independent listening or proof wording was performed. Crop boundaries from independent ASR; not final output text."
+}

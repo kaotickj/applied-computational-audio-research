@@ -1,0 +1,28 @@
+{
+  "request": {
+    "mode": "asr",
+    "wav": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-d-vocabulary/case0.wav",
+    "source_sha256": "35a15d4d1dcf4f052d7cb45243bb4adaaae99eca3c2af2b17b7665bdef738236",
+    "audio_sha256": "18062f4e88b947ed159649b3527f6896ab65a148101a27898eaa6e9ef1b620c5",
+    "original_offset_seconds": 80,
+    "duration_seconds": 21,
+    "context": ""
+  },
+  "model_path": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+  "device": "cpu",
+  "dtype": "float32",
+  "attention": "sdpa",
+  "threads": 6,
+  "torch": "2.8.0+cpu",
+  "transformers": "4.57.6",
+  "package": "qwen-asr0.0.6",
+  "text": "Me a bed, got me a chair, got a mirror like Ness right over there. Build me a fence, put a gate on tight. That queen I did sideways just last night. Mercury blue.",
+  "language": "English",
+  "context": "",
+  "language_selection": "automatic",
+  "max_new_tokens": 1024,
+  "do_sample": false,
+  "completed": true,
+  "elapsed_seconds": 14.49817496399919,
+  "peak_rss_kib": 6092456
+}

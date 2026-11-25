@@ -1,0 +1,57 @@
+{
+  "identity": {
+    "schema": "local-ctc-checkpoint-1",
+    "path": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "bytes": 377664473,
+    "sha256": "488fd4f16de84438ffc945334278c1b9fb9b7159a806c1080b16111a958c945d",
+    "weights_only": true,
+    "local_file_only": true,
+    "expected_sha256": null,
+    "expected_digest_matched": null,
+    "provenance": "content-fingerprint-only; publisher identity not verified",
+    "architecture": "WAV2VEC2_ASR_BASE_960H",
+    "removed_aux_axes": [
+      1,
+      2,
+      3
+    ]
+  },
+  "cases": [
+    {
+      "start": 41.6,
+      "end": 42.5,
+      "choices": [
+        "for me",
+        "from me"
+      ],
+      "per_frame_log_likelihood": [
+        -0.4521959125995636,
+        -0.47299158573150635
+      ],
+      "winner": "for me",
+      "owner_truth": "from me",
+      "correct": false,
+      "propose_if_margin_ge_005": false,
+      "margin": 0.02079567313194275,
+      "posterior_calibration": false
+    },
+    {
+      "start": 47.65,
+      "end": 48.65,
+      "choices": [
+        "stubs set",
+        "stub said"
+      ],
+      "per_frame_log_likelihood": [
+        -0.5487009286880493,
+        -0.7770155072212219
+      ],
+      "winner": "stubs set",
+      "owner_truth": "stub said",
+      "correct": false,
+      "propose_if_margin_ge_005": true,
+      "margin": 0.2283145785331726,
+      "posterior_calibration": false
+    }
+  ]
+}

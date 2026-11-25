@@ -1,0 +1,58 @@
+LYRICS EXPERIMENT PREPARATION PACK
+Prepared 2026-10-29. Offline preparation only.
+
+STATUS
+No model downloads, inference, server changes, or production deployment were
+performed for this pack. Blank fields are deliberately unresolved, not results.
+The server is undergoing RAM testing. All unrelated work remains paused.
+
+PURPOSE
+Measure improvements in two independent problems:
+1. Extracting actual sung words and assigning accurate playback timestamps.
+2. Writing original lyrics worth setting to music.
+Do not use a creative text model to invent missing transcribed words.
+
+FIRST EXPERIMENTS AFTER THE SERVER RETURNS
+1. Confirm the hardware-test outcome and available RAM; 48 GB is currently
+   under test, not certified stable. Check normal service health before load.
+2. Inventory exact installed models/runtimes without removing anything.
+3. Use the extraction checklist to identify a small set of real source files.
+   Do not assume stored generated lyrics are correct reference transcripts.
+4. Compare existing Whisper with HeartTranscriptor on the same fixtures.
+   Add Qwen3-ASR only as the next challenger. Keep preprocessing comparisons
+   separate so changes in model and segmentation are not conflated.
+5. Compare existing Gemma 4 12B with Gemma 4 31B on short independent choruses.
+   Add Qwen3.5 27B only if the first comparison does not settle the choice.
+6. Test full songs only for promising candidates. Preserve all original drafts.
+
+RESOURCE AND SAFETY BOUNDARIES
+- Never remove installed models, tags, manifests, settings, or app dependencies.
+- One inference job at a time. Six CPU threads where the runtime supports it.
+- Verify actual GPU offload rather than trusting a GPU setting in a GUI.
+- Model file size is not total running memory. Reserve RAM for sites/services.
+- Larger text models need partial offload on 16 GB VRAM; use short context first.
+- Use isolated environments and pinned model revisions. Do not upgrade the
+  system GPU driver or runtime just to make an experimental model run without
+  separately discussing that change.
+- Do not create persistent API credentials/services as part of this preparation.
+  The earlier production songwriter GPU-service approval remains pending.
+- Keep original audio, tags, published lyrics, and current working paths intact.
+- Use the user's own recordings locally. Do not upload recordings to providers.
+- Confirm checkpoint and runtime licenses individually before deployment.
+
+READING THE RESULTS
+Automatic format checks are not creative-quality checks. ASR confidence is not
+proof of a correct lyric. A clean instrumental fixture must not acquire words.
+No lost chorus occurrences are acceptable in the trusted-text alignment path.
+Review flags should point to short suspect passages, not require reading every
+song in the library. Calibrate acceptance against known examples first.
+
+CONTENTS
+generation/: reusable writing prompts, blind-comparison plan, and scoring rubric.
+extraction/: fixture manifest, comparison plan, and runtime/license checklist.
+model-candidates.json: researched candidates, sources, and unverified conditions.
+
+This pack is a preparation artifact, not an installer or a ready-to-deploy patch.
+Actual server paths, backend flags, model digests, and measured results must be
+filled from inspection when the server returns. No command in this pack starts
+a service or changes DNS, websites, permissions, or credentials.

@@ -1,0 +1,58 @@
+START 01-mama-mire-low-cold
+/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/benchmark.py", line 56, in <module>
+    sr,data=model.convert_voice_v2(str(source),str(target),args);sf.write(out,data,sr,subtype='PCM_16')
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/seed-vc/inference_v2.py", line 53, in convert_voice_v2
+    vc_wrapper_v2 = load_v2_models(args)
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/seed-vc/inference_v2.py", line 31, in load_v2_models
+    vc_wrapper.to(device)
+  File "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1369, in to
+    return self._apply(convert)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 928, in _apply
+    module._apply(fn)
+  File "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 928, in _apply
+    module._apply(fn)
+  File "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 928, in _apply
+    module._apply(fn)
+  [Previous line repeated 4 more times]
+  File "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 955, in _apply
+    param_applied = fn(param)
+                    ^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1355, in convert
+    return t.to(
+           ^^^^^
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/benchmark.py", line 56, in <module>
+    sr,data=model.convert_voice_v2(str(source),str(target),args);sf.write(out,data,sr,subtype='PCM_16')
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/seed-vc/inference_v2.py", line 53, in convert_voice_v2
+    vc_wrapper_v2 = load_v2_models(args)
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/seed-vc/inference_v2.py", line 31, in load_v2_models
+    vc_wrapper.to(device)
+  File "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1369, in to
+    return self._apply(convert)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 928, in _apply
+    module._apply(fn)
+  File "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 928, in _apply
+    module._apply(fn)
+  File "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 928, in _apply
+    module._apply(fn)
+  [Previous line repeated 4 more times]
+  File "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 955, in _apply
+    param_applied = fn(param)
+                    ^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-11/seed-voice-trials/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1355, in convert
+    return t.to(
+           ^^^^^
+KeyboardInterrupt

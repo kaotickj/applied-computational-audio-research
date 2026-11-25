@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "assertions": 164,
+  "environment": "functions V8 with mock DOM/audio; not a browser listening test",
+  "coverage": [
+    "all three clip offsets exactly once",
+    "same source paired text",
+    "bounded seek forward/backward",
+    "pause/reset/track switch",
+    "currentTime-driven clock and animation cleanup",
+    "end handling",
+    "invalid input",
+    "raw links"
+  ],
+  "real_audio_playback_verified": false
+}

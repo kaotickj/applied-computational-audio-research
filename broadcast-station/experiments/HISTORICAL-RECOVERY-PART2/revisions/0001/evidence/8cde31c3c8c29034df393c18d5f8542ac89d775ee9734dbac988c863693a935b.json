@@ -1,0 +1,165 @@
+{
+  "recorded_utc": "2026-10-29T02:29:45.420742+00:00",
+  "status": "completed",
+  "attempts_this_authorization": 1,
+  "cpu_attempts_total": 2,
+  "first_attempt_status": "Generation returned; wrapper failed before capturing output. Preserved in parent extraction directory.",
+  "fixture": {
+    "id": "delayed-vocal",
+    "source": "/srv/gnbmedia/murkwater_blues.mp3",
+    "source_sha256": "35a15d4d1dcf4f052d7cb45243bb4adaaae99eca3c2af2b17b7665bdef738236",
+    "metadata": {
+      "format": {
+        "duration": "184.605300",
+        "tags": {
+          "title": "Murkwater Blues",
+          "artist": "kaotickj"
+        }
+      }
+    },
+    "clip": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/extraction/delayed-vocal.wav",
+    "clip_sha256": "0f00b4714403dd0f4a648407d36e379f105cb27cdc38b21bc0a98cce996abd22",
+    "original_start_seconds": 0,
+    "duration_seconds": 30,
+    "preprocessing": "16 kHz mono PCM only; original mixture; no separation, VAD, or prompts"
+  },
+  "model_revision": "918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+  "model_weight_sha256": "9e09145b687c26330da96ad2d7ca1fe542d46247700a43a3156b924a6b6e6a07",
+  "backend": "PyTorch CPU float32, eager attention, six intra-op threads / one inter-op thread; unprivileged UID 1000",
+  "wall_seconds_including_load": 18.657,
+  "generation_seconds": 15.253,
+  "termination": {
+    "exit_code": 0,
+    "timed_out": false,
+    "hard_timeout_seconds": 120,
+    "child_stopped": true
+  },
+  "peak_RSS_GiB": 4.867462158203125,
+  "exact_generated_text": "I was told murk water was a piece of land Said I could build myself a house with my own two hands",
+  "returned_native_segments": [
+    [
+      {
+        "start": 0.0,
+        "end": 30.0,
+        "tokens": [
+          50364,
+          40,
+          390,
+          1907,
+          5257,
+          74,
+          1281,
+          390,
+          257,
+          2522,
+          295,
+          2117,
+          26490,
+          286,
+          727,
+          1322,
+          2059,
+          257,
+          1782,
+          365,
+          452,
+          1065,
+          732,
+          2377
+        ],
+        "idxs": [
+          3,
+          27
+        ],
+        "text": "I was told murk water was a piece of land Said I could build myself a house with my own two hands"
+      }
+    ]
+  ],
+  "timing_limits": "One returned segment spans 0\u201330 s. Its only timestamp token is 50364 (0.00); no end timestamp or word timestamps. Transformers _retrieve_segment fallback assigns the whole window when no end segment is predicted. This does not establish that words occur at 0 s or before the user-reported ~13.6 s onset.",
+  "timestamp_implementation_evidence": "/opt/gnb-reading-voice/lib/python3.13/site-packages/transformers/models/whisper/generation_whisper.py:2071\u20132088",
+  "known_user_vocal_onset_seconds_approx": 13.6,
+  "heart_words_before_known_onset": "not assessable from this output",
+  "saved_whisper_same_fixture": {
+    "fixture": "delayed-vocal",
+    "args": [
+      "/home/kaotickj/Recovery-Batch-3/opt/gnb-whisper-vulkan-src/build/bin/whisper-cli",
+      "-m",
+      "/srv/ai/models/transcription/whisper-vulkan/ggml-large-v3-q5_0.bin",
+      "-f",
+      "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/extraction/delayed-vocal.wav",
+      "-t",
+      "6",
+      "-p",
+      "1",
+      "-dev",
+      "0",
+      "-l",
+      "en",
+      "-nf",
+      "-bs",
+      "5",
+      "-bo",
+      "5",
+      "-tp",
+      "0",
+      "-ojf",
+      "-of",
+      "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/extraction/whisper-delayed-vocal"
+    ],
+    "original_start_seconds": 0,
+    "elapsed_seconds": 2.568,
+    "exit_code": 0,
+    "peak_vram_used_bytes": 2580754432,
+    "peak_process_rss_kib": 142552,
+    "native_result_path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/extraction/whisper-delayed-vocal.json",
+    "segments": [
+      {
+        "text": " I",
+        "original_start_seconds": 0.0,
+        "original_end_seconds": 2.0
+      },
+      {
+        "text": " Was a piece of land",
+        "original_start_seconds": 17.28,
+        "original_end_seconds": 19.28
+      },
+      {
+        "text": " Said I could build myself a house with my own two hands",
+        "original_start_seconds": 21.9,
+        "original_end_seconds": 27.68
+      }
+    ]
+  },
+  "comparison": "Heart returns the opening phrase I was told murk water and the later phrases also represented by Whisper. Whisper saved I at 0\u20132 s, Was a piece of land at 17.28\u201319.28 s, and Said I could build myself a house with my own two hands at 21.9\u201327.68 s. No trusted Murkwater reference: added words are review candidates, not verified corrections; no accuracy score. Heart CPU 18.657 s versus existing Whisper Vulkan 2.568 s is a mixed-backend observation, not a controlled model-speed comparison.",
+  "preflight": {
+    "model_inference_performed": false,
+    "model_weights_loaded": false,
+    "synthetic_cpu_tensor_only": true,
+    "checks": [
+      {
+        "case": "dictionary",
+        "flat_integer_decode_input": true,
+        "actual_tokenizer_roundtrip": true,
+        "json_roundtrip": true,
+        "atomic_file_present": true,
+        "raw_survives_optional_failure": true
+      },
+      {
+        "case": "object",
+        "flat_integer_decode_input": true,
+        "actual_tokenizer_roundtrip": true,
+        "json_roundtrip": true,
+        "atomic_file_present": true,
+        "raw_survives_optional_failure": true
+      }
+    ],
+    "helper_sha256": "76febf6b60377300bc6deb6f7bed8fe87dda5000625c91ba31c1fb2b87cfb618"
+  },
+  "postcheck": {
+    "kfd_acl_matches_original": true,
+    "kfd_acl": "# file: /dev/kfd\n# owner: root\n# group: render\nuser::rw-\ngroup::rw-\nother::---\n\n",
+    "matching_processes": []
+  },
+  "raw_sequences_file": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/extraction/cpu-retry-1/heart-cpu-test-raw-tokens.json",
+  "scope_end": "Exactly one authorized retry completed. No additional inference or permission changes; all jobs stopped."
+}

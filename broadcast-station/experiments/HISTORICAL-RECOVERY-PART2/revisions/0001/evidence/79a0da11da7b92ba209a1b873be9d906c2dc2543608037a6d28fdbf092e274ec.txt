@@ -1,0 +1,15 @@
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:04<00:04,  4.89s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:05<00:00,  2.24s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:05<00:00,  2.64s/it]
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/lib/python3.13/site-packages/transformers/integrations/sdpa_attention.py:96: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:320.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/lib/python3.13/site-packages/transformers/integrations/sdpa_attention.py:96: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+baseline wordsmith
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+baseline puremids
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+baseline guitar
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+baseline repeat

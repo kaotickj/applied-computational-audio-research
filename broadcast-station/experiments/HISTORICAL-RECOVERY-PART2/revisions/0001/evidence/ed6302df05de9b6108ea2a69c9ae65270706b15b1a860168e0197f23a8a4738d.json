@@ -1,0 +1,168 @@
+{
+  "source": "/home/kaotickj/Music/Goodneigbor Blues/WhiskeyBlues.mp3",
+  "source_sha256": "1327c53f119c47809c8b023f58b4d140fd9c0977b29eae3d79b132a6aea3f1d7",
+  "title": "Whiskey Blues",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "auto",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/Documents/Codex/2026-11-17/task-2/whiskey-investigation/fixed-pipeline/test.lock",
+  "reference_text": "I came out of rock with a thief's grin on my face. A wedding ring in my pocket and a hole I can't replace. Took one look at the sky and I laughed too hard too fast. And the left turned into coffin when the ash came down and left a drumming din. I met a woman named June. She sold me a bottle of whiskey and a gun with one good tune. Baby, keep your head low and never trust a saint. She kissed a scar on my jawbone and rocked me a mile. We all got those pockets. We all got saints on dreams. Every dog in the coming world got teeth and broken dreams. So I drink to keep from shaking. I drink to keep from fear. One swallow for the living. One for the ones not here. Whiskey blues. Whiskey blues. Low tide where the mouth.\nWhiskey blues, whiskey blues—that's my way around the world goes cold. In the good times you used to, I light one more with my whiskey blues. Down by the river there was a busted up T-45 shell. Kid with a laser pistol and a story he wouldn't tell. Said his mother's in good neighbor, his father got you by pack. I gave him half my ration and said I won't give that back. And now I hear old radio through the boards in my room. A pre-war song on scratchy way cut through the rotten blues. Makes me think of my own name before the war took his back. Before I learned to love the loaded gun and hate the morning light. We all got ghosts in these pockets. We all got saints gone missing. Every dog in these back roads got hunger and its teeth. So I drank to keep from shaking. I drank to keep from fear. One swallow for the living, one for the wolves.\nI hear whiskey blues, whiskey blues. Lord, I wear them out. Whiskey blues, whiskey blues. That's my way around when the world goes cold. And the good die use. I light one more with my whiskey blues. I find my wife in a memory and house that burned to bone. I find my old reflection and it didn't look like home. So I left the glass unbroken. Let the truth sit where it fell. Some men lose their heaven. Some men make a kind of hell. Whiskey blues, with whiskey blues. Lord, I wear them out. Whiskey blues, whiskey blues. That's my way around when the world goes cold. And the good die use. I keep one more with my whiskey blues.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-18T03:46:00.657129+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "media_library_path": "",
+  "repeat_override": false,
+  "vocal_cache_dir": "/home/kaotickj/Documents/Codex/2026-11-17/task-2/whiskey-investigation/fixed-pipeline/vocals-cache",
+  "recognition_policy": {
+    "automatic_vocabulary_injection": false,
+    "context": "",
+    "track_title_used_as_prompt": false,
+    "policy": "audio_only_v1"
+  },
+  "wav": "/home/kaotickj/Documents/Codex/2026-11-17/task-2/whiskey-investigation/fixed-pipeline/vocals-cache/290817d811483eb3e1ce0042fce7b34b078feaa771f60ac57c34293699598d42/vocals.wav",
+  "decoded_duration": 336.1436875,
+  "original_wav": "/home/kaotickj/Documents/Codex/2026-11-17/task-2/whiskey-investigation/fixed-pipeline/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "1327c53f119c47809c8b023f58b4d140fd9c0977b29eae3d79b132a6aea3f1d7",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "621e953a757090c722e6ff13623ac1838db7b6aad7af1a444ff3db4044da9a6d",
+    "duration": 336.1436875,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/Documents/Codex/2026-11-17/task-2/whiskey-investigation/fixed-pipeline/vocals-cache/290817d811483eb3e1ce0042fce7b34b078feaa771f60ac57c34293699598d42/vocals.wav",
+    "cache_hit": true,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0.0,
+      "end": 112.047875,
+      "text": "I came out of rock with a thief's grin on my face. A wedding ring in my pocket and a hole I can't replace. Took one look at the sky and I laughed too hard too fast. And the left turned into coffin when the ash came down and left a drumming din. I met a woman named June. She sold me a bottle of whiskey and a gun with one good tune. Baby, keep your head low and never trust a saint. She kissed a scar on my jawbone and rocked me a mile. We all got those pockets. We all got saints on dreams. Every dog in the coming world got teeth and broken dreams. So I drink to keep from shaking. I drink to keep from fear. One swallow for the living. One for the ones not here. Whiskey blues. Whiskey blues. Low tide where the mouth.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Automatic contiguous ASR processing window, not a verified vocal region."
+      }
+    },
+    {
+      "start": 112.047875,
+      "end": 224.09575,
+      "text": "Whiskey blues, whiskey blues—that's my way around the world goes cold. In the good times you used to, I light one more with my whiskey blues. Down by the river there was a busted up T-45 shell. Kid with a laser pistol and a story he wouldn't tell. Said his mother's in good neighbor, his father got you by pack. I gave him half my ration and said I won't give that back. And now I hear old radio through the boards in my room. A pre-war song on scratchy way cut through the rotten blues. Makes me think of my own name before the war took his back. Before I learned to love the loaded gun and hate the morning light. We all got ghosts in these pockets. We all got saints gone missing. Every dog in these back roads got hunger and its teeth. So I drank to keep from shaking. I drank to keep from fear. One swallow for the living, one for the wolves.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Automatic contiguous ASR processing window, not a verified vocal region."
+      }
+    },
+    {
+      "start": 224.09575,
+      "end": 336.1436875,
+      "text": "I hear whiskey blues, whiskey blues. Lord, I wear them out. Whiskey blues, whiskey blues. That's my way around when the world goes cold. And the good die use. I light one more with my whiskey blues. I find my wife in a memory and house that burned to bone. I find my old reflection and it didn't look like home. So I left the glass unbroken. Let the truth sit where it fell. Some men lose their heaven. Some men make a kind of hell. Whiskey blues, with whiskey blues. Lord, I wear them out. Whiskey blues, whiskey blues. That's my way around when the world goes cold. And the good die use. I keep one more with my whiskey blues.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Automatic contiguous ASR processing window, not a verified vocal region."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start_sample": 0,
+      "end_sample": 1792766,
+      "start": 0.0,
+      "end": 112.047875,
+      "text": "I came out of rock with a thief's grin on my face. A wedding ring in my pocket and a hole I can't replace. Took one look at the sky and I laughed too hard too fast. And the left turned into coffin when the ash came down and left a drumming din. I met a woman named June. She sold me a bottle of whiskey and a gun with one good tune. Baby, keep your head low and never trust a saint. She kissed a scar on my jawbone and rocked me a mile. We all got those pockets. We all got saints on dreams. Every dog in the coming world got teeth and broken dreams. So I drink to keep from shaking. I drink to keep from fear. One swallow for the living. One for the ones not here. Whiskey blues. Whiskey blues. Low tide where the mouth.",
+      "raw_text": "language English<asr_text>I came out of rock with a thief's grin on my face. A wedding ring in my pocket and a hole I can't replace. Took one look at the sky and I laughed too hard too fast. And the left turned into coffin when the ash came down and left a drumming din. I met a woman named June. She sold me a bottle of whiskey and a gun with one good tune. Baby, keep your head low and never trust a saint. She kissed a scar on my jawbone and rocked me a mile. We all got those pockets. We all got saints on dreams. Every dog in the coming world got teeth and broken dreams. So I drink to keep from shaking. I drink to keep from fear. One swallow for the living. One for the ones not here. Whiskey blues. Whiskey blues. Low tide where the mouth.",
+      "language": "English",
+      "original_offset_seconds": 0.0,
+      "coordinates": "source_audio_seconds",
+      "raw_capture_directory": "/home/kaotickj/Documents/Codex/2026-11-17/task-2/whiskey-investigation/fixed-pipeline/attempts/qwen-asr-rocm/qwen-asr-window-000",
+      "evidence": {
+        "kind": "operator_selected",
+        "source": "Contiguous processing window; not detected vocals."
+      },
+      "flags": [],
+      "raw_repetition": null,
+      "generated_token_count": 179,
+      "termination": "eos",
+      "automatically_vocal_verified": false
+    },
+    {
+      "start_sample": 1792766,
+      "end_sample": 3585532,
+      "start": 112.047875,
+      "end": 224.09575,
+      "text": "Whiskey blues, whiskey blues—that's my way around the world goes cold. In the good times you used to, I light one more with my whiskey blues. Down by the river there was a busted up T-45 shell. Kid with a laser pistol and a story he wouldn't tell. Said his mother's in good neighbor, his father got you by pack. I gave him half my ration and said I won't give that back. And now I hear old radio through the boards in my room. A pre-war song on scratchy way cut through the rotten blues. Makes me think of my own name before the war took his back. Before I learned to love the loaded gun and hate the morning light. We all got ghosts in these pockets. We all got saints gone missing. Every dog in these back roads got hunger and its teeth. So I drank to keep from shaking. I drank to keep from fear. One swallow for the living, one for the wolves.",
+      "raw_text": "language English<asr_text>Whiskey blues, whiskey blues—that's my way around the world goes cold. In the good times you used to, I light one more with my whiskey blues. Down by the river there was a busted up T-45 shell. Kid with a laser pistol and a story he wouldn't tell. Said his mother's in good neighbor, his father got you by pack. I gave him half my ration and said I won't give that back. And now I hear old radio through the boards in my room. A pre-war song on scratchy way cut through the rotten blues. Makes me think of my own name before the war took his back. Before I learned to love the loaded gun and hate the morning light. We all got ghosts in these pockets. We all got saints gone missing. Every dog in these back roads got hunger and its teeth. So I drank to keep from shaking. I drank to keep from fear. One swallow for the living, one for the wolves.",
+      "language": "English",
+      "original_offset_seconds": 112.047875,
+      "coordinates": "source_audio_seconds",
+      "raw_capture_directory": "/home/kaotickj/Documents/Codex/2026-11-17/task-2/whiskey-investigation/fixed-pipeline/attempts/qwen-asr-rocm/qwen-asr-window-001",
+      "evidence": {
+        "kind": "operator_selected",
+        "source": "Contiguous processing window; not detected vocals."
+      },
+      "flags": [],
+      "raw_repetition": null,
+      "generated_token_count": 203,
+      "termination": "eos",
+      "automatically_vocal_verified": false
+    },
+    {
+      "start_sample": 3585532,
+      "end_sample": 5378299,
+      "start": 224.09575,
+      "end": 336.1436875,
+      "text": "I hear whiskey blues, whiskey blues. Lord, I wear them out. Whiskey blues, whiskey blues. That's my way around when the world goes cold. And the good die use. I light one more with my whiskey blues. I find my wife in a memory and house that burned to bone. I find my old reflection and it didn't look like home. So I left the glass unbroken. Let the truth sit where it fell. Some men lose their heaven. Some men make a kind of hell. Whiskey blues, with whiskey blues. Lord, I wear them out. Whiskey blues, whiskey blues. That's my way around when the world goes cold. And the good die use. I keep one more with my whiskey blues.",
+      "raw_text": "language English<asr_text>I hear whiskey blues, whiskey blues. Lord, I wear them out. Whiskey blues, whiskey blues. That's my way around when the world goes cold. And the good die use. I light one more with my whiskey blues. I find my wife in a memory and house that burned to bone. I find my old reflection and it didn't look like home. So I left the glass unbroken. Let the truth sit where it fell. Some men lose their heaven. Some men make a kind of hell. Whiskey blues, with whiskey blues. Lord, I wear them out. Whiskey blues, whiskey blues. That's my way around when the world goes cold. And the good die use. I keep one more with my whiskey blues.",
+      "language": "English",
+      "original_offset_seconds": 224.09575,
+      "coordinates": "source_audio_seconds",
+      "raw_capture_directory": "/home/kaotickj/Documents/Codex/2026-11-17/task-2/whiskey-investigation/fixed-pipeline/attempts/qwen-asr-rocm/qwen-asr-window-002",
+      "evidence": {
+        "kind": "operator_selected",
+        "source": "Contiguous processing window; not detected vocals."
+      },
+      "flags": [],
+      "raw_repetition": null,
+      "generated_token_count": 157,
+      "termination": "eos",
+      "automatically_vocal_verified": false
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "official_sources": [
+    "https://ai.google.dev/gemma/docs/capabilities/audio",
+    "https://ai.google.dev/gemma/docs/core/model_card_4"
+  ],
+  "checked_utc": "2026-11-02",
+  "documented_models": [
+    "google/gemma-4-E2B-it",
+    "google/gemma-4-E4B-it",
+    "google/gemma-4-12B-it"
+  ],
+  "clip_limit_seconds": 30,
+  "documented_transformers_requirement": ">=5.10.1",
+  "example_weight_download_gb_approx": 10.2,
+  "local_checked_heart_runtime_transformers": "4.57.3",
+  "local_checked_ctc_qwen_runtime_transformers": "4.57.6",
+  "status": "deferred: no new weights/runtime installed, no model call, no paid services or APIs or external audio uploads",
+  "limitations": "Documented ASR support is not demonstrated singing quality or supplied-text forced alignment. Existing writer GGUF/Ollama weights are not assumed audio-capable."
+}

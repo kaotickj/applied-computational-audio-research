@@ -1,0 +1,51 @@
+{
+  "recorded_utc": "2026-11-02T00:50:25.183421+00:00",
+  "status": "BOUNDED_PILOT_COMPLETE_NOT_DEPLOYED",
+  "stages": [
+    {
+      "stage": "A Heart original vs separated",
+      "calls": 6,
+      "model_seconds": 142.25072772400017
+    },
+    {
+      "stage": "B Qwen ASR/context and fixed-text alignment",
+      "calls": 6,
+      "model_seconds": 48.099073666999175
+    }
+  ],
+  "backend": "CPU FP32, six threads, serial",
+  "gpu_inference_calls": 0,
+  "model_downloads": 0,
+  "source_changes": [],
+  "installed_app_changes": 0,
+  "publication_changes": 0,
+  "owner_acceptance": "OWNER-TOLD-ONSET-20261102.json",
+  "provenance_answer": "Known owner-corrected lyrics supplied to Qwen3-ForcedAligner-0.6B with original0–30s audio. No crop/onset estimate/vocabulary hint. Raw14240ms before acceptance; first timestamp not repaired. This is alignment, not unknown-lyrics recognition.",
+  "remaining_quality_limits": [
+    "Qwen zero-duration own rejects complete timed result; other later boundaries unreviewed",
+    "Full-intro CTC still early; successful crop was manually chosen",
+    "All recognizers hallucinated on tested instrumental; short Qwen You. bypasses repetition guard",
+    "Small corrected-name WER improvement is not a general quality claim"
+  ],
+  "development_patch": "development-candidate.patch",
+  "software_tests": {
+    "tests": 65,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "preview_tests": "PREVIEW-TEST-RECEIPT.json",
+  "multimedia_block": "QMediaPlayer initializes; QAudioOutput construction stalls after sandbox PipeWire/PulseAudio Operation not permitted. Bounded probe terminated. No permission bypass; packaged multimedia/UI validation remains unverified.",
+  "task_state": {
+    "recorded_utc": "2026-11-02T00:49:38.992612+00:00",
+    "recorded_worker_pids_still_exist": [],
+    "running_pilot_workers": [],
+    "shared_lock_inode": 10,
+    "shared_lock_holders_count": 0,
+    "shared_lock_mutated_or_acquired": false,
+    "task_workers_stopped": true
+  },
+  "next_proposal_only": "Bounded supplied-text Qwen-guided onset/window to CTC comparison, preserving lead-in and held-out quiet-vocal/instrumental controls; not run. Add window review UI only after evidence; preserve explicit publication gates.",
+  "subsequent_authorized_stage": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-c-minute/COMPLETION-CHECKPOINT.json",
+  "current_code_checkpoint": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/CODE-CHECKPOINT.json"
+}

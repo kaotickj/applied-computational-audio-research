@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "status": "prepared_not_executed",
+  "purpose": "Blind low-cost original lyric generation pilot",
+  "execution_gate": "Wait for the user's server readiness after the remaining Memtest passes. This preparation does not authorize deployment or change server state.",
+  "prohibitions": [
+    "No installed-model removal",
+    "No downloads while server is offline",
+    "No fabricated outputs or scores"
+  ],
+  "hardware": {
+    "os": "Debian",
+    "cpu": "Ryzen 5, 6 cores / 12 threads",
+    "cpu_threads": 6,
+    "system_ram_gb": 48,
+    "gpu": "AMD RX 7600 XT",
+    "vram_gb": 16,
+    "concurrent_jobs": 1,
+    "ram_validation_status": "48 GB reported, Memtest still running; verify before use"
+  },
+  "models": [
+    {
+      "id": "incumbent",
+      "tag": "gemma4:12b-it-q8_0",
+      "digest": null,
+      "availability": "Previously installed; verify after server returns"
+    },
+    {
+      "id": "challenger",
+      "tag": "gemma4:31b-it-q4_K_M",
+      "alternative_tag": "gemma4:31b-it-qat",
+      "digest": null,
+      "availability": "Not verified locally; choose one quantization and freeze it before comparisons",
+      "memory_note": "Partial offload expected; artifact is about 19\u201320 GB before runtime overhead"
+    },
+    {
+      "id": "conditional_challenger",
+      "tag": "qwen3.5:27b-q4_K_M",
+      "digest": null,
+      "availability": "Only extend if the first pair yields no acceptable candidate or remains inconclusive",
+      "memory_note": "About 17 GB artifact; reserve runtime/cache headroom and use partial offload as needed"
+    }
+  ],
+  "runtime_to_freeze_before_execution": {
+    "backend_and_version": null,
+    "chat_template_identity": null,
+    "thinking_mode": null,
+    "context_tokens_proposed": 4096,
+    "context_tokens_max_initial": 8192,
+    "gpu_layers": null,
+    "gpu_backend": null,
+    "temperature": null,
+    "top_p": null,
+    "top_k": null,
+    "min_p": null,
+    "presence_penalty": null,
+    "repetition_penalty": null,
+    "max_output_tokens": null,
+    "note": "Null means unknown, not a default. Record model-supported settings before running. Use fresh contexts. Confirm intended refrain repetition is not suppressed. Do not apply Qwen3 /nothink text as a Qwen3.5 switch."
+  },
+  "stage_1": {
+    "brief": "B1",
+    "workflow": "03-chorus-candidate.txt",
+    "models": [
+      "incumbent",
+      "challenger"
+    ],
+    "candidates_per_model": 3,
+    "total_initial_generation_calls": 6,
+    "candidate_slots": [
+      {
+        "angle": 1,
+        "seed": 101
+      },
+      {
+        "angle": 2,
+        "seed": 202
+      },
+      {
+        "angle": 3,
+        "seed": 303
+      }
+    ],
+    "seed_note": "Proposed seed labels, not completed runs. Log actual seed support; identical seeds across models do not imply identical randomness.",
+    "blind_ids_to_assign_after_shuffle": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06"
+    ],
+    "blind_key": null,
+    "selection": "Human blind review using isolated-chorus rubric; retain all outputs and record acceptance rate plus median scores, not just best sample.",
+    "conditional_extension": {
+      "model": "conditional_challenger",
+      "additional_calls": 3,
+      "blind_ids": [
+        "C07",
+        "C08",
+        "C09"
+      ],
+      "trigger": "No acceptable refrain from initial pair, or unresolved tradeoff justifies another family; not automatic."
+    }
+  },
+  "stage_2": {
+    "finalists": null,
+    "finalist_count": 2,
+    "briefs": [
+      "B1",
+      "B2",
+      "B3"
+    ],
+    "brief_note": "B3 is an optional separate metal transfer track. If omitted, run four core blues songs and report four, not six; do not pool metal and blues into a misleading single quality claim.",
+    "initial_song_count_if_all_briefs_used": 6,
+    "workflow": "02-one-shot-baseline.txt",
+    "proposed_seeds_by_brief": {
+      "B1": 401,
+      "B2": 402,
+      "B3": 403
+    },
+    "blind_ids_to_assign_after_shuffle": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06"
+    ],
+    "blind_key": null,
+    "acceptance": "06-blind-rubric.txt full-song pilot gate and a human genre-appropriate sing-through",
+    "workflow_ablation": {
+      "status": "optional_separately_budgeted_not_part_of_six_song_baseline",
+      "reason": "Do not confound model selection with workflow differences or silently double generation cost.",
+      "steps": [
+        "For one selected finalist and brief, expand a human-selected chorus using 04-verses-around-refrain.txt",
+        "Compare blind against that model's one-shot song",
+        "If a specific repairable defect remains, use 05-narrow-edit.txt for one round and compare before/after blind",
+        "Keep original if edits do not improve preference"
+      ]
+    }
+  },
+  "per_run_record_fields": [
+    "blind_id",
+    "private_model_id",
+    "exact_model_digest",
+    "quantization",
+    "prompt_file_and_substitutions",
+    "seed",
+    "runtime_settings",
+    "start_time",
+    "elapsed_seconds",
+    "prompt_tokens",
+    "output_tokens",
+    "tokens_per_second",
+    "peak_ram",
+    "peak_vram",
+    "completion_or_timeout",
+    "raw_output",
+    "human_ratings",
+    "pairwise_preference",
+    "quoted_defects",
+    "acceptance"
+  ],
+  "results": [],
+  "interpretation": "Small directional pilot, not statistical proof or a general songwriting leaderboard. No generation, server test, download, or quality result has been performed by preparing this pack."
+}

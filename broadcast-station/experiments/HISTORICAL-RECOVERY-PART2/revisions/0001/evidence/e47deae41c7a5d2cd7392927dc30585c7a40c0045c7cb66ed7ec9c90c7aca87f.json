@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0039-magnolia-broke-my-heart-in-goodneighbor.mp3",
+  "source_sha256": "d8c53576a43d9338b4cb20cf9be07fa19f01c8372d53025c7b25a25e45f90882",
+  "title": "Magnolia Broke My Heart in Goodneighbor",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "I came down a good neighbor with dust upon my boots. Had a pocket full of caps. And a head full of bad news. Then Magnolia started singing under that third rail light. Lord, she looked across the room and she ruined me that night. Oh, Magnolia. Magnolia! What the hell you do to me? You broke my heart, my pride, my will, and damn near broke my knee. I've been shot at by super mutants. I fought death clause in the dark, but nothing in the commonwealth. It's harder than a broken heart. I bought her drinks with bottle caps. I told her I was tough. She smiled that little sideways smile. Lord, that should have been enough. But I followed her like a fool. Through the neon and the smoke. She took my soul, my last damn cap. And left me with this joke. Oh, Magnolia. Magnolia, you sweet, sweet wasteland queen, you turn this hardened survivor into something sad and mean. I've crawled through radioactive storms. I slept out in the rain, but I'd walk straight through the glowing sea. Just to hear you sing again. I'm sorry. I'm sorry. Hancock said, son, forget her. The bartender poured me right. Every time that woman sings, I swear I damn near die. So here's to all the lonely fools who thought that love was smart. In the Commonwealth, the bombs ain't gone. They're just falling in your heart. Oh, Magnolia. Magnolia. You know exactly what you did. You broke my heart in Good Neighbor, and then you hid behind that grin. So pour me one more dirty drink, and let the old world in. Cause I'd give every cap I've got to let you break it all again. Yeah, I survived the bomb. I survived the raider. I survived the damn institute. Oh, my. Quiet and defeated. But Magnolia. Lord, have mercy. That woman broke my heart.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T02:35:51.742758+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/d8c53576a43d9338b4cb20cf9be07fa19f01c8372d53025c7b25a25e45f90882/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/d8c53576a43d9338b4cb20cf9be07fa19f01c8372d53025c7b25a25e45f90882/vocals-cache/5801982334c8f00d81e01555c9e4570fed7007c8ff8f96402780854df8b9e32f/vocals.wav",
+  "decoded_duration": 428.85225,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/d8c53576a43d9338b4cb20cf9be07fa19f01c8372d53025c7b25a25e45f90882/vocals-cache/5801982334c8f00d81e01555c9e4570fed7007c8ff8f96402780854df8b9e32f/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/d8c53576a43d9338b4cb20cf9be07fa19f01c8372d53025c7b25a25e45f90882/runs/aceff50125b542aaba82a1b9b7dce075/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "d8c53576a43d9338b4cb20cf9be07fa19f01c8372d53025c7b25a25e45f90882",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "66c3ea404af4aeecf5040f47937acc0ceddd25b4f49f30a3900bc4972dbdc244",
+    "duration": 428.85225,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/d8c53576a43d9338b4cb20cf9be07fa19f01c8372d53025c7b25a25e45f90882/vocals-cache/5801982334c8f00d81e01555c9e4570fed7007c8ff8f96402780854df8b9e32f/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 428.85225,
+      "text": "I came down a good neighbor with dust upon my boots. Had a pocket full of caps. And a head full of bad news. Then Magnolia started singing under that third rail light. Lord, she looked across the room and she ruined me that night. Oh, Magnolia. Magnolia! What the hell you do to me? You broke my heart, my pride, my will, and damn near broke my knee. I've been shot at by super mutants. I fought death clause in the dark, but nothing in the commonwealth. It's harder than a broken heart. I bought her drinks with bottle caps. I told her I was tough. She smiled that little sideways smile. Lord, that should have been enough. But I followed her like a fool. Through the neon and the smoke. She took my soul, my last damn cap. And left me with this joke. Oh, Magnolia. Magnolia, you sweet, sweet wasteland queen, you turn this hardened survivor into something sad and mean. I've crawled through radioactive storms. I slept out in the rain, but I'd walk straight through the glowing sea. Just to hear you sing again. I'm sorry. I'm sorry. Hancock said, son, forget her. The bartender poured me right. Every time that woman sings, I swear I damn near die. So here's to all the lonely fools who thought that love was smart. In the Commonwealth, the bombs ain't gone. They're just falling in your heart. Oh, Magnolia. Magnolia. You know exactly what you did. You broke my heart in Good Neighbor, and then you hid behind that grin. So pour me one more dirty drink, and let the old world in. Cause I'd give every cap I've got to let you break it all again. Yeah, I survived the bomb. I survived the raider. I survived the damn institute. Oh, my. Quiet and defeated. But Magnolia. Lord, have mercy. That woman broke my heart.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 428.85225,
+      "text": "I came down a good neighbor with dust upon my boots. Had a pocket full of caps. And a head full of bad news. Then Magnolia started singing under that third rail light. Lord, she looked across the room and she ruined me that night. Oh, Magnolia. Magnolia! What the hell you do to me? You broke my heart, my pride, my will, and damn near broke my knee. I've been shot at by super mutants. I fought death clause in the dark, but nothing in the commonwealth. It's harder than a broken heart. I bought her drinks with bottle caps. I told her I was tough. She smiled that little sideways smile. Lord, that should have been enough. But I followed her like a fool. Through the neon and the smoke. She took my soul, my last damn cap. And left me with this joke. Oh, Magnolia. Magnolia, you sweet, sweet wasteland queen, you turn this hardened survivor into something sad and mean. I've crawled through radioactive storms. I slept out in the rain, but I'd walk straight through the glowing sea. Just to hear you sing again. I'm sorry. I'm sorry. Hancock said, son, forget her. The bartender poured me right. Every time that woman sings, I swear I damn near die. So here's to all the lonely fools who thought that love was smart. In the Commonwealth, the bombs ain't gone. They're just falling in your heart. Oh, Magnolia. Magnolia. You know exactly what you did. You broke my heart in Good Neighbor, and then you hid behind that grin. So pour me one more dirty drink, and let the old world in. Cause I'd give every cap I've got to let you break it all again. Yeah, I survived the bomb. I survived the raider. I survived the damn institute. Oh, my. Quiet and defeated. But Magnolia. Lord, have mercy. That woman broke my heart.",
+      "raw_text": "I came down a good neighbor with dust upon my boots. Had a pocket full of caps. And a head full of bad news. Then Magnolia started singing under that third rail light. Lord, she looked across the room and she ruined me that night. Oh, Magnolia. Magnolia! What the hell you do to me? You broke my heart, my pride, my will, and damn near broke my knee. I've been shot at by super mutants. I fought death clause in the dark, but nothing in the commonwealth. It's harder than a broken heart. I bought her drinks with bottle caps. I told her I was tough. She smiled that little sideways smile. Lord, that should have been enough. But I followed her like a fool. Through the neon and the smoke. She took my soul, my last damn cap. And left me with this joke. Oh, Magnolia. Magnolia, you sweet, sweet wasteland queen, you turn this hardened survivor into something sad and mean. I've crawled through radioactive storms. I slept out in the rain, but I'd walk straight through the glowing sea. Just to hear you sing again. I'm sorry. I'm sorry. Hancock said, son, forget her. The bartender poured me right. Every time that woman sings, I swear I damn near die. So here's to all the lonely fools who thought that love was smart. In the Commonwealth, the bombs ain't gone. They're just falling in your heart. Oh, Magnolia. Magnolia. You know exactly what you did. You broke my heart in Good Neighbor, and then you hid behind that grin. So pour me one more dirty drink, and let the old world in. Cause I'd give every cap I've got to let you break it all again. Yeah, I survived the bomb. I survived the raider. I survived the damn institute. Oh, my. Quiet and defeated. But Magnolia. Lord, have mercy. That woman broke my heart.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

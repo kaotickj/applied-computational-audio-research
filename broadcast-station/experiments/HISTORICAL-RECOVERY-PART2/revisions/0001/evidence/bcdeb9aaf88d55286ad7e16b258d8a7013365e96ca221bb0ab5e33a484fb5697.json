@@ -1,0 +1,93 @@
+{
+  "updated_utc": "2026-10-29T20:38:24.646230+00:00",
+  "models": [
+    {
+      "model": "HeartMuLa/HeartTranscriptor-oss",
+      "role": "first extraction challenger",
+      "official_source": "https://huggingface.co/HeartMuLa/HeartTranscriptor-oss",
+      "license": "Apache-2.0",
+      "planned": true,
+      "download_status": "downloaded; upstream hashes verified",
+      "actual_path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+      "loading_tested": true,
+      "quality_status": "Murkwater owner correction recorded: I was told \u2192 They told me; murk water \u2192 Murkwater. Remaining words confirmed on this fixture only; no word timing or general quality acceptance.",
+      "runtime": "/opt/gnb-reading-voice/bin/python; Torch 2.10.0+rocm7.1; Transformers 4.57.3",
+      "blocker": "GPU native crash remains unresolved; original device ACL remains restored. CPU transcription works on one short fixture; timing accuracy and broader quality remain unvalidated. No further tests queued.",
+      "revision": "918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+      "quantization": "unquantized Safetensors; repository dtype float32",
+      "weight_sha256": {
+        "model.safetensors": "9e09145b687c26330da96ad2d7ca1fe542d46247700a43a3156b924a6b6e6a07"
+      },
+      "loading_scope": "CPU weights and one complete CPU transcription verified; GPU transcription remains unsuccessful.",
+      "gpu_test_status": "Tiny FP32/FP16 ROCm tensor probe passed; first actual transcription crashed with exit 139; zero completed fixture outputs",
+      "gpu_test_receipt": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/extraction/heart-gpu-receipt.json",
+      "cpu_test_status": "Single explicitly authorized retry: completed, exit 0, 18.657 s including load; CPU float32, six threads; raw tokens saved before decoding.",
+      "cpu_test_receipt": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/extraction/cpu-retry-1/heart-cpu-test-receipt.json",
+      "initial_cpu_capture_failure_receipt": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/extraction/heart-cpu-test-receipt.json",
+      "cpu_completed_inference": true,
+      "owner_lexical_reference": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/extraction/cpu-retry-1/owner-lexical-reference.json",
+      "negative_control_receipt": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/extraction/cpu-instrumental-1/heart-cpu-test-receipt.json",
+      "negative_control_status": "Single Smoky Blues original 30\u201360 s CPU test: completed, exit 0, 49.099 s including load.",
+      "negative_control_empty_transcript": false,
+      "negative_control_finding": "Repeated oh vocalizations hallucinated on the owner-confirmed instrumental fixture; this negative control failed. No broader quality claim.",
+      "commercial_comparison_receipt": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/live-radio-diagnostic-20261029/next-quality-pilot/commercial-control/heart-pair-20261029T203519Z/pair-receipt.json",
+      "commercial_comparison_status": "Two original0\u201330s CPU FP32 six-thread calls completed: commercial25.903s; MurkwaterBlues17.820s. Commercial reference unverified; Murkwater repeats opening/proper-name error. Both have whole-window segment only, no word offsets. No general quality acceptance."
+    },
+    {
+      "model": "Qwen/Qwen3-ASR-1.7B",
+      "role": "optional extraction challenger",
+      "official_source": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B",
+      "license": "Apache-2.0",
+      "planned": true,
+      "download_status": "not downloaded; deferred",
+      "actual_path": null,
+      "loading_tested": false,
+      "quality_status": "not tested",
+      "runtime": null,
+      "blocker": null,
+      "revision": "7278e1e70fe206f11671096ffdd38061171dd6e5",
+      "quantization": "unquantized Safetensors; runtime dtype unverified",
+      "weight_sha256": {
+        "model-00001-of-00002.safetensors": "a4cd1f1a04d90b757dc7f7dd26254e69a013b19e80efe590a83c6a3bde8608d6",
+        "model-00002-of-00002.safetensors": "6e0b9d9e09e2e0238e7ef3cc8a484ab387e91b90f1900bedf88bc92d7929ccfc"
+      }
+    },
+    {
+      "model": "gemma4:31b-it-q4_K_M",
+      "role": "first writing challenger",
+      "official_source": "https://ollama.com/library/gemma4:31b-it-q4_K_M",
+      "license": "Apache-2.0",
+      "planned": true,
+      "download_status": "downloaded; SHA256 verified; text weights only",
+      "actual_path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/gemma4-31b-it-q4_K_M/sha256-cd20f2b3f2e30239023189c04e65754b0cc7c38959665ac727461ee470df16cf",
+      "loading_tested": true,
+      "quality_status": "Initial three-angle screen invalid for complete-chorus ranking; one corrected refrain completed normally; human quality acceptance pending",
+      "runtime": "existing llama.cpp Vulkan server 0.7.0-dev, build 1, commit 620d2225c",
+      "blocker": null,
+      "revision": "sha256:17ba34c06c801ba22f6047bab21ced9429c6d43e0e42ecf339b0f3e5a61e8d97",
+      "weight_sha256": "sha256:cd20f2b3f2e30239023189c04e65754b0cc7c38959665ac727461ee470df16cf",
+      "quantization": "Q4_K_M",
+      "test_receipt": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/writing-private/31b/receipt.json",
+      "corrected_test_receipt": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/writing-correction-private/31b/receipt.json"
+    },
+    {
+      "model": "qwen3.5:27b-q4_K_M",
+      "role": "optional writing challenger",
+      "official_source": "https://ollama.com/library/qwen3.5:27b-q4_K_M",
+      "license": "Apache-2.0",
+      "planned": true,
+      "download_status": "not downloaded; deferred",
+      "actual_path": null,
+      "loading_tested": false,
+      "quality_status": "not tested",
+      "runtime": null,
+      "blocker": null,
+      "revision": "sha256:64ae5b1d651fb2709d5928ccb8dcfb4bb2cc9c2c8001ac34497e36a6cf905b59",
+      "weight_sha256": "sha256:c7e0e920a0948849beb7074d8368cbd5ac6825fcd1f2450cf851276325d8a6a5",
+      "quantization": "Q4_K_M"
+    }
+  ],
+  "installed_models_policy": "retain all",
+  "central_store": "/srv/ai/models",
+  "staging_note": "New experiment weights remain at their actual workspace paths; no app selection or Ollama registration changed."
+}

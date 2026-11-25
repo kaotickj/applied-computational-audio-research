@@ -1,0 +1,24 @@
+{
+  "model_inference_performed": false,
+  "model_weights_loaded": false,
+  "synthetic_cpu_tensor_only": true,
+  "checks": [
+    {
+      "case": "dictionary",
+      "flat_integer_decode_input": true,
+      "actual_tokenizer_roundtrip": true,
+      "json_roundtrip": true,
+      "atomic_file_present": true,
+      "raw_survives_optional_failure": true
+    },
+    {
+      "case": "object",
+      "flat_integer_decode_input": true,
+      "actual_tokenizer_roundtrip": true,
+      "json_roundtrip": true,
+      "atomic_file_present": true,
+      "raw_survives_optional_failure": true
+    }
+  ],
+  "helper_sha256": "76febf6b60377300bc6deb6f7bed8fe87dda5000625c91ba31c1fb2b87cfb618"
+}

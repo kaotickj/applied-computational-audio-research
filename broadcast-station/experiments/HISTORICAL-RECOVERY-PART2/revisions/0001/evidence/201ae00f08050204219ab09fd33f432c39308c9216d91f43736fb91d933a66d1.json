@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0013-caps-ain-t-buying-love.mp3",
+  "source_sha256": "f5cdd5f5ac73f9e77cf95ecdf5850f5c59dae1e1579b1e0fb2fa8725083b4390",
+  "title": "Caps Ain't Buying Love",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "Well, I woke up this morning with a red storm on my door. Woke up this morning. With a red storm on my door, my caps were on the table, but I couldn't buy no more. I got a Rossi-O rifle and I'm holding my shoe. Got a Rossi-O rifle. And a hole in my shoe. Death clock took my dinner. Now what am I supposed to do? I walked down a good neighbor with the rain coming down. Walked down a good neighbor with the rain coming down. That neon was shining like a last light in town. Caps ain't by love. Whiskey can't buy peace. Caps ain't by love. Whiskey can't buy a peace, but give me one more bottle, and I'll worry about that little peace. I met a girl in Diamond City. She had fire in her eyes. Met a girl in Diamond City. She had fire in her eyes. She said, you look like trouble. I said, baby, there's no surprise. She had a pistol on her hip. and a cigarette in her hand. Had a pistol on her hip and a cigarette in her hand. She said, you're looking for salvation. You better leave this land. Brotherhood bird flew overhead, shaking dust from the sky. Brotherhood bird flew overhead, shaking dust from the sky. I heard somebody whisper. Better move before you die. Cane came walking down the road with a smile like broken glass. Cane came walking down the road with a smile like broken glass. I reached for my old six shooter. He said, Fran, just let me pass. I ain't looking for a hero. I ain't looking for a clown. Just trying to keep my boots on and keep my body in the ground. Every town's got a secret. Every rose has a price, and every soul in the Commonwealth knows somebody who ain't nice. Caps ain't buying love, and whiskey can't buy peace. Caps ain't buying love, and whiskey can't buy peace. But give me one more bottle, and let that wasteland rest in peace. So if you see me walk when the sun goes down. If you see me walking when the sun goes down, don't ask where I'm going, baby. I'm just looking for another time.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T08:07:45.763598+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/f5cdd5f5ac73f9e77cf95ecdf5850f5c59dae1e1579b1e0fb2fa8725083b4390/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/f5cdd5f5ac73f9e77cf95ecdf5850f5c59dae1e1579b1e0fb2fa8725083b4390/vocals-cache/953e1f6db76d04c008cb482712b95d43821260ff392123eb70ca943203cff6d6/vocals.wav",
+  "decoded_duration": 320.5485625,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/f5cdd5f5ac73f9e77cf95ecdf5850f5c59dae1e1579b1e0fb2fa8725083b4390/vocals-cache/953e1f6db76d04c008cb482712b95d43821260ff392123eb70ca943203cff6d6/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/f5cdd5f5ac73f9e77cf95ecdf5850f5c59dae1e1579b1e0fb2fa8725083b4390/runs/8181d9b1ad7f447dada2a083f3199eed/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "f5cdd5f5ac73f9e77cf95ecdf5850f5c59dae1e1579b1e0fb2fa8725083b4390",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "f4ed779d3a8a242e0906323accd07d7417de858accd3950a88e7021b6c9414ed",
+    "duration": 320.5485625,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/f5cdd5f5ac73f9e77cf95ecdf5850f5c59dae1e1579b1e0fb2fa8725083b4390/vocals-cache/953e1f6db76d04c008cb482712b95d43821260ff392123eb70ca943203cff6d6/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 320.5485625,
+      "text": "Well, I woke up this morning with a red storm on my door. Woke up this morning. With a red storm on my door, my caps were on the table, but I couldn't buy no more. I got a Rossi-O rifle and I'm holding my shoe. Got a Rossi-O rifle. And a hole in my shoe. Death clock took my dinner. Now what am I supposed to do? I walked down a good neighbor with the rain coming down. Walked down a good neighbor with the rain coming down. That neon was shining like a last light in town. Caps ain't by love. Whiskey can't buy peace. Caps ain't by love. Whiskey can't buy a peace, but give me one more bottle, and I'll worry about that little peace. I met a girl in Diamond City. She had fire in her eyes. Met a girl in Diamond City. She had fire in her eyes. She said, you look like trouble. I said, baby, there's no surprise. She had a pistol on her hip. and a cigarette in her hand. Had a pistol on her hip and a cigarette in her hand. She said, you're looking for salvation. You better leave this land. Brotherhood bird flew overhead, shaking dust from the sky. Brotherhood bird flew overhead, shaking dust from the sky. I heard somebody whisper. Better move before you die. Cane came walking down the road with a smile like broken glass. Cane came walking down the road with a smile like broken glass. I reached for my old six shooter. He said, Fran, just let me pass. I ain't looking for a hero. I ain't looking for a clown. Just trying to keep my boots on and keep my body in the ground. Every town's got a secret. Every rose has a price, and every soul in the Commonwealth knows somebody who ain't nice. Caps ain't buying love, and whiskey can't buy peace. Caps ain't buying love, and whiskey can't buy peace. But give me one more bottle, and let that wasteland rest in peace. So if you see me walk when the sun goes down. If you see me walking when the sun goes down, don't ask where I'm going, baby. I'm just looking for another time.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 320.5485625,
+      "text": "Well, I woke up this morning with a red storm on my door. Woke up this morning. With a red storm on my door, my caps were on the table, but I couldn't buy no more. I got a Rossi-O rifle and I'm holding my shoe. Got a Rossi-O rifle. And a hole in my shoe. Death clock took my dinner. Now what am I supposed to do? I walked down a good neighbor with the rain coming down. Walked down a good neighbor with the rain coming down. That neon was shining like a last light in town. Caps ain't by love. Whiskey can't buy peace. Caps ain't by love. Whiskey can't buy a peace, but give me one more bottle, and I'll worry about that little peace. I met a girl in Diamond City. She had fire in her eyes. Met a girl in Diamond City. She had fire in her eyes. She said, you look like trouble. I said, baby, there's no surprise. She had a pistol on her hip. and a cigarette in her hand. Had a pistol on her hip and a cigarette in her hand. She said, you're looking for salvation. You better leave this land. Brotherhood bird flew overhead, shaking dust from the sky. Brotherhood bird flew overhead, shaking dust from the sky. I heard somebody whisper. Better move before you die. Cane came walking down the road with a smile like broken glass. Cane came walking down the road with a smile like broken glass. I reached for my old six shooter. He said, Fran, just let me pass. I ain't looking for a hero. I ain't looking for a clown. Just trying to keep my boots on and keep my body in the ground. Every town's got a secret. Every rose has a price, and every soul in the Commonwealth knows somebody who ain't nice. Caps ain't buying love, and whiskey can't buy peace. Caps ain't buying love, and whiskey can't buy peace. But give me one more bottle, and let that wasteland rest in peace. So if you see me walk when the sun goes down. If you see me walking when the sun goes down, don't ask where I'm going, baby. I'm just looking for another time.",
+      "raw_text": "Well, I woke up this morning with a red storm on my door. Woke up this morning. With a red storm on my door, my caps were on the table, but I couldn't buy no more. I got a Rossi-O rifle and I'm holding my shoe. Got a Rossi-O rifle. And a hole in my shoe. Death clock took my dinner. Now what am I supposed to do? I walked down a good neighbor with the rain coming down. Walked down a good neighbor with the rain coming down. That neon was shining like a last light in town. Caps ain't by love. Whiskey can't buy peace. Caps ain't by love. Whiskey can't buy a peace, but give me one more bottle, and I'll worry about that little peace. I met a girl in Diamond City. She had fire in her eyes. Met a girl in Diamond City. She had fire in her eyes. She said, you look like trouble. I said, baby, there's no surprise. She had a pistol on her hip. and a cigarette in her hand. Had a pistol on her hip and a cigarette in her hand. She said, you're looking for salvation. You better leave this land. Brotherhood bird flew overhead, shaking dust from the sky. Brotherhood bird flew overhead, shaking dust from the sky. I heard somebody whisper. Better move before you die. Cane came walking down the road with a smile like broken glass. Cane came walking down the road with a smile like broken glass. I reached for my old six shooter. He said, Fran, just let me pass. I ain't looking for a hero. I ain't looking for a clown. Just trying to keep my boots on and keep my body in the ground. Every town's got a secret. Every rose has a price, and every soul in the Commonwealth knows somebody who ain't nice. Caps ain't buying love, and whiskey can't buy peace. Caps ain't buying love, and whiskey can't buy peace. But give me one more bottle, and let that wasteland rest in peace. So if you see me walk when the sun goes down. If you see me walking when the sun goes down, don't ask where I'm going, baby. I'm just looking for another time.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

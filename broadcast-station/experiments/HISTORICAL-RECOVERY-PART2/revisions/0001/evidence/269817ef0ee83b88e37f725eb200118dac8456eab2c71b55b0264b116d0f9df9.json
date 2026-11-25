@@ -1,0 +1,39 @@
+{
+  "recorded_at": "2026-11-02T02:42:50.876917+00:00",
+  "owner": "alignment_review",
+  "scope": "Three isolated Qwen adapter/contract/test files only; production unchanged",
+  "test_command": "PYTHONDONTWRITEBYTECODE=1 /home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/.venv/bin/python -m pytest -q -s tests/test_qwen_review_contract.py",
+  "result": "38 passed in 0.10s",
+  "saved_stage_e_replay": [
+    {
+      "variant": "A-known-lyrics-alignment",
+      "tokens": 60,
+      "positive": 58,
+      "unresolved": 2,
+      "cues": 8,
+      "controller_candidate": "unreviewed"
+    },
+    {
+      "variant": "B-self-transcript-alignment",
+      "tokens": 62,
+      "positive": 60,
+      "unresolved": 2,
+      "cues": 8,
+      "controller_candidate": "unreviewed"
+    }
+  ],
+  "model_calls": 0,
+  "downloads": 0,
+  "model_loads": 0,
+  "gpu_usage": false,
+  "source_sha256": {
+    "src/gnb_player/qwen_review_backend.py": "3f4ba75593d346761c54ff200ca18d0ce52e9587a8675c003e7986c2e24a267a",
+    "src/gnb_player/qwen_review_contract.py": "4093406881aa3c36c64d5e4a9b76b589b05e7a8d7493b2239afafac2ea45a0b0",
+    "tests/test_qwen_review_contract.py": "a72a806d336172a8112be939196f503edd94c3d92584dff161aa4b8f0841745e"
+  },
+  "limits": [
+    "Runtime model loading not rerun; existing Stage C configuration retained.",
+    "English supplied-text normalization only; other alignment language selections fail clearly.",
+    "Invalid native spans retained for review; no recognition or acoustic accuracy claim."
+  ]
+}

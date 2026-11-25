@@ -1,0 +1,35 @@
+{
+  "inspection_utc": "2026-10-29T02:10:41.242969+00:00",
+  "read_only_inspection": true,
+  "cpu_inference_performed": false,
+  "runtime": "/opt/gnb-reading-voice/bin/python",
+  "torch": "2.10.0+rocm7.1",
+  "transformers": "4.57.3",
+  "model_class": "WhisperForConditionalGeneration",
+  "local_class_source": "/opt/gnb-reading-voice/lib/python3.13/site-packages/transformers/models/whisper/modeling_whisper.py",
+  "cpu_backends": [
+    "AVX2",
+    "MKL",
+    "MKL-DNN",
+    "OpenMP"
+  ],
+  "existing_cpu_load_evidence": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/extraction/heart-load-receipt.json",
+  "weight_bytes": 3055544304,
+  "weight_GiB": 2.8456973880529404,
+  "available_system_RAM_GiB_approx": 41,
+  "feasibility": "Memory appears adequate for one 30-second FP32 CPU fixture; existing standard Transformers Whisper implementation and CPU kernels are available. CPU forward/generation correctness and latency remain untested. GPU native crash does not establish whether CPU generation will succeed.",
+  "suggested_user_decision_budget": {
+    "status": "proposal only; not launched",
+    "fixture": "instrumental.wav (30 seconds)",
+    "concurrency": 1,
+    "cpu_threads": 6,
+    "dtype": "float32",
+    "max_new_tokens": 256,
+    "num_beams": 2,
+    "wall_time_ceiling_seconds": 120,
+    "RSS_abort_budget_GiB": 8,
+    "budget_note": "Conservative operational caps, not measured or promised runtime/memory estimates. Keep at least 8 GiB available system RAM; stop on timeout/error.",
+    "follow_up": "No second fixture or automatic retry without reviewing the first outcome."
+  },
+  "permissions_or_dependencies_needed": "No device ACL, group change, driver change, model download, or package upgrade appears necessary for the existing CPU path."
+}

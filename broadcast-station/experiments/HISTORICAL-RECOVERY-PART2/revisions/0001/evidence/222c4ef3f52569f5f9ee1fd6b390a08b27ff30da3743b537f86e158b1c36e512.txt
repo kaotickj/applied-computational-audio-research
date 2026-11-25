@@ -1,0 +1,23 @@
+NARROW EDIT TEMPLATE
+
+TASK
+Original brief:
+{NARRATIVE_BRIEF}
+
+Existing lyric:
+{EXISTING_LYRIC}
+
+Edit location: {SECTION_AND_LINE_NUMBERS}
+Specific defect: {QUOTED_WORDS_AND_PLAIN_DESCRIPTION_OF_PROBLEM}
+Meaning and facts to preserve: {PRESERVE_LIST}
+
+Return two alternative replacements for only the named lines. Do not rewrite
+other lines, change the story, add an explanation, or fix unrequested issues.
+Prefer clear meaning and natural sung phrasing over rhyme. Preserve any refrain
+words explicitly listed above. If the brief permits invention, do not treat an
+invented detail as an unsupported factual claim; correct actual contradictions.
+
+Evaluator instruction (not part of generation prompt):
+Compare each replacement in the full lyric against the untouched original, with
+identity hidden. Keep the original if neither replacement is preferred. Permit
+at most one targeted repair round in the initial pilot.

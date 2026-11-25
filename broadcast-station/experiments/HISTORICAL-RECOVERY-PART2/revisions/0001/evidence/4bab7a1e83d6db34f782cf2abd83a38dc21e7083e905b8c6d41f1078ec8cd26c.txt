@@ -1,0 +1,29 @@
+FALLOUT VOCABULARY PROFILE — DRAFT, NOT INSTALLED
+
+Recommended first step is track-specific context plus review suggestions, not weight fine-tuning. Keep the no-context ASR baseline and any hinted result separate. A known-lyrics alignment already receives canonical words; aligning them is not evidence of recognition improvement.
+
+Verified local mechanisms:
+Qwen3-ASR0.6B / qwen-asr0.0.6 exposes transcribe(context=...). The installed implementation places context in the system message. It is optional soft context, not a guaranteed hotword constraint.
+Heart's installed Transformers4.57.3 supports get_prompt_ids/prompt_ids as a decoder prefix. Previous captured decoder tokens prove the prefix was actually used; the three implementation source hashes still match. Availability is not proof of useful conditioning.
+
+Existing measured evidence:
+Qwen, Murkwater83.5–100.5s: empty context yielded Mercury blue; Murkwater,Mirelurk context yielded Murkwater blue. Mirelurk remained miracle ness. Strict reference errors improved8/26 to7/26, not general validation.
+Heart, same name passage: context fixed Murkwater but still missed Mirelurk and lost initial Got. On the ordinary fence control, context mangled the opening to e a fence. These runs rule out enabling a global name prompt merely because one proper noun improved.
+The recent60s audio-only Qwen run had Merkwater3times; owner also identified murder/mud and Lord/No,but. Names will not solve those ordinary-language errors.
+
+Reusable lexicon:
+Murkwater and Mirelurk come from owner-corrected, listening-accepted Murkwater lyrics. Hancock and Goodneighbor occur in currently valid local approved artifacts; matching audio bytes were verified. Nuka-Cola is verified catalog spelling from the title Nuka-Cola Woman only: no trusted sung text was found, and its rejected transcript is not reference material. Every entry records file/hash, provenance and usage limits. Observed confusions are review evidence, never unconditional aliases. No invented pronunciation dictionary or invented Fallout names.
+
+Proposed screen, not run:
+Six calls maximum, eight minutes total model wall time, six CPU threads, one job using /run/lock/gnb-ai-gpu.lock plus occupancy checks. Three fresh matched empty-context versus minimal-context pairs:
+1. Murkwater80–101s: Murkwater,Mirelurk; name accuracy plus Built me a fence ordinary-word preservation. Manually chosen window, not automatic vocal detection.
+2. Hancock's Story0–30s: Hancock; spoken/sung intro and intentional pause retained.
+3. One More Shot of Goodbye0–30s: deliberately irrelevant Murkwater,Mirelurk context as a false-positive stress test. No such profile would be enabled on that ordinary song in normal use.
+Use the same original mono16kHz bytes, automatic language, model digest and decode settings in each pair. Capture actual prompts; no title or reference lyrics enter ASR. Freeze exact in-window reference words first, flag boundary ambiguity, score after both results. No alignment calls in this vocabulary screen.
+Measure canonical-name edits separately from ordinary-word edits, omitted beginnings and newly inserted names; preserve raw sequences/EOS and runtime/RAM. Reject promotion if name gains hide ordinary-word regressions or false name insertions. A further quiet-vocal/held-out instrumental screen precedes any rollout. No training/downloads/publication authorized here.
+
+107-hour library efficiency:
+107hours is the owner's estimate, not an audited duration total. Do not launch the whole library. Preserve approved lyrics, check embedded lyrics with provenance, prioritize held songs, and select short representative excerpts. Hash and decode only selected audio during experiments. Cache by audio SHA256 + sample range + preprocessing + model weight digest + full generation settings + exact context/profile digest; never reuse a hinted result as a pure baseline. Retain decoded PCM and approved references; do not repeatedly separate audio without evidence it helps. A future bounded worker can reuse a loaded model within its time/memory cap and release it afterward; no persistent service is needed. The51.94-second minute comparison contained three model calls and is not a throughput forecast for107hours. Measure several representative songs before estimating total cost.
+
+Shared-engine integration proposal:
+Keep optional domain_profile_id/context provenance in the recognizer request. Save pure and conditioned candidates independently, including source/word-span evidence. Offer a review suggestion with original text, proposed spelling, track identity and source evidence; require explicit acceptance. Retain timing/group semantics or request local timing review when token counts change. No blind replacement of ordinary good neighbor/anchor/mud/Lord phrases. Approval/publication gates remain separate. Neither websites nor installed Studio have changed.

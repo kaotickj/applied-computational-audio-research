@@ -1,0 +1,26 @@
+{
+  "messages": [
+    {
+      "role": "system",
+      "content": "Write one original refrain of two to four short lines. Return only the sung words, with one sung line per line. Use plain, natural phrasing with room to breathe. Prefer meaning over rhyme."
+    },
+    {
+      "role": "user",
+      "content": "Background for a slow traditional Chicago blues song: a night-shift mechanic comes home and finds his partner's key on the kitchen table. They recently argued, and the speaker recognizes the part he played. The partner has not died.\n\nWrite the refrain for this emotional angle: the speaker recognizes the part he played in the argument. Keep its meaning immediately understandable and worth repeating."
+    }
+  ],
+  "max_tokens": 256,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "top_k": 64,
+  "min_p": 0,
+  "repeat_penalty": 1,
+  "presence_penalty": 0,
+  "frequency_penalty": 0,
+  "seed": 202,
+  "stream": false,
+  "cache_prompt": false,
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  }
+}

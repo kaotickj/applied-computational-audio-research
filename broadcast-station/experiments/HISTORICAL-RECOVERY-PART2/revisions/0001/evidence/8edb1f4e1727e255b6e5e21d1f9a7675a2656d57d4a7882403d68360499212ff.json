@@ -1,0 +1,218 @@
+{
+  "stage": "D vocabulary paired screen",
+  "started_utc": "2026-11-02T01:33:45.722213+00:00",
+  "maximum_model_calls": 6,
+  "planned_model_calls": 6,
+  "maximum_model_seconds": 480,
+  "maximum_overall_seconds": 480,
+  "threads": 6,
+  "backend": "CPU FP32",
+  "calls": [
+    {
+      "name": "case0-baseline",
+      "limit_seconds": 120,
+      "status": "completed",
+      "request_sha256": "dac460eff77f622792befadeda7c10fb09c2284b89ae54c84854fa59ee85fe12",
+      "pid": 179568,
+      "elapsed_seconds": 15.444336503001978,
+      "peak_rss_kib": 6092456,
+      "exit_code": 0,
+      "worker_stopped": true
+    },
+    {
+      "name": "case0-hinted",
+      "limit_seconds": 120,
+      "status": "completed",
+      "request_sha256": "275386b4d15f592da26fa0374296d1a54829930f347c2859293360b0a3b473d9",
+      "pid": 179710,
+      "elapsed_seconds": 15.642443819997425,
+      "peak_rss_kib": 6092504,
+      "exit_code": 0,
+      "worker_stopped": true
+    },
+    {
+      "name": "case1-baseline",
+      "limit_seconds": 120,
+      "status": "completed",
+      "request_sha256": "c64cd9f8035e3b06e30c7784e2e78b7e3a209911c7de2915e2c835e7ad808759",
+      "pid": 179848,
+      "elapsed_seconds": 13.230987949002156,
+      "peak_rss_kib": 6094528,
+      "exit_code": 0,
+      "worker_stopped": true
+    },
+    {
+      "name": "case1-hinted",
+      "limit_seconds": 120,
+      "status": "completed",
+      "request_sha256": "05ac7371342a775d592bf3a6476ff0735ec42642693afa878bad09f367531c74",
+      "pid": 180021,
+      "elapsed_seconds": 13.034069738001563,
+      "peak_rss_kib": 6095108,
+      "exit_code": 0,
+      "worker_stopped": true
+    },
+    {
+      "name": "case2-baseline",
+      "limit_seconds": 120,
+      "status": "completed",
+      "request_sha256": "cc7fdd74ec6eb5979c8b195751ffda8266a9df8819f81277154e796cace5698a",
+      "pid": 180178,
+      "elapsed_seconds": 13.430977247000556,
+      "peak_rss_kib": 6094948,
+      "exit_code": 0,
+      "worker_stopped": true
+    },
+    {
+      "name": "case2-hinted",
+      "limit_seconds": 120,
+      "status": "completed",
+      "request_sha256": "b3f153ec330d3185044771c3e51081339089c172b34271c6585c9cdd3795ab18",
+      "pid": 180288,
+      "elapsed_seconds": 15.834322506001627,
+      "peak_rss_kib": 6094656,
+      "exit_code": 0,
+      "worker_stopped": true
+    }
+  ],
+  "model_seconds": 86.6171377630053,
+  "publication": false,
+  "chunking": "None:21/30/30second clips; exact source offsets recorded; no overlap/dedup",
+  "order": "Each fixture baseline first, then hinted; no alignment calls",
+  "shared_lock": "released",
+  "workers_stopped": true,
+  "prechecks": [
+    {
+      "before": "decode and identity",
+      "memory_kib": {
+        "MemTotal": 49261780,
+        "MemAvailable": 32630072
+      },
+      "load": [
+        5.20654296875,
+        4.46923828125,
+        3.916015625
+      ],
+      "conflicting_model_pids": [],
+      "gpu_observed_not_used": {
+        "mem_info_vram_used": "1477009408",
+        "mem_info_vram_total": "17163091968",
+        "gpu_busy_percent": "12"
+      }
+    },
+    {
+      "before": "case0-baseline",
+      "memory_kib": {
+        "MemTotal": 49261780,
+        "MemAvailable": 32613292
+      },
+      "load": [
+        5.20654296875,
+        4.46923828125,
+        3.916015625
+      ],
+      "conflicting_model_pids": [],
+      "gpu_observed_not_used": {
+        "mem_info_vram_used": "1477009408",
+        "mem_info_vram_total": "17163091968",
+        "gpu_busy_percent": "12"
+      }
+    },
+    {
+      "before": "case0-hinted",
+      "memory_kib": {
+        "MemTotal": 49261780,
+        "MemAvailable": 32353992
+      },
+      "load": [
+        6.72998046875,
+        4.826171875,
+        4.04052734375
+      ],
+      "conflicting_model_pids": [],
+      "gpu_observed_not_used": {
+        "mem_info_vram_used": "1465434112",
+        "mem_info_vram_total": "17163091968",
+        "gpu_busy_percent": "13"
+      }
+    },
+    {
+      "before": "case1-baseline",
+      "memory_kib": {
+        "MemTotal": 49261780,
+        "MemAvailable": 32443336
+      },
+      "load": [
+        7.2763671875,
+        5.03271484375,
+        4.12109375
+      ],
+      "conflicting_model_pids": [],
+      "gpu_observed_not_used": {
+        "mem_info_vram_used": "1476018176",
+        "mem_info_vram_total": "17163091968",
+        "gpu_busy_percent": "12"
+      }
+    },
+    {
+      "before": "case1-hinted",
+      "memory_kib": {
+        "MemTotal": 49261780,
+        "MemAvailable": 32502264
+      },
+      "load": [
+        7.22216796875,
+        5.12939453125,
+        4.16748046875
+      ],
+      "conflicting_model_pids": [],
+      "gpu_observed_not_used": {
+        "mem_info_vram_used": "1500553216",
+        "mem_info_vram_total": "17163091968",
+        "gpu_busy_percent": "12"
+      }
+    },
+    {
+      "before": "case2-baseline",
+      "memory_kib": {
+        "MemTotal": 49261780,
+        "MemAvailable": 32592220
+      },
+      "load": [
+        8.17578125,
+        5.43603515625,
+        4.283203125
+      ],
+      "conflicting_model_pids": [],
+      "gpu_observed_not_used": {
+        "mem_info_vram_used": "1496342528",
+        "mem_info_vram_total": "17163091968",
+        "gpu_busy_percent": "12"
+      }
+    },
+    {
+      "before": "case2-hinted",
+      "memory_kib": {
+        "MemTotal": 49261780,
+        "MemAvailable": 32370164
+      },
+      "load": [
+        8.02099609375,
+        5.48876953125,
+        4.31201171875
+      ],
+      "conflicting_model_pids": [],
+      "gpu_observed_not_used": {
+        "mem_info_vram_used": "1480581120",
+        "mem_info_vram_total": "17163091968",
+        "gpu_busy_percent": "12"
+      }
+    }
+  ],
+  "fixture_manifest_sha256": "162cd867a77a17628e404fd125761223cb78cba5c18fcaa26641d816c858a43f",
+  "plan_sha256": "a7b0a62b9f686d21af3a164256c72a3979b77bd994482ef5814a7d7122f2c047",
+  "profile_sha256": "72f77742f3d5420c563db0ed272855b551d77a16029974ed237f5c84dff3baae",
+  "model_weights_sha256": "79d6cbd4c98c7bbffe9db2edac07f56cd6637d0d5944b27f6c2b8353840323ea",
+  "status": "complete",
+  "overall_seconds": 89.19321177299935
+}

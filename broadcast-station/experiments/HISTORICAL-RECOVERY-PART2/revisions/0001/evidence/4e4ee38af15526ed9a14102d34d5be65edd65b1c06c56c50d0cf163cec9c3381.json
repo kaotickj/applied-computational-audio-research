@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0091-the-devil-kept-his-word.mp3",
+  "source_sha256": "08c063be685922506ca5c70fb2bfc56dd8fa0fd64526862e5168b9e58f182939",
+  "title": "The Devil Kept His Word",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "That old screen door cried this morning when my baby walked away. That old screen door cried this morning, Lord, when my baby walked away. Sun came crawling through my window, but it never brought me day. Got cold black coffee sitting. Where his warm hands used to be. That cold black coffee sitting where his warm hands used to be. And that clock keeps counting heartaches like it's keeping time on me. I got that midnight. How, Lord, way down inside my bones. I got that midnight how, Lord, way down inside my bones. Ain't no wolf out in that darkness, just a woman crying all alone. I walked down to the crossroads. With my shoes full of red clay. Lord, I walked down to the crossroads for the breaking of the day. Met a man who cast no shadow. Said he'd take my blues away. He said, woman, I can give you a voice. Make the dead rise from the ground. He said, woman, I'll give you a voice. Make the dead rise from the ground. But every soul that hears you singing, gonna know that lonesome sound. Well, I laid my soul down in the dirt, and that stranger gave me a song. Yes, I laid my soul down in the dirt, and that stranger gave me a song. Now I sing for all these people, but my baby still is gone. They throw their silver at my feet, say my singing sounds so fine. They throw their silver at my feet, Lord, say my singing sounds so fine. But they don't hear that devil laughing. Every time I sing a line, I got that midnight howl, Lord, way down inside my bones. I got that midnight howl, Lord, way down inside my bones. Ain't no wolf out in that darkness, just a woman crying all alone. Now the whole world knows my sorrow. And they call it something sweet. Yeah, the whole world knows my sorrow while they're dancing at my feet. But the devil's got my soul, Lord, and my baby's down the street. If you hear me howl at midnight, don't you come and call my name. If you hear me howl, let me know. Don't you come and call my name. I sold my soul to sing these blues. And the blues still sound the same.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T08:18:43.920082+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/08c063be685922506ca5c70fb2bfc56dd8fa0fd64526862e5168b9e58f182939/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/08c063be685922506ca5c70fb2bfc56dd8fa0fd64526862e5168b9e58f182939/vocals-cache/21124b3df3ca58a0443962aca9720bb51148bf4946e5df5794b4e7db960bb0e1/vocals.wav",
+  "decoded_duration": 328.3330625,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/08c063be685922506ca5c70fb2bfc56dd8fa0fd64526862e5168b9e58f182939/vocals-cache/21124b3df3ca58a0443962aca9720bb51148bf4946e5df5794b4e7db960bb0e1/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/08c063be685922506ca5c70fb2bfc56dd8fa0fd64526862e5168b9e58f182939/runs/e088fdfcc67b47329c7ff4c122480f67/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "08c063be685922506ca5c70fb2bfc56dd8fa0fd64526862e5168b9e58f182939",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "8752411f22b94ebe4a825401c6ad8d830dd571f6e839bbbf70acb58489b7fce0",
+    "duration": 328.3330625,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/08c063be685922506ca5c70fb2bfc56dd8fa0fd64526862e5168b9e58f182939/vocals-cache/21124b3df3ca58a0443962aca9720bb51148bf4946e5df5794b4e7db960bb0e1/vocals.wav",
+    "cache_hit": true,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 328.3330625,
+      "text": "That old screen door cried this morning when my baby walked away. That old screen door cried this morning, Lord, when my baby walked away. Sun came crawling through my window, but it never brought me day. Got cold black coffee sitting. Where his warm hands used to be. That cold black coffee sitting where his warm hands used to be. And that clock keeps counting heartaches like it's keeping time on me. I got that midnight. How, Lord, way down inside my bones. I got that midnight how, Lord, way down inside my bones. Ain't no wolf out in that darkness, just a woman crying all alone. I walked down to the crossroads. With my shoes full of red clay. Lord, I walked down to the crossroads for the breaking of the day. Met a man who cast no shadow. Said he'd take my blues away. He said, woman, I can give you a voice. Make the dead rise from the ground. He said, woman, I'll give you a voice. Make the dead rise from the ground. But every soul that hears you singing, gonna know that lonesome sound. Well, I laid my soul down in the dirt, and that stranger gave me a song. Yes, I laid my soul down in the dirt, and that stranger gave me a song. Now I sing for all these people, but my baby still is gone. They throw their silver at my feet, say my singing sounds so fine. They throw their silver at my feet, Lord, say my singing sounds so fine. But they don't hear that devil laughing. Every time I sing a line, I got that midnight howl, Lord, way down inside my bones. I got that midnight howl, Lord, way down inside my bones. Ain't no wolf out in that darkness, just a woman crying all alone. Now the whole world knows my sorrow. And they call it something sweet. Yeah, the whole world knows my sorrow while they're dancing at my feet. But the devil's got my soul, Lord, and my baby's down the street. If you hear me howl at midnight, don't you come and call my name. If you hear me howl, let me know. Don't you come and call my name. I sold my soul to sing these blues. And the blues still sound the same.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 328.3330625,
+      "text": "That old screen door cried this morning when my baby walked away. That old screen door cried this morning, Lord, when my baby walked away. Sun came crawling through my window, but it never brought me day. Got cold black coffee sitting. Where his warm hands used to be. That cold black coffee sitting where his warm hands used to be. And that clock keeps counting heartaches like it's keeping time on me. I got that midnight. How, Lord, way down inside my bones. I got that midnight how, Lord, way down inside my bones. Ain't no wolf out in that darkness, just a woman crying all alone. I walked down to the crossroads. With my shoes full of red clay. Lord, I walked down to the crossroads for the breaking of the day. Met a man who cast no shadow. Said he'd take my blues away. He said, woman, I can give you a voice. Make the dead rise from the ground. He said, woman, I'll give you a voice. Make the dead rise from the ground. But every soul that hears you singing, gonna know that lonesome sound. Well, I laid my soul down in the dirt, and that stranger gave me a song. Yes, I laid my soul down in the dirt, and that stranger gave me a song. Now I sing for all these people, but my baby still is gone. They throw their silver at my feet, say my singing sounds so fine. They throw their silver at my feet, Lord, say my singing sounds so fine. But they don't hear that devil laughing. Every time I sing a line, I got that midnight howl, Lord, way down inside my bones. I got that midnight howl, Lord, way down inside my bones. Ain't no wolf out in that darkness, just a woman crying all alone. Now the whole world knows my sorrow. And they call it something sweet. Yeah, the whole world knows my sorrow while they're dancing at my feet. But the devil's got my soul, Lord, and my baby's down the street. If you hear me howl at midnight, don't you come and call my name. If you hear me howl, let me know. Don't you come and call my name. I sold my soul to sing these blues. And the blues still sound the same.",
+      "raw_text": "That old screen door cried this morning when my baby walked away. That old screen door cried this morning, Lord, when my baby walked away. Sun came crawling through my window, but it never brought me day. Got cold black coffee sitting. Where his warm hands used to be. That cold black coffee sitting where his warm hands used to be. And that clock keeps counting heartaches like it's keeping time on me. I got that midnight. How, Lord, way down inside my bones. I got that midnight how, Lord, way down inside my bones. Ain't no wolf out in that darkness, just a woman crying all alone. I walked down to the crossroads. With my shoes full of red clay. Lord, I walked down to the crossroads for the breaking of the day. Met a man who cast no shadow. Said he'd take my blues away. He said, woman, I can give you a voice. Make the dead rise from the ground. He said, woman, I'll give you a voice. Make the dead rise from the ground. But every soul that hears you singing, gonna know that lonesome sound. Well, I laid my soul down in the dirt, and that stranger gave me a song. Yes, I laid my soul down in the dirt, and that stranger gave me a song. Now I sing for all these people, but my baby still is gone. They throw their silver at my feet, say my singing sounds so fine. They throw their silver at my feet, Lord, say my singing sounds so fine. But they don't hear that devil laughing. Every time I sing a line, I got that midnight howl, Lord, way down inside my bones. I got that midnight howl, Lord, way down inside my bones. Ain't no wolf out in that darkness, just a woman crying all alone. Now the whole world knows my sorrow. And they call it something sweet. Yeah, the whole world knows my sorrow while they're dancing at my feet. But the devil's got my soul, Lord, and my baby's down the street. If you hear me howl at midnight, don't you come and call my name. If you hear me howl, let me know. Don't you come and call my name. I sold my soul to sing these blues. And the blues still sound the same.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

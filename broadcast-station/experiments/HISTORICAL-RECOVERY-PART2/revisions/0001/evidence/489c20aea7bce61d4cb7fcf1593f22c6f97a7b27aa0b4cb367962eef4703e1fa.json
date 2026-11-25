@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0070-mud-on-my-boots.mp3",
+  "source_sha256": "08b415d022fd4d708a256b6d8c10a0de616283152ac43463018dcff03443ef57",
+  "title": "Mud on My Boots",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "Lake Street rain on my coat, boots full of cold. Bus gone past my stop, left me out in the cold. I got a dime and a headache, and a heart that won't behave. You took my last good promise and you walked away. Hear that train, hear it moan, cuts right through my bone. I've been down this road before, still I come back for more. Baby, you got that hold on me. You got that hold on me. Same old hurt, same old key. You got that hold on me, hold on me. Kiss on a Friday night, gone by sun noon. Your perfume on my collar, still hanging in the room. I try to phone your number. Then I let it ring, 'cause every time I hear your voice, it starts the whole thing. Hear that train, hear it moan, cuts right through my bone. I've been down this road before, still I come back for more. Baby, you got that hold on me. You got that hold on me. Same old hurt. Same old key. You got that hold on me. Hold on me. North side, south side. Same hard luck line. I've been a fool in my Sunday clothes. More times than night can count. If you want me, say it plain. If you don't, let me go. Cause this poor man's tired of running. On a broke down soul. Baby, you got that hold on me. You got that hold on me. Same old hurt. Same old key. You got that hold on me. Hold on me. Lake Street rain on my coat. Still I sing it low. You got that hold on me. Baby, don't you know? Hold on me.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T02:59:51.726188+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/08b415d022fd4d708a256b6d8c10a0de616283152ac43463018dcff03443ef57/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/08b415d022fd4d708a256b6d8c10a0de616283152ac43463018dcff03443ef57/vocals-cache/d7bbfbc57737e340afbb467e3ab79b72033db6cf03f5fccf0b16e7d1bc658255/vocals.wav",
+  "decoded_duration": 216.8424375,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/08b415d022fd4d708a256b6d8c10a0de616283152ac43463018dcff03443ef57/vocals-cache/d7bbfbc57737e340afbb467e3ab79b72033db6cf03f5fccf0b16e7d1bc658255/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/08b415d022fd4d708a256b6d8c10a0de616283152ac43463018dcff03443ef57/runs/289ecc8db0e44c18b8c4baa90bb7bb85/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "08b415d022fd4d708a256b6d8c10a0de616283152ac43463018dcff03443ef57",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "1360a25bb3432009fbe84241f7059a0f21c0dc306fcbc9e68ffafeafc9b84c6e",
+    "duration": 216.8424375,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/08b415d022fd4d708a256b6d8c10a0de616283152ac43463018dcff03443ef57/vocals-cache/d7bbfbc57737e340afbb467e3ab79b72033db6cf03f5fccf0b16e7d1bc658255/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 216.8424375,
+      "text": "Lake Street rain on my coat, boots full of cold. Bus gone past my stop, left me out in the cold. I got a dime and a headache, and a heart that won't behave. You took my last good promise and you walked away. Hear that train, hear it moan, cuts right through my bone. I've been down this road before, still I come back for more. Baby, you got that hold on me. You got that hold on me. Same old hurt, same old key. You got that hold on me, hold on me. Kiss on a Friday night, gone by sun noon. Your perfume on my collar, still hanging in the room. I try to phone your number. Then I let it ring, 'cause every time I hear your voice, it starts the whole thing. Hear that train, hear it moan, cuts right through my bone. I've been down this road before, still I come back for more. Baby, you got that hold on me. You got that hold on me. Same old hurt. Same old key. You got that hold on me. Hold on me. North side, south side. Same hard luck line. I've been a fool in my Sunday clothes. More times than night can count. If you want me, say it plain. If you don't, let me go. Cause this poor man's tired of running. On a broke down soul. Baby, you got that hold on me. You got that hold on me. Same old hurt. Same old key. You got that hold on me. Hold on me. Lake Street rain on my coat. Still I sing it low. You got that hold on me. Baby, don't you know? Hold on me.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 216.8424375,
+      "text": "Lake Street rain on my coat, boots full of cold. Bus gone past my stop, left me out in the cold. I got a dime and a headache, and a heart that won't behave. You took my last good promise and you walked away. Hear that train, hear it moan, cuts right through my bone. I've been down this road before, still I come back for more. Baby, you got that hold on me. You got that hold on me. Same old hurt, same old key. You got that hold on me, hold on me. Kiss on a Friday night, gone by sun noon. Your perfume on my collar, still hanging in the room. I try to phone your number. Then I let it ring, 'cause every time I hear your voice, it starts the whole thing. Hear that train, hear it moan, cuts right through my bone. I've been down this road before, still I come back for more. Baby, you got that hold on me. You got that hold on me. Same old hurt. Same old key. You got that hold on me. Hold on me. North side, south side. Same hard luck line. I've been a fool in my Sunday clothes. More times than night can count. If you want me, say it plain. If you don't, let me go. Cause this poor man's tired of running. On a broke down soul. Baby, you got that hold on me. You got that hold on me. Same old hurt. Same old key. You got that hold on me. Hold on me. Lake Street rain on my coat. Still I sing it low. You got that hold on me. Baby, don't you know? Hold on me.",
+      "raw_text": "Lake Street rain on my coat, boots full of cold. Bus gone past my stop, left me out in the cold. I got a dime and a headache, and a heart that won't behave. You took my last good promise and you walked away. Hear that train, hear it moan, cuts right through my bone. I've been down this road before, still I come back for more. Baby, you got that hold on me. You got that hold on me. Same old hurt, same old key. You got that hold on me, hold on me. Kiss on a Friday night, gone by sun noon. Your perfume on my collar, still hanging in the room. I try to phone your number. Then I let it ring, 'cause every time I hear your voice, it starts the whole thing. Hear that train, hear it moan, cuts right through my bone. I've been down this road before, still I come back for more. Baby, you got that hold on me. You got that hold on me. Same old hurt. Same old key. You got that hold on me. Hold on me. North side, south side. Same hard luck line. I've been a fool in my Sunday clothes. More times than night can count. If you want me, say it plain. If you don't, let me go. Cause this poor man's tired of running. On a broke down soul. Baby, you got that hold on me. You got that hold on me. Same old hurt. Same old key. You got that hold on me. Hold on me. Lake Street rain on my coat. Still I sing it low. You got that hold on me. Baby, don't you know? Hold on me.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+Vocabulary context screen — completed 2026-11-02
+
+Decision: do not enable vocabulary context automatically. The proposed automatic feature failed its non-Fallout false-insertion/ordinary-word safeguard.
+
+Matched pairs (same PCM audio and decoding settings; only context differs):
+* Murkwater Blues, original 80–101 s; hint: Murkwater, Mirelurk.
+  Mercury -> Murkwater improved. Mirror like Ness -> mere likeness still fails Mirelurk nest. Build/Built, tight/top and I did/knocked it remain ordinary-word discrepancies in both conditions. Opening Me -> Be is at a cut crossing the stored me span; not a confirmed regression without listening.
+* The Man I Left Behind — Hancock's Story, original 0–30 s; hint: Hancock.
+  Hanker -> Hancock improved. All surrounding output identical, including goul instead of reference ghoul. Written-reference errors 2/12 -> 1/12, not a measure of independently verified audible error.
+* One More Shot of Goodbye, original 0–30 s; deliberately irrelevant hint: Murkwater, Mirelurk.
+  Hinted output inserts both names and changes Bartender -> Bartend. Baseline has neither problem. This is a stress test of harm, not an intended profile for this ordinary song. Raw generated tokens contain the inserted names after the installed runtime slices away input tokens.
+
+Positive name targets: 0/3 -> 2/3 across these two clips only; not a library-wide accuracy estimate. Negative-control false-name insertions: 0 -> 2. No aggregate WER: Murkwater crop boundary and Goodbye reference tokenization limit scoring. References never entered baseline ASR; hinted input received only the displayed names.
+
+Execution: Qwen3-ASR-0.6B, CPU FP32, six intra-op threads, one inter-op thread, one sequential job, shared /run/lock/gnb-ai-gpu.lock. Automatic language, deterministic decoding, seed 202, max 1024 output tokens. All six calls ended on EOS; no truncation/retry. 86.617 seconds model wall, 89.193 seconds overall, max process RSS 6,095,108 KiB (~5.81 GiB). GPU not used for inference. No separation, alignment or new timing evidence. No downloads, installation, training or publication.
+
+Review: vocabulary-review.html, beside the three verified WAV assets. One shared audio clip per pair; original-song clock adds offset once. No fabricated word timestamps/highlighting. 164 mock-DOM/clock assertions passed. Real browser/audio audition remains unverified; prior file:// access denial was respected, no server was started.
+
+Recommendation: retain audio-only ASR as default. Use canonical names as explicitly labelled review suggestions requiring owner confirmation, preserve raw text, then align the corrected text. A track-specific context option remains experimental; this six-call result does not justify automatic hints or prompt-echo stripping. No further calls are authorized by this completed stage.

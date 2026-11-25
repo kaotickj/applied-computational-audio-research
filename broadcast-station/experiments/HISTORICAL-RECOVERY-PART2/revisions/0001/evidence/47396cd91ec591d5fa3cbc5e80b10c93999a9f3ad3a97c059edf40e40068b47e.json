@@ -1,0 +1,65 @@
+{
+  "cases": [
+    {
+      "case": "landlord",
+      "start": 117,
+      "end": 125,
+      "greedy": "BUT THE RAIN IS GE BANDLE HOO NEVER COOME THE AN",
+      "scores": [
+        {
+          "candidate": "but the rent is cheap and the landlord never comes around",
+          "ctc_nll": 100.88108825683594,
+          "ctc_nll_per_character": 1.7698436536287006,
+          "source": "existing recognizer hypothesis; not reference lyric"
+        },
+        {
+          "candidate": "but the rent is cheap and the land don't ever comes around",
+          "ctc_nll": 116.21795654296875,
+          "ctc_nll_per_character": 2.0037578714304956,
+          "source": "existing recognizer hypothesis; not reference lyric"
+        }
+      ]
+    },
+    {
+      "case": "damp",
+      "start": 150,
+      "end": 155.5,
+      "greedy": "SO HERE'S DE MURK WALLER DAMPIN ME ",
+      "scores": [
+        {
+          "candidate": "so here's to murkwater damp and mean",
+          "ctc_nll": 43.70096969604492,
+          "ctc_nll_per_character": 1.2139158248901367,
+          "source": "existing recognizer hypothesis; not reference lyric"
+        },
+        {
+          "candidate": "so here's to murkwater dampening me",
+          "ctc_nll": 41.39935302734375,
+          "ctc_nll_per_character": 1.1828386579241073,
+          "source": "existing recognizer hypothesis; not reference lyric"
+        }
+      ]
+    },
+    {
+      "case": "nest",
+      "start": 82,
+      "end": 88,
+      "greedy": "DOM DE OF SHARE DOWN HERE A LOKIN HAD AIRS A HIGH OVER THERE ",
+      "scores": [
+        {
+          "candidate": "got a mirelurk nest right over there",
+          "ctc_nll": 200.78631591796875,
+          "ctc_nll_per_character": 5.5773976643880205,
+          "source": "existing recognizer hypothesis; not reference lyric"
+        },
+        {
+          "candidate": "got a mirror like nest right over there",
+          "ctc_nll": 185.42918395996094,
+          "ctc_nll_per_character": 4.754594460511819,
+          "source": "existing recognizer hypothesis; not reference lyric"
+        }
+      ]
+    }
+  ],
+  "caveat": "Acoustic model ranking is not independent listening or proof wording was performed. Crop boundaries from independent ASR; not final output text."
+}
