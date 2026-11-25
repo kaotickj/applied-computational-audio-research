@@ -1,0 +1,365 @@
+"""Explicit push-to-talk recording; short-lived local conversion and playback."""
+from pathlib import Path
+import sys
+import os
+import json
+import tempfile
+import wave
+from PyQt6.QtCore import QBuffer, QEvent, QIODevice, QProcess, QProcessEnvironment, QTimer, QUrl
+from PyQt6.QtMultimedia import QAudioFormat, QAudioSource, QAudioOutput, QMediaDevices, QMediaPlayer
+from PyQt6.QtWidgets import QComboBox, QDialog, QFormLayout, QLabel, QLineEdit, QPushButton, QVBoxLayout
+from .model_downloads import MODELS, installed_model_directory
+from .paths import bundled_models_dir
+
+
+class SpeakAsDialog(QDialog):
+    def __init__(self, parent):
+        super().__init__(parent)
+        self.setWindowTitle('Speak as… — local prototype')
+        self.setMinimumWidth(520)
+        from .warm_client import WarmClient
+        self.warm = WarmClient(self)
+        self.warm.completed.connect(self._converted)
+        self.warm.failed.connect(self._conversion_error)
+        self.warm.released.connect(self._released)
+        config = os.environ.get('PVS_SPEAK_AS_CONFIG')
+        self.config_error = ''
+        try:
+            self.launchers = json.loads(Path(config).read_text()) if config else {}
+            if not isinstance(self.launchers, dict) or any(not isinstance(v, str) for v in self.launchers.values()):
+                raise ValueError('Launcher paths must be strings.')
+        except (OSError, ValueError) as exc:
+            self.launchers = {}
+            self.config_error = str(exc)
+        self.temp = tempfile.TemporaryDirectory(prefix='studio-speak-as-')
+        self.source = None
+        self.buffer = None
+        self.cancelled = False
+        self.model_ready = False
+        self.stage_timeout_ms = 120000
+        self.process = QProcess(self)
+        self.process.finished.connect(self._finished)
+        self.process.errorOccurred.connect(self._process_error)
+        self.timer = QTimer(self)
+        self.timer.setSingleShot(True)
+        self.timer.timeout.connect(self.finish_recording)
+        self.watchdog = QTimer(self)
+        self.watchdog.setSingleShot(True)
+        self.watchdog.timeout.connect(self._timeout)
+        self.player = QMediaPlayer(self)
+        self.output = QAudioOutput(self)
+        self.player.setAudioOutput(self.output)
+        self.player.errorOccurred.connect(lambda *args: self.status.setText('Playback failed: ' + self.player.errorString()))
+        layout = QVBoxLayout(self)
+        intro = QLabel('Hold to record, then release to convert and play. Maximum 20 seconds.\nUse a voice you own or have permission to clone. Headphones recommended.\nIndexTTS uses local transcription + TTS with your recording as emotion guidance.')
+        intro.setWordWrap(True)
+        layout.addWidget(intro)
+        self.voices = QComboBox()
+        for voice in parent.voices.list_voices():
+            path = parent.voices.resolve(voice['id'])
+            if path and Path(path).is_file():
+                self.voices.addItem(voice['name'], str(path))
+        selected = parent.voices.resolve(parent.voice.currentData() or '')
+        if selected:
+            self.voices.setCurrentIndex(max(0, self.voices.findData(str(selected))))
+        layout.addWidget(self.voices)
+        self.mode = QComboBox()
+        self.mode.addItem('Chatterbox — experimental direct conversion', 'chatterbox')
+        self.mode.addItem('IndexTTS — transcribe + emotion reference', 'index25')
+        self.mode.setCurrentIndex(1)
+        layout.addWidget(self.mode)
+        from .optional_engines import EngineRegistry
+        index = EngineRegistry(parent.storage).read()['index25']
+        self.index_fields = []
+        self.index_form = QFormLayout()
+        layout.addLayout(self.index_form)
+        for label, value in [('IndexTTS Python', self.launchers.get('index_python', index['python'])),
+                             ('IndexTTS repository', self.launchers.get('index_repo', index['repo'])),
+                             ('whisper-cli executable', self.launchers.get('whisper_executable', '')),
+                             ('Whisper GGML model', self.launchers.get('whisper_model', ''))]:
+            field = QLineEdit(value)
+            field.setPlaceholderText(label)
+            field.setToolTip(label)
+            field.textEdited.connect(lambda: self.warm.stop())
+            self.index_form.addRow(label, field)
+            self.index_fields.append(field)
+        self.mode.currentIndexChanged.connect(self._mode_changed)
+        self.mode.currentIndexChanged.connect(lambda: self.warm.stop())
+        self.phase = 'conversion'
+        self.device = QComboBox()
+        self.device.addItem('CPU', 'cpu')
+        self.device.addItem('GPU (CUDA / ROCm)', 'cuda')
+        layout.addWidget(self.device)
+        self.device.currentIndexChanged.connect(lambda: self.warm.stop())
+        self.record = QPushButton('Hold to speak')
+        self.record.setAutoDefault(False)
+        self.record.pressed.connect(self.start_recording)
+        self.record.released.connect(self.finish_recording)
+        layout.addWidget(self.record)
+        self.cancel = QPushButton('Cancel / release model / stop playback')
+        self.cancel.setAutoDefault(False)
+        self.cancel.clicked.connect(self.stop)
+        layout.addWidget(self.cancel)
+        self.status = QLabel('Ready. The microphone starts only while you hold the button.')
+        self.status.setWordWrap(True)
+        layout.addWidget(self.status)
+        self.weights = installed_model_directory(parent.storage, MODELS['english']) or bundled_models_dir() / 'english'
+        self.python = str(self.launchers.get('chatterbox_python') or parent.settings.value('rocm/python', '') or sys.executable)
+        self.overlay = str(parent.settings.value('rocm/overlay', '') or '')
+        self._mode_changed()
+        if not self.voices.count():
+            self.status.setText('Import a reference voice first. No downloads are started here.')
+
+        if self.config_error:
+            self.status.setText('Could not read staged launcher configuration: ' + self.config_error)
+
+    def _mode_changed(self):
+        for field in self.index_fields:
+            self.index_form.setRowVisible(field, self.mode.currentData() == 'index25')
+        if hasattr(self, 'weights'):
+            problem = ''
+            if not self.voices.count():
+                problem = 'Import a reference voice first. No downloads are started here.'
+            elif self.mode.currentData() == 'chatterbox':
+                if not (self.weights / 's3gen.safetensors').is_file():
+                    problem = 'Install English Chatterbox weights before direct conversion, or choose IndexTTS.'
+                elif getattr(sys, 'frozen', False) and self.python == sys.executable:
+                    problem = 'Chatterbox needs an external Python runtime configured in ROCm settings.'
+            self.record.setEnabled(not problem)
+            if problem:
+                self.status.setText(problem)
+            elif getattr(self, '_availability_error', ''):
+                self.status.setText('Ready. The microphone starts only while you hold the button.')
+            self._availability_error = problem
+
+    def start_recording(self):
+        if self.source or self.warm.busy or self.process.state() != QProcess.ProcessState.NotRunning:
+            return
+        if self.mode.currentData() == 'index25':
+            from .optional_engines import check_configuration, EngineError
+            python, repo, whisper, model = [f.text().strip() for f in self.index_fields]
+            try:
+                check_configuration('index25', python, repo)
+                if not (Path(whisper).is_file() and Path(model).is_file()):
+                    raise EngineError('Select an existing whisper-cli executable and local GGML model.')
+            except EngineError as exc:
+                self.status.setText(str(exc) + ' No microphone opened.')
+                return
+        self.player.stop()
+        self.player.setSource(QUrl())
+        self.cancelled = False
+        self.model_ready = False
+        device = QMediaDevices.defaultAudioInput()
+        fmt = QAudioFormat()
+        fmt.setSampleRate(16000)
+        fmt.setChannelCount(1)
+        fmt.setSampleFormat(QAudioFormat.SampleFormat.Int16)
+        if device.isNull() or not device.isFormatSupported(fmt):
+            self.status.setText('No microphone supporting 16 kHz mono PCM is available. Check system input and permissions.')
+            return
+        self.buffer = QBuffer(self)
+        self.buffer.open(QIODevice.OpenModeFlag.ReadWrite)
+        self.source = QAudioSource(device, fmt, self)
+        self.source.stateChanged.connect(self._audio_state)
+        self.mode.setEnabled(False)
+        for field in self.index_fields:
+            field.setEnabled(False)
+        self.voices.setEnabled(False)
+        self.device.setEnabled(False)
+        self.status.setText('Recording… release to convert (20-second limit).')
+        self.source.start(self.buffer)
+        if self.source:
+            self.timer.start(20000)
+
+    def _audio_state(self, state):
+        from PyQt6.QtMultimedia import QAudio
+        if self.source and self.source.error() != QAudio.Error.NoError:
+            self.stop()
+            self.status.setText('Microphone failed. Check input device and system permissions.')
+
+    def _end_capture(self):
+        self.timer.stop()
+        source, self.source = self.source, None
+        if source:
+            source.stop()
+            source.deleteLater()
+        if self.buffer:
+            data = bytes(self.buffer.data())[:16000 * 2 * 20]
+            self.buffer.close()
+            self.buffer.deleteLater()
+            self.buffer = None
+            return data
+        return b''
+
+    def finish_recording(self):
+        if not self.source:
+            return
+        data = self._end_capture()
+        if len(data) < 8000:
+            self.status.setText('Recording too short. Hold for at least a quarter second.')
+            self._idle()
+            return
+        from array import array
+        if max(abs(v) for v in array('h', data)) < 4:
+            self.status.setText('Recording is silent. Check the microphone input.')
+            self._idle()
+            return
+        root = Path(self.temp.name)
+        (root / 'output.wav').unlink(missing_ok=True)
+        (root / 'transcript.txt').unlink(missing_ok=True)
+        with wave.open(str(root / 'input.wav'), 'wb') as wav:
+            wav.setnchannels(1)
+            wav.setsampwidth(2)
+            wav.setframerate(16000)
+            wav.writeframes(data)
+        self.record.setEnabled(False)
+        self.status.setText('Converting locally… Cancel stops the conversion process.')
+        from .optional_engines import _isolated_engine_environment
+        env = QProcessEnvironment()
+        for key, value in _isolated_engine_environment().items():
+            env.insert(key, value)
+        env.insert('HF_HUB_OFFLINE', '1')
+        env.insert('TRANSFORMERS_OFFLINE', '1')
+        if self.mode.currentData() == 'chatterbox':
+            env.insert('PYTHONPATH', self.overlay)
+        env.insert('OMP_NUM_THREADS', '2')
+        env.insert('NUMBA_CACHE_DIR', str(root / 'numba'))
+        self.process.setProcessEnvironment(env)
+        if self.mode.currentData() == 'index25':
+            self.phase = 'transcription'
+            python, repo, whisper, model = [f.text().strip() for f in self.index_fields]
+            self.status.setText('Transcribing locally on CPU…')
+            self.process.start(whisper, ['-m', model, '-f', str(root / 'input.wav'),
+                '-otxt', '-of', str(root / 'transcript'), '-l', 'auto', '-ng', '-t', '2'])
+            self._arm_timeout(120000)
+            return
+        self.phase = 'conversion'
+        request = dict(engine='chatterbox', source=str(root / 'input.wav'),
+            reference=self.voices.currentData(), weights=str(self.weights),
+            output_path=str(root / 'output.wav'), device=self.device.currentData())
+        self._submit_conversion(self.python, request, env, 120000)
+
+    def _idle(self):
+        self.mode.setEnabled(True)
+        for field in self.index_fields:
+            field.setEnabled(True)
+        self._mode_changed()
+        self.voices.setEnabled(True)
+        self.device.setEnabled(True)
+
+    def _process_error(self, error):
+        if error == QProcess.ProcessError.FailedToStart:
+            self.watchdog.stop()
+            self.status.setText('Could not start local transcription: ' + self.process.errorString())
+            self._idle()
+
+    def _finished(self, code, status):
+        self.watchdog.stop()
+        details = bytes(self.process.readAllStandardError()).decode(errors='replace')
+        timing = bytes(self.process.readAllStandardOutput()).decode(errors='replace')
+        if self.cancelled:
+            self._idle()
+            return
+        if self.phase == "transcription" and code == 0:
+            self._start_index()
+            return
+        self._idle()
+        if self.cancelled:
+            return
+        output = Path(self.temp.name) / 'output.wav'
+        if code or not output.is_file():
+            self.status.setText('Conversion failed: ' + details[-1000:])
+            return
+        self.status.setText(timing[-500:] or 'Conversion complete.')
+        self.player.setSource(QUrl.fromLocalFile(str(output)))
+        self.player.play()
+
+    def _start_index(self):
+        root = Path(self.temp.name)
+        transcript_path = root / 'transcript.txt'
+        text = transcript_path.read_text(encoding='utf-8').strip() if transcript_path.is_file() else ''
+        if not text or len(text) > 2000:
+            self.status.setText('Transcription was empty or too long; no speech generated.')
+            self._idle()
+            return
+        python, repo, _, _ = [f.text().strip() for f in self.index_fields]
+        request = dict(repo=repo, text=text, voice_path=self.voices.currentData(),
+            emotion_audio_path=str(root / 'input.wav'), output_path=str(root / 'output.wav'),
+            device=self.device.currentData(), language='auto', speed=1.0)
+        (root / 'index.json').write_text(json.dumps(request), encoding='utf-8')
+        self.phase = 'conversion'
+        self.status.setText('IndexTTS emotion synthesis… Transcript: ' + text)
+        request['engine'] = 'index25'
+        self._submit_conversion(python, request, self.process.processEnvironment(), 300000)
+
+    def _submit_conversion(self, python, request, environment, timeout):
+        try:
+            self.warm.submit(python, request, environment)
+            self._arm_timeout(timeout)
+        except Exception as exc:
+            self._conversion_error(str(exc))
+
+    def _converted(self, result):
+        self.watchdog.stop()
+        self._idle()
+        if self.cancelled:
+            return
+        self.model_ready = True
+        state = 'Warm model' if result.get('warm') else 'Model loaded'
+        self.status.setText(f"{state}; {result['seconds']:.2f}s. Model stays ready for 60 seconds; Cancel releases it.")
+        self.player.setSource(QUrl.fromLocalFile(result['output_path']))
+        self.player.play()
+
+    def _conversion_error(self, message):
+        self.model_ready = False
+        self.watchdog.stop()
+        self._idle()
+        if not self.cancelled:
+            self.status.setText('Conversion failed: ' + message)
+
+    def _released(self):
+        if (getattr(self, 'model_ready', False) and not self.cancelled and not self.source
+                and not self.warm.busy and self.process.state() == QProcess.ProcessState.NotRunning):
+            self.model_ready = False
+            self.status.setText('Model released. Hold to record another line.')
+
+    def _arm_timeout(self, milliseconds):
+        self.stage_timeout_ms = milliseconds
+        self.watchdog.start(milliseconds)
+
+    def _timeout(self):
+        self.stop()
+        self.status.setText(f'This stage exceeded the {self.stage_timeout_ms // 1000}-second limit and was stopped.')
+
+    def stop(self):
+        self.model_ready = False
+        self.cancelled = True
+        self._end_capture()
+        self.player.stop()
+        self.watchdog.stop()
+        self.warm.stop()
+        if self.process.state() != QProcess.ProcessState.NotRunning:
+            self.process.kill()
+        else:
+            self._idle()
+        self.status.setText('Stopped. Hold to record a new line.')
+
+    def changeEvent(self, event):
+        if event.type() == QEvent.Type.ActivationChange and not self.isActiveWindow() and self.source:
+            self.stop()
+            self.status.setText('Recording cancelled because the window lost focus.')
+        super().changeEvent(event)
+
+    def done(self, result):
+        self.stop()
+        if self.process.state() != QProcess.ProcessState.NotRunning:
+            self.process.waitForFinished(3000)
+        if self.process.state() != QProcess.ProcessState.NotRunning:
+            self.status.setText('Waiting for conversion to stop. Try closing again shortly.')
+            return
+        if not self.warm.stop(wait=True):
+            self.status.setText('Waiting for the model worker to exit. Try closing again.')
+            return
+        self.player.setSource(QUrl())
+        self.temp.cleanup()
+        super().done(result)
