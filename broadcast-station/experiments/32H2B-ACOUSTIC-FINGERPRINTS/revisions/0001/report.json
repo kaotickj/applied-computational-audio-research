@@ -1,0 +1,81 @@
+{
+  "experiment": "32H2B",
+  "recorded_at": "2026-11-25T21:57:52.361956+00:00",
+  "configuration": {
+    "identity_sha256": "4e18265a83b2489c7f11c257ec80c616cc65942af2c2897e37db90bbe5a82666",
+    "candidate_pairs_sha256": "1855cd69672f92afa7e7f2165cbbf73a0efbf869d40ed7b262d20d49317e815a",
+    "script_sha256": "24a96cf431b6b3396c9f65d9b7aae09858ab19220210a5cd2248d1fb05062f34",
+    "algorithm": 1,
+    "sample_rate": 16000,
+    "channels": 1,
+    "maximum_offset_frames": 24,
+    "minimum_overlap": 0.95,
+    "minimum_similarity": 0.95,
+    "classification": "candidate_only"
+  },
+  "required_fingerprints": 295,
+  "successful_fingerprints": 295,
+  "failed_fingerprints": 0,
+  "failure_types": {},
+  "identical_audio_controls": {
+    "total_pairs": 20,
+    "comparable_pairs": 20,
+    "noncomparable_pairs": 0,
+    "high_similarity_pairs": 20,
+    "minimum_similarity": 1.0,
+    "median_similarity": 1.0,
+    "maximum_similarity": 1.0
+  },
+  "random_cross_collection_controls": {
+    "total_pairs": 50,
+    "comparable_pairs": 0,
+    "noncomparable_pairs": 50,
+    "high_similarity_pairs": 0,
+    "minimum_similarity": null,
+    "median_similarity": null,
+    "maximum_similarity": null
+  },
+  "alternate_encoding_candidates": {
+    "total_pairs": 236,
+    "comparable_pairs": 236,
+    "noncomparable_pairs": 0,
+    "high_similarity_pairs": 235,
+    "minimum_similarity": 0.9394920694864048,
+    "median_similarity": 0.9697745901639344,
+    "maximum_similarity": 1.0
+  },
+  "original_decode_failure_diagnostics": [
+    {
+      "id": "M0105",
+      "probe_success": false,
+      "audio_stream_present": false,
+      "metadata_category": "metadata_read_error"
+    },
+    {
+      "id": "M0111",
+      "probe_success": false,
+      "audio_stream_present": false,
+      "metadata_category": "metadata_read_error"
+    },
+    {
+      "id": "M0112",
+      "probe_success": false,
+      "audio_stream_present": false,
+      "metadata_category": "metadata_read_error"
+    },
+    {
+      "id": "M0117",
+      "probe_success": false,
+      "audio_stream_present": false,
+      "metadata_category": "metadata_read_error"
+    }
+  ],
+  "local_pair_results_sha256": "c8e9f422bd2a62daa9e9ac172c808fba9d7403445f2dccab36fc5c27e2dd71d4",
+  "automatic_near_duplicate_exclusions": 0,
+  "remaining_representatives": 600,
+  "source_files_modified": false,
+  "raw_audio_exported": false,
+  "fingerprints_exported": false,
+  "gpu_used": false,
+  "production_certified": false
+}
