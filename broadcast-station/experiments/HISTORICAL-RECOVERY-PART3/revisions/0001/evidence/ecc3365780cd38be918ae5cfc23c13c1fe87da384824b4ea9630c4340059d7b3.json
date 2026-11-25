@@ -1,0 +1,47 @@
+{
+  "status": "candidate_ready",
+  "calls": [
+    {
+      "stage": "decode",
+      "model_call": false,
+      "limit_seconds": 30,
+      "pid": 656168,
+      "elapsed_seconds": 0.30116315599298105,
+      "exit_code": 0,
+      "peak_rss_kib": 53816,
+      "stopped": true
+    },
+    {
+      "stage": "heart",
+      "model_call": true,
+      "limit_seconds": 432.8673961320019,
+      "pid": 656195,
+      "elapsed_seconds": 161.37665525299963,
+      "exit_code": 0,
+      "peak_rss_kib": 5484312,
+      "stopped": true
+    },
+    {
+      "stage": "align",
+      "model_call": true,
+      "limit_seconds": 120,
+      "pid": 657811,
+      "elapsed_seconds": 19.124561381002422,
+      "exit_code": 0,
+      "peak_rss_kib": 1069708,
+      "stopped": true
+    }
+  ],
+  "threads": 6,
+  "backend": "CPU FP32",
+  "source": "/srv/gnbmedia/payday_blues.mp3",
+  "source_sha256": "97fc1a9ca4f63106af534c916c4efede286787f809e5073c8525a38b4d14d62c",
+  "output_approved": false,
+  "ctc_sha256": "488fd4f16de84438ffc945334278c1b9fb9b7159a806c1080b16111a958c945d",
+  "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+  "heart_revision": "918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+  "heart_weights_sha256": "9e09145b687c26330da96ad2d7ca1fe542d46247700a43a3156b924a6b6e6a07",
+  "elapsed_seconds": 182.66019279199827,
+  "workers_stopped": true,
+  "locks_released": true
+}

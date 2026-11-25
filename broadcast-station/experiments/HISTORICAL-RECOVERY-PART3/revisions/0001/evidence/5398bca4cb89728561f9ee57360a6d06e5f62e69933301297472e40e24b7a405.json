@@ -1,0 +1,176 @@
+{
+  "recorded_utc": "2026-11-02T02:19:15.086018+00:00",
+  "owner_feedback": "alignment is slightly off",
+  "scope": "Corrected Seven Hours Short first-minute preview; direction/location not yet supplied. Do not regard corrected-copy timing as accepted.",
+  "status": "AWAITING_OWNER_EARLY_LATE_LOCATION_CLARIFICATION",
+  "source_sha256": "2029cf0ffa730acdad1d2f006de28f4721d843a5d7c26a009c9ff008f4772432",
+  "audio_sha256": "66734b99759017f7d61ac0b20d772e4a97b311f9828ae921a30e1d782f17066d",
+  "same_exact_audio_file": true,
+  "source_offset_seconds": 0,
+  "clock": "audio.currentTime directly; original and reviewed code equivalent",
+  "rounding": "toFixed(3) is display-only; frame comparisons retain full precision",
+  "playback_rate": "No code changes or sets playbackRate. Actual current browser rate not inspected.",
+  "timer": "requestAnimationFrame reads currentTime; no independent accumulated clock",
+  "embedded_pages": [
+    {
+      "path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-e-seven-hours/minute-review.html",
+      "embedded_data_matches_json": true,
+      "html_sha256": "50042c459092d6de4dc55c4fdf298f6df51df5d7b5577ea0257729c87647590a"
+    },
+    {
+      "path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-e-seven-hours/owner-review-v1/reviewed-minute.html",
+      "embedded_data_matches_json": true,
+      "html_sha256": "d3dac962f8ec520f334adb164ad02b2a33a9af68ccc0758cc33fb583fb76e3bd"
+    }
+  ],
+  "variants": [
+    {
+      "id": "A",
+      "changes": [
+        {
+          "kind": "opening",
+          "text": "My",
+          "old_span": [
+            0,
+            29.28
+          ],
+          "reviewed_span": [
+            29.28,
+            29.36
+          ]
+        }
+      ],
+      "line_visibility_changes": [
+        {
+          "start": 0,
+          "end": 29.28,
+          "original_line_visible": true,
+          "corrected_line_visible": false
+        }
+      ],
+      "word_timing_shift_beyond_opening": false
+    },
+    {
+      "id": "B",
+      "changes": [
+        {
+          "kind": "opening",
+          "text": "My",
+          "old_span": [
+            0,
+            29.28
+          ],
+          "reviewed_span": [
+            29.28,
+            29.36
+          ]
+        },
+        {
+          "kind": "wording",
+          "old_text": "for",
+          "new_text": "from",
+          "span": [
+            41.76,
+            41.92
+          ],
+          "highlight_intervals": [
+            [
+              41.76,
+              41.92
+            ]
+          ]
+        },
+        {
+          "kind": "wording",
+          "old_text": "stubs",
+          "new_text": "stub",
+          "span": [
+            47.76,
+            48.24
+          ],
+          "highlight_intervals": [
+            [
+              47.76,
+              48.24
+            ]
+          ]
+        },
+        {
+          "kind": "wording",
+          "old_text": "set",
+          "new_text": "said",
+          "span": [
+            48.24,
+            48.48
+          ],
+          "highlight_intervals": [
+            [
+              48.24,
+              48.48
+            ]
+          ]
+        },
+        {
+          "kind": "group",
+          "old_text": "Stubs set",
+          "new_text": "The stub said",
+          "span": [
+            52.4,
+            53.12
+          ],
+          "highlight_intervals": [
+            [
+              52.4,
+              52.88
+            ],
+            [
+              52.88,
+              53.12
+            ]
+          ]
+        },
+        {
+          "kind": "group",
+          "old_text": "Asked",
+          "new_text": "Ask the",
+          "span": [
+            56.32,
+            56.64
+          ],
+          "highlight_intervals": [
+            [
+              56.32,
+              56.64
+            ]
+          ]
+        }
+      ],
+      "line_visibility_changes": [
+        {
+          "start": 0,
+          "end": 29.28,
+          "original_line_visible": true,
+          "corrected_line_visible": false
+        },
+        {
+          "start": 54.56,
+          "end": 55.36,
+          "original_line_visible": false,
+          "corrected_line_visible": true
+        }
+      ],
+      "word_timing_shift_beyond_opening": false
+    }
+  ],
+  "nonopening_word_group_intervals_verified": 119,
+  "possible_perceptual_changes": [
+    "Opening My now lasts80ms using derived next-word boundary, not separately measured word end.",
+    "B The stub said52.40\u201353.12 and Ask the56.32\u201356.64 underline as groups.",
+    "B cue recomputation changed line pagination after52s and retains a line during54.56\u201355.36 where original page had no cue. Word highlights still remain off in that gap."
+  ],
+  "cause_established": false,
+  "no_new_model_calls": true,
+  "no_timestamp_or_preview_changes_this_audit": true,
+  "browser_audio_test": "Not performed; prior file:// denial respected.",
+  "next_action": "Wait for early/late and affected phrase/time. Consider preserving original B cue visibility in a separate copy if line behavior is implicated; do not apply a global shift."
+}

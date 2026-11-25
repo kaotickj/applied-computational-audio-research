@@ -1,0 +1,54 @@
+{
+  "recorded_utc": "2026-10-29T02:37:18.405018+00:00",
+  "reference_type": "owner-verified lexical reference for this fixture only",
+  "source_message_id": "Sentinel_65ae1623f95481918913eb86ecb3bbd7",
+  "source_thread_id": "01a1809c-d0b0-77b8-8df3-7466fa059033",
+  "owner_message": "Almost. \"They told me Murkwater was a piece of land .... \" and the rest is correct.",
+  "verification_basis": "Owner corrected the opening phrase and confirmed the remainder of the displayed Heart transcript.",
+  "fixture": {
+    "id": "delayed-vocal",
+    "source": "/srv/gnbmedia/murkwater_blues.mp3",
+    "source_sha256": "35a15d4d1dcf4f052d7cb45243bb4adaaae99eca3c2af2b17b7665bdef738236",
+    "metadata": {
+      "format": {
+        "duration": "184.605300",
+        "tags": {
+          "title": "Murkwater Blues",
+          "artist": "kaotickj"
+        }
+      }
+    },
+    "clip": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/extraction/delayed-vocal.wav",
+    "clip_sha256": "0f00b4714403dd0f4a648407d36e379f105cb27cdc38b21bc0a98cce996abd22",
+    "original_start_seconds": 0,
+    "duration_seconds": 30,
+    "preprocessing": "16 kHz mono PCM only; original mixture; no separation, VAD, or prompts"
+  },
+  "verified_lexical_text": "They told me Murkwater was a piece of land Said I could build myself a house with my own two hands",
+  "punctuation_verified": false,
+  "line_breaks_verified": false,
+  "known_vocal_onset_seconds_approx": 13.6,
+  "onset_evidence": "Prior owner observation only; this correction does not establish or refine onset timing.",
+  "word_timestamps_available": false,
+  "raw_heart_text": "I was told murk water was a piece of land Said I could build myself a house with my own two hands",
+  "observed_errors": [
+    {
+      "kind": "opening words",
+      "heart": "I was told",
+      "owner_reference": "They told me"
+    },
+    {
+      "kind": "proper-name split",
+      "heart": "murk water",
+      "owner_reference": "Murkwater"
+    }
+  ],
+  "remaining_words": "Owner confirmed the remainder as correct for this fixture.",
+  "limits": "Lexical annotation only. No numerical accuracy score, general quality claim, inferred word timing, or new inference.",
+  "preserved_raw_file_sha256": {
+    "heart-cpu-test-output.json": "64d6e65d11723edb1ca11e4fa06aac1d601909a5d0934873dfaefe291acb5559",
+    "heart-cpu-test-raw-tokens.json": "8340afdc43deadb9622b05b36be2fc15f8c2bc9665bf5fbb52ea730adb9e00e0",
+    "heart-cpu-test-native-segments.json": "88e270057f70b2b58c7a06fcc94c183bb87411b6062418d5fe3e5bc8d1843333",
+    "heart-cpu-test-receipt.json": "ab0a164080270fe506d52d8f1e9db315eecc60c1c9090efcc96ed49b0a582b7f"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "recorded_utc": "2026-11-02T01:17:10.659086+00:00",
+  "scope": {
+    "title": "Murkwater Blues",
+    "source_sha256": "35a15d4d1dcf4f052d7cb45243bb4adaaae99eca3c2af2b17b7665bdef738236",
+    "range_seconds": [
+      0,
+      60
+    ],
+    "multiple_listens": true,
+    "exact_scope_confirmation": "That was several playthroughs of the 1 minute comparison."
+  },
+  "human_review": {
+    "A_supplied_words": "accepted",
+    "A_displayed_timing": "accepted",
+    "B_remaining_words": "accepted except three reported discrepancy types",
+    "B_displayed_timing": "accepted",
+    "B_error_types": [
+      "Merkwater instead of Murkwater",
+      "mud instead of murder in her eyes",
+      "No but what have I done instead of Lord what have I done"
+    ],
+    "full_song_accepted_by_this_review": false,
+    "publication_authorized": false
+  },
+  "review_history_paths": [
+    "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-c-minute/OWNER-CORRECTIONS-20261102T011455Z.json",
+    "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-c-minute/OWNER-SCOPE-20261102T011539Z.json"
+  ],
+  "machine_score_preserved": {
+    "edits": 7,
+    "reference_words": 55,
+    "raw_ASR_words": 56,
+    "wer": 0.12727272727272726,
+    "token_edits": [
+      {
+        "kind": "substitution",
+        "reference": "murkwater",
+        "recognized": "merkwater",
+        "reference_index": 2,
+        "recognized_index": 2
+      },
+      {
+        "kind": "substitution",
+        "reference": "a",
+        "recognized": "the",
+        "reference_index": 33,
+        "recognized_index": 33
+      },
+      {
+        "kind": "substitution",
+        "reference": "murder",
+        "recognized": "mud",
+        "reference_index": 34,
+        "recognized_index": 34
+      },
+      {
+        "kind": "substitution",
+        "reference": "murkwater",
+        "recognized": "merkwater",
+        "reference_index": 38,
+        "recognized_index": 38
+      },
+      {
+        "kind": "extra",
+        "recognized": "no",
+        "recognized_index": 40
+      },
+      {
+        "kind": "substitution",
+        "reference": "lord",
+        "recognized": "but",
+        "reference_index": 40,
+        "recognized_index": 41
+      },
+      {
+        "kind": "substitution",
+        "reference": "murkwater",
+        "recognized": "merkwater",
+        "reference_index": 45,
+        "recognized_index": 46
+      }
+    ],
+    "case_or_punctuation_errors": 0,
+    "interpretation": "Three owner-reported problem areas, not seven independent audible mistakes. Counts are occurrence/token edit distance."
+  },
+  "issue_accounting": [
+    {
+      "reported_issue": "Murkwater/Merkwater",
+      "token_edits": 3,
+      "explanation": "The same spelling error occurs three times."
+    },
+    {
+      "reported_issue": "murder/mud in her eyes",
+      "token_edits": 2,
+      "explanation": "Accepted supplied phrase with a murder versus raw with the mud: a/the and murder/mud. Owner explicitly named the noun error; the article is an adjacent edit within this same phrase, not a separately reported fourth issue."
+    },
+    {
+      "reported_issue": "Lord/No but what have I done",
+      "token_edits": 2,
+      "explanation": "One substitution plus one insertion; punctuation/case already ignored. Backtrace token pairing is not an acoustic claim."
+    }
+  ],
+  "raw_ASR_text": "Told me Merkwater was a piece of land. Said I could build myself a house with my own two hands. Didn't mention the mud, didn't mention the flies, didn't mention the queen with the mud in her eyes. Merkwater blues. No, but what have I done? Merkwater blues. Ain't no place for the faint of heart.",
+  "owner_corrected_private_text": "Told me Murkwater was a piece of land. Said I could build myself a house with my own two hands. Didn't mention the mud, didn't mention the flies, didn't mention the queen with a murder in her eyes. Murkwater blues. Lord, what have I done? Murkwater blues. Ain't no place for the faint of heart.",
+  "corrected_copy_note": "Separate human correction copy now uses the accepted supplied wording, including a murder. Normalized words match A, but this is manual correction, not a new model score. No times were reassigned.",
+  "native_timing_limitations": {
+    "A_zero_duration_words": 6,
+    "B_zero_duration_words": 8,
+    "repaired_boundaries_each": 9,
+    "status": "Preserved technical issues despite good perceived timing. No replacement positive intervals invented; not a publishable native-word timing result."
+  },
+  "next_recommended_bounded_validation": {
+    "status": "proposal only, not run",
+    "audio_range_original_seconds": [
+      60,
+      120
+    ],
+    "purpose": "Held-out minute includes known instrumental breaks and Mirelurk/Murkwater vocabulary; assess generalization beyond reviewed opening.",
+    "conditions": [
+      "B audio-only ASR first with no known words/title/name/onset hints",
+      "A alignment with frozen reviewed words; no owner onset injected",
+      "B alignment of its own generated text only if not empty or repetition-held"
+    ],
+    "planned_model_calls": 3,
+    "maximum_model_calls": 6,
+    "maximum_model_seconds": 480,
+    "threads": 6,
+    "concurrency": 1,
+    "lock": "/run/lock/gnb-ai-gpu.lock",
+    "metrics": [
+      "Reference word edit distance with separate proper-name/ordinary-phrase counts",
+      "Words/highlights inside owner-confirmed instrumental windows71–79.82 and105–108, with approximate boundary caution",
+      "Zero-duration words and repaired timestamps",
+      "Listening alignment and resource/runtime measurements"
+    ],
+    "publication": false
+  },
+  "protected_raw_hashes": {
+    "minute-comparison.json": "3863b88a8f75e3d42dd749a63564c97494fdeff99908a42701d02ffa5648b321",
+    "known-reference-frozen.json": "6db704c3a8ee08926cb17e7fad028cc592aca8e2cd1225537d05cb2a02c107b7",
+    "B-audio-only-asr/qwen.json": "9318531e1c45567effc74e1c72da7ad82e5b9491edb02bc21e1e20fd188b3085",
+    "A-known-lyrics-alignment/qwen.json": "7caf0dfa2fc7918c37ef1fe5914154abd24661bd0effe89a12affd48d1daa6e8",
+    "B-self-transcript-alignment/qwen.json": "285bb8ae36c92c3411e2fe6ecb9a250603ac8d36abdc0d4c725863221a7335ad",
+    "minute-review.html": "4c7b2f827afd7e97552103e32d658b532888912499aaf62c81ac0edfcc80eeba"
+  },
+  "new_model_calls": 0,
+  "installed_changes": 0,
+  "publication_changes": 0
+}

@@ -1,0 +1,74 @@
+LATEST: Authorized single CPU retry completed successfully in 18.657 s including load, exit 0, no timeout. CPU float32, six threads; 4.867 GiB peak RSS. Raw returned sequences saved before text decoding.
+
+Exact text: I was told murk water was a piece of land Said I could build myself a house with my own two hands
+
+Native returned segment: 0–30 s; runtime fallback because no end timestamp was predicted. No word timestamps; cannot assess words before the reported ~13.6 s vocal onset. No trusted Murkwater reference or accuracy score. See cpu-retry-1/summary.json. First capture failure remains preserved below. No jobs remain; original /dev/kfd ACL matches exactly. No further tests queued.
+
+HISTORICAL CHECKPOINTS:
+UPDATED SINGLE HEART CPU TEST — 2026-10-29
+
+Exactly one verified Murkwater 0–30 s fixture ran on CPU with six threads and a 120-second hard process limit including loading. The process ended after 21.010 s with exit 2, not a timeout. Peak observed RSS was about 4.87 GiB. Generation returned after 17.604 s, but the experiment wrapper expected an object attribute where Transformers returns a dictionary. It failed before saving token IDs/text/timestamps. No exact Heart text is available; this is not an empty/correct transcript. Onset placement before the known approximately 13.6 s vocal entrance cannot be assessed.
+
+This is an output-capture error, not evidence of poor model quality or CPU incompatibility. The adapter was corrected and checked with inert stand-ins, without another inference call. No second fixture or automatic retry ran. No test process remains; the prior original GPU ACL was left unchanged.
+
+The saved same-clip Whisper result places I at 0–2 s; no Heart-versus-Whisper accuracy or timing ranking is justified without captured Heart output.
+
+EARLIER GPU AND BASELINE RECORD
+
+UPDATED HEART GPU RESULT — 2026-10-29
+
+The user-approved temporary /dev/kfd ACL allowed the unprivileged kaotickj process to see gfx1102. Tiny FP32 and FP16 tensor probes passed in 1.592 seconds. Heart then segfaulted during its first real transcription attempt (instrumental fixture; exit 139). Zero Heart transcripts completed. No model ranking, invented-word count, omission score, or Heart timestamp accuracy can be reported. No retry or environment/driver workaround was attempted.
+
+The exact original /dev/kfd ACL was restored, independently verified, and no test processes remain. There is no lingering permission grant. GPU compatibility remains failed for this model/runtime path despite the tiny probe passing.
+
+EARLIER BASELINE RECORD (Heart permission blocker below describes the pre-approval state)
+
+BOUNDED EXTRACTION CHECKPOINT — 2026-10-29
+
+Three matched-input fixtures prepared from unchanged, hash-verified originals.
+This is a standalone Whisper baseline. Heart comparison remains blocked; no accuracy ranking is justified.
+Original audio timeline is retained by adding each clip offset. No source separation, VAD, CTC alignment, supplied ASR text, tag edits, or publication.
+
+INSTRUMENTAL
+30-second excerpt; elapsed 2.518 seconds including process/model loading.
+Peak process RSS 156.9 MiB; sampled whole-device VRAM 2.40 GiB.
+30.000–59.980: Thank you.
+
+DELAYED-VOCAL
+30-second excerpt; elapsed 2.568 seconds including process/model loading.
+Peak process RSS 139.2 MiB; sampled whole-device VRAM 2.40 GiB.
+0.000–2.000: I
+17.280–19.280: Was a piece of land
+21.900–27.680: Said I could build myself a house with my own two hands
+
+TRUSTED-LYRICS
+30-second excerpt; elapsed 5.222 seconds including process/model loading.
+Peak process RSS 148.0 MiB; sampled whole-device VRAM 2.40 GiB.
+25.000–31.900: The rain came down on good neighbor
+31.900–35.500: Like the sky had debts to pay
+35.500–40.240: I slipped inside the third rail
+40.240–43.620: To drink the cold away
+43.620–48.220: There was a ghoul in a red coat
+48.220–51.600: With a feather tip just so
+51.600–55.000: Buying rounds for broken strings
+
+OBSERVATIONS
+Smoky Blues: user-confirmed instrumental. The 30–60 s clip produces Thank you: two invented words. Fails the instrumental negative case.
+Murkwater Blues: source hash and title confirmed. The model places I at 0–2 s, before the user-reported vocal onset near 13.6 s. Stored lyrics remain untrusted and unused. No text accuracy score.
+The Ghoul Who Runs This Town: first six complete supplied phrases are available for review. Differences include Goodneighbor versus good neighbor, and feather tipped versus feather tip. The last phrase crosses the clip boundary; broken strings versus broken strangers needs listening with the boundary in mind.
+Native segment boundaries include leading silence (first trusted phrase starts at clip time 25.0 s versus accepted reference onset 29.182 s). These are not validated word-level sing-along timings.
+No full-song repetition/omission assessment was performed in these short excerpts.
+
+HEART BLOCKER
+Pinned weights and processor loaded offline on CPU in 3.246 s with no inference. No GPU loading tested.
+Current process lacks read/write access to /dev/kfd, owned root:render with mode 0660; existing Torch ROCm reported zero devices.
+A user-authorized administrator access decision for the intended inference identity is required before ROCm testing. No ACL, group, driver, security, or persistent service change was made.
+No long CPU inference fallback, converter, alternate runtime install, or optional Qwen download was started.
+
+OWNER LEXICAL ANNOTATION 2026-10-29T02:37:18.405018+00:00
+Source message: Sentinel_65ae1623f95481918913eb86ecb3bbd7
+Reference: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/extraction/cpu-retry-1/owner-lexical-reference.json
+Verified words: They told me Murkwater was a piece of land Said I could build myself a house with my own two hands
+Heart errors: I was told → They told me; murk water → Murkwater. Remaining words owner-confirmed. Punctuation and line breaks unverified. Onset remains prior approximate 13.6 s; no word timestamps. Raw outputs preserved. Annotation only; no inference/tests; Library pack unchanged.
+
+FINAL NEGATIVE CONTROL: Smoky Blues original 30–60 s, single CPU test completed in 49.099 s, exit 0, no timeout; hallucinated 82 oh vocalizations. Exact output and receipts: cpu-instrumental-1/. All jobs stopped; original ACL unchanged. Full resume: ../RESUME-CHECKPOINT.txt. No more work queued.

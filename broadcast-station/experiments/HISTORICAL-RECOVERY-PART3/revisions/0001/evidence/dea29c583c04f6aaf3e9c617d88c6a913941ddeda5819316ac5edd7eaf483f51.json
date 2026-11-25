@@ -1,0 +1,96 @@
+{
+  "updated_utc": "2026-10-30T03:23:19.627027+00:00",
+  "status": "completed_stopped_private_listening_review_only",
+  "preview": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/held-three-track-pilot-20261030T030745Z/held-songs-review.html",
+  "open_instructions": "Open held-songs-review.html in your own browser; keep the folder with ordinary/, fallout/, and prior_problem/ audio files. Choose a song, press Play, and use PRIORITY/flag/gap jumps. No autoplay.",
+  "summary": [
+    {
+      "title": "Payday Blues",
+      "duration_seconds": 297.9526875,
+      "old_candidate_words": 228,
+      "new_timed_candidate_words": 209,
+      "flagged_words": 64,
+      "automatic_holds": 0,
+      "model_seconds": 180.50121663400205,
+      "peak_rss_gib": 5.230247497558594
+    },
+    {
+      "title": "I Got Mole Rats in My Basement",
+      "duration_seconds": 248.137125,
+      "old_candidate_words": 342,
+      "new_timed_candidate_words": 380,
+      "flagged_words": 126,
+      "automatic_holds": 0,
+      "model_seconds": 210.95259688999795,
+      "peak_rss_gib": 5.350147247314453
+    },
+    {
+      "title": "Nuka-Cola Woman",
+      "duration_seconds": 319.921625,
+      "old_candidate_words": 310,
+      "new_timed_candidate_words": 391,
+      "flagged_words": 142,
+      "automatic_holds": 0,
+      "model_seconds": 244.65727716598485,
+      "peak_rss_gib": 5.388278961181641
+    }
+  ],
+  "findings": [
+    "Payday Blues: short repeated yeah opening and Guitar Solo/ahhh ending are suspect, not automatically held. First Woke30.163s vs old34.183s needs listening; do not use old text as truth.",
+    "I Got Mole Rats in My Basement: opening Mmm, ending repeated oh, and repeated more rats require listening. Both old and new use more rats; title alone is not verified lyric text.",
+    "Nuka-Cola Woman: first0–30s generated unrelated-looking biography (born1992/actress/crown) with repeated sentences. Serious candidate failure; repetition guard missed it and CTC assigned spans anyway. Later output alternates Coca-Cola/Nuka-Cola and has suspect outro filler.",
+    "Zero automatic holds across all three does not mean trustworthy extraction. Current guard requires at least20 tokens and four consecutive copies covering80percent; short filler and some repeated prose escape. No guard changes or phrase deletion made.",
+    "No song is owner-listening-accepted, approved, or published. All words and timings remain candidates. Counts and scores are not accuracy measures."
+  ],
+  "limits_actual": {
+    "calls": 6,
+    "model_seconds": 636.1110906899848,
+    "controller_seconds": 642.9975700569921,
+    "threads": 6,
+    "concurrent_model_jobs": 1,
+    "backend": "CPU FP32",
+    "retries": 0,
+    "max_peak_rss_gib": 5.388278961181641
+  },
+  "model": {
+    "heart_revision": "918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_sha256": "488fd4f16de84438ffc945334278c1b9fb9b7159a806c1080b16111a958c945d",
+    "language": "en",
+    "separation": false,
+    "source_offsets": 0,
+    "manual_cropping": false,
+    "manual_word_corrections": false,
+    "interpolated_timings": false
+  },
+  "validation": {
+    "preview_exact_script": {
+      "passed": true,
+      "assertions": 477191,
+      "word_boundary_checks": 5880,
+      "stable_within_phrase_gaps": 812,
+      "held_checks": 0,
+      "track_switch_seek_pause_end_tested": true,
+      "no_autoplay": true
+    },
+    "source_and_stop_verification": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/held-three-track-pilot-20261030T030745Z/post-run-verification.json",
+    "browser_rendering_listening_verified": false,
+    "prior_browser_file_denial_respected": true
+  },
+  "preservation": {
+    "sources_unchanged": true,
+    "old_website_draft_copies_byte_exact": true,
+    "website_writes": 0,
+    "pilot_appdata_writes": 0,
+    "new_approvals": 0,
+    "model_changes": 0
+  },
+  "installation": {
+    "version": "0.2.4rc11.dev6",
+    "status": "installed_verified",
+    "receipt": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-publication-gate/installation/20261030T031308Z/receipt.json",
+    "protected_json_files_unchanged": 724,
+    "post_install_smoke_passed": true
+  },
+  "blockers": [],
+  "next_step": "Owner listening and decisions; no further inference, edits or publishing automatically."
+}

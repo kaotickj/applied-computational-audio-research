@@ -1,0 +1,20 @@
+Seven Hours Short — first-minute comparison ready, not accepted
+
+Audio verified: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-e-seven-hours/input/Seven Hours Short.mp3
+SHA256 2029cf0ffa730acdad1d2f006de28f4721d843a5d7c26a009c9ff008f4772432
+Original duration198.192seconds; test range0–60seconds only, original intro retained.
+Library identity libfile_9b18c0e0b89c81918b72120fb5b57e3e;3171308bytes.
+
+Three local model calls, CPUFP32,6threads,one job,sharedlock.
+B audio-only Qwen3-ASR-0.6B first:31.304s. No lyrics/title/name/onset hints, automatic language, no token truncation.
+A supplied-text Qwen3 forced alignment:14.046s.
+B unchanged-generated-text forced alignment:13.842s.
+Total model wall59.192s; whole two-phase stage139.946s, within8minutes. All workers exited,lockreleased.
+
+Main limitation: BOTH alignments give opening My0–29.28seconds. Seventeen internal timestamp-boundary repairs and2zero-duration words each. Do not call timing successful before listening. Zero-duration words get no invented underline; long/repaired spans remain clearly flagged raw/model evidence. No global shift or artificial onset supplied.
+
+B wording follows much of supplied draft but differs in from/for, stub said/stubs set twice, omitted The, and Ask the driver/Asked driver. Written reference comparison8edits/63words before terminalcut, not8verifiedaudibleerrors. No/ nobody at60secondcut excluded fromprimaryscore;fullrawmetricretained. Supplieddraft maydifferfromperformance. Prefix forA selected afterisolatedB completed, includesoriginalnobody asboundaryword; noBwordscorrected. RepeatedAABlines and numberwords retained;onlybracketeddirectionsremovedfromsource.
+
+Review: /home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-e-seven-hours/minute-review.html
+294 mockDOM/currentTime/seek/pause/zero-duration/end checks passed; WAV/link/hash checks passed. Realbrowserlisteningunverified; priorfile://denial respected,noserverstarted. Laterparts/solosandfullsonguntested.
+No publication,appinstallation,downloads ofmodels orpaidservices. No more calls inthiscompletedstage.

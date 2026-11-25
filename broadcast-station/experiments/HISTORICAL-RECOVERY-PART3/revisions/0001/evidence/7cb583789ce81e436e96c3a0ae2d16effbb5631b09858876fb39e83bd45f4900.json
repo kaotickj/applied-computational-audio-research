@@ -1,0 +1,151 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0022-green-glow-in-the-sky.mp3",
+  "source_sha256": "697a215faf3942bc70874b390d5f0261ad19a7179f0fe202b7795481bf77e2e7",
+  "title": "Green Glow in the Sky",
+  "mode": "extract",
+  "instrumental": false,
+  "config": {
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480
+  },
+  "local_lock": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/user-data-plague-radio/lyrics-review-model.lock",
+  "reference_text": "",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-10-30T02:16:15.141135+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "media_library_path": "/home/kaotickj/.local/opt/plague-radio/releases/0.2.4rc11.dev5-review-fixes-r2/_internal",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/user-data-plague-radio/lyrics-review/697a215faf3942bc70874b390d5f0261ad19a7179f0fe202b7795481bf77e2e7/runs/60550eaba78d4530a2b72d1cfcc1aa8d/audio.wav",
+  "decoded_duration": 221.28325,
+  "held_passages": [
+    {
+      "region": 0,
+      "start": 0.0,
+      "end": 30.0,
+      "text": "모든 걸 잊지 못해 널 잊지 못해 널 잊지 못해 널 잊지 못해 널 잊지 못해 널 잊지 못해 널 잊지 못해 널 잊지 못해 널 잊지 못해 널 잊지 못해 널 잊지 못해 널 잊지 못해 널 잊지 못해 널",
+      "status": "held",
+      "detector": "consecutive-repetition-1",
+      "evidence": {
+        "pattern": "잊지 못해 널",
+        "copies": 13,
+        "covered_tokens": 39,
+        "token_count": 41,
+        "fraction": 0.9512195121951219
+      },
+      "reason": "Consecutive repetition; listen before using these words. This is not an instrumental diagnosis.",
+      "timing": "Coarse review window only; no accepted word timings."
+    },
+    {
+      "region": 1,
+      "start": 30.0,
+      "end": 60.0,
+      "text": " Mm-mm, mm-mm, mm-mm, mm, mm, mm, mm, mm, mm, mm, mm, mm Mm, mm, mm, mm, mm, mm, mm, mm, mm, mm, mm Mm, mm, mm, mm, mm, mm, mm, mm, mm, mm Mm, mm, mm, mm, mm, mm, mm, mm, mm, mm Mm-mm, mm, mm, mm, mm, mm, mm, mm, mm, mm Mm-mm, mm, mm, mm, mm, mm, mm, mm, mm, mm, mm",
+      "status": "held",
+      "detector": "consecutive-repetition-1",
+      "evidence": {
+        "pattern": "mm",
+        "copies": 69,
+        "covered_tokens": 69,
+        "token_count": 69,
+        "fraction": 1.0
+      },
+      "reason": "Consecutive repetition; listen before using these words. This is not an instrumental diagnosis.",
+      "timing": "Coarse review window only; no accepted word timings."
+    },
+    {
+      "region": 2,
+      "start": 60.0,
+      "end": 90.0,
+      "text": " Oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,",
+      "status": "held",
+      "detector": "consecutive-repetition-1",
+      "evidence": {
+        "pattern": "oh",
+        "copies": 86,
+        "covered_tokens": 86,
+        "token_count": 86,
+        "fraction": 1.0
+      },
+      "reason": "Consecutive repetition; listen before using these words. This is not an instrumental diagnosis.",
+      "timing": "Coarse review window only; no accepted word timings."
+    },
+    {
+      "region": 3,
+      "start": 90.0,
+      "end": 120.0,
+      "text": " Oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,",
+      "status": "held",
+      "detector": "consecutive-repetition-1",
+      "evidence": {
+        "pattern": "oh",
+        "copies": 91,
+        "covered_tokens": 91,
+        "token_count": 91,
+        "fraction": 1.0
+      },
+      "reason": "Consecutive repetition; listen before using these words. This is not an instrumental diagnosis.",
+      "timing": "Coarse review window only; no accepted word timings."
+    },
+    {
+      "region": 4,
+      "start": 120.0,
+      "end": 150.0,
+      "text": " Oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh.",
+      "status": "held",
+      "detector": "consecutive-repetition-1",
+      "evidence": {
+        "pattern": "oh",
+        "copies": 82,
+        "covered_tokens": 82,
+        "token_count": 82,
+        "fraction": 1.0
+      },
+      "reason": "Consecutive repetition; listen before using these words. This is not an instrumental diagnosis.",
+      "timing": "Coarse review window only; no accepted word timings."
+    },
+    {
+      "region": 5,
+      "start": 150.0,
+      "end": 180.0,
+      "text": " Oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,",
+      "status": "held",
+      "detector": "consecutive-repetition-1",
+      "evidence": {
+        "pattern": "oh",
+        "copies": 84,
+        "covered_tokens": 84,
+        "token_count": 84,
+        "fraction": 1.0
+      },
+      "reason": "Consecutive repetition; listen before using these words. This is not an instrumental diagnosis.",
+      "timing": "Coarse review window only; no accepted word timings."
+    },
+    {
+      "region": 6,
+      "start": 180.0,
+      "end": 210.0,
+      "text": " Mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm-mm, mm",
+      "status": "held",
+      "detector": "consecutive-repetition-1",
+      "evidence": {
+        "pattern": "mm",
+        "copies": 128,
+        "covered_tokens": 128,
+        "token_count": 128,
+        "fraction": 1.0
+      },
+      "reason": "Consecutive repetition; listen before using these words. This is not an instrumental diagnosis.",
+      "timing": "Coarse review window only; no accepted word timings."
+    }
+  ]
+}

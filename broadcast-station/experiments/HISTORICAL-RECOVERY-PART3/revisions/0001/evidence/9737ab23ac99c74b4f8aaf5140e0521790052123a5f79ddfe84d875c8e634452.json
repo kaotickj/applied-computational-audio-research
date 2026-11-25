@@ -1,0 +1,69 @@
+{
+  "text": "Got a mere Loch Ness right over there Built me a fence Put a gate on tight That queen I did sideways just last night Merge water blue",
+  "regions": [
+    {
+      "start": 0.0,
+      "end": 30.0,
+      "tokens": [
+        50364,
+        37373,
+        257,
+        8401,
+        49912,
+        426,
+        442,
+        558,
+        670,
+        456,
+        49822,
+        385,
+        257,
+        15422,
+        4935,
+        257,
+        8539,
+        322,
+        4524,
+        663,
+        12206,
+        286,
+        630,
+        26092,
+        445,
+        1036,
+        1818,
+        6124,
+        432,
+        1281,
+        3344
+      ],
+      "idxs": [
+        3,
+        34
+      ],
+      "text": "Got a mere Loch Ness right over there Built me a fence Put a gate on tight That queen I did sideways just last night Merge water blue"
+    }
+  ],
+  "settings": {
+    "max_new_tokens": 256,
+    "num_beams": 2,
+    "language": "en",
+    "task": "transcribe",
+    "condition_on_prev_tokens": false,
+    "temperature": 0.0,
+    "return_timestamps": true,
+    "compression_ratio_threshold": 1.8,
+    "logprob_threshold": -1.0,
+    "no_speech_threshold": 0.4,
+    "use_cache": true
+  },
+  "torch": "2.10.0+rocm7.1",
+  "transformers": "4.57.3",
+  "threads": 6,
+  "device": "cpu",
+  "dtype": "float32",
+  "timing_note": "Decoder regions are coarse estimates, not detected singing.",
+  "completed": true,
+  "elapsed_seconds": 20.27493021400005,
+  "peak_rss_kib": 5103552
+}

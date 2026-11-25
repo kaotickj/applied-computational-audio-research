@@ -1,0 +1,157 @@
+{
+  "model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/gemma4-31b-it-q4_K_M/sha256-cd20f2b3f2e30239023189c04e65754b0cc7c38959665ac727461ee470df16cf",
+  "digest": "sha256:cd20f2b3f2e30239023189c04e65754b0cc7c38959665ac727461ee470df16cf",
+  "args": [
+    "/home/kaotickj/Documents/ChatGPT/D and D Game Manager 4/dj-writer-repair/runtime/llama-vulkan/llama-server",
+    "--model",
+    "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/gemma4-31b-it-q4_K_M/sha256-cd20f2b3f2e30239023189c04e65754b0cc7c38959665ac727461ee470df16cf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "43423",
+    "--device",
+    "Vulkan0",
+    "--gpu-layers",
+    "36",
+    "--threads",
+    "6",
+    "--threads-batch",
+    "6",
+    "--ctx-size",
+    "2048",
+    "--parallel",
+    "1",
+    "--batch-size",
+    "256",
+    "--ubatch-size",
+    "128",
+    "--jinja",
+    "--reasoning",
+    "off",
+    "--cache-ram",
+    "0"
+  ],
+  "ollama_preflight": "TimeoutError('timed out')",
+  "started_utc": "2026-10-29T01:52:34.501425+00:00",
+  "backend": "Vulkan0",
+  "cpu_threads": 6,
+  "results": [
+    {
+      "angle": 1,
+      "seed": 101,
+      "elapsed_seconds": 12.322,
+      "usage": {
+        "completion_tokens": 21,
+        "prompt_tokens": 208,
+        "total_tokens": 229,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 208,
+        "prompt_ms": 5633.131,
+        "prompt_per_token_ms": 27.08236057692308,
+        "prompt_per_second": 36.924403142763765,
+        "predicted_n": 21,
+        "predicted_ms": 6685.722,
+        "predicted_per_token_ms": 334.2861,
+        "predicted_per_second": 2.991449539780446
+      },
+      "finish_reason": "stop",
+      "line_count": 2,
+      "nonempty": true,
+      "resources_after": {
+        "t": 1835.797720797,
+        "vram_used_bytes": 12543459328,
+        "mem_available_kib": 41258576,
+        "rss_kib": 9241528,
+        "hwm_kib": 18445060
+      }
+    },
+    {
+      "angle": 2,
+      "seed": 202,
+      "elapsed_seconds": 58.996,
+      "usage": {
+        "completion_tokens": 160,
+        "prompt_tokens": 209,
+        "total_tokens": 369,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 209,
+        "prompt_ms": 5595.575,
+        "prompt_per_token_ms": 26.773086124401914,
+        "prompt_per_second": 37.350942485803515,
+        "predicted_n": 160,
+        "predicted_ms": 53397.158,
+        "predicted_per_token_ms": 335.8311823899371,
+        "predicted_per_second": 2.977686565266264
+      },
+      "finish_reason": "length",
+      "line_count": 18,
+      "nonempty": true,
+      "resources_after": {
+        "t": 1894.794159812,
+        "vram_used_bytes": 12581928960,
+        "mem_available_kib": 41214068,
+        "rss_kib": 9243288,
+        "hwm_kib": 18445060
+      }
+    },
+    {
+      "angle": 3,
+      "seed": 303,
+      "elapsed_seconds": 12.179,
+      "usage": {
+        "completion_tokens": 20,
+        "prompt_tokens": 212,
+        "total_tokens": 232,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 212,
+        "prompt_ms": 5576.156,
+        "prompt_per_token_ms": 26.302622641509434,
+        "prompt_per_second": 38.01902242333249,
+        "predicted_n": 20,
+        "predicted_ms": 6599.393,
+        "predicted_per_token_ms": 347.33647368421055,
+        "predicted_per_second": 2.8790526643889827
+      },
+      "finish_reason": "stop",
+      "line_count": 2,
+      "nonempty": true,
+      "resources_after": {
+        "t": 1906.973482377,
+        "vram_used_bytes": 12569812992,
+        "mem_available_kib": 41198964,
+        "rss_kib": 9248236,
+        "hwm_kib": 18445060
+      }
+    }
+  ],
+  "quality_acceptance": "pending blind human review",
+  "resources_before": {
+    "t": 1817.581629121,
+    "vram_used_bytes": 460713984,
+    "mem_available_kib": 43405488
+  },
+  "load_seconds": 5.893,
+  "chat_template_sha256": "6a1015c47ccfcfa67c3b772385bccee357a4d37c3cda37bd202e9047f391ab82",
+  "resources_ready": {
+    "t": 1823.475580392,
+    "vram_used_bytes": 12538843136,
+    "mem_available_kib": 41161548,
+    "rss_kib": 8993484,
+    "hwm_kib": 18445060
+  }
+}

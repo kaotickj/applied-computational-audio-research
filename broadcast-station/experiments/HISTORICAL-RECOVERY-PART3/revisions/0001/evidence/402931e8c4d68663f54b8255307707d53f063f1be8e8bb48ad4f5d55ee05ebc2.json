@@ -1,0 +1,60 @@
+{
+  "checked_utc": "2026-10-29T01:56:54.672363+00:00",
+  "target_process": "isolated HeartTranscriptor test using /opt/gnb-reading-voice/bin/python, six CPU threads, one inference job",
+  "target_user": "kaotickj",
+  "uid": 1000,
+  "gid": 1000,
+  "effective_groups": [
+    "kaotickj",
+    "cdrom",
+    "floppy",
+    "sudo",
+    "audio",
+    "dip",
+    "video",
+    "plugdev",
+    "users",
+    "netdev",
+    "scanner",
+    "lpadmin"
+  ],
+  "configured_groups_equal_effective": true,
+  "render_group": {
+    "gid": 992,
+    "configured_members": []
+  },
+  "stale_session": false,
+  "kfd": {
+    "path": "/dev/kfd",
+    "owner": "root",
+    "group": "render",
+    "mode": "0660",
+    "extended_acl": false,
+    "target_user_read_write": false
+  },
+  "render_node": {
+    "path": "/dev/dri/renderD128",
+    "owner": "root",
+    "group": "render",
+    "mode": "0660",
+    "named_acl": "user:kaotickj:rw-",
+    "target_user_read_write": true
+  },
+  "recommended_bounded_remedy": {
+    "status": "PROPOSED ONLY; requires explicit administrator approval",
+    "action": "grant temporary read/write ACL to kaotickj on /dev/kfd only",
+    "administrator_command": "setfacl -m u:kaotickj:rw /dev/kfd",
+    "rollback_command": "setfacl -x u:kaotickj /dev/kfd",
+    "persistence": "current device node only; no udev rule or account group change; remove after bounded tests",
+    "scope_note": "ACL applies to processes running as kaotickj, not only one PID. It grants GPU compute device access, not root access."
+  },
+  "alternative_durable_remedy": "Add kaotickj to render group, then start a fresh login session; broader/persistent and not proposed for this bounded test. Do not use newgrp/setpriv/root inference as a bypass.",
+  "remaining_validation": "Permission is a confirmed blocker but not proof the full ROCm stack will work. After approved access, run only a tiny detection/tensor check as kaotickj first; if successful, run three matching Heart clips. Stop on incompatibility; no driver changes or GPU overrides.",
+  "software": "Debian 13.7; kernel 6.12.113+deb13-amd64; Torch 2.10.0+rocm7.1; Transformers 4.57.3; RX7600XT/Navi33 gfx1102",
+  "official_support_source": "https://rocm.docs.amd.com/en/docs-7.1.0/compatibility/compatibility-matrix.html",
+  "official_os_support_note": "ROCm 7.1 matrix restricts Debian 13 official support to Instinct MI325X and MI300X; current Radeon/Debian combination is not certified by that matrix. Prior Vulkan success does not prove ROCm compatibility.",
+  "applied": false,
+  "inventory_status": "All four candidates added; Heart downloaded and CPU-load tested, Gemma31 downloaded and Vulkan-tested, both Qwen candidates planned only. Six writing calls and three Whisper baselines complete.",
+  "official_radeon_source": "https://rocm.docs.amd.com/projects/radeon-ryzen/en/docs-7.1/docs/compatibility/compatibilityrad/native_linux/native_linux_compatibility.html",
+  "official_radeon_note": "ROCm 7.1 Radeon matrix does not list RX7600XT or Debian13; its listed production PyTorch is 2.8, while the installed runtime is 2.10.0+rocm7.1. This establishes an unverified/uncertified combination, not proof of failure."
+}

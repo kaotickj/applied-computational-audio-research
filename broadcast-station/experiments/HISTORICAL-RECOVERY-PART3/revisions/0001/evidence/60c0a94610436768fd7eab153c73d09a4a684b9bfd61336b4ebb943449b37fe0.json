@@ -1,0 +1,47 @@
+{
+  "status": "candidate_ready",
+  "calls": [
+    {
+      "stage": "decode",
+      "model_call": false,
+      "limit_seconds": 30,
+      "pid": 633447,
+      "elapsed_seconds": 0.30107482099265326,
+      "exit_code": 0,
+      "peak_rss_kib": 54788,
+      "stopped": true
+    },
+    {
+      "stage": "heart",
+      "model_call": true,
+      "limit_seconds": 432.8686866029893,
+      "pid": 633471,
+      "elapsed_seconds": 356.94244292299845,
+      "exit_code": 0,
+      "peak_rss_kib": 6163708,
+      "stopped": true
+    },
+    {
+      "stage": "align",
+      "model_call": true,
+      "limit_seconds": 120,
+      "pid": 636161,
+      "elapsed_seconds": 12.873342951992527,
+      "exit_code": 0,
+      "peak_rss_kib": 1058668,
+      "stopped": true
+    }
+  ],
+  "threads": 6,
+  "backend": "CPU FP32",
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0022-green-glow-in-the-sky.mp3",
+  "source_sha256": "697a215faf3942bc70874b390d5f0261ad19a7179f0fe202b7795481bf77e2e7",
+  "output_approved": false,
+  "ctc_sha256": "488fd4f16de84438ffc945334278c1b9fb9b7159a806c1080b16111a958c945d",
+  "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+  "heart_revision": "918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+  "heart_weights_sha256": "9e09145b687c26330da96ad2d7ca1fe542d46247700a43a3156b924a6b6e6a07",
+  "elapsed_seconds": 371.969708101009,
+  "workers_stopped": true,
+  "locks_released": true
+}

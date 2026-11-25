@@ -1,0 +1,50 @@
+{
+  "started_utc": "2026-10-29T02:17:51.954811+00:00",
+  "fixture": {
+    "id": "delayed-vocal",
+    "source": "/srv/gnbmedia/murkwater_blues.mp3",
+    "source_sha256": "35a15d4d1dcf4f052d7cb45243bb4adaaae99eca3c2af2b17b7665bdef738236",
+    "metadata": {
+      "format": {
+        "duration": "184.605300",
+        "tags": {
+          "title": "Murkwater Blues",
+          "artist": "kaotickj"
+        }
+      }
+    },
+    "clip": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/extraction/delayed-vocal.wav",
+    "clip_sha256": "0f00b4714403dd0f4a648407d36e379f105cb27cdc38b21bc0a98cce996abd22",
+    "original_start_seconds": 0,
+    "duration_seconds": 30,
+    "preprocessing": "16 kHz mono PCM only; original mixture; no separation, VAD, or prompts"
+  },
+  "model_revision": "918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+  "model_weight_sha256": "9e09145b687c26330da96ad2d7ca1fe542d46247700a43a3156b924a6b6e6a07",
+  "cpu_threads": 6,
+  "device": "cpu",
+  "dtype": "float32",
+  "attention": "eager",
+  "uid": 1000,
+  "completed": false,
+  "phase": "generating",
+  "settings": {
+    "max_new_tokens": 256,
+    "num_beams": 2,
+    "language": "en",
+    "task": "transcribe",
+    "condition_on_prev_tokens": false,
+    "temperature": 0.0,
+    "return_timestamps": true,
+    "compression_ratio_threshold": 1.8,
+    "logprob_threshold": -1.0,
+    "no_speech_threshold": 0.4,
+    "use_cache": true
+  },
+  "elapsed_seconds": 2.698,
+  "torch_version": "2.10.0+rocm7.1",
+  "transformers_version": "4.57.3",
+  "actual_intraop_threads": 6,
+  "actual_interop_threads": 1,
+  "load_seconds": 0.294
+}

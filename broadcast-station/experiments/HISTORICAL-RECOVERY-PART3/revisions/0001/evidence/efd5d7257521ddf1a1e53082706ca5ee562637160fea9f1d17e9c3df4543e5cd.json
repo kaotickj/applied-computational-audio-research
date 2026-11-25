@@ -1,0 +1,56 @@
+{
+  "source_commit": "9538da6b33e84ce3a80c8e73b3762a0a26c2a498",
+  "source_directory": "/home/kaotickj/Documents/Codex/2026-10-23/task-2/lyrics-candidate",
+  "base_installed_diagnostics_commit": "3f8d8f557fc349281f641411ad61565a3900656f",
+  "restored_safety_patch_original": "de689200082f2c19124d258c0df14f94687122d4",
+  "restored_commit_here": "5ce644c",
+  "broadcast_and_diagnostics_modules_byte_identical_to_rc6": true,
+  "installed_app_changed": false,
+  "actual_evidence_probe": {
+    "source": "preserved asr-review-corroboration.json cue31",
+    "word": "boyish",
+    "score": 0.3165305,
+    "new_suspect_result": true,
+    "prior_suspect_result": false,
+    "new_transcription_generated": false
+  },
+  "tests": {
+    "source_passed": 75,
+    "source_subtests": 41,
+    "source_junit": "/home/kaotickj/Documents/Codex/2026-10-23/task-2/qa/lyrics-resume-source.xml",
+    "gui_passed": 82,
+    "gui_subtests": 14,
+    "gui_junit": "/home/kaotickj/Documents/Codex/2026-10-23/task-2/qa/lyrics-resume-gui.xml"
+  },
+  "remaining": [
+    "Raw-recognition-based review-window selection is still pending; do not loosen existing corroboration/timing gates.",
+    "Real audio original-mix versus separated-stem comparison is still needed; safety/review-routing tests do not establish lyric accuracy.",
+    "Installed RC6 continues running unchanged; any later package requires app-closed coordination."
+  ],
+  "next_bounded_comparison": {
+    "recording_sha256": "7af7d12beed49681f9d88327c25a5e3c852f3de7ea358267ec5fb47e9191bbc8",
+    "interval_seconds": [
+      240,
+      270
+    ],
+    "inputs": [
+      "original mix",
+      "existing separated stem"
+    ],
+    "existing_models_only": true,
+    "new_model_downloads": false,
+    "persistent_settings_changes": false,
+    "user_lyrics_writes": false,
+    "not_started": true,
+    "constraints": "Coordinate against live Broadcast/extraction jobs; do not infer GPU-driver/freeze cause or change scheduling policy."
+  },
+  "usage_at_resume": {
+    "observed_utc": "2026-10-24 07:30:50 UTC",
+    "primary_used": 80,
+    "primary_remaining": 20,
+    "windowDurationMins": 10080,
+    "resetsAt": 1793394064,
+    "secondary": null,
+    "historical20percent_stop_withdrawn": true
+  }
+}

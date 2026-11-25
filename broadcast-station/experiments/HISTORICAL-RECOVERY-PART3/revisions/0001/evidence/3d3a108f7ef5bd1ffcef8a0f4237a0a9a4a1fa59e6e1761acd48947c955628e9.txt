@@ -1,0 +1,49 @@
+UPDATED HEART GPU RESULT — 2026-10-29
+
+The user-approved temporary /dev/kfd ACL allowed the unprivileged kaotickj process to see gfx1102. Tiny FP32 and FP16 tensor probes passed in 1.592 seconds. Heart then segfaulted during its first real transcription attempt (instrumental fixture; exit 139). Zero Heart transcripts completed. No model ranking, invented-word count, omission score, or Heart timestamp accuracy can be reported. No retry or environment/driver workaround was attempted.
+
+The exact original /dev/kfd ACL was restored, independently verified, and no test processes remain. There is no lingering permission grant. GPU compatibility remains failed for this model/runtime path despite the tiny probe passing.
+
+EARLIER BASELINE RECORD (Heart permission blocker below describes the pre-approval state)
+
+BOUNDED EXTRACTION CHECKPOINT — 2026-10-29
+
+Three matched-input fixtures prepared from unchanged, hash-verified originals.
+This is a standalone Whisper baseline. Heart comparison remains blocked; no accuracy ranking is justified.
+Original audio timeline is retained by adding each clip offset. No source separation, VAD, CTC alignment, supplied ASR text, tag edits, or publication.
+
+INSTRUMENTAL
+30-second excerpt; elapsed 2.518 seconds including process/model loading.
+Peak process RSS 156.9 MiB; sampled whole-device VRAM 2.40 GiB.
+30.000–59.980: Thank you.
+
+DELAYED-VOCAL
+30-second excerpt; elapsed 2.568 seconds including process/model loading.
+Peak process RSS 139.2 MiB; sampled whole-device VRAM 2.40 GiB.
+0.000–2.000: I
+17.280–19.280: Was a piece of land
+21.900–27.680: Said I could build myself a house with my own two hands
+
+TRUSTED-LYRICS
+30-second excerpt; elapsed 5.222 seconds including process/model loading.
+Peak process RSS 148.0 MiB; sampled whole-device VRAM 2.40 GiB.
+25.000–31.900: The rain came down on good neighbor
+31.900–35.500: Like the sky had debts to pay
+35.500–40.240: I slipped inside the third rail
+40.240–43.620: To drink the cold away
+43.620–48.220: There was a ghoul in a red coat
+48.220–51.600: With a feather tip just so
+51.600–55.000: Buying rounds for broken strings
+
+OBSERVATIONS
+Smoky Blues: user-confirmed instrumental. The 30–60 s clip produces Thank you: two invented words. Fails the instrumental negative case.
+Murkwater Blues: source hash and title confirmed. The model places I at 0–2 s, before the user-reported vocal onset near 13.6 s. Stored lyrics remain untrusted and unused. No text accuracy score.
+The Ghoul Who Runs This Town: first six complete supplied phrases are available for review. Differences include Goodneighbor versus good neighbor, and feather tipped versus feather tip. The last phrase crosses the clip boundary; broken strings versus broken strangers needs listening with the boundary in mind.
+Native segment boundaries include leading silence (first trusted phrase starts at clip time 25.0 s versus accepted reference onset 29.182 s). These are not validated word-level sing-along timings.
+No full-song repetition/omission assessment was performed in these short excerpts.
+
+HEART BLOCKER
+Pinned weights and processor loaded offline on CPU in 3.246 s with no inference. No GPU loading tested.
+Current process lacks read/write access to /dev/kfd, owned root:render with mode 0660; existing Torch ROCm reported zero devices.
+A user-authorized administrator access decision for the intended inference identity is required before ROCm testing. No ACL, group, driver, security, or persistent service change was made.
+No long CPU inference fallback, converter, alternate runtime install, or optional Qwen download was started.

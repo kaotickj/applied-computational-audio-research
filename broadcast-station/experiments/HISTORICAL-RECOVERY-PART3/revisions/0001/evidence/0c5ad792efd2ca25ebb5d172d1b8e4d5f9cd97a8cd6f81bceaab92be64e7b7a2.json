@@ -1,0 +1,160 @@
+{
+  "recorded_utc": "2026-11-02T01:12:41.516258+00:00",
+  "scope": {
+    "title": "Murkwater Blues",
+    "source_sha256": "35a15d4d1dcf4f052d7cb45243bb4adaaae99eca3c2af2b17b7665bdef738236",
+    "range_seconds": [
+      0,
+      60
+    ]
+  },
+  "human_review": {
+    "source": "Trusted parent delegation from01a1809c-d0b0-77b8-8df3-7466fa059033",
+    "message_id": "not supplied",
+    "verbatim": "Both kept timing well. The inference only made one error: \"Merkwater\"[sic]",
+    "displayed_timing_A": "owner-listening-accepted for this first-minute sample",
+    "displayed_timing_B": "owner-listening-accepted for this first-minute sample",
+    "reported_ASR_error_class": "Merkwater instead of Murkwater",
+    "reported_other_ASR_errors": 0,
+    "scope_limits": "Owner listening verdict, not full-song approval or proof of valid individual native boundaries. Zero-duration/native-repair diagnostics remain. No publication authorization."
+  },
+  "machine_comparison": {
+    "unchanged": true,
+    "reference_words": 55,
+    "hypothesis_words": 56,
+    "edit_count": 7,
+    "wer": 0.12727272727272726,
+    "substitutions": 6,
+    "insertions": 1,
+    "deletions": 0,
+    "edits": [
+      {
+        "kind": "substitution",
+        "reference": "murkwater",
+        "recognized": "merkwater",
+        "reference_index": 2,
+        "recognized_index": 2
+      },
+      {
+        "kind": "substitution",
+        "reference": "a",
+        "recognized": "the",
+        "reference_index": 33,
+        "recognized_index": 33
+      },
+      {
+        "kind": "substitution",
+        "reference": "murder",
+        "recognized": "mud",
+        "reference_index": 34,
+        "recognized_index": 34
+      },
+      {
+        "kind": "substitution",
+        "reference": "murkwater",
+        "recognized": "merkwater",
+        "reference_index": 38,
+        "recognized_index": 38
+      },
+      {
+        "kind": "extra",
+        "recognized": "no",
+        "recognized_index": 40
+      },
+      {
+        "kind": "substitution",
+        "reference": "lord",
+        "recognized": "but",
+        "reference_index": 40,
+        "recognized_index": 41
+      },
+      {
+        "kind": "substitution",
+        "reference": "murkwater",
+        "recognized": "merkwater",
+        "reference_index": 45,
+        "recognized_index": 46
+      }
+    ],
+    "normalization": "Lowercase; punctuation ignored except normalized apostrophes inside words; no edit is attributable solely to case or punctuation."
+  },
+  "reconciliation": [
+    {
+      "reference": "Murkwater",
+      "recognized": "Merkwater",
+      "occurrences": 3,
+      "counted_edits": 3,
+      "status": "owner-confirmed recurring spelling/name issue; one error type, three occurrences",
+      "approximate_spans_for_listening": [
+        [
+          14,
+          16
+        ],
+        [
+          41,
+          43
+        ],
+        [
+          49,
+          52
+        ]
+      ]
+    },
+    {
+      "reference": "with a murder in her eyes",
+      "recognized": "with the mud in her eyes",
+      "counted_edits": 2,
+      "status": "unresolved reference-versus-new-owner-review discrepancy; neither wording independently adjudicated in this step",
+      "specific_edits": [
+        "a -> the",
+        "murder -> mud"
+      ],
+      "approximate_span_for_listening": [
+        38,
+        41
+      ]
+    },
+    {
+      "reference": "Lord, what have I done?",
+      "recognized": "No, but what have I done?",
+      "counted_edits": 2,
+      "status": "unresolved reference-versus-new-owner-review discrepancy; not punctuation",
+      "specific_edits": "One substitution plus one insertion. Which token the dynamic-programming traceback labels as inserted is not a separate acoustic finding.",
+      "approximate_span_for_listening": [
+        43.5,
+        46
+      ]
+    }
+  ],
+  "reference_assessment": "Current frozen reference matches the prior full-song accepted artifact byte-for-byte. The new owner report conflicts with two phrases in that reference; this establishes a discrepancy, not which exact phrase is wrong. Preserve both until owner confirms exact wording.",
+  "proposed_reference_changes_requiring_confirmation": [
+    {
+      "old": "with a murder in her eyes",
+      "candidate": "with the mud in her eyes",
+      "question": "Which phrase is sung around38–41seconds?"
+    },
+    {
+      "old": "Lord, what have I done?",
+      "candidate": "No, but what have I done?",
+      "question": "Which phrase is sung around44–46seconds?"
+    }
+  ],
+  "next_bounded_proposal": {
+    "step1": "Confirm these two exact phrases; version the reference only after confirmation, preserving its old digest.",
+    "step2": "Create a private reviewed spelling-correction copy mapping the three Merkwater occurrences to Murkwater on this recording only, preserving timings and raw ASR. Clearly label it a human correction, not improved model recognition.",
+    "inference_calls_required": 0,
+    "publication": false,
+    "full_song_or_other_tracks_validated": false
+  },
+  "artifact_hashes_unchanged": {
+    "minute-comparison.json": "3863b88a8f75e3d42dd749a63564c97494fdeff99908a42701d02ffa5648b321",
+    "known-reference-frozen.json": "6db704c3a8ee08926cb17e7fad028cc592aca8e2cd1225537d05cb2a02c107b7",
+    "B-audio-only-asr/qwen.json": "9318531e1c45567effc74e1c72da7ad82e5b9491edb02bc21e1e20fd188b3085",
+    "A-known-lyrics-alignment/qwen.json": "7caf0dfa2fc7918c37ef1fe5914154abd24661bd0effe89a12affd48d1daa6e8",
+    "B-self-transcript-alignment/qwen.json": "285bb8ae36c92c3411e2fe6ecb9a250603ac8d36abdc0d4c725863221a7335ad",
+    "minute-review.html": "4c7b2f827afd7e97552103e32d658b532888912499aaf62c81ac0edfcc80eeba"
+  },
+  "new_model_calls": 0,
+  "installed_changes": 0,
+  "publication_changes": 0
+}

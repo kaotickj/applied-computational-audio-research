@@ -1,0 +1,191 @@
+{
+  "reviewed": false,
+  "review": {
+    "status": "unreviewed",
+    "reason": "Alignment stopped; extracted words checkpointed without approval.",
+    "updated_at": "2026-11-02T16:05:05.218151+00:00"
+  },
+  "held_passages": [],
+  "provenance": {
+    "engine": "qwen",
+    "mode": "extract",
+    "raw_evidence": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-approval-dev10/package-smoke/timeout/state/lyrics-review/8667396ea2c738fda823ef1015b1669bee3c4809e68c237a71e2e2c9aefa59df/runs/81882efaca6340cf9483a03f956daf93",
+    "device": "CPU FP32",
+    "threads": 6,
+    "source_offset_seconds": 0,
+    "recognition_policy": {
+      "automatic_vocabulary_injection": false,
+      "context": "",
+      "track_title_used_as_prompt": false,
+      "policy": "audio_only_v1"
+    },
+    "embedded": {
+      "kind": "no_embedded_lyrics",
+      "text": "",
+      "tags": {},
+      "trusted": false
+    },
+    "reference_original": "",
+    "alignment_source": null,
+    "replacement_scope": null,
+    "replaces_revision": null,
+    "model_evidence": {
+      "model_path": null,
+      "model_sha256": null,
+      "model_revision": "ASR-fixture",
+      "qwen_asr_version": null,
+      "settings": {
+        "context": ""
+      },
+      "device": null,
+      "dtype": null,
+      "threads": null
+    },
+    "recognition_model_evidence": {
+      "model_path": null,
+      "model_sha256": null,
+      "model_revision": "ASR-fixture",
+      "qwen_asr_version": null,
+      "settings": {
+        "context": ""
+      },
+      "device": null,
+      "dtype": null,
+      "threads": null
+    },
+    "recognition_evidence_directory": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-approval-dev10/package-smoke/timeout/state/lyrics-review/8667396ea2c738fda823ef1015b1669bee3c4809e68c237a71e2e2c9aefa59df/runs/81882efaca6340cf9483a03f956daf93",
+    "alignment_model_evidence": null,
+    "alignment_evidence": null,
+    "unplaced": [],
+    "timing": "No measured word timing; extraction checkpoint retained for alignment retry."
+  },
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 60,
+      "text": "Good words",
+      "raw_text": "Good words",
+      "flags": []
+    }
+  ],
+  "transcription_only": true,
+  "import_provenance": {
+    "schema": "broadcast-import-provenance-1",
+    "kind": "legacy-provenance-before-local-review",
+    "claims_are_unverified": true,
+    "source_format": "json",
+    "source_name": "",
+    "payload_sha256": "13a1501aac8d3eb85f5f439f716a11c9adbd5596c01633b9d8dec8c49d0a6f27",
+    "original_metadata_sha256": "51a67c6011f1c9c32387734099af93ba9b744759caa082e00bd837d2d0b0e904",
+    "original_fields": {
+      "source_sha256": "8667396ea2c738fda823ef1015b1669bee3c4809e68c237a71e2e2c9aefa59df",
+      "provenance": {
+        "engine": "qwen",
+        "mode": "extract",
+        "raw_evidence": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-approval-dev10/package-smoke/timeout/state/lyrics-review/8667396ea2c738fda823ef1015b1669bee3c4809e68c237a71e2e2c9aefa59df/runs/81882efaca6340cf9483a03f956daf93",
+        "device": "CPU FP32",
+        "threads": 6,
+        "source_offset_seconds": 0,
+        "recognition_policy": {
+          "automatic_vocabulary_injection": false,
+          "context": "",
+          "track_title_used_as_prompt": false,
+          "policy": "audio_only_v1"
+        },
+        "embedded": {
+          "kind": "no_embedded_lyrics",
+          "text": "",
+          "tags": {},
+          "trusted": false
+        },
+        "reference_original": "",
+        "alignment_source": null,
+        "replacement_scope": null,
+        "replaces_revision": null,
+        "model_evidence": {
+          "model_path": null,
+          "model_sha256": null,
+          "model_revision": "ASR-fixture",
+          "qwen_asr_version": null,
+          "settings": {
+            "context": ""
+          },
+          "device": null,
+          "dtype": null,
+          "threads": null
+        },
+        "recognition_model_evidence": {
+          "model_path": null,
+          "model_sha256": null,
+          "model_revision": "ASR-fixture",
+          "qwen_asr_version": null,
+          "settings": {
+            "context": ""
+          },
+          "device": null,
+          "dtype": null,
+          "threads": null
+        },
+        "recognition_evidence_directory": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-approval-dev10/package-smoke/timeout/state/lyrics-review/8667396ea2c738fda823ef1015b1669bee3c4809e68c237a71e2e2c9aefa59df/runs/81882efaca6340cf9483a03f956daf93",
+        "alignment_model_evidence": null,
+        "alignment_evidence": null,
+        "unplaced": [],
+        "timing": "No measured word timing; extraction checkpoint retained for alignment retry."
+      },
+      "reviewed": false,
+      "human_review": {},
+      "quality": {
+        "status": "review",
+        "review_windows": []
+      },
+      "title": "Dev8 private smoke fixture",
+      "duration": 60.0,
+      "version": "broadcast-player-lyrics-1",
+      "review": {
+        "status": "unreviewed"
+      },
+      "held_passages": [],
+      "recognition_regions": [
+        {
+          "start": 0,
+          "end": 60,
+          "text": "Good words",
+          "raw_text": "Good words",
+          "flags": []
+        }
+      ],
+      "transcription_only": true,
+      "warnings": [
+        "Automatic text and timing are predictions. Flagged exceptions and raw evidence are retained; nothing is published."
+      ]
+    },
+    "omitted_fields": [],
+    "omitted_field_count": 0
+  },
+  "review_original_quality": {
+    "status": "review",
+    "review_windows": []
+  },
+  "version": "broadcast-player-lyrics-1",
+  "title": "Dev8 private smoke fixture",
+  "duration": 60.0,
+  "source_sha256": "8667396ea2c738fda823ef1015b1669bee3c4809e68c237a71e2e2c9aefa59df",
+  "warnings": [
+    "Automatic text and timing are predictions. Flagged exceptions and raw evidence are retained; nothing is published."
+  ],
+  "quality": {
+    "status": "review",
+    "review_windows": [],
+    "reasons": [
+      {
+        "code": "human_revision",
+        "message": "This human-reviewed revision requires its recording- and revision-bound approval before airing."
+      }
+    ]
+  },
+  "human_review": {
+    "status": "draft",
+    "reason": "Alignment stopped; extracted words checkpointed without approval."
+  },
+  "segments": []
+}

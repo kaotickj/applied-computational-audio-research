@@ -1,0 +1,300 @@
+{
+  "reviewed": false,
+  "review": {
+    "status": "unreviewed",
+    "reason": "New model result; prior listening approval does not transfer.",
+    "updated_at": "2026-11-02T13:48:24.621901+00:00"
+  },
+  "held_passages": [],
+  "provenance": {
+    "engine": "qwen",
+    "mode": "extract",
+    "raw_evidence": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-review-fixes-dev9/package-smoke/state/lyrics-review/8667396ea2c738fda823ef1015b1669bee3c4809e68c237a71e2e2c9aefa59df/runs/79cf4bff37f144b9aec9bc842e421f3e",
+    "device": "CPU FP32",
+    "threads": 6,
+    "source_offset_seconds": 0,
+    "recognition_policy": {
+      "automatic_vocabulary_injection": false,
+      "context": "",
+      "track_title_used_as_prompt": false,
+      "policy": "audio_only_v1"
+    },
+    "embedded": {
+      "kind": "no_embedded_lyrics",
+      "text": "",
+      "tags": {},
+      "trusted": false
+    },
+    "reference_original": "",
+    "alignment_source": "audio_only_asr_output",
+    "replacement_scope": null,
+    "replaces_revision": null,
+    "model_evidence": {
+      "model_path": null,
+      "model_sha256": null,
+      "model_revision": "ALIGN-fixture",
+      "qwen_asr_version": null,
+      "settings": null,
+      "device": null,
+      "dtype": null,
+      "threads": null
+    },
+    "recognition_model_evidence": {
+      "model_path": null,
+      "model_sha256": null,
+      "model_revision": "ASR-fixture",
+      "qwen_asr_version": null,
+      "settings": {
+        "context": ""
+      },
+      "device": null,
+      "dtype": null,
+      "threads": null
+    },
+    "recognition_evidence_directory": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-review-fixes-dev9/package-smoke/state/lyrics-review/8667396ea2c738fda823ef1015b1669bee3c4809e68c237a71e2e2c9aefa59df/runs/79cf4bff37f144b9aec9bc842e421f3e",
+    "alignment_model_evidence": {
+      "model_path": null,
+      "model_sha256": null,
+      "model_revision": "ALIGN-fixture",
+      "qwen_asr_version": null,
+      "settings": null,
+      "device": null,
+      "dtype": null,
+      "threads": null
+    },
+    "alignment_evidence": {
+      "version": "qwen-review-contract-1",
+      "supplied_text_preserved": true,
+      "coverage_complete": true,
+      "review_text_complete": true,
+      "unresolved_token_count": 0,
+      "withheld_regions": [],
+      "source_offset_applied_once": true,
+      "automatically_vocal_verified": false,
+      "timing_accuracy_verified": false
+    },
+    "unplaced": [],
+    "timing": "Synthetic native-style spans; not a model accuracy test"
+  },
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 60,
+      "text": "Good words",
+      "raw_text": "Good words",
+      "flags": []
+    }
+  ],
+  "transcription_only": false,
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 60,
+      "text": "Good words",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Automatic contiguous ASR processing window, not a verified vocal region."
+      }
+    }
+  ],
+  "processing_status": "completed",
+  "import_provenance": {
+    "schema": "broadcast-import-provenance-1",
+    "kind": "legacy-provenance-before-local-review",
+    "claims_are_unverified": true,
+    "source_format": "json",
+    "source_name": "",
+    "payload_sha256": "4f5e284f1434cddadc3f4ecd7a65fa7c7d0c231450b5a9c5ca48d0efa674d339",
+    "original_metadata_sha256": "e873d6d8129d801b11e015f01405a3920ed21ae01c968d7ee0b005b8a04fe5f9",
+    "original_fields": {
+      "source_sha256": "8667396ea2c738fda823ef1015b1669bee3c4809e68c237a71e2e2c9aefa59df",
+      "provenance": {
+        "engine": "qwen",
+        "mode": "extract",
+        "raw_evidence": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-review-fixes-dev9/package-smoke/state/lyrics-review/8667396ea2c738fda823ef1015b1669bee3c4809e68c237a71e2e2c9aefa59df/runs/79cf4bff37f144b9aec9bc842e421f3e",
+        "device": "CPU FP32",
+        "threads": 6,
+        "source_offset_seconds": 0,
+        "recognition_policy": {
+          "automatic_vocabulary_injection": false,
+          "context": "",
+          "track_title_used_as_prompt": false,
+          "policy": "audio_only_v1"
+        },
+        "embedded": {
+          "kind": "no_embedded_lyrics",
+          "text": "",
+          "tags": {},
+          "trusted": false
+        },
+        "reference_original": "",
+        "alignment_source": "audio_only_asr_output",
+        "replacement_scope": null,
+        "replaces_revision": null,
+        "model_evidence": {
+          "model_path": null,
+          "model_sha256": null,
+          "model_revision": "ALIGN-fixture",
+          "qwen_asr_version": null,
+          "settings": null,
+          "device": null,
+          "dtype": null,
+          "threads": null
+        },
+        "recognition_model_evidence": {
+          "model_path": null,
+          "model_sha256": null,
+          "model_revision": "ASR-fixture",
+          "qwen_asr_version": null,
+          "settings": {
+            "context": ""
+          },
+          "device": null,
+          "dtype": null,
+          "threads": null
+        },
+        "recognition_evidence_directory": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-review-fixes-dev9/package-smoke/state/lyrics-review/8667396ea2c738fda823ef1015b1669bee3c4809e68c237a71e2e2c9aefa59df/runs/79cf4bff37f144b9aec9bc842e421f3e",
+        "alignment_model_evidence": {
+          "model_path": null,
+          "model_sha256": null,
+          "model_revision": "ALIGN-fixture",
+          "qwen_asr_version": null,
+          "settings": null,
+          "device": null,
+          "dtype": null,
+          "threads": null
+        },
+        "alignment_evidence": {
+          "version": "qwen-review-contract-1",
+          "supplied_text_preserved": true,
+          "coverage_complete": true,
+          "review_text_complete": true,
+          "unresolved_token_count": 0,
+          "withheld_regions": [],
+          "source_offset_applied_once": true,
+          "automatically_vocal_verified": false,
+          "timing_accuracy_verified": false
+        },
+        "unplaced": [],
+        "timing": "Synthetic native-style spans; not a model accuracy test"
+      },
+      "reviewed": false,
+      "human_review": {},
+      "quality": {
+        "status": "review",
+        "review_windows": []
+      },
+      "title": "Dev8 private smoke fixture",
+      "duration": 60.0,
+      "version": "broadcast-player-lyrics-1",
+      "review": {
+        "status": "unreviewed"
+      },
+      "held_passages": [],
+      "recognition_regions": [
+        {
+          "start": 0,
+          "end": 60,
+          "text": "Good words",
+          "raw_text": "Good words",
+          "flags": []
+        }
+      ],
+      "transcription_only": false,
+      "alignment_windows": [
+        {
+          "start": 0,
+          "end": 60,
+          "text": "Good words",
+          "evidence": {
+            "kind": "detector_candidate",
+            "source": "Automatic contiguous ASR processing window, not a verified vocal region."
+          }
+        }
+      ],
+      "processing_status": "completed",
+      "warnings": [
+        "Automatic text and timing are predictions. Flagged exceptions and raw evidence are retained; nothing is published."
+      ]
+    },
+    "omitted_fields": [],
+    "omitted_field_count": 0
+  },
+  "review_original_quality": {
+    "status": "review",
+    "review_windows": []
+  },
+  "version": "broadcast-player-lyrics-1",
+  "title": "Dev8 private smoke fixture",
+  "duration": 60.0,
+  "source_sha256": "8667396ea2c738fda823ef1015b1669bee3c4809e68c237a71e2e2c9aefa59df",
+  "warnings": [
+    "Automatic text and timing are predictions. Flagged exceptions and raw evidence are retained; nothing is published."
+  ],
+  "quality": {
+    "status": "review",
+    "review_windows": [],
+    "reasons": [
+      {
+        "code": "human_revision",
+        "message": "This human-reviewed revision requires its recording- and revision-bound approval before airing."
+      }
+    ]
+  },
+  "human_review": {
+    "status": "draft",
+    "reason": "New model result; prior listening approval does not transfer."
+  },
+  "segments": [
+    {
+      "region": 0,
+      "source_token_indices": [
+        0,
+        1
+      ],
+      "start": 10.0,
+      "end": 10.9,
+      "text": "Good words",
+      "words": [
+        {
+          "region": 0,
+          "token_index": 0,
+          "source_offset_seconds": 0,
+          "native_clip_span": {
+            "start": 10.0,
+            "end": 10.4
+          },
+          "coordinates": "source_audio_seconds",
+          "highlight_intervals": [
+            [
+              10.0,
+              10.4
+            ]
+          ],
+          "text": "Good",
+          "start": 10.0,
+          "end": 10.4
+        },
+        {
+          "region": 0,
+          "token_index": 1,
+          "source_offset_seconds": 0,
+          "native_clip_span": {
+            "start": 10.5,
+            "end": 10.9
+          },
+          "coordinates": "source_audio_seconds",
+          "highlight_intervals": [
+            [
+              10.5,
+              10.9
+            ]
+          ],
+          "text": "words",
+          "start": 10.5,
+          "end": 10.9
+        }
+      ]
+    }
+  ]
+}

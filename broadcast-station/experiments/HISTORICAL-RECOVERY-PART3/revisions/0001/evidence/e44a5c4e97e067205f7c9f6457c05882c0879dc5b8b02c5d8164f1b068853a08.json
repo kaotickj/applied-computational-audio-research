@@ -1,0 +1,108 @@
+{
+  "recorded_utc": "2026-11-02T01:06:38.395782+00:00",
+  "status": "MATCHED_MINUTE_COMPLETE_REVIEW_READY_NOT_APPROVED",
+  "review": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-c-minute/minute-review.html",
+  "source_sha256": "35a15d4d1dcf4f052d7cb45243bb4adaaae99eca3c2af2b17b7665bdef738236",
+  "range_seconds": [
+    0,
+    60
+  ],
+  "calls": 3,
+  "model_seconds": 51.93655873500029,
+  "overall_seconds": 54.06670823899913,
+  "backend": "CPU FP32, six threads, serial, existing shared flock",
+  "pure_ASR": {
+    "input": "audio only",
+    "language": "automatic",
+    "context": "",
+    "title_given": false,
+    "known_lyrics_given": false,
+    "onset_given": false,
+    "chunks": 1,
+    "offset_seconds": 0,
+    "generated_tokens": 81,
+    "max_new_tokens": 1024,
+    "token_cap_hit": false
+  },
+  "raw_ASR_text": "Told me Merkwater was a piece of land. Said I could build myself a house with my own two hands. Didn't mention the mud, didn't mention the flies, didn't mention the queen with the mud in her eyes. Merkwater blues. No, but what have I done? Merkwater blues. Ain't no place for the faint of heart.",
+  "reference_word_errors": {
+    "reference_words": 55,
+    "recognized_words": 56,
+    "errors": 7,
+    "wer": 0.12727272727272726,
+    "counts": {
+      "substitution": 6,
+      "missing": 0,
+      "extra": 1
+    }
+  },
+  "alignment": [
+    {
+      "variant": "A",
+      "words": 55,
+      "Told_onset": 14.24,
+      "invalid_words": [
+        "own",
+        "the",
+        "a",
+        "in",
+        "her",
+        "done"
+      ],
+      "repaired_boundaries": 9,
+      "approved": false
+    },
+    {
+      "variant": "B",
+      "words": 56,
+      "Told_onset": 14.24,
+      "invalid_words": [
+        "own",
+        "the",
+        "mud",
+        "in",
+        "eyes",
+        "but",
+        "done",
+        "Ain't"
+      ],
+      "repaired_boundaries": 9,
+      "approved": false
+    }
+  ],
+  "timing_limits": "Only Told14.24 is the newer owner onset anchor. Other differences use historical owner-listening-accepted display spans, including grouped corrections; not independently measured per-word accuracy. Model repair is disclosed, never relabelled raw.",
+  "tests": {
+    "software": 77,
+    "additional_import_tests": 53,
+    "additional_subtests": 14,
+    "minute_preview_assertions": 272,
+    "real_multimedia_unverified": true
+  },
+  "stopped": {
+    "recorded_utc": "2026-11-02T01:05:43.516229+00:00",
+    "recorded_worker_pids_still_exist": [],
+    "task_workers_stopped": true,
+    "shared_lock_holders_count": 0,
+    "shared_lock_changed_or_acquired": false
+  },
+  "installed_app_changes": 0,
+  "publications": 0,
+  "model_downloads": 0,
+  "next_action": "Owner opens the new minute review and listens to A/B. No further model calls scheduled.",
+  "latest_owner_listening_review": {
+    "path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-c-minute/OWNER-FINAL-MINUTE-REVIEW-20261102T011710Z.json",
+    "review_with_notes": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-c-minute/minute-review-owner-accepted-v3.html",
+    "scope_seconds": [
+      0,
+      60
+    ],
+    "scope_confirmed": true,
+    "multiple_listens": true,
+    "A_words_and_displayed_timing": "accepted",
+    "B_remaining_words_and_displayed_timing": "accepted except3reported discrepancy types",
+    "machine_metric": "original7/55 preserved;3reported issue areas",
+    "native_zero_duration_flags_preserved": true,
+    "publication_authorized": false
+  },
+  "latest_owner_scope_note": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-c-minute/OWNER-FINAL-MINUTE-REVIEW-20261102T011710Z.json"
+}

@@ -1,0 +1,893 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "/srv/ai/models/transcription/whisper-vulkan/ggml-large-v3-q5_0.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:06,900"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 6900
+			},
+			"text": " The rain came down on good neighbor",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50365,
+					"p": 0.82658,
+					"t_dtw": -1
+				},
+				{
+					"text": " The",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:01,150"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 1150
+					},
+					"id": 440,
+					"p": 0.670989,
+					"t_dtw": -1
+				},
+				{
+					"text": " rain",
+					"timestamps": {
+						"from": "00:00:01,150",
+						"to": "00:00:02,680"
+					},
+					"offsets": {
+						"from": 1150,
+						"to": 2680
+					},
+					"id": 4830,
+					"p": 0.981514,
+					"t_dtw": -1
+				},
+				{
+					"text": " came",
+					"timestamps": {
+						"from": "00:00:02,680",
+						"to": "00:00:04,210"
+					},
+					"offsets": {
+						"from": 2680,
+						"to": 4210
+					},
+					"id": 1361,
+					"p": 0.992212,
+					"t_dtw": -1
+				},
+				{
+					"text": " down",
+					"timestamps": {
+						"from": "00:00:04,210",
+						"to": "00:00:05,760"
+					},
+					"offsets": {
+						"from": 4210,
+						"to": 5760
+					},
+					"id": 760,
+					"p": 0.997225,
+					"t_dtw": -1
+				},
+				{
+					"text": " on",
+					"timestamps": {
+						"from": "00:00:05,760",
+						"to": "00:00:05,920"
+					},
+					"offsets": {
+						"from": 5760,
+						"to": 5920
+					},
+					"id": 322,
+					"p": 0.9393,
+					"t_dtw": -1
+				},
+				{
+					"text": " good",
+					"timestamps": {
+						"from": "00:00:05,920",
+						"to": "00:00:06,240"
+					},
+					"offsets": {
+						"from": 5920,
+						"to": 6240
+					},
+					"id": 665,
+					"p": 0.720439,
+					"t_dtw": -1
+				},
+				{
+					"text": " neighbor",
+					"timestamps": {
+						"from": "00:00:06,240",
+						"to": "00:00:06,900"
+					},
+					"offsets": {
+						"from": 6240,
+						"to": 6900
+					},
+					"id": 5987,
+					"p": 0.984101,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_345]",
+					"timestamps": {
+						"from": "00:00:06,900",
+						"to": "00:00:06,900"
+					},
+					"offsets": {
+						"from": 6900,
+						"to": 6900
+					},
+					"id": 50710,
+					"p": 0.152287,
+					"t_dtw": -1
+				}
+			]
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,900",
+				"to": "00:00:10,500"
+			},
+			"offsets": {
+				"from": 6900,
+				"to": 10500
+			},
+			"text": " Like the sky had debts to pay",
+			"tokens": [
+				{
+					"text": " Like",
+					"timestamps": {
+						"from": "00:00:06,900",
+						"to": "00:00:07,520"
+					},
+					"offsets": {
+						"from": 6900,
+						"to": 7520
+					},
+					"id": 1743,
+					"p": 0.945572,
+					"t_dtw": -1
+				},
+				{
+					"text": " the",
+					"timestamps": {
+						"from": "00:00:07,520",
+						"to": "00:00:07,980"
+					},
+					"offsets": {
+						"from": 7520,
+						"to": 7980
+					},
+					"id": 264,
+					"p": 0.99955,
+					"t_dtw": -1
+				},
+				{
+					"text": " sky",
+					"timestamps": {
+						"from": "00:00:07,980",
+						"to": "00:00:08,440"
+					},
+					"offsets": {
+						"from": 7980,
+						"to": 8440
+					},
+					"id": 5443,
+					"p": 0.999567,
+					"t_dtw": -1
+				},
+				{
+					"text": " had",
+					"timestamps": {
+						"from": "00:00:08,440",
+						"to": "00:00:08,900"
+					},
+					"offsets": {
+						"from": 8440,
+						"to": 8900
+					},
+					"id": 632,
+					"p": 0.998235,
+					"t_dtw": -1
+				},
+				{
+					"text": " debts",
+					"timestamps": {
+						"from": "00:00:08,900",
+						"to": "00:00:09,680"
+					},
+					"offsets": {
+						"from": 8900,
+						"to": 9680
+					},
+					"id": 32528,
+					"p": 0.999417,
+					"t_dtw": -1
+				},
+				{
+					"text": " to",
+					"timestamps": {
+						"from": "00:00:09,680",
+						"to": "00:00:09,990"
+					},
+					"offsets": {
+						"from": 9680,
+						"to": 9990
+					},
+					"id": 281,
+					"p": 0.999695,
+					"t_dtw": -1
+				},
+				{
+					"text": " pay",
+					"timestamps": {
+						"from": "00:00:09,990",
+						"to": "00:00:10,490"
+					},
+					"offsets": {
+						"from": 9990,
+						"to": 10490
+					},
+					"id": 1689,
+					"p": 0.999941,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_525]",
+					"timestamps": {
+						"from": "00:00:10,500",
+						"to": "00:00:10,500"
+					},
+					"offsets": {
+						"from": 10500,
+						"to": 10500
+					},
+					"id": 50890,
+					"p": 0.316219,
+					"t_dtw": -1
+				}
+			]
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,500",
+				"to": "00:00:15,240"
+			},
+			"offsets": {
+				"from": 10500,
+				"to": 15240
+			},
+			"text": " I slipped inside the third rail",
+			"tokens": [
+				{
+					"text": " I",
+					"timestamps": {
+						"from": "00:00:10,500",
+						"to": "00:00:10,680"
+					},
+					"offsets": {
+						"from": 10500,
+						"to": 10680
+					},
+					"id": 286,
+					"p": 0.999439,
+					"t_dtw": -1
+				},
+				{
+					"text": " slipped",
+					"timestamps": {
+						"from": "00:00:10,680",
+						"to": "00:00:11,950"
+					},
+					"offsets": {
+						"from": 10680,
+						"to": 11950
+					},
+					"id": 28989,
+					"p": 0.998736,
+					"t_dtw": -1
+				},
+				{
+					"text": " inside",
+					"timestamps": {
+						"from": "00:00:11,950",
+						"to": "00:00:13,040"
+					},
+					"offsets": {
+						"from": 11950,
+						"to": 13040
+					},
+					"id": 1854,
+					"p": 0.999319,
+					"t_dtw": -1
+				},
+				{
+					"text": " the",
+					"timestamps": {
+						"from": "00:00:13,040",
+						"to": "00:00:13,580"
+					},
+					"offsets": {
+						"from": 13040,
+						"to": 13580
+					},
+					"id": 264,
+					"p": 0.999028,
+					"t_dtw": -1
+				},
+				{
+					"text": " third",
+					"timestamps": {
+						"from": "00:00:13,580",
+						"to": "00:00:14,490"
+					},
+					"offsets": {
+						"from": 13580,
+						"to": 14490
+					},
+					"id": 2636,
+					"p": 0.997699,
+					"t_dtw": -1
+				},
+				{
+					"text": " rail",
+					"timestamps": {
+						"from": "00:00:14,490",
+						"to": "00:00:15,240"
+					},
+					"offsets": {
+						"from": 14490,
+						"to": 15240
+					},
+					"id": 8765,
+					"p": 0.994896,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_762]",
+					"timestamps": {
+						"from": "00:00:15,240",
+						"to": "00:00:15,240"
+					},
+					"offsets": {
+						"from": 15240,
+						"to": 15240
+					},
+					"id": 51127,
+					"p": 0.396588,
+					"t_dtw": -1
+				}
+			]
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,240",
+				"to": "00:00:18,620"
+			},
+			"offsets": {
+				"from": 15240,
+				"to": 18620
+			},
+			"text": " To drink the cold away",
+			"tokens": [
+				{
+					"text": " To",
+					"timestamps": {
+						"from": "00:00:15,240",
+						"to": "00:00:15,610"
+					},
+					"offsets": {
+						"from": 15240,
+						"to": 15610
+					},
+					"id": 1407,
+					"p": 0.997659,
+					"t_dtw": -1
+				},
+				{
+					"text": " drink",
+					"timestamps": {
+						"from": "00:00:15,610",
+						"to": "00:00:16,540"
+					},
+					"offsets": {
+						"from": 15610,
+						"to": 16540
+					},
+					"id": 2822,
+					"p": 0.999701,
+					"t_dtw": -1
+				},
+				{
+					"text": " the",
+					"timestamps": {
+						"from": "00:00:16,540",
+						"to": "00:00:17,100"
+					},
+					"offsets": {
+						"from": 16540,
+						"to": 17100
+					},
+					"id": 264,
+					"p": 0.999722,
+					"t_dtw": -1
+				},
+				{
+					"text": " cold",
+					"timestamps": {
+						"from": "00:00:17,100",
+						"to": "00:00:17,850"
+					},
+					"offsets": {
+						"from": 17100,
+						"to": 17850
+					},
+					"id": 3554,
+					"p": 0.99764,
+					"t_dtw": -1
+				},
+				{
+					"text": " away",
+					"timestamps": {
+						"from": "00:00:17,850",
+						"to": "00:00:18,620"
+					},
+					"offsets": {
+						"from": 17850,
+						"to": 18620
+					},
+					"id": 1314,
+					"p": 0.999476,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_931]",
+					"timestamps": {
+						"from": "00:00:18,620",
+						"to": "00:00:18,620"
+					},
+					"offsets": {
+						"from": 18620,
+						"to": 18620
+					},
+					"id": 51296,
+					"p": 0.188829,
+					"t_dtw": -1
+				}
+			]
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,620",
+				"to": "00:00:23,220"
+			},
+			"offsets": {
+				"from": 18620,
+				"to": 23220
+			},
+			"text": " There was a ghoul in a red coat",
+			"tokens": [
+				{
+					"text": " There",
+					"timestamps": {
+						"from": "00:00:18,620",
+						"to": "00:00:19,570"
+					},
+					"offsets": {
+						"from": 18620,
+						"to": 19570
+					},
+					"id": 821,
+					"p": 0.735891,
+					"t_dtw": -1
+				},
+				{
+					"text": " was",
+					"timestamps": {
+						"from": "00:00:19,570",
+						"to": "00:00:20,140"
+					},
+					"offsets": {
+						"from": 19570,
+						"to": 20140
+					},
+					"id": 390,
+					"p": 0.999872,
+					"t_dtw": -1
+				},
+				{
+					"text": " a",
+					"timestamps": {
+						"from": "00:00:20,140",
+						"to": "00:00:20,330"
+					},
+					"offsets": {
+						"from": 20140,
+						"to": 20330
+					},
+					"id": 257,
+					"p": 0.999901,
+					"t_dtw": -1
+				},
+				{
+					"text": " gh",
+					"timestamps": {
+						"from": "00:00:20,330",
+						"to": "00:00:20,710"
+					},
+					"offsets": {
+						"from": 20330,
+						"to": 20710
+					},
+					"id": 33937,
+					"p": 0.994759,
+					"t_dtw": -1
+				},
+				{
+					"text": "oul",
+					"timestamps": {
+						"from": "00:00:20,710",
+						"to": "00:00:21,280"
+					},
+					"offsets": {
+						"from": 20710,
+						"to": 21280
+					},
+					"id": 3298,
+					"p": 0.999901,
+					"t_dtw": -1
+				},
+				{
+					"text": " in",
+					"timestamps": {
+						"from": "00:00:21,280",
+						"to": "00:00:21,650"
+					},
+					"offsets": {
+						"from": 21280,
+						"to": 21650
+					},
+					"id": 294,
+					"p": 0.993608,
+					"t_dtw": -1
+				},
+				{
+					"text": " a",
+					"timestamps": {
+						"from": "00:00:21,660",
+						"to": "00:00:21,850"
+					},
+					"offsets": {
+						"from": 21660,
+						"to": 21850
+					},
+					"id": 257,
+					"p": 0.999123,
+					"t_dtw": -1
+				},
+				{
+					"text": " red",
+					"timestamps": {
+						"from": "00:00:21,850",
+						"to": "00:00:22,420"
+					},
+					"offsets": {
+						"from": 21850,
+						"to": 22420
+					},
+					"id": 2182,
+					"p": 0.999733,
+					"t_dtw": -1
+				},
+				{
+					"text": " coat",
+					"timestamps": {
+						"from": "00:00:22,480",
+						"to": "00:00:23,220"
+					},
+					"offsets": {
+						"from": 22480,
+						"to": 23220
+					},
+					"id": 10690,
+					"p": 0.998696,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_1161]",
+					"timestamps": {
+						"from": "00:00:23,220",
+						"to": "00:00:23,220"
+					},
+					"offsets": {
+						"from": 23220,
+						"to": 23220
+					},
+					"id": 51526,
+					"p": 0.166942,
+					"t_dtw": -1
+				}
+			]
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,220",
+				"to": "00:00:26,600"
+			},
+			"offsets": {
+				"from": 23220,
+				"to": 26600
+			},
+			"text": " With a feather tip just so",
+			"tokens": [
+				{
+					"text": " With",
+					"timestamps": {
+						"from": "00:00:23,220",
+						"to": "00:00:23,860"
+					},
+					"offsets": {
+						"from": 23220,
+						"to": 23860
+					},
+					"id": 2022,
+					"p": 0.997602,
+					"t_dtw": -1
+				},
+				{
+					"text": " a",
+					"timestamps": {
+						"from": "00:00:23,860",
+						"to": "00:00:24,020"
+					},
+					"offsets": {
+						"from": 23860,
+						"to": 24020
+					},
+					"id": 257,
+					"p": 0.999047,
+					"t_dtw": -1
+				},
+				{
+					"text": " feather",
+					"timestamps": {
+						"from": "00:00:24,020",
+						"to": "00:00:25,140"
+					},
+					"offsets": {
+						"from": 24020,
+						"to": 25140
+					},
+					"id": 25852,
+					"p": 0.995042,
+					"t_dtw": -1
+				},
+				{
+					"text": " tip",
+					"timestamps": {
+						"from": "00:00:25,140",
+						"to": "00:00:25,620"
+					},
+					"offsets": {
+						"from": 25140,
+						"to": 25620
+					},
+					"id": 4125,
+					"p": 0.471987,
+					"t_dtw": -1
+				},
+				{
+					"text": " just",
+					"timestamps": {
+						"from": "00:00:25,620",
+						"to": "00:00:26,250"
+					},
+					"offsets": {
+						"from": 25620,
+						"to": 26250
+					},
+					"id": 445,
+					"p": 0.99527,
+					"t_dtw": -1
+				},
+				{
+					"text": " so",
+					"timestamps": {
+						"from": "00:00:26,250",
+						"to": "00:00:26,600"
+					},
+					"offsets": {
+						"from": 26250,
+						"to": 26600
+					},
+					"id": 370,
+					"p": 0.994181,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_1330]",
+					"timestamps": {
+						"from": "00:00:26,600",
+						"to": "00:00:26,600"
+					},
+					"offsets": {
+						"from": 26600,
+						"to": 26600
+					},
+					"id": 51695,
+					"p": 0.156959,
+					"t_dtw": -1
+				}
+			]
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,600",
+				"to": "00:00:30,000"
+			},
+			"offsets": {
+				"from": 26600,
+				"to": 30000
+			},
+			"text": " Buying rounds for broken strings",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:26,600",
+						"to": "00:00:26,600"
+					},
+					"offsets": {
+						"from": 26600,
+						"to": 26600
+					},
+					"id": 50365,
+					"p": 0.360422,
+					"t_dtw": -1
+				},
+				{
+					"text": " Bu",
+					"timestamps": {
+						"from": "00:00:26,600",
+						"to": "00:00:26,980"
+					},
+					"offsets": {
+						"from": 26600,
+						"to": 26980
+					},
+					"id": 4078,
+					"p": 0.774968,
+					"t_dtw": -1
+				},
+				{
+					"text": "ying",
+					"timestamps": {
+						"from": "00:00:26,980",
+						"to": "00:00:27,750"
+					},
+					"offsets": {
+						"from": 26980,
+						"to": 27750
+					},
+					"id": 1840,
+					"p": 0.999316,
+					"t_dtw": -1
+				},
+				{
+					"text": " rounds",
+					"timestamps": {
+						"from": "00:00:27,750",
+						"to": "00:00:28,920"
+					},
+					"offsets": {
+						"from": 27750,
+						"to": 28920
+					},
+					"id": 13757,
+					"p": 0.991272,
+					"t_dtw": -1
+				},
+				{
+					"text": " for",
+					"timestamps": {
+						"from": "00:00:28,920",
+						"to": "00:00:29,120"
+					},
+					"offsets": {
+						"from": 28920,
+						"to": 29120
+					},
+					"id": 337,
+					"p": 0.902093,
+					"t_dtw": -1
+				},
+				{
+					"text": " broken",
+					"timestamps": {
+						"from": "00:00:29,120",
+						"to": "00:00:29,520"
+					},
+					"offsets": {
+						"from": 29120,
+						"to": 29520
+					},
+					"id": 5463,
+					"p": 0.966496,
+					"t_dtw": -1
+				},
+				{
+					"text": " strings",
+					"timestamps": {
+						"from": "00:00:29,520",
+						"to": "00:00:30,000"
+					},
+					"offsets": {
+						"from": 29520,
+						"to": 30000
+					},
+					"id": 13985,
+					"p": 0.661248,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_170]",
+					"timestamps": {
+						"from": "00:00:30,000",
+						"to": "00:00:30,000"
+					},
+					"offsets": {
+						"from": 30000,
+						"to": 30000
+					},
+					"id": 50535,
+					"p": 0.958522,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}

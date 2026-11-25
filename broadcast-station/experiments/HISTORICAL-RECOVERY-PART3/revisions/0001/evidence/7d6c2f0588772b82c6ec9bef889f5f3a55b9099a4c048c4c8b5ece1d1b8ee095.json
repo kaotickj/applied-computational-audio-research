@@ -1,0 +1,132 @@
+{
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 30,
+      "text": "First corrected phrase",
+      "text_review_status": "operator_edited_unaligned"
+    },
+    {
+      "start": 30,
+      "end": 60,
+      "text": "Second corrected phrase",
+      "text_review_status": "operator_edited_unaligned"
+    }
+  ],
+  "provenance": {
+    "mode": "extract",
+    "engine": "qwen",
+    "raw_evidence": "synthetic fixture only"
+  },
+  "text_edits": [
+    {
+      "at": "2026-11-02T13:48:24.772936+00:00",
+      "section": 0,
+      "before": "First raw phrase",
+      "after": "First corrected phrase"
+    },
+    {
+      "at": "2026-11-02T13:48:24.773273+00:00",
+      "section": 1,
+      "before": "Second raw phrase",
+      "after": "Second corrected phrase"
+    }
+  ],
+  "review_original_quality": {},
+  "review": {
+    "status": "unreviewed",
+    "reason": "Extracted text corrected; align and listen before approving.",
+    "updated_at": "2026-11-02T13:48:24.773600+00:00"
+  },
+  "reviewed": false,
+  "import_provenance": {
+    "schema": "broadcast-import-provenance-1",
+    "kind": "legacy-provenance-before-local-review",
+    "claims_are_unverified": true,
+    "source_format": "json",
+    "source_name": "",
+    "payload_sha256": "a850a3afe0f841b48b8826633708b40470b01438f9577c0337f1b1330c019213",
+    "original_metadata_sha256": "fc43177f1a5b2720d5507d3d8e4339edfbb4be60be6759a7b87141dd448fd06b",
+    "original_fields": {
+      "source_sha256": "8667396ea2c738fda823ef1015b1669bee3c4809e68c237a71e2e2c9aefa59df",
+      "provenance": {
+        "mode": "extract",
+        "engine": "qwen",
+        "raw_evidence": "synthetic fixture only"
+      },
+      "reviewed": false,
+      "human_review": {
+        "status": "draft",
+        "reason": "Extracted text corrected; align and listen before approving."
+      },
+      "quality": {
+        "status": "review",
+        "reasons": [
+          {
+            "code": "human_revision",
+            "message": "This human-reviewed revision requires its recording- and revision-bound approval before airing."
+          }
+        ]
+      },
+      "title": "Dev8 private smoke fixture",
+      "duration": 60.0,
+      "version": "broadcast-player-lyrics-1",
+      "recognition_regions": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "First corrected phrase",
+          "text_review_status": "operator_edited_unaligned"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "text": "Second corrected phrase",
+          "text_review_status": "operator_edited_unaligned"
+        }
+      ],
+      "text_edits": [
+        {
+          "at": "2026-11-02T13:48:24.772936+00:00",
+          "section": 0,
+          "before": "First raw phrase",
+          "after": "First corrected phrase"
+        },
+        {
+          "at": "2026-11-02T13:48:24.773273+00:00",
+          "section": 1,
+          "before": "Second raw phrase",
+          "after": "Second corrected phrase"
+        }
+      ],
+      "review_original_quality": {},
+      "review": {
+        "status": "unreviewed",
+        "reason": "Extracted text corrected; align and listen before approving.",
+        "updated_at": "2026-11-02T13:48:24.773069+00:00"
+      },
+      "warnings": []
+    },
+    "omitted_fields": [],
+    "omitted_field_count": 0
+  },
+  "version": "broadcast-player-lyrics-1",
+  "title": "Dev8 private smoke fixture",
+  "duration": 60.0,
+  "source_sha256": "8667396ea2c738fda823ef1015b1669bee3c4809e68c237a71e2e2c9aefa59df",
+  "warnings": [],
+  "quality": {
+    "status": "review",
+    "reasons": [
+      {
+        "code": "human_revision",
+        "message": "This human-reviewed revision requires its recording- and revision-bound approval before airing."
+      }
+    ]
+  },
+  "human_review": {
+    "status": "draft",
+    "reason": "Extracted text corrected; align and listen before approving."
+  },
+  "segments": []
+}

@@ -1,0 +1,466 @@
+{
+  "model_path": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b",
+  "model_id": "Qwen/Qwen3-ForcedAligner-0.6B",
+  "model_sha256": "47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7",
+  "weights_sha256": "47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7",
+  "weights_verified": true,
+  "model_revision": "sha256:47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7",
+  "qwen_asr_version": "0.0.6",
+  "model_config_sha256": "d616c65d46c4b90bdc651b0a0963ea932732241140f337f9bb6b0335a9c8ef09",
+  "torch": "2.8.0+cpu",
+  "transformers": "4.57.6",
+  "device": "cpu",
+  "dtype": "float32",
+  "attention": "sdpa",
+  "threads": 6,
+  "interop_threads": 1,
+  "seed": 202,
+  "contract": "qwen-review-contract-1",
+  "reviewed": false,
+  "approved": false,
+  "text": "He orders something amber and",
+  "reference_text": "He orders something amber and",
+  "model_calls": 1,
+  "reference_sha256": "a9acdf3c3d8fb5bbdbc79aaa08ca7ec18694b0d8d3e769a7428ad5d04ec4f6d6",
+  "source_sha256": "7af7d12beed49681f9d88327c25a5e3c852f3de7ea358267ec5fb47e9191bbc8",
+  "decoded_audio_sha256": "6a8c4a33581f871cb45d126346a719282b9ed45abe97a881019705d3e04b5b22",
+  "segments": [
+    {
+      "text": "He orders something amber and",
+      "region": 0,
+      "source_token_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "native_timing_issues": [
+        {
+          "text": "and",
+          "token_index": 4,
+          "native_indices": [
+            4
+          ],
+          "region": 0,
+          "native_constituents": [
+            {
+              "text": "and",
+              "native_index": 4,
+              "raw_timestamp_ms": [
+                4960.0,
+                4320.0
+              ],
+              "postprocessed_timestamp_ms": [
+                4960,
+                4960
+              ],
+              "repaired_boundaries": [
+                false,
+                true
+              ],
+              "native_clip_span": {
+                "start": 4.96,
+                "end": 4.96
+              },
+              "flags": [
+                "qwen_timestamp_repaired_review"
+              ],
+              "issues": [
+                "zero_or_negative_native_span"
+              ]
+            }
+          ],
+          "reasons": [
+            "zero_or_negative_native_span"
+          ],
+          "status": "unresolved",
+          "source_window": [
+            27.76,
+            33.76
+          ]
+        }
+      ],
+      "start": 29.76,
+      "end": 31.840000000000003,
+      "words": [
+        {
+          "text": "He",
+          "token_index": 0,
+          "native_indices": [
+            0
+          ],
+          "region": 0,
+          "native_constituents": [
+            {
+              "text": "He",
+              "native_index": 0,
+              "raw_timestamp_ms": [
+                2000.0,
+                2240.0
+              ],
+              "postprocessed_timestamp_ms": [
+                2000,
+                2240
+              ],
+              "repaired_boundaries": [
+                false,
+                false
+              ],
+              "native_clip_span": {
+                "start": 2.0,
+                "end": 2.24
+              },
+              "flags": [],
+              "issues": []
+            }
+          ],
+          "start": 29.76,
+          "end": 30.0,
+          "highlight_intervals": [
+            [
+              29.76,
+              30.0
+            ]
+          ],
+          "highlight_allowed": true,
+          "flags": [],
+          "coordinates": "source_audio_seconds",
+          "source_offset_seconds": 27.76,
+          "native_clip_span": {
+            "start": 2.0,
+            "end": 2.24
+          }
+        },
+        {
+          "text": "orders",
+          "token_index": 1,
+          "native_indices": [
+            1
+          ],
+          "region": 0,
+          "native_constituents": [
+            {
+              "text": "orders",
+              "native_index": 1,
+              "raw_timestamp_ms": [
+                2240.0,
+                2640.0
+              ],
+              "postprocessed_timestamp_ms": [
+                2240,
+                2640
+              ],
+              "repaired_boundaries": [
+                false,
+                false
+              ],
+              "native_clip_span": {
+                "start": 2.24,
+                "end": 2.64
+              },
+              "flags": [],
+              "issues": []
+            }
+          ],
+          "start": 30.0,
+          "end": 30.400000000000002,
+          "highlight_intervals": [
+            [
+              30.0,
+              30.400000000000002
+            ]
+          ],
+          "highlight_allowed": true,
+          "flags": [],
+          "coordinates": "source_audio_seconds",
+          "source_offset_seconds": 27.76,
+          "native_clip_span": {
+            "start": 2.24,
+            "end": 2.64
+          }
+        },
+        {
+          "text": "something",
+          "token_index": 2,
+          "native_indices": [
+            2
+          ],
+          "region": 0,
+          "native_constituents": [
+            {
+              "text": "something",
+              "native_index": 2,
+              "raw_timestamp_ms": [
+                2640.0,
+                3200.0
+              ],
+              "postprocessed_timestamp_ms": [
+                2640,
+                3200
+              ],
+              "repaired_boundaries": [
+                false,
+                false
+              ],
+              "native_clip_span": {
+                "start": 2.64,
+                "end": 3.2
+              },
+              "flags": [],
+              "issues": []
+            }
+          ],
+          "start": 30.400000000000002,
+          "end": 30.96,
+          "highlight_intervals": [
+            [
+              30.400000000000002,
+              30.96
+            ]
+          ],
+          "highlight_allowed": true,
+          "flags": [],
+          "coordinates": "source_audio_seconds",
+          "source_offset_seconds": 27.76,
+          "native_clip_span": {
+            "start": 2.64,
+            "end": 3.2
+          }
+        },
+        {
+          "text": "amber",
+          "token_index": 3,
+          "native_indices": [
+            3
+          ],
+          "region": 0,
+          "native_constituents": [
+            {
+              "text": "amber",
+              "native_index": 3,
+              "raw_timestamp_ms": [
+                3200.0,
+                4080.0
+              ],
+              "postprocessed_timestamp_ms": [
+                3200,
+                4080
+              ],
+              "repaired_boundaries": [
+                false,
+                false
+              ],
+              "native_clip_span": {
+                "start": 3.2,
+                "end": 4.08
+              },
+              "flags": [],
+              "issues": []
+            }
+          ],
+          "start": 30.96,
+          "end": 31.840000000000003,
+          "highlight_intervals": [
+            [
+              30.96,
+              31.840000000000003
+            ]
+          ],
+          "highlight_allowed": true,
+          "flags": [],
+          "coordinates": "source_audio_seconds",
+          "source_offset_seconds": 27.76,
+          "native_clip_span": {
+            "start": 3.2,
+            "end": 4.08
+          }
+        }
+      ],
+      "highlight_allowed": false,
+      "highlight_intervals": [],
+      "timing_kind": "partial_native_support_requires_review"
+    }
+  ],
+  "duration": 479.921625,
+  "original_offset_seconds": 0,
+  "unplaced": [
+    {
+      "text": "and",
+      "token_index": 4,
+      "native_indices": [
+        4
+      ],
+      "region": 0,
+      "native_constituents": [
+        {
+          "text": "and",
+          "native_index": 4,
+          "raw_timestamp_ms": [
+            4960.0,
+            4320.0
+          ],
+          "postprocessed_timestamp_ms": [
+            4960,
+            4960
+          ],
+          "repaired_boundaries": [
+            false,
+            true
+          ],
+          "native_clip_span": {
+            "start": 4.96,
+            "end": 4.96
+          },
+          "flags": [
+            "qwen_timestamp_repaired_review"
+          ],
+          "issues": [
+            "zero_or_negative_native_span"
+          ]
+        }
+      ],
+      "reasons": [
+        "zero_or_negative_native_span"
+      ],
+      "status": "unresolved",
+      "source_window": [
+        27.76,
+        33.76
+      ]
+    }
+  ],
+  "native_timing_issues": [
+    {
+      "text": "and",
+      "token_index": 4,
+      "native_indices": [
+        4
+      ],
+      "region": 0,
+      "native_constituents": [
+        {
+          "text": "and",
+          "native_index": 4,
+          "raw_timestamp_ms": [
+            4960.0,
+            4320.0
+          ],
+          "postprocessed_timestamp_ms": [
+            4960,
+            4960
+          ],
+          "repaired_boundaries": [
+            false,
+            true
+          ],
+          "native_clip_span": {
+            "start": 4.96,
+            "end": 4.96
+          },
+          "flags": [
+            "qwen_timestamp_repaired_review"
+          ],
+          "issues": [
+            "zero_or_negative_native_span"
+          ]
+        }
+      ],
+      "reasons": [
+        "zero_or_negative_native_span"
+      ],
+      "status": "unresolved",
+      "source_window": [
+        27.76,
+        33.76
+      ]
+    }
+  ],
+  "unplaced_groups": [],
+  "regions": [
+    {
+      "start": 27.76,
+      "end": 33.760000000000005,
+      "text": "He orders something amber and",
+      "evidence": {
+        "kind": "operator_selected",
+        "source": "Selected existing phrase with up to two seconds of context; not a first-word onset estimate."
+      }
+    }
+  ],
+  "alignment_evidence": {
+    "version": "qwen-review-contract-1",
+    "coordinates": "source_audio_seconds",
+    "normalized_coverage_complete": true,
+    "coverage_complete": false,
+    "coverage_issues": [
+      {
+        "text": "and",
+        "token_index": 4,
+        "native_indices": [
+          4
+        ],
+        "region": 0,
+        "native_constituents": [
+          {
+            "text": "and",
+            "native_index": 4,
+            "raw_timestamp_ms": [
+              4960.0,
+              4320.0
+            ],
+            "postprocessed_timestamp_ms": [
+              4960,
+              4960
+            ],
+            "repaired_boundaries": [
+              false,
+              true
+            ],
+            "native_clip_span": {
+              "start": 4.96,
+              "end": 4.96
+            },
+            "flags": [
+              "qwen_timestamp_repaired_review"
+            ],
+            "issues": [
+              "zero_or_negative_native_span"
+            ]
+          }
+        ],
+        "reasons": [
+          "zero_or_negative_native_span"
+        ],
+        "status": "unresolved",
+        "source_window": [
+          27.76,
+          33.76
+        ]
+      }
+    ],
+    "window_count": 1,
+    "source_offset_applied_once": true,
+    "automatically_vocal_verified": false,
+    "timing_accuracy_verified": false,
+    "windows": [
+      {
+        "region": 0,
+        "start_sample": 444160,
+        "end_sample": 540160,
+        "source_offset_seconds": 27.76,
+        "capture_directory": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/user-data-plague-radio/lyrics-review/7af7d12beed49681f9d88327c25a5e3c852f3de7ea358267ec5fb47e9191bbc8/runs/4028b8689d354c70961b93540d045574/qwen-align-window-000",
+        "changed_boundary_count": 1,
+        "coverage_complete": false
+      }
+    ],
+    "supplied_text_preserved": true,
+    "review_text_complete": true,
+    "unresolved_token_count": 1,
+    "withheld_regions": []
+  },
+  "timing": "Qwen native 80-ms classification with package monotonic repair; raw and post-repair evidence retained. Invalid spans remain unresolved; no interpolation by Studio.",
+  "completed": true,
+  "elapsed_seconds": 5.943134134999127,
+  "peak_rss_kib": 6004536
+}

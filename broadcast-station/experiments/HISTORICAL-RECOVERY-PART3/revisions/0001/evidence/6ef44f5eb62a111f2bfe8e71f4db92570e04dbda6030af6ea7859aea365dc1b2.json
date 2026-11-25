@@ -1,0 +1,74 @@
+{
+  "checked_utc": "2026-11-01T16:16:02.682483+00:00",
+  "user": "kaotickj",
+  "groups": [
+    "cdrom",
+    "floppy",
+    "sudo",
+    "audio",
+    "dip",
+    "video",
+    "plugdev",
+    "users",
+    "netdev",
+    "scanner",
+    "lpadmin",
+    "render",
+    "kaotickj"
+  ],
+  "MemTotal_kib": 49261776,
+  "MemAvailable_kib": 43362604,
+  "cpu": "AMD Ryzen 5 5600X 6-Core Processor",
+  "logical_cpus": 12,
+  "devices": [
+    {
+      "path": "/dev/kfd",
+      "owner": "root",
+      "group": "render",
+      "mode": "0o660",
+      "readable": true,
+      "writable": true
+    },
+    {
+      "path": "/dev/dri/renderD128",
+      "owner": "root",
+      "group": "render",
+      "mode": "0o660",
+      "readable": true,
+      "writable": true
+    },
+    {
+      "path": "/run/lock/gnb-ai-gpu.lock",
+      "owner": "root",
+      "group": "video",
+      "mode": "0o660",
+      "readable": true,
+      "writable": true
+    }
+  ],
+  "gpu_sysfs": [
+    {
+      "path": "/sys/class/drm/card0-HDMI-A-1/device"
+    },
+    {
+      "path": "/sys/class/drm/card0-DP-2/device"
+    },
+    {
+      "path": "/sys/class/drm/card0-HDMI-A-2/device"
+    },
+    {
+      "path": "/sys/class/drm/card0/device",
+      "vendor": "0x1002",
+      "device": "0x7480",
+      "mem_info_vram_total": "17163091968",
+      "mem_info_vram_used": "525193216"
+    },
+    {
+      "path": "/sys/class/drm/card0-Writeback-1/device"
+    },
+    {
+      "path": "/sys/class/drm/card0-DP-1/device"
+    }
+  ],
+  "relevant_processes": []
+}

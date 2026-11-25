@@ -1,0 +1,75 @@
+{
+  "completed_utc": "2026-11-02T01:59:46.711774+00:00",
+  "status": "COMPLETE_AWAITING_OWNER_LISTENING",
+  "source": {
+    "library_file_id": "libfile_9b18c0e0b89c81918b72120fb5b57e3e",
+    "file_id": "file_00000000f05081f88b91f3b16fb8faaa",
+    "file_name": "Seven Hours Short.mp3",
+    "current_version_number": 0,
+    "mime_type": "application/octet-stream",
+    "size_bytes": 3171308,
+    "local_path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-e-seven-hours/input/Seven Hours Short.mp3",
+    "sha256": "2029cf0ffa730acdad1d2f006de28f4721d843a5d7c26a009c9ff008f4772432",
+    "xattr_verified": true
+  },
+  "duration_seconds": 198.192,
+  "test_range_seconds": [
+    0,
+    60
+  ],
+  "model_calls": 3,
+  "model_seconds": 59.19215752800301,
+  "overall_seconds": 139.94590520858765,
+  "peak_rss_kib": 6097192,
+  "models": {
+    "qwen3-asr-0.6b": {
+      "path": "/srv/ai/models/transcription/qwen3-asr-0.6b/model.safetensors",
+      "sha256": "79d6cbd4c98c7bbffe9db2edac07f56cd6637d0d5944b27f6c2b8353840323ea"
+    },
+    "qwen3-forced-aligner-0.6b": {
+      "path": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b/model.safetensors",
+      "sha256": "47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7"
+    }
+  },
+  "known_text_source": "https://chatgpt.com/c/6ae7b05d-3718-83e8-9d60-7ef059b5f39c?messageId=c1e820fb-ee9a-4179-9c8c-06a7c21377fc",
+  "raw_asr_text": "My check came seven hours short. I laid it on my knee. My check came seven hours short. I laid it on my knee. They never lose a minute when they need some more for me. My stubs set thirty nine. I worked forty six. Stubs set thirty nine. I put in forty six. Asked driver of that bus. They said no.",
+  "written_comparison": {
+    "reference_words": 63,
+    "recognized_words": 61,
+    "errors": 8,
+    "wer": 0.12698412698412698,
+    "counts": {
+      "substitution": 6,
+      "missing": 2,
+      "extra": 0
+    },
+    "scope": "Written comparison to supplied draft, excluding terminal nobody/no at clip cut; not verified audible errors",
+    "normalization": "Case and punctuation ignored; hyphenated number words split consistently. No phonetic or semantic correction.",
+    "excluded_boundary": {
+      "reference": "nobody",
+      "recognized": "no"
+    }
+  },
+  "timing_findings": {
+    "both_first_My_span": [
+      0,
+      29.28
+    ],
+    "A_zero_duration": 2,
+    "B_zero_duration": 2,
+    "A_repaired_boundaries": 17,
+    "B_repaired_boundaries": 17,
+    "accuracy_unverified": true
+  },
+  "review": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-e-seven-hours/minute-review.html",
+  "raw_results": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-e-seven-hours/minute-comparison.json",
+  "workers_stopped": true,
+  "shared_lock_released": true,
+  "preview_checks": 294,
+  "real_playback_verified": false,
+  "publication": false,
+  "installed_changes": false,
+  "remaining_gate": "Owner listen to intro/repeated lines, supplied-versus-sung text, and partial end word. No fullsong validation or automatic acceptance.",
+  "latest_owner_review_checkpoint": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-e-seven-hours/owner-review-v1/CHECKPOINT.json",
+  "latest_review_preview": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-e-seven-hours/owner-review-v1/reviewed-minute.html"
+}

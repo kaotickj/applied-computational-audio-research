@@ -1,0 +1,83 @@
+[
+  {
+    "category": "ordinary",
+    "start": 0.0,
+    "end": 30.0,
+    "text": "（Yeah, yeah, yeah, yeah, yeah）",
+    "reason": "Opening repeated yeah tokens; compare against actual instruments or vocals.",
+    "evidence": "Analyst inspection of raw output only; not listened or accepted.",
+    "automatic_hold": false
+  },
+  {
+    "category": "ordinary",
+    "start": 270.0,
+    "end": 297.94,
+    "text": "Guitar Solo... ahhh... ahhh... ahhh...",
+    "reason": "Tail includes Guitar Solo and ahhh; listen for spoken words, humming, or false instrumental transcription.",
+    "evidence": "Analyst inspection of raw output only; not listened or accepted.",
+    "automatic_hold": false
+  },
+  {
+    "category": "fallout",
+    "start": 0.0,
+    "end": 30.0,
+    "text": "Mmm Mmm Woke up this morning, heard it scratchin' down below",
+    "reason": "Opening Mmm tokens; listen to establish whether humming is present.",
+    "evidence": "Analyst inspection of raw output only; not listened or accepted.",
+    "automatic_hold": false
+  },
+  {
+    "category": "fallout",
+    "start": 240.0,
+    "end": 248.12,
+    "text": " Oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh",
+    "reason": "Ending repeated oh tokens; listen for actual vocalizations versus instrumental hallucination.",
+    "evidence": "Analyst inspection of raw output only; not listened or accepted.",
+    "automatic_hold": false
+  },
+  {
+    "category": "ordinary",
+    "start": 29.5,
+    "end": 35.5,
+    "text": "Woke up this morning",
+    "reason": "Opening verse timing differs: old Woke34.183s, new30.163s. Neither is verified; listen for the actual start.",
+    "evidence": "Saved candidate timestamp comparison, not accepted reference.",
+    "automatic_hold": false
+  },
+  {
+    "category": "prior_problem",
+    "start": 0.0,
+    "end": 30.0,
+    "text": "She was born in 1992 in Paris in the U.S.A. In 1992, she went on to become the first American actress to wear a crown on her head. In 1992, she went on to become the first American actress to wear a crown on her head. In 1992, she went on to become the first American actress to wear a crown on her head. She was born in 1992 in Paris in the U.S.A.",
+    "reason": "FAILURE REVIEW: unrelated-looking repeated biographical paragraph; automatic repetition guard missed it. Do not treat these forced spans as valid lyrics.",
+    "evidence": "Analyst review of raw saved output, no owner listening verification.",
+    "automatic_hold": false
+  },
+  {
+    "category": "prior_problem",
+    "start": 30.0,
+    "end": 60.0,
+    "text": "She's got a red head, she's got a bottle in her hand She's got a red head, and a bottle in her hand She drinks Coca-Cola, like a woman drinks a man She's my Coca-Cola woman, sweetest thing I've ever known",
+    "reason": "Name review: Coca-Cola versus title Nuka-Cola; verify sung wording, no automatic replacement.",
+    "evidence": "Analyst review of raw saved output, no owner listening verification.",
+    "automatic_hold": false
+  },
+  {
+    "category": "prior_problem",
+    "start": 270.0,
+    "end": 300.0,
+    "text": "I still over beer I still over beer",
+    "reason": "Suspect phrase repeated twice; listen for real vocals versus invented outro words.",
+    "evidence": "Analyst review of raw saved output, no owner listening verification.",
+    "automatic_hold": false
+  },
+  {
+    "category": "prior_problem",
+    "start": 300.0,
+    "end": 319.92,
+    "text": " Hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey",
+    "reason": "Repeated hey tokens at end; automatic guard missed this short sequence. Listen for real vocalizations.",
+    "evidence": "Analyst review of raw saved output, no owner listening verification.",
+    "automatic_hold": false
+  }
+]

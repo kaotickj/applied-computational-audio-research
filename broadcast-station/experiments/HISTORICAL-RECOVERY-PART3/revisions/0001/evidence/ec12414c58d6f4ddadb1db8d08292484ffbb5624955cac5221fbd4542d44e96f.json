@@ -1,0 +1,137 @@
+{
+  "stage": "C new matched original0–60 seconds",
+  "started_utc": "2026-11-02T00:55:31.283774+00:00",
+  "maximum_model_calls": 6,
+  "planned_model_calls": 3,
+  "maximum_model_seconds": 480,
+  "maximum_overall_seconds": 480,
+  "threads": 6,
+  "backend": "CPU FP32",
+  "calls": [
+    {
+      "name": "B-audio-only-asr",
+      "limit_seconds": 150,
+      "status": "completed",
+      "request_sha256": "cc5c18f55b63510147a9e55c72551b7b18a2a1041a101572db95115cb2f4e11c",
+      "pid": 159506,
+      "elapsed_seconds": 27.471484518999205,
+      "peak_rss_kib": 6096652,
+      "exit_code": 0,
+      "worker_stopped": true
+    },
+    {
+      "name": "A-known-lyrics-alignment",
+      "limit_seconds": 150,
+      "status": "completed",
+      "request_sha256": "b943a1ec89dbee788b7dd3f16fc1e1a5e4f50b00e476b4528addcc5eac0b5b58",
+      "pid": 159757,
+      "elapsed_seconds": 12.83950388499943,
+      "peak_rss_kib": 5977440,
+      "exit_code": 0,
+      "worker_stopped": true
+    },
+    {
+      "name": "B-self-transcript-alignment",
+      "limit_seconds": 150,
+      "status": "completed",
+      "request_sha256": "4089a4b239d7ccf0ad638154868a366bf234e89c5491c2a3c8522724222fa4d4",
+      "pid": 159960,
+      "elapsed_seconds": 11.625570331001654,
+      "peak_rss_kib": 5977176,
+      "exit_code": 0,
+      "worker_stopped": true
+    }
+  ],
+  "model_seconds": 51.93655873500029,
+  "publication": false,
+  "chunking": "None:60s below installed ASR1200s and forced-aligner180s limits; offsets0, no overlap/dedup",
+  "order": "B audio-only ASR first, A known text alignment second, B self-transcript alignment third",
+  "shared_lock": "released",
+  "workers_stopped": true,
+  "prechecks": [
+    {
+      "before": "decode",
+      "memory_kib": {
+        "MemTotal": 49261780,
+        "MemAvailable": 33894584
+      },
+      "load": [
+        3.19677734375,
+        3.39453125,
+        3.21044921875
+      ],
+      "conflicting_model_pids": [],
+      "gpu_observed_not_used": {
+        "mem_info_vram_used": "1634435072",
+        "mem_info_vram_total": "17163091968",
+        "gpu_busy_percent": "8"
+      }
+    },
+    {
+      "before": "B-audio-only-asr",
+      "memory_kib": {
+        "MemTotal": 49261780,
+        "MemAvailable": 33907112
+      },
+      "load": [
+        3.34130859375,
+        3.42138671875,
+        3.22021484375
+      ],
+      "conflicting_model_pids": [],
+      "gpu_observed_not_used": {
+        "mem_info_vram_used": "1622544384",
+        "mem_info_vram_total": "17163091968",
+        "gpu_busy_percent": "9"
+      }
+    },
+    {
+      "before": "A-known-lyrics-alignment",
+      "memory_kib": {
+        "MemTotal": 49261780,
+        "MemAvailable": 33462444
+      },
+      "load": [
+        5.6630859375,
+        3.953125,
+        3.40185546875
+      ],
+      "conflicting_model_pids": [],
+      "gpu_observed_not_used": {
+        "mem_info_vram_used": "1636114432",
+        "mem_info_vram_total": "17163091968",
+        "gpu_busy_percent": "8"
+      }
+    },
+    {
+      "before": "B-self-transcript-alignment",
+      "memory_kib": {
+        "MemTotal": 49261780,
+        "MemAvailable": 33146056
+      },
+      "load": [
+        6.55078125,
+        4.220703125,
+        3.498046875
+      ],
+      "conflicting_model_pids": [],
+      "gpu_observed_not_used": {
+        "mem_info_vram_used": "1633701888",
+        "mem_info_vram_total": "17163091968",
+        "gpu_busy_percent": "8"
+      }
+    }
+  ],
+  "model_identities": {
+    "qwen3-asr-0.6b": {
+      "path": "/srv/ai/models/transcription/qwen3-asr-0.6b/model.safetensors",
+      "sha256": "79d6cbd4c98c7bbffe9db2edac07f56cd6637d0d5944b27f6c2b8353840323ea"
+    },
+    "qwen3-forced-aligner-0.6b": {
+      "path": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b/model.safetensors",
+      "sha256": "47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7"
+    }
+  },
+  "status": "complete",
+  "overall_seconds": 54.06670823899913
+}

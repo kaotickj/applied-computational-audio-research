@@ -1,0 +1,376 @@
+{
+  "started_utc": "2026-10-24T07:39:02.309187+00:00",
+  "source_sha256": "7af7d12beed49681f9d88327c25a5e3c852f3de7ea358267ec5fb47e9191bbc8",
+  "source_commit": "9538da6b33e84ce3a80c8e73b3762a0a26c2a498",
+  "interval_seconds": [
+    240,
+    270
+  ],
+  "timeout_per_pass_seconds": 120,
+  "temporary_limit_bytes": 10000000,
+  "passes": [
+    {
+      "input": "original_mix",
+      "elapsed_seconds": 14.038,
+      "text": "in cooled",
+      "words_relative": [
+        {
+          "text": "in",
+          "start": 0.0,
+          "end": 7.51,
+          "score": 0.710953
+        },
+        {
+          "text": "cooled",
+          "start": 7.51,
+          "end": 30.0,
+          "score": 0.425128
+        }
+      ],
+      "words_absolute": [
+        {
+          "text": "in",
+          "start": 240.0,
+          "end": 247.51,
+          "score": 0.710953
+        },
+        {
+          "text": "cooled",
+          "start": 247.51,
+          "end": 270.0,
+          "score": 0.425128
+        }
+      ],
+      "raw_evidence": {
+        "backend": "whisper.cpp",
+        "engine": "large-v3",
+        "settings": {
+          "version": "recognition-policy-1",
+          "task": "transcribe",
+          "requested_language": "en",
+          "language": "en",
+          "prompt": "",
+          "prompt_source": "none",
+          "condition_on_previous_text": false
+        },
+        "windows": [
+          {
+            "key": "comparison",
+            "start": 0,
+            "end": 30,
+            "raw": {
+              "systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+              "model": {
+                "type": "large",
+                "multilingual": true,
+                "vocab": 51866,
+                "audio": {
+                  "ctx": 1500,
+                  "state": 1280,
+                  "head": 20,
+                  "layer": 32
+                },
+                "text": {
+                  "ctx": 448,
+                  "state": 1280,
+                  "head": 20,
+                  "layer": 32
+                },
+                "mels": 128,
+                "ftype": 8
+              },
+              "params": {
+                "model": "/var/lib/gnb-lyrics/models/whisper-vulkan/ggml-large-v3-q5_0.bin",
+                "language": "en",
+                "translate": false
+              },
+              "result": {
+                "language": "en"
+              },
+              "transcription": [
+                {
+                  "timestamps": {
+                    "from": "00:00:00,000",
+                    "to": "00:00:07,510"
+                  },
+                  "offsets": {
+                    "from": 0,
+                    "to": 7510
+                  },
+                  "text": " in",
+                  "tokens": [
+                    {
+                      "text": " in",
+                      "timestamps": {
+                        "from": "00:00:00,000",
+                        "to": "00:00:07,500"
+                      },
+                      "offsets": {
+                        "from": 0,
+                        "to": 7500
+                      },
+                      "id": 294,
+                      "p": 0.710953,
+                      "t_dtw": 0
+                    }
+                  ]
+                },
+                {
+                  "timestamps": {
+                    "from": "00:00:07,510",
+                    "to": "00:00:30,000"
+                  },
+                  "offsets": {
+                    "from": 7510,
+                    "to": 30000
+                  },
+                  "text": " cooled",
+                  "tokens": [
+                    {
+                      "text": " cooled",
+                      "timestamps": {
+                        "from": "00:00:07,510",
+                        "to": "00:00:29,990"
+                      },
+                      "offsets": {
+                        "from": 7510,
+                        "to": 29990
+                      },
+                      "id": 27491,
+                      "p": 0.425128,
+                      "t_dtw": 1558
+                    },
+                    {
+                      "text": "[_EOT_]",
+                      "timestamps": {
+                        "from": "00:00:30,000",
+                        "to": "00:00:30,000"
+                      },
+                      "offsets": {
+                        "from": 30000,
+                        "to": 30000
+                      },
+                      "id": 50257,
+                      "p": 0.99983,
+                      "t_dtw": -1
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "language": "en"
+      },
+      "temporary_bytes_after_pass": 3699158,
+      "input_pcm_metrics": {
+        "samples": 480000,
+        "sha256": "deb226b056ad29927a760aa6821fc424b998f71f5dd6be384d26721cfd35773b",
+        "rms_dbfs": -22.552,
+        "peak_abs": 26530
+      }
+    },
+    {
+      "input": "vocal_stem",
+      "elapsed_seconds": 20.195,
+      "text": "in cooled",
+      "words_relative": [
+        {
+          "text": "in",
+          "start": 0.0,
+          "end": 13.81,
+          "score": 0.757441
+        },
+        {
+          "text": "cooled",
+          "start": 13.81,
+          "end": 30.0,
+          "score": 0.425286
+        }
+      ],
+      "words_absolute": [
+        {
+          "text": "in",
+          "start": 240.0,
+          "end": 253.81,
+          "score": 0.757441
+        },
+        {
+          "text": "cooled",
+          "start": 253.81,
+          "end": 270.0,
+          "score": 0.425286
+        }
+      ],
+      "raw_evidence": {
+        "backend": "whisper.cpp",
+        "engine": "large-v3",
+        "settings": {
+          "version": "recognition-policy-1",
+          "task": "transcribe",
+          "requested_language": "en",
+          "language": "en",
+          "prompt": "",
+          "prompt_source": "none",
+          "condition_on_previous_text": false
+        },
+        "windows": [
+          {
+            "key": "comparison",
+            "start": 0,
+            "end": 30,
+            "raw": {
+              "systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+              "model": {
+                "type": "large",
+                "multilingual": true,
+                "vocab": 51866,
+                "audio": {
+                  "ctx": 1500,
+                  "state": 1280,
+                  "head": 20,
+                  "layer": 32
+                },
+                "text": {
+                  "ctx": 448,
+                  "state": 1280,
+                  "head": 20,
+                  "layer": 32
+                },
+                "mels": 128,
+                "ftype": 8
+              },
+              "params": {
+                "model": "/var/lib/gnb-lyrics/models/whisper-vulkan/ggml-large-v3-q5_0.bin",
+                "language": "en",
+                "translate": false
+              },
+              "result": {
+                "language": "en"
+              },
+              "transcription": [
+                {
+                  "timestamps": {
+                    "from": "00:00:00,000",
+                    "to": "00:00:13,810"
+                  },
+                  "offsets": {
+                    "from": 0,
+                    "to": 13810
+                  },
+                  "text": " in",
+                  "tokens": [
+                    {
+                      "text": " in",
+                      "timestamps": {
+                        "from": "00:00:00,300",
+                        "to": "00:00:05,660"
+                      },
+                      "offsets": {
+                        "from": 300,
+                        "to": 5660
+                      },
+                      "id": 294,
+                      "p": 0.757441,
+                      "t_dtw": 0
+                    }
+                  ]
+                },
+                {
+                  "timestamps": {
+                    "from": "00:00:13,810",
+                    "to": "00:00:30,000"
+                  },
+                  "offsets": {
+                    "from": 13810,
+                    "to": 30000
+                  },
+                  "text": " cooled",
+                  "tokens": [
+                    {
+                      "text": " cooled",
+                      "timestamps": {
+                        "from": "00:00:13,810",
+                        "to": "00:00:29,990"
+                      },
+                      "offsets": {
+                        "from": 13810,
+                        "to": 29990
+                      },
+                      "id": 27491,
+                      "p": 0.425286,
+                      "t_dtw": 1558
+                    },
+                    {
+                      "text": "[_EOT_]",
+                      "timestamps": {
+                        "from": "00:00:30,000",
+                        "to": "00:00:30,000"
+                      },
+                      "offsets": {
+                        "from": 30000,
+                        "to": 30000
+                      },
+                      "id": 50257,
+                      "p": 0.999825,
+                      "t_dtw": -1
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "language": "en"
+      },
+      "temporary_bytes_after_pass": 3698956,
+      "input_pcm_metrics": {
+        "samples": 480000,
+        "sha256": "1774874ebd20f1ba9f346052919e89aa1f9dee4f162622ff0164fd588500fb26",
+        "rms_dbfs": -28.482,
+        "peak_abs": 12040
+      }
+    }
+  ],
+  "new_models_or_separation_or_ctc": false,
+  "capacity_before": {
+    "available": true,
+    "busy": false,
+    "busy_percent": 8,
+    "free_bytes": 16161935360,
+    "message": "GPU capacity available."
+  },
+  "active_user_extraction_pids": [],
+  "outcome": "completed",
+  "completed_utc": "2026-10-24T07:41:42.972930+00:00",
+  "gpu_phases": [
+    {
+      "phase": "transcribing",
+      "wait_seconds": 0.001,
+      "lease_seconds": 14.024
+    },
+    {
+      "phase": "transcribing",
+      "wait_seconds": 0.001,
+      "lease_seconds": 20.146
+    }
+  ],
+  "inputs_and_saved_lyrics_unchanged": true,
+  "resumed_utc": "2026-10-24T07:41:22.613624+00:00",
+  "capacity_before_resume": {
+    "available": true,
+    "busy": false,
+    "busy_percent": 12,
+    "free_bytes": 16065675264,
+    "message": "GPU capacity available."
+  },
+  "deferrals": [
+    {
+      "between_passes": true,
+      "reason": "Waiting for the shared GPU. Existing lyrics are unchanged; the job can retry.",
+      "resume_condition": "Fresh GPU-capacity read was available/busyFalse and /proc/locks showed no holder; same exclusive non-forcing guard acquired the second lease."
+    }
+  ],
+  "accuracy_limit": "No human-verified transcript for this clip was supplied. Sparse output conflicts with existing review evidence but does not prove which words were sung.",
+  "assessment": "Original-mix versus stem selection alone did not recover this passage. Raw ASR already collapses and stretches words; do not trust these timings as review-window anchors or relax corroboration."
+}

@@ -1,0 +1,60 @@
+{
+  "status": "candidate_ready",
+  "calls": [
+    {
+      "stage": "decode",
+      "model_call": false,
+      "limit_seconds": 30,
+      "pid": 304959,
+      "elapsed_seconds": 0.4013367890001973,
+      "exit_code": 0,
+      "peak_rss_kib": 55092,
+      "stopped": true
+    },
+    {
+      "stage": "qwen-align",
+      "model_call": true,
+      "limit_seconds": 479.57171531600034,
+      "pid": 304980,
+      "elapsed_seconds": 6.620983531996899,
+      "exit_code": 0,
+      "peak_rss_kib": 6004364,
+      "stopped": true
+    }
+  ],
+  "threads": 6,
+  "backend": "CPU FP32",
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0021-nobody-knows-about-me-cares-and-nobody-cares-about-me-nose.mp3",
+  "source_sha256": "7af7d12beed49681f9d88327c25a5e3c852f3de7ea358267ec5fb47e9191bbc8",
+  "output_approved": false,
+  "recognition_policy": {
+    "automatic_vocabulary_injection": false,
+    "context": "",
+    "track_title_used_as_prompt": false,
+    "policy": "audio_only_v1"
+  },
+  "engine": "qwen",
+  "alignment_model_evidence": {
+    "model_path": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b",
+    "model_sha256": "47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7",
+    "model_revision": "sha256:47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7",
+    "qwen_asr_version": "0.0.6",
+    "settings": null,
+    "device": "cpu",
+    "dtype": "float32",
+    "threads": 6
+  },
+  "model_evidence": {
+    "model_path": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b",
+    "model_sha256": "47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7",
+    "model_revision": "sha256:47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7",
+    "qwen_asr_version": "0.0.6",
+    "settings": null,
+    "device": "cpu",
+    "dtype": "float32",
+    "threads": 6
+  },
+  "elapsed_seconds": 7.068525111993949,
+  "workers_stopped": true,
+  "locks_released": true
+}

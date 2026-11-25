@@ -1,0 +1,28 @@
+{
+  "files": [
+    "/home/kaotickj/Music/Goodneigbor Blues/Murkwater Blues.mp3",
+    "/srv/gnbmedia/murkwater_blues.mp3"
+  ],
+  "test": "mono4kHz waveform correlation; approximate recording identity, not bitwise equivalence",
+  "windows": [
+    {
+      "start_seconds": 20,
+      "duration": 21,
+      "lag_seconds": -0.025,
+      "normalized_waveform_correlation": 0.9656041417235135
+    },
+    {
+      "start_seconds": 80,
+      "duration": 21,
+      "lag_seconds": -0.025,
+      "normalized_waveform_correlation": 0.9875582264586453
+    },
+    {
+      "start_seconds": 140,
+      "duration": 21,
+      "lag_seconds": -0.025,
+      "normalized_waveform_correlation": 0.9875752214910731
+    }
+  ],
+  "caveat": "Strong correlation supports same performance/encoding variant, but does not verify lyric text or word timing."
+}

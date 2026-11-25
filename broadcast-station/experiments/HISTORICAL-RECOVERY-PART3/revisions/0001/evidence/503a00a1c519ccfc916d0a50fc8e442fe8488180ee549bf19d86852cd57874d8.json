@@ -1,0 +1,235 @@
+{
+  "segments": [],
+  "duration": 238.34125,
+  "warnings": [
+    "2 passages have uncertain recognition. Listen before publishing.",
+    "Some words need timing review; they were kept rather than silently discarded.",
+    "A long gap remains between lyric lines. Check whether it is an instrumental passage or missing vocals."
+  ],
+  "pipeline": {
+    "version": "singing-4",
+    "recognizer": "large-v3",
+    "aligner": "whisper-word-timestamps",
+    "vocals_separated": false,
+    "compute": "cpu-int8",
+    "alignment_compute": null,
+    "separation_compute": null
+  },
+  "metrics": {
+    "words": 16,
+    "lines": 9,
+    "timed_seconds": 14.64,
+    "alignment_confidence": null,
+    "alignment_low_confidence_fraction": null,
+    "recognition_confidence": 0.4816,
+    "low_confidence_fraction": 0.5625
+  },
+  "schema_version": "singalong-result-1",
+  "text_source": {
+    "text": "",
+    "kind": "asr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "version": "lyrics-source-1"
+  },
+  "source_sha256": "e5e014bad717ce99e74e8140c1e670bee83fe2b8e224b0a8772b5b03527144fb",
+  "result_key": "51cb3c4cdb42ecd2895ae559e56b332e8af105503d9f42b0abd134aba33b0298",
+  "quality": {
+    "status": "no-reliable-lyrics",
+    "version": "nonvocal-guard-1",
+    "text_status": "no-reliable-lyrics",
+    "timing_status": "not-applicable",
+    "reasons": [
+      {
+        "code": "no-reliable-lyrics",
+        "category": "text",
+        "message": "No reliable lyrics detected. Repeated low-confidence recognition artifacts were rejected. Confirm whether this is instrumental or supply verified lyrics; no full-song line review is required."
+      }
+    ],
+    "review_windows": [],
+    "notice": "No lyric publication. Original media and diagnostic transcript are retained."
+  },
+  "rejected_transcript": {
+    "segments": [
+      {
+        "start": 0,
+        "end": 1.3,
+        "text": "\ud83c\udfb5",
+        "words": [
+          {
+            "text": "\ud83c\udfb5",
+            "start": 0,
+            "end": 1.3,
+            "score": 0.02839319221675396
+          }
+        ],
+        "needs_review": true
+      },
+      {
+        "start": 41.5,
+        "end": 42.04,
+        "text": "Thank you.",
+        "words": [
+          {
+            "text": "Thank",
+            "start": 41.5,
+            "end": 41.86,
+            "score": 0.09035499393939972
+          },
+          {
+            "text": "you.",
+            "start": 41.86,
+            "end": 42.04,
+            "score": 0.9973030090332031
+          }
+        ],
+        "needs_review": true
+      },
+      {
+        "start": 63.14,
+        "end": 63.74,
+        "text": "Thank you.",
+        "words": [
+          {
+            "text": "Thank",
+            "start": 63.14,
+            "end": 63.54,
+            "score": 0.11477383226156235
+          },
+          {
+            "text": "you.",
+            "start": 63.54,
+            "end": 63.74,
+            "score": 0.9981478452682495
+          }
+        ],
+        "needs_review": true
+      },
+      {
+        "start": 95.74,
+        "end": 97.14,
+        "text": "The",
+        "words": [
+          {
+            "text": "The",
+            "start": 95.74,
+            "end": 97.14,
+            "score": 0.016573451459407806
+          }
+        ],
+        "needs_review": true
+      },
+      {
+        "start": 105.4,
+        "end": 107.78,
+        "text": "Thank you.",
+        "words": [
+          {
+            "text": "Thank",
+            "start": 105.4,
+            "end": 106.8,
+            "score": 0.11983079463243484
+          },
+          {
+            "text": "you.",
+            "start": 106.8,
+            "end": 107.78,
+            "score": 0.9979062080383301
+          }
+        ],
+        "needs_review": true
+      },
+      {
+        "start": 130.58,
+        "end": 131.98,
+        "text": "Thank you.",
+        "words": [
+          {
+            "text": "Thank",
+            "start": 130.58,
+            "end": 131.98,
+            "score": 0.029163161292672157
+          },
+          {
+            "text": "you.",
+            "start": 131.98,
+            "end": 131.98,
+            "score": 0.9889588356018066
+          }
+        ],
+        "needs_review": true
+      },
+      {
+        "start": 162.6,
+        "end": 165.4,
+        "text": "Thank you.",
+        "words": [
+          {
+            "text": "Thank",
+            "start": 162.6,
+            "end": 164.0,
+            "score": 0.12431498616933823
+          },
+          {
+            "text": "you.",
+            "start": 164.0,
+            "end": 165.4,
+            "score": 0.9979749321937561
+          }
+        ],
+        "needs_review": true
+      },
+      {
+        "start": 191.04,
+        "end": 192.46,
+        "text": "guitar solo",
+        "words": [
+          {
+            "text": "guitar",
+            "start": 191.04,
+            "end": 192.44,
+            "score": 0.13682901859283447
+          },
+          {
+            "text": "solo",
+            "start": 192.44,
+            "end": 192.46,
+            "score": 0.9874055981636047
+          }
+        ],
+        "needs_review": true
+      },
+      {
+        "start": 223.28,
+        "end": 226.08,
+        "text": "Thank you.",
+        "words": [
+          {
+            "text": "Thank",
+            "start": 223.28,
+            "end": 224.68,
+            "score": 0.07967989146709442
+          },
+          {
+            "text": "you.",
+            "start": 224.68,
+            "end": 226.08,
+            "score": 0.9977085590362549
+          }
+        ],
+        "needs_review": true
+      }
+    ],
+    "reason": "Sparse low-confidence repeated ASR artifacts; not accepted as lyrics."
+  },
+  "transcription_outcome": {
+    "status": "no-reliable-lyrics",
+    "basis": "asr-safeguard",
+    "version": "nonvocal-guard-1",
+    "message": "No reliable lyrics detected. Repeated low-confidence recognition artifacts were rejected. Confirm whether this is instrumental or supply verified lyrics; no full-song line review is required."
+  },
+  "human_ground_truth": {
+    "classification": "instrumental",
+    "source": "User confirmation",
+    "original_sha256": "eab40c39526cd016dec8ed8a463622cad929e667bd12d4b336a6416e6f55dd64"
+  }
+}

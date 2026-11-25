@@ -1,0 +1,108 @@
+{
+  "provenance": {
+    "mode": "align",
+    "reference_original": "alpha beta\ngroup phrase",
+    "alignment_source": "reviewed_extraction_sections"
+  },
+  "edits": [
+    {
+      "at": "2026-11-02T16:05:05.340678+00:00",
+      "action": "edit_phrase",
+      "before": {
+        "text": "alpha beta",
+        "start": 1,
+        "end": 4,
+        "words": [
+          {
+            "text": "alpha",
+            "start": 1,
+            "end": 2
+          },
+          {
+            "text": "beta",
+            "start": 3,
+            "end": 4
+          }
+        ]
+      },
+      "after_text": "edited beta"
+    }
+  ],
+  "review_original_quality": {},
+  "review": {
+    "status": "unreviewed",
+    "reason": "Text edited; listen before approving. Existing anchors retained.",
+    "updated_at": "2026-11-02T16:05:05.340819+00:00"
+  },
+  "reviewed": false,
+  "supplied_text_draft": "alpha beta\ngroup phrase",
+  "version": "broadcast-player-lyrics-1",
+  "title": "Dev8 private smoke fixture",
+  "duration": 60.0,
+  "source_sha256": "8667396ea2c738fda823ef1015b1669bee3c4809e68c237a71e2e2c9aefa59df",
+  "warnings": [],
+  "quality": {
+    "status": "review",
+    "reasons": [
+      {
+        "code": "human_revision",
+        "message": "This human-reviewed revision requires its recording- and revision-bound approval before airing."
+      }
+    ]
+  },
+  "human_review": {
+    "status": "draft",
+    "reason": "Text edited; listen before approving. Existing anchors retained."
+  },
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 4.0,
+      "text": "edited beta",
+      "words": [
+        {
+          "original_text": "alpha",
+          "flags": [
+            "text_corrected_review"
+          ],
+          "text": "edited",
+          "start": 1.0,
+          "end": 2.0
+        },
+        {
+          "original_text": "beta",
+          "flags": [
+            "text_corrected_review"
+          ],
+          "text": "beta",
+          "start": 3.0,
+          "end": 4.0
+        }
+      ]
+    },
+    {
+      "start": 6.0,
+      "end": 9.0,
+      "text": "group phrase",
+      "words": [
+        {
+          "grouped_text": true,
+          "individual_word_boundaries": null,
+          "highlight_intervals": [
+            [
+              6,
+              7
+            ],
+            [
+              8,
+              9
+            ]
+          ],
+          "text": "group phrase",
+          "start": 6.0,
+          "end": 9.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "updated_utc": "2026-10-30T04:02:09.956967+00:00",
+  "status": "one_track_published_other_work_stopped_website_readiness_blocked",
+  "preview": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/held-three-track-pilot-20261030T030745Z/held-songs-review.html",
+  "open_instructions": "Open held-songs-review.html in your own browser; keep the folder with ordinary/, fallout/, and prior_problem/ audio files. Choose a song, press Play, and use PRIORITY/flag/gap jumps. No autoplay.",
+  "summary": [
+    {
+      "title": "Payday Blues",
+      "duration_seconds": 297.9526875,
+      "old_candidate_words": 228,
+      "new_timed_candidate_words": 209,
+      "flagged_words": 64,
+      "automatic_holds": 0,
+      "model_seconds": 180.50121663400205,
+      "peak_rss_gib": 5.230247497558594
+    },
+    {
+      "title": "I Got Mole Rats in My Basement",
+      "duration_seconds": 248.137125,
+      "old_candidate_words": 342,
+      "new_timed_candidate_words": 380,
+      "flagged_words": 126,
+      "automatic_holds": 0,
+      "model_seconds": 210.95259688999795,
+      "peak_rss_gib": 5.350147247314453
+    },
+    {
+      "title": "Nuka-Cola Woman",
+      "duration_seconds": 319.921625,
+      "old_candidate_words": 310,
+      "new_timed_candidate_words": 391,
+      "flagged_words": 142,
+      "automatic_holds": 0,
+      "model_seconds": 244.65727716598485,
+      "peak_rss_gib": 5.388278961181641
+    }
+  ],
+  "findings": [
+    "Payday Blues: short repeated yeah opening and Guitar Solo/ahhh ending are suspect, not automatically held. First Woke30.163s vs old34.183s needs listening; do not use old text as truth.",
+    "I Got Mole Rats in My Basement: opening Mmm, ending repeated oh, and repeated more rats require listening. Both old and new use more rats; title alone is not verified lyric text.",
+    "Nuka-Cola Woman: first0–30s generated unrelated-looking biography (born1992/actress/crown) with repeated sentences. Serious candidate failure; repetition guard missed it and CTC assigned spans anyway. Later output alternates Coca-Cola/Nuka-Cola and has suspect outro filler.",
+    "Zero automatic holds across all three does not mean trustworthy extraction. Current guard requires at least20 tokens and four consecutive copies covering80percent; short filler and some repeated prose escape. No guard changes or phrase deletion made.",
+    "No song is owner-listening-accepted, approved, or published. All words and timings remain candidates. Counts and scores are not accuracy measures.",
+    "Later owner listening verdict supersedes earlier unreviewed status only as recorded in OWNER-LISTENING-CHECKPOINT.json. Candidate bytes and approval flags were not changed."
+  ],
+  "limits_actual": {
+    "calls": 6,
+    "model_seconds": 636.1110906899848,
+    "controller_seconds": 642.9975700569921,
+    "threads": 6,
+    "concurrent_model_jobs": 1,
+    "backend": "CPU FP32",
+    "retries": 0,
+    "max_peak_rss_gib": 5.388278961181641
+  },
+  "model": {
+    "heart_revision": "918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_sha256": "488fd4f16de84438ffc945334278c1b9fb9b7159a806c1080b16111a958c945d",
+    "language": "en",
+    "separation": false,
+    "source_offsets": 0,
+    "manual_cropping": false,
+    "manual_word_corrections": false,
+    "interpolated_timings": false
+  },
+  "validation": {
+    "preview_exact_script": {
+      "passed": true,
+      "assertions": 477191,
+      "word_boundary_checks": 5880,
+      "stable_within_phrase_gaps": 812,
+      "held_checks": 0,
+      "track_switch_seek_pause_end_tested": true,
+      "no_autoplay": true
+    },
+    "source_and_stop_verification": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/held-three-track-pilot-20261030T030745Z/post-run-verification.json",
+    "browser_rendering_listening_verified": false,
+    "prior_browser_file_denial_respected": true
+  },
+  "preservation": {
+    "sources_unchanged": true,
+    "old_website_draft_copies_byte_exact": true,
+    "website_writes": 0,
+    "pilot_appdata_writes": 0,
+    "new_approvals": 0,
+    "model_changes": 0
+  },
+  "installation": {
+    "version": "0.2.4rc11.dev6",
+    "status": "installed_verified",
+    "receipt": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-publication-gate/installation/20261030T031308Z/receipt.json",
+    "protected_json_files_unchanged": 724,
+    "post_install_smoke_passed": true
+  },
+  "blockers": [],
+  "next_step": "Stopped. Future scoped work requires a new user request. No further processing or publishing automatically.",
+  "website_readiness": "BLOCKED",
+  "owner_listening_checkpoint": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/held-three-track-pilot-20261030T030745Z/OWNER-LISTENING-CHECKPOINT.json",
+  "owner_assessments": [
+    {
+      "title": "I Got Mole Rats in My Basement",
+      "text": "Owner accepts words except more rats must be mole rats.",
+      "timing": "Owner accepts alignment throughout tested full-song candidate.",
+      "current_acceptance": "Accepted with seven authorized vocabulary corrections now published; timings unchanged.",
+      "next_step": "Prepare a separate reversible private vocabulary correction with timing preserved, review it, then request explicit publication approval.",
+      "song_id": "d4e2afdaed773a122780ff35f6120458",
+      "source": "/srv/gnbmedia/igotmoleratsinmybasement.mp3",
+      "source_sha256": "605084edbd7c78e6c5f2c15c2bf99c20bc25b6deb6ac70b2c8e9d0cc236c4490",
+      "candidate": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/held-three-track-pilot-20261030T030745Z/fallout/candidate.json",
+      "candidate_sha256": "5cf84b901f469a96607697715c1338c27c54643973a235a08fc04748ef0c7899",
+      "raw_heart_sha256": "17099844370e653ef195e2f0c5303cc2909da69ae2e9f8a242da6a128429b003",
+      "native_alignment_sha256": "701f874f4e89afcb8c208aaa7ed3695a55d48a2a9ced1f0d4d9a25214f8166fb",
+      "published": true,
+      "lyrics_modified_for_checkpoint": false,
+      "owner_feedback_source": "Parent delegated owner listening verdict; checkpoint instruction Sentinel_9ad37ad39d388191b279040a02290407",
+      "publication_receipt": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/mole-rats-approved-publication-20261030T035919Z/publication-receipt.json"
+    },
+    {
+      "title": "Nuka-Cola Woman",
+      "text": "Owner rejects irrelevant biography about the first American woman wearing a crown.",
+      "timing": "CTC spans do not validate that text.",
+      "current_acceptance": "Rejected; not usable for publication.",
+      "next_step": "Investigate bad transcription and guard false negatives separately; no automatic retry or alignment of rejected prose.",
+      "song_id": "6abd4f3c376fca8a07fc9e0f1c6b133c",
+      "source": "/srv/gnbmedia/nuka-cola_woman.mp3",
+      "source_sha256": "efdcfed5c7dffa8e398c3e36179f559fb712908a55226115e42d23c3334c88bb",
+      "candidate": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/held-three-track-pilot-20261030T030745Z/prior_problem/candidate.json",
+      "candidate_sha256": "c59fdf08e2e7471e4fa4db9a7db691230fae91a7995edd4d6e39441e2a1e5be8",
+      "raw_heart_sha256": "76e9fa62f2f02dda7c3e365faf6ba5a4f021287b7d8feba24f4030c290383767",
+      "native_alignment_sha256": "d4cffca566fc9a46eb5d5beee350fc079ae199b5bbf8db1f485a3f939d5654cf",
+      "published": false,
+      "lyrics_modified_for_checkpoint": false,
+      "owner_feedback_source": "Parent delegated owner listening verdict; checkpoint instruction Sentinel_9ad37ad39d388191b279040a02290407"
+    },
+    {
+      "title": "Payday Blues",
+      "text": "Owner says words are right.",
+      "timing": "Rejected opening: lyrics begin during instrumental intro; vocals begin several seconds later. Exact onset unknown.",
+      "current_acceptance": "Text accepted; opening timing not accepted.",
+      "next_step": "After establishing the actual vocal onset, propose a bounded opening-only alignment repair. Do not apply a global shift.",
+      "song_id": "9811d5885ff86de978f97d10cbe5262e",
+      "source": "/srv/gnbmedia/payday_blues.mp3",
+      "source_sha256": "97fc1a9ca4f63106af534c916c4efede286787f809e5073c8525a38b4d14d62c",
+      "candidate": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/held-three-track-pilot-20261030T030745Z/ordinary/candidate.json",
+      "candidate_sha256": "2314afe8fdf80685abc847e197c772010c9bf040e82df5add5ca5f7706d8f8bd",
+      "raw_heart_sha256": "7d4776fafb0a7db7c56f75b888a6a497370e3f8890b8062651992024f7084943",
+      "native_alignment_sha256": "0e0338e2b65ee3be33c0e3fcddb934e52f73d55150f4b1766fc86c4396c4e6a1",
+      "published": false,
+      "lyrics_modified_for_checkpoint": false,
+      "owner_feedback_source": "Parent delegated owner listening verdict; checkpoint instruction Sentinel_9ad37ad39d388191b279040a02290407"
+    }
+  ],
+  "latest_completed_track": {
+    "recorded_utc": "2026-10-30T04:02:09.956967+00:00",
+    "status": "COMPLETED_PUBLISHED_VERIFIED",
+    "song_id": "d4e2afdaed773a122780ff35f6120458",
+    "title": "I Got Mole Rats in My Basement",
+    "source_sha256": "605084edbd7c78e6c5f2c15c2bf99c20bc25b6deb6ac70b2c8e9d0cc236c4490",
+    "approval_message_id": "Sentinel_6fbc43fa815481918e9025c8a24108e8",
+    "corrections": 7,
+    "words": 380,
+    "lines": 53,
+    "preserved_word_metadata_and_native_times": true,
+    "highlight_intervals_preserved": 380,
+    "review_windows_retained": 126,
+    "more_whiskey_unchanged": true,
+    "unrelated_lyric_records_unchanged": 259,
+    "public_endpoint": {
+      "url": "https://goodneighborblues.com/radio/lyrics?song=d4e2afdaed773a122780ff35f6120458",
+      "http_status": 200,
+      "bytes": 85449,
+      "seconds": 0.029,
+      "redirects": 0
+    },
+    "exact_public_payload_verified": true,
+    "public_payload_sha256": "78e4093ba54b557f8a04ef96edda6562f45357efd3b7b87464dfbbc230d10926",
+    "backup_directory": "/root/gnb-mole-rats-publication-backups/20261030T040032Z-9ff38b84",
+    "rollback_script": "/root/gnb-mole-rats-publication-backups/20261030T040032Z-9ff38b84/rollback.py",
+    "changed_paths": [
+      "/home/goodneighborblues/releases/grand-opening-20261019/private/lyrics/drafts/d4e2afdaed773a122780ff35f6120458.json",
+      "/home/goodneighborblues/releases/grand-opening-20261019/private/lyrics/published/d4e2afdaed773a122780ff35f6120458.json"
+    ],
+    "receipt": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/mole-rats-approved-publication-20261030T035919Z/publication-receipt.json",
+    "new_model_calls": 0,
+    "new_alignment_calls": 0,
+    "radio_queue_changes": 0,
+    "overall_website_readiness": "BLOCKED",
+    "live_stream_audible_sync_verified": false,
+    "scope_complete_no_further_work_started": true
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "checked_utc": "2026-10-30T02:31:26.894274+00:00",
+  "song": "Green Glow in the Sky",
+  "run": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/user-data-plague-radio/lyrics-review/697a215faf3942bc70874b390d5f0261ad19a7179f0fe202b7795481bf77e2e7/runs/60550eaba78d4530a2b72d1cfcc1aa8d",
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0022-green-glow-in-the-sky.mp3",
+  "source_sha256": "697a215faf3942bc70874b390d5f0261ad19a7179f0fe202b7795481bf77e2e7",
+  "station_original_same_bytes": true,
+  "decoded_duration_seconds": 221.28325,
+  "language_mode": "Explicit English conditioning: language=en, task=transcribe; not automatic detection. Language context does not restrict generated tokens to English.",
+  "control_token_ids": {
+    "en": 50259,
+    "ko": 50264,
+    "transcribe": 50359
+  },
+  "settings": {
+    "max_new_tokens": 256,
+    "num_beams": 2,
+    "language": "en",
+    "task": "transcribe",
+    "condition_on_prev_tokens": false,
+    "temperature": 0.0,
+    "return_timestamps": true,
+    "compression_ratio_threshold": 1.8,
+    "logprob_threshold": -1.0,
+    "no_speech_threshold": 0.4,
+    "use_cache": true
+  },
+  "settings_match_successful_MacCready": true,
+  "model_revision": "918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+  "model_weights_sha256": "9e09145b687c26330da96ad2d7ca1fe542d46247700a43a3156b924a6b6e6a07",
+  "korean_passage": {
+    "original_window_seconds": [
+      0,
+      30
+    ],
+    "raw_text": "모든 걸 잊지 못해 널 잊지 못해 널 잊지 못해 널 잊지 못해 널 잊지 못해 널 잊지 못해 널 잊지 못해 널 잊지 못해 널 잊지 못해 널 잊지 못해 널 잊지 못해 널 잊지 못해 널 잊지 못해 널",
+    "repeat_pattern": "잊지 못해 널",
+    "copies": 13
+  },
+  "held_windows": [
+    {
+      "start": 0.0,
+      "end": 30.0,
+      "pattern": "잊지 못해 널",
+      "copies": 13
+    },
+    {
+      "start": 30.0,
+      "end": 60.0,
+      "pattern": "mm",
+      "copies": 69
+    },
+    {
+      "start": 60.0,
+      "end": 90.0,
+      "pattern": "oh",
+      "copies": 86
+    },
+    {
+      "start": 90.0,
+      "end": 120.0,
+      "pattern": "oh",
+      "copies": 91
+    },
+    {
+      "start": 120.0,
+      "end": 150.0,
+      "pattern": "oh",
+      "copies": 82
+    },
+    {
+      "start": 150.0,
+      "end": 180.0,
+      "pattern": "oh",
+      "copies": 84
+    },
+    {
+      "start": 180.0,
+      "end": 210.0,
+      "pattern": "mm",
+      "copies": 128
+    }
+  ],
+  "unheld_suspicious_tail": {
+    "original_window_seconds": [
+      210,
+      221.28
+    ],
+    "text": " Thank you for listening! Please leave a like if you enjoyed this video, and don't forget to subscribe!➨➨➨",
+    "ctc_word_entries": 18,
+    "meaning": "Non-repetitive promotional text escaped repetition-only hold; alignment is not accuracy evidence."
+  },
+  "signal_check": {
+    "sample_original_seconds": [
+      0,
+      30
+    ],
+    "left_rms_dbfs": -19.422629058528106,
+    "right_rms_dbfs": -19.403197065417586,
+    "mono_job_rms_dbfs": -19.51220933175509,
+    "mono_peak_dbfs": -2.89984723250745,
+    "channel_correlation": 0.9547884520511001,
+    "scope": "Signal presence/downmix diagnostic only; not vocal or instrumental identification."
+  },
+  "vocal_or_instrumental_truth": "Unknown from metadata/saved model output. No trusted embedded reference; owner has not identified an audible vocal window. Signal is present, with no gross stereo-to-mono cancellation in 0-30 seconds.",
+  "user_job_model_calls": 2,
+  "heart_wall_seconds": 356.94244292299845,
+  "ctc_wall_seconds": 12.873342951992527,
+  "job_wall_seconds": 371.969708101009,
+  "workers_stopped_in_receipt": true,
+  "locks_released_in_receipt": true,
+  "agent_new_model_calls": 0,
+  "app_edits_or_publication": false,
+  "assessment": "Not a usable transcription. Guard caught repetition but did not recognize correct lyrics or reject all hallucinations.",
+  "smallest_next_test_proposal": {
+    "status": "proposal only, no run authorized/executed",
+    "first_requirement": "Owner identifies one 20-30 second passage with clearly audible vocals and a few reference words; inspect original versus decoded audio there.",
+    "test": "One isolated Heart CPU call on that exact 30-second original-timeline crop, same explicit English settings, six threads, one job, hard120seconds. Compare with matching saved full-song region. No CTC unless text is plausible and reviewed; no whole-song rerun, publication or replacement of Studio draft.",
+    "limits": "Tests short-input context as a separate variable, not a proven fix. Resetting language adds nothing because English was already requested."
+  }
+}

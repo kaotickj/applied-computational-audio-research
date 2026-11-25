@@ -1,0 +1,106 @@
+{
+  "updated_utc": "2026-10-30T03:54:14.030227+00:00",
+  "state": "STOPPED_BY_OWNER",
+  "website_readiness": "BLOCKED",
+  "blocker": "Reliable singalong text and timing are core website requirements and are not yet dependable across songs. Owner explicitly calls this a bar to website readiness.",
+  "owner_checkpoint_message": "Sentinel_9ad37ad39d388191b279040a02290407",
+  "pilot_owner_assessments": [
+    {
+      "title": "I Got Mole Rats in My Basement",
+      "text": "Owner accepts words except more rats must be mole rats.",
+      "timing": "Owner accepts alignment throughout tested full-song candidate.",
+      "current_acceptance": "Words/timing accepted with one specified vocabulary correction outstanding; correction NOT applied.",
+      "next_step": "Prepare a separate reversible private vocabulary correction with timing preserved, review it, then request explicit publication approval.",
+      "song_id": "d4e2afdaed773a122780ff35f6120458",
+      "source": "/srv/gnbmedia/igotmoleratsinmybasement.mp3",
+      "source_sha256": "605084edbd7c78e6c5f2c15c2bf99c20bc25b6deb6ac70b2c8e9d0cc236c4490",
+      "candidate": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/held-three-track-pilot-20261030T030745Z/fallout/candidate.json",
+      "candidate_sha256": "5cf84b901f469a96607697715c1338c27c54643973a235a08fc04748ef0c7899",
+      "raw_heart_sha256": "17099844370e653ef195e2f0c5303cc2909da69ae2e9f8a242da6a128429b003",
+      "native_alignment_sha256": "701f874f4e89afcb8c208aaa7ed3695a55d48a2a9ced1f0d4d9a25214f8166fb",
+      "published": false,
+      "lyrics_modified_for_checkpoint": false,
+      "owner_feedback_source": "Parent delegated owner listening verdict; checkpoint instruction Sentinel_9ad37ad39d388191b279040a02290407"
+    },
+    {
+      "title": "Nuka-Cola Woman",
+      "text": "Owner rejects irrelevant biography about the first American woman wearing a crown.",
+      "timing": "CTC spans do not validate that text.",
+      "current_acceptance": "Rejected; not usable for publication.",
+      "next_step": "Investigate bad transcription and guard false negatives separately; no automatic retry or alignment of rejected prose.",
+      "song_id": "6abd4f3c376fca8a07fc9e0f1c6b133c",
+      "source": "/srv/gnbmedia/nuka-cola_woman.mp3",
+      "source_sha256": "efdcfed5c7dffa8e398c3e36179f559fb712908a55226115e42d23c3334c88bb",
+      "candidate": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/held-three-track-pilot-20261030T030745Z/prior_problem/candidate.json",
+      "candidate_sha256": "c59fdf08e2e7471e4fa4db9a7db691230fae91a7995edd4d6e39441e2a1e5be8",
+      "raw_heart_sha256": "76e9fa62f2f02dda7c3e365faf6ba5a4f021287b7d8feba24f4030c290383767",
+      "native_alignment_sha256": "d4cffca566fc9a46eb5d5beee350fc079ae199b5bbf8db1f485a3f939d5654cf",
+      "published": false,
+      "lyrics_modified_for_checkpoint": false,
+      "owner_feedback_source": "Parent delegated owner listening verdict; checkpoint instruction Sentinel_9ad37ad39d388191b279040a02290407"
+    },
+    {
+      "title": "Payday Blues",
+      "text": "Owner says words are right.",
+      "timing": "Rejected opening: lyrics begin during instrumental intro; vocals begin several seconds later. Exact onset unknown.",
+      "current_acceptance": "Text accepted; opening timing not accepted.",
+      "next_step": "After establishing the actual vocal onset, propose a bounded opening-only alignment repair. Do not apply a global shift.",
+      "song_id": "9811d5885ff86de978f97d10cbe5262e",
+      "source": "/srv/gnbmedia/payday_blues.mp3",
+      "source_sha256": "97fc1a9ca4f63106af534c916c4efede286787f809e5073c8525a38b4d14d62c",
+      "candidate": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/held-three-track-pilot-20261030T030745Z/ordinary/candidate.json",
+      "candidate_sha256": "2314afe8fdf80685abc847e197c772010c9bf040e82df5add5ca5f7706d8f8bd",
+      "raw_heart_sha256": "7d4776fafb0a7db7c56f75b888a6a497370e3f8890b8062651992024f7084943",
+      "native_alignment_sha256": "0e0338e2b65ee3be33c0e3fcddb934e52f73d55150f4b1766fc86c4396c4e6a1",
+      "published": false,
+      "lyrics_modified_for_checkpoint": false,
+      "owner_feedback_source": "Parent delegated owner listening verdict; checkpoint instruction Sentinel_9ad37ad39d388191b279040a02290407"
+    }
+  ],
+  "all_three_pilot_tracks_unpublished": true,
+  "no_new_model_calls_or_lyric_edits": true,
+  "installed_studio": {
+    "version": "0.2.4rc11.dev6",
+    "publication_gate": "Installed and software/packaged/encoded-fixture tested. Exact-track current approved local revision required.",
+    "acceptance_limit": "End-to-end owner recording acceptance after dev6 remains unverified. Safeguards prevent unapproved output; they do not establish recognition accuracy.",
+    "settings_and_lyric_json_files_preserved_at_install": 724,
+    "receipt": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-publication-gate/installation/20261030T031308Z/receipt.json"
+  },
+  "parked_failures": [
+    {
+      "title": "Green Glow in the Sky",
+      "source_sha256": "697a215faf3942bc70874b390d5f0261ad19a7179f0fe202b7795481bf77e2e7",
+      "assessment": "Every tried model failed to supply actual lyrics according to owner. Heart produced Korean repetition and promotional like/subscribe boilerplate despite forced English. This is not a diagnosis that the song is instrumental.",
+      "action": "Parked; no new experiments."
+    },
+    {
+      "title": "Radioactive Rain",
+      "assessment": "Heart produced19 sunshine repetitions in30seconds; failed extraction. Preserve distinct source/job provenance.",
+      "action": "Parked; no new experiments."
+    }
+  ],
+  "owner_reported_successful_studio_cases": [
+    {
+      "title": "One More Shot — MacCready’s Story",
+      "assessment": "Owner reports successful extraction and alignment. Distinct from One More Shot of Goodbye and its60second Bartender18.57s sample."
+    },
+    {
+      "title": "Under the Lights of Diamond City",
+      "assessment": "Owner reports flawless extraction; full timing acceptance was not explicitly claimed. Distinct from Diamond City Blues."
+    },
+    {
+      "title": "The Man I Left Behind — Hancock’s Story",
+      "assessment": "Two owner-reported name errors: Anker→Hancock and Sangkai→Hancock. Intentional3.14second pause after Yeah. Do not label flawless or change draft automatically."
+    }
+  ],
+  "next_steps_not_started": [
+    "After establishing the actual vocal onset, propose a bounded opening-only alignment repair. Do not apply a global shift.",
+    "Prepare a separate reversible private vocabulary correction with timing preserved, review it, then request explicit publication approval.",
+    "Investigate bad transcription and guard false negatives separately; no automatic retry or alignment of rejected prose."
+  ],
+  "preservation": "All audio, original raw outputs, prior previews, timings, drafts, publications and model files preserved. Earlier accepted Murkwater/Whiskey publication unchanged. Published/processed workflow status must never be treated as accuracy validation.",
+  "stop_verification": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/held-three-track-pilot-20261030T030745Z/stop-checkpoint-verification.json",
+  "task_owned_workers_running": false,
+  "task_locks_held": false,
+  "no_bulk_approval_or_publication": true
+}

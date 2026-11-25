@@ -1,0 +1,223 @@
+LYRICS RESEARCH HANDOFF — 2026-11-01
+
+STATE: PAUSED after read-only assessment. Resume only when parent explicitly returns
+to lyrics after server/security work. No model calls, downloads, installations,
+website/app/lyric changes, playback, GPU probes or permission changes in this task.
+Only this assessment directory and an appended resume note were written.
+Website singalong readiness remains BLOCKED; no blanket approval of held songs.
+
+MAIN FINDING
+This is a pipeline reliability problem with separable recognition, vocal-presence,
+alignment, review and delivery failures. Heart has useful successes but also severe
+failures. CTC can align false text to music. A repetition hold protects some output,
+but does not establish correct transcription. Owner-corrected successful examples
+must not be reported as fully automatic model accuracy.
+
+CURRENT INSTALLED STACK (read from source, installed worker, settings and metadata)
+Launcher ~/.local/opt/plague-radio/bin/plagues-broadcast-station resolves to
+~/.local/opt/plague-radio/releases/0.2.4rc11.dev6-publication/PlaguesBroadcastStation.
+Matching recovered source: /home/kaotickj/Recovered-Projects-20261027/broadcast
+Source modules: src/gnb_player/review_core.py, review_worker.py, review_backend.py,
+review_repetition.py, review_dialog.py, lyric_review.py, lyrics.py and stage.py.
+Release manifest bundle SHA256:
+edbd3438d0d9c7967a1cbd202b7d2a79fce43f49ad6f5a07fdfd57caae1b609c.
+Installed standalone worker/backend/repetition source hashes match recovered source.
+User data: /home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/user-data-plague-radio.
+
+Review-assisted extraction is HeartMuLa/HeartTranscriptor-oss, pinned revision
+918f88917c17489c1f8dbae0165cd1019c4d5cd3, not generic Whisper large-v3.
+Actual model directory is this task's lyrics-experiment-20261029/models/
+HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3.
+3,055,544,304-byte unquantized weights SHA256:
+9e09145b687c26330da96ad2d7ca1fe542d46247700a43a3156b924a6b6e6a07.
+Architecture WhisperForConditionalGeneration. Runtime /opt/gnb-reading-voice/bin/python,
+Python3.13.5, torch2.10.0+rocm7.1, transformers4.57.3. Worker explicitly uses CPU FP32,
+eager attention, six intra-op threads, one inter-op thread; ROCm package does NOT mean
+GPU execution. models-current.json contains newly computed weights/config hashes.
+No current lyrics-review-runtime.json override found.
+
+Audio is original mixture decoded to mono16kHz PCM. No separation in this path.
+Generation: max_new_tokens256, beams2, English/transcribe explicitly forced,
+condition_on_prev_tokens=false, temperature0, timestamps=true,
+compression_ratio_threshold1.8, logprob_threshold-1, no_speech_threshold0.4,
+use_cache=true. No track-vocabulary prompt by default. Raw tokens are saved first.
+Native decoder regions are coarse, often about30s. These are not precise vocal windows.
+Installed Transformers fallback can retain the final failed attempt with scalar
+temperature0; those thresholds are not equivalent to a hard output rejection.
+Compact saved segments lack no_speech/average-logprob diagnostics, limiting retrospective
+confidence analysis. Do not infer those scores from text or invent them.
+
+Alignment uses torchaudio WAV2VEC2_ASR_BASE_960H, CPU FP32, six threads, installed
+/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth,377,664,473 bytes,
+SHA256488fd4f16de84438ffc945334278c1b9fb9b7159a806c1080b16111a958c945d.
+Runtime /home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python:
+torch2.8.0+cpu,torchaudio2.8.0+cpu,transformers4.57.6,demucs4.0.1,
+faster-whisper1.2.1,ctranslate2 4.8.3. Native20ms CTC frame timings,20s emission
+chunks with1s margins, forced alignment within coarse Heart regions. No independent
+vocal-onset detector and no native word interpolation. Correct text still requires
+appropriate audio windows; forcing a transcript through an intro can produce bad onset.
+
+Worker serializes with a private lock plus /run/lock/gnb-ai-gpu.lock, checks at least
+12GiB available RAM, caps peak child RSS at10GiB and whole job480s, track max900s.
+Heart reserves45s for alignment; alignment maximum120s. Offline, no network downloads.
+
+LEGACY PATH IS DIFFERENT
+Saved settings still expose legacy large-v3 extraction: CPUthreads2,use_gpu=true,
+separate_vocals=false,reuse_recognition=true,auto_review=true,English/transcribe.
+These are not Heart-review worker settings. Saved use_gpu alone is not backend proof.
+Legacy models include CT2 large-v3,medium.en,small.en; optional HTDemucs;
+and whisper.cpp Vulkan ggml-large-v3-q5_0.bin. Prior actual Vulkan log confirms
+AMD Radeon RX7600XT(RADV NAVI33), Vulkan0. Historical executable:
+/home/kaotickj/Recovery-Batch-3/opt/gnb-whisper-vulkan-src/build/bin/whisper-cli.
+Do not route a comparison through this workflow without explicitly labeling it.
+HTDemucs local safetensors SHA25635c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038.
+The original30–60s Smoky Blues test used12.842s CPU separation then3.011s Vulkan
+Whisper and still hallucinated 'Thank you.' Separation alone is not a demonstrated fix.
+Receipt: live-radio-diagnostic-20261029/next-quality-pilot/run-20261029T200720Z/receipt.json.
+
+CURRENT HARDWARE/ACCESS VERSUS HISTORICAL NOTES
+Fresh read-only host snapshot: Ryzen5 5600X6cores/12threads; MemTotal49,261,776KiB,
+MemAvailable43,362,604KiB; GPU vendor1002/device7480,VRAM17,163,091,968 bytes.
+Current effective groups INCLUDE render and video. /dev/kfd and renderD128 are
+root:render0660 and readable/writable by kaotickj; shared lock root:video0660 is
+also accessible. Thus old permission-denied notes are not the current access state.
+We made no access changes or GPU calls. Historical Heart ROCm tiny tensor test passed,
+then generation segfaulted139; compatibility remains unresolved, not solved by access.
+No Studio/Heart/CTC/WhisperCLI/llama-server processes matched the bounded host check;
+this is not a claim that every possible model runtime or other worker is idle.
+Exact snapshot: host-readonly-inventory.json. Recheck before any later computation.
+
+Additional current files: /srv/ai/models/transcription/qwen3-asr-0.6b (1,876,091,704
+weight bytes),qwen3-asr-1.7b (4,698,521,512 total weight bytes), and
+qwen3-forced-aligner-0.6b (1,835,544,544 weight bytes). They were already present;
+this task did not download them. Configs name Qwen3ASRForConditionalGeneration,
+BF16. Old experiment inventory 'planned/not downloaded' is stale for file presence.
+Exact acquisition revision, publisher checksum match, compatible local ASR runtime,
+and prior load/quality evidence were NOT established by this bounded inventory.
+Do not describe them as loading-tested or assume existing Transformers supports them.
+No inventory files outside this assessment were altered.
+
+REVIEW AND PUBLICATION
+Embedded USLT/SYLT/lyric tags checked first; provenance remains unverified, and
+ignoring existing tags/probe errors before generation is explicit. Old generated
+tags are not trusted lyrics. Bracketed directions removed only from alignment copy.
+Instrumental designation explicitly supplied by operator bypasses generation;
+unknown tracks are not automatically classified. Draft/editor preview can show
+unapproved material but broadcast output and saved recordings in dev6 require
+valid human approval of exact media hash and current document revision. Unresolved
+holds, unsaved edits, stale approval and wrong-track records cannot authorize output.
+A separate new draft can preserve a previous valid approved version. Local Studio
+approval is separate from website publication; no implicit sync.
+Software/package/encoded-output safeguards were tested previously; owner acceptance
+of post-dev6 recording behavior is not established. Safeguards do not fix recognition.
+
+Current repeat guard: >=20 tokens, repeated pattern1–12tokens, >=4 consecutive
+copies covering >=80% of the decoder region. Held region skips CTC unless operator
+deliberately requests alignment. Short fillers and nonrepetitive unrelated prose
+can escape. Genuine repeated refrains/humming can be flagged; no phrase blacklist.
+Review hints include mean character posterior<0.2, word span>2s, decoder edges,
+question fragments; >=1s gaps supply advisory jumps. Low CTC score is alignment
+uncertainty, not an error probability or instrumental detector.
+Text edits preserve existing timings when token counts match; changed counts may
+use grouped supported intervals rather than fabricated individual word boundaries.
+Manual edits require review again. Timing preview is driven by audio currentTime,
+with intentional gaps/intervals, seeking, pausing and text visibility handled separately.
+
+REFERENCE CORPUS / EVIDENCE
+reference-corpus.json records exact source and candidate paths, fresh SHA256 checks,
+scope/limitations and current local approval validation. All ten source audio hashes
+match previous records. Murkwater final candidate and Mole Rats corrected publication
+candidate remain intact. MacCready and Under Lights approved documents validate against
+current exact audio and revision using Studio's pure validator (365/300 word objects).
+
+Murkwater Blues: full owner-accepted words/displayed timing after manual corrections,
+manual opening crop12.5s, owner-accepted Told14.223s and grouped phrase intervals.
+I Got Mole Rats in My Basement: full owner-accepted, seven more->mole corrections,
+native timings/126review windows retained. Published Oct30, not re-published/rechecked
+over network today. Historical completion receipt preserved.
+MacCready's Story: owner in-app success, later proper-name edit and re-alignment.
+Under the Lights of Diamond City: owner says extraction flawless, current local
+approval valid; independent manually annotated word boundaries still absent.
+One More Shot of Goodbye: DISTINCT song, only0–60s accepted after stray-tend removal
+and owner Bartender18.57s correction. Never replace full-song records with this sample.
+
+Green Glow: forced-English Heart produced Korean loop followed by held mm/oh passages;
+nonrepetitive promotional outro escaped,18words aligned. Owner says no actual lyrics
+in attempted outputs. Old Whisper thank-you strings and new boilerplate are different
+artifacts. No trustworthy lyric reference or labeled vocal windows yet.
+Nuka-Cola Woman: irrelevant first-region biography, zero repetition holds, owner rejected.
+Payday: owner accepts words but first lyric starts in instrumental intro; exact actual
+onset unknown. Candidate30.163s and old34.183s are outputs, neither is ground truth.
+Radioactive Rain supplemental failure: Heart first30s19sunshine repetitions, same
+settings as successful MacCready, not evidence of a user-side runtime mistake.
+Smoky Blues and When the Saxophone Cries: owner-confirmed instrumentals; Heart generated
+82/51 oh tokens on30s samples. Sax preview was blank because the known-instrumental
+label withheld text, not because the recognizer detected no vocals.
+Vocabulary experiment previously used supported prompt_ids with Murkwater/Mirelurk;
+mixed gains plus regression on ordinary Built me a fence control. Not default.
+
+Existing held-three-track receipts record Heart+CTC model seconds (load included):
+Payday180.501,Mole Rats210.953,Nuka-Cola244.657; full job182.660/213.157/246.993s.
+Peak child RSS5.23/5.35/5.39GiB respectively. These are historical measurements,
+not a new run and not maximum concurrent whole-process-tree memory measurements.
+
+PROPOSED BOUNDED BENCHMARK — NOT EXECUTION AUTHORIZATION
+First freeze hash-linked references and score saved raw outputs against accepted
+text without rerunning models. Keep raw outputs, corrected owner references, source
+audio, crop offsets and displayed/grouped intervals separate. Manually annotate small
+independent timing windows; accepted CTC timestamps are not independent timing gold.
+Unknown Green Glow/Nuka lyrics and Payday vocal onset require listening/reference
+work before accuracy can be scored. Unintelligible regions stay uncertain.
+
+Recognition metrics: fixed declared case/punctuation/contraction normalization;
+WER=(substitutions+deletions+insertions)/reference words, with counts and per-track
+results; CER and exact fictional-name errors separately. No WER on empty instrumental
+reference: use hallucinated lexical words/minute, nonempty-clip rate, and separate
+vocalization-token rate. Record raw model output AND post-guard/display outcomes.
+Don't count an owner-supplied instrumental label as automatic detector accuracy.
+
+Timing metrics using fixed human text: signed/absolute vocal onset error; median/p90
+native word-boundary error on independently annotated anchors; coverage within
+200/500ms; missing words; highlight overlap seconds inside confirmed instrumental
+intervals. Report grouped boundaries separately; don't score invented internal word
+times. Separate audio-file timing from live stream buffering and browser clock delay.
+
+Review metrics: corrected words per100, active human minutes per audio minute,
+replayed duration, accepted/rejected hint counts, unflagged errors found by sampled
+audits, and completion/abstention coverage. No result that hides all lyrics can win:
+include quiet/sparse-vocal positives with confirmed words, legitimate humming/refrains,
+known-instrumental negatives and delayed-onset cases.
+Performance: wall time including load, real-time factor, backend/device/dtype,
+threads, model/weight/runtime revisions, peakRSS/VRAM, timeout/crash/abstention counts.
+Timeout is incomplete, never an empty correct result. Avoid claiming full-song or
+population accuracy from a few clips.
+
+After explicit resumption, candidate phase A: three locked30s clips (ordinary or
+quiet-vocal positive, fictional-name positive, known instrumental), one Heart and
+one alternative per clip, at most6 ASR calls/8min total, one job/six CPU threads.
+Choose alternative only after research and existing-runtime compatibility evidence;
+present Qwen files are a candidate, not a proven replacement. Fresh paired baseline
+needed if saved full-song inputs/context differ. No alignment calls in this phase.
+Candidate phase B, separately authorized: three fixed-transcript timing cases,
+two alignments each (full available intro versus evidence-selected vocal crop),
+at most6calls/8min. Offset restored once; crop boundaries chosen before output review,
+not tuned to force known onsets. Include held-out clips/tracks in later validation,
+especially Green Glow/Nuka once references exist. Any separation/vocabulary change
+is its own paired intervention, not bundled with model replacement. Stop at cap.
+
+TEAM / NEXT IMPLEMENTATION PHASE
+A small team is useful for parallel read-only literature/runtime evaluation and
+reference/metric review; one accountable integration/evaluation owner should control
+the corpus, serial model queue and release decisions. Do not run competing benchmark
+agents on this host or produce unrelated standalone previews as the final product.
+The later implementation target is one shared, provenance-preserving pipeline for
+website and Studio, with compatible approved interval output. Research should select
+the next test; it cannot establish that YouTube's captioning approach or generic ASR
+will meet lyric transcription and word-highlighting requirements on these recordings.
+
+NEXT GATES / LIMITS
+Wait for server/security completion and parent's explicit lyrics resumption.
+Freeze missing references and independent timing anchors. Resolve candidate runtime
+and pinned provenance before evaluating new models. Historical Heart GPU crash remains
+unresolved; current device access is not a compatibility guarantee. No further actions
+are scheduled. This assessment started no model/worker/service and holds no job lock.

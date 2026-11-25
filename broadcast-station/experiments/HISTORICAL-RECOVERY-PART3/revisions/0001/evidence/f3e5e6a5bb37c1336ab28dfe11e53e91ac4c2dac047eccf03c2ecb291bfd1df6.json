@@ -1,0 +1,67 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0021-nobody-knows-about-me-cares-and-nobody-cares-about-me-nose.mp3",
+  "source_sha256": "7af7d12beed49681f9d88327c25a5e3c852f3de7ea358267ec5fb47e9191bbc8",
+  "title": "Nobody Knows About Me Cares and Nobody Cares About Me Nose",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/user-data-plague-radio/lyrics-review-model.lock",
+  "reference_text": "He orders something amber and",
+  "reference_original": "He orders something amber and",
+  "embedded": {
+    "checked_at": "2026-11-02T05:42:17.764723+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "media_library_path": "/home/kaotickj/.local/opt/plague-radio/releases/0.2.4rc11.dev8-auto/_internal",
+  "alignment_windows": [
+    {
+      "start": 27.76,
+      "end": 33.760000000000005,
+      "text": "He orders something amber and",
+      "evidence": {
+        "kind": "operator_selected",
+        "source": "Selected existing phrase with up to two seconds of context; not a first-word onset estimate."
+      }
+    }
+  ],
+  "alignment_source": "draft_passage",
+  "replacement_scope": "selected_passage",
+  "replaces_revision": "f682c95dd8874e7eda430a94b42d178ff7f229bcef6b12e82be86058dbb9e90c",
+  "passage_scope": {
+    "version": "selected-passage-alignment-1",
+    "cue_index": 2,
+    "cue_start": 29.76,
+    "cue_end": 31.76,
+    "start": 27.76,
+    "end": 33.760000000000005,
+    "replacement_start": 27.84,
+    "replacement_end": 33.04,
+    "source_sha256": "7af7d12beed49681f9d88327c25a5e3c852f3de7ea358267ec5fb47e9191bbc8",
+    "duration": 479.921625,
+    "reference_sha256": "a9acdf3c3d8fb5bbdbc79aaa08ca7ec18694b0d8d3e769a7428ad5d04ec4f6d6",
+    "document_state": "e47b4604400334b004b94767158181c9aed3307910b3a2e5199899552e8878eb"
+  },
+  "repeat_override": false,
+  "recognition_policy": {
+    "automatic_vocabulary_injection": false,
+    "context": "",
+    "track_title_used_as_prompt": false,
+    "policy": "audio_only_v1"
+  },
+  "wav": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/user-data-plague-radio/lyrics-review/7af7d12beed49681f9d88327c25a5e3c852f3de7ea358267ec5fb47e9191bbc8/runs/215a56c1d3d346ceabc8117130a488f3/audio.wav",
+  "decoded_duration": 479.921625
+}

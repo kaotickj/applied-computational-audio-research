@@ -1,0 +1,58 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-approval-dev10/package-smoke/fixture.wav",
+  "source_sha256": "8667396ea2c738fda823ef1015b1669bee3c4809e68c237a71e2e2c9aefa59df",
+  "title": "Dev8 private smoke fixture",
+  "mode": "extract",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-approval-dev10/package-smoke/state/lyrics-review-model.lock",
+  "reference_text": "Good words",
+  "reference_original": "",
+  "embedded": {
+    "kind": "no_embedded_lyrics",
+    "text": "",
+    "tags": {},
+    "trusted": false
+  },
+  "media_library_path": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-approval-dev10/package-smoke-harness/_internal",
+  "repeat_override": false,
+  "recognition_policy": {
+    "automatic_vocabulary_injection": false,
+    "context": "",
+    "track_title_used_as_prompt": false,
+    "policy": "audio_only_v1"
+  },
+  "decoded_duration": 60,
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 60,
+      "text": "Good words",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Automatic contiguous ASR processing window, not a verified vocal region."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 60,
+      "text": "Good words",
+      "raw_text": "Good words",
+      "flags": []
+    }
+  ]
+}

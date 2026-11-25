@@ -1,0 +1,90 @@
+{
+  "stage": "Qwen0.6B recognition/context and independent fixed-text alignment",
+  "started_utc": "2026-11-02T00:16:42.658403+00:00",
+  "maximum_model_calls": 6,
+  "maximum_model_seconds": 480,
+  "threads": 6,
+  "backend": "CPU FP32",
+  "calls": [
+    {
+      "name": "murkwater-qwen",
+      "limit_seconds": 120,
+      "argv": [
+        "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+        "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-b-alternative/qwen_once.py",
+        "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-b-alternative/murkwater-qwen/request.json"
+      ],
+      "status": "completed",
+      "pid": 137296,
+      "elapsed_seconds": 12.618957822000084,
+      "peak_rss_kib": 5284188,
+      "exit_code": 0,
+      "worker_stopped": true
+    },
+    {
+      "name": "instrumental-qwen",
+      "limit_seconds": 120,
+      "argv": [
+        "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+        "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-b-alternative/qwen_once.py",
+        "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-b-alternative/instrumental-qwen/request.json"
+      ],
+      "status": "completed",
+      "pid": 137385,
+      "elapsed_seconds": 9.027096120000351,
+      "peak_rss_kib": 6076324,
+      "exit_code": 0,
+      "worker_stopped": true
+    },
+    {
+      "name": "murkwater-context-qwen",
+      "limit_seconds": 120,
+      "argv": [
+        "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+        "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-b-alternative/qwen_once.py",
+        "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-b-alternative/murkwater-context-qwen/request.json"
+      ],
+      "status": "completed",
+      "pid": 137515,
+      "elapsed_seconds": 12.227722286999779,
+      "peak_rss_kib": 5595944,
+      "exit_code": 0,
+      "worker_stopped": true
+    }
+  ],
+  "preserve_originals": true,
+  "publication": false,
+  "model_revision": "918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+  "precheck": {
+    "memory_kib": {
+      "MemTotal": 49261780,
+      "MemAvailable": 33564428
+    },
+    "load": [
+      3.0263671875,
+      3.83203125,
+      2.98388671875
+    ],
+    "conflicts": []
+  },
+  "shared_lock": "released",
+  "model_seconds": 33.873776229000214,
+  "alignment_reference": {
+    "text": "Told me Murkwater was a piece of land Said I could build myself a house with my own two hands",
+    "source": "Owner accepted opening, They omitted per owner instruction",
+    "onset_comparison_only": 14.223,
+    "onset_note": "Owner-listening-accepted previous cropped CTC, not independent sample-accurate gold. Not supplied to model.",
+    "manual_crop_start": 12.5,
+    "crop_note": "Previously tested owner-reviewed crop; NOT automatic vocal segmentation."
+  },
+  "status": "stopped",
+  "error": "FileExistsError: [Errno 17] File exists: '/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-b-alternative/opening-qwen'",
+  "workers_stopped": true,
+  "stop_classification": "coordination_pause_after_three_completed_calls",
+  "note": "Reserved directory stopped loop before alignment. The FileExistsError records planned pause enforcement, not a Qwen model failure. No automatic retry.",
+  "unrun": [
+    "opening-qwen",
+    "opening-ctc",
+    "opening-cropped-ctc"
+  ]
+}

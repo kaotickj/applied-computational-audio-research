@@ -1,0 +1,81 @@
+{
+  "title": "Dev8 private smoke fixture",
+  "duration": 60,
+  "source_sha256": "8667396ea2c738fda823ef1015b1669bee3c4809e68c237a71e2e2c9aefa59df",
+  "segments": [],
+  "quality": {
+    "status": "review",
+    "review_windows": []
+  },
+  "reviewed": false,
+  "review": {
+    "status": "unreviewed"
+  },
+  "held_passages": [],
+  "warnings": [
+    "Automatic text and timing are predictions. Flagged exceptions and raw evidence are retained; nothing is published."
+  ],
+  "provenance": {
+    "engine": "qwen",
+    "mode": "extract",
+    "raw_evidence": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-approval-dev10/package-smoke/cancel/state/lyrics-review/8667396ea2c738fda823ef1015b1669bee3c4809e68c237a71e2e2c9aefa59df/runs/9c95f9be6fe04c7b8acaa69f838b9b85",
+    "device": "CPU FP32",
+    "threads": 6,
+    "source_offset_seconds": 0,
+    "recognition_policy": {
+      "automatic_vocabulary_injection": false,
+      "context": "",
+      "track_title_used_as_prompt": false,
+      "policy": "audio_only_v1"
+    },
+    "embedded": {
+      "kind": "no_embedded_lyrics",
+      "text": "",
+      "tags": {},
+      "trusted": false
+    },
+    "reference_original": "",
+    "alignment_source": null,
+    "replacement_scope": null,
+    "replaces_revision": null,
+    "model_evidence": {
+      "model_path": null,
+      "model_sha256": null,
+      "model_revision": "ASR-fixture",
+      "qwen_asr_version": null,
+      "settings": {
+        "context": ""
+      },
+      "device": null,
+      "dtype": null,
+      "threads": null
+    },
+    "recognition_model_evidence": {
+      "model_path": null,
+      "model_sha256": null,
+      "model_revision": "ASR-fixture",
+      "qwen_asr_version": null,
+      "settings": {
+        "context": ""
+      },
+      "device": null,
+      "dtype": null,
+      "threads": null
+    },
+    "recognition_evidence_directory": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/broadcast-approval-dev10/package-smoke/cancel/state/lyrics-review/8667396ea2c738fda823ef1015b1669bee3c4809e68c237a71e2e2c9aefa59df/runs/9c95f9be6fe04c7b8acaa69f838b9b85",
+    "alignment_model_evidence": null,
+    "alignment_evidence": null,
+    "unplaced": [],
+    "timing": "No measured word timing; extraction checkpoint retained for alignment retry."
+  },
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 60,
+      "text": "Good words",
+      "raw_text": "Good words",
+      "flags": []
+    }
+  ],
+  "transcription_only": true
+}

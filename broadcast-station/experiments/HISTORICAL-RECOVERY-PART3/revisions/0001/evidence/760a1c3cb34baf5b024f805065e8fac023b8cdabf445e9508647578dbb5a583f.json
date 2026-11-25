@@ -1,0 +1,47 @@
+{
+  "status": "candidate_ready",
+  "calls": [
+    {
+      "stage": "decode",
+      "model_call": false,
+      "limit_seconds": 30,
+      "pid": 659593,
+      "elapsed_seconds": 0.4014980560023105,
+      "exit_code": 0,
+      "peak_rss_kib": 67420,
+      "stopped": true
+    },
+    {
+      "stage": "heart",
+      "model_call": true,
+      "limit_seconds": 432.69467170600547,
+      "pid": 659625,
+      "elapsed_seconds": 226.75909190799575,
+      "exit_code": 0,
+      "peak_rss_kib": 5650020,
+      "stopped": true
+    },
+    {
+      "stage": "align",
+      "model_call": true,
+      "limit_seconds": 120,
+      "pid": 661956,
+      "elapsed_seconds": 17.8981852579891,
+      "exit_code": 0,
+      "peak_rss_kib": 1057484,
+      "stopped": true
+    }
+  ],
+  "threads": 6,
+  "backend": "CPU FP32",
+  "source": "/srv/gnbmedia/nuka-cola_woman.mp3",
+  "source_sha256": "efdcfed5c7dffa8e398c3e36179f559fb712908a55226115e42d23c3334c88bb",
+  "output_approved": false,
+  "ctc_sha256": "488fd4f16de84438ffc945334278c1b9fb9b7159a806c1080b16111a958c945d",
+  "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+  "heart_revision": "918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+  "heart_weights_sha256": "9e09145b687c26330da96ad2d7ca1fe542d46247700a43a3156b924a6b6e6a07",
+  "elapsed_seconds": 246.99321504899126,
+  "workers_stopped": true,
+  "locks_released": true
+}

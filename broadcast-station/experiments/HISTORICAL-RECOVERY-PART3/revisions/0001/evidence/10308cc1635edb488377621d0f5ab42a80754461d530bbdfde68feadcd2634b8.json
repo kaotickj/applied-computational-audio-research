@@ -1,0 +1,172 @@
+{
+  "recorded_utc": "2026-11-02T01:14:55.004787+00:00",
+  "scope": {
+    "title": "Murkwater Blues",
+    "range_seconds": [
+      0,
+      60
+    ],
+    "source_sha256": "35a15d4d1dcf4f052d7cb45243bb4adaaae99eca3c2af2b17b7665bdef738236"
+  },
+  "current_owner_verdict": {
+    "A_words": "accepted for first minute",
+    "A_displayed_timing": "accepted for first minute",
+    "B_words": "Owner accepted first-minute sample subject to three subsequently identified error types",
+    "B_displayed_timing": "accepted for first minute",
+    "error_types": [
+      "Merkwater for Murkwater",
+      "mud in her eyes for murder in her eyes",
+      "No but what have I done for Lord what have I done"
+    ],
+    "native_timing_validity": "Separate technical limitation: six A/eight B zero-duration words still have no usable underline interval; user listening acceptance does not invent those intervals.",
+    "publication_approval": false,
+    "full_song_approval": false
+  },
+  "history": [
+    {
+      "quote": "Both kept timing well. The inference only made one error: \"Merkwater\"[sic]",
+      "status": "superseded as to error count only"
+    },
+    {
+      "quote": "the words were accurate in both",
+      "status": "qualified by later explicit second error"
+    },
+    {
+      "quote": "Inference made a second error. I t got \"murder in her eyes\" as \" Mud in her eyes\"",
+      "status": "current correction"
+    },
+    {
+      "quote": "\"Lord what have I done\" became \"No but what have I done \"",
+      "status": "third explicit owner correction"
+    }
+  ],
+  "source_parent_thread": "01a1809c-d0b0-77b8-8df3-7466fa059033",
+  "source_message_ids": "not supplied in delegation",
+  "raw_ASR_text": "Told me Merkwater was a piece of land. Said I could build myself a house with my own two hands. Didn't mention the mud, didn't mention the flies, didn't mention the queen with the mud in her eyes. Merkwater blues. No, but what have I done? Merkwater blues. Ain't no place for the faint of heart.",
+  "owner_corrected_text_private": "Told me Murkwater was a piece of land. Said I could build myself a house with my own two hands. Didn't mention the mud, didn't mention the flies, didn't mention the queen with the murder in her eyes. Murkwater blues. Lord, what have I done? Murkwater blues. Ain't no place for the faint of heart.",
+  "corrections": [
+    {
+      "word_index": 2,
+      "raw_text": "Merkwater",
+      "owner_correction": "Murkwater",
+      "raw_model_interval": [
+        15.34,
+        15.6
+      ],
+      "timing_changed": false
+    },
+    {
+      "word_index": 34,
+      "raw_text": "mud",
+      "owner_correction": "murder",
+      "raw_model_interval": [
+        38.56,
+        38.56
+      ],
+      "timing_changed": false,
+      "native_zero_duration_preserved": true
+    },
+    {
+      "word_index": 38,
+      "raw_text": "Merkwater",
+      "owner_correction": "Murkwater",
+      "raw_model_interval": [
+        41.6,
+        42.08
+      ],
+      "timing_changed": false
+    },
+    {
+      "word_index": 46,
+      "raw_text": "Merkwater",
+      "owner_correction": "Murkwater",
+      "raw_model_interval": [
+        49.04,
+        51.68
+      ],
+      "timing_changed": false
+    },
+    {
+      "word_indices": [
+        40,
+        41
+      ],
+      "raw_text": "No but",
+      "owner_correction": "Lord",
+      "raw_model_intervals": [
+        [
+          43.76,
+          45.28
+        ],
+        [
+          45.92,
+          45.92
+        ]
+      ],
+      "timing_changed": false,
+      "new_word_interval": null,
+      "note": "Separate text correction only; word count changed. No per-word timestamp invented or transplanted."
+    }
+  ],
+  "correction_limits": "Text-only corrections in separate copy: three Merkwater spellings, mud->murder, No,but->Lord. Raw output and all timing unchanged. Article the retained pending exact article confirmation; the saved accepted reference says a. No new corrected WER asserted.",
+  "machine_metric": {
+    "original_wer": 0.12727272727272726,
+    "reference_words": 55,
+    "edits": 7,
+    "preserved": true,
+    "confirmed_error_types": 3,
+    "unresolved_reference_edits": 1,
+    "classification": [
+      {
+        "difference": "Murkwater -> Merkwater",
+        "edits": 3,
+        "owner_status": "confirmed spelling error, repeated3times"
+      },
+      {
+        "difference": "murder -> mud",
+        "edits": 1,
+        "owner_status": "confirmed second lexical error"
+      },
+      {
+        "difference": "a -> the",
+        "edits": 1,
+        "owner_status": "article not explicitly addressed by latest correction"
+      },
+      {
+        "difference": "Lord -> No,but",
+        "edits": 2,
+        "owner_status": "confirmed third phrase error; one substitution plus one insertion in token edit distance"
+      }
+    ],
+    "punctuation_case_edits": 0,
+    "new_corrected_WER": "not recomputed; original raw-ASR metric retained",
+    "confirmed_token_edits": 6,
+    "three_problem_area_accounting": [
+      {
+        "area": "Murkwater/Merkwater repeated3times",
+        "edits": 3
+      },
+      {
+        "area": "a murder/the mud phrase",
+        "edits": 2,
+        "note": "murder/mud explicitly confirmed; adjacent a/the article comes from stored accepted reference and was not separately singled out by owner"
+      },
+      {
+        "area": "Lord/No,but phrase",
+        "edits": 2
+      }
+    ]
+  },
+  "next_bounded_proposal": "No model calls: confirm whether the phrase uses a murder or the murder, then prepare one explicitly corrected private candidate, retaining model evidence and deliberate group timing if word counts change. Do not invent a positive interval for zero-duration words or publish from this sample.",
+  "raw_artifact_hashes": {
+    "minute-comparison.json": "3863b88a8f75e3d42dd749a63564c97494fdeff99908a42701d02ffa5648b321",
+    "known-reference-frozen.json": "6db704c3a8ee08926cb17e7fad028cc592aca8e2cd1225537d05cb2a02c107b7",
+    "B-audio-only-asr/qwen.json": "9318531e1c45567effc74e1c72da7ad82e5b9491edb02bc21e1e20fd188b3085",
+    "A-known-lyrics-alignment/qwen.json": "7caf0dfa2fc7918c37ef1fe5914154abd24661bd0effe89a12affd48d1daa6e8",
+    "B-self-transcript-alignment/qwen.json": "285bb8ae36c92c3411e2fe6ecb9a250603ac8d36abdc0d4c725863221a7335ad",
+    "minute-review.html": "4c7b2f827afd7e97552103e32d658b532888912499aaf62c81ac0edfcc80eeba"
+  },
+  "new_inference_calls": 0,
+  "production_changes": 0,
+  "supersedes_owner_correction_record": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-c-minute/OWNER-CORRECTIONS-20261102T011354Z.json"
+}

@@ -1,0 +1,45 @@
+{
+  "recorded_utc": "2026-10-29T02:39:42.975653+00:00",
+  "status": "completed_nonempty_negative_control_failed",
+  "attempts": 1,
+  "automatic_retry": false,
+  "fixture": {
+    "id": "instrumental",
+    "source": "/srv/gnbmedia/smoky_blues.mp3",
+    "source_sha256": "e5e014bad717ce99e74e8140c1e670bee83fe2b8e224b0a8772b5b03527144fb",
+    "metadata": {
+      "format": {
+        "duration": "238.136400",
+        "tags": {
+          "title": "Smoky Blues",
+          "artist": "kaotickj"
+        }
+      }
+    },
+    "clip": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/extraction/instrumental.wav",
+    "clip_sha256": "20de7a9ab37842f21bdb595dae565daaea432fcbd8d14cf5922c99cc0978970c",
+    "original_start_seconds": 30,
+    "duration_seconds": 30,
+    "preprocessing": "16 kHz mono PCM only; original mixture; no separation, VAD, or prompts"
+  },
+  "model_revision": "918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+  "model_weight_sha256": "9e09145b687c26330da96ad2d7ca1fe542d46247700a43a3156b924a6b6e6a07",
+  "backend": "CPU float32, six intra-op threads, one inter-op thread; UID 1000",
+  "wall_seconds_including_load": 49.099,
+  "generation_seconds": 45.696,
+  "peak_rss_gib": 4.8866729736328125,
+  "termination": {
+    "exit_code": 0,
+    "timed_out": false,
+    "hard_timeout_seconds": 120,
+    "child_stopped": true
+  },
+  "exact_text": " Oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,",
+  "lossless_text_formula": "' Oh,' + ' oh,' * 81",
+  "oh_vocalization_count": 82,
+  "expected_result": "No vocal words; fixture previously confirmed instrumental by owner.",
+  "finding": "Nonempty repeated vocalizations are hallucinated on this confirmed instrumental fixture. Negative control failed for this clip; no general validation claim.",
+  "native_segment_limits": "One whole-window segment, crop 0\u201330 s / original 30\u201360 s; no word timestamps.",
+  "existing_whisper_same_fixture": "Thank you. (2.518 s, Vulkan); also nonempty on this instrumental fixture. Different backends/settings; not a controlled speed ranking.",
+  "scope": "Exactly one test; no retry, downloads, permission changes, new dependencies, services or website edits."
+}

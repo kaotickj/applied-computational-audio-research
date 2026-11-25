@@ -1,0 +1,158 @@
+{
+  "stage": "E Seven Hours Short matched original0–60 seconds",
+  "started_utc": "2026-11-02T01:54:03.749535+00:00",
+  "maximum_model_calls": 6,
+  "planned_model_calls": 3,
+  "maximum_model_seconds": 480,
+  "maximum_overall_seconds": 480,
+  "threads": 6,
+  "backend": "CPU FP32",
+  "calls": [
+    {
+      "name": "B-audio-only-asr",
+      "limit_seconds": 150,
+      "status": "completed",
+      "request_sha256": "6c408f2b126d6b449a84e80a951d7648784b86af9784a96d5e9797f140020a5f",
+      "pid": 191255,
+      "elapsed_seconds": 31.304487532001076,
+      "peak_rss_kib": 6097192,
+      "exit_code": 0,
+      "worker_stopped": true
+    },
+    {
+      "name": "A-known-lyrics-alignment",
+      "limit_seconds": 150,
+      "status": "completed",
+      "request_sha256": "13507a1a77591c5721e67189c422cefd0e211b90b524d044ea63693f19a169dc",
+      "pid": 192132,
+      "elapsed_seconds": 14.045604603001266,
+      "peak_rss_kib": 5978032,
+      "exit_code": 0,
+      "worker_stopped": true
+    },
+    {
+      "name": "B-self-transcript-alignment",
+      "limit_seconds": 150,
+      "status": "completed",
+      "request_sha256": "158185e9c6643145d9b573254e906f43327a67ea0c687d331f9614fd921596c8",
+      "pid": 192270,
+      "elapsed_seconds": 13.842065393000667,
+      "peak_rss_kib": 5978120,
+      "exit_code": 0,
+      "worker_stopped": true
+    }
+  ],
+  "model_seconds": 59.19215752800301,
+  "publication": false,
+  "chunking": "None:60s below installed ASR1200s and forced-aligner180s limits; offsets0, no overlap/dedup",
+  "order": "B audio-only ASR first, A known text alignment second, B self-transcript alignment third",
+  "shared_lock": "released",
+  "workers_stopped": true,
+  "stage_started_epoch": 1793584443.749588,
+  "deadline_epoch": 1793584923.7495885,
+  "prechecks": [
+    {
+      "before": "asr preflight",
+      "memory_kib": {
+        "MemTotal": 49261780,
+        "MemAvailable": 32330632
+      },
+      "load": [
+        5.5771484375,
+        4.7646484375,
+        4.5205078125
+      ],
+      "conflicting_model_pids": [],
+      "gpu_observed_not_used": {
+        "mem_info_vram_used": "1525305344",
+        "mem_info_vram_total": "17163091968",
+        "gpu_busy_percent": "8"
+      }
+    },
+    {
+      "before": "B-audio-only-asr",
+      "memory_kib": {
+        "MemTotal": 49261780,
+        "MemAvailable": 32326592
+      },
+      "load": [
+        5.37060546875,
+        4.7353515625,
+        4.51220703125
+      ],
+      "conflicting_model_pids": [],
+      "gpu_observed_not_used": {
+        "mem_info_vram_used": "1510834176",
+        "mem_info_vram_total": "17163091968",
+        "gpu_busy_percent": "9"
+      }
+    },
+    {
+      "before": "align preflight",
+      "memory_kib": {
+        "MemTotal": 49261780,
+        "MemAvailable": 32300896
+      },
+      "load": [
+        6.36669921875,
+        5.5078125,
+        4.83837890625
+      ],
+      "conflicting_model_pids": [],
+      "gpu_observed_not_used": {
+        "mem_info_vram_used": "1459896320",
+        "mem_info_vram_total": "17163091968",
+        "gpu_busy_percent": "9"
+      }
+    },
+    {
+      "before": "A-known-lyrics-alignment",
+      "memory_kib": {
+        "MemTotal": 49261780,
+        "MemAvailable": 32219560
+      },
+      "load": [
+        6.41748046875,
+        5.53271484375,
+        4.85009765625
+      ],
+      "conflicting_model_pids": [],
+      "gpu_observed_not_used": {
+        "mem_info_vram_used": "1453015040",
+        "mem_info_vram_total": "17163091968",
+        "gpu_busy_percent": "9"
+      }
+    },
+    {
+      "before": "B-self-transcript-alignment",
+      "memory_kib": {
+        "MemTotal": 49261780,
+        "MemAvailable": 32133648
+      },
+      "load": [
+        7.34326171875,
+        5.76220703125,
+        4.9326171875
+      ],
+      "conflicting_model_pids": [],
+      "gpu_observed_not_used": {
+        "mem_info_vram_used": "1414578176",
+        "mem_info_vram_total": "17163091968",
+        "gpu_busy_percent": "9"
+      }
+    }
+  ],
+  "model_identities": {
+    "qwen3-asr-0.6b": {
+      "path": "/srv/ai/models/transcription/qwen3-asr-0.6b/model.safetensors",
+      "sha256": "79d6cbd4c98c7bbffe9db2edac07f56cd6637d0d5944b27f6c2b8353840323ea"
+    },
+    "qwen3-forced-aligner-0.6b": {
+      "path": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b/model.safetensors",
+      "sha256": "47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7"
+    }
+  },
+  "status": "complete",
+  "overall_seconds": 139.94590520858765,
+  "known_reference_sha256": "3e1f3565569b3e4d9883ef9bdae8391e6cbbcec248cce2fee9c7317f5dd659d6"
+}

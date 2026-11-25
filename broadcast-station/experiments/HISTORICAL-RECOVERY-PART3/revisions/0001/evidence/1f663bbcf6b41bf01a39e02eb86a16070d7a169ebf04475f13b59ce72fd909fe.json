@@ -1,0 +1,810 @@
+{
+  "version": "0.2.4rc11.dev10",
+  "frozen": true,
+  "tested_bundle_sha256": "bca9db3a5f52190b2ced1b610ba97bdf5d6b71c96c5e6d99e2813228b1ab9a22",
+  "native_audio_constructed": false,
+  "model_jobs_started": 0,
+  "broadcast_started": false,
+  "encoded_fixture": true,
+  "checks": [
+    {
+      "check": "version",
+      "passed": true,
+      "detail": "0.2.4rc11.dev10"
+    },
+    {
+      "check": "default Qwen and explicit fallback",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "supplied controls optional and hidden by default",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "default text tab rather than timing",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "fresh blank candidate needs no input",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "default action row fully visible at 1120x820",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "default action row fully visible at 850x650",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "automatic button stages exactly one worker request",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "automatic request uses Qwen pure audio without hints",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "one-click workflow executes ASR then alignment",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "alignment uses actual recognized words",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "done event presents timed review without typed words",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "automatic candidate unapproved and no output published",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "separate raw model provenance retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "automatic native span highlights immediately on seek",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "automatic timed candidate reloads unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "timeout no final candidate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "timeout retains ASR checkpoint and retry control",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "timeout no auto retry or approval",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "timeout preserves approved output bytes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retry requires no manual text entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retry runs alignment only and returns timed review",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "no synthetic dialog started audio",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "cancel no final candidate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "cancel retains ASR checkpoint and retry control",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "cancel no auto retry or approval",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "cancel preserves approved output bytes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "cancel button invokes termination without child execution",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "no synthetic dialog started audio",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "action controls fully visible at 1120x820",
+      "passed": true,
+      "detail": {
+        "requested": [
+          1120,
+          820
+        ],
+        "actual": [
+          1120,
+          820
+        ],
+        "controls": {
+          "extract_button": {
+            "fully_visible": true,
+            "rect": [
+              11,
+              177,
+              270,
+              34
+            ],
+            "visible_rectangle": [
+              11,
+              177,
+              270,
+              34
+            ]
+          },
+          "align_button": {
+            "fully_visible": true,
+            "rect": [
+              287,
+              177,
+              270,
+              34
+            ],
+            "visible_rectangle": [
+              287,
+              177,
+              270,
+              34
+            ]
+          },
+          "supplied_align_button": {
+            "fully_visible": true,
+            "rect": [
+              563,
+              177,
+              270,
+              34
+            ],
+            "visible_rectangle": [
+              563,
+              177,
+              270,
+              34
+            ]
+          },
+          "cancel_button": {
+            "fully_visible": true,
+            "rect": [
+              839,
+              177,
+              270,
+              34
+            ],
+            "visible_rectangle": [
+              839,
+              177,
+              270,
+              34
+            ]
+          },
+          "save_button": {
+            "fully_visible": true,
+            "rect": [
+              11,
+              715,
+              127,
+              34
+            ],
+            "visible_rectangle": [
+              11,
+              715,
+              127,
+              34
+            ]
+          },
+          "approve_button": {
+            "fully_visible": true,
+            "rect": [
+              955,
+              715,
+              154,
+              34
+            ],
+            "visible_rectangle": [
+              955,
+              715,
+              154,
+              34
+            ]
+          },
+          "play_button": {
+            "fully_visible": true,
+            "rect": [
+              11,
+              249,
+              142,
+              34
+            ],
+            "visible_rectangle": [
+              11,
+              249,
+              142,
+              34
+            ]
+          }
+        }
+      }
+    },
+    {
+      "check": "input reference reachable at 1120x820",
+      "passed": true,
+      "detail": {
+        "height": 65,
+        "visible_height": 38,
+        "scroll_ancestors": 1
+      }
+    },
+    {
+      "check": "input backend_select reachable at 1120x820",
+      "passed": true,
+      "detail": {
+        "height": 28,
+        "visible_height": 28,
+        "scroll_ancestors": 1
+      }
+    },
+    {
+      "check": "input section_select reachable at 1120x820",
+      "passed": true,
+      "detail": {
+        "height": 28,
+        "visible_height": 28,
+        "scroll_ancestors": 1
+      }
+    },
+    {
+      "check": "input replace_timing reachable at 1120x820",
+      "passed": true,
+      "detail": {
+        "height": 19,
+        "visible_height": 19,
+        "scroll_ancestors": 1
+      }
+    },
+    {
+      "check": "input repeat_override reachable at 1120x820",
+      "passed": true,
+      "detail": {
+        "height": 19,
+        "visible_height": 19,
+        "scroll_ancestors": 1
+      }
+    },
+    {
+      "check": "requested geometry honored 1120x820",
+      "passed": true,
+      "detail": [
+        1120,
+        820
+      ]
+    },
+    {
+      "check": "action controls fully visible at 850x650",
+      "passed": true,
+      "detail": {
+        "requested": [
+          850,
+          650
+        ],
+        "actual": [
+          850,
+          650
+        ],
+        "controls": {
+          "extract_button": {
+            "fully_visible": true,
+            "rect": [
+              11,
+              205,
+              203,
+              34
+            ],
+            "visible_rectangle": [
+              11,
+              205,
+              203,
+              34
+            ]
+          },
+          "align_button": {
+            "fully_visible": true,
+            "rect": [
+              220,
+              205,
+              202,
+              34
+            ],
+            "visible_rectangle": [
+              220,
+              205,
+              202,
+              34
+            ]
+          },
+          "supplied_align_button": {
+            "fully_visible": true,
+            "rect": [
+              428,
+              205,
+              203,
+              34
+            ],
+            "visible_rectangle": [
+              428,
+              205,
+              203,
+              34
+            ]
+          },
+          "cancel_button": {
+            "fully_visible": true,
+            "rect": [
+              637,
+              205,
+              202,
+              34
+            ],
+            "visible_rectangle": [
+              637,
+              205,
+              202,
+              34
+            ]
+          },
+          "save_button": {
+            "fully_visible": true,
+            "rect": [
+              11,
+              531,
+              127,
+              34
+            ],
+            "visible_rectangle": [
+              11,
+              531,
+              127,
+              34
+            ]
+          },
+          "approve_button": {
+            "fully_visible": true,
+            "rect": [
+              685,
+              531,
+              154,
+              34
+            ],
+            "visible_rectangle": [
+              685,
+              531,
+              154,
+              34
+            ]
+          },
+          "play_button": {
+            "fully_visible": true,
+            "rect": [
+              11,
+              255,
+              142,
+              34
+            ],
+            "visible_rectangle": [
+              11,
+              255,
+              142,
+              34
+            ]
+          }
+        }
+      }
+    },
+    {
+      "check": "input reference reachable at 850x650",
+      "passed": true,
+      "detail": {
+        "height": 65,
+        "visible_height": 38,
+        "scroll_ancestors": 1
+      }
+    },
+    {
+      "check": "input backend_select reachable at 850x650",
+      "passed": true,
+      "detail": {
+        "height": 28,
+        "visible_height": 28,
+        "scroll_ancestors": 1
+      }
+    },
+    {
+      "check": "input section_select reachable at 850x650",
+      "passed": true,
+      "detail": {
+        "height": 28,
+        "visible_height": 28,
+        "scroll_ancestors": 1
+      }
+    },
+    {
+      "check": "input replace_timing reachable at 850x650",
+      "passed": true,
+      "detail": {
+        "height": 19,
+        "visible_height": 19,
+        "scroll_ancestors": 1
+      }
+    },
+    {
+      "check": "input repeat_override reachable at 850x650",
+      "passed": true,
+      "detail": {
+        "height": 19,
+        "visible_height": 19,
+        "scroll_ancestors": 1
+      }
+    },
+    {
+      "check": "requested geometry honored 850x650",
+      "passed": true,
+      "detail": [
+        850,
+        650
+      ]
+    },
+    {
+      "check": "section changes save",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "both sections survive reload",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "extraction did not fabricate timings or approval",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "align action stages exactly one request",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "alignment uses both corrected sections and original boundaries",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "aligned result replaces last section with full supplied reference",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "clock/highlight seek 0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "clock/highlight seek 1.5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "clock/highlight seek 2.5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "clock/highlight seek 3.5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "clock/highlight seek 5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "clock/highlight seek 6.5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "clock/highlight seek 7.5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "clock/highlight seek 8.5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "clock/highlight seek 60",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "clock/highlight seek 1.5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "manual phrase edit retains timing",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "timed draft saves",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "timed edit survives reload without approval",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "no automatic playback",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "primary actions route through review workflow",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "no synthetic dialog started audio",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "saved case recovery action visible 1120x820",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "saved case geometry 1120x820",
+      "passed": true,
+      "detail": [
+        1120,
+        820
+      ]
+    },
+    {
+      "check": "saved case recovery action visible 850x650",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "saved case geometry 850x650",
+      "passed": true,
+      "detail": [
+        850,
+        650
+      ]
+    },
+    {
+      "check": "saved case recovers exact native words",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "saved case keeps full text and untimed and",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "saved case individual highlight He",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "saved case individual highlight orders",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "saved case individual highlight something",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "saved case individual highlight amber",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "saved case seek clock 32.0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "saved case seek clock 68.28",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "saved case seek clock 479.921625",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "saved case seek clock 0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "saved case seek clock 31.2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "saved case recovery undo restores timing",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "saved case declined acceptance does not publish",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "saved case basic OK Cancel only",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "saved case approved exact result",
+      "passed": true,
+      "detail": "Saved and applied to this app\u2019s library/output. Lyrics and timing kept as-is."
+    },
+    {
+      "check": "saved case accepted output survives reload",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "saved case raw holds preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "saved case acceptance contains no made-up timing",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "no synthetic dialog started audio",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "output gate draft",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "output gate approved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "output gate word-gap",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "output gate instrumental-gap",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "output gate group-gap",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "output gate held",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "output gate stale-edit",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "output gate track-cleared",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "output gate partial-He",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "output gate partial-orders",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "output gate partial-something",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "output gate partial-amber",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "output gate partial-gap",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "encoded frames retain verified gate states",
+      "passed": true,
+      "detail": {
+        "frames": 52,
+        "maximum_mean_absolute_channel_error": 0.3003461371527778
+      }
+    }
+  ],
+  "passed": 102,
+  "failed": 0
+}

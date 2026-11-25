@@ -1,0 +1,129 @@
+{
+  "request": {
+    "mode": "align",
+    "wav": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/research-pilot-20261102/stage-b-alternative/opening-0-30.wav",
+    "reference_text": "Told me Murkwater was a piece of land Said I could build myself a house with my own two hands",
+    "source_sha256": "35a15d4d1dcf4f052d7cb45243bb4adaaae99eca3c2af2b17b7665bdef738236",
+    "audio_sha256": "0f00b4714403dd0f4a648407d36e379f105cb27cdc38b21bc0a98cce996abd22",
+    "original_offset_seconds": 0,
+    "config": {
+      "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3"
+    }
+  },
+  "model_path": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b",
+  "device": "cpu",
+  "dtype": "float32",
+  "attention": "sdpa",
+  "threads": 6,
+  "torch": "2.8.0+cpu",
+  "transformers": "4.57.6",
+  "package": "qwen-asr0.0.6",
+  "words": [
+    {
+      "text": "Told",
+      "start_time": 14.24,
+      "end_time": 14.48
+    },
+    {
+      "text": "me",
+      "start_time": 14.48,
+      "end_time": 15.2
+    },
+    {
+      "text": "Murkwater",
+      "start_time": 15.2,
+      "end_time": 15.6
+    },
+    {
+      "text": "was",
+      "start_time": 17.68,
+      "end_time": 17.84
+    },
+    {
+      "text": "a",
+      "start_time": 17.84,
+      "end_time": 17.92
+    },
+    {
+      "text": "piece",
+      "start_time": 17.92,
+      "end_time": 18.4
+    },
+    {
+      "text": "of",
+      "start_time": 18.4,
+      "end_time": 18.48
+    },
+    {
+      "text": "land",
+      "start_time": 18.48,
+      "end_time": 19.12
+    },
+    {
+      "text": "Said",
+      "start_time": 22.16,
+      "end_time": 22.48
+    },
+    {
+      "text": "I",
+      "start_time": 22.48,
+      "end_time": 22.56
+    },
+    {
+      "text": "could",
+      "start_time": 22.56,
+      "end_time": 22.88
+    },
+    {
+      "text": "build",
+      "start_time": 22.88,
+      "end_time": 23.12
+    },
+    {
+      "text": "myself",
+      "start_time": 23.12,
+      "end_time": 23.76
+    },
+    {
+      "text": "a",
+      "start_time": 23.76,
+      "end_time": 24.08
+    },
+    {
+      "text": "house",
+      "start_time": 24.08,
+      "end_time": 25.52
+    },
+    {
+      "text": "with",
+      "start_time": 25.52,
+      "end_time": 25.6
+    },
+    {
+      "text": "my",
+      "start_time": 25.6,
+      "end_time": 26.88
+    },
+    {
+      "text": "own",
+      "start_time": 26.88,
+      "end_time": 26.88
+    },
+    {
+      "text": "two",
+      "start_time": 26.88,
+      "end_time": 27.36
+    },
+    {
+      "text": "hands",
+      "start_time": 27.52,
+      "end_time": 28.72
+    }
+  ],
+  "reference_text": "Told me Murkwater was a piece of land Said I could build myself a house with my own two hands",
+  "native_grid_ms": 80.0,
+  "timing_note": "Qwen applies monotonic timestamp repair internally. Raw pre-repair predictions are saved; compare before claiming native times.",
+  "completed": true,
+  "elapsed_seconds": 7.225227850001829,
+  "peak_rss_kib": 5976084
+}

@@ -1,0 +1,379 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "/srv/ai/models/transcription/whisper-vulkan/ggml-large-v3-q5_0.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,000"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2000
+			},
+			"text": " I",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50365,
+					"p": 0.598321,
+					"t_dtw": -1
+				},
+				{
+					"text": " I",
+					"timestamps": {
+						"from": "00:00:00,210",
+						"to": "00:00:02,000"
+					},
+					"offsets": {
+						"from": 210,
+						"to": 2000
+					},
+					"id": 286,
+					"p": 0.0162639,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_100]",
+					"timestamps": {
+						"from": "00:00:02,000",
+						"to": "00:00:02,000"
+					},
+					"offsets": {
+						"from": 2000,
+						"to": 2000
+					},
+					"id": 50465,
+					"p": 0.0770978,
+					"t_dtw": -1
+				}
+			]
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,280",
+				"to": "00:00:19,280"
+			},
+			"offsets": {
+				"from": 17280,
+				"to": 19280
+			},
+			"text": " Was a piece of land",
+			"tokens": [
+				{
+					"text": " Was",
+					"timestamps": {
+						"from": "00:00:17,280",
+						"to": "00:00:17,280"
+					},
+					"offsets": {
+						"from": 17280,
+						"to": 17280
+					},
+					"id": 3027,
+					"p": 0.976516,
+					"t_dtw": -1
+				},
+				{
+					"text": " a",
+					"timestamps": {
+						"from": "00:00:17,280",
+						"to": "00:00:17,280"
+					},
+					"offsets": {
+						"from": 17280,
+						"to": 17280
+					},
+					"id": 257,
+					"p": 0.989312,
+					"t_dtw": -1
+				},
+				{
+					"text": " piece",
+					"timestamps": {
+						"from": "00:00:17,280",
+						"to": "00:00:17,280"
+					},
+					"offsets": {
+						"from": 17280,
+						"to": 17280
+					},
+					"id": 2522,
+					"p": 0.925061,
+					"t_dtw": -1
+				},
+				{
+					"text": " of",
+					"timestamps": {
+						"from": "00:00:17,490",
+						"to": "00:00:19,280"
+					},
+					"offsets": {
+						"from": 17490,
+						"to": 19280
+					},
+					"id": 295,
+					"p": 0.933085,
+					"t_dtw": -1
+				},
+				{
+					"text": " land",
+					"timestamps": {
+						"from": "00:00:19,280",
+						"to": "00:00:19,280"
+					},
+					"offsets": {
+						"from": 19280,
+						"to": 19280
+					},
+					"id": 2117,
+					"p": 0.750954,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_964]",
+					"timestamps": {
+						"from": "00:00:19,280",
+						"to": "00:00:19,280"
+					},
+					"offsets": {
+						"from": 19280,
+						"to": 19280
+					},
+					"id": 51329,
+					"p": 0.544908,
+					"t_dtw": -1
+				}
+			]
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,900",
+				"to": "00:00:27,680"
+			},
+			"offsets": {
+				"from": 21900,
+				"to": 27680
+			},
+			"text": " Said I could build myself a house with my own two hands",
+			"tokens": [
+				{
+					"text": " Said",
+					"timestamps": {
+						"from": "00:00:21,900",
+						"to": "00:00:21,900"
+					},
+					"offsets": {
+						"from": 21900,
+						"to": 21900
+					},
+					"id": 26490,
+					"p": 0.979274,
+					"t_dtw": -1
+				},
+				{
+					"text": " I",
+					"timestamps": {
+						"from": "00:00:21,900",
+						"to": "00:00:21,900"
+					},
+					"offsets": {
+						"from": 21900,
+						"to": 21900
+					},
+					"id": 286,
+					"p": 0.990715,
+					"t_dtw": -1
+				},
+				{
+					"text": " could",
+					"timestamps": {
+						"from": "00:00:21,900",
+						"to": "00:00:21,900"
+					},
+					"offsets": {
+						"from": 21900,
+						"to": 21900
+					},
+					"id": 727,
+					"p": 0.976293,
+					"t_dtw": -1
+				},
+				{
+					"text": " build",
+					"timestamps": {
+						"from": "00:00:22,110",
+						"to": "00:00:22,560"
+					},
+					"offsets": {
+						"from": 22110,
+						"to": 22560
+					},
+					"id": 1322,
+					"p": 0.958283,
+					"t_dtw": -1
+				},
+				{
+					"text": " myself",
+					"timestamps": {
+						"from": "00:00:22,560",
+						"to": "00:00:23,900"
+					},
+					"offsets": {
+						"from": 22560,
+						"to": 23900
+					},
+					"id": 2059,
+					"p": 0.970934,
+					"t_dtw": -1
+				},
+				{
+					"text": " a",
+					"timestamps": {
+						"from": "00:00:23,900",
+						"to": "00:00:23,950"
+					},
+					"offsets": {
+						"from": 23900,
+						"to": 23950
+					},
+					"id": 257,
+					"p": 0.579518,
+					"t_dtw": -1
+				},
+				{
+					"text": " house",
+					"timestamps": {
+						"from": "00:00:23,950",
+						"to": "00:00:24,240"
+					},
+					"offsets": {
+						"from": 23950,
+						"to": 24240
+					},
+					"id": 1782,
+					"p": 0.952652,
+					"t_dtw": -1
+				},
+				{
+					"text": " with",
+					"timestamps": {
+						"from": "00:00:24,240",
+						"to": "00:00:24,920"
+					},
+					"offsets": {
+						"from": 24240,
+						"to": 24920
+					},
+					"id": 365,
+					"p": 0.421115,
+					"t_dtw": -1
+				},
+				{
+					"text": " my",
+					"timestamps": {
+						"from": "00:00:24,990",
+						"to": "00:00:25,300"
+					},
+					"offsets": {
+						"from": 24990,
+						"to": 25300
+					},
+					"id": 452,
+					"p": 0.994936,
+					"t_dtw": -1
+				},
+				{
+					"text": " own",
+					"timestamps": {
+						"from": "00:00:25,380",
+						"to": "00:00:25,880"
+					},
+					"offsets": {
+						"from": 25380,
+						"to": 25880
+					},
+					"id": 1065,
+					"p": 0.936463,
+					"t_dtw": -1
+				},
+				{
+					"text": " two",
+					"timestamps": {
+						"from": "00:00:25,880",
+						"to": "00:00:27,060"
+					},
+					"offsets": {
+						"from": 25880,
+						"to": 27060
+					},
+					"id": 732,
+					"p": 0.912128,
+					"t_dtw": -1
+				},
+				{
+					"text": " hands",
+					"timestamps": {
+						"from": "00:00:27,060",
+						"to": "00:00:27,680"
+					},
+					"offsets": {
+						"from": 27060,
+						"to": 27680
+					},
+					"id": 2377,
+					"p": 0.931565,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_1384]",
+					"timestamps": {
+						"from": "00:00:27,680",
+						"to": "00:00:27,680"
+					},
+					"offsets": {
+						"from": 27680,
+						"to": 27680
+					},
+					"id": 51749,
+					"p": 0.229953,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}

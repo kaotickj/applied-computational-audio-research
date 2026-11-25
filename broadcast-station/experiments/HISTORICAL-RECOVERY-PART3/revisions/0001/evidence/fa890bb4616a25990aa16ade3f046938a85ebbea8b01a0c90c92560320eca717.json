@@ -1,0 +1,47 @@
+{
+  "status": "candidate_ready",
+  "calls": [
+    {
+      "stage": "decode",
+      "model_call": false,
+      "limit_seconds": 30,
+      "pid": 658193,
+      "elapsed_seconds": 0.30110845499439165,
+      "exit_code": 0,
+      "peak_rss_kib": 53856,
+      "stopped": true
+    },
+    {
+      "stage": "heart",
+      "model_call": true,
+      "limit_seconds": 432.82022447099735,
+      "pid": 658219,
+      "elapsed_seconds": 196.14028315299947,
+      "exit_code": 0,
+      "peak_rss_kib": 5610036,
+      "stopped": true
+    },
+    {
+      "stage": "align",
+      "model_call": true,
+      "limit_seconds": 120,
+      "pid": 659508,
+      "elapsed_seconds": 14.812313736998476,
+      "exit_code": 0,
+      "peak_rss_kib": 1043380,
+      "stopped": true
+    }
+  ],
+  "threads": 6,
+  "backend": "CPU FP32",
+  "source": "/srv/gnbmedia/igotmoleratsinmybasement.mp3",
+  "source_sha256": "605084edbd7c78e6c5f2c15c2bf99c20bc25b6deb6ac70b2c8e9d0cc236c4490",
+  "output_approved": false,
+  "ctc_sha256": "488fd4f16de84438ffc945334278c1b9fb9b7159a806c1080b16111a958c945d",
+  "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+  "heart_revision": "918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+  "heart_weights_sha256": "9e09145b687c26330da96ad2d7ca1fe542d46247700a43a3156b924a6b6e6a07",
+  "elapsed_seconds": 213.15680106999935,
+  "workers_stopped": true,
+  "locks_released": true
+}

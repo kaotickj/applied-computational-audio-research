@@ -1,0 +1,41 @@
+{
+  "updated_utc": "2026-10-30T02:20:47.529647+00:00",
+  "status": "paused_no_agent_inference_user_resolved_hidden_controls",
+  "track": "Green Glow in the Sky",
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0022-green-glow-in-the-sky.mp3",
+  "source_sha256": "697a215faf3942bc70874b390d5f0261ad19a7179f0fe202b7795481bf77e2e7",
+  "ffprobe_duration_seconds": 221.0931,
+  "embedded_lyrics": false,
+  "old_cache_thank_you_occurrences": 5,
+  "old_cache_tokens": 11,
+  "old_media_pack_current_segments": 0,
+  "old_history_contains_other_hallucinations": true,
+  "originals_unchanged_at_check": true,
+  "agent_model_calls": 0,
+  "new_app_edits_or_builds": false,
+  "host_processes_at_check": [
+    {
+      "pid": 631490,
+      "process": "/home/kaotickj/.local/opt/plague-radio/releases/0.2.4rc11.dev5-review-fixes-r2/PlaguesBroadcastStation --data-dir /home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/user-data-plague-radio"
+    },
+    {
+      "pid": 633444,
+      "process": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python -u /home/kaotickj/.local/opt/plague-radio/releases/0.2.4rc11.dev5-review-fixes-r2/_internal/gnb_player/review_worker.py"
+    },
+    {
+      "pid": 633471,
+      "process": "/opt/gnb-reading-voice/bin/python -u /home/kaotickj/.local/opt/plague-radio/releases/0.2.4rc11.dev5-review-fixes-r2/_internal/gnb_player/review_backend.py"
+    }
+  ],
+  "green_glow_jobs_found": [
+    {
+      "path": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/user-data-plague-radio/lyrics-review/697a215faf3942bc70874b390d5f0261ad19a7179f0fe202b7795481bf77e2e7/runs/60550eaba78d4530a2b72d1cfcc1aa8d/request.json",
+      "title": "Green Glow in the Sky",
+      "mode": "extract",
+      "status": "precheck",
+      "calls": 2
+    }
+  ],
+  "user_resolution_message": "Sentinel_a4bdfdefb4508191924ee8996657df09",
+  "resolution": "Preparation/extraction controls were hidden by Hide preparation. No restoration/redesign needed. Do not launch a duplicate comparison."
+}
