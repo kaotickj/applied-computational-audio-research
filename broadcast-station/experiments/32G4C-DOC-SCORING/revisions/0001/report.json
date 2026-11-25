@@ -1,0 +1,118 @@
+{
+  "experiment": "32G4C-DOC-SCORING",
+  "revision": 1,
+  "recorded_at": "2026-11-25T23:58:00.095857+00:00",
+  "reference_method": "Frozen LOC documentary reference",
+  "reference_ledger_sha256": "9c1353d47f59b754f0af52236df1a30a392a069dc50c330cea18d4a1e3155b96",
+  "blind_predictions_sha256": "8d52f2c957f00a58fe4ae62d929147ae904cd3fadff56bb08facf0dbc2999a9f",
+  "runner_sha256": "daaa2a62780b9003e35002a50bbc2cfdec91fa6f23aa794ae785a789b9a5b7fa",
+  "recordings": 200,
+  "baseline_32f": {
+    "recordings": 200,
+    "instrumentals_detected": 85,
+    "instrumentals_retained": 15,
+    "vocals_preserved": 99,
+    "vocals_incorrectly_suppressed": 1,
+    "abstentions": 7,
+    "accuracy": 0.92,
+    "instrumental_recall": 0.85,
+    "instrumental_precision": 0.9883720930232558,
+    "vocal_preservation_rate": 0.99,
+    "vocal_suppression_rate": 0.01,
+    "instrumental_recall_95pct_ci": [
+      0.7671644040916763,
+      0.9069401471634337
+    ],
+    "vocal_suppression_95pct_ci": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ]
+  },
+  "candidate_32g3": {
+    "recordings": 200,
+    "instrumentals_detected": 88,
+    "instrumentals_retained": 12,
+    "vocals_preserved": 99,
+    "vocals_incorrectly_suppressed": 1,
+    "abstentions": 7,
+    "accuracy": 0.935,
+    "instrumental_recall": 0.88,
+    "instrumental_precision": 0.9887640449438202,
+    "vocal_preservation_rate": 0.99,
+    "vocal_suppression_rate": 0.01,
+    "instrumental_recall_95pct_ci": [
+      0.8018790057328857,
+      0.9300059356298052
+    ],
+    "vocal_suppression_95pct_ci": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ]
+  },
+  "paired_classifier_transitions": {
+    "both_correct": 184,
+    "both_incorrect": 13,
+    "improved": 3
+  },
+  "supporting_documentary_details_subset": {
+    "recordings": 136,
+    "baseline_32f": {
+      "recordings": 136,
+      "instrumentals_detected": 27,
+      "instrumentals_retained": 9,
+      "vocals_preserved": 99,
+      "vocals_incorrectly_suppressed": 1,
+      "abstentions": 4,
+      "accuracy": 0.9264705882352942,
+      "instrumental_recall": 0.75,
+      "instrumental_precision": 0.9642857142857143,
+      "vocal_preservation_rate": 0.99,
+      "vocal_suppression_rate": 0.01,
+      "instrumental_recall_95pct_ci": [
+        0.5892954623327166,
+        0.8624952233700517
+      ],
+      "vocal_suppression_95pct_ci": [
+        0.0017674320641406505,
+        0.054486196178705315
+      ]
+    },
+    "candidate_32g3": {
+      "recordings": 136,
+      "instrumentals_detected": 29,
+      "instrumentals_retained": 7,
+      "vocals_preserved": 99,
+      "vocals_incorrectly_suppressed": 1,
+      "abstentions": 4,
+      "accuracy": 0.9411764705882353,
+      "instrumental_recall": 0.8055555555555556,
+      "instrumental_precision": 0.9666666666666667,
+      "vocal_preservation_rate": 0.99,
+      "vocal_suppression_rate": 0.01,
+      "instrumental_recall_95pct_ci": [
+        0.6497195700482261,
+        0.9024690458107127
+      ],
+      "vocal_suppression_95pct_ci": [
+        0.0017674320641406505,
+        0.054486196178705315
+      ]
+    }
+  },
+  "qualification_targets": {
+    "minimum_instrumentals_detected": 98,
+    "maximum_vocals_suppressed": 0
+  },
+  "catalog_based_gate_passed": false,
+  "thresholds_changed": false,
+  "reference_independent_of_classifier": true,
+  "selection_catalog_reused": true,
+  "independent_second_catalog_consulted": false,
+  "original_listening_protocol_completed": false,
+  "existing_human_labels_modified": false,
+  "individual_predictions_exported": false,
+  "reference_labels_exported": false,
+  "additional_gpu_inference": false,
+  "modern_music_validation_completed": false,
+  "production_certified": false
+}
