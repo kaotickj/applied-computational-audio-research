@@ -1,0 +1,38 @@
+# Research program handoff
+
+Updated 2026-11-25. This file is the authoritative research-program continuation record, not a substitute for the separate application handoffs.
+
+## Identity and ownership
+
+Principal researcher: Kaotick Jay. Research repository: https://github.com/kaotickj/applied-computational-audio-research (ID 1472274998, private, main). Keep private until explicit owner authorization. Read AGENTS.md and PUBLICATION_POLICY.md before any changes.
+
+Broadcast Station source: https://github.com/kaotickj/plagues-broadcast-station-handy (ID 1471026644). Original public repository https://github.com/kaotickj/plagues-broadcast-station is prohibited for Handy development. A separate recovery integration was in progress; this research initialization does not change either application. Voice Studio source repository and canonical local checkout need verification.
+
+## Scope
+
+Two research tracks: speech synthesis and performance-preserving voice transformation (Voice Studio); music recognition, instrumental classification, hallucination mitigation and temporal alignment (Broadcast Station). Proposed outputs: academic monograph, two focused manuscripts, machine-readable supplemental evidence and reproduction tools. Publication requires explicit approval and verified evidence.
+
+## Current research state
+
+See broadcast-station/experiments/INITIAL_STATUS.md and voice-studio/experiments/INITIAL_STATUS.md. These are provisional historical summaries, not an import of primary experimental records.
+
+Broadcast Station: local research dossier covers experiments 01–32; obtain the latest actual file and raw reports from the researcher. Prior reports indicate 32F and 32G3 complete on the development corpus. 32G4 protocol frozen; 200 new recordings acquired; 32G4B preparation passed; full inference completion not reported. Independent listening labels, final scoring and modern-music validation pending. Production gate remains closed. Do not tune against holdout or reveal predictions to independent labelers.
+
+Voice Studio: earlier engine comparisons, Speak As listening evaluations, long-form reader and local acceleration engineering exist; primary records not yet audited. Do not turn anecdotal preferences into statistical results.
+
+## Next actions
+
+1. Import the latest verified Broadcast Station dossier, experiment protocols, scripts and compact result reports; record provenance and hashes.
+2. Recover Voice Studio research records, verify repository identity and catalogue experiments by evidence quality.
+3. Complete frozen Broadcast Station holdout validation and modern-music testing; separate catalog scoring from independent human labels.
+4. Establish literature review, statistical plan and ethics/disclosure records.
+5. Draft manuscripts only against audited evidence, with transparent limitations.
+6. Inventory generated audio and other bulk data; preserve necessary metadata, source IDs, checksums, exact acquisition/reproduction scripts and any irreplaceable evidence. Remove only approved disposable data after active experiments finish and record verification succeeds.
+
+## Research environment (reported, verify before use)
+
+Debian 13; AMD Radeon RX 7600 XT; ROCm 7.1. Independent GPU safety thresholds: pause >=95 C, resume <=85 C, stop >=105 C or sensor failure; poll 250 ms. No new inference initiated by repository initialization.
+
+## Maintenance
+
+For every meaningful milestone, update this file and CHANGELOG.md with exact source references, status, commands, results, blockers, deviations and next actions. Keep the working application handoffs distinct. No dependence on chat history should remain after the evidence migration. Do not claim records have been imported until they actually exist here.
