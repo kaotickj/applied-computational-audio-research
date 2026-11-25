@@ -1,0 +1,35 @@
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+Chatterbox external AMD GPU: AMD Radeon Graphics; Torch 2.10.0+rocm7.1; HIP 7.1.25424; cuda:0 is the ROCm API device.
+Loading multilingual-v3 on cuda (existing local weights only)...
+/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/overlay/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+Traceback (most recent call last):
+  File "/usr/lib/plagues-voice-studio/_internal/chatterbox_rocm_runner.py", line 33, in <module>
+    run(data, response)
+    ~~~^^^^^^^^^^^^^^^^
+  File "/usr/lib/plagues-voice-studio/_internal/rocm_source/chatterbox_studio/rocm_child.py", line 186, in run
+    output = Engine(model_loader=loader, local_only=True, output_peak_limit=0.891250938).render(job, lambda text: print(text, flush=True),
+        lambda n, total: print(f'Progress {n}/{total}', flush=True), lambda: False)
+  File "/usr/lib/plagues-voice-studio/_internal/rocm_source/chatterbox_studio/engine.py", line 158, in render
+    model = self._get_model(job.model, device, report)
+  File "/usr/lib/plagues-voice-studio/_internal/rocm_source/chatterbox_studio/engine.py", line 140, in _get_model
+    self.model = self.model_loader(model_id, device)
+                 ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/plagues-voice-studio/_internal/rocm_source/chatterbox_studio/rocm_child.py", line 147, in loader
+    model = load_model(model_id, device, local_only=True, model_path=request['model_dir'])
+  File "/usr/lib/plagues-voice-studio/_internal/rocm_source/chatterbox_studio/engine.py", line 81, in load_model
+    return ChatterboxMultilingualTTS.from_local(path, device=device, t3_model="v3")
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/overlay/chatterbox/mtl_tts.py", line 217, in from_local
+    tokenizer = MTLTokenizer(
+        str(ckpt_dir / "grapheme_mtl_merged_expanded_v1.json")
+    )
+  File "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/overlay/chatterbox/models/tokenizers/tokenizer.py", line 260, in __init__
+    self.cangjie_converter = ChineseCangjieConverter(model_dir)
+                             ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/overlay/chatterbox/models/tokenizers/tokenizer.py", line 165, in __init__
+    self._init_segmenter()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/plagues-voice-studio/_internal/rocm_source/chatterbox_studio/tokenizer_assets.py", line 128, in _init_segmenter
+    from spacy_pkuseg import pkuseg
+ModuleNotFoundError: No module named 'spacy_pkuseg'

@@ -1,0 +1,33 @@
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+Chatterbox external AMD GPU: AMD Radeon Graphics; Torch 2.10.0+rocm7.1; HIP 7.1.25424; cuda:0 is the ROCm API device.
+Loading turbo on cuda (existing local weights only)...
+/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/overlay/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+Preparing voice: reference.mp3
+Traceback (most recent call last):
+  File "/usr/lib/plagues-voice-studio/_internal/chatterbox_rocm_runner.py", line 33, in <module>
+    run(data, response)
+    ~~~^^^^^^^^^^^^^^^^
+  File "/usr/lib/plagues-voice-studio/_internal/rocm_source/chatterbox_studio/rocm_child.py", line 186, in run
+    output = Engine(model_loader=loader, local_only=True, output_peak_limit=0.891250938).render(job, lambda text: print(text, flush=True),
+        lambda n, total: print(f'Progress {n}/{total}', flush=True), lambda: False)
+  File "/usr/lib/plagues-voice-studio/_internal/rocm_source/chatterbox_studio/engine.py", line 168, in render
+    model.prepare_conditionals(job.voice_path, exaggeration=settings["conditioning_exaggeration"])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/plagues-voice-studio/_internal/rocm_source/chatterbox_studio/rocm_child.py", line 48, in observed_prepare
+    return prepare(*args, **kwargs)
+  File "/usr/lib/plagues-voice-studio/_internal/rocm_source/chatterbox_studio/rocm_reference_fft.py", line 197, in prepare
+    result = original(*args, **kwargs)
+  File "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/overlay/chatterbox/tts_turbo.py", line 258, in prepare_conditionals
+    t3_cond_prompt_tokens, _ = s3_tokzr.forward([ref_16k_wav[:self.ENC_COND_LEN]], max_len=plen)
+                               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/gnb-reading-voice/lib/python3.13/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/overlay/chatterbox/models/s3tokenizer/s3tokenizer.py", line 111, in forward
+    mel = self.log_mel_spectrogram(wav)  # [B=1, F, T]
+  File "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/overlay/chatterbox/models/s3tokenizer/s3tokenizer.py", line 163, in log_mel_spectrogram
+    mel_spec = self._mel_filters.to(self.device) @ magnitudes
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+  File "/usr/lib/plagues-voice-studio/_internal/rocm_source/chatterbox_studio/rocm_reference_fft.py", line 164, in __torch_function__
+    return func(*args, **kwargs)
+RuntimeError: expected scalar type Float but found Double

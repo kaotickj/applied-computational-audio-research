@@ -1,0 +1,255 @@
+{
+  "phase": "synthesis completed; parent acceptance pending",
+  "audio_accepted": false,
+  "parent_death_guard": {
+    "signal": "SIGTERM",
+    "parent_pid": 2080193,
+    "scope": "owned Linux ROCm child only"
+  },
+  "hardware": {
+    "pci_device": "0000:2d:00.0",
+    "vendor": "0x1002",
+    "device": "0x7480",
+    "busy_percent": 10
+  },
+  "hip_version": "7.1.25424",
+  "torch_version": "2.10.0+rocm7.1",
+  "device_name": "AMD Radeon Graphics",
+  "gcn_arch": "gfx1102",
+  "total_gpu_bytes": 17163091968,
+  "module_parameters": {
+    "t3": {
+      "gpu_parameters": 535989248,
+      "non_gpu_parameters": 0
+    },
+    "s3gen": {
+      "gpu_parameters": 263933767,
+      "non_gpu_parameters": 0
+    },
+    "ve": {
+      "gpu_parameters": 1423618,
+      "non_gpu_parameters": 0
+    }
+  },
+  "forward_evidence": {
+    "t3": {
+      "gpu_tensor_seen": true,
+      "device": "cuda:0",
+      "evidence": "CUDA output tensor from parameterized module forward",
+      "dtype": "torch.float32"
+    },
+    "s3gen": {
+      "gpu_tensor_seen": true,
+      "device": "cuda:0",
+      "evidence": "CUDA output tensor from parameterized module forward",
+      "dtype": "torch.float32"
+    }
+  },
+  "engine_source_sha256": "c8f8b760d731d0272c534894de82bddc817e81d87c8d280bc3626f7f195b2ac6",
+  "gpu_allocator_budget_bytes": 17163091968,
+  "model_construct_free_gpu_bytes": 17087594496,
+  "fft_compatibility": {
+    "method": "direct_dft16_fold",
+    "scope": "s3gen.mel2wav instance _stft/_istft only",
+    "n_fft": 16,
+    "hop_len": 4,
+    "center": true,
+    "pad_mode": "reflect",
+    "onesided": true,
+    "normalized": false,
+    "magnitude_max": 100
+  },
+  "reference_fft_compatibility": {
+    "method": "thread_local_direct_reference_dft",
+    "scope": "GPU STFT/RFFT/complex magnitude inside this instance.prepare_conditionals",
+    "supported_rfft_sizes": [
+      16,
+      400,
+      512,
+      1920
+    ],
+    "supported_stft": {
+      "16": {
+        "hop": 4,
+        "center": true
+      },
+      "400": {
+        "hop": 160,
+        "center": true
+      },
+      "1920": {
+        "hop": 480,
+        "center": false
+      }
+    },
+    "cpu_fallback": false,
+    "counters": {
+      "prepare_calls": 0,
+      "prepare_completed": 0,
+      "prepare_failures": 0,
+      "stft_replaced": 0,
+      "rfft_replaced": 0,
+      "cpu_fft_forwarded": 0,
+      "unsupported_fft_calls": 0,
+      "complex_abs_replaced": 0
+    },
+    "cache": {
+      "cpu_constant_bytes": 0,
+      "device_constant_bytes": 0,
+      "cpu_limit_bytes": 41943040,
+      "device_limit_bytes": 67108864,
+      "resident_sizes": [],
+      "device_entries": 0
+    }
+  },
+  "dsp_evidence": {
+    "_stft": {
+      "device": "cuda:0",
+      "gpu_outputs": 2,
+      "dtype": "torch.float32",
+      "calls": 1
+    },
+    "_istft": {
+      "device": "cuda:0",
+      "gpu_outputs": 1,
+      "dtype": "torch.float32",
+      "calls": 1
+    }
+  },
+  "runtime": {
+    "actual_backend": "rocm",
+    "actual_device": "cuda:0",
+    "hip_version": "7.1.25424",
+    "torch_version": "2.10.0+rocm7.1",
+    "python_version": "3.13.5",
+    "device_name": "AMD Radeon Graphics",
+    "gcn_arch": "gfx1102",
+    "module_parameters": {
+      "t3": {
+        "gpu_parameters": 535989248,
+        "non_gpu_parameters": 0
+      },
+      "s3gen": {
+        "gpu_parameters": 263933767,
+        "non_gpu_parameters": 0
+      },
+      "ve": {
+        "gpu_parameters": 1423618,
+        "non_gpu_parameters": 0
+      }
+    },
+    "forward_evidence": {
+      "t3": {
+        "gpu_tensor_seen": true,
+        "device": "cuda:0",
+        "evidence": "CUDA output tensor from parameterized module forward",
+        "dtype": "torch.float32"
+      },
+      "s3gen": {
+        "gpu_tensor_seen": true,
+        "device": "cuda:0",
+        "evidence": "CUDA output tensor from parameterized module forward",
+        "dtype": "torch.float32"
+      }
+    },
+    "cpu_fallback": false,
+    "peak_gpu_allocated_bytes": 3357145600,
+    "gpu_allocator_budget_bytes": 17163091968,
+    "initial_free_gpu_bytes": 17087594496,
+    "gpu_headroom_bytes": 0,
+    "hardware": {
+      "pci_device": "0000:2d:00.0",
+      "vendor": "0x1002",
+      "device": "0x7480",
+      "busy_percent": 10
+    },
+    "initial_gpu_busy_limit_percent": null,
+    "seed": 731,
+    "cpu_threads": 6,
+    "model_dir": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/multilingual-v3",
+    "chatterbox_source": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/multilingual-v3-rocm-wkmf95_b/overlay/chatterbox/__init__.py",
+    "overlay": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/multilingual-v3-rocm-wkmf95_b/overlay",
+    "engine_source": "/usr/lib/plagues-voice-studio/_internal/rocm_source/chatterbox_studio/engine.py",
+    "engine_source_sha256": "c8f8b760d731d0272c534894de82bddc817e81d87c8d280bc3626f7f195b2ac6",
+    "fft_compatibility": {
+      "method": "direct_dft16_fold",
+      "scope": "s3gen.mel2wav instance _stft/_istft only",
+      "n_fft": 16,
+      "hop_len": 4,
+      "center": true,
+      "pad_mode": "reflect",
+      "onesided": true,
+      "normalized": false,
+      "magnitude_max": 100
+    },
+    "reference_conditioning_used": false,
+    "reference_fft_compatibility": {
+      "method": "thread_local_direct_reference_dft",
+      "scope": "GPU STFT/RFFT/complex magnitude inside this instance.prepare_conditionals",
+      "supported_rfft_sizes": [
+        16,
+        400,
+        512,
+        1920
+      ],
+      "supported_stft": {
+        "16": {
+          "hop": 4,
+          "center": true
+        },
+        "400": {
+          "hop": 160,
+          "center": true
+        },
+        "1920": {
+          "hop": 480,
+          "center": false
+        }
+      },
+      "cpu_fallback": false,
+      "counters": {
+        "prepare_calls": 0,
+        "prepare_completed": 0,
+        "prepare_failures": 0,
+        "stft_replaced": 0,
+        "rfft_replaced": 0,
+        "cpu_fft_forwarded": 0,
+        "unsupported_fft_calls": 0,
+        "complex_abs_replaced": 0
+      },
+      "cache": {
+        "cpu_constant_bytes": 0,
+        "device_constant_bytes": 0,
+        "cpu_limit_bytes": 41943040,
+        "device_limit_bytes": 67108864,
+        "resident_sizes": [],
+        "device_entries": 0
+      }
+    },
+    "parent_death_guard": {
+      "signal": "SIGTERM",
+      "parent_pid": 2080193,
+      "scope": "owned Linux ROCm child only"
+    },
+    "dsp_evidence": {
+      "_stft": {
+        "device": "cuda:0",
+        "gpu_outputs": 2,
+        "dtype": "torch.float32",
+        "calls": 1
+      },
+      "_istft": {
+        "device": "cuda:0",
+        "gpu_outputs": 1,
+        "dtype": "torch.float32",
+        "calls": 1
+      }
+    },
+    "convolution_compatibility": {
+      "torch_cudnn_enabled": false,
+      "backend": "native_gpu_convolution",
+      "scope": "ROCm child only; CUDA/HIP tensors and GPU model parameters retained"
+    },
+    "proof_scope": "HIP backend, GPU module parameters and CUDA output tensors observed; CPU preprocessing/watermarking remains."
+  }
+}

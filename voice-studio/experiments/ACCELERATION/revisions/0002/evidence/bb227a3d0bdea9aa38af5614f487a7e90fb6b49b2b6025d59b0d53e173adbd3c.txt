@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/usr/lib/plagues-voice-studio/_internal/chatterbox_rocm_runner.py", line 33, in <module>
+    run(data, response)
+    ~~~^^^^^^^^^^^^^^^^
+  File "/usr/lib/plagues-voice-studio/_internal/rocm_source/chatterbox_studio/rocm_child.py", line 94, in run
+    raise RuntimeError('This runtime cannot execute AMD ROCm; CPU fallback is forbidden')
+RuntimeError: This runtime cannot execute AMD ROCm; CPU fallback is forbidden

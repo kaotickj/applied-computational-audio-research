@@ -1,0 +1,27 @@
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+Chatterbox external AMD GPU: AMD Radeon Graphics; Torch 2.10.0+rocm7.1; HIP 7.1.25424; cuda:0 is the ROCm API device.
+Loading turbo on cuda (existing local weights only)...
+/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/overlay/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+Preparing voice: reference.wav
+Generating segment 1/3 (49 characters)
+/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/overlay/transformers/integrations/sdpa_attention.py:92: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:320.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/overlay/transformers/integrations/sdpa_attention.py:92: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+  0%|          | 0/1000 [00:00<?, ?it/s]  0%|          | 5/1000 [00:00<00:21, 46.15it/s]  1%|          | 10/1000 [00:00<00:21, 46.02it/s]  2%|▏         | 15/1000 [00:00<00:21, 45.99it/s]  2%|▏         | 20/1000 [00:00<00:21, 46.23it/s]  2%|▎         | 25/1000 [00:00<00:20, 46.68it/s]  3%|▎         | 30/1000 [00:00<00:20, 47.18it/s]  4%|▎         | 35/1000 [00:00<00:20, 47.71it/s]  4%|▍         | 40/1000 [00:00<00:20, 47.97it/s]  4%|▍         | 45/1000 [00:00<00:19, 48.52it/s]  5%|▌         | 50/1000 [00:01<00:19, 48.81it/s]  6%|▌         | 56/1000 [00:01<00:19, 49.26it/s]  6%|▌         | 61/1000 [00:01<00:19, 49.34it/s]  7%|▋         | 67/1000 [00:01<00:18, 49.62it/s]  7%|▋         | 73/1000 [00:01<00:18, 49.98it/s]  8%|▊         | 79/1000 [00:01<00:18, 50.26it/s]  8%|▊         | 85/1000 [00:01<00:18, 50.40it/s]  9%|▉         | 91/1000 [00:01<00:17, 50.68it/s] 10%|▉         | 97/1000 [00:01<00:17, 50.92it/s] 10%|█         | 103/1000 [00:02<00:17, 51.18it/s] 11%|█         | 109/1000 [00:02<00:17, 51.28it/s] 11%|█▏        | 113/1000 [00:02<00:18, 48.98it/s]
+S3 Token -> Mel Inference...
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:00<00:00,  5.22it/s]100%|██████████| 2/2 [00:00<00:00,  6.07it/s]100%|██████████| 2/2 [00:00<00:00,  5.93it/s]
+Progress 1/3
+Generating segment 2/3 (33 characters)
+  0%|          | 0/1000 [00:00<?, ?it/s]  0%|          | 1/1000 [00:00<02:47,  5.95it/s]  1%|          | 6/1000 [00:00<00:39, 25.46it/s]  1%|          | 11/1000 [00:00<00:28, 34.43it/s]  2%|▏         | 16/1000 [00:00<00:24, 39.47it/s]  2%|▏         | 21/1000 [00:00<00:22, 42.62it/s]  3%|▎         | 26/1000 [00:00<00:21, 44.63it/s]  3%|▎         | 31/1000 [00:00<00:20, 46.29it/s]  4%|▎         | 37/1000 [00:00<00:20, 47.58it/s]  4%|▍         | 41/1000 [00:01<00:23, 40.72it/s]
+S3 Token -> Mel Inference...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 10.44it/s]100%|██████████| 2/2 [00:00<00:00, 10.43it/s]
+Progress 2/3
+Generating segment 3/3 (79 characters)
+  0%|          | 0/1000 [00:00<?, ?it/s]  0%|          | 1/1000 [00:00<02:26,  6.80it/s]  1%|          | 7/1000 [00:00<00:32, 30.41it/s]  1%|▏         | 13/1000 [00:00<00:25, 39.42it/s]  2%|▏         | 19/1000 [00:00<00:22, 44.18it/s]  2%|▎         | 25/1000 [00:00<00:20, 46.84it/s]  3%|▎         | 31/1000 [00:00<00:19, 48.47it/s]  4%|▎         | 37/1000 [00:00<00:19, 49.73it/s]  4%|▍         | 43/1000 [00:00<00:18, 50.44it/s]  5%|▍         | 49/1000 [00:01<00:18, 50.98it/s]  6%|▌         | 55/1000 [00:01<00:18, 51.21it/s]  6%|▌         | 61/1000 [00:01<00:18, 51.36it/s]  7%|▋         | 67/1000 [00:01<00:18, 51.53it/s]  7%|▋         | 73/1000 [00:01<00:17, 51.80it/s]  8%|▊         | 79/1000 [00:01<00:17, 52.08it/s]  8%|▊         | 85/1000 [00:01<00:17, 52.18it/s]  9%|▉         | 91/1000 [00:01<00:17, 52.36it/s] 10%|▉         | 97/1000 [00:01<00:17, 52.35it/s] 10%|█         | 103/1000 [00:02<00:17, 52.30it/s] 11%|█         | 109/1000 [00:02<00:17, 52.11it/s] 11%|█         | 110/1000 [00:02<00:18, 48.63it/s]
+S3 Token -> Mel Inference...
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:00<00:00,  8.33it/s]100%|██████████| 2/2 [00:00<00:00,  8.10it/s]100%|██████████| 2/2 [00:00<00:00,  8.13it/s]
+Progress 3/3
+Saved script metadata: /home/kaotickj/Music/Plague's Voice Studio/.pvs-rocm-k2ig3vqd/render.json
+Saved: /home/kaotickj/Music/Plague's Voice Studio/.pvs-rocm-k2ig3vqd/render.wav

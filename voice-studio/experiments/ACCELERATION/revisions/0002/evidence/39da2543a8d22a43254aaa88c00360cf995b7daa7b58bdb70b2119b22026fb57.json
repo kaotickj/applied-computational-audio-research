@@ -1,0 +1,63 @@
+{
+  "role": "Independent software QA only; implementation owned by packaging worker",
+  "source_sha256": {
+    "tests/test_native_vulkan_acceptance.py": "9035a785d61a2217509f0df6f24a967f9d7255f8bbfc06a394f1d072e1a883d5",
+    "src/chatterbox_studio/native_vulkan.py": "9f2923d73cc404204d2193c74303f35e03c3ea9431e5c07ad6d7e9cbd8f3121e",
+    "src/chatterbox_studio/optional_engines.py": "4105c1ee85e35379bec7966fe6f3df47549dfe37ba4b713a26690098d44c175b",
+    "src/chatterbox_studio/engine_lab.py": "f52ba896b7424e8524331dd34ff30f9bfc876e321441992e92ff1e9eac10d4b7"
+  },
+  "patch_sha256": "aec25f05623a84d72256aa649822c0e8c370c7db3443e79d22bb2b6e3ed7396b",
+  "final_test_runs": [
+    {
+      "command": ".venv-linux-build/bin/python -m pytest -q tests/test_native_vulkan_acceptance.py -k 'not test_ui_'",
+      "passed": 53,
+      "failed": 0,
+      "skipped": 0,
+      "deselected": 4,
+      "seconds": 2.71,
+      "exit": 0
+    },
+    {
+      "command": ".venv-linux-build/bin/python -m pytest -q tests/test_native_vulkan_acceptance.py -k 'test_ui_'",
+      "passed": 4,
+      "failed": 0,
+      "skipped": 0,
+      "deselected": 48,
+      "seconds": 0.21,
+      "exit": 0,
+      "scope_note": "Fresh process. Device-evidence/helper tests added afterward; UI code and these four UI tests unchanged. No broad Qt stress/retry."
+    },
+    {
+      "command": "git diff --check",
+      "exit": 0,
+      "output": ""
+    }
+  ],
+  "passed_behavioral_scope": [
+    "Explicit native routing without importing or falling into PyTorch/Python engines; literal argv safely preserves shell-like text.",
+    "Configured executable hash/model variant/size/path/lock validation fails before spawn; CustomVoice not substituted for Base.",
+    "Selected device0 must have one consistent recognizable physical declaration; llvmpipe/lavapipe/SwiftShader/software, missing/wrong/contradictory identities reject despite required GPU buffer markers.",
+    "A physical Radeon name combined with SwiftShader driver properties also rejects; declared identity and buffer scope remain explicit in metadata.",
+    "A-to-B-to-embedding uses separate private conditioning snapshots, exact transcripts and consumed-reference hashes; manuscripts and prepared clock text remain distinct.",
+    "Private existing GPU-lock contention/cancel, owned descendants and exited launcher cleanup, whole-process timeout, malformed/truncated output, diagnostic evidence and no publication on failure.",
+    "Legacy Python CPU route/control values and unknown registry/profile fields remain preserved.",
+    "Isolated Qt discovery suggests only empty fields until explicit save; backend roundtrip preserves Python controls; native profile restores paths/reference/transcript and unknown fields.",
+    "Index generation is unavailable before config/reference/CLI access; path test explicitly reports generation_supported=false; UI Generate is disabled.",
+    "Synthetic reference conversion accepts exactly30s, rejects31s/wrong-format output, keeps original bytes unchanged and adds no seek/tempo effects; no real FFmpeg invoked.",
+    "Concurrent sidecar publication preserves preexisting other-owner metadata and removes only newly promoted owned WAV."
+  ],
+  "isolation": "Private temporary Linux HOME/QSettings(no fallback)/PLAGUED_AI_HOME/HF_HOME/Studio homes/XDG paths. Stdlib executable, model-layout/config stubs, PCM fixtures and private GPU locks only.",
+  "failure_history": {
+    "diagnostic_path_failures": "Earlier three new cases failed because error/callback omitted retained log path; owner corrected callback and final cases pass.",
+    "combined_qt_exit139": "Earlier historical mixed suite segfault at existing window.show remains unresolved. It was not rerun or reclassified as passed; current four focused UI cases pass in a fresh process."
+  },
+  "unqualified": [
+    "No actual native executable/model/GPU execution, hardware probe, throughput/VRAM/latency measurements or real synthesis/listening.",
+    "Qwen native adapter has software qualification only; actual retained Linux runtime/assets still need separately coordinated qualification.",
+    "Index native synthesis remains deliberately blocked until actual placement/API evidence is qualified.",
+    "Model identity records configuration SHA and file metadata; this QA did not rehash real weight contents.",
+    "Full broader app/combined Qt lifecycle gate remains separate."
+  ],
+  "unchanged": "No real user files/settings/references/models, Windows/recovery drive, installed app, credentials, drivers, runtime packages or GPU touched; no build/install/commit/push.",
+  "status": "QA idle, implementation owner notified file complete; root may resume coordinated Linux metadata/hash inventory."
+}

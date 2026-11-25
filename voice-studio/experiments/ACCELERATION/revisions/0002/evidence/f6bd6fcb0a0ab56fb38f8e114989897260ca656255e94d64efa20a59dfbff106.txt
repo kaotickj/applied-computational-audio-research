@@ -1,0 +1,27 @@
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+Chatterbox external AMD GPU: AMD Radeon Graphics; Torch 2.10.0+rocm7.1; HIP 7.1.25424; cuda:0 is the ROCm API device.
+Loading turbo on cuda (existing local weights only)...
+/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/overlay/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+Preparing voice: reference.wav
+Generating segment 1/3 (56 characters)
+/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/overlay/transformers/integrations/sdpa_attention.py:92: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:320.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/overlay/transformers/integrations/sdpa_attention.py:92: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+  0%|          | 0/1000 [00:00<?, ?it/s]  0%|          | 5/1000 [00:00<00:20, 47.46it/s]  1%|          | 10/1000 [00:00<00:20, 47.52it/s]  2%|▏         | 15/1000 [00:00<00:20, 47.86it/s]  2%|▏         | 20/1000 [00:00<00:20, 48.23it/s]  2%|▎         | 25/1000 [00:00<00:19, 48.84it/s]  3%|▎         | 31/1000 [00:00<00:19, 49.46it/s]  4%|▎         | 37/1000 [00:00<00:19, 49.81it/s]  4%|▍         | 43/1000 [00:00<00:19, 50.35it/s]  5%|▍         | 49/1000 [00:00<00:18, 50.79it/s]  6%|▌         | 55/1000 [00:01<00:18, 51.10it/s]  6%|▌         | 61/1000 [00:01<00:18, 51.65it/s]  6%|▋         | 65/1000 [00:01<00:18, 49.56it/s]
+S3 Token -> Mel Inference...
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:00<00:00,  4.90it/s]100%|██████████| 2/2 [00:00<00:00,  6.57it/s]100%|██████████| 2/2 [00:00<00:00,  6.25it/s]
+Progress 1/3
+Generating segment 2/3 (6 characters)
+  0%|          | 0/1000 [00:00<?, ?it/s]  0%|          | 1/1000 [00:00<02:34,  6.47it/s]  1%|          | 6/1000 [00:00<00:36, 27.01it/s]  1%|          | 11/1000 [00:00<00:27, 36.12it/s]  2%|▏         | 17/1000 [00:00<00:23, 41.96it/s]  2%|▏         | 23/1000 [00:00<00:21, 45.06it/s]  3%|▎         | 29/1000 [00:00<00:20, 47.18it/s]  4%|▎         | 35/1000 [00:00<00:19, 48.78it/s]  4%|▍         | 41/1000 [00:00<00:19, 49.92it/s]  4%|▍         | 43/1000 [00:00<00:22, 43.02it/s]
+S3 Token -> Mel Inference...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 10.70it/s]100%|██████████| 2/2 [00:00<00:00, 10.69it/s]
+Progress 2/3
+Generating segment 3/3 (59 characters)
+  0%|          | 0/1000 [00:00<?, ?it/s]  0%|          | 1/1000 [00:00<02:22,  7.00it/s]  1%|          | 7/1000 [00:00<00:31, 31.58it/s]  1%|▏         | 13/1000 [00:00<00:23, 41.19it/s]  2%|▏         | 19/1000 [00:00<00:21, 45.88it/s]  2%|▎         | 25/1000 [00:00<00:19, 48.76it/s]  3%|▎         | 31/1000 [00:00<00:19, 50.46it/s]  4%|▎         | 37/1000 [00:00<00:18, 51.55it/s]  4%|▍         | 43/1000 [00:00<00:18, 52.41it/s]  5%|▍         | 49/1000 [00:01<00:18, 52.74it/s]  6%|▌         | 55/1000 [00:01<00:17, 53.26it/s]  6%|▌         | 61/1000 [00:01<00:17, 53.63it/s]  7%|▋         | 67/1000 [00:01<00:17, 53.87it/s]  7%|▋         | 73/1000 [00:01<00:17, 54.02it/s]  8%|▊         | 77/1000 [00:01<00:18, 49.13it/s]
+S3 Token -> Mel Inference...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00,  9.81it/s]100%|██████████| 2/2 [00:00<00:00,  9.81it/s]
+Progress 3/3
+Saved script metadata: /home/kaotickj/Music/Plague's Voice Studio/.pvs-rocm-0zbdrp99/render.json
+Saved: /home/kaotickj/Music/Plague's Voice Studio/.pvs-rocm-0zbdrp99/render.wav

@@ -1,0 +1,418 @@
+{
+  "model_path": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b",
+  "model_id": "Qwen/Qwen3-ForcedAligner-0.6B",
+  "model_sha256": "47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7",
+  "weights_sha256": "47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7",
+  "weights_verified": true,
+  "model_revision": "sha256:47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7",
+  "qwen_asr_version": "0.0.6",
+  "model_config_sha256": "d616c65d46c4b90bdc651b0a0963ea932732241140f337f9bb6b0335a9c8ef09",
+  "torch": "2.10.0+rocm7.1",
+  "transformers": "4.57.6",
+  "device": "cuda:0",
+  "dtype": "float32",
+  "backend": "AMD ROCm",
+  "hip": "7.1.25424",
+  "gpu_name": "AMD Radeon Graphics",
+  "gpu_arch": "gfx1102",
+  "gpu_total_memory": 17163091968,
+  "attention": "sdpa",
+  "threads": 2,
+  "interop_threads": 6,
+  "seed": 202,
+  "contract": "qwen-review-contract-1",
+  "reviewed": false,
+  "approved": false,
+  "text": "That lot ain't empty.",
+  "reference_text": "That lot ain't empty.",
+  "model_calls": 1,
+  "reference_sha256": "2a76ab7dbb65014af2478ff12647a59a0863a8d6f641fdfd21a2cd171217e96a",
+  "source_sha256": "75810b7b5b3c5465e8f20f7b3d8297a08d3f4be487829c9e01e04b16199c9d87",
+  "decoded_audio_sha256": "10d563d6e0fcb3805021562a9f23a4fa61851499b002f05972bdef02f4c7d692",
+  "segments": [
+    {
+      "text": "That lot ain't empty.",
+      "region": 0,
+      "source_token_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "native_timing_issues": [
+        {
+          "text": "empty.",
+          "token_index": 3,
+          "native_indices": [
+            3
+          ],
+          "region": 0,
+          "native_constituents": [
+            {
+              "text": "empty",
+              "native_index": 3,
+              "raw_timestamp_ms": [
+                4160.0,
+                4160.0
+              ],
+              "postprocessed_timestamp_ms": [
+                4160,
+                4160
+              ],
+              "repaired_boundaries": [
+                false,
+                false
+              ],
+              "native_clip_span": {
+                "start": 4.16,
+                "end": 4.16
+              },
+              "flags": [],
+              "issues": [
+                "zero_or_negative_native_span"
+              ]
+            }
+          ],
+          "reasons": [
+            "zero_or_negative_native_span"
+          ],
+          "status": "unresolved",
+          "source_window": [
+            145.2225,
+            149.8425
+          ]
+        }
+      ],
+      "start": 147.2225,
+      "end": 148.7425,
+      "words": [
+        {
+          "text": "That",
+          "token_index": 0,
+          "native_indices": [
+            0
+          ],
+          "region": 0,
+          "native_constituents": [
+            {
+              "text": "That",
+              "native_index": 0,
+              "raw_timestamp_ms": [
+                2000.0,
+                2080.0
+              ],
+              "postprocessed_timestamp_ms": [
+                2000,
+                2080
+              ],
+              "repaired_boundaries": [
+                false,
+                false
+              ],
+              "native_clip_span": {
+                "start": 2.0,
+                "end": 2.08
+              },
+              "flags": [
+                "qwen_resolution_limited_span_review"
+              ],
+              "issues": []
+            }
+          ],
+          "start": 147.2225,
+          "end": 147.3025,
+          "highlight_intervals": [
+            [
+              147.2225,
+              147.3025
+            ]
+          ],
+          "highlight_allowed": true,
+          "flags": [
+            "qwen_resolution_limited_span_review"
+          ],
+          "coordinates": "source_audio_seconds",
+          "source_offset_seconds": 145.2225,
+          "native_clip_span": {
+            "start": 2.0,
+            "end": 2.08
+          }
+        },
+        {
+          "text": "lot",
+          "token_index": 1,
+          "native_indices": [
+            1
+          ],
+          "region": 0,
+          "native_constituents": [
+            {
+              "text": "lot",
+              "native_index": 1,
+              "raw_timestamp_ms": [
+                2160.0,
+                2640.0
+              ],
+              "postprocessed_timestamp_ms": [
+                2160,
+                2640
+              ],
+              "repaired_boundaries": [
+                false,
+                false
+              ],
+              "native_clip_span": {
+                "start": 2.16,
+                "end": 2.64
+              },
+              "flags": [],
+              "issues": []
+            }
+          ],
+          "start": 147.3825,
+          "end": 147.86249999999998,
+          "highlight_intervals": [
+            [
+              147.3825,
+              147.86249999999998
+            ]
+          ],
+          "highlight_allowed": true,
+          "flags": [],
+          "coordinates": "source_audio_seconds",
+          "source_offset_seconds": 145.2225,
+          "native_clip_span": {
+            "start": 2.16,
+            "end": 2.64
+          }
+        },
+        {
+          "text": "ain't",
+          "token_index": 2,
+          "native_indices": [
+            2
+          ],
+          "region": 0,
+          "native_constituents": [
+            {
+              "text": "ain't",
+              "native_index": 2,
+              "raw_timestamp_ms": [
+                2640.0,
+                3520.0
+              ],
+              "postprocessed_timestamp_ms": [
+                2640,
+                3520
+              ],
+              "repaired_boundaries": [
+                false,
+                false
+              ],
+              "native_clip_span": {
+                "start": 2.64,
+                "end": 3.52
+              },
+              "flags": [],
+              "issues": []
+            }
+          ],
+          "start": 147.86249999999998,
+          "end": 148.7425,
+          "highlight_intervals": [
+            [
+              147.86249999999998,
+              148.7425
+            ]
+          ],
+          "highlight_allowed": true,
+          "flags": [],
+          "coordinates": "source_audio_seconds",
+          "source_offset_seconds": 145.2225,
+          "native_clip_span": {
+            "start": 2.64,
+            "end": 3.52
+          }
+        }
+      ],
+      "highlight_allowed": false,
+      "highlight_intervals": [],
+      "timing_kind": "partial_native_support_requires_review"
+    }
+  ],
+  "duration": 194.76,
+  "original_offset_seconds": 0,
+  "unplaced": [
+    {
+      "text": "empty.",
+      "token_index": 3,
+      "native_indices": [
+        3
+      ],
+      "region": 0,
+      "native_constituents": [
+        {
+          "text": "empty",
+          "native_index": 3,
+          "raw_timestamp_ms": [
+            4160.0,
+            4160.0
+          ],
+          "postprocessed_timestamp_ms": [
+            4160,
+            4160
+          ],
+          "repaired_boundaries": [
+            false,
+            false
+          ],
+          "native_clip_span": {
+            "start": 4.16,
+            "end": 4.16
+          },
+          "flags": [],
+          "issues": [
+            "zero_or_negative_native_span"
+          ]
+        }
+      ],
+      "reasons": [
+        "zero_or_negative_native_span"
+      ],
+      "status": "unresolved",
+      "source_window": [
+        145.2225,
+        149.8425
+      ]
+    }
+  ],
+  "native_timing_issues": [
+    {
+      "text": "empty.",
+      "token_index": 3,
+      "native_indices": [
+        3
+      ],
+      "region": 0,
+      "native_constituents": [
+        {
+          "text": "empty",
+          "native_index": 3,
+          "raw_timestamp_ms": [
+            4160.0,
+            4160.0
+          ],
+          "postprocessed_timestamp_ms": [
+            4160,
+            4160
+          ],
+          "repaired_boundaries": [
+            false,
+            false
+          ],
+          "native_clip_span": {
+            "start": 4.16,
+            "end": 4.16
+          },
+          "flags": [],
+          "issues": [
+            "zero_or_negative_native_span"
+          ]
+        }
+      ],
+      "reasons": [
+        "zero_or_negative_native_span"
+      ],
+      "status": "unresolved",
+      "source_window": [
+        145.2225,
+        149.8425
+      ]
+    }
+  ],
+  "unplaced_groups": [],
+  "regions": [
+    {
+      "start": 145.22249816894532,
+      "end": 149.84250427246093,
+      "text": "That lot ain't empty.",
+      "evidence": {
+        "kind": "operator_selected",
+        "source": "Selected existing phrase with up to two seconds of context; not a first-word onset estimate."
+      }
+    }
+  ],
+  "alignment_evidence": {
+    "version": "qwen-review-contract-1",
+    "coordinates": "source_audio_seconds",
+    "normalized_coverage_complete": true,
+    "coverage_complete": false,
+    "coverage_issues": [
+      {
+        "text": "empty.",
+        "token_index": 3,
+        "native_indices": [
+          3
+        ],
+        "region": 0,
+        "native_constituents": [
+          {
+            "text": "empty",
+            "native_index": 3,
+            "raw_timestamp_ms": [
+              4160.0,
+              4160.0
+            ],
+            "postprocessed_timestamp_ms": [
+              4160,
+              4160
+            ],
+            "repaired_boundaries": [
+              false,
+              false
+            ],
+            "native_clip_span": {
+              "start": 4.16,
+              "end": 4.16
+            },
+            "flags": [],
+            "issues": [
+              "zero_or_negative_native_span"
+            ]
+          }
+        ],
+        "reasons": [
+          "zero_or_negative_native_span"
+        ],
+        "status": "unresolved",
+        "source_window": [
+          145.2225,
+          149.8425
+        ]
+      }
+    ],
+    "window_count": 1,
+    "source_offset_applied_once": true,
+    "automatically_vocal_verified": false,
+    "timing_accuracy_verified": false,
+    "windows": [
+      {
+        "region": 0,
+        "start_sample": 2323560,
+        "end_sample": 2397480,
+        "source_offset_seconds": 145.2225,
+        "capture_directory": "/home/kaotickj/Documents/Codex/2026-11-17/task-2/gpu-integration/qwen-auto/attempts/qwen-align-rocm/qwen-align-window-000",
+        "changed_boundary_count": 0,
+        "coverage_complete": false
+      }
+    ],
+    "supplied_text_preserved": true,
+    "review_text_complete": true,
+    "unresolved_token_count": 1,
+    "withheld_regions": []
+  },
+  "timing": "Qwen native 80-ms classification with package monotonic repair; raw and post-repair evidence retained. Invalid spans remain unresolved; no interpolation by Studio.",
+  "completed": true,
+  "elapsed_seconds": 15.158060917998228,
+  "peak_rss_kib": 3100500
+}

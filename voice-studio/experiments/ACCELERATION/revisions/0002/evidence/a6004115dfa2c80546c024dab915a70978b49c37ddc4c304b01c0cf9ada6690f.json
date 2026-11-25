@@ -1,0 +1,701 @@
+{
+  "model_path": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b",
+  "model_id": "Qwen/Qwen3-ForcedAligner-0.6B",
+  "model_sha256": "47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7",
+  "weights_sha256": "47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7",
+  "weights_verified": true,
+  "model_revision": "sha256:47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7",
+  "qwen_asr_version": "0.0.6",
+  "model_config_sha256": "d616c65d46c4b90bdc651b0a0963ea932732241140f337f9bb6b0335a9c8ef09",
+  "torch": "2.10.0+rocm7.1",
+  "transformers": "4.57.6",
+  "device": "cuda:0",
+  "dtype": "float32",
+  "backend": "AMD ROCm",
+  "hip": "7.1.25424",
+  "gpu_name": "AMD Radeon Graphics",
+  "gpu_arch": "gfx1102",
+  "gpu_total_memory": 17163091968,
+  "attention": "sdpa",
+  "threads": 6,
+  "interop_threads": 6,
+  "seed": 202,
+  "contract": "qwen-review-contract-1",
+  "reviewed": false,
+  "approved": false,
+  "text": "The rain came down on Good Neighbor like the sky had destitute.",
+  "reference_text": "The rain came down on Good Neighbor like the sky had destitute.",
+  "model_calls": 1,
+  "reference_sha256": "15a68dfc9d69cba888ef78ab2d1ae759a37a41474ffae4a5b4d2c6490292eb1c",
+  "source_sha256": "1f40b2e51ebf5b6ce3462abef446e87829399de590e826f19d63d7f885f2f3ca",
+  "decoded_audio_sha256": "1f40b2e51ebf5b6ce3462abef446e87829399de590e826f19d63d7f885f2f3ca",
+  "segments": [
+    {
+      "text": "The",
+      "region": 0,
+      "source_token_indices": [
+        0
+      ],
+      "native_timing_issues": [],
+      "start": 0.32,
+      "end": 1.92,
+      "words": [
+        {
+          "text": "The",
+          "token_index": 0,
+          "native_indices": [
+            0
+          ],
+          "region": 0,
+          "native_constituents": [
+            {
+              "text": "The",
+              "native_index": 0,
+              "raw_timestamp_ms": [
+                320.0,
+                1920.0
+              ],
+              "postprocessed_timestamp_ms": [
+                320,
+                1920
+              ],
+              "repaired_boundaries": [
+                false,
+                false
+              ],
+              "native_clip_span": {
+                "start": 0.32,
+                "end": 1.92
+              },
+              "flags": [],
+              "issues": []
+            }
+          ],
+          "start": 0.32,
+          "end": 1.92,
+          "highlight_intervals": [
+            [
+              0.32,
+              1.92
+            ]
+          ],
+          "highlight_allowed": true,
+          "flags": [],
+          "coordinates": "source_audio_seconds",
+          "source_offset_seconds": 0.0,
+          "native_clip_span": {
+            "start": 0.32,
+            "end": 1.92
+          }
+        }
+      ]
+    },
+    {
+      "text": "rain came down on Good Neighbor",
+      "region": 0,
+      "source_token_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "native_timing_issues": [],
+      "start": 4.16,
+      "end": 6.96,
+      "words": [
+        {
+          "text": "rain",
+          "token_index": 1,
+          "native_indices": [
+            1
+          ],
+          "region": 0,
+          "native_constituents": [
+            {
+              "text": "rain",
+              "native_index": 1,
+              "raw_timestamp_ms": [
+                4160.0,
+                4800.0
+              ],
+              "postprocessed_timestamp_ms": [
+                4160,
+                4800
+              ],
+              "repaired_boundaries": [
+                false,
+                false
+              ],
+              "native_clip_span": {
+                "start": 4.16,
+                "end": 4.8
+              },
+              "flags": [],
+              "issues": []
+            }
+          ],
+          "start": 4.16,
+          "end": 4.8,
+          "highlight_intervals": [
+            [
+              4.16,
+              4.8
+            ]
+          ],
+          "highlight_allowed": true,
+          "flags": [],
+          "coordinates": "source_audio_seconds",
+          "source_offset_seconds": 0.0,
+          "native_clip_span": {
+            "start": 4.16,
+            "end": 4.8
+          }
+        },
+        {
+          "text": "came",
+          "token_index": 2,
+          "native_indices": [
+            2
+          ],
+          "region": 0,
+          "native_constituents": [
+            {
+              "text": "came",
+              "native_index": 2,
+              "raw_timestamp_ms": [
+                4800.0,
+                5280.0
+              ],
+              "postprocessed_timestamp_ms": [
+                4800,
+                5280
+              ],
+              "repaired_boundaries": [
+                false,
+                false
+              ],
+              "native_clip_span": {
+                "start": 4.8,
+                "end": 5.28
+              },
+              "flags": [],
+              "issues": []
+            }
+          ],
+          "start": 4.8,
+          "end": 5.28,
+          "highlight_intervals": [
+            [
+              4.8,
+              5.28
+            ]
+          ],
+          "highlight_allowed": true,
+          "flags": [],
+          "coordinates": "source_audio_seconds",
+          "source_offset_seconds": 0.0,
+          "native_clip_span": {
+            "start": 4.8,
+            "end": 5.28
+          }
+        },
+        {
+          "text": "down",
+          "token_index": 3,
+          "native_indices": [
+            3
+          ],
+          "region": 0,
+          "native_constituents": [
+            {
+              "text": "down",
+              "native_index": 3,
+              "raw_timestamp_ms": [
+                5280.0,
+                5840.0
+              ],
+              "postprocessed_timestamp_ms": [
+                5280,
+                5840
+              ],
+              "repaired_boundaries": [
+                false,
+                false
+              ],
+              "native_clip_span": {
+                "start": 5.28,
+                "end": 5.84
+              },
+              "flags": [],
+              "issues": []
+            }
+          ],
+          "start": 5.28,
+          "end": 5.84,
+          "highlight_intervals": [
+            [
+              5.28,
+              5.84
+            ]
+          ],
+          "highlight_allowed": true,
+          "flags": [],
+          "coordinates": "source_audio_seconds",
+          "source_offset_seconds": 0.0,
+          "native_clip_span": {
+            "start": 5.28,
+            "end": 5.84
+          }
+        },
+        {
+          "text": "on",
+          "token_index": 4,
+          "native_indices": [
+            4
+          ],
+          "region": 0,
+          "native_constituents": [
+            {
+              "text": "on",
+              "native_index": 4,
+              "raw_timestamp_ms": [
+                5840.0,
+                6080.0
+              ],
+              "postprocessed_timestamp_ms": [
+                5840,
+                6080
+              ],
+              "repaired_boundaries": [
+                false,
+                false
+              ],
+              "native_clip_span": {
+                "start": 5.84,
+                "end": 6.08
+              },
+              "flags": [],
+              "issues": []
+            }
+          ],
+          "start": 5.84,
+          "end": 6.08,
+          "highlight_intervals": [
+            [
+              5.84,
+              6.08
+            ]
+          ],
+          "highlight_allowed": true,
+          "flags": [],
+          "coordinates": "source_audio_seconds",
+          "source_offset_seconds": 0.0,
+          "native_clip_span": {
+            "start": 5.84,
+            "end": 6.08
+          }
+        },
+        {
+          "text": "Good",
+          "token_index": 5,
+          "native_indices": [
+            5
+          ],
+          "region": 0,
+          "native_constituents": [
+            {
+              "text": "Good",
+              "native_index": 5,
+              "raw_timestamp_ms": [
+                6080.0,
+                6320.0
+              ],
+              "postprocessed_timestamp_ms": [
+                6080,
+                6320
+              ],
+              "repaired_boundaries": [
+                false,
+                false
+              ],
+              "native_clip_span": {
+                "start": 6.08,
+                "end": 6.32
+              },
+              "flags": [],
+              "issues": []
+            }
+          ],
+          "start": 6.08,
+          "end": 6.32,
+          "highlight_intervals": [
+            [
+              6.08,
+              6.32
+            ]
+          ],
+          "highlight_allowed": true,
+          "flags": [],
+          "coordinates": "source_audio_seconds",
+          "source_offset_seconds": 0.0,
+          "native_clip_span": {
+            "start": 6.08,
+            "end": 6.32
+          }
+        },
+        {
+          "text": "Neighbor",
+          "token_index": 6,
+          "native_indices": [
+            6
+          ],
+          "region": 0,
+          "native_constituents": [
+            {
+              "text": "Neighbor",
+              "native_index": 6,
+              "raw_timestamp_ms": [
+                6320.0,
+                6960.0
+              ],
+              "postprocessed_timestamp_ms": [
+                6320,
+                6960
+              ],
+              "repaired_boundaries": [
+                false,
+                false
+              ],
+              "native_clip_span": {
+                "start": 6.32,
+                "end": 6.96
+              },
+              "flags": [],
+              "issues": []
+            }
+          ],
+          "start": 6.32,
+          "end": 6.96,
+          "highlight_intervals": [
+            [
+              6.32,
+              6.96
+            ]
+          ],
+          "highlight_allowed": true,
+          "flags": [],
+          "coordinates": "source_audio_seconds",
+          "source_offset_seconds": 0.0,
+          "native_clip_span": {
+            "start": 6.32,
+            "end": 6.96
+          }
+        }
+      ]
+    },
+    {
+      "text": "like the sky had destitute.",
+      "region": 0,
+      "source_token_indices": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "native_timing_issues": [],
+      "start": 8.4,
+      "end": 10.0,
+      "words": [
+        {
+          "text": "like",
+          "token_index": 7,
+          "native_indices": [
+            7
+          ],
+          "region": 0,
+          "native_constituents": [
+            {
+              "text": "like",
+              "native_index": 7,
+              "raw_timestamp_ms": [
+                8400.0,
+                8640.0
+              ],
+              "postprocessed_timestamp_ms": [
+                8400,
+                8640
+              ],
+              "repaired_boundaries": [
+                false,
+                false
+              ],
+              "native_clip_span": {
+                "start": 8.4,
+                "end": 8.64
+              },
+              "flags": [],
+              "issues": []
+            }
+          ],
+          "start": 8.4,
+          "end": 8.64,
+          "highlight_intervals": [
+            [
+              8.4,
+              8.64
+            ]
+          ],
+          "highlight_allowed": true,
+          "flags": [],
+          "coordinates": "source_audio_seconds",
+          "source_offset_seconds": 0.0,
+          "native_clip_span": {
+            "start": 8.4,
+            "end": 8.64
+          }
+        },
+        {
+          "text": "the",
+          "token_index": 8,
+          "native_indices": [
+            8
+          ],
+          "region": 0,
+          "native_constituents": [
+            {
+              "text": "the",
+              "native_index": 8,
+              "raw_timestamp_ms": [
+                8640.0,
+                8720.0
+              ],
+              "postprocessed_timestamp_ms": [
+                8640,
+                8720
+              ],
+              "repaired_boundaries": [
+                false,
+                false
+              ],
+              "native_clip_span": {
+                "start": 8.64,
+                "end": 8.72
+              },
+              "flags": [
+                "qwen_resolution_limited_span_review"
+              ],
+              "issues": []
+            }
+          ],
+          "start": 8.64,
+          "end": 8.72,
+          "highlight_intervals": [
+            [
+              8.64,
+              8.72
+            ]
+          ],
+          "highlight_allowed": true,
+          "flags": [
+            "qwen_resolution_limited_span_review"
+          ],
+          "coordinates": "source_audio_seconds",
+          "source_offset_seconds": 0.0,
+          "native_clip_span": {
+            "start": 8.64,
+            "end": 8.72
+          }
+        },
+        {
+          "text": "sky",
+          "token_index": 9,
+          "native_indices": [
+            9
+          ],
+          "region": 0,
+          "native_constituents": [
+            {
+              "text": "sky",
+              "native_index": 9,
+              "raw_timestamp_ms": [
+                8720.0,
+                9200.0
+              ],
+              "postprocessed_timestamp_ms": [
+                8720,
+                9200
+              ],
+              "repaired_boundaries": [
+                false,
+                false
+              ],
+              "native_clip_span": {
+                "start": 8.72,
+                "end": 9.2
+              },
+              "flags": [],
+              "issues": []
+            }
+          ],
+          "start": 8.72,
+          "end": 9.2,
+          "highlight_intervals": [
+            [
+              8.72,
+              9.2
+            ]
+          ],
+          "highlight_allowed": true,
+          "flags": [],
+          "coordinates": "source_audio_seconds",
+          "source_offset_seconds": 0.0,
+          "native_clip_span": {
+            "start": 8.72,
+            "end": 9.2
+          }
+        },
+        {
+          "text": "had",
+          "token_index": 10,
+          "native_indices": [
+            10
+          ],
+          "region": 0,
+          "native_constituents": [
+            {
+              "text": "had",
+              "native_index": 10,
+              "raw_timestamp_ms": [
+                9200.0,
+                9520.0
+              ],
+              "postprocessed_timestamp_ms": [
+                9200,
+                9520
+              ],
+              "repaired_boundaries": [
+                false,
+                false
+              ],
+              "native_clip_span": {
+                "start": 9.2,
+                "end": 9.52
+              },
+              "flags": [],
+              "issues": []
+            }
+          ],
+          "start": 9.2,
+          "end": 9.52,
+          "highlight_intervals": [
+            [
+              9.2,
+              9.52
+            ]
+          ],
+          "highlight_allowed": true,
+          "flags": [],
+          "coordinates": "source_audio_seconds",
+          "source_offset_seconds": 0.0,
+          "native_clip_span": {
+            "start": 9.2,
+            "end": 9.52
+          }
+        },
+        {
+          "text": "destitute.",
+          "token_index": 11,
+          "native_indices": [
+            11
+          ],
+          "region": 0,
+          "native_constituents": [
+            {
+              "text": "destitute",
+              "native_index": 11,
+              "raw_timestamp_ms": [
+                9520.0,
+                10000.0
+              ],
+              "postprocessed_timestamp_ms": [
+                9520,
+                10000
+              ],
+              "repaired_boundaries": [
+                false,
+                false
+              ],
+              "native_clip_span": {
+                "start": 9.52,
+                "end": 10.0
+              },
+              "flags": [],
+              "issues": []
+            }
+          ],
+          "start": 9.52,
+          "end": 10.0,
+          "highlight_intervals": [
+            [
+              9.52,
+              10.0
+            ]
+          ],
+          "highlight_allowed": true,
+          "flags": [],
+          "coordinates": "source_audio_seconds",
+          "source_offset_seconds": 0.0,
+          "native_clip_span": {
+            "start": 9.52,
+            "end": 10.0
+          }
+        }
+      ]
+    }
+  ],
+  "duration": 12.0,
+  "original_offset_seconds": 0,
+  "unplaced": [],
+  "native_timing_issues": [],
+  "unplaced_groups": [],
+  "regions": [
+    {
+      "start": 0,
+      "end": 12.0,
+      "text": "The rain came down on Good Neighbor like the sky had destitute."
+    }
+  ],
+  "alignment_evidence": {
+    "version": "qwen-review-contract-1",
+    "coordinates": "source_audio_seconds",
+    "normalized_coverage_complete": true,
+    "coverage_complete": true,
+    "coverage_issues": [],
+    "window_count": 1,
+    "source_offset_applied_once": true,
+    "automatically_vocal_verified": false,
+    "timing_accuracy_verified": false,
+    "windows": [
+      {
+        "region": 0,
+        "start_sample": 0,
+        "end_sample": 192000,
+        "source_offset_seconds": 0.0,
+        "capture_directory": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runs/align-rocm-validated/qwen-align-window-000",
+        "changed_boundary_count": 0,
+        "coverage_complete": true
+      }
+    ],
+    "supplied_text_preserved": true,
+    "review_text_complete": true,
+    "unresolved_token_count": 0,
+    "withheld_regions": []
+  },
+  "timing": "Qwen native 80-ms classification with package monotonic repair; raw and post-repair evidence retained. Invalid spans remain unresolved; no interpolation by Studio.",
+  "completed": true,
+  "elapsed_seconds": 9.168471959012095,
+  "peak_rss_kib": 3056824
+}

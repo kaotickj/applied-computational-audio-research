@@ -1,0 +1,49 @@
+{
+  "recorded_utc": "2026-10-25T20:34:04.452818+00:00",
+  "status": "paused_for_root_owned_drive_recovery",
+  "branch": "codex/gpu-and-time-preparation",
+  "head": "8ed5d5a2a5caf1b794761ea2a54b664d97604ffc",
+  "files": [
+    {
+      "path": "src/chatterbox_studio/native_vulkan.py",
+      "bytes": 18711,
+      "sha256": "278f76caa31cb09b03f42f7959bcb40532f45d31a80c39856b69d9b3c89cf147"
+    },
+    {
+      "path": "src/chatterbox_studio/optional_engines.py",
+      "bytes": 28403,
+      "sha256": "ab178e2e18e0dcc13a0df1496d11324e86bb8046938c51757010826b9f71b0f9"
+    },
+    {
+      "path": "src/chatterbox_studio/engine_lab.py",
+      "bytes": 39930,
+      "sha256": "e7fae72620d0f6819b8c00d67d27ef004a5f7c8592cab13ec2bc9a5815db6736"
+    },
+    {
+      "path": "tests/test_native_vulkan_acceptance.py",
+      "bytes": 14731,
+      "sha256": "2ce0d591cd5d2bb66d177d856b912e12649dd65b7c9997ab85917ecf8391940e"
+    }
+  ],
+  "shared_files_note": "Patch and copies retain the already-present clock preparation changes; no reset or commit performed. Other working tree files remain untouched.",
+  "executed_tests": [
+    {
+      "command": ".venv-linux-build/bin/python -m pytest tests/test_optional_engines.py tests/test_native_vulkan_acceptance.py -q",
+      "result": "46 passed in 3.71s; test file snapshot may precede the independently added adversarial cases."
+    },
+    {
+      "owner": "independent QA time_preparation",
+      "result": "Reported 9 pure import/config/command/control/model-size/private-lock tests and 4 adversarial process tests passing."
+    }
+  ],
+  "diff_check_exit": 0,
+  "diff_check_output": "",
+  "unresolved": [
+    "No actual native CLI or GPU model synthesis performed.",
+    "Index required placement component keys are provisional and unverified; independent static review cannot prove exact logger markers. Must resolve before real qualification.",
+    "Final combined test file after independent additions has not been rerun as one suite.",
+    "UI backend/profile/discovery round-trip tests and reference conversion boundary tests not completed.",
+    "No install, build, settings save, publication or source commit performed."
+  ],
+  "disk_scope": "Small checkpoint on existing root-filesystem workspace only; no model/source drive reads."
+}

@@ -1,0 +1,16 @@
+{
+  "phase": "failed",
+  "audio_accepted": false,
+  "parent_death_guard": {
+    "signal": "SIGTERM",
+    "parent_pid": 531781,
+    "scope": "owned Linux ROCm child only"
+  },
+  "hardware": {
+    "pci_device": "0000:2d:00.0",
+    "vendor": "0x1002",
+    "device": "0x7480",
+    "busy_percent": 4
+  },
+  "error": "Traceback (most recent call last):\n  File \"/usr/lib/plagues-voice-studio/_internal/rocm_source/chatterbox_studio/rocm_child.py\", line 94, in run\n    raise RuntimeError('This runtime cannot execute AMD ROCm; CPU fallback is forbidden')\nRuntimeError: This runtime cannot execute AMD ROCm; CPU fallback is forbidden\n"
+}

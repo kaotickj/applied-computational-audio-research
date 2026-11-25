@@ -1,0 +1,6 @@
+{
+  "upstream_sdist_sha256": "sha256:37a91a3921809d9f44748ffc73c0a55c9f366c85a3ef5c2ae0cc09540432eb96",
+  "change": "Requires-Dist provider triton -> official pytorch-triton-rocm3.4.0; Python inference/tokenizer code unchanged",
+  "reason": "Avoid two distributions overwriting the same triton module namespace",
+  "upstream_source_code_modified": false
+}

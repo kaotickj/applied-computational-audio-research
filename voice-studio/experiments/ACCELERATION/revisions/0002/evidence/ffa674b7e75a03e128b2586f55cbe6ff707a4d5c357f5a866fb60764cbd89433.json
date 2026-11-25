@@ -1,0 +1,37 @@
+{
+  "status": "quiescent_completed_before_user_stop",
+  "stop_instruction": "Jay requested shutdown after his own salvaged-home transfer completes. No worker shutdown or timer is authorized.",
+  "own_process_verification": {
+    "tool_session": 95095,
+    "setup_exit_code": 0,
+    "probe_exit_code": 0,
+    "probe_reaped_by_supervisor_wait": true,
+    "active_worker_pid": null,
+    "basis": "Completed execution-tool result and supervisor receipt; no process or test was relaunched."
+  },
+  "receipt": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/receipt.json",
+  "receipt_sha256": "930cd78465e8d296d73e3537777a10f0003174b4c88f882782001b269a5b0ded",
+  "cached_wheels_hash_verified": 39,
+  "new_wheels_publisher_hash_verified": 7,
+  "new_download_bytes": 12138578,
+  "zip_preflight_expanded_payload_bytes": 194247209,
+  "zip_preflight_conservative_peak_bytes": 290832820,
+  "max_recorded_private_allocated_bytes": 224743424,
+  "minimum_recorded_free_bytes": 54961913856,
+  "model_free_probe": {
+    "status": "passed_imports_and_signatures_only",
+    "wall_seconds": 13.001,
+    "sampled_peak_rss_bytes": 1066057728,
+    "torch": "2.10.0+rocm7.1",
+    "torchaudio": "2.10.0+rocm7.1",
+    "gpu_claim_scope": "No model constructors, explicit GPU availability/device queries, allocations or kernels called by probe. Torch HIP libraries imported with child GPU visibility empty; native-library internals were not traced.",
+    "stderr": "/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory"
+  },
+  "partial_setup": false,
+  "production_changes": false,
+  "windows_access": false,
+  "next_resume_step": "No setup resume is needed. Await explicit continuation and root resource clearance before any model/GPU qualification. Torch2.10 versus upstream2.6 remains experimental; English-only runtime scope excludes Gradio and the compiled multilingual segmenter.",
+  "rollback": "Cease use of the private overlay path. No installed application, existing runtime, settings or user transfer requires rollback. Preserve this directory and receipts until reviewed.",
+  "user_transfer_or_terminal_touched": false,
+  "shutdown_or_timer_created": false
+}

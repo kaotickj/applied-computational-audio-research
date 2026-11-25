@@ -1,0 +1,40 @@
+{
+  "purpose": "Experimental Chatterbox English dependency/import qualification using PyTorch ROCm; not Qwen/Index native Vulkan",
+  "approval_status": "Local facilitator confirmed no request or direct approval exists for this exact overlay; previous CPU setup approval is separate.",
+  "destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe",
+  "destination_status": "Proposed only, not created or installed",
+  "layout": {"wheelhouse":"Seven newly downloaded pinned wheels","site-packages":"Private extracted/installed wheel overlay","logs":"Bounded probe diagnostics"},
+  "interpreter_reused": "/opt/gnb-reading-voice/bin/python",
+  "existing_runtime": "Python3.13 with Torch/torchaudio2.10.0+rocm7.1; read-only reuse, no package modifications or Torch duplication",
+  "compatibility_limit": "Torch/torchaudio2.10 differ from upstream Chatterbox2.6 pins. English-only experiment; Gradio and compiled multilingual segmenter excluded. No guarantee of successful import or GPU synthesis.",
+  "new_packages": [
+    {"name":"Pillow","version":"12.3.0","purpose":"PIL import required by Diffusers utilities","bytes":6937129},
+    {"name":"ml-dtypes","version":"0.5.4","purpose":"Numeric dtype support required by the ONNX dependency path","bytes":5010956},
+    {"name":"wrapt","version":"2.5.1","purpose":"Decorator support required by Deprecated; selected pure-Python wheel","bytes":81849},
+    {"name":"standard-aifc","version":"3.13.0","purpose":"Python3.13 replacement for removed aifc, imported by audio libraries","bytes":10492},
+    {"name":"standard-sunau","version":"3.13.0","purpose":"Python3.13 replacement for removed sunau, imported by audio libraries","bytes":7364},
+    {"name":"standard-chunk","version":"3.13.0","purpose":"Chunk parser required by standard-aifc","bytes":4944},
+    {"name":"audioop-lts","version":"0.2.2","purpose":"PCM audio operations required by the audio backports","bytes":85844}
+  ],
+  "official_sources": "Release metadata from pypi.org; pinned wheel URLs under files.pythonhosted.org",
+  "checksum_status": "Each new expected SHA256 is pinned from publisher registry metadata; package bytes have not been downloaded or checked yet. All new downloads and39 cached wheels must pass exact hashes before offline installation/extraction.",
+  "new_download_bytes": 12138578,
+  "download_ceiling_bytes": 13000000,
+  "private_increment_hardcap_bytes": 536870912,
+  "free_reserve_bytes": 21474836480,
+  "estimated_peak_increment_bytes": 366304570,
+  "expansion_guard": "Inspect ZIP central-directory/member sizes and rounded allocation before extraction, including wheel staging, temporary files and bounded logs/cache; stop before exceeding512MiB or20GiB reserve.",
+  "cached_reuse": "39 previously verified wheels,69,200,952B compressed/148,874,218B expanded; exact filenames/versions/hashes in existing reuse manifest",
+  "pinned_code_sources": {
+    "Chatterbox":"https://github.com/resemble-ai/chatterbox/tree/5de7a54aa4e5e2baadb0182dde554908b48b85c2",
+    "Perth":"https://github.com/resemble-ai/Perth/tree/ff1c8ac55a976971245cdd53c18d6131ca00d993"
+  },
+  "installation_method": "Only pinned existing/new wheels, offline --no-index --no-deps --target private/site-packages; no source builds/setup.py hooks, floating resolution, global pip, system packages, drivers or models. Existing Chatterbox/Perth wheels are reused without rebuilding.",
+  "isolation": "Dedicated child using existing Python with -I -B and explicit private sys.path; no global PYTHONPATH or service changes. Offline HuggingFace settings, no model construction or device queries in first probe. No writes into existing runtime, app, settings, model folders or Windows volume.",
+  "first_test": "Offline model-free imports/version/signature checks for Chatterbox English and its dependencies in a bounded child (30seconds,2CPUthreads, monitored3GiBRSS); no models, CUDA/HIP kernels or synthesis. Stop/report missing dependencies; no automatic further downloads.",
+  "later_test": "Separate coordinated short real Chatterbox CPU/GPU comparison only after import qualification and resource/asset approval; measure actual device, time, memory and audio/listening independently.",
+  "rollback": "Stop the private child and cease using its private path. Existing app/runtime never changed; retain evidence and remove only the isolated experiment directory later if authorized. No restoration of production packages/settings is required.",
+  "downloads_installations_imports_run": false,
+  "download_manifest": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/chatterbox-rocm-pypi-metadata-20261025/resolved-download-manifest.json",
+  "cached_reuse_manifest": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/chatterbox-rocm-overlay-static-review-20261025.json"
+}

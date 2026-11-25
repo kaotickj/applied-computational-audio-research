@@ -1,0 +1,190 @@
+{
+  "status": "metadata_resolved_no_package_download",
+  "metadata_transfer": {
+    "status": "release_metadata_closure_resolved",
+    "wire_bytes": 196863,
+    "decoded_bytes": 734899,
+    "cap_bytes": 262144,
+    "budget_semantics": "Actual compressed response-body bytes transferred; decoded sizes separately recorded. No wheel or source package bodies requested.",
+    "completed": [
+      "standard-aifc",
+      "standard-sunau",
+      "pillow",
+      "ml-dtypes",
+      "wrapt",
+      "standard-chunk",
+      "audioop-lts"
+    ]
+  },
+  "new_wheels": [
+    {
+      "name": "standard-aifc",
+      "version": "3.13.0",
+      "filename": "standard_aifc-3.13.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/c3/52/5fbb203394cc852334d1575cc020f6bcec768d2265355984dfd361968f36/standard_aifc-3.13.0-py3-none-any.whl",
+      "bytes": 10492,
+      "sha256": "f7ae09cc57de1224a0dd8e3eb8f73830be7c3d0bc485de4c1f82b4a7f645ac66",
+      "requires_python": null,
+      "requires_dist_release_metadata": [
+        "standard-chunk; python_version >= \"3.13\"",
+        "audioop-lts; python_version >= \"3.13\""
+      ],
+      "wheel_tag": "py3-none-any",
+      "metadata_source": "https://pypi.org/pypi/standard-aifc/3.13.0/json"
+    },
+    {
+      "name": "standard-sunau",
+      "version": "3.13.0",
+      "filename": "standard_sunau-3.13.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/34/ae/e3707f6c1bc6f7aa0df600ba8075bfb8a19252140cd595335be60e25f9ee/standard_sunau-3.13.0-py3-none-any.whl",
+      "bytes": 7364,
+      "sha256": "53af624a9529c41062f4c2fd33837f297f3baa196b0cfceffea6555654602622",
+      "requires_python": null,
+      "requires_dist_release_metadata": [
+        "audioop-lts; python_version >= \"3.13\""
+      ],
+      "wheel_tag": "py3-none-any",
+      "metadata_source": "https://pypi.org/pypi/standard-sunau/3.13.0/json"
+    },
+    {
+      "name": "pillow",
+      "version": "12.3.0",
+      "filename": "pillow-12.3.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/f7/62/de5bdd77d935331f4f802edc11e4d82950f642caad6cb2f949837b8560e2/pillow-12.3.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 6937129,
+      "sha256": "0847a763afefb695bc912d7c131e7e0632d4edc1d8698f58ddabec8e46b8b6d3",
+      "requires_python": ">=3.10",
+      "requires_dist_release_metadata": [
+        "furo; extra == \"docs\"",
+        "olefile; extra == \"docs\"",
+        "sphinx>=8.2; extra == \"docs\"",
+        "sphinx-autobuild; extra == \"docs\"",
+        "sphinx-copybutton; extra == \"docs\"",
+        "sphinx-inline-tabs; extra == \"docs\"",
+        "sphinxext-opengraph; extra == \"docs\"",
+        "olefile; extra == \"fpx\"",
+        "olefile; extra == \"mic\"",
+        "arro3-compute; extra == \"test-arrow\"",
+        "arro3-core; extra == \"test-arrow\"",
+        "nanoarrow; extra == \"test-arrow\"",
+        "pyarrow; extra == \"test-arrow\"",
+        "coverage>=7.4.2; extra == \"tests\"",
+        "defusedxml; extra == \"tests\"",
+        "markdown2; extra == \"tests\"",
+        "olefile; extra == \"tests\"",
+        "packaging; extra == \"tests\"",
+        "pytest; extra == \"tests\"",
+        "pytest-cov; extra == \"tests\"",
+        "pytest-timeout; extra == \"tests\"",
+        "pytest-xdist; extra == \"tests\"",
+        "setuptools; extra == \"tests\"",
+        "trove-classifiers>=2024.10.12; extra == \"tests\"",
+        "defusedxml; extra == \"xmp\""
+      ],
+      "wheel_tag": "cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64",
+      "metadata_source": "https://pypi.org/pypi/pillow/12.3.0/json"
+    },
+    {
+      "name": "ml-dtypes",
+      "version": "0.5.4",
+      "filename": "ml_dtypes-0.5.4-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/eb/33/40cd74219417e78b97c47802037cf2d87b91973e18bb968a7da48a96ea44/ml_dtypes-0.5.4-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 5010956,
+      "sha256": "533ce891ba774eabf607172254f2e7260ba5f57bdd64030c9a4fcfbd99815d0d",
+      "requires_python": ">=3.9",
+      "requires_dist_release_metadata": [
+        "numpy>=1.21",
+        "numpy>=1.21.2; python_version >= \"3.10\"",
+        "numpy>=1.23.3; python_version >= \"3.11\"",
+        "numpy>=1.26.0; python_version >= \"3.12\"",
+        "numpy>=2.1.0; python_version >= \"3.13\"",
+        "absl-py; extra == \"dev\"",
+        "pytest; extra == \"dev\"",
+        "pytest-xdist; extra == \"dev\"",
+        "pylint>=2.6.0; extra == \"dev\"",
+        "pyink; extra == \"dev\""
+      ],
+      "wheel_tag": "cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64",
+      "metadata_source": "https://pypi.org/pypi/ml_dtypes/0.5.4/json"
+    },
+    {
+      "name": "wrapt",
+      "version": "2.5.1",
+      "filename": "wrapt-2.5.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/bc/0c/7da7513ddcc8f1d831ec4bfbedc9f7f174ecb91042bc16916fc1e0d06b22/wrapt-2.5.1-py3-none-any.whl",
+      "bytes": 81849,
+      "sha256": "c6e6c226b1ca5402d7ae5fb34a0d21f1b49124fe4200e5884d1e19e53c47ac1d",
+      "requires_python": ">=3.9",
+      "requires_dist_release_metadata": [
+        "pytest; extra == \"dev\"",
+        "setuptools; extra == \"dev\""
+      ],
+      "wheel_tag": "py3-none-any",
+      "metadata_source": "https://pypi.org/pypi/wrapt/2.5.1/json"
+    },
+    {
+      "name": "standard-chunk",
+      "version": "3.13.0",
+      "filename": "standard_chunk-3.13.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/7a/90/a5c1084d87767d787a6caba615aa50dc587229646308d9420c960cb5e4c0/standard_chunk-3.13.0-py3-none-any.whl",
+      "bytes": 4944,
+      "sha256": "17880a26c285189c644bd5bd8f8ed2bdb795d216e3293e6dbe55bbd848e2982c",
+      "requires_python": null,
+      "requires_dist_release_metadata": [],
+      "wheel_tag": "py3-none-any",
+      "metadata_source": "https://pypi.org/pypi/standard-chunk/3.13.0/json"
+    },
+    {
+      "name": "audioop-lts",
+      "version": "0.2.2",
+      "filename": "audioop_lts-0.2.2-cp313-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/b8/3b/e8964210b5e216e5041593b7d33e97ee65967f17c282e8510d19c666dab4/audioop_lts-0.2.2-cp313-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+      "bytes": 85844,
+      "sha256": "51c916108c56aa6e426ce611946f901badac950ee2ddaf302b7ed35d9958970d",
+      "requires_python": ">=3.13",
+      "requires_dist_release_metadata": [],
+      "wheel_tag": "cp313-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64",
+      "metadata_source": "https://pypi.org/pypi/audioop-lts/0.2.2/json"
+    }
+  ],
+  "new_wheel_count": 7,
+  "exact_new_download_bytes": 12138578,
+  "proposed_package_transfer_cap_bytes": 13000000,
+  "new_dependency_closure": "standard-aifc requires standard-chunk and audioop-lts; standard-sunau requires audioop-lts. No mandatory further dependencies on these seven except NumPy>=2.1.0 for ml-dtypes, satisfied by existing2.5.4. Extras not selected.",
+  "existing_reuse_manifest": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/chatterbox-rocm-overlay-static-review-20261025.json",
+  "existing_reused_wheel_count": 39,
+  "existing_wheel_compressed_bytes": 69200952,
+  "existing_expanded_payload_bytes": 148874218,
+  "existing_rounded_4k_file_bytes": 161796096,
+  "existing_runtime": "/opt/gnb-reading-voice",
+  "torch_pin_exception": "2.10.0+rocm7.1 reused with matching torchaudio; upstream pinned2.6.0. Experimental only.",
+  "remaining_intentional_scope_exclusions": [
+    "Gradio web demo omitted; its full dependency closure is not installed.",
+    "spacy-pkuseg compiled segmenter omitted; MTL constructor and multilingual acceptance unqualified.",
+    "Underlying Qwen package remains unused; overlay Transformers5.2 differs from that service package requirement. Existing service files unchanged."
+  ],
+  "space_proposal": {
+    "existing_torch_duplication_bytes": 0,
+    "runtime_source_wheel_model_asset": "Existing verified Perth wheel includes37,429,684B asset; reused locally, no model download.",
+    "estimated_peak_increment_bytes": 366304570,
+    "estimate_GiB": 0.3411477152258158,
+    "estimate_method": "Existing 4KiB-rounded files +10x new compressed bytes for unmeasured expansion +all new compressed wheels +one37,429,684B extraction temporary +32MiB logs/cache. Estimate only, not a measured or guaranteed expansion bound.",
+    "hard_increment_cap_bytes": 536870912,
+    "required_free_reserve_bytes": 21474836480,
+    "pre_extract_gate": "After approved wheel download, verify every SHA and inspect ZIP central-directory sizes and filesystem-rounded member estimates before extraction. Reject if final overlay, wheel downloads, extraction temporary and cache/log allowance exceed512MiB. Enforce cap and20GiB reserve throughout; do not use unapproved space elsewhere.",
+    "new_wheel_expanded_bytes": "Unknown until approved package download; no wheel/ZIP ranges requested during metadata-only research."
+  },
+  "proposed_next_phase": {
+    "download_only_pins_in_manifest": true,
+    "private_linux_overlay_only": true,
+    "no_writes_to_existing_runtime_or_app": true,
+    "no_model_or_source_package_download": true,
+    "model_free_import_probe_later_only_if_authorized": "Controlled child with bytecode disabled, offline HF settings, bounded CPU/RSS/time; no model construction, CUDA/HIP kernels or inference.",
+    "model_job_requires_separate_root_lyrics_resource_clearance": true
+  },
+  "new_packages_downloaded": false,
+  "packages_installed": false,
+  "ml_imports_or_gpu_operations": false,
+  "host_or_drive_queries": false,
+  "windows_access": false
+}

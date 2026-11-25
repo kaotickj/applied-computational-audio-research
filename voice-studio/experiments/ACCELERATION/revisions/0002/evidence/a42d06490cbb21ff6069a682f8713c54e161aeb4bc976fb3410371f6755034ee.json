@@ -1,0 +1,67 @@
+{
+  "status": "cpu_reference_math_and_scoping_passed_actual_gpu_unrun",
+  "source_sha256": {
+    "src/chatterbox_studio/rocm_reference_fft.py": "03f9e1e696f6adba6e0e8bbd9a1d5391001d00294b67342ed09bc6b1ea2be28e",
+    "tests/test_rocm_reference_fft.py": "77aaff872fd3cd1c649addc9873c504f00aba315d53bcd6e1ea187be67996ea6"
+  },
+  "api": "install_rocm_reference_fft_compat(model) -> live JSON provenance/counters; record after prepare_conditionals",
+  "scope": "Only one instance prepare_conditionals wrapper; thread-local TorchFunctionMode intercepts device.type cuda torch.stft/rfft, forwards CPU/other calls exactly. No global functions/classes/upstream/overlay patches.",
+  "math": {
+    "rfft_sizes": [
+      16,
+      400,
+      512,
+      1920
+    ],
+    "rfft": "Last dimension, explicit n trim/pad, none/backward/forward/ortho normalization; complex64/128 output.",
+    "stft": "N16/H4/centerTrue, N400/H160/centerTrue, N1920/H480/centerFalse; full periodic Hann, reflect, normalized bool, onesided complex output. No extra pad for upstream pre-padded mel input.",
+    "constants": "CPU float64 fixed DFT tables once per resident size; converted constants only uploaded/cached, no reference input/output CPU transfer.",
+    "cache_limits_bytes": {
+      "cpu": 41943040,
+      "device": 67108864
+    }
+  },
+  "final_test": {
+    "command": "nice -n 10 env OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 MKL_NUM_THREADS=2 NUMEXPR_NUM_THREADS=2 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv-linux-build/bin/python -m pytest -q tests/test_rocm_reference_fft.py -o junit_family=legacy --junitxml=../voice-studio-qualification-evidence/rocm-reference-fft-equivalence-final.xml",
+    "passed": 54,
+    "failed": 0,
+    "skipped": 0,
+    "exit": 0
+  },
+  "measured_errors": {
+    "rfft_float32": {
+      "max_abs": 6.151014531496912e-05,
+      "rms": 1.4525418919220101e-05
+    },
+    "rfft_float64": {
+      "max_abs": 5.4905279039064874e-11,
+      "rms": 8.428019471981311e-12
+    },
+    "stft_float32": {
+      "max_abs": 3.1239203963195905e-05,
+      "rms": 7.644668585271575e-06
+    },
+    "stft_float64": {
+      "max_abs": 2.389283073123141e-11,
+      "rms": 4.708078704870002e-12
+    }
+  },
+  "tolerances": {
+    "float32": "atol2e-4 rtol2e-5",
+    "float64": "atol2e-9 rtol2e-10"
+  },
+  "coverage": [
+    "Independent CPU torch.fft.rfft/stft comparisons across four sizes, two dtypes, norms, trim/pad, noncontiguous arbitrary-leading-dimension input, batched/unbatched known STFT contracts.",
+    "Keyword-mode STFT and RFFT dispatch; CPU-only private device-selector seam exercises replacement without hardware. Installed wrapper default remains CUDA/HIP only.",
+    "Unrelated Torch calls preserved; original preparation arguments/controls/result preserved; only one model instance wrapped; repeated installation idempotent.",
+    "Thread isolation, replacement exception cleanup and original-method exception cleanup leave mode stacks empty and global Torch function identities unchanged.",
+    "Unsupported sizes/dimensions/norm/window/hop/center/output fail clearly; bounded constant caches; lazy import."
+  ],
+  "initial_run": "52 passed before adding two focused mode-dispatch/escaping-exception cases; no source change between these runs.",
+  "limits": [
+    "No host/GPU/model/reference-data execution or reads, no package/model download, no build/install/version/commit/push.",
+    "No inference-speed or acoustic-quality claim. Root owns actual selected Turbo+approved reference synthesis/device/counter verification and listening.",
+    "Existing HiFT rocm_fft.py left unchanged."
+  ],
+  "integration": "Core implementation owner notified API, live metadata contract, final helper SHA and CPU evidence. Root sole host/GPU/settings/install executor."
+}

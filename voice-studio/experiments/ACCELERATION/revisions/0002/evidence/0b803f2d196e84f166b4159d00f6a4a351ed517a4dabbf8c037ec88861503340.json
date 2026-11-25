@@ -1,0 +1,127 @@
+{
+  "started_utc": "2026-10-25T20:13:03Z",
+  "runtime": "/opt/gnb-reading-voice/bin/python",
+  "models_loaded": false,
+  "downloads": false,
+  "gpu_override": false,
+  "process_snapshot": [
+    {
+      "pid": 1413,
+      "args": [
+        "/usr/bin/python3",
+        "/usr/bin/fail2ban-server"
+      ],
+      "ticks": 13606,
+      "cpu_percent_one_second": 0.0
+    },
+    {
+      "pid": 1419,
+      "args": [
+        "/usr/bin/python3",
+        "/usr/share/unattended-upgrades/unattended-upgrade-shutdown"
+      ],
+      "ticks": 6,
+      "cpu_percent_one_second": 0.0
+    },
+    {
+      "pid": 1715,
+      "args": [
+        "/usr/bin/python3",
+        "-B"
+      ],
+      "ticks": 882,
+      "cpu_percent_one_second": 0.0
+    },
+    {
+      "pid": 6463,
+      "args": [
+        "/usr/bin/python3",
+        "/usr/bin/blueman-applet"
+      ],
+      "ticks": 57,
+      "cpu_percent_one_second": 0.0
+    },
+    {
+      "pid": 6539,
+      "args": [
+        "/usr/bin/python3",
+        "/usr/bin/blueman-applet"
+      ],
+      "ticks": 79,
+      "cpu_percent_one_second": 0.0
+    },
+    {
+      "pid": 6796,
+      "args": [
+        "/usr/bin/python3",
+        "/usr/bin/blueman-tray"
+      ],
+      "ticks": 6645,
+      "cpu_percent_one_second": 0.0
+    },
+    {
+      "pid": 6805,
+      "args": [
+        "/usr/bin/python3",
+        "/usr/bin/blueman-tray"
+      ],
+      "ticks": 6549,
+      "cpu_percent_one_second": 0.0
+    },
+    {
+      "pid": 8108,
+      "args": [
+        "/bin/ollama",
+        "serve"
+      ],
+      "ticks": 564,
+      "cpu_percent_one_second": 0.0
+    },
+    {
+      "pid": 11540,
+      "args": [
+        "/usr/bin/python3",
+        "/usr/local/bin/supervisord"
+      ],
+      "ticks": 4489,
+      "cpu_percent_one_second": 0.0
+    },
+    {
+      "pid": 11718,
+      "args": [
+        "/usr/bin/python3",
+        "/usr/local/bin/supervisor_stdout"
+      ],
+      "ticks": 74,
+      "cpu_percent_one_second": 0.0
+    },
+    {
+      "pid": 250390,
+      "args": [
+        "/usr/bin/python3",
+        "/usr/bin/x-terminal-emulator"
+      ],
+      "ticks": 533,
+      "cpu_percent_one_second": 0.0
+    },
+    {
+      "pid": 1092372,
+      "args": [
+        "python3",
+        "-"
+      ],
+      "ticks": 5,
+      "cpu_percent_one_second": 2.0
+    }
+  ],
+  "kfd_holders_before": [],
+  "free_bytes": 37357400064,
+  "mem_available_kib": 31161244,
+  "result": "completed",
+  "returncode": 0,
+  "stdout": "{\"stage\": \"backend\", \"torch\": \"2.10.0+rocm7.1\", \"hip\": \"7.1.25424\", \"cuda\": null, \"available\": true, \"device_count\": 1}\n{\"stage\": \"device\", \"name\": \"AMD Radeon Graphics\", \"gcnArchName\": \"gfx1102\", \"total_memory\": 17163091968}\n{\"stage\": \"tiny_tensor_pass\", \"device\": \"cuda:0\", \"elapsed_seconds\": 0.15140765099204145, \"allocated_bytes\": 33555456, \"reserved_bytes\": 35651584}\n",
+  "stderr": "/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory\n",
+  "wall_seconds": 2.0616317949898075,
+  "finished_utc": "2026-10-25T20:13:06Z",
+  "kfd_holders_after": []
+}

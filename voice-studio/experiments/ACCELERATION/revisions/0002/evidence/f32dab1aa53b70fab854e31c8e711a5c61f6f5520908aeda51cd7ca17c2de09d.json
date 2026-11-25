@@ -1,0 +1,26 @@
+{
+  "phase": "failed",
+  "audio_accepted": false,
+  "parent_death_guard": {
+    "signal": "SIGTERM",
+    "parent_pid": 1566464,
+    "scope": "owned Linux ROCm child only"
+  },
+  "hardware": {
+    "pci_device": "0000:2d:00.0",
+    "vendor": "0x1002",
+    "device": "0x7480",
+    "busy_percent": 7
+  },
+  "hip_version": "7.1.25424",
+  "torch_version": "2.10.0+rocm7.1",
+  "device_name": "AMD Radeon Graphics",
+  "gcn_arch": "gfx1102",
+  "total_gpu_bytes": 17163091968,
+  "module_parameters": {},
+  "forward_evidence": {},
+  "engine_source_sha256": "c8f8b760d731d0272c534894de82bddc817e81d87c8d280bc3626f7f195b2ac6",
+  "gpu_allocator_budget_bytes": 17163091968,
+  "model_construct_free_gpu_bytes": 17087594496,
+  "error": "Traceback (most recent call last):\n  File \"/usr/lib/plagues-voice-studio/_internal/rocm_source/chatterbox_studio/rocm_child.py\", line 186, in run\n    output = Engine(model_loader=loader, local_only=True, output_peak_limit=0.891250938).render(job, lambda text: print(text, flush=True),\n        lambda n, total: print(f'Progress {n}/{total}', flush=True), lambda: False)\n  File \"/usr/lib/plagues-voice-studio/_internal/rocm_source/chatterbox_studio/engine.py\", line 158, in render\n    model = self._get_model(job.model, device, report)\n  File \"/usr/lib/plagues-voice-studio/_internal/rocm_source/chatterbox_studio/engine.py\", line 140, in _get_model\n    self.model = self.model_loader(model_id, device)\n                 ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/plagues-voice-studio/_internal/rocm_source/chatterbox_studio/rocm_child.py\", line 147, in loader\n    model = load_model(model_id, device, local_only=True, model_path=request['model_dir'])\n  File \"/usr/lib/plagues-voice-studio/_internal/rocm_source/chatterbox_studio/engine.py\", line 81, in load_model\n    return ChatterboxMultilingualTTS.from_local(path, device=device, t3_model=\"v3\")\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/overlay/chatterbox/mtl_tts.py\", line 217, in from_local\n    tokenizer = MTLTokenizer(\n        str(ckpt_dir / \"grapheme_mtl_merged_expanded_v1.json\")\n    )\n  File \"/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/overlay/chatterbox/models/tokenizers/tokenizer.py\", line 260, in __init__\n    self.cangjie_converter = ChineseCangjieConverter(model_dir)\n                             ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^\n  File \"/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/overlay/chatterbox/models/tokenizers/tokenizer.py\", line 165, in __init__\n    self._init_segmenter()\n    ~~~~~~~~~~~~~~~~~~~~^^\n  File \"/usr/lib/plagues-voice-studio/_internal/rocm_source/chatterbox_studio/tokenizer_assets.py\", line 128, in _init_segmenter\n    from spacy_pkuseg import pkuseg\nModuleNotFoundError: No module named 'spacy_pkuseg'\n"
+}

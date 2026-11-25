@@ -1,0 +1,65 @@
+{
+  "recorded_utc": "2026-10-25T21:42:19.270195+00:00",
+  "status": "software_milestone_passed_runtime_unqualified",
+  "branch": "codex/gpu-and-time-preparation",
+  "head": "8ed5d5a2a5caf1b794761ea2a54b664d97604ffc",
+  "files": [
+    {
+      "path": "src/chatterbox_studio/native_vulkan.py",
+      "bytes": 23765,
+      "sha256": "9f2923d73cc404204d2193c74303f35e03c3ea9431e5c07ad6d7e9cbd8f3121e"
+    },
+    {
+      "path": "src/chatterbox_studio/optional_engines.py",
+      "bytes": 28384,
+      "sha256": "4105c1ee85e35379bec7966fe6f3df47549dfe37ba4b713a26690098d44c175b"
+    },
+    {
+      "path": "src/chatterbox_studio/engine_lab.py",
+      "bytes": 43804,
+      "sha256": "f52ba896b7424e8524331dd34ff30f9bfc876e321441992e92ff1e9eac10d4b7"
+    },
+    {
+      "path": "tests/test_native_vulkan_acceptance.py",
+      "bytes": 36144,
+      "sha256": "9035a785d61a2217509f0df6f24a967f9d7255f8bbfc06a394f1d072e1a883d5"
+    }
+  ],
+  "tests": [
+    {
+      "scope": "Implementer combined targeted optional/native acceptance/clock-preparation suite",
+      "result": "147 passed in6.07s",
+      "exit_code": 0,
+      "command": ".venv-linux-build/bin/python -m pytest tests/test_optional_engines.py tests/test_native_vulkan_acceptance.py tests/test_time_preparation.py -q",
+      "isolation": "Private temporary Linux shared/cache/config homes; plugin autoload disabled."
+    },
+    {
+      "scope": "Independent acceptance",
+      "result": "53 non-Qt passed in2.71s;4 isolated fresh-process UI passed in0.21s."
+    },
+    {
+      "scope": "Independent physical-device proof review",
+      "result": "33 temporary stdlib log fixtures passed at native module SHA9f2923d73cc404204d2193c74303f35e03c3ea9431e5c07ad6d7e9cbd8f3121e; no remaining concrete finding in reviewed proof semantics."
+    }
+  ],
+  "diff_check_exit_code": 0,
+  "diff_check_output": "",
+  "behavior": [
+    "Explicit Python/default or Native Vulkan backend; legacy CPU route and unknown settings/profile keys preserved.",
+    "Qwen Base0.6B/1.7B local-layout checks; exact transcript or explicitly embedding-only reference semantics; private reference snapshot, bounded conversion, no accepted trimming/effects/persona.",
+    "Existing shared GPU lock, owned process-group cancellation/timeout, exclusive output/provenance, persistent failure diagnostics.",
+    "Vulkan success requires exact required model buffers plus one recognizable physical device0 identity; missing/software/conflicting/CPU-contradictory evidence rejected.",
+    "Index paths can be checked, but native generation is blocked before asset/CLI access until actual placement markers are qualified."
+  ],
+  "not_performed": [
+    "No real native CLI/model/GPU execution.",
+    "No Windows storage/path/model/manifests/audio reads or drive queries.",
+    "No model hash/download, installation, package build, app replacement, user settings save, commit, push or Actions."
+  ],
+  "remaining_runtime_gates": [
+    "Root authorization/resource slot and an explicitly accessible approved existing reference, model and SHA-reviewed Linux runtime are needed before actual bounded Qwen file synthesis.",
+    "Storage read restrictions must be lifted for the selected existing assets or approved healthy Linux copies; no access is presumed from source-only authorization.",
+    "Measure actual GPU placement, elapsed time, RAM/VRAM and output integrity; listening acceptance remains separate.",
+    "Index requires verified logger/source evidence plus later bounded qualification before enabling generation."
+  ]
+}

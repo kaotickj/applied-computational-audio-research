@@ -1,0 +1,44 @@
+{
+  "phase": "GPU model parameters inspected; synthesis pending",
+  "audio_accepted": false,
+  "hardware": {
+    "pci_device": "0000:2d:00.0",
+    "vendor": "0x1002",
+    "device": "0x7480",
+    "busy_percent": 11
+  },
+  "hip_version": "7.1.25424",
+  "torch_version": "2.10.0+rocm7.1",
+  "device_name": "AMD Radeon Graphics",
+  "gcn_arch": "gfx1102",
+  "total_gpu_bytes": 17163091968,
+  "module_parameters": {
+    "t3": {
+      "gpu_parameters": 427380131,
+      "non_gpu_parameters": 0
+    },
+    "s3gen": {
+      "gpu_parameters": 266030919,
+      "non_gpu_parameters": 0
+    },
+    "ve": {
+      "gpu_parameters": 1423618,
+      "non_gpu_parameters": 0
+    }
+  },
+  "forward_evidence": {},
+  "engine_source_sha256": "e8a8d4073b80cbff3a8fd8c1ca47617aaa2bae85ebbcf330a76c092991b9f72f",
+  "gpu_allocator_budget_bytes": 12884901888,
+  "model_construct_free_gpu_bytes": 17087594496,
+  "fft_compatibility": {
+    "method": "direct_dft16_fold",
+    "scope": "s3gen.mel2wav instance _stft/_istft only",
+    "n_fft": 16,
+    "hop_len": 4,
+    "center": true,
+    "pad_mode": "reflect",
+    "onesided": true,
+    "normalized": false,
+    "magnitude_max": 100
+  }
+}

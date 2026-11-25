@@ -1,0 +1,89 @@
+{
+  "status": "passed",
+  "network_blocked": true,
+  "components": {
+    "gpt": {
+      "gpu_input_forwards": 32147,
+      "gpu_output_forwards": 32363,
+      "parameter_devices": [
+        "cuda:0"
+      ]
+    },
+    "semantic_model": {
+      "gpu_input_forwards": 1596,
+      "gpu_output_forwards": 1646,
+      "parameter_devices": [
+        "cuda:0"
+      ]
+    },
+    "semantic_codec": {
+      "gpu_input_forwards": 80,
+      "gpu_output_forwards": 80,
+      "parameter_devices": [
+        "cuda:0"
+      ]
+    },
+    "s2mel": {
+      "gpu_input_forwards": 7332,
+      "gpu_output_forwards": 7332,
+      "parameter_devices": [
+        "cuda:0"
+      ]
+    },
+    "campplus_model": {
+      "gpu_input_forwards": 796,
+      "gpu_output_forwards": 796,
+      "parameter_devices": [
+        "cuda:0"
+      ]
+    },
+    "bigvgan": {
+      "gpu_input_forwards": 680,
+      "gpu_output_forwards": 680,
+      "parameter_devices": [
+        "cuda:0"
+      ]
+    }
+  },
+  "torch": "2.8.0+rocm6.4",
+  "hip": "6.4.43482-0f2d60242",
+  "device": "cuda:0",
+  "device_name": "AMD Radeon Graphics",
+  "seed": 1709,
+  "reference": {
+    "path": "/home/kaotickj/.local/share/PlaguedAI/voices/Mama_Mire_DJ_Approved.wav",
+    "sha256": "4695331110efbc044a846db2a76a2382851bea9fc17a114dc09e89a6cd477347"
+  },
+  "request": {
+    "repo": "/home/kaotickj/.local/share/PlaguedAI/engines/index-tts",
+    "device": "cuda",
+    "voice_path": "/home/kaotickj/.local/share/PlaguedAI/voices/Mama_Mire_DJ_Approved.wav",
+    "text": "Please keep your ticket ready. The next train will arrive soon.",
+    "language": "en",
+    "output_path": "/home/kaotickj/Documents/Codex/2026-10-25/task/indextts-linux-setup-20261026/index25-gpu-qualification.wav",
+    "speed": 1.0,
+    "emotion": "neutral"
+  },
+  "elapsed_seconds": 119.66164472799937,
+  "peak_rss_bytes": 9341071360,
+  "effective_constructor": {
+    "cfg_path": "/home/kaotickj/.local/share/PlaguedAI/engines/index-tts/checkpoints/config.yaml",
+    "model_dir": "/home/kaotickj/.local/share/PlaguedAI/engines/index-tts/checkpoints",
+    "device": "cuda:0",
+    "use_bf16": true,
+    "use_cuda_kernel": false,
+    "use_deepspeed": false,
+    "use_accel": false,
+    "use_torch_compile": false,
+    "use_qwen_emo": false
+  },
+  "model_load_seconds": 23.074142348999885,
+  "peak_torch_allocated_bytes": 6484512768,
+  "peak_torch_reserved_bytes": 6574571520,
+  "wav_sha256": "bbf3c8ed359b5d0d98d564746323a1bd2b81b06acb88229706882a57f6469eda",
+  "audio_duration_seconds": 4.2260317460317465,
+  "sample_rate": 22050,
+  "peak_amplitude": 0.553955078125,
+  "fullscale_samples": 0,
+  "silence_fraction": 0.006664234203296703
+}

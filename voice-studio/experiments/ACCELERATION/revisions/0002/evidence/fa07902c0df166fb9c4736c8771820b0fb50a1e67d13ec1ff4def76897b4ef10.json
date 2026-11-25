@@ -1,0 +1,46 @@
+{
+  "stage": "passed",
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "executable": "/opt/gnb-reading-voice/bin/python",
+  "models_constructed": false,
+  "gpu_queries_or_kernels": false,
+  "torch": "2.10.0+rocm7.1",
+  "torchaudio": "2.10.0+rocm7.1",
+  "hip_build": "7.1.25424",
+  "imports": {
+    "chatterbox": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/overlay/chatterbox/__init__.py",
+    "torch": "/opt/gnb-reading-voice/lib/python3.13/site-packages/torch/__init__.py"
+  },
+  "versions": {
+    "chatterbox-tts": "0.1.7",
+    "resemble-perth": "1.1.0",
+    "librosa": "0.11.0",
+    "transformers": "5.2.0",
+    "diffusers": "0.29.0",
+    "safetensors": "0.5.3",
+    "pillow": "12.3.0",
+    "ml-dtypes": "0.5.4",
+    "wrapt": "2.5.1",
+    "audioop-lts": "0.2.2",
+    "standard-aifc": "3.13.0",
+    "standard-sunau": "3.13.0",
+    "standard-chunk": "3.13.0"
+  },
+  "signatures": {
+    "ChatterboxTTS": {
+      "generate": "(self, text, repetition_penalty=1.2, min_p=0.05, top_p=1.0, audio_prompt_path=None, exaggeration=0.5, cfg_weight=0.5, temperature=0.8)",
+      "from_local": "(ckpt_dir, device) -> 'ChatterboxTTS'",
+      "from_pretrained": "(device) -> 'ChatterboxTTS'"
+    },
+    "ChatterboxMultilingualTTS": {
+      "generate": "(self, text, language_id, audio_prompt_path=None, exaggeration=0.5, cfg_weight=0.5, temperature=0.8, repetition_penalty=1.2, min_p=0.05, top_p=1.0)",
+      "from_local": "(ckpt_dir, device, t3_model: str | None = None) -> 'ChatterboxMultilingualTTS'",
+      "from_pretrained": "(device: torch.device, t3_model: str | None = None) -> 'ChatterboxMultilingualTTS'"
+    },
+    "ChatterboxTurboTTS": {
+      "generate": "(self, text, repetition_penalty=1.2, min_p=0.0, top_p=0.95, audio_prompt_path=None, exaggeration=0.0, cfg_weight=0.0, temperature=0.8, top_k=1000, norm_loudness=True)",
+      "from_local": "(ckpt_dir, device, nano=False) -> 'ChatterboxTurboTTS'",
+      "from_pretrained": "(device, nano=False) -> 'ChatterboxTurboTTS'"
+    }
+  }
+}

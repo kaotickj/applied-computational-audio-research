@@ -1,0 +1,515 @@
+{
+  "scope": "Static Linux metadata, ZIP central-directory sizes and previous verification receipts only; no imports, model reads, Windows accesses, downloads or installs.",
+  "chatterbox_source": {
+    "revision": "5de7a54aa4e5e2baadb0182dde554908b48b85c2",
+    "verified_tree_sha1": "b2a176d0663471e9543e0f0e55e45b171ebb94c7"
+  },
+  "perth_source": {
+    "revision": "ff1c8ac55a976971245cdd53c18d6131ca00d993",
+    "verified_tree_sha1": "517f372122cb6de2bcaae10da0927a4089191e67"
+  },
+  "runtime": "/opt/gnb-reading-voice",
+  "runtime_versions": {
+    "torch": "2.10.0+rocm7.1",
+    "torchaudio": "2.10.0+rocm7.1",
+    "numpy": "2.5.4",
+    "librosa": "1.0.0",
+    "transformers": "4.57.3",
+    "safetensors": "0.8.0",
+    "huggingface-hub": "0.36.2"
+  },
+  "experiment": "Python3.13 isolated English model-only overlay; not fully upstream-pinned and not production qualified",
+  "exceptions": {
+    "torch": "Reuse2.10 instead upstream2.6: experimental",
+    "torchaudio": "Reuse2.10 instead upstream2.6: experimental",
+    "gradio": "Excluded web-demo dependency; not a complete upstream environment",
+    "spacy-pkuseg": "Excluded unavailable compiled Chinese segmenter; MTL not qualified"
+  },
+  "wheels": [
+    {
+      "name": "chatterbox-tts",
+      "version": "0.1.7",
+      "filename": "chatterbox_tts-0.1.7-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/built-wheels/chatterbox_tts-0.1.7-py3-none-any.whl",
+      "bytes": 107160,
+      "expanded_member_bytes": 341598,
+      "expanded_4k_file_blocks": 475136,
+      "sha256_from_previously_verified_lock": "ac456f40790d9ad3e3754f02d6bb80bcd740cdae1b95376896fce5c417839770",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "resemble-perth",
+      "version": "1.1.0",
+      "filename": "resemble_perth-1.1.0-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/built-wheels/resemble_perth-1.1.0-py3-none-any.whl",
+      "bytes": 34367385,
+      "expanded_member_bytes": 37483226,
+      "expanded_4k_file_blocks": 37556224,
+      "sha256_from_previously_verified_lock": "5c7bda627857781978bc866253ac1b4351a7ca1066a205e4e3810806ed5be84e",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "librosa",
+      "version": "0.11.0",
+      "filename": "librosa-0.11.0-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/librosa-0.11.0-py3-none-any.whl",
+      "bytes": 260749,
+      "expanded_member_bytes": 1000594,
+      "expanded_4k_file_blocks": 1110016,
+      "sha256_from_previously_verified_lock": "0b6415c4fd68bff4c29288abe67c6d80b587e0e1e2cfb0aad23e4559504a7fa1",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "s3tokenizer",
+      "version": "0.3.0",
+      "filename": "s3tokenizer-0.3.0-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/s3tokenizer-0.3.0-py3-none-any.whl",
+      "bytes": 226368,
+      "expanded_member_bytes": 376978,
+      "expanded_4k_file_blocks": 417792,
+      "sha256_from_previously_verified_lock": "c9e93b1892a124a2c4d958ab53610a1b4433fcb4172056e2f2bd3c09cfe249a6",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "transformers",
+      "version": "5.2.0",
+      "filename": "transformers-5.2.0-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/transformers-5.2.0-py3-none-any.whl",
+      "bytes": 10403304,
+      "expanded_member_bytes": 43817796,
+      "expanded_4k_file_blocks": 48623616,
+      "sha256_from_previously_verified_lock": "9ecaf243dc45bee11a7d93f8caf03746accc0cb069181bbf4ad8566c53e854b4",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "diffusers",
+      "version": "0.29.0",
+      "filename": "diffusers-0.29.0-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/diffusers-0.29.0-py3-none-any.whl",
+      "bytes": 2213650,
+      "expanded_member_bytes": 9250043,
+      "expanded_4k_file_blocks": 10207232,
+      "sha256_from_previously_verified_lock": "4c194d2379644a0f7ef9b4ff12c8cf5de4c6324e811265754f08e2f839b8cedb",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "conformer",
+      "version": "0.3.2",
+      "filename": "conformer-0.3.2-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/conformer-0.3.2-py3-none-any.whl",
+      "bytes": 4260,
+      "expanded_member_bytes": 9679,
+      "expanded_4k_file_blocks": 32768,
+      "sha256_from_previously_verified_lock": "b957faa683e9e75061257f77407318428f2ad0fb5262bfc2e9b55fc2fffdfa03",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "safetensors",
+      "version": "0.5.3",
+      "filename": "safetensors-0.5.3-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/safetensors-0.5.3-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 471642,
+      "expanded_member_bytes": 1170456,
+      "expanded_4k_file_blocks": 1196032,
+      "sha256_from_previously_verified_lock": "cead1fa41fc54b1e61089fa57452e8834f798cb1dc7a09ba3524f1eb08e0317a",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "pyloudnorm",
+      "version": "0.2.0",
+      "filename": "pyloudnorm-0.2.0-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/pyloudnorm-0.2.0-py3-none-any.whl",
+      "bytes": 10879,
+      "expanded_member_bytes": 28080,
+      "expanded_4k_file_blocks": 57344,
+      "sha256_from_previously_verified_lock": "9bb69afb904f59d007a7f9ba3d75d16fb8aeef35c44d6df822a9f192d69cf13f",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "omegaconf",
+      "version": "2.4.0",
+      "filename": "omegaconf-2.4.0-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/omegaconf-2.4.0-py3-none-any.whl",
+      "bytes": 254152,
+      "expanded_member_bytes": 964784,
+      "expanded_4k_file_blocks": 1171456,
+      "sha256_from_previously_verified_lock": "f141a664c777582405e3cc6e0545ecc79429e79f844995b1a6e71c35946a025c",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "pykakasi",
+      "version": "2.3.0",
+      "filename": "pykakasi-2.3.0-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/pykakasi-2.3.0-py3-none-any.whl",
+      "bytes": 2395003,
+      "expanded_member_bytes": 9885671,
+      "expanded_4k_file_blocks": 9936896,
+      "sha256_from_previously_verified_lock": "26d21b090048ff45c6a4d8e962426b7951767216008ec30358e8a9d74af77f29",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "pydub",
+      "version": "0.25.1",
+      "filename": "pydub-0.25.1-py2.py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/pydub-0.25.1-py2.py3-none-any.whl",
+      "bytes": 32327,
+      "expanded_member_bytes": 111291,
+      "expanded_4k_file_blocks": 159744,
+      "sha256_from_previously_verified_lock": "65617e33033874b59d87db603aa1ed450633288aefead953b30bded59cb599a6",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "audioread",
+      "version": "3.1.0",
+      "filename": "audioread-3.1.0-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/audioread-3.1.0-py3-none-any.whl",
+      "bytes": 23143,
+      "expanded_member_bytes": 59201,
+      "expanded_4k_file_blocks": 90112,
+      "sha256_from_previously_verified_lock": "b30d1df6c5d3de5dcef0fb0e256f6ea17bdcf5f979408df0297d8a408e2971b4",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "pre_commit",
+      "version": "4.7.0",
+      "filename": "pre_commit-4.7.0-py2.py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/pre_commit-4.7.0-py2.py3-none-any.whl",
+      "bytes": 226261,
+      "expanded_member_bytes": 380477,
+      "expanded_4k_file_blocks": 606208,
+      "sha256_from_previously_verified_lock": "2e229038ad3656081b70c27913157e4b636ef306f643f024a8a8e3f0f7b2f877",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "onnx",
+      "version": "1.23.2",
+      "filename": "onnx-1.23.2-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/onnx-1.23.2-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 8881633,
+      "expanded_member_bytes": 23117503,
+      "expanded_4k_file_blocks": 26656768,
+      "sha256_from_previously_verified_lock": "7abf381d278f31ac62487fddedc9dd42da842dce94d5d43536836ee3efdf4a2b",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "huggingface_hub",
+      "version": "1.33.0",
+      "filename": "huggingface_hub-1.33.0-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/huggingface_hub-1.33.0-py3-none-any.whl",
+      "bytes": 846435,
+      "expanded_member_bytes": 3291113,
+      "expanded_4k_file_blocks": 3723264,
+      "sha256_from_previously_verified_lock": "04e434b06e100eddbce9a6e817d72693a7884b10a79bd67ab48080d5c07eb899",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "typer-slim",
+      "version": "0.24.0",
+      "filename": "typer_slim-0.24.0-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/typer_slim-0.24.0-py3-none-any.whl",
+      "bytes": 3394,
+      "expanded_member_bytes": 5805,
+      "expanded_4k_file_blocks": 24576,
+      "sha256_from_previously_verified_lock": "d5d7ee1ee2834d5020c7c616ed5e0d0f29b9a4b1dd283bdebae198ec09778d0e",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "importlib_metadata",
+      "version": "9.0.1",
+      "filename": "importlib_metadata-9.0.1-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/importlib_metadata-9.0.1-py3-none-any.whl",
+      "bytes": 27920,
+      "expanded_member_bytes": 77488,
+      "expanded_4k_file_blocks": 118784,
+      "sha256_from_previously_verified_lock": "bba5600596a7e21f3eef53281cf28d6a5195634d2f2b78ff9501a3272c6eaab0",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "jaconv",
+      "version": "0.5.0",
+      "filename": "jaconv-0.5.0-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/jaconv-0.5.0-py3-none-any.whl",
+      "bytes": 16831,
+      "expanded_member_bytes": 60952,
+      "expanded_4k_file_blocks": 98304,
+      "sha256_from_previously_verified_lock": "2914114fe761ca49fc7089e25e6ad4a400c26f262ffce84e13b176916b71610a",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "Deprecated",
+      "version": "3.0.0",
+      "filename": "deprecated-3.0.0-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/deprecated-3.0.0-py3-none-any.whl",
+      "bytes": 21912,
+      "expanded_member_bytes": 68879,
+      "expanded_4k_file_blocks": 94208,
+      "sha256_from_previously_verified_lock": "58204cf4a7f6270d547af5c278ee7a6bb56045a4b3d8441a1cd11660f41b7939",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "cfgv",
+      "version": "3.5.0",
+      "filename": "cfgv-3.5.0-py2.py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/cfgv-3.5.0-py2.py3-none-any.whl",
+      "bytes": 7445,
+      "expanded_member_bytes": 23679,
+      "expanded_4k_file_blocks": 45056,
+      "sha256_from_previously_verified_lock": "a8dc6b26ad22ff227d2634a65cb388215ce6cc96bbcc5cfde7641ae87e8dacc0",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "identify",
+      "version": "2.6.20",
+      "filename": "identify-2.6.20-py2.py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/identify-2.6.20-py2.py3-none-any.whl",
+      "bytes": 99506,
+      "expanded_member_bytes": 367142,
+      "expanded_4k_file_blocks": 397312,
+      "sha256_from_previously_verified_lock": "6a16b69b93187244e0548cbfd25b3e4a6f9a7a2ad784625c3bec2b8d27b81aaa",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "nodeenv",
+      "version": "1.11.0",
+      "filename": "nodeenv-1.11.0-py2.py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/nodeenv-1.11.0-py2.py3-none-any.whl",
+      "bytes": 34277,
+      "expanded_member_bytes": 115318,
+      "expanded_4k_file_blocks": 143360,
+      "sha256_from_previously_verified_lock": "edaa16e6c14d7cf395d75d4bbd5a26390f4dc06501a33b4e76282b02cc688a25",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "virtualenv",
+      "version": "21.14.11",
+      "filename": "virtualenv-21.14.11-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/virtualenv-21.14.11-py3-none-any.whl",
+      "bytes": 5495268,
+      "expanded_member_bytes": 7224555,
+      "expanded_4k_file_blocks": 7458816,
+      "sha256_from_previously_verified_lock": "b319f8590a84e5de5f8f2c803ecd2237e9bc0ffa7c1e875e3169c107cecb7454",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "click",
+      "version": "8.5.0",
+      "filename": "click-8.5.0-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/click-8.5.0-py3-none-any.whl",
+      "bytes": 125251,
+      "expanded_member_bytes": 447719,
+      "expanded_4k_file_blocks": 499712,
+      "sha256_from_previously_verified_lock": "255bc9599cf7748b4b1a446ccc735421bd08a2ae529a8b88597d3de5664ee360",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "httpx",
+      "version": "0.28.1",
+      "filename": "httpx-0.28.1-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/httpx-0.28.1-py3-none-any.whl",
+      "bytes": 73517,
+      "expanded_member_bytes": 295303,
+      "expanded_4k_file_blocks": 360448,
+      "sha256_from_previously_verified_lock": "d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "typer",
+      "version": "0.27.3",
+      "filename": "typer-0.27.3-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/typer-0.27.3-py3-none-any.whl",
+      "bytes": 123312,
+      "expanded_member_bytes": 487603,
+      "expanded_4k_file_blocks": 589824,
+      "sha256_from_previously_verified_lock": "e50022f28b82a86313e54501317a1db64bf8f8d036ff8cfe5ca7e47675454aff",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "zipp",
+      "version": "4.1.1",
+      "filename": "zipp-4.1.1-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/zipp-4.1.1-py3-none-any.whl",
+      "bytes": 10582,
+      "expanded_member_bytes": 24397,
+      "expanded_4k_file_blocks": 57344,
+      "sha256_from_previously_verified_lock": "8979f52d874162f485ff2981e3891f3a3317b7a3dd43ff1e1775b9304f307a9c",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "distlib",
+      "version": "0.4.4",
+      "filename": "distlib-0.4.4-py2.py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/distlib-0.4.4-py2.py3-none-any.whl",
+      "bytes": 472099,
+      "expanded_member_bytes": 1169407,
+      "expanded_4k_file_blocks": 1224704,
+      "sha256_from_previously_verified_lock": "cf09d55b1e85a89576b036aeb71550bfd68320f3f21761ca329eadadad918638",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "python-discovery",
+      "version": "1.6.4",
+      "filename": "python_discovery-1.6.4-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/python_discovery-1.6.4-py3-none-any.whl",
+      "bytes": 39385,
+      "expanded_member_bytes": 123345,
+      "expanded_4k_file_blocks": 159744,
+      "sha256_from_previously_verified_lock": "530179cc51a1816d512b15635b3dc931295ae12efb183783ad31190a5d425d2b",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "anyio",
+      "version": "4.15.1",
+      "filename": "anyio-4.15.1-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/anyio-4.15.1-py3-none-any.whl",
+      "bytes": 132079,
+      "expanded_member_bytes": 539217,
+      "expanded_4k_file_blocks": 643072,
+      "sha256_from_previously_verified_lock": "6152fdbbf9a77fdec97731721bebf7c4c44f7c29b424b0065826173efc7ed101",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "httpcore",
+      "version": "1.0.9",
+      "filename": "httpcore-1.0.9-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/httpcore-1.0.9-py3-none-any.whl",
+      "bytes": 78784,
+      "expanded_member_bytes": 288016,
+      "expanded_4k_file_blocks": 368640,
+      "sha256_from_previously_verified_lock": "2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "shellingham",
+      "version": "1.5.4",
+      "filename": "shellingham-1.5.4-py2.py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/shellingham-1.5.4-py2.py3-none-any.whl",
+      "bytes": 9755,
+      "expanded_member_bytes": 18479,
+      "expanded_4k_file_blocks": 57344,
+      "sha256_from_previously_verified_lock": "7ecfff8f2fd72616f7481040475a65b2bf8af90a56c89140852d1120324e8686",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "rich",
+      "version": "15.0.0",
+      "filename": "rich-15.0.0-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/rich-15.0.0-py3-none-any.whl",
+      "bytes": 310654,
+      "expanded_member_bytes": 1245816,
+      "expanded_4k_file_blocks": 1470464,
+      "sha256_from_previously_verified_lock": "33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "annotated-doc",
+      "version": "0.0.5",
+      "filename": "annotated_doc-0.0.5-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/annotated_doc-0.0.5-py3-none-any.whl",
+      "bytes": 5302,
+      "expanded_member_bytes": 9515,
+      "expanded_4k_file_blocks": 32768,
+      "sha256_from_previously_verified_lock": "117bac03a25ede5df5440e855b32d556049ca169ead221505badf432fed4b101",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "filename": "h11-0.16.0-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/h11-0.16.0-py3-none-any.whl",
+      "bytes": 37515,
+      "expanded_member_bytes": 103935,
+      "expanded_4k_file_blocks": 155648,
+      "sha256_from_previously_verified_lock": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "markdown-it-py",
+      "version": "4.2.0",
+      "filename": "markdown_it_py-4.2.0-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/markdown_it_py-4.2.0-py3-none-any.whl",
+      "bytes": 91687,
+      "expanded_member_bytes": 244684,
+      "expanded_4k_file_blocks": 425984,
+      "sha256_from_previously_verified_lock": "9f7ebbcd14fe59494226453aed97c1070d83f8d24b6fc3a3bcf9a38092641c4a",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "Pygments",
+      "version": "2.21.0",
+      "filename": "pygments-2.21.0-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/pygments-2.21.0-py3-none-any.whl",
+      "bytes": 1250147,
+      "expanded_member_bytes": 4621166,
+      "expanded_4k_file_blocks": 5296128,
+      "sha256_from_previously_verified_lock": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
+      "cp313_compatible_tag": true
+    },
+    {
+      "name": "mdurl",
+      "version": "0.1.2",
+      "filename": "mdurl-0.1.2-py3-none-any.whl",
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/wheelhouse/mdurl-0.1.2-py3-none-any.whl",
+      "bytes": 9979,
+      "expanded_member_bytes": 23308,
+      "expanded_4k_file_blocks": 53248,
+      "sha256_from_previously_verified_lock": "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8",
+      "cp313_compatible_tag": true
+    }
+  ],
+  "cached_wheel_count": 39,
+  "cached_compressed_bytes": 69200952,
+  "expanded_member_bytes": 148874218,
+  "expanded_4k_file_blocks": 161796096,
+  "new_downloads_so_far": 0,
+  "known_missing": {
+    "standard-aifc": {
+      "requirement": "standard-aifc ; python_version >= \"3.13\"",
+      "base_version": null,
+      "cached_filename": null,
+      "reason": "No compatible previously verified wheel"
+    },
+    "standard-sunau": {
+      "requirement": "standard-sunau ; python_version >= \"3.13\"",
+      "base_version": null,
+      "cached_filename": null,
+      "reason": "No compatible previously verified wheel"
+    },
+    "pillow": {
+      "requirement": "Pillow",
+      "base_version": null,
+      "cached_filename": "pillow-12.3.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "reason": "No compatible previously verified wheel"
+    },
+    "ml-dtypes": {
+      "requirement": "ml_dtypes>=0.5.4",
+      "base_version": null,
+      "cached_filename": "ml_dtypes-0.5.4-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "reason": "No compatible previously verified wheel"
+    },
+    "wrapt": {
+      "requirement": "wrapt<3,>=1.16",
+      "base_version": null,
+      "cached_filename": "wrapt-2.5.1-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+      "reason": "No compatible previously verified wheel"
+    }
+  },
+  "complete_missing_dependency_closure": false,
+  "missing_dependency_hashes_bytes": "Not present in saved approved metadata; no network lookup performed. Transitive requirements of missing packages remain unresolved.",
+  "next_approval": "Official metadata-only resolution of missing Python3.13 wheels and transitive dependencies, maximum256KiB transfer; report exact hashes/bytes before package download. No model/GPU job in that approval.",
+  "future_limits_proposal": {
+    "isolated_overlay_disk_cap_bytes": 536870912,
+    "free_reserve_bytes": 21474836480,
+    "cap_is_not_measured_peak": true,
+    "no_new_torch_wheel_or_driver": true,
+    "no_writes_to_existing_runtime": true,
+    "separate_model_job_approval_and_lyrics_resource_clearance": true
+  },
+  "evidence_sources": [
+    "voice-studio-qualification-evidence/dependency-staging.json",
+    "voice-studio-qualification-evidence/source-wheel-hashes.json",
+    "voice-studio-build-env/wheels.lock",
+    "voice-studio-build-env/built-wheels.lock",
+    "voice-studio-build-env/source-evidence/chatterbox-verified.json",
+    "voice-studio-build-env/source-evidence/perth-verified.json"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "status": "cpu_mathematical_equivalence_qualified_gpu_unrun",
+  "source_sha256": {
+    "src/chatterbox_studio/rocm_fft.py": "c32c4293ced34d24ffb057673b594a3224ebd3013c1c415c0470aeebfe7efd81",
+    "tests/test_rocm_fft.py": "e2d6c3edc17d32f7b10a267423d1f5cddc52375a2ffd02cfb46c2d518a061852"
+  },
+  "patch_sha256": "60b815609c590610dd2bf1dfe30e2de845b5e20045b44cd762c4745750156e00",
+  "api": "install_rocm_fft_compat(model) -> JSON metadata; ValueError on unsupported HiFT/window/input contract",
+  "binding_scope": "Only model.s3gen.mel2wav instance _stft and _istft; no class/global Torch/upstream/overlay changes.",
+  "algorithm": {
+    "n_fft": 16,
+    "hop_len": 4,
+    "window": "full periodic Hann",
+    "center": true,
+    "pad": "reflect",
+    "forward": "real 16-point DFT using unfold and real matmul",
+    "inverse": "onesided weighted IDFT [1,2,..,2,1]/16, magnitude max100, real matmul, native F.fold overlap-add/window-square normalization, centered trim",
+    "input_types": "float32 and float64; no lower input precision than retained window; half/BF16 explicitly rejected",
+    "device": "All tensor transformations on input device; no CPU fallback; window-envelope dtype retained from original Hann"
+  },
+  "final_test": {
+    "command": "nice -n 10 env OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 MKL_NUM_THREADS=2 NUMEXPR_NUM_THREADS=2 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv-linux-build/bin/python -m pytest -q tests/test_rocm_fft.py -o junit_family=legacy --junitxml=../voice-studio-qualification-evidence/rocm-fft-cpu-equivalence-qualified.xml",
+    "passed": 40,
+    "failed": 0,
+    "skipped": 0,
+    "warnings": 0,
+    "seconds": 0.9,
+    "exit": 0
+  },
+  "measured_max_errors_and_rms": {
+    "float32": {
+      "real_max_abs": 9.5367431640625e-07,
+      "real_rms": 1.8963696390983387e-07,
+      "imaginary_max_abs": 9.5367431640625e-07,
+      "imaginary_rms": 1.3688453748272877e-07,
+      "inverse_max_abs": 5.7220458984375e-06,
+      "inverse_rms": 1.9341684946994064e-06,
+      "roundtrip_reference_max_abs": 1.7881393432617188e-07,
+      "roundtrip_reference_rms": 2.2925924270111864e-08,
+      "roundtrip_original_max_abs": 1.1920928955078125e-07,
+      "roundtrip_original_rms": 2.2437346203219022e-08,
+      "source_window_real_max_abs": 4.76837158203125e-07,
+      "source_window_real_rms": 1.30784044927168e-07,
+      "source_window_imaginary_max_abs": 4.76837158203125e-07,
+      "source_window_imaginary_rms": 1.0712044939964471e-07,
+      "source_window_inverse_max_abs": 4.76837158203125e-07,
+      "source_window_inverse_rms": 1.1388632259468068e-07
+    },
+    "float64": {
+      "real_max_abs": 8.881784197001252e-15,
+      "real_rms": 1.6655733284739259e-15,
+      "imaginary_max_abs": 7.993605777301127e-15,
+      "imaginary_rms": 1.3514253504295569e-15,
+      "inverse_max_abs": 4.263256414560601e-14,
+      "inverse_rms": 1.667294777263151e-14,
+      "roundtrip_reference_max_abs": 4.440892098500626e-16,
+      "roundtrip_reference_rms": 1.1529256643748202e-16,
+      "roundtrip_original_max_abs": 4.440892098500626e-16,
+      "roundtrip_original_rms": 1.1817103030968664e-16,
+      "source_window_real_max_abs": 7.105427357601002e-15,
+      "source_window_real_rms": 1.5258198368477004e-15,
+      "source_window_imaginary_max_abs": 5.124373148035488e-15,
+      "source_window_imaginary_rms": 1.0034525401406132e-15,
+      "source_window_inverse_max_abs": 1.853325550804641e-07,
+      "source_window_inverse_rms": 5.2224857806349713e-08
+    }
+  },
+  "tolerances": {
+    "float32": "atol1e-5/rtol2e-6",
+    "float64_matching_window": "atol2e-12/rtol2e-12",
+    "float64_signal_retained_float32_window_inverse": "Uses explicit float32 envelope precision; measured max1.853325550804641e-7, no claim of double-precision envelope equivalence."
+  },
+  "coverage": [
+    "Random batches1/2/3; lengths9/16/19/64/257/1024; short-frame inverse2/3/17/64; float32/float64 periodic Hann.",
+    "Arbitrary magnitude including negatives and >100 with phase[-pi,pi], independent Torch STFT/ISTFT references.",
+    "Roundtrip aligned and unaligned lengths with default centered output length (no explicit length).",
+    "Noncontiguous input and retained Float32 window with Float64 signal.",
+    "Unsupported config fails before either method changes; only one instance patched; repeated installation no wrapper stack; lazy import/no FFT or CPU transfer calls."
+  ],
+  "history": [
+    {
+      "xml": "rocm-fft-cpu-equivalence.xml",
+      "result": "38 passed,28 JUnit record_property format warnings; legacy XML format used subsequently."
+    },
+    {
+      "xml": "rocm-fft-cpu-equivalence-final.xml",
+      "result": "39 passed,1 failed strict-double threshold with Float64 input+Float32 window, max1.3893186157076798e-7. Led to retaining original envelope dtype."
+    },
+    {
+      "xml": "rocm-fft-cpu-equivalence-corrected.xml",
+      "result": "39 passed,1 failed same strict-double threshold, max1.853325550804641e-7. Comparison precision now explicitly reflects retained Float32 envelope; original-window float32 rounding is not claimed double-exact."
+    }
+  ],
+  "limits": [
+    "CPU Torch references only; no GPU model/runtime/render/host operation performed.",
+    "No audio-quality, latency, RAM/VRAM or hardware-compatibility conclusion.",
+    "Root owns actual HIP synthesis/device/hook evidence and later listening acceptance.",
+    "No other source files edited, no dependency/model download, no build/install/version/commit/push."
+  ],
+  "integration": "Core implementation owner notified final API and helper SHA; root sole host/GPU/settings/install executor."
+}

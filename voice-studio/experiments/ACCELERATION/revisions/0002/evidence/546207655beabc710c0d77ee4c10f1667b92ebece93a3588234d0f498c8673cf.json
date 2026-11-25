@@ -1,0 +1,58 @@
+{
+  "test_file": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/tests/test_native_vulkan_acceptance.py",
+  "source_sha256": "2ce0d591cd5d2bb66d177d856b912e12649dd65b7c9997ab85917ecf8391940e",
+  "patch_sha256": "fcd702fbe25716fee915da346318bae86bc34a1e6eb9a3e2e61ab63394085016",
+  "role": "Independent software QA only; no implementation-file edits",
+  "independent_test_scopes": [
+    {
+      "selected_functions": [
+        "test_native_host_import_does_not_load_ml_libraries",
+        "test_command_preserves_exact_transcript_and_explicit_embedding_mode",
+        "test_unsupported_native_controls_are_rejected",
+        "test_selected_model_size_cannot_be_silently_substituted",
+        "test_native_gpu_lock_is_exclusive_without_replacing_existing_file"
+      ],
+      "passed_cases": 9,
+      "failed": 0,
+      "seconds": 0.18,
+      "exit": 0
+    },
+    {
+      "selected_functions": [
+        "test_native_cancellation_stops_owned_descendants_and_releases_lock",
+        "test_launcher_exit_cannot_leave_owned_descendant_after_lock_release",
+        "test_declared_wav_frames_require_matching_payload",
+        "test_native_timeout_stops_owned_process_and_publishes_nothing"
+      ],
+      "passed_cases": 4,
+      "failed": 0,
+      "seconds": 0.55,
+      "exit": 0
+    }
+  ],
+  "prepared_not_independently_run": [
+    "test_native_route_preserves_original_reference_and_literal_arguments",
+    "test_native_configuration_failure_never_spawns",
+    "test_qwen_customvoice_is_not_silently_loaded_as_base",
+    "test_success_exit_without_gpu_proof_or_valid_audio_is_not_accepted",
+    "test_native_precancel_does_not_spawn",
+    "test_native_reference_limit_does_not_truncate_or_modify_original",
+    "test_native_cancel_while_gpu_lock_busy_never_launches"
+  ],
+  "owner_report_separate": "Packaging owner reports existing optional tests + then-current acceptance file: 46 passed in 3.71s. This is its own run, not independently executed here; no combined-total claim.",
+  "static_findings": [
+    "Owner corrected exited-launcher descendant cleanup before independent adversarial tests passed.",
+    "Owner corrected declared WAV-frame payload validation before independent truncated-WAV rejection test passed.",
+    "Owner reports private reference snapshot/hash checks; full mutation-while-lock-wait and A-to-B-to-embedding regression not implemented before pause."
+  ],
+  "remaining_qualification": [
+    "No actual native CLI/model/GPU execution; stub placement messages prove only protocol enforcement.",
+    "Index native layout, placement markers and actual operators remain unverified by this worker.",
+    "Full runtime metadata and reference A-to-B-to-embedding isolation integration assertions remain unfinished.",
+    "Legacy CPU persistence regression not independently rerun for native changes.",
+    "No Qt suite executed; previous combined Qt exit139 remains a separate unresolved gate.",
+    "No real audio, listening, performance or app-wide quality conclusions."
+  ],
+  "pause": "Root directed immediate safe checkpoint for urgent drive recovery; no further tests, edits, native/GPU/build/install/source-volume/model reads.",
+  "committed_or_installed": false
+}

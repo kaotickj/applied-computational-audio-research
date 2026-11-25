@@ -1,0 +1,46 @@
+{
+  "recorded_utc": "2026-10-25T21:12:40.638731+00:00",
+  "status": "paused_for_root_storage_and_vnc_work",
+  "files": [
+    {
+      "path": "src/chatterbox_studio/native_vulkan.py",
+      "bytes": 22298,
+      "sha256": "7045943a459c9ccf6cc4846c5baaa65fb194d33dcf836e0be34284d83e0b49bf"
+    },
+    {
+      "path": "src/chatterbox_studio/optional_engines.py",
+      "bytes": 28384,
+      "sha256": "4105c1ee85e35379bec7966fe6f3df47549dfe37ba4b713a26690098d44c175b"
+    },
+    {
+      "path": "src/chatterbox_studio/engine_lab.py",
+      "bytes": 43804,
+      "sha256": "f52ba896b7424e8524331dd34ff30f9bfc876e321441992e92ff1e9eac10d4b7"
+    },
+    {
+      "path": "tests/test_native_vulkan_acceptance.py",
+      "bytes": 30782,
+      "sha256": "8c49ff0edfb0dc721c49e4cbf98ef873528efc5220469d5358cfa19ad4c02340"
+    }
+  ],
+  "preservation": "Existing clock changes and unknown registry/profile fields retained; no source commit/reset, installed-app/settings changes, build, inference, push or Actions.",
+  "changes_saved": [
+    "Index native generation fails before config/model/reference/CLI reads; provisional Index placement markers removed. Path-only probe explicitly distinguishes generation_supported=False.",
+    "Saved runtime backend inherited when legacy/no character profile omits backend; explicit profile backend wins. Per-profile native path/settings and unknown keys retained.",
+    "Python speed/emotion/device cached across backend toggles; Index native Generate and unsupported controls unavailable.",
+    "Native exact reference transcript length rejects over-limit input; private reference snapshots and conversion format/duration checks.",
+    "Whole-job deadline, bounded logs/output, model metadata recheck after GPU wait, actual required Vulkan buffer checks and mixed CPU disclosure.",
+    "Exclusive WAV plus provenance publication; persistent diagnostic path emitted for failure inspection."
+  ],
+  "test_status": [
+    "Earlier implementer combined optional+acceptance snapshot:46 passed in3.71s.",
+    "Resumed independent initial acceptance snapshot:24 passed.",
+    "Independent expanded snapshot:30 passed,3 failed solely for missing diagnostic-path reporting; implementation subsequently fixed, final combined retest not yet performed."
+  ],
+  "unresolved": [
+    "Final combined tests after current edits, isolated UI/profile/discovery round-trip checks and private conversion boundary tests remain.",
+    "Real native Qwen synthesis/latency/memory/listening qualification not run.",
+    "Index exact native GPU placement markers remain unverified; intentionally unavailable.",
+    "No mounted Windows storage/manifests/audio/model reads or drive queries performed during resumed implementation."
+  ]
+}

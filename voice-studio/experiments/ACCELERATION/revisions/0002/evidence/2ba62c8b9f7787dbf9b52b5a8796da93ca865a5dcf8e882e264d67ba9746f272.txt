@@ -1,0 +1,16 @@
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+Chatterbox external AMD GPU: AMD Radeon Graphics; Torch 2.10.0+rocm7.1; HIP 7.1.25424; cuda:0 is the ROCm API device.
+Loading multilingual-v3 on cuda (existing local weights only)...
+/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/multilingual-v3-rocm-wkmf95_b/overlay/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+Generating segment 1/1 (11 characters)
+/usr/lib/python3.13/contextlib.py:109: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/multilingual-v3-rocm-wkmf95_b/overlay/chatterbox/models/t3/modules/perceiver.py:95: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:320.)
+  out = F.scaled_dot_product_attention(
+/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/multilingual-v3-rocm-wkmf95_b/overlay/chatterbox/models/t3/modules/perceiver.py:95: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+  out = F.scaled_dot_product_attention(
+Sampling:   0%|          | 0/1000 [00:00<?, ?it/s]Sampling:   0%|          | 1/1000 [00:01<32:14,  1.94s/it]Sampling:   0%|          | 4/1000 [00:02<06:33,  2.53it/s]Sampling:   1%|          | 7/1000 [00:02<03:23,  4.87it/s]Sampling:   1%|          | 11/1000 [00:02<01:57,  8.45it/s]Sampling:   1%|▏         | 14/1000 [00:02<01:28, 11.16it/s]Sampling:   2%|▏         | 17/1000 [00:02<01:10, 14.03it/s]Sampling:   2%|▏         | 20/1000 [00:02<00:58, 16.80it/s]Sampling:   2%|▏         | 23/1000 [00:02<00:50, 19.42it/s]Sampling:   3%|▎         | 26/1000 [00:02<00:45, 21.31it/s]Sampling:   3%|▎         | 29/1000 [00:02<00:41, 23.37it/s]Sampling:   3%|▎         | 32/1000 [00:03<00:38, 24.99it/s]Sampling:   4%|▎         | 35/1000 [00:03<00:37, 25.46it/s]Sampling:   4%|▍         | 39/1000 [00:03<00:34, 27.49it/s]Sampling:   4%|▍         | 43/1000 [00:03<00:33, 28.18it/s]Sampling:   5%|▍         | 46/1000 [00:03<00:33, 28.31it/s]Sampling:   5%|▌         | 50/1000 [00:03<00:32, 29.16it/s]Sampling:   5%|▌         | 53/1000 [00:03<01:07, 14.11it/s]
+Progress 1/1
+Saved script metadata: /home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/multilingual-v3-rocm-wkmf95_b/.pvs-rocm-5k85_ekf/render.json
+Saved: /home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/multilingual-v3-rocm-wkmf95_b/.pvs-rocm-5k85_ekf/render.wav
