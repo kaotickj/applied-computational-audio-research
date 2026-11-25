@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0043-the-man-i-left-behind-hancock-s-story.mp3",
+  "source_sha256": "8c0aa287e37c41728a86329f1d9238caff1443251b0842250ae4bff6dd1cb8ba",
+  "title": "The Man I Left Behind — Hancock's Story",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "Yeah. Name's Anchor. Folks see the coat, the hat, the ghoul underneath. They don't know the man I left behind. My brother wore a clean suit, stood beneath the lights. Said the goons were the problem, said he was doing right. I watched good folks get driven out beyond the wall. And I couldn't stop a damn thing, couldn't save a wrong. So I left Diamond City with their voices in my head. Tried to lead them somewhere safer, but most of them wound up dead. That's when I started running. That's when I lost my way. Chasing down a better man. I couldn't find him yesterday. I couldn't stand that man looking back at me. So I took a little poison and became what you see. Now I'm scarred, I'm changed, but I'm finally free. I ain't the man in the mirror that I used to be. No, I ain't the man that I used to be. Good neighbor had a king, Vic had iron in his hand. He took from the weak and called it making a stand. I had a crew of drifters, had some hardware from Cleveland, and we waited in the shadows till the night was good and slow. We hit them hard at midnight, came down from the roof and wall, dragged Vic out of his state house and watched that bat fall. Then I stood there on the balcony, gunpowder in the air. Put on that old man's name and told him I'd be there for the people, for the people. That's what I said that night. Everybody's welcome if they're willing to live right. I ain't promising heaven. Hell, I know this town. But if somebody come for good neighbor, they're going to have to come through me now. Funny thing about power. It gets comfortable. One day you're fighting for the people. Next day they're fighting for you. And sometimes late at night, when Good Neighbor gets quiet, I wonder, am I still the man who stood up Or am I just another man sitting in somebody else's chair? So I keep my hands dirty, keep one foot in the street, keep a little fire burning underneath my food. I don't trust easy answers. I don't trust men in ties. And I sure as hell don't trust a man who says he's right when somebody else pays the price. I got chimes in my pocket, radiation in my bones. Got a town full of misfits that somehow feels like home. Tomorrow takes me, well, let tomorrow come. I spent too long running from the man I've become. I ain't that man in the mirror. I ain't that man no more. I've been a coward. I've been a fool. I've been drunk on the floor, but I stood up for the broken. And I'll do it till I'm gone. Cause a man's not what he started as. He's what he chose from now on. So pour one for the lost ones. Pour one for the dead. Pour one for the people who still live inside my head. And if you find me smiling when the morning comes, just know I finally made peace with the man I left behind. Name's Hancock. Mary, good name her. Everybody's welcome. Just don't make me prove it twice.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T02:39:05.462134+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/8c0aa287e37c41728a86329f1d9238caff1443251b0842250ae4bff6dd1cb8ba/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/8c0aa287e37c41728a86329f1d9238caff1443251b0842250ae4bff6dd1cb8ba/vocals-cache/e919b1ab00df50251606cc620d59947ee3badd5776814d9b4441703436c556dc/vocals.wav",
+  "decoded_duration": 355.1869375,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/8c0aa287e37c41728a86329f1d9238caff1443251b0842250ae4bff6dd1cb8ba/vocals-cache/e919b1ab00df50251606cc620d59947ee3badd5776814d9b4441703436c556dc/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/8c0aa287e37c41728a86329f1d9238caff1443251b0842250ae4bff6dd1cb8ba/runs/12cfdc3785b44e3e841cb3530cc35a36/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "8c0aa287e37c41728a86329f1d9238caff1443251b0842250ae4bff6dd1cb8ba",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "0395ff3193a36bc4bae96ad4b46414b941dacf750701b150387ca88f9b2d2ee0",
+    "duration": 355.1869375,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/8c0aa287e37c41728a86329f1d9238caff1443251b0842250ae4bff6dd1cb8ba/vocals-cache/e919b1ab00df50251606cc620d59947ee3badd5776814d9b4441703436c556dc/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 355.1869375,
+      "text": "Yeah. Name's Anchor. Folks see the coat, the hat, the ghoul underneath. They don't know the man I left behind. My brother wore a clean suit, stood beneath the lights. Said the goons were the problem, said he was doing right. I watched good folks get driven out beyond the wall. And I couldn't stop a damn thing, couldn't save a wrong. So I left Diamond City with their voices in my head. Tried to lead them somewhere safer, but most of them wound up dead. That's when I started running. That's when I lost my way. Chasing down a better man. I couldn't find him yesterday. I couldn't stand that man looking back at me. So I took a little poison and became what you see. Now I'm scarred, I'm changed, but I'm finally free. I ain't the man in the mirror that I used to be. No, I ain't the man that I used to be. Good neighbor had a king, Vic had iron in his hand. He took from the weak and called it making a stand. I had a crew of drifters, had some hardware from Cleveland, and we waited in the shadows till the night was good and slow. We hit them hard at midnight, came down from the roof and wall, dragged Vic out of his state house and watched that bat fall. Then I stood there on the balcony, gunpowder in the air. Put on that old man's name and told him I'd be there for the people, for the people. That's what I said that night. Everybody's welcome if they're willing to live right. I ain't promising heaven. Hell, I know this town. But if somebody come for good neighbor, they're going to have to come through me now. Funny thing about power. It gets comfortable. One day you're fighting for the people. Next day they're fighting for you. And sometimes late at night, when Good Neighbor gets quiet, I wonder, am I still the man who stood up Or am I just another man sitting in somebody else's chair? So I keep my hands dirty, keep one foot in the street, keep a little fire burning underneath my food. I don't trust easy answers. I don't trust men in ties. And I sure as hell don't trust a man who says he's right when somebody else pays the price. I got chimes in my pocket, radiation in my bones. Got a town full of misfits that somehow feels like home. Tomorrow takes me, well, let tomorrow come. I spent too long running from the man I've become. I ain't that man in the mirror. I ain't that man no more. I've been a coward. I've been a fool. I've been drunk on the floor, but I stood up for the broken. And I'll do it till I'm gone. Cause a man's not what he started as. He's what he chose from now on. So pour one for the lost ones. Pour one for the dead. Pour one for the people who still live inside my head. And if you find me smiling when the morning comes, just know I finally made peace with the man I left behind. Name's Hancock. Mary, good name her. Everybody's welcome. Just don't make me prove it twice.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 355.1869375,
+      "text": "Yeah. Name's Anchor. Folks see the coat, the hat, the ghoul underneath. They don't know the man I left behind. My brother wore a clean suit, stood beneath the lights. Said the goons were the problem, said he was doing right. I watched good folks get driven out beyond the wall. And I couldn't stop a damn thing, couldn't save a wrong. So I left Diamond City with their voices in my head. Tried to lead them somewhere safer, but most of them wound up dead. That's when I started running. That's when I lost my way. Chasing down a better man. I couldn't find him yesterday. I couldn't stand that man looking back at me. So I took a little poison and became what you see. Now I'm scarred, I'm changed, but I'm finally free. I ain't the man in the mirror that I used to be. No, I ain't the man that I used to be. Good neighbor had a king, Vic had iron in his hand. He took from the weak and called it making a stand. I had a crew of drifters, had some hardware from Cleveland, and we waited in the shadows till the night was good and slow. We hit them hard at midnight, came down from the roof and wall, dragged Vic out of his state house and watched that bat fall. Then I stood there on the balcony, gunpowder in the air. Put on that old man's name and told him I'd be there for the people, for the people. That's what I said that night. Everybody's welcome if they're willing to live right. I ain't promising heaven. Hell, I know this town. But if somebody come for good neighbor, they're going to have to come through me now. Funny thing about power. It gets comfortable. One day you're fighting for the people. Next day they're fighting for you. And sometimes late at night, when Good Neighbor gets quiet, I wonder, am I still the man who stood up Or am I just another man sitting in somebody else's chair? So I keep my hands dirty, keep one foot in the street, keep a little fire burning underneath my food. I don't trust easy answers. I don't trust men in ties. And I sure as hell don't trust a man who says he's right when somebody else pays the price. I got chimes in my pocket, radiation in my bones. Got a town full of misfits that somehow feels like home. Tomorrow takes me, well, let tomorrow come. I spent too long running from the man I've become. I ain't that man in the mirror. I ain't that man no more. I've been a coward. I've been a fool. I've been drunk on the floor, but I stood up for the broken. And I'll do it till I'm gone. Cause a man's not what he started as. He's what he chose from now on. So pour one for the lost ones. Pour one for the dead. Pour one for the people who still live inside my head. And if you find me smiling when the morning comes, just know I finally made peace with the man I left behind. Name's Hancock. Mary, good name her. Everybody's welcome. Just don't make me prove it twice.",
+      "raw_text": "Yeah. Name's Anchor. Folks see the coat, the hat, the ghoul underneath. They don't know the man I left behind. My brother wore a clean suit, stood beneath the lights. Said the goons were the problem, said he was doing right. I watched good folks get driven out beyond the wall. And I couldn't stop a damn thing, couldn't save a wrong. So I left Diamond City with their voices in my head. Tried to lead them somewhere safer, but most of them wound up dead. That's when I started running. That's when I lost my way. Chasing down a better man. I couldn't find him yesterday. I couldn't stand that man looking back at me. So I took a little poison and became what you see. Now I'm scarred, I'm changed, but I'm finally free. I ain't the man in the mirror that I used to be. No, I ain't the man that I used to be. Good neighbor had a king, Vic had iron in his hand. He took from the weak and called it making a stand. I had a crew of drifters, had some hardware from Cleveland, and we waited in the shadows till the night was good and slow. We hit them hard at midnight, came down from the roof and wall, dragged Vic out of his state house and watched that bat fall. Then I stood there on the balcony, gunpowder in the air. Put on that old man's name and told him I'd be there for the people, for the people. That's what I said that night. Everybody's welcome if they're willing to live right. I ain't promising heaven. Hell, I know this town. But if somebody come for good neighbor, they're going to have to come through me now. Funny thing about power. It gets comfortable. One day you're fighting for the people. Next day they're fighting for you. And sometimes late at night, when Good Neighbor gets quiet, I wonder, am I still the man who stood up Or am I just another man sitting in somebody else's chair? So I keep my hands dirty, keep one foot in the street, keep a little fire burning underneath my food. I don't trust easy answers. I don't trust men in ties. And I sure as hell don't trust a man who says he's right when somebody else pays the price. I got chimes in my pocket, radiation in my bones. Got a town full of misfits that somehow feels like home. Tomorrow takes me, well, let tomorrow come. I spent too long running from the man I've become. I ain't that man in the mirror. I ain't that man no more. I've been a coward. I've been a fool. I've been drunk on the floor, but I stood up for the broken. And I'll do it till I'm gone. Cause a man's not what he started as. He's what he chose from now on. So pour one for the lost ones. Pour one for the dead. Pour one for the people who still live inside my head. And if you find me smiling when the morning comes, just know I finally made peace with the man I left behind. Name's Hancock. Mary, good name her. Everybody's welcome. Just don't make me prove it twice.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

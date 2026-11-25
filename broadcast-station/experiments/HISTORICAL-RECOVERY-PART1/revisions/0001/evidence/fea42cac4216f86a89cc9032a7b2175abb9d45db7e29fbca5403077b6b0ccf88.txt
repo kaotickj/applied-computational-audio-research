@@ -1,0 +1,5 @@
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/lib/python3.13/site-packages/torchaudio/models/wav2vec2/components.py:305: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:320.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/lib/python3.13/site-packages/torchaudio/models/wav2vec2/components.py:305: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(

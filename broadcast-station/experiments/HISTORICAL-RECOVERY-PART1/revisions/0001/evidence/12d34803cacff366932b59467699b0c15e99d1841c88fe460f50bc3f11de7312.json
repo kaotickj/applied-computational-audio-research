@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0060-whiskey-blues.mp3",
+  "source_sha256": "751ec9c71f658265d64546372cffad3109021d92cc69fb2affca81b96dd446cd",
+  "title": "Whiskey Blues",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "I came out the vote with a thief's grin on my face, a wedding ring in my pocket, and a hole I can't replace. Took one look at the sky, and I laughed too hard, too fast. And the laugh turned into coughing when the ash came down at last. At drumming, dining, I met a woman named June. She sold me a watered whiskey. And a gun with one good tune. Said, baby, keep your head low. And never trust a saint. She kissed a scar on my jawbone. And robbed me of my pain. We all got ghosts in these pockets. We all got saints gone mean. Every dog in the commonwealth got teeth and broken dreams. So I drank to keep from shaking. I drank to keep from fear. One swallow for the living. One for the one's night here. Whiskey blues, whiskey blues. Lord, I wear them out. Wiskey Blues, Wiskey Blues, that's my way around. When the world goes cold, and the blood I used, I light one more with my Wiskey Blues. Down by the river, there was a busted up T-45 shell. A kid with a laser pistol and a story he wouldn't tell. He said his mom was in good neighbor. His pa got chewed by a pack. I gave him half my ration and he said, I won't give that back. And now I hear old radios through the boards in my room. A pre-war song on a scratchy way, cut through the rotten gloom. Makes me think of my own name, before the war took his back. Before I learned to love a loaded gun and hate the morning light. We all got ghosts in these pockets. We all got saints gone mean. Every dog in these back rows got hunger in its teeth. So I drank to keep from shaking. I drank to keep from fear. One swivel for the living, one for the ones not here. Whiskey boots, whiskey boots, Lord, I wear them out. Whiskey boots, whiskey boots, that's my way around. When the world goes cold and the good die young. I light one more with my whiskey blues. I found my wife in a memory in a house that burned a bone. I found my old reflection and it didn't look like home. So I left the glass unbroken, let the truth sit where it fell. Some men lose their hell. Some men make a kind of hell. Whiskey booze, with whiskey booze. Lord, I wear them out. Whiskey booze, with whiskey booze. That's my way around. When the world goes cold. And the good die use, I'll keep walking on with my whiskey blue.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T02:53:20.147029+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/751ec9c71f658265d64546372cffad3109021d92cc69fb2affca81b96dd446cd/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/751ec9c71f658265d64546372cffad3109021d92cc69fb2affca81b96dd446cd/vocals-cache/88b56930b67fb5eeffa7c85862910cc5c8c5ab0a9ca335b4114afc0edf0d46ad/vocals.wav",
+  "decoded_duration": 336.0914375,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/751ec9c71f658265d64546372cffad3109021d92cc69fb2affca81b96dd446cd/vocals-cache/88b56930b67fb5eeffa7c85862910cc5c8c5ab0a9ca335b4114afc0edf0d46ad/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/751ec9c71f658265d64546372cffad3109021d92cc69fb2affca81b96dd446cd/runs/cb0098b4bf4b4d9bb8a6307fab2a6e59/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "751ec9c71f658265d64546372cffad3109021d92cc69fb2affca81b96dd446cd",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "57c91c6ebfebcd07dfb3c37d1039464aabe009e0503cd225ecd3da269f6f91f3",
+    "duration": 336.0914375,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/751ec9c71f658265d64546372cffad3109021d92cc69fb2affca81b96dd446cd/vocals-cache/88b56930b67fb5eeffa7c85862910cc5c8c5ab0a9ca335b4114afc0edf0d46ad/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 336.0914375,
+      "text": "I came out the vote with a thief's grin on my face, a wedding ring in my pocket, and a hole I can't replace. Took one look at the sky, and I laughed too hard, too fast. And the laugh turned into coughing when the ash came down at last. At drumming, dining, I met a woman named June. She sold me a watered whiskey. And a gun with one good tune. Said, baby, keep your head low. And never trust a saint. She kissed a scar on my jawbone. And robbed me of my pain. We all got ghosts in these pockets. We all got saints gone mean. Every dog in the commonwealth got teeth and broken dreams. So I drank to keep from shaking. I drank to keep from fear. One swallow for the living. One for the one's night here. Whiskey blues, whiskey blues. Lord, I wear them out. Wiskey Blues, Wiskey Blues, that's my way around. When the world goes cold, and the blood I used, I light one more with my Wiskey Blues. Down by the river, there was a busted up T-45 shell. A kid with a laser pistol and a story he wouldn't tell. He said his mom was in good neighbor. His pa got chewed by a pack. I gave him half my ration and he said, I won't give that back. And now I hear old radios through the boards in my room. A pre-war song on a scratchy way, cut through the rotten gloom. Makes me think of my own name, before the war took his back. Before I learned to love a loaded gun and hate the morning light. We all got ghosts in these pockets. We all got saints gone mean. Every dog in these back rows got hunger in its teeth. So I drank to keep from shaking. I drank to keep from fear. One swivel for the living, one for the ones not here. Whiskey boots, whiskey boots, Lord, I wear them out. Whiskey boots, whiskey boots, that's my way around. When the world goes cold and the good die young. I light one more with my whiskey blues. I found my wife in a memory in a house that burned a bone. I found my old reflection and it didn't look like home. So I left the glass unbroken, let the truth sit where it fell. Some men lose their hell. Some men make a kind of hell. Whiskey booze, with whiskey booze. Lord, I wear them out. Whiskey booze, with whiskey booze. That's my way around. When the world goes cold. And the good die use, I'll keep walking on with my whiskey blue.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 336.0914375,
+      "text": "I came out the vote with a thief's grin on my face, a wedding ring in my pocket, and a hole I can't replace. Took one look at the sky, and I laughed too hard, too fast. And the laugh turned into coughing when the ash came down at last. At drumming, dining, I met a woman named June. She sold me a watered whiskey. And a gun with one good tune. Said, baby, keep your head low. And never trust a saint. She kissed a scar on my jawbone. And robbed me of my pain. We all got ghosts in these pockets. We all got saints gone mean. Every dog in the commonwealth got teeth and broken dreams. So I drank to keep from shaking. I drank to keep from fear. One swallow for the living. One for the one's night here. Whiskey blues, whiskey blues. Lord, I wear them out. Wiskey Blues, Wiskey Blues, that's my way around. When the world goes cold, and the blood I used, I light one more with my Wiskey Blues. Down by the river, there was a busted up T-45 shell. A kid with a laser pistol and a story he wouldn't tell. He said his mom was in good neighbor. His pa got chewed by a pack. I gave him half my ration and he said, I won't give that back. And now I hear old radios through the boards in my room. A pre-war song on a scratchy way, cut through the rotten gloom. Makes me think of my own name, before the war took his back. Before I learned to love a loaded gun and hate the morning light. We all got ghosts in these pockets. We all got saints gone mean. Every dog in these back rows got hunger in its teeth. So I drank to keep from shaking. I drank to keep from fear. One swivel for the living, one for the ones not here. Whiskey boots, whiskey boots, Lord, I wear them out. Whiskey boots, whiskey boots, that's my way around. When the world goes cold and the good die young. I light one more with my whiskey blues. I found my wife in a memory in a house that burned a bone. I found my old reflection and it didn't look like home. So I left the glass unbroken, let the truth sit where it fell. Some men lose their hell. Some men make a kind of hell. Whiskey booze, with whiskey booze. Lord, I wear them out. Whiskey booze, with whiskey booze. That's my way around. When the world goes cold. And the good die use, I'll keep walking on with my whiskey blue.",
+      "raw_text": "I came out the vote with a thief's grin on my face, a wedding ring in my pocket, and a hole I can't replace. Took one look at the sky, and I laughed too hard, too fast. And the laugh turned into coughing when the ash came down at last. At drumming, dining, I met a woman named June. She sold me a watered whiskey. And a gun with one good tune. Said, baby, keep your head low. And never trust a saint. She kissed a scar on my jawbone. And robbed me of my pain. We all got ghosts in these pockets. We all got saints gone mean. Every dog in the commonwealth got teeth and broken dreams. So I drank to keep from shaking. I drank to keep from fear. One swallow for the living. One for the one's night here. Whiskey blues, whiskey blues. Lord, I wear them out. Wiskey Blues, Wiskey Blues, that's my way around. When the world goes cold, and the blood I used, I light one more with my Wiskey Blues. Down by the river, there was a busted up T-45 shell. A kid with a laser pistol and a story he wouldn't tell. He said his mom was in good neighbor. His pa got chewed by a pack. I gave him half my ration and he said, I won't give that back. And now I hear old radios through the boards in my room. A pre-war song on a scratchy way, cut through the rotten gloom. Makes me think of my own name, before the war took his back. Before I learned to love a loaded gun and hate the morning light. We all got ghosts in these pockets. We all got saints gone mean. Every dog in these back rows got hunger in its teeth. So I drank to keep from shaking. I drank to keep from fear. One swivel for the living, one for the ones not here. Whiskey boots, whiskey boots, Lord, I wear them out. Whiskey boots, whiskey boots, that's my way around. When the world goes cold and the good die young. I light one more with my whiskey blues. I found my wife in a memory in a house that burned a bone. I found my old reflection and it didn't look like home. So I left the glass unbroken, let the truth sit where it fell. Some men lose their hell. Some men make a kind of hell. Whiskey booze, with whiskey booze. Lord, I wear them out. Whiskey booze, with whiskey booze. That's my way around. When the world goes cold. And the good die use, I'll keep walking on with my whiskey blue.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

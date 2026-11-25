@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0062-whiskey-tears.mp3",
+  "source_sha256": "854ad933dde86d7e5a216da356343e5ae1f340180fcda020dd62aaca04940a7b",
+  "title": "Whiskey Tears",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "I'm sorry. Empty bottle on my table. Empty feeling in my soul. Oh, this bottle's sitting empty. The deep blues won't let me though. Sunrise creeping through my window. Like it knows what I've been through. Got a hangover full of heartache. In a room that smells like you. Whiskey tears burning down my face. Every drop's a memory that time just can't erase. Oh, whiskey tears falling like the rain. I keep pouring out the bourbon, but it don't pour out the pain. That old clock just keeps on ticking. Ticking louder than my heart. Every second sounds like thunder. Since the night we fell apart. Got your picture by the bottle. And your promises in smoke. I believed you when you told me. That our love would never broke Whiskey tears Burning down my face Every drop's a memory The time just can't erase Oh, whiskey tears falling like the rain. I keep pouring out the bourbon, but it don't pour out the pain. Well, I tried drinking you away, baby. But you keep coming back around. Every time I drain that bottle, your memory knocks me down. I gave you every piece of me till there wasn't much to save. Now I'm drowning in the whiskey, trying not to miss the man I gave. I got lipstick on my whiskey glass And your name upon my mind Been searching for some kind of peace And every bottle I can find But a woman gets tired of crying Over love that wasn't true And this whiskey ain't worth drinking If it only tastes like you. Whiskey tears burning down my face. Every drop's a memory. Time just can't erase. Oh, whiskey tears. I've cried a river full of pain. But I won't let another bottle bring your memory back again. There's an empty bottle on my table and the morning's coming through. Guess I'll have to face tomorrow without the whiskey. Oh, you. I'm sorry.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T02:55:23.540450+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/854ad933dde86d7e5a216da356343e5ae1f340180fcda020dd62aaca04940a7b/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/854ad933dde86d7e5a216da356343e5ae1f340180fcda020dd62aaca04940a7b/vocals-cache/160a79f264503ea3bf98cd308aba5ee0706b95066285072663b0902e2a4d7a33/vocals.wav",
+  "decoded_duration": 401.97225,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/854ad933dde86d7e5a216da356343e5ae1f340180fcda020dd62aaca04940a7b/vocals-cache/160a79f264503ea3bf98cd308aba5ee0706b95066285072663b0902e2a4d7a33/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/854ad933dde86d7e5a216da356343e5ae1f340180fcda020dd62aaca04940a7b/runs/7f0e17c49d0f480fbe5680804002144b/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "854ad933dde86d7e5a216da356343e5ae1f340180fcda020dd62aaca04940a7b",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "fbb6f8ac954e3cdfdab8fd762ee5cb264a500d0c663d5a11fd7f4d7f14f4245c",
+    "duration": 401.97225,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/854ad933dde86d7e5a216da356343e5ae1f340180fcda020dd62aaca04940a7b/vocals-cache/160a79f264503ea3bf98cd308aba5ee0706b95066285072663b0902e2a4d7a33/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 401.97225,
+      "text": "I'm sorry. Empty bottle on my table. Empty feeling in my soul. Oh, this bottle's sitting empty. The deep blues won't let me though. Sunrise creeping through my window. Like it knows what I've been through. Got a hangover full of heartache. In a room that smells like you. Whiskey tears burning down my face. Every drop's a memory that time just can't erase. Oh, whiskey tears falling like the rain. I keep pouring out the bourbon, but it don't pour out the pain. That old clock just keeps on ticking. Ticking louder than my heart. Every second sounds like thunder. Since the night we fell apart. Got your picture by the bottle. And your promises in smoke. I believed you when you told me. That our love would never broke Whiskey tears Burning down my face Every drop's a memory The time just can't erase Oh, whiskey tears falling like the rain. I keep pouring out the bourbon, but it don't pour out the pain. Well, I tried drinking you away, baby. But you keep coming back around. Every time I drain that bottle, your memory knocks me down. I gave you every piece of me till there wasn't much to save. Now I'm drowning in the whiskey, trying not to miss the man I gave. I got lipstick on my whiskey glass And your name upon my mind Been searching for some kind of peace And every bottle I can find But a woman gets tired of crying Over love that wasn't true And this whiskey ain't worth drinking If it only tastes like you. Whiskey tears burning down my face. Every drop's a memory. Time just can't erase. Oh, whiskey tears. I've cried a river full of pain. But I won't let another bottle bring your memory back again. There's an empty bottle on my table and the morning's coming through. Guess I'll have to face tomorrow without the whiskey. Oh, you. I'm sorry.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 401.97225,
+      "text": "I'm sorry. Empty bottle on my table. Empty feeling in my soul. Oh, this bottle's sitting empty. The deep blues won't let me though. Sunrise creeping through my window. Like it knows what I've been through. Got a hangover full of heartache. In a room that smells like you. Whiskey tears burning down my face. Every drop's a memory that time just can't erase. Oh, whiskey tears falling like the rain. I keep pouring out the bourbon, but it don't pour out the pain. That old clock just keeps on ticking. Ticking louder than my heart. Every second sounds like thunder. Since the night we fell apart. Got your picture by the bottle. And your promises in smoke. I believed you when you told me. That our love would never broke Whiskey tears Burning down my face Every drop's a memory The time just can't erase Oh, whiskey tears falling like the rain. I keep pouring out the bourbon, but it don't pour out the pain. Well, I tried drinking you away, baby. But you keep coming back around. Every time I drain that bottle, your memory knocks me down. I gave you every piece of me till there wasn't much to save. Now I'm drowning in the whiskey, trying not to miss the man I gave. I got lipstick on my whiskey glass And your name upon my mind Been searching for some kind of peace And every bottle I can find But a woman gets tired of crying Over love that wasn't true And this whiskey ain't worth drinking If it only tastes like you. Whiskey tears burning down my face. Every drop's a memory. Time just can't erase. Oh, whiskey tears. I've cried a river full of pain. But I won't let another bottle bring your memory back again. There's an empty bottle on my table and the morning's coming through. Guess I'll have to face tomorrow without the whiskey. Oh, you. I'm sorry.",
+      "raw_text": "I'm sorry. Empty bottle on my table. Empty feeling in my soul. Oh, this bottle's sitting empty. The deep blues won't let me though. Sunrise creeping through my window. Like it knows what I've been through. Got a hangover full of heartache. In a room that smells like you. Whiskey tears burning down my face. Every drop's a memory that time just can't erase. Oh, whiskey tears falling like the rain. I keep pouring out the bourbon, but it don't pour out the pain. That old clock just keeps on ticking. Ticking louder than my heart. Every second sounds like thunder. Since the night we fell apart. Got your picture by the bottle. And your promises in smoke. I believed you when you told me. That our love would never broke Whiskey tears Burning down my face Every drop's a memory The time just can't erase Oh, whiskey tears falling like the rain. I keep pouring out the bourbon, but it don't pour out the pain. Well, I tried drinking you away, baby. But you keep coming back around. Every time I drain that bottle, your memory knocks me down. I gave you every piece of me till there wasn't much to save. Now I'm drowning in the whiskey, trying not to miss the man I gave. I got lipstick on my whiskey glass And your name upon my mind Been searching for some kind of peace And every bottle I can find But a woman gets tired of crying Over love that wasn't true And this whiskey ain't worth drinking If it only tastes like you. Whiskey tears burning down my face. Every drop's a memory. Time just can't erase. Oh, whiskey tears. I've cried a river full of pain. But I won't let another bottle bring your memory back again. There's an empty bottle on my table and the morning's coming through. Guess I'll have to face tomorrow without the whiskey. Oh, you. I'm sorry.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0094-one-soul-for-a-song.mp3",
+  "source_sha256": "5d904fdc5a6bc0c7ab6d6b7ede1a031e7c0f67ef158505570f4d64067cf387d7",
+  "title": "One Soul for a Song",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "I was born beneath a hard sky where the river eats the land. Lord, I was born beneath a hard sky where the river eats the land. Had a thousand songs inside me, but not one would leave my hands. I heard a guitar crying down beside that old floodgate. Yes, I heard that guitar crying, Lord. It must have been past eight. There was a stranger sitting barefoot like he'd been expecting me to wait. He said, woman, I hear music buried underneath your skin. He said, woman, there's a mighty lot of music locked within. I can give that music freedom. If you'll let a poor man in, he never asked for money, never reached to shake my hand. No, he never asked for money, just drew circles in the sand. Said, I'll give you all the singing for the part that heaven planned. One soul for a song, Lord, I thought the price was fair. One soul for a song, sweet Jesus, thought I had one soul to spare. Now I got a voice like thunder and an empty plate somewhere. First time I opened my mouth, every candle bent its flame. First time I opened my mouth, Lord, every candle bent its flame. Then I turned to call my mama. Couldn't recollect her name. I can sing a sinner cry. I can make a strong man kneel. I can sing a sinner cry and make a heart of iron feel. But I can't remember loving. And I don't know what is real. I sang for men with diamonds. I sang for women dressed in gold. Yes, I sang for men with diamonds till the morning air turned cold. They all said I sounded heavenly, but my hands were growing old. One soul for a song, Lord, I thought the price was fair. One soul for a song, sweet Jesus, thought I had one soul to spare. Now I got a voice like thunder and an empty place somewhere. Last night I heard my own voice coming through a stranger's door. Last night I heard my own voice like I'd heard a hundred times before. But the woman doing all that singing wasn't me no more. I went back down to that floodgate where the muddy water runs. Lord, I went back down to that floodgate underneath the dying sun. Said, mister, you can take your music. I believe my singing's done. Well, that stranger started laughing. Said you ought to understand. Yes, that stranger started laughing. Didn't even raise his hand. You can quit the song, sweet woman. But you can't undo the band. One soul for a song, Lord. And the bargain's carved in stone. One soul for a song, sweet Jesus. Now there's nothing left out. I gave the devil everything. And he left me with a moan.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T03:15:53.334467+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/5d904fdc5a6bc0c7ab6d6b7ede1a031e7c0f67ef158505570f4d64067cf387d7/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/5d904fdc5a6bc0c7ab6d6b7ede1a031e7c0f67ef158505570f4d64067cf387d7/vocals-cache/17f63d94cfad07658c3902abf549e82b69ca75f846d7e850e5a9fe5109fa1fb2/vocals.wav",
+  "decoded_duration": 407.9543125,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/5d904fdc5a6bc0c7ab6d6b7ede1a031e7c0f67ef158505570f4d64067cf387d7/vocals-cache/17f63d94cfad07658c3902abf549e82b69ca75f846d7e850e5a9fe5109fa1fb2/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/5d904fdc5a6bc0c7ab6d6b7ede1a031e7c0f67ef158505570f4d64067cf387d7/runs/6fde35a652ef4420823cf32d1126027d/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "5d904fdc5a6bc0c7ab6d6b7ede1a031e7c0f67ef158505570f4d64067cf387d7",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "765e7379d492faf143beaa28f50d7603bc68942aaafbb97eee2fd58b12a22d38",
+    "duration": 407.9543125,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/5d904fdc5a6bc0c7ab6d6b7ede1a031e7c0f67ef158505570f4d64067cf387d7/vocals-cache/17f63d94cfad07658c3902abf549e82b69ca75f846d7e850e5a9fe5109fa1fb2/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 407.9543125,
+      "text": "I was born beneath a hard sky where the river eats the land. Lord, I was born beneath a hard sky where the river eats the land. Had a thousand songs inside me, but not one would leave my hands. I heard a guitar crying down beside that old floodgate. Yes, I heard that guitar crying, Lord. It must have been past eight. There was a stranger sitting barefoot like he'd been expecting me to wait. He said, woman, I hear music buried underneath your skin. He said, woman, there's a mighty lot of music locked within. I can give that music freedom. If you'll let a poor man in, he never asked for money, never reached to shake my hand. No, he never asked for money, just drew circles in the sand. Said, I'll give you all the singing for the part that heaven planned. One soul for a song, Lord, I thought the price was fair. One soul for a song, sweet Jesus, thought I had one soul to spare. Now I got a voice like thunder and an empty plate somewhere. First time I opened my mouth, every candle bent its flame. First time I opened my mouth, Lord, every candle bent its flame. Then I turned to call my mama. Couldn't recollect her name. I can sing a sinner cry. I can make a strong man kneel. I can sing a sinner cry and make a heart of iron feel. But I can't remember loving. And I don't know what is real. I sang for men with diamonds. I sang for women dressed in gold. Yes, I sang for men with diamonds till the morning air turned cold. They all said I sounded heavenly, but my hands were growing old. One soul for a song, Lord, I thought the price was fair. One soul for a song, sweet Jesus, thought I had one soul to spare. Now I got a voice like thunder and an empty place somewhere. Last night I heard my own voice coming through a stranger's door. Last night I heard my own voice like I'd heard a hundred times before. But the woman doing all that singing wasn't me no more. I went back down to that floodgate where the muddy water runs. Lord, I went back down to that floodgate underneath the dying sun. Said, mister, you can take your music. I believe my singing's done. Well, that stranger started laughing. Said you ought to understand. Yes, that stranger started laughing. Didn't even raise his hand. You can quit the song, sweet woman. But you can't undo the band. One soul for a song, Lord. And the bargain's carved in stone. One soul for a song, sweet Jesus. Now there's nothing left out. I gave the devil everything. And he left me with a moan.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 407.9543125,
+      "text": "I was born beneath a hard sky where the river eats the land. Lord, I was born beneath a hard sky where the river eats the land. Had a thousand songs inside me, but not one would leave my hands. I heard a guitar crying down beside that old floodgate. Yes, I heard that guitar crying, Lord. It must have been past eight. There was a stranger sitting barefoot like he'd been expecting me to wait. He said, woman, I hear music buried underneath your skin. He said, woman, there's a mighty lot of music locked within. I can give that music freedom. If you'll let a poor man in, he never asked for money, never reached to shake my hand. No, he never asked for money, just drew circles in the sand. Said, I'll give you all the singing for the part that heaven planned. One soul for a song, Lord, I thought the price was fair. One soul for a song, sweet Jesus, thought I had one soul to spare. Now I got a voice like thunder and an empty plate somewhere. First time I opened my mouth, every candle bent its flame. First time I opened my mouth, Lord, every candle bent its flame. Then I turned to call my mama. Couldn't recollect her name. I can sing a sinner cry. I can make a strong man kneel. I can sing a sinner cry and make a heart of iron feel. But I can't remember loving. And I don't know what is real. I sang for men with diamonds. I sang for women dressed in gold. Yes, I sang for men with diamonds till the morning air turned cold. They all said I sounded heavenly, but my hands were growing old. One soul for a song, Lord, I thought the price was fair. One soul for a song, sweet Jesus, thought I had one soul to spare. Now I got a voice like thunder and an empty place somewhere. Last night I heard my own voice coming through a stranger's door. Last night I heard my own voice like I'd heard a hundred times before. But the woman doing all that singing wasn't me no more. I went back down to that floodgate where the muddy water runs. Lord, I went back down to that floodgate underneath the dying sun. Said, mister, you can take your music. I believe my singing's done. Well, that stranger started laughing. Said you ought to understand. Yes, that stranger started laughing. Didn't even raise his hand. You can quit the song, sweet woman. But you can't undo the band. One soul for a song, Lord. And the bargain's carved in stone. One soul for a song, sweet Jesus. Now there's nothing left out. I gave the devil everything. And he left me with a moan.",
+      "raw_text": "I was born beneath a hard sky where the river eats the land. Lord, I was born beneath a hard sky where the river eats the land. Had a thousand songs inside me, but not one would leave my hands. I heard a guitar crying down beside that old floodgate. Yes, I heard that guitar crying, Lord. It must have been past eight. There was a stranger sitting barefoot like he'd been expecting me to wait. He said, woman, I hear music buried underneath your skin. He said, woman, there's a mighty lot of music locked within. I can give that music freedom. If you'll let a poor man in, he never asked for money, never reached to shake my hand. No, he never asked for money, just drew circles in the sand. Said, I'll give you all the singing for the part that heaven planned. One soul for a song, Lord, I thought the price was fair. One soul for a song, sweet Jesus, thought I had one soul to spare. Now I got a voice like thunder and an empty plate somewhere. First time I opened my mouth, every candle bent its flame. First time I opened my mouth, Lord, every candle bent its flame. Then I turned to call my mama. Couldn't recollect her name. I can sing a sinner cry. I can make a strong man kneel. I can sing a sinner cry and make a heart of iron feel. But I can't remember loving. And I don't know what is real. I sang for men with diamonds. I sang for women dressed in gold. Yes, I sang for men with diamonds till the morning air turned cold. They all said I sounded heavenly, but my hands were growing old. One soul for a song, Lord, I thought the price was fair. One soul for a song, sweet Jesus, thought I had one soul to spare. Now I got a voice like thunder and an empty place somewhere. Last night I heard my own voice coming through a stranger's door. Last night I heard my own voice like I'd heard a hundred times before. But the woman doing all that singing wasn't me no more. I went back down to that floodgate where the muddy water runs. Lord, I went back down to that floodgate underneath the dying sun. Said, mister, you can take your music. I believe my singing's done. Well, that stranger started laughing. Said you ought to understand. Yes, that stranger started laughing. Didn't even raise his hand. You can quit the song, sweet woman. But you can't undo the band. One soul for a song, Lord. And the bargain's carved in stone. One soul for a song, sweet Jesus. Now there's nothing left out. I gave the devil everything. And he left me with a moan.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

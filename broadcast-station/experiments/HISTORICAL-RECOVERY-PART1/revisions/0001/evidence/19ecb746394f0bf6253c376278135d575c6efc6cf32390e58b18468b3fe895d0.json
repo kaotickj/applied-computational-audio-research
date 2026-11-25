@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0033-livin-alone-in-the-commonwealth.mp3",
+  "source_sha256": "3b6c7d55424a7edaa6fa05cec770748903dec7ae248dd94815a727acf834cacb",
+  "title": "Livin' Alone in the Commonwealth",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "I got a little shotgun house past the Ryan Clay. One lock on the door and it don't scare them away. Radios in the ditch by the county line. They come sniffing around my steps like they on my time. They tap on my screen over there, filthy rings. Like a woman, no one knows them everything. I keep one eye on the porch and one eye on the road. Cause a hungry man with bad manners is a heavy load. I tried to keep this civil, tried to keep this short. But those boys keep crowding like smoke in a boarded up store. I live along in the Commonwealth. Ain't there a cry? I live alone in the Commonwealth, and I keep asking why. They want a warm bed. They want a free ride. I live alone in the Commonwealth, and I can't stay polite. I live alone in the Commonwealth. He stood in my kitchen with a knife in his boot. Said, baby, a woman like you ought to make a man fruit. I said, you can keep your grin and your rotten breath. I don't pay my bills with fear and I don't pay with sex. He leaned on my counter like he on my floor. Said, that's how it goes when you're living next door. I picked up my skillet, laid it down real slow. Said, boy, you need to leave now before you find out. No, I tried to be kind. Tried to hold my tongue, but they hear a soft voice and think you mean I'm young. I live alone in the commonwealth. Ain't there a cry. I live alone in the commonwealth and they keep asking why they want a warm bed. They want a free ride. I live alone in the Commonwealth, and I can't stay polite. I live alone in the Commonwealth. Now the church ladies see me down at the market stand. With a canteen in my bag and a knife in my hand. They say, girl, you show you're safe by yourself. I say safe is a job I do myself. I hear boots on the gravel when the sun down falls. Hit them laughing at the fence and poking at the walls. But I keep my lamb low and my shotgun here. Ain't no man gets a soft word. Here I live alone in the commonwealth. Ain't there to cry. I live alone in the commonwealth. And they keep asking why they want a warm bed. They want a free ride. I live alone in the commonwealth. I can't stay polite. I live alone in the commonwealth. I passed their fence with wire and tin. Kept my door latches tight and let nobody in. If a raider wants my supper, he can eat dust. Cause a woman on her own ain't nobody's crust. I live alone in the commonwealth. Lord, let them see. I live alone in the commonwealth. And that's enough for me.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T02:32:18.897947+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/3b6c7d55424a7edaa6fa05cec770748903dec7ae248dd94815a727acf834cacb/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/3b6c7d55424a7edaa6fa05cec770748903dec7ae248dd94815a727acf834cacb/vocals-cache/400725f6a318613aeb0386b57de5a237e443ac2c3d5569cf4f57cb29bb060b07/vocals.wav",
+  "decoded_duration": 290.795125,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/3b6c7d55424a7edaa6fa05cec770748903dec7ae248dd94815a727acf834cacb/vocals-cache/400725f6a318613aeb0386b57de5a237e443ac2c3d5569cf4f57cb29bb060b07/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/3b6c7d55424a7edaa6fa05cec770748903dec7ae248dd94815a727acf834cacb/runs/8d49d6edf2394ae4945cb2b8e52cfc83/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "3b6c7d55424a7edaa6fa05cec770748903dec7ae248dd94815a727acf834cacb",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "96fe11e8ab177179fa7b9f67c46a1459e34d85acad746fc6fc591a8131613841",
+    "duration": 290.795125,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/3b6c7d55424a7edaa6fa05cec770748903dec7ae248dd94815a727acf834cacb/vocals-cache/400725f6a318613aeb0386b57de5a237e443ac2c3d5569cf4f57cb29bb060b07/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 290.795125,
+      "text": "I got a little shotgun house past the Ryan Clay. One lock on the door and it don't scare them away. Radios in the ditch by the county line. They come sniffing around my steps like they on my time. They tap on my screen over there, filthy rings. Like a woman, no one knows them everything. I keep one eye on the porch and one eye on the road. Cause a hungry man with bad manners is a heavy load. I tried to keep this civil, tried to keep this short. But those boys keep crowding like smoke in a boarded up store. I live along in the Commonwealth. Ain't there a cry? I live alone in the Commonwealth, and I keep asking why. They want a warm bed. They want a free ride. I live alone in the Commonwealth, and I can't stay polite. I live alone in the Commonwealth. He stood in my kitchen with a knife in his boot. Said, baby, a woman like you ought to make a man fruit. I said, you can keep your grin and your rotten breath. I don't pay my bills with fear and I don't pay with sex. He leaned on my counter like he on my floor. Said, that's how it goes when you're living next door. I picked up my skillet, laid it down real slow. Said, boy, you need to leave now before you find out. No, I tried to be kind. Tried to hold my tongue, but they hear a soft voice and think you mean I'm young. I live alone in the commonwealth. Ain't there a cry. I live alone in the commonwealth and they keep asking why they want a warm bed. They want a free ride. I live alone in the Commonwealth, and I can't stay polite. I live alone in the Commonwealth. Now the church ladies see me down at the market stand. With a canteen in my bag and a knife in my hand. They say, girl, you show you're safe by yourself. I say safe is a job I do myself. I hear boots on the gravel when the sun down falls. Hit them laughing at the fence and poking at the walls. But I keep my lamb low and my shotgun here. Ain't no man gets a soft word. Here I live alone in the commonwealth. Ain't there to cry. I live alone in the commonwealth. And they keep asking why they want a warm bed. They want a free ride. I live alone in the commonwealth. I can't stay polite. I live alone in the commonwealth. I passed their fence with wire and tin. Kept my door latches tight and let nobody in. If a raider wants my supper, he can eat dust. Cause a woman on her own ain't nobody's crust. I live alone in the commonwealth. Lord, let them see. I live alone in the commonwealth. And that's enough for me.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 290.795125,
+      "text": "I got a little shotgun house past the Ryan Clay. One lock on the door and it don't scare them away. Radios in the ditch by the county line. They come sniffing around my steps like they on my time. They tap on my screen over there, filthy rings. Like a woman, no one knows them everything. I keep one eye on the porch and one eye on the road. Cause a hungry man with bad manners is a heavy load. I tried to keep this civil, tried to keep this short. But those boys keep crowding like smoke in a boarded up store. I live along in the Commonwealth. Ain't there a cry? I live alone in the Commonwealth, and I keep asking why. They want a warm bed. They want a free ride. I live alone in the Commonwealth, and I can't stay polite. I live alone in the Commonwealth. He stood in my kitchen with a knife in his boot. Said, baby, a woman like you ought to make a man fruit. I said, you can keep your grin and your rotten breath. I don't pay my bills with fear and I don't pay with sex. He leaned on my counter like he on my floor. Said, that's how it goes when you're living next door. I picked up my skillet, laid it down real slow. Said, boy, you need to leave now before you find out. No, I tried to be kind. Tried to hold my tongue, but they hear a soft voice and think you mean I'm young. I live alone in the commonwealth. Ain't there a cry. I live alone in the commonwealth and they keep asking why they want a warm bed. They want a free ride. I live alone in the Commonwealth, and I can't stay polite. I live alone in the Commonwealth. Now the church ladies see me down at the market stand. With a canteen in my bag and a knife in my hand. They say, girl, you show you're safe by yourself. I say safe is a job I do myself. I hear boots on the gravel when the sun down falls. Hit them laughing at the fence and poking at the walls. But I keep my lamb low and my shotgun here. Ain't no man gets a soft word. Here I live alone in the commonwealth. Ain't there to cry. I live alone in the commonwealth. And they keep asking why they want a warm bed. They want a free ride. I live alone in the commonwealth. I can't stay polite. I live alone in the commonwealth. I passed their fence with wire and tin. Kept my door latches tight and let nobody in. If a raider wants my supper, he can eat dust. Cause a woman on her own ain't nobody's crust. I live alone in the commonwealth. Lord, let them see. I live alone in the commonwealth. And that's enough for me.",
+      "raw_text": "I got a little shotgun house past the Ryan Clay. One lock on the door and it don't scare them away. Radios in the ditch by the county line. They come sniffing around my steps like they on my time. They tap on my screen over there, filthy rings. Like a woman, no one knows them everything. I keep one eye on the porch and one eye on the road. Cause a hungry man with bad manners is a heavy load. I tried to keep this civil, tried to keep this short. But those boys keep crowding like smoke in a boarded up store. I live along in the Commonwealth. Ain't there a cry? I live alone in the Commonwealth, and I keep asking why. They want a warm bed. They want a free ride. I live alone in the Commonwealth, and I can't stay polite. I live alone in the Commonwealth. He stood in my kitchen with a knife in his boot. Said, baby, a woman like you ought to make a man fruit. I said, you can keep your grin and your rotten breath. I don't pay my bills with fear and I don't pay with sex. He leaned on my counter like he on my floor. Said, that's how it goes when you're living next door. I picked up my skillet, laid it down real slow. Said, boy, you need to leave now before you find out. No, I tried to be kind. Tried to hold my tongue, but they hear a soft voice and think you mean I'm young. I live alone in the commonwealth. Ain't there a cry. I live alone in the commonwealth and they keep asking why they want a warm bed. They want a free ride. I live alone in the Commonwealth, and I can't stay polite. I live alone in the Commonwealth. Now the church ladies see me down at the market stand. With a canteen in my bag and a knife in my hand. They say, girl, you show you're safe by yourself. I say safe is a job I do myself. I hear boots on the gravel when the sun down falls. Hit them laughing at the fence and poking at the walls. But I keep my lamb low and my shotgun here. Ain't no man gets a soft word. Here I live alone in the commonwealth. Ain't there to cry. I live alone in the commonwealth. And they keep asking why they want a warm bed. They want a free ride. I live alone in the commonwealth. I can't stay polite. I live alone in the commonwealth. I passed their fence with wire and tin. Kept my door latches tight and let nobody in. If a raider wants my supper, he can eat dust. Cause a woman on her own ain't nobody's crust. I live alone in the commonwealth. Lord, let them see. I live alone in the commonwealth. And that's enough for me.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

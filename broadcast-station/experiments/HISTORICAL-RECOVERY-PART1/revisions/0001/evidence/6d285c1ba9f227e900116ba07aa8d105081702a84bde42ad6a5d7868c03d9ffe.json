@@ -1,0 +1,90 @@
+{
+  "source": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/samples/01-Whiskey, Whiskey.mp3",
+  "source_sha256": "7d9e0c0f6a9c7ee5f32b89ef1839a61d0d975e6755711f82b16f1b1191681392",
+  "title": "Whiskey, Whiskey",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": false,
+    "handy_engine": "handy-qwen3-asr-1.7b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "Poured",
+  "reference_original": "Poured",
+  "embedded": {
+    "checked_at": "2026-11-25T01:36:07.861904+00:00",
+    "kind": "embedded_unverified",
+    "tags": {
+      "lyrics-eng": "[Verse 1]\nPoured me a little truth\nIn a red tin cup\nBurned like a match in my chest\nWhen I tried to stand up\nBlack boots by the doorway\nWhite shirt on the chair\nI told that bottle goodnight\nThen I found it still there\n[Pre-Chorus]\nLord, it talks so sweet\nThen it takes my pay\nI set it on the table\nIt keeps stealing me away\n[Chorus]\nWhiskey, whiskey\nYou got me again\nWhiskey, whiskey\nYou know where I’ve been\nOne more sip\nAnd I’m back in the spin\nWhiskey, whiskey\nYou got me again\n(you got me again)\n[Verse 2]\nMy mama had a good name\nI been dragging in the mud\nEvery promise I made\nGot swallowed by the flood\nI held my head high\nTill the floor came to me\nNow the moon on the bottle\nLooks a lot like the sea\n[Pre-Chorus]\nLord, it talks so sweet\nThen it takes my pay\nI set it on the table\nIt keeps stealing me away\n[Chorus]\nWhiskey, whiskey\nYou got me again\nWhiskey, whiskey\nYou know where I’ve been\nOne more sip\nAnd I’m back in the spin\nWhiskey, whiskey\nYou got me again\nYou got me again\n(you got me again)\n[Bridge]\nI tried water\nI tried prayer\nI tried walking straight\nThrough that hard midnight air\nBut the glass kept calling\nFrom the edge of the stand\nLike a cold small devil\nWith a warm right hand\n[Chorus]\nWhiskey, whiskey\nYou got me again\nWhiskey, whiskey\nYou know where I’ve been\nOne more sip\nAnd I’m back in the spin\nWhiskey, whiskey\nYou got me again\n(you got me again)\n[Outro]\nSet it down\nLet it go\nLet the hurt run dry\nIf I call your name tonight\nDon’t answer back inside"
+    },
+    "sources": [
+      {
+        "label": "format.tags · lyrics-eng",
+        "location": "format.tags",
+        "tag": "lyrics-eng",
+        "text": "[Verse 1]\nPoured me a little truth\nIn a red tin cup\nBurned like a match in my chest\nWhen I tried to stand up\nBlack boots by the doorway\nWhite shirt on the chair\nI told that bottle goodnight\nThen I found it still there\n[Pre-Chorus]\nLord, it talks so sweet\nThen it takes my pay\nI set it on the table\nIt keeps stealing me away\n[Chorus]\nWhiskey, whiskey\nYou got me again\nWhiskey, whiskey\nYou know where I’ve been\nOne more sip\nAnd I’m back in the spin\nWhiskey, whiskey\nYou got me again\n(you got me again)\n[Verse 2]\nMy mama had a good name\nI been dragging in the mud\nEvery promise I made\nGot swallowed by the flood\nI held my head high\nTill the floor came to me\nNow the moon on the bottle\nLooks a lot like the sea\n[Pre-Chorus]\nLord, it talks so sweet\nThen it takes my pay\nI set it on the table\nIt keeps stealing me away\n[Chorus]\nWhiskey, whiskey\nYou got me again\nWhiskey, whiskey\nYou know where I’ve been\nOne more sip\nAnd I’m back in the spin\nWhiskey, whiskey\nYou got me again\nYou got me again\n(you got me again)\n[Bridge]\nI tried water\nI tried prayer\nI tried walking straight\nThrough that hard midnight air\nBut the glass kept calling\nFrom the edge of the stand\nLike a cold small devil\nWith a warm right hand\n[Chorus]\nWhiskey, whiskey\nYou got me again\nWhiskey, whiskey\nYou know where I’ve been\nOne more sip\nAnd I’m back in the spin\nWhiskey, whiskey\nYou got me again\n(you got me again)\n[Outro]\nSet it down\nLet it go\nLet the hurt run dry\nIf I call your name tonight\nDon’t answer back inside"
+      }
+    ],
+    "text": "[Verse 1]\nPoured me a little truth\nIn a red tin cup\nBurned like a match in my chest\nWhen I tried to stand up\nBlack boots by the doorway\nWhite shirt on the chair\nI told that bottle goodnight\nThen I found it still there\n[Pre-Chorus]\nLord, it talks so sweet\nThen it takes my pay\nI set it on the table\nIt keeps stealing me away\n[Chorus]\nWhiskey, whiskey\nYou got me again\nWhiskey, whiskey\nYou know where I’ve been\nOne more sip\nAnd I’m back in the spin\nWhiskey, whiskey\nYou got me again\n(you got me again)\n[Verse 2]\nMy mama had a good name\nI been dragging in the mud\nEvery promise I made\nGot swallowed by the flood\nI held my head high\nTill the floor came to me\nNow the moon on the bottle\nLooks a lot like the sea\n[Pre-Chorus]\nLord, it talks so sweet\nThen it takes my pay\nI set it on the table\nIt keeps stealing me away\n[Chorus]\nWhiskey, whiskey\nYou got me again\nWhiskey, whiskey\nYou know where I’ve been\nOne more sip\nAnd I’m back in the spin\nWhiskey, whiskey\nYou got me again\nYou got me again\n(you got me again)\n[Bridge]\nI tried water\nI tried prayer\nI tried walking straight\nThrough that hard midnight air\nBut the glass kept calling\nFrom the edge of the stand\nLike a cold small devil\nWith a warm right hand\n[Chorus]\nWhiskey, whiskey\nYou got me again\nWhiskey, whiskey\nYou know where I’ve been\nOne more sip\nAnd I’m back in the spin\nWhiskey, whiskey\nYou got me again\n(you got me again)\n[Outro]\nSet it down\nLet it go\nLet the hurt run dry\nIf I call your name tonight\nDon’t answer back inside",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "media_library_path": "",
+  "alignment_windows": [
+    {
+      "start": 2.202500095367432,
+      "end": 26.8225,
+      "text": "Poured",
+      "evidence": {
+        "kind": "operator_selected",
+        "source": "Selected existing phrase with up to two seconds of context, bounded by unchanged neighboring phrases; not a first-word onset estimate."
+      }
+    }
+  ],
+  "alignment_source": "draft_passage",
+  "replacement_scope": "selected_passage",
+  "replaces_revision": "9c7b3c3de328557968c0689147cff8239cfbb48943f5076d8410f6153fcca270",
+  "passage_scope": {
+    "version": "selected-passage-alignment-2",
+    "cue_index": 0,
+    "cue_start": 4.202500095367432,
+    "cue_end": 24.8225,
+    "start": 2.202500095367432,
+    "end": 26.8225,
+    "replacement_start": 0.0,
+    "replacement_end": 33.742498626708986,
+    "source_sha256": "7d9e0c0f6a9c7ee5f32b89ef1839a61d0d975e6755711f82b16f1b1191681392",
+    "duration": 297.6,
+    "reference_sha256": "a1dbab8693144f1a76e862adf525cfb7dfcfc89535cb480d6f7a164eaa4b4ce4",
+    "document_state": "4faf892b1e6029d57232af4b80fc3f044028a1895fc40ed8d081c0e585ff5df6"
+  },
+  "repeat_override": false,
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/7d9e0c0f6a9c7ee5f32b89ef1839a61d0d975e6755711f82b16f1b1191681392/vocals-cache",
+  "recognition_policy": {
+    "automatic_vocabulary_injection": false,
+    "context": "",
+    "track_title_used_as_prompt": false,
+    "policy": "audio_only_v1"
+  },
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/7d9e0c0f6a9c7ee5f32b89ef1839a61d0d975e6755711f82b16f1b1191681392/runs/d85b6bdb0b0d4c8bbb6b638057e9410f/audio.wav",
+  "decoded_duration": 297.6
+}

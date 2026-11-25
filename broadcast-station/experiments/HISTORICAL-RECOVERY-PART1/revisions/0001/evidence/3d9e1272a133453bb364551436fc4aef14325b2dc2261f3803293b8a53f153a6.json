@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0057-whiskey-don-t-ask-questions.mp3",
+  "source_sha256": "8328d9f4e494e7349229248b24fb1ec525ca3d9bd10ca61dca307efe19be4cdc",
+  "title": "Whiskey Don't Ask Questions",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "\"Bantender, warm me something strong.\" Don't ask me where I've been. Don't ask me who I lost tonight. Don't ask me where I've been. Slide that glass across the bar. And let the silence begin. The commonwealth keeps changing. Every time I close my eyes, there's another house gone missing, another friend who didn't survive. So I stopped asking why the world keeps finding ways to die. Whiskey, don't ask questions. Whiskey, don't need to know. Whiskey don't care who hurt you or where you're gonna go. It don't care about your secrets. It don't care about your past. Whiskey just sits there waiting and lets the silence fly. I knew a man named Charlie had a smile like summer rain. He promised he'd come back for me. He never came again. Now I hear his voice some nights when the wind moves through the frame. Whiskey don't ask questions. Whiskey don't need to know. Whiskey don't care who hurt you or where you're gonna go. It don't care about your secrets. It don't care about your past. Whiskey just sits there waiting. Unless the silence lands. I've been called a lot of things. Some of them were probably true. I've been a sinner. I've been a saint. I've been a fool for someone, too. But that bottle never judged me, and honey, neither should you. You can't tell a bottle everything, but you can tell it enough. Sometimes you don't need forgiveness. Sometimes you just need something strong. Whiskey don't ask questions. Whiskey don't need to know. It don't ask about tomorrow. It don't ask. Where you will go? So pour me one more glass, sweetheart. Then turn the jukebox slow. Cause whiskey don't ask questions. And tonight I don't. Don't ask me where I've been, Lord. Just hold. Thank you.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T02:49:54.699880+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/8328d9f4e494e7349229248b24fb1ec525ca3d9bd10ca61dca307efe19be4cdc/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/8328d9f4e494e7349229248b24fb1ec525ca3d9bd10ca61dca307efe19be4cdc/vocals-cache/e5521ee41a466dafc928c9c61d67af3997fac917de48d07d2342a50da88a0d75/vocals.wav",
+  "decoded_duration": 354.2726875,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/8328d9f4e494e7349229248b24fb1ec525ca3d9bd10ca61dca307efe19be4cdc/vocals-cache/e5521ee41a466dafc928c9c61d67af3997fac917de48d07d2342a50da88a0d75/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/8328d9f4e494e7349229248b24fb1ec525ca3d9bd10ca61dca307efe19be4cdc/runs/120b3a6b59234d1d8ce4f4d0533e220f/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "8328d9f4e494e7349229248b24fb1ec525ca3d9bd10ca61dca307efe19be4cdc",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "511d2d630895735e9aa83dbb95c2d5dc71d89cbc37b25cca42a15b159938a7c3",
+    "duration": 354.2726875,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/8328d9f4e494e7349229248b24fb1ec525ca3d9bd10ca61dca307efe19be4cdc/vocals-cache/e5521ee41a466dafc928c9c61d67af3997fac917de48d07d2342a50da88a0d75/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 354.2726875,
+      "text": "\"Bantender, warm me something strong.\" Don't ask me where I've been. Don't ask me who I lost tonight. Don't ask me where I've been. Slide that glass across the bar. And let the silence begin. The commonwealth keeps changing. Every time I close my eyes, there's another house gone missing, another friend who didn't survive. So I stopped asking why the world keeps finding ways to die. Whiskey, don't ask questions. Whiskey, don't need to know. Whiskey don't care who hurt you or where you're gonna go. It don't care about your secrets. It don't care about your past. Whiskey just sits there waiting and lets the silence fly. I knew a man named Charlie had a smile like summer rain. He promised he'd come back for me. He never came again. Now I hear his voice some nights when the wind moves through the frame. Whiskey don't ask questions. Whiskey don't need to know. Whiskey don't care who hurt you or where you're gonna go. It don't care about your secrets. It don't care about your past. Whiskey just sits there waiting. Unless the silence lands. I've been called a lot of things. Some of them were probably true. I've been a sinner. I've been a saint. I've been a fool for someone, too. But that bottle never judged me, and honey, neither should you. You can't tell a bottle everything, but you can tell it enough. Sometimes you don't need forgiveness. Sometimes you just need something strong. Whiskey don't ask questions. Whiskey don't need to know. It don't ask about tomorrow. It don't ask. Where you will go? So pour me one more glass, sweetheart. Then turn the jukebox slow. Cause whiskey don't ask questions. And tonight I don't. Don't ask me where I've been, Lord. Just hold. Thank you.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 354.2726875,
+      "text": "\"Bantender, warm me something strong.\" Don't ask me where I've been. Don't ask me who I lost tonight. Don't ask me where I've been. Slide that glass across the bar. And let the silence begin. The commonwealth keeps changing. Every time I close my eyes, there's another house gone missing, another friend who didn't survive. So I stopped asking why the world keeps finding ways to die. Whiskey, don't ask questions. Whiskey, don't need to know. Whiskey don't care who hurt you or where you're gonna go. It don't care about your secrets. It don't care about your past. Whiskey just sits there waiting and lets the silence fly. I knew a man named Charlie had a smile like summer rain. He promised he'd come back for me. He never came again. Now I hear his voice some nights when the wind moves through the frame. Whiskey don't ask questions. Whiskey don't need to know. Whiskey don't care who hurt you or where you're gonna go. It don't care about your secrets. It don't care about your past. Whiskey just sits there waiting. Unless the silence lands. I've been called a lot of things. Some of them were probably true. I've been a sinner. I've been a saint. I've been a fool for someone, too. But that bottle never judged me, and honey, neither should you. You can't tell a bottle everything, but you can tell it enough. Sometimes you don't need forgiveness. Sometimes you just need something strong. Whiskey don't ask questions. Whiskey don't need to know. It don't ask about tomorrow. It don't ask. Where you will go? So pour me one more glass, sweetheart. Then turn the jukebox slow. Cause whiskey don't ask questions. And tonight I don't. Don't ask me where I've been, Lord. Just hold. Thank you.",
+      "raw_text": "\"Bantender, warm me something strong.\" Don't ask me where I've been. Don't ask me who I lost tonight. Don't ask me where I've been. Slide that glass across the bar. And let the silence begin. The commonwealth keeps changing. Every time I close my eyes, there's another house gone missing, another friend who didn't survive. So I stopped asking why the world keeps finding ways to die. Whiskey, don't ask questions. Whiskey, don't need to know. Whiskey don't care who hurt you or where you're gonna go. It don't care about your secrets. It don't care about your past. Whiskey just sits there waiting and lets the silence fly. I knew a man named Charlie had a smile like summer rain. He promised he'd come back for me. He never came again. Now I hear his voice some nights when the wind moves through the frame. Whiskey don't ask questions. Whiskey don't need to know. Whiskey don't care who hurt you or where you're gonna go. It don't care about your secrets. It don't care about your past. Whiskey just sits there waiting. Unless the silence lands. I've been called a lot of things. Some of them were probably true. I've been a sinner. I've been a saint. I've been a fool for someone, too. But that bottle never judged me, and honey, neither should you. You can't tell a bottle everything, but you can tell it enough. Sometimes you don't need forgiveness. Sometimes you just need something strong. Whiskey don't ask questions. Whiskey don't need to know. It don't ask about tomorrow. It don't ask. Where you will go? So pour me one more glass, sweetheart. Then turn the jukebox slow. Cause whiskey don't ask questions. And tonight I don't. Don't ask me where I've been, Lord. Just hold. Thank you.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "alignment_evidence": {
+    "version": "supplied-alignment-windows-1",
+    "coordinates": "decoded_audio_seconds",
+    "window_count": 1,
+    "coverage_complete": false,
+    "coverage_issues": [
+      {
+        "region": 0,
+        "expected": [
+          ".",
+          "I'm",
+          "sorry.",
+          "I'm",
+          "sorry.",
+          "I'm",
+          "sorry.",
+          "I'm",
+          "sorry.",
+          "I'm",
+          "sorry.",
+          "I'm",
+          "sorry.",
+          "I'm",
+          "sorry."
+        ],
+        "returned": [
+          "I'm",
+          "sorry.",
+          "I'm",
+          "sorry.",
+          "I'm",
+          "sorry.",
+          "I'm",
+          "sorry.",
+          "I'm",
+          "sorry.",
+          "I'm",
+          "sorry.",
+          "I'm",
+          "sorry."
+        ],
+        "reason": "Supplied-text coverage mismatch; no replacement or interpolation applied."
+      }
+    ],
+    "automatically_vocal_verified": false,
+    "timing_accuracy_verified": false
+  },
+  "segments": [
+    {
+      "start": 27.842500915527342,
+      "end": 28.46249938964844,
+      "text": "I'm",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 27.842500915527342,
+          "end": 28.46249938964844,
+          "score": 0.32786635945861536,
+          "flags": [
+            "decoder_boundary_review"
+          ],
+          "region": 0,
+          "highlight_intervals": [
+            [
+              27.842500915527342,
+              28.46249938964844
+            ]
+          ],
+          "highlight_allowed": true
+        }
+      ],
+      "region": 0
+    },
+    {
+      "start": 65.40249847412109,
+      "end": 70.04250122070313,
+      "text": "sorry.",
+      "words": [
+        {
+          "text": "sorry.",
+          "start": 65.40249847412109,
+          "end": 70.04250122070313,
+          "score": 0.1698320411145687,
+          "flags": [
+            "low_ctc_score",
+            "long_span_review"
+          ],
+          "region": 0,
+          "highlight_intervals": [
+            [
+              65.40249847412109,
+              70.04250122070313
+            ]
+          ],
+          "highlight_allowed": true
+        }
+      ],
+      "region": 0
+    },
+    {
+      "start": 72.44249938964843,
+      "end": 72.64249969482422,
+      "text": "I'm",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 72.44249938964843,
+          "end": 72.64249969482422,
+          "score": 0.13645664602518082,
+          "flags": [
+            "low_ctc_score"
+          ],
+          "region": 0,
+          "highlight_intervals": [
+            [
+              72.44249938964843,
+              72.64249969482422
+            ]
+          ],
+          "highlight_allowed": true
+        }
+      ],
+      "region": 0
+    },
+    {
+      "start": 76.12249969482421,
+      "end": 76.98250366210938,
+      "text": "sorry. I'm",
+      "words": [
+        {
+          "text": "sorry.",
+          "start": 76.12249969482421,
+          "end": 76.48250366210938,
+          "score": 0.03346412540413439,
+          "flags": [
+            "low_ctc_score"
+          ],
+          "region": 0,
+          "highlight_intervals": [
+            [
+              76.12249969482421,
+              76.48250366210938
+            ]
+          ],
+          "highlight_allowed": true
+        },
+        {
+          "text": "I'm",
+          "start": 76.76249908447265,
+          "end": 76.98250366210938,
+          "score": 0.1449127666031321,
+          "flags": [
+            "low_ctc_score"
+          ],
+          "region": 0,
+          "highlight_intervals": [
+            [
+              76.76249908447265,
+              76.98250366210938
+            ]
+          ],
+          "highlight_allowed": true
+        }
+      ],
+      "region": 0
+    },
+    {
+      "start": 78.8224966430664,
+      "end": 128.88249755859374,
+      "text": "sorry. I'm sorry.",
+      "words": [
+        {
+          "text": "sorry.",
+          "start": 78.8224966430664,
+          "end": 89.98250366210938,
+          "score": 0.1870775637216866,
+          "flags": [
+            "low_ctc_score",
+            "long_span_review"
+          ],
+          "region": 0,
+          "highlight_intervals": [
+            [
+              78.8224966430664,
+              89.98250366210938
+            ]
+          ],
+          "highlight_allowed": true
+        },
+        {
+          "text": "I'm",
+          "start": 91.10250305175781,
+          "end": 91.66249633789063,
+          "score": 0.09761161518205579,
+          "flags": [
+            "low_ctc_score"
+          ],
+          "region": 0,
+          "highlight_intervals": [
+            [
+              91.10250305175781,
+              91.66249633789063
+            ]
+          ],
+          "highlight_allowed": true
+        },
+        {
+          "text": "sorry.",
+          "start": 92.3025,
+          "end": 128.88249755859374,
+          "score": 0.3292724361643195,
+          "flags": [
+            "long_span_review"
+          ],
+          "region": 0,
+          "highlight_intervals": [
+            [
+              92.3025,
+              128.88249755859374
+            ]
+          ],
+          "highlight_allowed": true
+        }
+      ],
+      "region": 0
+    },
+    {
+      "start": 131.8025,
+      "end": 137.18250061035155,
+      "text": "I'm sorry. I'm sorry. I'm",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 131.8025,
+          "end": 131.98250366210937,
+          "score": 0.07818487146869302,
+          "flags": [
+            "low_ctc_score"
+          ],
+          "region": 0,
+          "highlight_intervals": [
+            [
+              131.8025,
+              131.98250366210937
+            ]
+          ],
+          "highlight_allowed": true
+        },
+        {
+          "text": "sorry.",
+          "start": 133.12250732421876,
+          "end": 133.7424981689453,
+          "score": 0.11059037093073129,
+          "flags": [
+            "low_ctc_score"
+          ],
+          "region": 0,
+          "highlight_intervals": [
+            [
+              133.12250732421876,
+              133.7424981689453
+            ]
+          ],
+          "highlight_allowed": true
+        },
+        {
+          "text": "I'm",
+          "start": 134.14249633789063,
+          "end": 134.28250671386718,
+          "score": 0.09746534563601017,
+          "flags": [
+            "low_ctc_score"
+          ],
+          "region": 0,
+          "highlight_intervals": [
+            [
+              134.14249633789063,
+              134.28250671386718
+            ]
+          ],
+          "highlight_allowed": true
+        },
+        {
+          "text": "sorry.",
+          "start": 134.58249877929688,
+          "end": 135.34250427246093,
+          "score": 0.09177307002246379,
+          "flags": [
+            "low_ctc_score"
+          ],
+          "region": 0,
+          "highlight_intervals": [
+            [
+              134.58249877929688,
+              135.34250427246093
+            ]
+          ],
+          "highlight_allowed": true
+        },
+        {
+          "text": "I'm",
+          "start": 136.5024969482422,
+          "end": 137.18250061035155,
+          "score": 0.28381027840077877,
+          "flags": [],
+          "region": 0,
+          "highlight_intervals": [
+            [
+              136.5024969482422,
+              137.18250061035155
+            ]
+          ],
+          "highlight_allowed": true
+        }
+      ],
+      "region": 0
+    },
+    {
+      "start": 147.98249267578126,
+      "end": 214.68250061035155,
+      "text": "sorry.",
+      "words": [
+        {
+          "text": "sorry.",
+          "start": 147.98249267578126,
+          "end": 214.68250061035155,
+          "score": 0.2113645687699318,
+          "flags": [
+            "long_span_review",
+            "decoder_boundary_review"
+          ],
+          "region": 0,
+          "highlight_intervals": [
+            [
+              147.98249267578126,
+              214.68250061035155
+            ]
+          ],
+          "highlight_allowed": true
+        }
+      ],
+      "region": 0
+    }
+  ],
+  "duration": 238.34125,
+  "unplaced": [
+    {
+      "region": 0,
+      "text": ".",
+      "reason": "No CTC letters"
+    }
+  ],
+  "regions": [
+    {
+      "start": 0,
+      "end": 238.34125,
+      "text": ". I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "torch": "2.10.0+rocm7.1",
+  "torchaudio": "2.10.0+rocm7.1",
+  "threads": 6,
+  "device": "cuda:0",
+  "hip": "7.1.25424",
+  "gpu_name": "AMD Radeon Graphics",
+  "gpu_peak_allocated_bytes": 846668288,
+  "dtype": "float32",
+  "timing": "Native CTC frame spans; original offset zero; no interpolation.",
+  "completed": true,
+  "elapsed_seconds": 14.228604720003204,
+  "peak_rss_kib": 1429216
+}

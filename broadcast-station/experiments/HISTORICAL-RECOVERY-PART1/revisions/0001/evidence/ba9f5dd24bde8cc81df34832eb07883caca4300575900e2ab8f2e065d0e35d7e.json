@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0015-deathclaw-got-a-crush-on-me.mp3",
+  "source_sha256": "78ca9f86f26e80584e13ce60a1989bf8f2c004bfe08f8e3e8b2773d503e48680",
+  "title": "Deathclaw Got a Crush on Me",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "There's a horrific tale about how I got these scars on my back. And before you ask, no, I wasn't fighting raiders. No, it wasn't a super mutant. I got chased halfway across the Commonwealth. By a death claw, with love on its mind. I was walking through the swamp when I heard a heavy tread. Turned around and saw 600 pounds of ugly. He came charting through the cattails, grinning near to ear. And I swear the giant lizard looked genuinely sincere. He dropped his head beside me like a braying one-pits. Then he knocked me six feet sideways just to show me no regrets. I scrambled down my feet and said, buddy, let me go. He wagged that mighty tail and knocked me down some more. That death call wants me. Lord, what have I done? He ain't trying to kill me. He thinks we're having fun. He follows me through mud. He follows through the rain. Have I stopped to catch my breath? He's on me once again. I shoot him in the shoulder. He thinks we're playing games. That big old horny death claw don't understand my pain. I climbed up on a truck and thought I'd finally lost him. He put his claws up on the hood and started trying to climb. I yelled back off mister. He just gave a happy roar. Then he knocked me off the truck and started chasing these mo. I hid behind a ruined wall. He sniffed me through the crack. I heard those claws scratching and I knew he'd find me back. I ran toward the red rocket. Well, that beast right on my heels, he looking like an oversized puppy. If puppies ain't automobiles, that death claw wants me. Lord, what have I done? He ain't trying to kill me. Thanks, we're having fun. He follows me through mud. He follows through the rain. If I stop to catch my breath, he's on me once again. I shoot him in the shoulder. He thinks we're playing games. That big old lovesick death clock don't understand my pain. I made it into Diamond City, thinking I was finally safe. The death clock ain't barreling in. and nearly cleared the gate. The guard started shooting. He didn't even care. He just kept on looking at me with that stupid loving stare. I ducked behind the merchant. He stuck his snout inside. I said, somebody help me. The merchant said, good luck, guy. I fought raiders, I fought gunners, I fought super mutants too. I stared down a death claw and lived to tell the truth. But nothing in the Commonwealth has scared me half as bad as one 600-pound lizard thinking I'm his favorite pal. I finally told him. Listen, buddy. It's not you. It's me. Mostly because you're a death claw. I tried giving them a bomb. He didn't want the cow. Tried throwing them some red steak. He just looked at me somehow. I tossed him a raider. Well, that made him stop and stare. Then he dropped the raider's corpse and followed me upstairs. I spent three whole days trying to lose that beast. Every time I thought I'd done it, there he'd be behind me. The death claw wants me. Lord, what have I done? He ain't trying to kill me, thinks we're having fun. He follows me through mud. He follows through the rain. He sees me as his sweetheart. I see him as a pain. I finally reached sanctuary. Thought I'd found some peace. Then I heard those heavy footsteps coming from the trees. He came up real gentle. Put his big old head against my shoulder. Started making that awful growling noise. I said, buddy, that's not gonna work. He licked my face. I moved to Diamond City. He followed me.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T08:19:21.644219+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/78ca9f86f26e80584e13ce60a1989bf8f2c004bfe08f8e3e8b2773d503e48680/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/78ca9f86f26e80584e13ce60a1989bf8f2c004bfe08f8e3e8b2773d503e48680/vocals-cache/d57591b89e30f99482233648c940c6414bb88e3f4c8709de4777eba9e26bc73b/vocals.wav",
+  "decoded_duration": 425.6653125,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/78ca9f86f26e80584e13ce60a1989bf8f2c004bfe08f8e3e8b2773d503e48680/vocals-cache/d57591b89e30f99482233648c940c6414bb88e3f4c8709de4777eba9e26bc73b/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/78ca9f86f26e80584e13ce60a1989bf8f2c004bfe08f8e3e8b2773d503e48680/runs/005ca4baff664a23991be2dac4eb6d60/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "78ca9f86f26e80584e13ce60a1989bf8f2c004bfe08f8e3e8b2773d503e48680",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "59b1567a8eeaef1c5578821e32b89821edd21acca9c134be78475e05239bba5c",
+    "duration": 425.6653125,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/78ca9f86f26e80584e13ce60a1989bf8f2c004bfe08f8e3e8b2773d503e48680/vocals-cache/d57591b89e30f99482233648c940c6414bb88e3f4c8709de4777eba9e26bc73b/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 425.6653125,
+      "text": "There's a horrific tale about how I got these scars on my back. And before you ask, no, I wasn't fighting raiders. No, it wasn't a super mutant. I got chased halfway across the Commonwealth. By a death claw, with love on its mind. I was walking through the swamp when I heard a heavy tread. Turned around and saw 600 pounds of ugly. He came charting through the cattails, grinning near to ear. And I swear the giant lizard looked genuinely sincere. He dropped his head beside me like a braying one-pits. Then he knocked me six feet sideways just to show me no regrets. I scrambled down my feet and said, buddy, let me go. He wagged that mighty tail and knocked me down some more. That death call wants me. Lord, what have I done? He ain't trying to kill me. He thinks we're having fun. He follows me through mud. He follows through the rain. Have I stopped to catch my breath? He's on me once again. I shoot him in the shoulder. He thinks we're playing games. That big old horny death claw don't understand my pain. I climbed up on a truck and thought I'd finally lost him. He put his claws up on the hood and started trying to climb. I yelled back off mister. He just gave a happy roar. Then he knocked me off the truck and started chasing these mo. I hid behind a ruined wall. He sniffed me through the crack. I heard those claws scratching and I knew he'd find me back. I ran toward the red rocket. Well, that beast right on my heels, he looking like an oversized puppy. If puppies ain't automobiles, that death claw wants me. Lord, what have I done? He ain't trying to kill me. Thanks, we're having fun. He follows me through mud. He follows through the rain. If I stop to catch my breath, he's on me once again. I shoot him in the shoulder. He thinks we're playing games. That big old lovesick death clock don't understand my pain. I made it into Diamond City, thinking I was finally safe. The death clock ain't barreling in. and nearly cleared the gate. The guard started shooting. He didn't even care. He just kept on looking at me with that stupid loving stare. I ducked behind the merchant. He stuck his snout inside. I said, somebody help me. The merchant said, good luck, guy. I fought raiders, I fought gunners, I fought super mutants too. I stared down a death claw and lived to tell the truth. But nothing in the Commonwealth has scared me half as bad as one 600-pound lizard thinking I'm his favorite pal. I finally told him. Listen, buddy. It's not you. It's me. Mostly because you're a death claw. I tried giving them a bomb. He didn't want the cow. Tried throwing them some red steak. He just looked at me somehow. I tossed him a raider. Well, that made him stop and stare. Then he dropped the raider's corpse and followed me upstairs. I spent three whole days trying to lose that beast. Every time I thought I'd done it, there he'd be behind me. The death claw wants me. Lord, what have I done? He ain't trying to kill me, thinks we're having fun. He follows me through mud. He follows through the rain. He sees me as his sweetheart. I see him as a pain. I finally reached sanctuary. Thought I'd found some peace. Then I heard those heavy footsteps coming from the trees. He came up real gentle. Put his big old head against my shoulder. Started making that awful growling noise. I said, buddy, that's not gonna work. He licked my face. I moved to Diamond City. He followed me.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 425.6653125,
+      "text": "There's a horrific tale about how I got these scars on my back. And before you ask, no, I wasn't fighting raiders. No, it wasn't a super mutant. I got chased halfway across the Commonwealth. By a death claw, with love on its mind. I was walking through the swamp when I heard a heavy tread. Turned around and saw 600 pounds of ugly. He came charting through the cattails, grinning near to ear. And I swear the giant lizard looked genuinely sincere. He dropped his head beside me like a braying one-pits. Then he knocked me six feet sideways just to show me no regrets. I scrambled down my feet and said, buddy, let me go. He wagged that mighty tail and knocked me down some more. That death call wants me. Lord, what have I done? He ain't trying to kill me. He thinks we're having fun. He follows me through mud. He follows through the rain. Have I stopped to catch my breath? He's on me once again. I shoot him in the shoulder. He thinks we're playing games. That big old horny death claw don't understand my pain. I climbed up on a truck and thought I'd finally lost him. He put his claws up on the hood and started trying to climb. I yelled back off mister. He just gave a happy roar. Then he knocked me off the truck and started chasing these mo. I hid behind a ruined wall. He sniffed me through the crack. I heard those claws scratching and I knew he'd find me back. I ran toward the red rocket. Well, that beast right on my heels, he looking like an oversized puppy. If puppies ain't automobiles, that death claw wants me. Lord, what have I done? He ain't trying to kill me. Thanks, we're having fun. He follows me through mud. He follows through the rain. If I stop to catch my breath, he's on me once again. I shoot him in the shoulder. He thinks we're playing games. That big old lovesick death clock don't understand my pain. I made it into Diamond City, thinking I was finally safe. The death clock ain't barreling in. and nearly cleared the gate. The guard started shooting. He didn't even care. He just kept on looking at me with that stupid loving stare. I ducked behind the merchant. He stuck his snout inside. I said, somebody help me. The merchant said, good luck, guy. I fought raiders, I fought gunners, I fought super mutants too. I stared down a death claw and lived to tell the truth. But nothing in the Commonwealth has scared me half as bad as one 600-pound lizard thinking I'm his favorite pal. I finally told him. Listen, buddy. It's not you. It's me. Mostly because you're a death claw. I tried giving them a bomb. He didn't want the cow. Tried throwing them some red steak. He just looked at me somehow. I tossed him a raider. Well, that made him stop and stare. Then he dropped the raider's corpse and followed me upstairs. I spent three whole days trying to lose that beast. Every time I thought I'd done it, there he'd be behind me. The death claw wants me. Lord, what have I done? He ain't trying to kill me, thinks we're having fun. He follows me through mud. He follows through the rain. He sees me as his sweetheart. I see him as a pain. I finally reached sanctuary. Thought I'd found some peace. Then I heard those heavy footsteps coming from the trees. He came up real gentle. Put his big old head against my shoulder. Started making that awful growling noise. I said, buddy, that's not gonna work. He licked my face. I moved to Diamond City. He followed me.",
+      "raw_text": "There's a horrific tale about how I got these scars on my back. And before you ask, no, I wasn't fighting raiders. No, it wasn't a super mutant. I got chased halfway across the Commonwealth. By a death claw, with love on its mind. I was walking through the swamp when I heard a heavy tread. Turned around and saw 600 pounds of ugly. He came charting through the cattails, grinning near to ear. And I swear the giant lizard looked genuinely sincere. He dropped his head beside me like a braying one-pits. Then he knocked me six feet sideways just to show me no regrets. I scrambled down my feet and said, buddy, let me go. He wagged that mighty tail and knocked me down some more. That death call wants me. Lord, what have I done? He ain't trying to kill me. He thinks we're having fun. He follows me through mud. He follows through the rain. Have I stopped to catch my breath? He's on me once again. I shoot him in the shoulder. He thinks we're playing games. That big old horny death claw don't understand my pain. I climbed up on a truck and thought I'd finally lost him. He put his claws up on the hood and started trying to climb. I yelled back off mister. He just gave a happy roar. Then he knocked me off the truck and started chasing these mo. I hid behind a ruined wall. He sniffed me through the crack. I heard those claws scratching and I knew he'd find me back. I ran toward the red rocket. Well, that beast right on my heels, he looking like an oversized puppy. If puppies ain't automobiles, that death claw wants me. Lord, what have I done? He ain't trying to kill me. Thanks, we're having fun. He follows me through mud. He follows through the rain. If I stop to catch my breath, he's on me once again. I shoot him in the shoulder. He thinks we're playing games. That big old lovesick death clock don't understand my pain. I made it into Diamond City, thinking I was finally safe. The death clock ain't barreling in. and nearly cleared the gate. The guard started shooting. He didn't even care. He just kept on looking at me with that stupid loving stare. I ducked behind the merchant. He stuck his snout inside. I said, somebody help me. The merchant said, good luck, guy. I fought raiders, I fought gunners, I fought super mutants too. I stared down a death claw and lived to tell the truth. But nothing in the Commonwealth has scared me half as bad as one 600-pound lizard thinking I'm his favorite pal. I finally told him. Listen, buddy. It's not you. It's me. Mostly because you're a death claw. I tried giving them a bomb. He didn't want the cow. Tried throwing them some red steak. He just looked at me somehow. I tossed him a raider. Well, that made him stop and stare. Then he dropped the raider's corpse and followed me upstairs. I spent three whole days trying to lose that beast. Every time I thought I'd done it, there he'd be behind me. The death claw wants me. Lord, what have I done? He ain't trying to kill me, thinks we're having fun. He follows me through mud. He follows through the rain. He sees me as his sweetheart. I see him as a pain. I finally reached sanctuary. Thought I'd found some peace. Then I heard those heavy footsteps coming from the trees. He came up real gentle. Put his big old head against my shoulder. Started making that awful growling noise. I said, buddy, that's not gonna work. He licked my face. I moved to Diamond City. He followed me.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

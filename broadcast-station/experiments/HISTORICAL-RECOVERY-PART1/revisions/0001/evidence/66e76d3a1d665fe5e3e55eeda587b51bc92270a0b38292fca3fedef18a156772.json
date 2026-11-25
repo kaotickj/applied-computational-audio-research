@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0038-last-call-in-goodneighbor-original-recording.mp3",
+  "source_sha256": "0d3bed70a7ca8d3dab697c0bb646226c4ed8d6bd87225a9d2f3e5e267ce0bd00",
+  "title": "Last Call in Goodneighbor",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "It's getting laid in Good Neighbor. And the lights are burning low. There's only three folks at the bar now. And none of us want to go. The glasses ain't been moving. The jukebox lost its tune. And somewhere down the hallway, you can hear somebody laugh too soon. It's last call in good neighbor. One more drink before we go. One more song for the lonely. One more story nobody knows. Tomorrow brings the Commonwealth. Everything we owe. But tonight belongs to us, baby. It's last call in good neighbor. So don't go home. There's a ghoul beside the window with a whiskey in his hand. He says he used to know somebody back when this was still their land. I asked him if he missed them. He just smiled and shook his head. Then he looked into his whiskey. And this is what he said. Nobody cares about me knows and nobody knows about me cares. Nobody asked me where I've been. Nobody knows or really cares. Thank you. So pour another whiskey, let the jukebox play real low. Tomorrow's gonna find me, but tonight I ain't gonna go. Magnolia's done her final number. Hancock's disappeared somewhere. The bartender's counting bottle caps, but nobody really cares. There's a woman by the doorway with a suitcase at her feet. She says she's heading off tomorrow, but tonight she's got a seat. It's last call and good night. One more drink before we go. One more night for the broken. One more place that feels like home. Outside these walls, there's trouble. Outside these walls, there's war. But nobody's asking questions. Nobody asks for more. You don't have to be a hero. You don't have to be alone. You don't have to explain yourself. Or tell us where you're from. You can sit here in the darkness till the morning finds the door. And if you need another whiskey, well, honey, there's always one more. It's last call and good neighbor. One more drink before we go. One more song for the lonely, one more place we know. The morning's gonna find us and the wasteland's gonna call. But right now we're still together, so bar's a dead. Don't call last call. The bottles are getting empty. The chairs are going up. The lights are getting lower. And nobody says a word. Maybe tomorrow we'll go. But tonight we're home. I'm sorry.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T02:34:28.722393+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/0d3bed70a7ca8d3dab697c0bb646226c4ed8d6bd87225a9d2f3e5e267ce0bd00/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/0d3bed70a7ca8d3dab697c0bb646226c4ed8d6bd87225a9d2f3e5e267ce0bd00/vocals-cache/819463ebe92c8d3e6e805c7f1b40fdeb171c927fd3a73a4964145fc286d359f9/vocals.wav",
+  "decoded_duration": 463.41225,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/0d3bed70a7ca8d3dab697c0bb646226c4ed8d6bd87225a9d2f3e5e267ce0bd00/vocals-cache/819463ebe92c8d3e6e805c7f1b40fdeb171c927fd3a73a4964145fc286d359f9/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/0d3bed70a7ca8d3dab697c0bb646226c4ed8d6bd87225a9d2f3e5e267ce0bd00/runs/167e977b0f7a435a8fe717ea67d66f6b/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "0d3bed70a7ca8d3dab697c0bb646226c4ed8d6bd87225a9d2f3e5e267ce0bd00",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "209717bd296122ae06a2a1c134f67effc4bb2c94cdaa9661610ac8f2d3d3dde7",
+    "duration": 463.41225,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/0d3bed70a7ca8d3dab697c0bb646226c4ed8d6bd87225a9d2f3e5e267ce0bd00/vocals-cache/819463ebe92c8d3e6e805c7f1b40fdeb171c927fd3a73a4964145fc286d359f9/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 463.41225,
+      "text": "It's getting laid in Good Neighbor. And the lights are burning low. There's only three folks at the bar now. And none of us want to go. The glasses ain't been moving. The jukebox lost its tune. And somewhere down the hallway, you can hear somebody laugh too soon. It's last call in good neighbor. One more drink before we go. One more song for the lonely. One more story nobody knows. Tomorrow brings the Commonwealth. Everything we owe. But tonight belongs to us, baby. It's last call in good neighbor. So don't go home. There's a ghoul beside the window with a whiskey in his hand. He says he used to know somebody back when this was still their land. I asked him if he missed them. He just smiled and shook his head. Then he looked into his whiskey. And this is what he said. Nobody cares about me knows and nobody knows about me cares. Nobody asked me where I've been. Nobody knows or really cares. Thank you. So pour another whiskey, let the jukebox play real low. Tomorrow's gonna find me, but tonight I ain't gonna go. Magnolia's done her final number. Hancock's disappeared somewhere. The bartender's counting bottle caps, but nobody really cares. There's a woman by the doorway with a suitcase at her feet. She says she's heading off tomorrow, but tonight she's got a seat. It's last call and good night. One more drink before we go. One more night for the broken. One more place that feels like home. Outside these walls, there's trouble. Outside these walls, there's war. But nobody's asking questions. Nobody asks for more. You don't have to be a hero. You don't have to be alone. You don't have to explain yourself. Or tell us where you're from. You can sit here in the darkness till the morning finds the door. And if you need another whiskey, well, honey, there's always one more. It's last call and good neighbor. One more drink before we go. One more song for the lonely, one more place we know. The morning's gonna find us and the wasteland's gonna call. But right now we're still together, so bar's a dead. Don't call last call. The bottles are getting empty. The chairs are going up. The lights are getting lower. And nobody says a word. Maybe tomorrow we'll go. But tonight we're home. I'm sorry.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 463.41225,
+      "text": "It's getting laid in Good Neighbor. And the lights are burning low. There's only three folks at the bar now. And none of us want to go. The glasses ain't been moving. The jukebox lost its tune. And somewhere down the hallway, you can hear somebody laugh too soon. It's last call in good neighbor. One more drink before we go. One more song for the lonely. One more story nobody knows. Tomorrow brings the Commonwealth. Everything we owe. But tonight belongs to us, baby. It's last call in good neighbor. So don't go home. There's a ghoul beside the window with a whiskey in his hand. He says he used to know somebody back when this was still their land. I asked him if he missed them. He just smiled and shook his head. Then he looked into his whiskey. And this is what he said. Nobody cares about me knows and nobody knows about me cares. Nobody asked me where I've been. Nobody knows or really cares. Thank you. So pour another whiskey, let the jukebox play real low. Tomorrow's gonna find me, but tonight I ain't gonna go. Magnolia's done her final number. Hancock's disappeared somewhere. The bartender's counting bottle caps, but nobody really cares. There's a woman by the doorway with a suitcase at her feet. She says she's heading off tomorrow, but tonight she's got a seat. It's last call and good night. One more drink before we go. One more night for the broken. One more place that feels like home. Outside these walls, there's trouble. Outside these walls, there's war. But nobody's asking questions. Nobody asks for more. You don't have to be a hero. You don't have to be alone. You don't have to explain yourself. Or tell us where you're from. You can sit here in the darkness till the morning finds the door. And if you need another whiskey, well, honey, there's always one more. It's last call and good neighbor. One more drink before we go. One more song for the lonely, one more place we know. The morning's gonna find us and the wasteland's gonna call. But right now we're still together, so bar's a dead. Don't call last call. The bottles are getting empty. The chairs are going up. The lights are getting lower. And nobody says a word. Maybe tomorrow we'll go. But tonight we're home. I'm sorry.",
+      "raw_text": "It's getting laid in Good Neighbor. And the lights are burning low. There's only three folks at the bar now. And none of us want to go. The glasses ain't been moving. The jukebox lost its tune. And somewhere down the hallway, you can hear somebody laugh too soon. It's last call in good neighbor. One more drink before we go. One more song for the lonely. One more story nobody knows. Tomorrow brings the Commonwealth. Everything we owe. But tonight belongs to us, baby. It's last call in good neighbor. So don't go home. There's a ghoul beside the window with a whiskey in his hand. He says he used to know somebody back when this was still their land. I asked him if he missed them. He just smiled and shook his head. Then he looked into his whiskey. And this is what he said. Nobody cares about me knows and nobody knows about me cares. Nobody asked me where I've been. Nobody knows or really cares. Thank you. So pour another whiskey, let the jukebox play real low. Tomorrow's gonna find me, but tonight I ain't gonna go. Magnolia's done her final number. Hancock's disappeared somewhere. The bartender's counting bottle caps, but nobody really cares. There's a woman by the doorway with a suitcase at her feet. She says she's heading off tomorrow, but tonight she's got a seat. It's last call and good night. One more drink before we go. One more night for the broken. One more place that feels like home. Outside these walls, there's trouble. Outside these walls, there's war. But nobody's asking questions. Nobody asks for more. You don't have to be a hero. You don't have to be alone. You don't have to explain yourself. Or tell us where you're from. You can sit here in the darkness till the morning finds the door. And if you need another whiskey, well, honey, there's always one more. It's last call and good neighbor. One more drink before we go. One more song for the lonely, one more place we know. The morning's gonna find us and the wasteland's gonna call. But right now we're still together, so bar's a dead. Don't call last call. The bottles are getting empty. The chairs are going up. The lights are getting lower. And nobody says a word. Maybe tomorrow we'll go. But tonight we're home. I'm sorry.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

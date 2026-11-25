@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0016-i-got-mole-rats-in-my-basement.mp3",
+  "source_sha256": "605084edbd7c78e6c5f2c15c2bf99c20bc25b6deb6ac70b2c8e9d0cc236c4490",
+  "title": "I Got Mole Rats in My Basement",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "Oh. Woke up this morning, heard scratching down below. Something moving in the dark where I don't want to go. Took my flashlight with me, said a prayer to the Lord. Saw two little beady eyes underneath my floorboard. I got more rats in my basement. Lord, they won't let me sleep. I got more rats in my basement than I dig in way too deep. I don't know what I did wrong. I don't know what I've done. But something down beneath this house has got me on the roof. I boarded up the windows. I chained up the door. Put a load of shakin' by the cellar floor. I laid down in my bed, tried to ease my mind. And I heard that scratchin' comin' from behind. I got more rats in my basement. And they know where I stay. I got more rats in my base than they eat in my floor. You can patch a broken window. You can build yourself a wall. Once them little vamps move in, they don't care about you at all. I called up my neighbor, said, brother, come help me. He said, sure thing, friend. That'll be 200 caps, please. So I told him I was broke, and he told me he was too. Then we heard something chewing. So I guess we're both through. There's a death claw down the highway, ratas in the street. But them old rats in my basement got me scared to move my feet. I can face a pack of ferals, I can stare a rata down. But I hear that scratching underneath, man, I leave this whole downtown. Maybe I should move to Diamond City, maybe I should head east. Maybe I'll find a little cabin where the more rats ain't released. But wherever man builds shelter, trouble follows close behind. I got more rats in my bed. And I don't know what to do. I got more rats in my basement. Lord, they're coming after you. So pour me one more whiskey. Turn that radio loud. I ain't going down beneath this house. And that's the last time. I have a bar place with a bird floor.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T08:20:35.832770+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/605084edbd7c78e6c5f2c15c2bf99c20bc25b6deb6ac70b2c8e9d0cc236c4490/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/605084edbd7c78e6c5f2c15c2bf99c20bc25b6deb6ac70b2c8e9d0cc236c4490/vocals-cache/7310d9f80a64a1195c5c7b95c6ff2ef13cbf14af4d86a57e0335bc0f07e162bb/vocals.wav",
+  "decoded_duration": 248.137125,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/605084edbd7c78e6c5f2c15c2bf99c20bc25b6deb6ac70b2c8e9d0cc236c4490/vocals-cache/7310d9f80a64a1195c5c7b95c6ff2ef13cbf14af4d86a57e0335bc0f07e162bb/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/605084edbd7c78e6c5f2c15c2bf99c20bc25b6deb6ac70b2c8e9d0cc236c4490/runs/7f367afbe4684346924ad06823302b00/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "605084edbd7c78e6c5f2c15c2bf99c20bc25b6deb6ac70b2c8e9d0cc236c4490",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "6e56ee79fe1dbec06953867db67a754098f18be6564817e1571f591c13a6125d",
+    "duration": 248.137125,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/605084edbd7c78e6c5f2c15c2bf99c20bc25b6deb6ac70b2c8e9d0cc236c4490/vocals-cache/7310d9f80a64a1195c5c7b95c6ff2ef13cbf14af4d86a57e0335bc0f07e162bb/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 248.137125,
+      "text": "Oh. Woke up this morning, heard scratching down below. Something moving in the dark where I don't want to go. Took my flashlight with me, said a prayer to the Lord. Saw two little beady eyes underneath my floorboard. I got more rats in my basement. Lord, they won't let me sleep. I got more rats in my basement than I dig in way too deep. I don't know what I did wrong. I don't know what I've done. But something down beneath this house has got me on the roof. I boarded up the windows. I chained up the door. Put a load of shakin' by the cellar floor. I laid down in my bed, tried to ease my mind. And I heard that scratchin' comin' from behind. I got more rats in my basement. And they know where I stay. I got more rats in my base than they eat in my floor. You can patch a broken window. You can build yourself a wall. Once them little vamps move in, they don't care about you at all. I called up my neighbor, said, brother, come help me. He said, sure thing, friend. That'll be 200 caps, please. So I told him I was broke, and he told me he was too. Then we heard something chewing. So I guess we're both through. There's a death claw down the highway, ratas in the street. But them old rats in my basement got me scared to move my feet. I can face a pack of ferals, I can stare a rata down. But I hear that scratching underneath, man, I leave this whole downtown. Maybe I should move to Diamond City, maybe I should head east. Maybe I'll find a little cabin where the more rats ain't released. But wherever man builds shelter, trouble follows close behind. I got more rats in my bed. And I don't know what to do. I got more rats in my basement. Lord, they're coming after you. So pour me one more whiskey. Turn that radio loud. I ain't going down beneath this house. And that's the last time. I have a bar place with a bird floor.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 248.137125,
+      "text": "Oh. Woke up this morning, heard scratching down below. Something moving in the dark where I don't want to go. Took my flashlight with me, said a prayer to the Lord. Saw two little beady eyes underneath my floorboard. I got more rats in my basement. Lord, they won't let me sleep. I got more rats in my basement than I dig in way too deep. I don't know what I did wrong. I don't know what I've done. But something down beneath this house has got me on the roof. I boarded up the windows. I chained up the door. Put a load of shakin' by the cellar floor. I laid down in my bed, tried to ease my mind. And I heard that scratchin' comin' from behind. I got more rats in my basement. And they know where I stay. I got more rats in my base than they eat in my floor. You can patch a broken window. You can build yourself a wall. Once them little vamps move in, they don't care about you at all. I called up my neighbor, said, brother, come help me. He said, sure thing, friend. That'll be 200 caps, please. So I told him I was broke, and he told me he was too. Then we heard something chewing. So I guess we're both through. There's a death claw down the highway, ratas in the street. But them old rats in my basement got me scared to move my feet. I can face a pack of ferals, I can stare a rata down. But I hear that scratching underneath, man, I leave this whole downtown. Maybe I should move to Diamond City, maybe I should head east. Maybe I'll find a little cabin where the more rats ain't released. But wherever man builds shelter, trouble follows close behind. I got more rats in my bed. And I don't know what to do. I got more rats in my basement. Lord, they're coming after you. So pour me one more whiskey. Turn that radio loud. I ain't going down beneath this house. And that's the last time. I have a bar place with a bird floor.",
+      "raw_text": "Oh. Woke up this morning, heard scratching down below. Something moving in the dark where I don't want to go. Took my flashlight with me, said a prayer to the Lord. Saw two little beady eyes underneath my floorboard. I got more rats in my basement. Lord, they won't let me sleep. I got more rats in my basement than I dig in way too deep. I don't know what I did wrong. I don't know what I've done. But something down beneath this house has got me on the roof. I boarded up the windows. I chained up the door. Put a load of shakin' by the cellar floor. I laid down in my bed, tried to ease my mind. And I heard that scratchin' comin' from behind. I got more rats in my basement. And they know where I stay. I got more rats in my base than they eat in my floor. You can patch a broken window. You can build yourself a wall. Once them little vamps move in, they don't care about you at all. I called up my neighbor, said, brother, come help me. He said, sure thing, friend. That'll be 200 caps, please. So I told him I was broke, and he told me he was too. Then we heard something chewing. So I guess we're both through. There's a death claw down the highway, ratas in the street. But them old rats in my basement got me scared to move my feet. I can face a pack of ferals, I can stare a rata down. But I hear that scratching underneath, man, I leave this whole downtown. Maybe I should move to Diamond City, maybe I should head east. Maybe I'll find a little cabin where the more rats ain't released. But wherever man builds shelter, trouble follows close behind. I got more rats in my bed. And I don't know what to do. I got more rats in my basement. Lord, they're coming after you. So pour me one more whiskey. Turn that radio loud. I ain't going down beneath this house. And that's the last time. I have a bar place with a bird floor.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

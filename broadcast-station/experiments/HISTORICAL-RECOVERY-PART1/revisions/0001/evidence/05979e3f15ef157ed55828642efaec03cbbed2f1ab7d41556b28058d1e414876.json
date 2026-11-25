@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0097-i-got-no-home-no-more.mp3",
+  "source_sha256": "332a7e5c3b1f3dc157282c465f77c99b707a09517bb766f76b553057ffc7bf72",
+  "title": "I Got No Home No More",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "I walked through sanctuary just before the dawn. Past the old broken houses where the people are gone. Found my old front door hanging by a thread. Still smelled like the life that I thought was dead. I stood in that kitchen. Where we used to laugh, dust on the table and a hole in the glass. I patched up the walls, put a roof overhead. But the house ain't a home when the old life is dead. I got no home no more, though I rebuilt that old front door. Got clean water running, got lights in the hall. Got beds for the living and walls around it. But when the night time comes knocking at my door, I know I got no home no more. There's a garden growing where the ruins used to be. Folks are talking and laughing like they're finally free. I watch them building something I can't quite explain. Like they don't hear the ghosts when it starts to rain. I fixed that old bedroom. Creeping the marsh, hung a lantern where the old picture falls. But I close my eyes and I still see the dead. And I hear old voices inside my head. I got no home no more, though I rebuilt that old front door. Got clean water running, got lights in the hall. Got beds for the living and walls around it all. But when the night time comes knocking at my door. I know I got no home no more. Maybe home ain't a place you can build again. Maybe home was the people, not the walls back then. I can rebuild sanctuaries. From the ground to the sky. But I can't rebuild the life today. I got a roof over my head. But nowhere to lay my heart. I can sleep in that old house. But I can't go back to the start. I got no home no more, though I rebuilt that old front door. Got clean water running, got lights in the hall. Got people living where the old shadows fall. Yes, sanctuary is standing like it was before. But I got no home no more. I got no home no more. No matter what I built it for, the house is still standing. But the home is gone. I'm sorry, I didn't understand the question. Could you please repeat it?",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T03:18:07.527928+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/332a7e5c3b1f3dc157282c465f77c99b707a09517bb766f76b553057ffc7bf72/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/332a7e5c3b1f3dc157282c465f77c99b707a09517bb766f76b553057ffc7bf72/vocals-cache/83be4d9fecdd0ce86369667d7e754d0df7c9e5dd154f2e933085ee0330f6466b/vocals.wav",
+  "decoded_duration": 414.3281875,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/332a7e5c3b1f3dc157282c465f77c99b707a09517bb766f76b553057ffc7bf72/vocals-cache/83be4d9fecdd0ce86369667d7e754d0df7c9e5dd154f2e933085ee0330f6466b/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/332a7e5c3b1f3dc157282c465f77c99b707a09517bb766f76b553057ffc7bf72/runs/391b0fec35934bd48bc85f61a2b42c30/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "332a7e5c3b1f3dc157282c465f77c99b707a09517bb766f76b553057ffc7bf72",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "0ef8f63d83fe702786765366c5a7110248529eb1dc2a6fbde7736798010a9e37",
+    "duration": 414.3281875,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/332a7e5c3b1f3dc157282c465f77c99b707a09517bb766f76b553057ffc7bf72/vocals-cache/83be4d9fecdd0ce86369667d7e754d0df7c9e5dd154f2e933085ee0330f6466b/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 414.3281875,
+      "text": "I walked through sanctuary just before the dawn. Past the old broken houses where the people are gone. Found my old front door hanging by a thread. Still smelled like the life that I thought was dead. I stood in that kitchen. Where we used to laugh, dust on the table and a hole in the glass. I patched up the walls, put a roof overhead. But the house ain't a home when the old life is dead. I got no home no more, though I rebuilt that old front door. Got clean water running, got lights in the hall. Got beds for the living and walls around it. But when the night time comes knocking at my door, I know I got no home no more. There's a garden growing where the ruins used to be. Folks are talking and laughing like they're finally free. I watch them building something I can't quite explain. Like they don't hear the ghosts when it starts to rain. I fixed that old bedroom. Creeping the marsh, hung a lantern where the old picture falls. But I close my eyes and I still see the dead. And I hear old voices inside my head. I got no home no more, though I rebuilt that old front door. Got clean water running, got lights in the hall. Got beds for the living and walls around it all. But when the night time comes knocking at my door. I know I got no home no more. Maybe home ain't a place you can build again. Maybe home was the people, not the walls back then. I can rebuild sanctuaries. From the ground to the sky. But I can't rebuild the life today. I got a roof over my head. But nowhere to lay my heart. I can sleep in that old house. But I can't go back to the start. I got no home no more, though I rebuilt that old front door. Got clean water running, got lights in the hall. Got people living where the old shadows fall. Yes, sanctuary is standing like it was before. But I got no home no more. I got no home no more. No matter what I built it for, the house is still standing. But the home is gone. I'm sorry, I didn't understand the question. Could you please repeat it?",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 414.3281875,
+      "text": "I walked through sanctuary just before the dawn. Past the old broken houses where the people are gone. Found my old front door hanging by a thread. Still smelled like the life that I thought was dead. I stood in that kitchen. Where we used to laugh, dust on the table and a hole in the glass. I patched up the walls, put a roof overhead. But the house ain't a home when the old life is dead. I got no home no more, though I rebuilt that old front door. Got clean water running, got lights in the hall. Got beds for the living and walls around it. But when the night time comes knocking at my door, I know I got no home no more. There's a garden growing where the ruins used to be. Folks are talking and laughing like they're finally free. I watch them building something I can't quite explain. Like they don't hear the ghosts when it starts to rain. I fixed that old bedroom. Creeping the marsh, hung a lantern where the old picture falls. But I close my eyes and I still see the dead. And I hear old voices inside my head. I got no home no more, though I rebuilt that old front door. Got clean water running, got lights in the hall. Got beds for the living and walls around it all. But when the night time comes knocking at my door. I know I got no home no more. Maybe home ain't a place you can build again. Maybe home was the people, not the walls back then. I can rebuild sanctuaries. From the ground to the sky. But I can't rebuild the life today. I got a roof over my head. But nowhere to lay my heart. I can sleep in that old house. But I can't go back to the start. I got no home no more, though I rebuilt that old front door. Got clean water running, got lights in the hall. Got people living where the old shadows fall. Yes, sanctuary is standing like it was before. But I got no home no more. I got no home no more. No matter what I built it for, the house is still standing. But the home is gone. I'm sorry, I didn't understand the question. Could you please repeat it?",
+      "raw_text": "I walked through sanctuary just before the dawn. Past the old broken houses where the people are gone. Found my old front door hanging by a thread. Still smelled like the life that I thought was dead. I stood in that kitchen. Where we used to laugh, dust on the table and a hole in the glass. I patched up the walls, put a roof overhead. But the house ain't a home when the old life is dead. I got no home no more, though I rebuilt that old front door. Got clean water running, got lights in the hall. Got beds for the living and walls around it. But when the night time comes knocking at my door, I know I got no home no more. There's a garden growing where the ruins used to be. Folks are talking and laughing like they're finally free. I watch them building something I can't quite explain. Like they don't hear the ghosts when it starts to rain. I fixed that old bedroom. Creeping the marsh, hung a lantern where the old picture falls. But I close my eyes and I still see the dead. And I hear old voices inside my head. I got no home no more, though I rebuilt that old front door. Got clean water running, got lights in the hall. Got beds for the living and walls around it all. But when the night time comes knocking at my door. I know I got no home no more. Maybe home ain't a place you can build again. Maybe home was the people, not the walls back then. I can rebuild sanctuaries. From the ground to the sky. But I can't rebuild the life today. I got a roof over my head. But nowhere to lay my heart. I can sleep in that old house. But I can't go back to the start. I got no home no more, though I rebuilt that old front door. Got clean water running, got lights in the hall. Got people living where the old shadows fall. Yes, sanctuary is standing like it was before. But I got no home no more. I got no home no more. No matter what I built it for, the house is still standing. But the home is gone. I'm sorry, I didn't understand the question. Could you please repeat it?",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

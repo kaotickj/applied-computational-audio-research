@@ -1,0 +1,101 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0001-red-rocket-whiskey.mp3",
+  "source_sha256": "3afbecb90c95240236f9d53b0b62f26c58a5192282348469ff59bccf4140c310",
+  "title": "Red Rocket Whiskey",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "I'm sorry, I didn't understand the question. Could you please repeat it? I woke up in a tin roof shed With a bottle and a broken man. The sun came up like a shaved down blade On a junkyard world that never got saved My boots got dust in every seam My last good luck was a fever dream. I found your name on a dented wall. Right past the hole where the old towels hung. And I've been walking that dead rail line with a burn in my chest and a bite of time. If I call your name, will you hear me through all this rust, all this ruin, all this brood, all this blue? Red rocket whistling burns right down. Red Rocket Whiskey keeps me around. If the world goes empty, I still got this. Red Rocket Whiskey, your goodbye kiss. I traded cats for a cracked guitar, played for a meal in a busted bar. Redders laugh with their missing teeth while the radio played through the static heat. Saw a kid with a paper crown. Ruling over a dead dog town, he said, mister, where do the strong ones go? I said, some they sink, but they shine slow. And I've been walking that dead rail line with a burn in my chest and a bite of time. If I call your name, will you hear me through all this rust, all this ruin, all this blue, all this blue? Red Rocket Whiskey burns right down. Red Rocket Whiskey keeps me around. If the world goes in, I still got this. Red Rocket Whisky and your goodbye kiss. I met a man by a burned out tank. Said he lost his home and he lost his ring. He poured one shot in the dust for the dead. Then he tipped that bottle and shook his head. We don't need crowns. We don't need gold, just a hot hand friend. And the cold, cold, cold, cold Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes empty, I still got this Red Rocket Whiskey. And your goodbye kiss. Red Rocket Whiskey. Take my pain, Red Rocket Whiskey. Call my name. If the dawn comes empty, I still exist. Red Rocket Whiskey. And your goodbye kiss. Thank you.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T07:55:44.112691+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "media_library_path": "",
+  "repeat_override": false,
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/3afbecb90c95240236f9d53b0b62f26c58a5192282348469ff59bccf4140c310/vocals-cache",
+  "recognition_policy": {
+    "automatic_vocabulary_injection": false,
+    "context": "",
+    "track_title_used_as_prompt": false,
+    "policy": "audio_only_v1"
+  },
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/3afbecb90c95240236f9d53b0b62f26c58a5192282348469ff59bccf4140c310/vocals-cache/fccacdfcc22844c22b4c07c6adafc4db3891f1a141e729beadfb4f135fa4aa9d/vocals.wav",
+  "decoded_duration": 352.36575,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/3afbecb90c95240236f9d53b0b62f26c58a5192282348469ff59bccf4140c310/vocals-cache/fccacdfcc22844c22b4c07c6adafc4db3891f1a141e729beadfb4f135fa4aa9d/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/3afbecb90c95240236f9d53b0b62f26c58a5192282348469ff59bccf4140c310/runs/0dfc88470f0f4bb380bfce4a32436fd0/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "3afbecb90c95240236f9d53b0b62f26c58a5192282348469ff59bccf4140c310",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "a455bdc4b0bf81b4994e03089199dbefec99238a462e8c8ee2bbc5946bf18f0c",
+    "duration": 352.36575,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/3afbecb90c95240236f9d53b0b62f26c58a5192282348469ff59bccf4140c310/vocals-cache/fccacdfcc22844c22b4c07c6adafc4db3891f1a141e729beadfb4f135fa4aa9d/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 352.36575,
+      "text": "I'm sorry, I didn't understand the question. Could you please repeat it? I woke up in a tin roof shed With a bottle and a broken man. The sun came up like a shaved down blade On a junkyard world that never got saved My boots got dust in every seam My last good luck was a fever dream. I found your name on a dented wall. Right past the hole where the old towels hung. And I've been walking that dead rail line with a burn in my chest and a bite of time. If I call your name, will you hear me through all this rust, all this ruin, all this brood, all this blue? Red rocket whistling burns right down. Red Rocket Whiskey keeps me around. If the world goes empty, I still got this. Red Rocket Whiskey, your goodbye kiss. I traded cats for a cracked guitar, played for a meal in a busted bar. Redders laugh with their missing teeth while the radio played through the static heat. Saw a kid with a paper crown. Ruling over a dead dog town, he said, mister, where do the strong ones go? I said, some they sink, but they shine slow. And I've been walking that dead rail line with a burn in my chest and a bite of time. If I call your name, will you hear me through all this rust, all this ruin, all this blue, all this blue? Red Rocket Whiskey burns right down. Red Rocket Whiskey keeps me around. If the world goes in, I still got this. Red Rocket Whisky and your goodbye kiss. I met a man by a burned out tank. Said he lost his home and he lost his ring. He poured one shot in the dust for the dead. Then he tipped that bottle and shook his head. We don't need crowns. We don't need gold, just a hot hand friend. And the cold, cold, cold, cold Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes empty, I still got this Red Rocket Whiskey. And your goodbye kiss. Red Rocket Whiskey. Take my pain, Red Rocket Whiskey. Call my name. If the dawn comes empty, I still exist. Red Rocket Whiskey. And your goodbye kiss. Thank you.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 352.36575,
+      "text": "I'm sorry, I didn't understand the question. Could you please repeat it? I woke up in a tin roof shed With a bottle and a broken man. The sun came up like a shaved down blade On a junkyard world that never got saved My boots got dust in every seam My last good luck was a fever dream. I found your name on a dented wall. Right past the hole where the old towels hung. And I've been walking that dead rail line with a burn in my chest and a bite of time. If I call your name, will you hear me through all this rust, all this ruin, all this brood, all this blue? Red rocket whistling burns right down. Red Rocket Whiskey keeps me around. If the world goes empty, I still got this. Red Rocket Whiskey, your goodbye kiss. I traded cats for a cracked guitar, played for a meal in a busted bar. Redders laugh with their missing teeth while the radio played through the static heat. Saw a kid with a paper crown. Ruling over a dead dog town, he said, mister, where do the strong ones go? I said, some they sink, but they shine slow. And I've been walking that dead rail line with a burn in my chest and a bite of time. If I call your name, will you hear me through all this rust, all this ruin, all this blue, all this blue? Red Rocket Whiskey burns right down. Red Rocket Whiskey keeps me around. If the world goes in, I still got this. Red Rocket Whisky and your goodbye kiss. I met a man by a burned out tank. Said he lost his home and he lost his ring. He poured one shot in the dust for the dead. Then he tipped that bottle and shook his head. We don't need crowns. We don't need gold, just a hot hand friend. And the cold, cold, cold, cold Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes empty, I still got this Red Rocket Whiskey. And your goodbye kiss. Red Rocket Whiskey. Take my pain, Red Rocket Whiskey. Call my name. If the dawn comes empty, I still exist. Red Rocket Whiskey. And your goodbye kiss. Thank you.",
+      "raw_text": "I'm sorry, I didn't understand the question. Could you please repeat it? I woke up in a tin roof shed With a bottle and a broken man. The sun came up like a shaved down blade On a junkyard world that never got saved My boots got dust in every seam My last good luck was a fever dream. I found your name on a dented wall. Right past the hole where the old towels hung. And I've been walking that dead rail line with a burn in my chest and a bite of time. If I call your name, will you hear me through all this rust, all this ruin, all this brood, all this blue? Red rocket whistling burns right down. Red Rocket Whiskey keeps me around. If the world goes empty, I still got this. Red Rocket Whiskey, your goodbye kiss. I traded cats for a cracked guitar, played for a meal in a busted bar. Redders laugh with their missing teeth while the radio played through the static heat. Saw a kid with a paper crown. Ruling over a dead dog town, he said, mister, where do the strong ones go? I said, some they sink, but they shine slow. And I've been walking that dead rail line with a burn in my chest and a bite of time. If I call your name, will you hear me through all this rust, all this ruin, all this blue, all this blue? Red Rocket Whiskey burns right down. Red Rocket Whiskey keeps me around. If the world goes in, I still got this. Red Rocket Whisky and your goodbye kiss. I met a man by a burned out tank. Said he lost his home and he lost his ring. He poured one shot in the dust for the dead. Then he tipped that bottle and shook his head. We don't need crowns. We don't need gold, just a hot hand friend. And the cold, cold, cold, cold Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes empty, I still got this Red Rocket Whiskey. And your goodbye kiss. Red Rocket Whiskey. Take my pain, Red Rocket Whiskey. Call my name. If the dawn comes empty, I still exist. Red Rocket Whiskey. And your goodbye kiss. Thank you.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

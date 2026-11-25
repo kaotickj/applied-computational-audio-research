@@ -1,0 +1,101 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0065-one-more-shot-of-goodbye.mp3",
+  "source_sha256": "098cd509aa024f7cd29dbc1d8d7b55dbd509d2e1e3fad3bfd2d5f242326ed6c1",
+  "title": "One More Shot of Goodbye",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "bartender pour me one don't put that bottle down Lord pour me one more Don't put that bottle down. That woman took my sunshine and left me darkness all around. She walked out this morning, never turned her heat. Yeah, she walked out this morning, never turned her heat. I left a perfume on my pillow and a thousand words unsaid. I've been sitting here drinking since the sun went down. Lord, I've been sitting here drinking since the sun went down. Trying to drown her memory. But that memory just won't drown. One more shout of goodbye. One more shout of goodbye. Whiskey might burn this sorrow, but it can't tell my heart a lie. That old jukebox keeps moaning, playing sad and low. That old jukebox keeps moaning, playing sad and low. Every song reminds me of her. Every note says let her go. I told myself this morning I'd forget that woman's name. Yeah, I told myself this morning I'd forget that woman's name. But the more this whiskey burns me, Lord, the more I feel that pain. One more shot of goodbye. Lord, one more shot of goodbye. Keep pouring that brown liquor till these weary eyes run dry. My glass is getting empty, and the night is almost gone. Lord, my glass is getting empty, and the night is almost gone. Ain't nothing in this bottle. Gonna bring that woman home. Bartender, leave me be. Don't need no company. Lord, bartender, leave me be. Don't need no company. Got a ghost here on this bar stool, and she won't let go of me. I hear that rooster crowing. See daylight through the door Been drinking here all night long Can't drink this hurt no more Now the sun is slowly rising And I'm still sitting here. Lord, that sun is slowly rising. And I'm still sitting here. Got an empty bottle beside me. And my eyes are full of tears. One more shot of goodbye. Lord, one more shot of goodbye. And trying all night to lose her. But she ain't gone from my mind. Bartender, keep your whiskey. Ain't got no more tears to cry. I came in here to forget her. But I still love that woman. And I don't know why.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T01:57:21.424114+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "media_library_path": "",
+  "repeat_override": false,
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/098cd509aa024f7cd29dbc1d8d7b55dbd509d2e1e3fad3bfd2d5f242326ed6c1/vocals-cache",
+  "recognition_policy": {
+    "automatic_vocabulary_injection": false,
+    "context": "",
+    "track_title_used_as_prompt": false,
+    "policy": "audio_only_v1"
+  },
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/098cd509aa024f7cd29dbc1d8d7b55dbd509d2e1e3fad3bfd2d5f242326ed6c1/vocals-cache/5a65971eabf19952045dc31e532879917bba9d33e04a85d1c74982fcb8fde7be/vocals.wav",
+  "decoded_duration": 382.77225,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/098cd509aa024f7cd29dbc1d8d7b55dbd509d2e1e3fad3bfd2d5f242326ed6c1/vocals-cache/5a65971eabf19952045dc31e532879917bba9d33e04a85d1c74982fcb8fde7be/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/098cd509aa024f7cd29dbc1d8d7b55dbd509d2e1e3fad3bfd2d5f242326ed6c1/runs/9cb2f75f3bc24142ba68bbb361e38bfc/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "098cd509aa024f7cd29dbc1d8d7b55dbd509d2e1e3fad3bfd2d5f242326ed6c1",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "acfca8f021d2e124306c5442a995c9c9df0bf8e9e75d8e077346bdecaa6fd0e9",
+    "duration": 382.77225,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/098cd509aa024f7cd29dbc1d8d7b55dbd509d2e1e3fad3bfd2d5f242326ed6c1/vocals-cache/5a65971eabf19952045dc31e532879917bba9d33e04a85d1c74982fcb8fde7be/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 382.77225,
+      "text": "bartender pour me one don't put that bottle down Lord pour me one more Don't put that bottle down. That woman took my sunshine and left me darkness all around. She walked out this morning, never turned her heat. Yeah, she walked out this morning, never turned her heat. I left a perfume on my pillow and a thousand words unsaid. I've been sitting here drinking since the sun went down. Lord, I've been sitting here drinking since the sun went down. Trying to drown her memory. But that memory just won't drown. One more shout of goodbye. One more shout of goodbye. Whiskey might burn this sorrow, but it can't tell my heart a lie. That old jukebox keeps moaning, playing sad and low. That old jukebox keeps moaning, playing sad and low. Every song reminds me of her. Every note says let her go. I told myself this morning I'd forget that woman's name. Yeah, I told myself this morning I'd forget that woman's name. But the more this whiskey burns me, Lord, the more I feel that pain. One more shot of goodbye. Lord, one more shot of goodbye. Keep pouring that brown liquor till these weary eyes run dry. My glass is getting empty, and the night is almost gone. Lord, my glass is getting empty, and the night is almost gone. Ain't nothing in this bottle. Gonna bring that woman home. Bartender, leave me be. Don't need no company. Lord, bartender, leave me be. Don't need no company. Got a ghost here on this bar stool, and she won't let go of me. I hear that rooster crowing. See daylight through the door Been drinking here all night long Can't drink this hurt no more Now the sun is slowly rising And I'm still sitting here. Lord, that sun is slowly rising. And I'm still sitting here. Got an empty bottle beside me. And my eyes are full of tears. One more shot of goodbye. Lord, one more shot of goodbye. And trying all night to lose her. But she ain't gone from my mind. Bartender, keep your whiskey. Ain't got no more tears to cry. I came in here to forget her. But I still love that woman. And I don't know why.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 382.77225,
+      "text": "bartender pour me one don't put that bottle down Lord pour me one more Don't put that bottle down. That woman took my sunshine and left me darkness all around. She walked out this morning, never turned her heat. Yeah, she walked out this morning, never turned her heat. I left a perfume on my pillow and a thousand words unsaid. I've been sitting here drinking since the sun went down. Lord, I've been sitting here drinking since the sun went down. Trying to drown her memory. But that memory just won't drown. One more shout of goodbye. One more shout of goodbye. Whiskey might burn this sorrow, but it can't tell my heart a lie. That old jukebox keeps moaning, playing sad and low. That old jukebox keeps moaning, playing sad and low. Every song reminds me of her. Every note says let her go. I told myself this morning I'd forget that woman's name. Yeah, I told myself this morning I'd forget that woman's name. But the more this whiskey burns me, Lord, the more I feel that pain. One more shot of goodbye. Lord, one more shot of goodbye. Keep pouring that brown liquor till these weary eyes run dry. My glass is getting empty, and the night is almost gone. Lord, my glass is getting empty, and the night is almost gone. Ain't nothing in this bottle. Gonna bring that woman home. Bartender, leave me be. Don't need no company. Lord, bartender, leave me be. Don't need no company. Got a ghost here on this bar stool, and she won't let go of me. I hear that rooster crowing. See daylight through the door Been drinking here all night long Can't drink this hurt no more Now the sun is slowly rising And I'm still sitting here. Lord, that sun is slowly rising. And I'm still sitting here. Got an empty bottle beside me. And my eyes are full of tears. One more shot of goodbye. Lord, one more shot of goodbye. And trying all night to lose her. But she ain't gone from my mind. Bartender, keep your whiskey. Ain't got no more tears to cry. I came in here to forget her. But I still love that woman. And I don't know why.",
+      "raw_text": "bartender pour me one don't put that bottle down Lord pour me one more Don't put that bottle down. That woman took my sunshine and left me darkness all around. She walked out this morning, never turned her heat. Yeah, she walked out this morning, never turned her heat. I left a perfume on my pillow and a thousand words unsaid. I've been sitting here drinking since the sun went down. Lord, I've been sitting here drinking since the sun went down. Trying to drown her memory. But that memory just won't drown. One more shout of goodbye. One more shout of goodbye. Whiskey might burn this sorrow, but it can't tell my heart a lie. That old jukebox keeps moaning, playing sad and low. That old jukebox keeps moaning, playing sad and low. Every song reminds me of her. Every note says let her go. I told myself this morning I'd forget that woman's name. Yeah, I told myself this morning I'd forget that woman's name. But the more this whiskey burns me, Lord, the more I feel that pain. One more shot of goodbye. Lord, one more shot of goodbye. Keep pouring that brown liquor till these weary eyes run dry. My glass is getting empty, and the night is almost gone. Lord, my glass is getting empty, and the night is almost gone. Ain't nothing in this bottle. Gonna bring that woman home. Bartender, leave me be. Don't need no company. Lord, bartender, leave me be. Don't need no company. Got a ghost here on this bar stool, and she won't let go of me. I hear that rooster crowing. See daylight through the door Been drinking here all night long Can't drink this hurt no more Now the sun is slowly rising And I'm still sitting here. Lord, that sun is slowly rising. And I'm still sitting here. Got an empty bottle beside me. And my eyes are full of tears. One more shot of goodbye. Lord, one more shot of goodbye. And trying all night to lose her. But she ain't gone from my mind. Bartender, keep your whiskey. Ain't got no more tears to cry. I came in here to forget her. But I still love that woman. And I don't know why.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

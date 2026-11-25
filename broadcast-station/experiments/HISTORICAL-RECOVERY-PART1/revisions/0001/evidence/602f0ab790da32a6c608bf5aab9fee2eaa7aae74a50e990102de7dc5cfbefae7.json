@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0103-hattie-boggs-still-here-come-morning.mp3",
+  "source_sha256": "49ba4683769387cf28e6a32ff6311eb104486753bd8d76ff8eea03e512e87c81",
+  "title": "Still Here Come Morning",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "I came down on Murkwater. Black enough to hide the road. I sat listening to the rain fall, thinking about the weight I've owed. I've lost money, I've lost lovers, lost some years I can't reclaim. But the sun don't ask permission when it rises just the same. And I'm still here, come on in. Still breathing when it breaks. Still here come morning. With every scar I couldn't shake. I ain't saying life got kind of. I ain't saying I don't want. I'm just saying. I'm still here. Come on. I had some nights I thought would finish me. Some I almost wish they would. Had some roads that led to nowhere. Some bad men I called good. I poured a whiskey on my sorrow. I've sung blues until they bled. But sorrow ain't the same as dying. And hurting ain't the same as dead. I'm still here to come on it. Still standing when it breaks. Still here, come on in. With every damn mistake. Let yesterday keep what it took. Let tomorrow come when it's born. Tonight can do its worst to me. I'll still be here come morning. I don't need no bright tomorrow. Don't sell me no promised land. Give me one more. cup of coffee give me strength enough to stand give me music when i'm lonely give me somewhere warm when it storms I don't need forever, just get me through till morning. I'm still here, come on in. Hear me now, I'm still around. I'm still around. Still here, come on in. When that first light hits the bright, hits the brown, the world can take my money, take my whiskey, take everything I want. But long as I got breath. To say I'll still be here. Come on in. Still here. Come on. I'm still here.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T03:22:54.167419+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/49ba4683769387cf28e6a32ff6311eb104486753bd8d76ff8eea03e512e87c81/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/49ba4683769387cf28e6a32ff6311eb104486753bd8d76ff8eea03e512e87c81/vocals-cache/b6c8d4997463ccdab053afde920f3fa428e7765fe41c8f22467826ea51f9030f/vocals.wav",
+  "decoded_duration": 353.8546875,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/49ba4683769387cf28e6a32ff6311eb104486753bd8d76ff8eea03e512e87c81/vocals-cache/b6c8d4997463ccdab053afde920f3fa428e7765fe41c8f22467826ea51f9030f/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/49ba4683769387cf28e6a32ff6311eb104486753bd8d76ff8eea03e512e87c81/runs/be17637f26b7498888d041261c27ec6f/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "49ba4683769387cf28e6a32ff6311eb104486753bd8d76ff8eea03e512e87c81",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "1910765caa3b73b9ee47c9a6c68b247866af266e362e221e23480a99ef8a39c4",
+    "duration": 353.8546875,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/49ba4683769387cf28e6a32ff6311eb104486753bd8d76ff8eea03e512e87c81/vocals-cache/b6c8d4997463ccdab053afde920f3fa428e7765fe41c8f22467826ea51f9030f/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 353.8546875,
+      "text": "I came down on Murkwater. Black enough to hide the road. I sat listening to the rain fall, thinking about the weight I've owed. I've lost money, I've lost lovers, lost some years I can't reclaim. But the sun don't ask permission when it rises just the same. And I'm still here, come on in. Still breathing when it breaks. Still here come morning. With every scar I couldn't shake. I ain't saying life got kind of. I ain't saying I don't want. I'm just saying. I'm still here. Come on. I had some nights I thought would finish me. Some I almost wish they would. Had some roads that led to nowhere. Some bad men I called good. I poured a whiskey on my sorrow. I've sung blues until they bled. But sorrow ain't the same as dying. And hurting ain't the same as dead. I'm still here to come on it. Still standing when it breaks. Still here, come on in. With every damn mistake. Let yesterday keep what it took. Let tomorrow come when it's born. Tonight can do its worst to me. I'll still be here come morning. I don't need no bright tomorrow. Don't sell me no promised land. Give me one more. cup of coffee give me strength enough to stand give me music when i'm lonely give me somewhere warm when it storms I don't need forever, just get me through till morning. I'm still here, come on in. Hear me now, I'm still around. I'm still around. Still here, come on in. When that first light hits the bright, hits the brown, the world can take my money, take my whiskey, take everything I want. But long as I got breath. To say I'll still be here. Come on in. Still here. Come on. I'm still here.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 353.8546875,
+      "text": "I came down on Murkwater. Black enough to hide the road. I sat listening to the rain fall, thinking about the weight I've owed. I've lost money, I've lost lovers, lost some years I can't reclaim. But the sun don't ask permission when it rises just the same. And I'm still here, come on in. Still breathing when it breaks. Still here come morning. With every scar I couldn't shake. I ain't saying life got kind of. I ain't saying I don't want. I'm just saying. I'm still here. Come on. I had some nights I thought would finish me. Some I almost wish they would. Had some roads that led to nowhere. Some bad men I called good. I poured a whiskey on my sorrow. I've sung blues until they bled. But sorrow ain't the same as dying. And hurting ain't the same as dead. I'm still here to come on it. Still standing when it breaks. Still here, come on in. With every damn mistake. Let yesterday keep what it took. Let tomorrow come when it's born. Tonight can do its worst to me. I'll still be here come morning. I don't need no bright tomorrow. Don't sell me no promised land. Give me one more. cup of coffee give me strength enough to stand give me music when i'm lonely give me somewhere warm when it storms I don't need forever, just get me through till morning. I'm still here, come on in. Hear me now, I'm still around. I'm still around. Still here, come on in. When that first light hits the bright, hits the brown, the world can take my money, take my whiskey, take everything I want. But long as I got breath. To say I'll still be here. Come on in. Still here. Come on. I'm still here.",
+      "raw_text": "I came down on Murkwater. Black enough to hide the road. I sat listening to the rain fall, thinking about the weight I've owed. I've lost money, I've lost lovers, lost some years I can't reclaim. But the sun don't ask permission when it rises just the same. And I'm still here, come on in. Still breathing when it breaks. Still here come morning. With every scar I couldn't shake. I ain't saying life got kind of. I ain't saying I don't want. I'm just saying. I'm still here. Come on. I had some nights I thought would finish me. Some I almost wish they would. Had some roads that led to nowhere. Some bad men I called good. I poured a whiskey on my sorrow. I've sung blues until they bled. But sorrow ain't the same as dying. And hurting ain't the same as dead. I'm still here to come on it. Still standing when it breaks. Still here, come on in. With every damn mistake. Let yesterday keep what it took. Let tomorrow come when it's born. Tonight can do its worst to me. I'll still be here come morning. I don't need no bright tomorrow. Don't sell me no promised land. Give me one more. cup of coffee give me strength enough to stand give me music when i'm lonely give me somewhere warm when it storms I don't need forever, just get me through till morning. I'm still here, come on in. Hear me now, I'm still around. I'm still around. Still here, come on in. When that first light hits the bright, hits the brown, the world can take my money, take my whiskey, take everything I want. But long as I got breath. To say I'll still be here. Come on in. Still here. Come on. I'm still here.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

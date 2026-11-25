@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0071-boots-in-black.mp3",
+  "source_sha256": "eaec69aece0f9e21caaddba91b241d952677325073dd761ee76c0c88801ab607",
+  "title": "Boots in Black",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "I walk in the mud with a bullet in my coat. My old name rotten like a note nobody wrote. Took one look west, that broken gold sky. Saw my own damn fear blinking back in my eyes. So I headed down a creek where the dead reeds grow. With a busted hand and a grudge, I could not let go. Ain't no easy road home. Ain't no clean road back. I keep my boots in the bag. I keep my boots in the bag. Oh, wasteland blues won't leave me alone. Ain't no easy road home. \"More at school on a fire and a dented pan, a preacher's soul there's from a tin torch, and a girl at the trading post laugh at one front tooth, said you look half dead, but you still got proof.\" I said, \"Proof of what?\" She said, \"You still walk.\" Then she spun a glass and made a one-eyed talk. Ain't no easy road home. There ain't no clean road back. I keep my boots in the black. I keep my boots in the black. Oh, waistland blues won't leave me alone. There ain't no easy road home. My cellar got ghosts and a broken screen door. My hands got the shakes from the things I saw. But I patched up the hurt with a wire and a prayer. And I laugh when the monsters start sniffing the air. Cause the world done me dirty. Still I'm here. Ain't no easy road home. Ain't no clean road back. I keep my blues in the black. I keep my boots in the black. Oh, Westland Blues won't leave me alone. Ain't no easy road home. I'm sorry.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T08:21:30.349089+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/eaec69aece0f9e21caaddba91b241d952677325073dd761ee76c0c88801ab607/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/eaec69aece0f9e21caaddba91b241d952677325073dd761ee76c0c88801ab607/vocals-cache/6331e76f75c08439e5da7be9b41b552096463fd5eb5b586af531190683d0129d/vocals.wav",
+  "decoded_duration": 212.662875,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/eaec69aece0f9e21caaddba91b241d952677325073dd761ee76c0c88801ab607/vocals-cache/6331e76f75c08439e5da7be9b41b552096463fd5eb5b586af531190683d0129d/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/eaec69aece0f9e21caaddba91b241d952677325073dd761ee76c0c88801ab607/runs/d355c29a022d4163b72dabe5c553ddd1/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "eaec69aece0f9e21caaddba91b241d952677325073dd761ee76c0c88801ab607",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "47f15a28f2ea312549341a721fa9cc36126bf1f6185fd0a24771e341e718794a",
+    "duration": 212.662875,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/eaec69aece0f9e21caaddba91b241d952677325073dd761ee76c0c88801ab607/vocals-cache/6331e76f75c08439e5da7be9b41b552096463fd5eb5b586af531190683d0129d/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 212.662875,
+      "text": "I walk in the mud with a bullet in my coat. My old name rotten like a note nobody wrote. Took one look west, that broken gold sky. Saw my own damn fear blinking back in my eyes. So I headed down a creek where the dead reeds grow. With a busted hand and a grudge, I could not let go. Ain't no easy road home. Ain't no clean road back. I keep my boots in the bag. I keep my boots in the bag. Oh, wasteland blues won't leave me alone. Ain't no easy road home. \"More at school on a fire and a dented pan, a preacher's soul there's from a tin torch, and a girl at the trading post laugh at one front tooth, said you look half dead, but you still got proof.\" I said, \"Proof of what?\" She said, \"You still walk.\" Then she spun a glass and made a one-eyed talk. Ain't no easy road home. There ain't no clean road back. I keep my boots in the black. I keep my boots in the black. Oh, waistland blues won't leave me alone. There ain't no easy road home. My cellar got ghosts and a broken screen door. My hands got the shakes from the things I saw. But I patched up the hurt with a wire and a prayer. And I laugh when the monsters start sniffing the air. Cause the world done me dirty. Still I'm here. Ain't no easy road home. Ain't no clean road back. I keep my blues in the black. I keep my boots in the black. Oh, Westland Blues won't leave me alone. Ain't no easy road home. I'm sorry.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 212.662875,
+      "text": "I walk in the mud with a bullet in my coat. My old name rotten like a note nobody wrote. Took one look west, that broken gold sky. Saw my own damn fear blinking back in my eyes. So I headed down a creek where the dead reeds grow. With a busted hand and a grudge, I could not let go. Ain't no easy road home. Ain't no clean road back. I keep my boots in the bag. I keep my boots in the bag. Oh, wasteland blues won't leave me alone. Ain't no easy road home. \"More at school on a fire and a dented pan, a preacher's soul there's from a tin torch, and a girl at the trading post laugh at one front tooth, said you look half dead, but you still got proof.\" I said, \"Proof of what?\" She said, \"You still walk.\" Then she spun a glass and made a one-eyed talk. Ain't no easy road home. There ain't no clean road back. I keep my boots in the black. I keep my boots in the black. Oh, waistland blues won't leave me alone. There ain't no easy road home. My cellar got ghosts and a broken screen door. My hands got the shakes from the things I saw. But I patched up the hurt with a wire and a prayer. And I laugh when the monsters start sniffing the air. Cause the world done me dirty. Still I'm here. Ain't no easy road home. Ain't no clean road back. I keep my blues in the black. I keep my boots in the black. Oh, Westland Blues won't leave me alone. Ain't no easy road home. I'm sorry.",
+      "raw_text": "I walk in the mud with a bullet in my coat. My old name rotten like a note nobody wrote. Took one look west, that broken gold sky. Saw my own damn fear blinking back in my eyes. So I headed down a creek where the dead reeds grow. With a busted hand and a grudge, I could not let go. Ain't no easy road home. Ain't no clean road back. I keep my boots in the bag. I keep my boots in the bag. Oh, wasteland blues won't leave me alone. Ain't no easy road home. \"More at school on a fire and a dented pan, a preacher's soul there's from a tin torch, and a girl at the trading post laugh at one front tooth, said you look half dead, but you still got proof.\" I said, \"Proof of what?\" She said, \"You still walk.\" Then she spun a glass and made a one-eyed talk. Ain't no easy road home. There ain't no clean road back. I keep my boots in the black. I keep my boots in the black. Oh, waistland blues won't leave me alone. There ain't no easy road home. My cellar got ghosts and a broken screen door. My hands got the shakes from the things I saw. But I patched up the hurt with a wire and a prayer. And I laugh when the monsters start sniffing the air. Cause the world done me dirty. Still I'm here. Ain't no easy road home. Ain't no clean road back. I keep my blues in the black. I keep my boots in the black. Oh, Westland Blues won't leave me alone. Ain't no easy road home. I'm sorry.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "model_path": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b",
+  "model_id": "Qwen/Qwen3-ForcedAligner-0.6B",
+  "model_sha256": "47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7",
+  "weights_sha256": "47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7",
+  "weights_verified": true,
+  "model_revision": "sha256:47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7",
+  "qwen_asr_version": "0.0.6",
+  "model_config_sha256": "d616c65d46c4b90bdc651b0a0963ea932732241140f337f9bb6b0335a9c8ef09",
+  "torch": "2.10.0+rocm7.1",
+  "transformers": "4.57.6",
+  "device": "cuda:0",
+  "dtype": "float32",
+  "backend": "AMD ROCm",
+  "hip": "7.1.25424",
+  "gpu_name": "AMD Radeon Graphics",
+  "gpu_arch": "gfx1102",
+  "gpu_total_memory": 17163091968,
+  "attention": "sdpa",
+  "threads": 6,
+  "interop_threads": 6,
+  "seed": 202,
+  "contract": "qwen-review-contract-1",
+  "reviewed": false,
+  "approved": false,
+  "text": "Poured",
+  "reference_text": "Poured",
+  "model_calls": 1,
+  "reference_sha256": "a1dbab8693144f1a76e862adf525cfb7dfcfc89535cb480d6f7a164eaa4b4ce4",
+  "source_sha256": "7d9e0c0f6a9c7ee5f32b89ef1839a61d0d975e6755711f82b16f1b1191681392",
+  "decoded_audio_sha256": "7fa40e055bdd802aa93bed72e7fec7da045005bca157dea744455977c1ea5257",
+  "segments": [
+    {
+      "text": "Poured",
+      "region": 0,
+      "source_token_indices": [
+        0
+      ],
+      "native_timing_issues": [],
+      "start": 2.2025625,
+      "end": 2.2825625,
+      "words": [
+        {
+          "text": "Poured",
+          "token_index": 0,
+          "native_indices": [
+            0
+          ],
+          "region": 0,
+          "native_constituents": [
+            {
+              "text": "Poured",
+              "native_index": 0,
+              "raw_timestamp_ms": [
+                0.0,
+                80.0
+              ],
+              "postprocessed_timestamp_ms": [
+                0,
+                80
+              ],
+              "repaired_boundaries": [
+                false,
+                false
+              ],
+              "native_clip_span": {
+                "start": 0.0,
+                "end": 0.08
+              },
+              "flags": [
+                "qwen_resolution_limited_span_review"
+              ],
+              "issues": []
+            }
+          ],
+          "start": 2.2025625,
+          "end": 2.2825625,
+          "highlight_intervals": [
+            [
+              2.2025625,
+              2.2825625
+            ]
+          ],
+          "highlight_allowed": true,
+          "flags": [
+            "qwen_resolution_limited_span_review"
+          ],
+          "coordinates": "source_audio_seconds",
+          "source_offset_seconds": 2.2025625,
+          "native_clip_span": {
+            "start": 0.0,
+            "end": 0.08
+          }
+        }
+      ]
+    }
+  ],
+  "duration": 297.6,
+  "original_offset_seconds": 0,
+  "unplaced": [],
+  "native_timing_issues": [],
+  "unplaced_groups": [],
+  "regions": [
+    {
+      "start": 2.202500095367432,
+      "end": 26.8225,
+      "text": "Poured",
+      "evidence": {
+        "kind": "operator_selected",
+        "source": "Selected existing phrase with up to two seconds of context, bounded by unchanged neighboring phrases; not a first-word onset estimate."
+      }
+    }
+  ],
+  "alignment_evidence": {
+    "version": "qwen-review-contract-1",
+    "coordinates": "source_audio_seconds",
+    "normalized_coverage_complete": true,
+    "coverage_complete": true,
+    "coverage_issues": [],
+    "window_count": 1,
+    "source_offset_applied_once": true,
+    "automatically_vocal_verified": false,
+    "timing_accuracy_verified": false,
+    "windows": [
+      {
+        "region": 0,
+        "start_sample": 35241,
+        "end_sample": 429160,
+        "source_offset_seconds": 2.2025625,
+        "capture_directory": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/7d9e0c0f6a9c7ee5f32b89ef1839a61d0d975e6755711f82b16f1b1191681392/runs/d85b6bdb0b0d4c8bbb6b638057e9410f/attempts/qwen-align-rocm/qwen-align-window-000",
+        "changed_boundary_count": 0,
+        "coverage_complete": true
+      }
+    ],
+    "supplied_text_preserved": true,
+    "review_text_complete": true,
+    "unresolved_token_count": 0,
+    "withheld_regions": []
+  },
+  "timing": "Qwen native 80-ms classification with package monotonic repair; raw and post-repair evidence retained. Invalid spans remain unresolved; no interpolation by Studio.",
+  "completed": true,
+  "elapsed_seconds": 12.727041058002214,
+  "peak_rss_kib": 3110472
+}

@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0010-radioactive-rain-original-recording.mp3",
+  "source_sha256": "ed4053432f3383f8b180e1084f7096584801eff29debf070b3dacc2ddad8f4ea",
+  "title": "Radioactive Rain",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "Radioactive rain is falling, glowing green on my coat. I pull it tight and keep moving. That's the fallout and the smoke. Boston's gonna ash somewhere. But the streets still know my name. Ain't nobody left to call me. So I walked through it the same. Radioactive rain on my hands, on my face. Radioactive rain. I can't get out of this place. Every drop brings back what we lost. than what we were. Radioactive rain still living in my nerves. I passed the busted windows where the light used to land. There's a shadow in the doorway. Could be me if I was there. The rain runs down the concrete, cold and clean in me. I keep moving through the ruin, trying not to hear you breathe. Radioactive rain on my hands, on my face. Radioactive rain. I can't get out of this place. Every drop brings back what we lost and what we were. Radioactive rain. Still living in my nerve. Maybe the rain. Don't hurt me. Maybe I just stop counting. Maybe after all this time. I know how to live with a stall. I used to look for sunrise. Now I look for a dry coat. Funny how the world can end. And you still drag yourself home. Radioactive ray on my hands, on my face. Radioactive ray, it gets in. Everything, every drop brings back what we lost and what we were. Radioactive rain still living in my nerve. Radioactive rain keep falling. And if you must, I'll keep walking through Boston till there's nothing left of us. Radioactive rain. I used to be afraid of dying. Now I'm afraid to be the one who stays.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T08:06:27.853965+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/ed4053432f3383f8b180e1084f7096584801eff29debf070b3dacc2ddad8f4ea/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/ed4053432f3383f8b180e1084f7096584801eff29debf070b3dacc2ddad8f4ea/vocals-cache/ac56ae723f5cec8a6fec9642568201f201f1690f58c177cec61956f1fcc10c10/vocals.wav",
+  "decoded_duration": 390.34775,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/ed4053432f3383f8b180e1084f7096584801eff29debf070b3dacc2ddad8f4ea/vocals-cache/ac56ae723f5cec8a6fec9642568201f201f1690f58c177cec61956f1fcc10c10/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/ed4053432f3383f8b180e1084f7096584801eff29debf070b3dacc2ddad8f4ea/runs/7ee454118fd642249a1f4343298e8bef/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "ed4053432f3383f8b180e1084f7096584801eff29debf070b3dacc2ddad8f4ea",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "948e74e8a535deec4837ee0fcbcde7f52c30ad55be406391f36c820148a8244e",
+    "duration": 390.34775,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/ed4053432f3383f8b180e1084f7096584801eff29debf070b3dacc2ddad8f4ea/vocals-cache/ac56ae723f5cec8a6fec9642568201f201f1690f58c177cec61956f1fcc10c10/vocals.wav",
+    "cache_hit": true,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 390.34775,
+      "text": "Radioactive rain is falling, glowing green on my coat. I pull it tight and keep moving. That's the fallout and the smoke. Boston's gonna ash somewhere. But the streets still know my name. Ain't nobody left to call me. So I walked through it the same. Radioactive rain on my hands, on my face. Radioactive rain. I can't get out of this place. Every drop brings back what we lost. than what we were. Radioactive rain still living in my nerves. I passed the busted windows where the light used to land. There's a shadow in the doorway. Could be me if I was there. The rain runs down the concrete, cold and clean in me. I keep moving through the ruin, trying not to hear you breathe. Radioactive rain on my hands, on my face. Radioactive rain. I can't get out of this place. Every drop brings back what we lost and what we were. Radioactive rain. Still living in my nerve. Maybe the rain. Don't hurt me. Maybe I just stop counting. Maybe after all this time. I know how to live with a stall. I used to look for sunrise. Now I look for a dry coat. Funny how the world can end. And you still drag yourself home. Radioactive ray on my hands, on my face. Radioactive ray, it gets in. Everything, every drop brings back what we lost and what we were. Radioactive rain still living in my nerve. Radioactive rain keep falling. And if you must, I'll keep walking through Boston till there's nothing left of us. Radioactive rain. I used to be afraid of dying. Now I'm afraid to be the one who stays.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 390.34775,
+      "text": "Radioactive rain is falling, glowing green on my coat. I pull it tight and keep moving. That's the fallout and the smoke. Boston's gonna ash somewhere. But the streets still know my name. Ain't nobody left to call me. So I walked through it the same. Radioactive rain on my hands, on my face. Radioactive rain. I can't get out of this place. Every drop brings back what we lost. than what we were. Radioactive rain still living in my nerves. I passed the busted windows where the light used to land. There's a shadow in the doorway. Could be me if I was there. The rain runs down the concrete, cold and clean in me. I keep moving through the ruin, trying not to hear you breathe. Radioactive rain on my hands, on my face. Radioactive rain. I can't get out of this place. Every drop brings back what we lost and what we were. Radioactive rain. Still living in my nerve. Maybe the rain. Don't hurt me. Maybe I just stop counting. Maybe after all this time. I know how to live with a stall. I used to look for sunrise. Now I look for a dry coat. Funny how the world can end. And you still drag yourself home. Radioactive ray on my hands, on my face. Radioactive ray, it gets in. Everything, every drop brings back what we lost and what we were. Radioactive rain still living in my nerve. Radioactive rain keep falling. And if you must, I'll keep walking through Boston till there's nothing left of us. Radioactive rain. I used to be afraid of dying. Now I'm afraid to be the one who stays.",
+      "raw_text": "Radioactive rain is falling, glowing green on my coat. I pull it tight and keep moving. That's the fallout and the smoke. Boston's gonna ash somewhere. But the streets still know my name. Ain't nobody left to call me. So I walked through it the same. Radioactive rain on my hands, on my face. Radioactive rain. I can't get out of this place. Every drop brings back what we lost. than what we were. Radioactive rain still living in my nerves. I passed the busted windows where the light used to land. There's a shadow in the doorway. Could be me if I was there. The rain runs down the concrete, cold and clean in me. I keep moving through the ruin, trying not to hear you breathe. Radioactive rain on my hands, on my face. Radioactive rain. I can't get out of this place. Every drop brings back what we lost and what we were. Radioactive rain. Still living in my nerve. Maybe the rain. Don't hurt me. Maybe I just stop counting. Maybe after all this time. I know how to live with a stall. I used to look for sunrise. Now I look for a dry coat. Funny how the world can end. And you still drag yourself home. Radioactive ray on my hands, on my face. Radioactive ray, it gets in. Everything, every drop brings back what we lost and what we were. Radioactive rain still living in my nerve. Radioactive rain keep falling. And if you must, I'll keep walking through Boston till there's nothing left of us. Radioactive rain. I used to be afraid of dying. Now I'm afraid to be the one who stays.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

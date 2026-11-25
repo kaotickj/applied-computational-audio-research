@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0078-payday-blues.mp3",
+  "source_sha256": "97fc1a9ca4f63106af534c916c4efede286787f809e5073c8525a38b4d14d62c",
+  "title": "Payday Blues",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "I'm sorry. Woke up this morning, gray light on the wall. Hard hat on the table. No call at all. Coffee gone bitter, but the stove still warm. I stood there listening to the kettle and the stone. Pretty blue. Pretty blue. Payday blues got me walking slow. I count them coins, let them come and go. Payday blues. Bus passes in my jacket. Gas needle on me. Red note on the fridge and I staring back at me. I tipped that chair over, lifted it back right. Same four walls keep talking through the longest night. Petty blue. Penny Blue got me walking slow. I count them coins, let them come and go. Penny Blue. I can hit that avenue. Till the street lamps fade Still got that empty pocket Where my good luck stayed Foreman kept his promise Then he closed that gate Now a clock in the hallway Won't let me be late I keep my boots by the door like I'm still working the line. But the house stays quiet and the bill man on my mind. That little red radio keeps humming the truth. What a hard week gives a man. What a hard month will do. Petty blues. Petty blues. Petty blues got me walking slow. I count them coins that don't come and go. I'm sorry. I'm sorry.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T03:03:45.798739+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/97fc1a9ca4f63106af534c916c4efede286787f809e5073c8525a38b4d14d62c/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/97fc1a9ca4f63106af534c916c4efede286787f809e5073c8525a38b4d14d62c/vocals-cache/299278cab79529442ea99e0603ba192159f66d9a6cc45beae6701bc19720f152/vocals.wav",
+  "decoded_duration": 297.9526875,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/97fc1a9ca4f63106af534c916c4efede286787f809e5073c8525a38b4d14d62c/vocals-cache/299278cab79529442ea99e0603ba192159f66d9a6cc45beae6701bc19720f152/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/97fc1a9ca4f63106af534c916c4efede286787f809e5073c8525a38b4d14d62c/runs/aadeeb340d1949b395cd7a8d8d2ce0f5/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "97fc1a9ca4f63106af534c916c4efede286787f809e5073c8525a38b4d14d62c",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "a30717a20f66ea27f0c3ee108f7d2c6d3f7415f3cdf30933663100658f26143b",
+    "duration": 297.9526875,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/97fc1a9ca4f63106af534c916c4efede286787f809e5073c8525a38b4d14d62c/vocals-cache/299278cab79529442ea99e0603ba192159f66d9a6cc45beae6701bc19720f152/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 297.9526875,
+      "text": "I'm sorry. Woke up this morning, gray light on the wall. Hard hat on the table. No call at all. Coffee gone bitter, but the stove still warm. I stood there listening to the kettle and the stone. Pretty blue. Pretty blue. Payday blues got me walking slow. I count them coins, let them come and go. Payday blues. Bus passes in my jacket. Gas needle on me. Red note on the fridge and I staring back at me. I tipped that chair over, lifted it back right. Same four walls keep talking through the longest night. Petty blue. Penny Blue got me walking slow. I count them coins, let them come and go. Penny Blue. I can hit that avenue. Till the street lamps fade Still got that empty pocket Where my good luck stayed Foreman kept his promise Then he closed that gate Now a clock in the hallway Won't let me be late I keep my boots by the door like I'm still working the line. But the house stays quiet and the bill man on my mind. That little red radio keeps humming the truth. What a hard week gives a man. What a hard month will do. Petty blues. Petty blues. Petty blues got me walking slow. I count them coins that don't come and go. I'm sorry. I'm sorry.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 297.9526875,
+      "text": "I'm sorry. Woke up this morning, gray light on the wall. Hard hat on the table. No call at all. Coffee gone bitter, but the stove still warm. I stood there listening to the kettle and the stone. Pretty blue. Pretty blue. Payday blues got me walking slow. I count them coins, let them come and go. Payday blues. Bus passes in my jacket. Gas needle on me. Red note on the fridge and I staring back at me. I tipped that chair over, lifted it back right. Same four walls keep talking through the longest night. Petty blue. Penny Blue got me walking slow. I count them coins, let them come and go. Penny Blue. I can hit that avenue. Till the street lamps fade Still got that empty pocket Where my good luck stayed Foreman kept his promise Then he closed that gate Now a clock in the hallway Won't let me be late I keep my boots by the door like I'm still working the line. But the house stays quiet and the bill man on my mind. That little red radio keeps humming the truth. What a hard week gives a man. What a hard month will do. Petty blues. Petty blues. Petty blues got me walking slow. I count them coins that don't come and go. I'm sorry. I'm sorry.",
+      "raw_text": "I'm sorry. Woke up this morning, gray light on the wall. Hard hat on the table. No call at all. Coffee gone bitter, but the stove still warm. I stood there listening to the kettle and the stone. Pretty blue. Pretty blue. Payday blues got me walking slow. I count them coins, let them come and go. Payday blues. Bus passes in my jacket. Gas needle on me. Red note on the fridge and I staring back at me. I tipped that chair over, lifted it back right. Same four walls keep talking through the longest night. Petty blue. Penny Blue got me walking slow. I count them coins, let them come and go. Penny Blue. I can hit that avenue. Till the street lamps fade Still got that empty pocket Where my good luck stayed Foreman kept his promise Then he closed that gate Now a clock in the hallway Won't let me be late I keep my boots by the door like I'm still working the line. But the house stays quiet and the bill man on my mind. That little red radio keeps humming the truth. What a hard week gives a man. What a hard month will do. Petty blues. Petty blues. Petty blues got me walking slow. I count them coins that don't come and go. I'm sorry. I'm sorry.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

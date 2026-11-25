@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0031-hattie-boggs-whiskey-wasteland-bad-decisions.mp3",
+  "source_sha256": "7b770d00d88fd612fddd59bf1ddf70855d1066019e33b4e343c62d5296ca76d4",
+  "title": "Whiskey Wasteland and Bad Decisions",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "Well, I ain't saying I made good choices. I'm saying I make them interesting. Woke up this morning, bottle under my bed. Three caps in my pocket. And a bad man in my head. Sun coming through the boards. Red stone rolling in. I said, had a girl behave yourself. Then I poured another gin. Whiskey wasteland and bad decisions. Lord, that's how I... I get along. Whiskey, wasteland, and bad decisions. Been keeping me alive this long. I ain't asking for forgiveness. I ain't claiming I was right. Just give me one more bad decision. And a little whiskey tonight. Met a man in good neighbor Said he'd treat me like a queen Had a smile like fresh-cut sugar And intentions twice as mean He said, baby, come and trust me I said, honey, that's adorable Took his whiskey, took his caps, let the bastard feeling horrible. Whiskey wasteland and bad decisions. Lord, that's how I get along. Whiskey wasteland and bad decisions been keeping me alive. I survived bonds and lies and men who swear they'll change. Honey, radiation's dangerous, but bad judgment ain't that strange. Got a room above an alley, got a dress that's seen some years. Got a voice made out of gravel, cigarettes, smoke, sweat, and tears. When the whole damn Commonwealth starts telling me I'm through, I put some blues into that bottle and pour myself another two. I buried friends, I buried lovers. Thank you. Buried plans I thought would stay. But every time the world knocked me down, I got meaner anyway. So don't you pity Mama Maya. Don't you pray I learn my lesson. If I ever start making good choices, baby, call a day. Whiskey wasteland and bad decisions. That's my gospel. That's my song. Whiskey wasteland and bad decisions. Somehow kept this woman strong. I ain't asking for forgiveness. And I damn sure her ain't polite. Give me one more bad decision For that whiskey hat tonight Whiskey Wasteland Bad decisions. Two out of three ain't bad. Hell, neither is three.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T02:30:02.373924+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/7b770d00d88fd612fddd59bf1ddf70855d1066019e33b4e343c62d5296ca76d4/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/7b770d00d88fd612fddd59bf1ddf70855d1066019e33b4e343c62d5296ca76d4/vocals-cache/fc71368f596600fdbde0a39d5774fa7cd1a1120a7566b28000ed1bcbcfec5440/vocals.wav",
+  "decoded_duration": 332.8,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/7b770d00d88fd612fddd59bf1ddf70855d1066019e33b4e343c62d5296ca76d4/vocals-cache/fc71368f596600fdbde0a39d5774fa7cd1a1120a7566b28000ed1bcbcfec5440/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/7b770d00d88fd612fddd59bf1ddf70855d1066019e33b4e343c62d5296ca76d4/runs/ab5391dde5854f83826ba38e18e8f2b1/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "7b770d00d88fd612fddd59bf1ddf70855d1066019e33b4e343c62d5296ca76d4",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "80ee3a6116bbad72bf152daad0b86b97d51b10077c6fabba0c196a5aebb9b9cc",
+    "duration": 332.8,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/7b770d00d88fd612fddd59bf1ddf70855d1066019e33b4e343c62d5296ca76d4/vocals-cache/fc71368f596600fdbde0a39d5774fa7cd1a1120a7566b28000ed1bcbcfec5440/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 332.8,
+      "text": "Well, I ain't saying I made good choices. I'm saying I make them interesting. Woke up this morning, bottle under my bed. Three caps in my pocket. And a bad man in my head. Sun coming through the boards. Red stone rolling in. I said, had a girl behave yourself. Then I poured another gin. Whiskey wasteland and bad decisions. Lord, that's how I... I get along. Whiskey, wasteland, and bad decisions. Been keeping me alive this long. I ain't asking for forgiveness. I ain't claiming I was right. Just give me one more bad decision. And a little whiskey tonight. Met a man in good neighbor Said he'd treat me like a queen Had a smile like fresh-cut sugar And intentions twice as mean He said, baby, come and trust me I said, honey, that's adorable Took his whiskey, took his caps, let the bastard feeling horrible. Whiskey wasteland and bad decisions. Lord, that's how I get along. Whiskey wasteland and bad decisions been keeping me alive. I survived bonds and lies and men who swear they'll change. Honey, radiation's dangerous, but bad judgment ain't that strange. Got a room above an alley, got a dress that's seen some years. Got a voice made out of gravel, cigarettes, smoke, sweat, and tears. When the whole damn Commonwealth starts telling me I'm through, I put some blues into that bottle and pour myself another two. I buried friends, I buried lovers. Thank you. Buried plans I thought would stay. But every time the world knocked me down, I got meaner anyway. So don't you pity Mama Maya. Don't you pray I learn my lesson. If I ever start making good choices, baby, call a day. Whiskey wasteland and bad decisions. That's my gospel. That's my song. Whiskey wasteland and bad decisions. Somehow kept this woman strong. I ain't asking for forgiveness. And I damn sure her ain't polite. Give me one more bad decision For that whiskey hat tonight Whiskey Wasteland Bad decisions. Two out of three ain't bad. Hell, neither is three.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 332.8,
+      "text": "Well, I ain't saying I made good choices. I'm saying I make them interesting. Woke up this morning, bottle under my bed. Three caps in my pocket. And a bad man in my head. Sun coming through the boards. Red stone rolling in. I said, had a girl behave yourself. Then I poured another gin. Whiskey wasteland and bad decisions. Lord, that's how I... I get along. Whiskey, wasteland, and bad decisions. Been keeping me alive this long. I ain't asking for forgiveness. I ain't claiming I was right. Just give me one more bad decision. And a little whiskey tonight. Met a man in good neighbor Said he'd treat me like a queen Had a smile like fresh-cut sugar And intentions twice as mean He said, baby, come and trust me I said, honey, that's adorable Took his whiskey, took his caps, let the bastard feeling horrible. Whiskey wasteland and bad decisions. Lord, that's how I get along. Whiskey wasteland and bad decisions been keeping me alive. I survived bonds and lies and men who swear they'll change. Honey, radiation's dangerous, but bad judgment ain't that strange. Got a room above an alley, got a dress that's seen some years. Got a voice made out of gravel, cigarettes, smoke, sweat, and tears. When the whole damn Commonwealth starts telling me I'm through, I put some blues into that bottle and pour myself another two. I buried friends, I buried lovers. Thank you. Buried plans I thought would stay. But every time the world knocked me down, I got meaner anyway. So don't you pity Mama Maya. Don't you pray I learn my lesson. If I ever start making good choices, baby, call a day. Whiskey wasteland and bad decisions. That's my gospel. That's my song. Whiskey wasteland and bad decisions. Somehow kept this woman strong. I ain't asking for forgiveness. And I damn sure her ain't polite. Give me one more bad decision For that whiskey hat tonight Whiskey Wasteland Bad decisions. Two out of three ain't bad. Hell, neither is three.",
+      "raw_text": "Well, I ain't saying I made good choices. I'm saying I make them interesting. Woke up this morning, bottle under my bed. Three caps in my pocket. And a bad man in my head. Sun coming through the boards. Red stone rolling in. I said, had a girl behave yourself. Then I poured another gin. Whiskey wasteland and bad decisions. Lord, that's how I... I get along. Whiskey, wasteland, and bad decisions. Been keeping me alive this long. I ain't asking for forgiveness. I ain't claiming I was right. Just give me one more bad decision. And a little whiskey tonight. Met a man in good neighbor Said he'd treat me like a queen Had a smile like fresh-cut sugar And intentions twice as mean He said, baby, come and trust me I said, honey, that's adorable Took his whiskey, took his caps, let the bastard feeling horrible. Whiskey wasteland and bad decisions. Lord, that's how I get along. Whiskey wasteland and bad decisions been keeping me alive. I survived bonds and lies and men who swear they'll change. Honey, radiation's dangerous, but bad judgment ain't that strange. Got a room above an alley, got a dress that's seen some years. Got a voice made out of gravel, cigarettes, smoke, sweat, and tears. When the whole damn Commonwealth starts telling me I'm through, I put some blues into that bottle and pour myself another two. I buried friends, I buried lovers. Thank you. Buried plans I thought would stay. But every time the world knocked me down, I got meaner anyway. So don't you pity Mama Maya. Don't you pray I learn my lesson. If I ever start making good choices, baby, call a day. Whiskey wasteland and bad decisions. That's my gospel. That's my song. Whiskey wasteland and bad decisions. Somehow kept this woman strong. I ain't asking for forgiveness. And I damn sure her ain't polite. Give me one more bad decision For that whiskey hat tonight Whiskey Wasteland Bad decisions. Two out of three ain't bad. Hell, neither is three.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

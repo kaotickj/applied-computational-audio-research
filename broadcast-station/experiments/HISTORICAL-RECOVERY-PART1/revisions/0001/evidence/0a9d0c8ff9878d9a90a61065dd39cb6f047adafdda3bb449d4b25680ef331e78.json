@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0104-one-more-morning.mp3",
+  "source_sha256": "b2430beab89243ffb7a79e5b513a22f3edecef227ff77a9b31aa79bab04cfc31",
+  "title": "One More Morning",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "I woke up with the sunlight coming through a broken wall. Didn't hear nobody calling. Didn't hear nobody at all. Made some coffee from the water. That I shouldn't drink no more. Then I picked up all my weapons And walked back out the door One more morning, one more road, one more mile with this heavy load. I keep waking, I don't know why. And I ain't dead yet to know. I used to have a reason. Used to know where I was. Now I follow empty highways Just to hear my boots on ground Every town is somebody's graveyard Every house has gotta go. And the ones of us still breathing ain't always living the most. One more morning, one more road, one more road with this heavy load. I keep waking, I don't know why. One more morning. And I ain't dead yet tonight. Maybe survival ain't a blessing. Maybe living ain't the same. Maybe all these years of running Just taught me how to stay afraid. But the sun keeps coming up. And I still know my name. So I guess I'll keep on walking. Till I forget right. One more morning, one more road, one more mile with this heavy I keep waking. I don't know why. One more morning. And I ain't dead yet tonight. One more morning. Maybe tomorrow. I don't know why.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T03:23:56.848628+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/b2430beab89243ffb7a79e5b513a22f3edecef227ff77a9b31aa79bab04cfc31/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/b2430beab89243ffb7a79e5b513a22f3edecef227ff77a9b31aa79bab04cfc31/vocals-cache/97cd96e5612b416e22f18afba443f24df32357fc33fd3aa2b97ea0c8617dd430/vocals.wav",
+  "decoded_duration": 433.2930625,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/b2430beab89243ffb7a79e5b513a22f3edecef227ff77a9b31aa79bab04cfc31/vocals-cache/97cd96e5612b416e22f18afba443f24df32357fc33fd3aa2b97ea0c8617dd430/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/b2430beab89243ffb7a79e5b513a22f3edecef227ff77a9b31aa79bab04cfc31/runs/402467fd4c8342f589aeca0b1c47128f/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "b2430beab89243ffb7a79e5b513a22f3edecef227ff77a9b31aa79bab04cfc31",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "1102778fdda0c38be492ba80ef122e94cef22e4cebef5bbbe3a61a30243c1bf9",
+    "duration": 433.2930625,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/b2430beab89243ffb7a79e5b513a22f3edecef227ff77a9b31aa79bab04cfc31/vocals-cache/97cd96e5612b416e22f18afba443f24df32357fc33fd3aa2b97ea0c8617dd430/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 433.2930625,
+      "text": "I woke up with the sunlight coming through a broken wall. Didn't hear nobody calling. Didn't hear nobody at all. Made some coffee from the water. That I shouldn't drink no more. Then I picked up all my weapons And walked back out the door One more morning, one more road, one more mile with this heavy load. I keep waking, I don't know why. And I ain't dead yet to know. I used to have a reason. Used to know where I was. Now I follow empty highways Just to hear my boots on ground Every town is somebody's graveyard Every house has gotta go. And the ones of us still breathing ain't always living the most. One more morning, one more road, one more road with this heavy load. I keep waking, I don't know why. One more morning. And I ain't dead yet tonight. Maybe survival ain't a blessing. Maybe living ain't the same. Maybe all these years of running Just taught me how to stay afraid. But the sun keeps coming up. And I still know my name. So I guess I'll keep on walking. Till I forget right. One more morning, one more road, one more mile with this heavy I keep waking. I don't know why. One more morning. And I ain't dead yet tonight. One more morning. Maybe tomorrow. I don't know why.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 433.2930625,
+      "text": "I woke up with the sunlight coming through a broken wall. Didn't hear nobody calling. Didn't hear nobody at all. Made some coffee from the water. That I shouldn't drink no more. Then I picked up all my weapons And walked back out the door One more morning, one more road, one more mile with this heavy load. I keep waking, I don't know why. And I ain't dead yet to know. I used to have a reason. Used to know where I was. Now I follow empty highways Just to hear my boots on ground Every town is somebody's graveyard Every house has gotta go. And the ones of us still breathing ain't always living the most. One more morning, one more road, one more road with this heavy load. I keep waking, I don't know why. One more morning. And I ain't dead yet tonight. Maybe survival ain't a blessing. Maybe living ain't the same. Maybe all these years of running Just taught me how to stay afraid. But the sun keeps coming up. And I still know my name. So I guess I'll keep on walking. Till I forget right. One more morning, one more road, one more mile with this heavy I keep waking. I don't know why. One more morning. And I ain't dead yet tonight. One more morning. Maybe tomorrow. I don't know why.",
+      "raw_text": "I woke up with the sunlight coming through a broken wall. Didn't hear nobody calling. Didn't hear nobody at all. Made some coffee from the water. That I shouldn't drink no more. Then I picked up all my weapons And walked back out the door One more morning, one more road, one more mile with this heavy load. I keep waking, I don't know why. And I ain't dead yet to know. I used to have a reason. Used to know where I was. Now I follow empty highways Just to hear my boots on ground Every town is somebody's graveyard Every house has gotta go. And the ones of us still breathing ain't always living the most. One more morning, one more road, one more road with this heavy load. I keep waking, I don't know why. One more morning. And I ain't dead yet tonight. Maybe survival ain't a blessing. Maybe living ain't the same. Maybe all these years of running Just taught me how to stay afraid. But the sun keeps coming up. And I still know my name. So I guess I'll keep on walking. Till I forget right. One more morning, one more road, one more mile with this heavy I keep waking. I don't know why. One more morning. And I ain't dead yet tonight. One more morning. Maybe tomorrow. I don't know why.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

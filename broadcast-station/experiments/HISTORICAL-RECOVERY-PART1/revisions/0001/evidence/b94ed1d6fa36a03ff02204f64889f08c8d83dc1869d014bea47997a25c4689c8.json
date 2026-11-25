@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0077-sink-side-blues.mp3",
+  "source_sha256": "eface87550285a855e3eef7946bb10053867eb9b5f3a0c09eec1aeeca8698060",
+  "title": "Sink-Side Blues",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "I'm sorry. I found it played by the snake this evening. Cold rank sitting in the stain. You drained the last of my good sweet mercy. Left me with the sugar and the drain. That old clock jaw kept jawing. Like it knew my name too well. Sink side. \"St. Sable Blue\" Baby, you done me cruel. \"St. Sable Blue\" \"St. Sable Blue\" My heart got the same old two. They cut me deep. They cut me through. \"St. Sable Blue\" Saint-Saëns Blue. You took a blue coat off the nail there, left my head in the hall. The room got big as a boxcar and the wind kept tapping the wall. I keep reaching for your footsteps, but they fade before they land. Saint Side Blue. Saint Side Blue. Baby, you done me cruel. Saint Side Blue. \"Saint Side Blue\" My heart got the same old two. It cut me deep. It cut me through. \"Saint Side Blue\" \"Saint Side Blue\" Thank you. If I call your name, will you answer? If I beg my needs, will I mend? I've been talking to this empty table like a fool trying to make a mess. I got thick as molasses and I can't shake this egg in my hand. Sink side blue. Sink side blue. Baby, you done me cruel. Sink side blue. \"Sankside Blue\" My heart got the same old two. It cut me deep. It cut me through. \"Sankside Blue\" \"Sankside\" They raise their flags, they sound the drums. and promise peace that never comes. For honor, freedom, glory,",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T03:02:38.752632+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/eface87550285a855e3eef7946bb10053867eb9b5f3a0c09eec1aeeca8698060/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/eface87550285a855e3eef7946bb10053867eb9b5f3a0c09eec1aeeca8698060/vocals-cache/d01bcbddc3e09e3b6cda84e8a9219611478f3852d9a56cfc94f0901957241fe8/vocals.wav",
+  "decoded_duration": 339.04325,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/eface87550285a855e3eef7946bb10053867eb9b5f3a0c09eec1aeeca8698060/vocals-cache/d01bcbddc3e09e3b6cda84e8a9219611478f3852d9a56cfc94f0901957241fe8/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/eface87550285a855e3eef7946bb10053867eb9b5f3a0c09eec1aeeca8698060/runs/d4dd197452f64b4896034781a20cc1b2/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "eface87550285a855e3eef7946bb10053867eb9b5f3a0c09eec1aeeca8698060",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "0ac844299fff9133bf6e418634dc8a2792f759fa13d19b41c70304437c76ac0c",
+    "duration": 339.04325,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/eface87550285a855e3eef7946bb10053867eb9b5f3a0c09eec1aeeca8698060/vocals-cache/d01bcbddc3e09e3b6cda84e8a9219611478f3852d9a56cfc94f0901957241fe8/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 339.04325,
+      "text": "I'm sorry. I found it played by the snake this evening. Cold rank sitting in the stain. You drained the last of my good sweet mercy. Left me with the sugar and the drain. That old clock jaw kept jawing. Like it knew my name too well. Sink side. \"St. Sable Blue\" Baby, you done me cruel. \"St. Sable Blue\" \"St. Sable Blue\" My heart got the same old two. They cut me deep. They cut me through. \"St. Sable Blue\" Saint-Saëns Blue. You took a blue coat off the nail there, left my head in the hall. The room got big as a boxcar and the wind kept tapping the wall. I keep reaching for your footsteps, but they fade before they land. Saint Side Blue. Saint Side Blue. Baby, you done me cruel. Saint Side Blue. \"Saint Side Blue\" My heart got the same old two. It cut me deep. It cut me through. \"Saint Side Blue\" \"Saint Side Blue\" Thank you. If I call your name, will you answer? If I beg my needs, will I mend? I've been talking to this empty table like a fool trying to make a mess. I got thick as molasses and I can't shake this egg in my hand. Sink side blue. Sink side blue. Baby, you done me cruel. Sink side blue. \"Sankside Blue\" My heart got the same old two. It cut me deep. It cut me through. \"Sankside Blue\" \"Sankside\" They raise their flags, they sound the drums. and promise peace that never comes. For honor, freedom, glory,",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 339.04325,
+      "text": "I'm sorry. I found it played by the snake this evening. Cold rank sitting in the stain. You drained the last of my good sweet mercy. Left me with the sugar and the drain. That old clock jaw kept jawing. Like it knew my name too well. Sink side. \"St. Sable Blue\" Baby, you done me cruel. \"St. Sable Blue\" \"St. Sable Blue\" My heart got the same old two. They cut me deep. They cut me through. \"St. Sable Blue\" Saint-Saëns Blue. You took a blue coat off the nail there, left my head in the hall. The room got big as a boxcar and the wind kept tapping the wall. I keep reaching for your footsteps, but they fade before they land. Saint Side Blue. Saint Side Blue. Baby, you done me cruel. Saint Side Blue. \"Saint Side Blue\" My heart got the same old two. It cut me deep. It cut me through. \"Saint Side Blue\" \"Saint Side Blue\" Thank you. If I call your name, will you answer? If I beg my needs, will I mend? I've been talking to this empty table like a fool trying to make a mess. I got thick as molasses and I can't shake this egg in my hand. Sink side blue. Sink side blue. Baby, you done me cruel. Sink side blue. \"Sankside Blue\" My heart got the same old two. It cut me deep. It cut me through. \"Sankside Blue\" \"Sankside\" They raise their flags, they sound the drums. and promise peace that never comes. For honor, freedom, glory,",
+      "raw_text": "I'm sorry. I found it played by the snake this evening. Cold rank sitting in the stain. You drained the last of my good sweet mercy. Left me with the sugar and the drain. That old clock jaw kept jawing. Like it knew my name too well. Sink side. \"St. Sable Blue\" Baby, you done me cruel. \"St. Sable Blue\" \"St. Sable Blue\" My heart got the same old two. They cut me deep. They cut me through. \"St. Sable Blue\" Saint-Saëns Blue. You took a blue coat off the nail there, left my head in the hall. The room got big as a boxcar and the wind kept tapping the wall. I keep reaching for your footsteps, but they fade before they land. Saint Side Blue. Saint Side Blue. Baby, you done me cruel. Saint Side Blue. \"Saint Side Blue\" My heart got the same old two. It cut me deep. It cut me through. \"Saint Side Blue\" \"Saint Side Blue\" Thank you. If I call your name, will you answer? If I beg my needs, will I mend? I've been talking to this empty table like a fool trying to make a mess. I got thick as molasses and I can't shake this egg in my hand. Sink side blue. Sink side blue. Baby, you done me cruel. Sink side blue. \"Sankside Blue\" My heart got the same old two. It cut me deep. It cut me through. \"Sankside Blue\" \"Sankside\" They raise their flags, they sound the drums. and promise peace that never comes. For honor, freedom, glory,",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

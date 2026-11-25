@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0032-hattie-boggs-radioactive-rain.mp3",
+  "source_sha256": "c053d3af2d95a50c2803d9afcc20384ff24bdc7177bc9870bd537ca74dd49685",
+  "title": "Radioactive Rain",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "I'm sorry. Rain started falling just before the evening came. Yeah, rain started falling and the whole sky turned to flame. I watched it strike the window, green fire running down the pane. Funny how the worst things find you, like radioactive rain. I had a man who loved me till loving got too hard. Had a man who loved me Then left me standing in the yard Never heard him say goodbye Never heard him call my name He just disappeared one morning Like footsteps in the rain. Radioactive rain. Falling cold against my skin. Radioactive rain. I can't tell where the hurt begins. You can close every window. You can hide from every flame. But something's getting inside you. like radioactive rain. Years can wash the streets clean, rust can eat the signs away. Years can wash the streets clean, but some ghosts know how to stay. I don't wait beside the doorway. I don't listen for his name. I still remember when I hear that falling rain. Radioactive rain falling soft across \"Across the Night\" is a song by the American singer-songwriter, rapper, and actor, J. Cole. Here's a detailed breakdown of the lyrics and their possible interpretations: ### Lyrics Breakdown 1. **\"Across the Night\"** - The song begins with the phrase \"Across the Night,\" which could refer to a journey or a passage through a difficult time. 2. **\"Radioactive Rain\"** - \"Radioactive Rain\" suggests a destructive or harmful influence, possibly referring to a traumatic event or a toxic environment. 3. **\"Turning Everything to Light\"** - This line could imply a transformation or a turning point where the speaker finds hope or resilience amidst adversity. 4. **\"I Survived the Fire\"** - The repetition of \"I Survived the Fire\" emphasizes the speaker's determination and strength in overcoming a challenging situation. 5. **\"I Survived the Pains\"** - This line underscores the speaker's ability to endure and overcome physical or emotional pain. 6. **\"Some Things Never Leave You\"** - The final line suggests that certain experiences or memories are permanent and cannot be forgotten. ### Possible Interpretations 1. **Personal Struggle** - The song could be about the speaker's personal struggle with addiction, trauma, or mental health issues, and their journey to recovery. 2. **Social Commentary** - It could also be a commentary on societal issues like poverty, violence, or discrimination, and the resilience of those affected. 3. **Spiritual Journey** - The lyrics could represent a spiritual or religious journey, where the speaker finds redemption and light in the face of darkness. 4. **Emotional Resilience** - The song could be about the emotional resilience of a person who has experienced significant loss or trauma and has found a way to move forward. ### Musical Style - The song has a blend of hip-hop and soul elements, with a strong emphasis on the spoken word and the use of repetition to emphasize key points. ### Cultural Context - J. Cole's music often explores themes of personal growth, social issues, and the African American experience, making \"Across the Night\" a fitting addition to his discography. Would you like more information on a specific aspect of the song or its interpretation? They just fall like radioactive rings.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T02:31:02.833450+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/c053d3af2d95a50c2803d9afcc20384ff24bdc7177bc9870bd537ca74dd49685/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/c053d3af2d95a50c2803d9afcc20384ff24bdc7177bc9870bd537ca74dd49685/vocals-cache/9f40afac32d77f8683a90501a3bc1d2a5fabf2829a249d69710f1d802ffb1937/vocals.wav",
+  "decoded_duration": 370.102875,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/c053d3af2d95a50c2803d9afcc20384ff24bdc7177bc9870bd537ca74dd49685/vocals-cache/9f40afac32d77f8683a90501a3bc1d2a5fabf2829a249d69710f1d802ffb1937/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/c053d3af2d95a50c2803d9afcc20384ff24bdc7177bc9870bd537ca74dd49685/runs/3bf060c146c747f6a24fd7845f1d323d/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "c053d3af2d95a50c2803d9afcc20384ff24bdc7177bc9870bd537ca74dd49685",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "f475cd09366dacea11597f4d93c0f88a0569400d9e2bb39ff413aa63bdf4181f",
+    "duration": 370.102875,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/c053d3af2d95a50c2803d9afcc20384ff24bdc7177bc9870bd537ca74dd49685/vocals-cache/9f40afac32d77f8683a90501a3bc1d2a5fabf2829a249d69710f1d802ffb1937/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 370.102875,
+      "text": "I'm sorry. Rain started falling just before the evening came. Yeah, rain started falling and the whole sky turned to flame. I watched it strike the window, green fire running down the pane. Funny how the worst things find you, like radioactive rain. I had a man who loved me till loving got too hard. Had a man who loved me Then left me standing in the yard Never heard him say goodbye Never heard him call my name He just disappeared one morning Like footsteps in the rain. Radioactive rain. Falling cold against my skin. Radioactive rain. I can't tell where the hurt begins. You can close every window. You can hide from every flame. But something's getting inside you. like radioactive rain. Years can wash the streets clean, rust can eat the signs away. Years can wash the streets clean, but some ghosts know how to stay. I don't wait beside the doorway. I don't listen for his name. I still remember when I hear that falling rain. Radioactive rain falling soft across \"Across the Night\" is a song by the American singer-songwriter, rapper, and actor, J. Cole. Here's a detailed breakdown of the lyrics and their possible interpretations: ### Lyrics Breakdown 1. **\"Across the Night\"** - The song begins with the phrase \"Across the Night,\" which could refer to a journey or a passage through a difficult time. 2. **\"Radioactive Rain\"** - \"Radioactive Rain\" suggests a destructive or harmful influence, possibly referring to a traumatic event or a toxic environment. 3. **\"Turning Everything to Light\"** - This line could imply a transformation or a turning point where the speaker finds hope or resilience amidst adversity. 4. **\"I Survived the Fire\"** - The repetition of \"I Survived the Fire\" emphasizes the speaker's determination and strength in overcoming a challenging situation. 5. **\"I Survived the Pains\"** - This line underscores the speaker's ability to endure and overcome physical or emotional pain. 6. **\"Some Things Never Leave You\"** - The final line suggests that certain experiences or memories are permanent and cannot be forgotten. ### Possible Interpretations 1. **Personal Struggle** - The song could be about the speaker's personal struggle with addiction, trauma, or mental health issues, and their journey to recovery. 2. **Social Commentary** - It could also be a commentary on societal issues like poverty, violence, or discrimination, and the resilience of those affected. 3. **Spiritual Journey** - The lyrics could represent a spiritual or religious journey, where the speaker finds redemption and light in the face of darkness. 4. **Emotional Resilience** - The song could be about the emotional resilience of a person who has experienced significant loss or trauma and has found a way to move forward. ### Musical Style - The song has a blend of hip-hop and soul elements, with a strong emphasis on the spoken word and the use of repetition to emphasize key points. ### Cultural Context - J. Cole's music often explores themes of personal growth, social issues, and the African American experience, making \"Across the Night\" a fitting addition to his discography. Would you like more information on a specific aspect of the song or its interpretation? They just fall like radioactive rings.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 370.102875,
+      "text": "I'm sorry. Rain started falling just before the evening came. Yeah, rain started falling and the whole sky turned to flame. I watched it strike the window, green fire running down the pane. Funny how the worst things find you, like radioactive rain. I had a man who loved me till loving got too hard. Had a man who loved me Then left me standing in the yard Never heard him say goodbye Never heard him call my name He just disappeared one morning Like footsteps in the rain. Radioactive rain. Falling cold against my skin. Radioactive rain. I can't tell where the hurt begins. You can close every window. You can hide from every flame. But something's getting inside you. like radioactive rain. Years can wash the streets clean, rust can eat the signs away. Years can wash the streets clean, but some ghosts know how to stay. I don't wait beside the doorway. I don't listen for his name. I still remember when I hear that falling rain. Radioactive rain falling soft across \"Across the Night\" is a song by the American singer-songwriter, rapper, and actor, J. Cole. Here's a detailed breakdown of the lyrics and their possible interpretations: ### Lyrics Breakdown 1. **\"Across the Night\"** - The song begins with the phrase \"Across the Night,\" which could refer to a journey or a passage through a difficult time. 2. **\"Radioactive Rain\"** - \"Radioactive Rain\" suggests a destructive or harmful influence, possibly referring to a traumatic event or a toxic environment. 3. **\"Turning Everything to Light\"** - This line could imply a transformation or a turning point where the speaker finds hope or resilience amidst adversity. 4. **\"I Survived the Fire\"** - The repetition of \"I Survived the Fire\" emphasizes the speaker's determination and strength in overcoming a challenging situation. 5. **\"I Survived the Pains\"** - This line underscores the speaker's ability to endure and overcome physical or emotional pain. 6. **\"Some Things Never Leave You\"** - The final line suggests that certain experiences or memories are permanent and cannot be forgotten. ### Possible Interpretations 1. **Personal Struggle** - The song could be about the speaker's personal struggle with addiction, trauma, or mental health issues, and their journey to recovery. 2. **Social Commentary** - It could also be a commentary on societal issues like poverty, violence, or discrimination, and the resilience of those affected. 3. **Spiritual Journey** - The lyrics could represent a spiritual or religious journey, where the speaker finds redemption and light in the face of darkness. 4. **Emotional Resilience** - The song could be about the emotional resilience of a person who has experienced significant loss or trauma and has found a way to move forward. ### Musical Style - The song has a blend of hip-hop and soul elements, with a strong emphasis on the spoken word and the use of repetition to emphasize key points. ### Cultural Context - J. Cole's music often explores themes of personal growth, social issues, and the African American experience, making \"Across the Night\" a fitting addition to his discography. Would you like more information on a specific aspect of the song or its interpretation? They just fall like radioactive rings.",
+      "raw_text": "I'm sorry. Rain started falling just before the evening came. Yeah, rain started falling and the whole sky turned to flame. I watched it strike the window, green fire running down the pane. Funny how the worst things find you, like radioactive rain. I had a man who loved me till loving got too hard. Had a man who loved me Then left me standing in the yard Never heard him say goodbye Never heard him call my name He just disappeared one morning Like footsteps in the rain. Radioactive rain. Falling cold against my skin. Radioactive rain. I can't tell where the hurt begins. You can close every window. You can hide from every flame. But something's getting inside you. like radioactive rain. Years can wash the streets clean, rust can eat the signs away. Years can wash the streets clean, but some ghosts know how to stay. I don't wait beside the doorway. I don't listen for his name. I still remember when I hear that falling rain. Radioactive rain falling soft across \"Across the Night\" is a song by the American singer-songwriter, rapper, and actor, J. Cole. Here's a detailed breakdown of the lyrics and their possible interpretations: ### Lyrics Breakdown 1. **\"Across the Night\"** - The song begins with the phrase \"Across the Night,\" which could refer to a journey or a passage through a difficult time. 2. **\"Radioactive Rain\"** - \"Radioactive Rain\" suggests a destructive or harmful influence, possibly referring to a traumatic event or a toxic environment. 3. **\"Turning Everything to Light\"** - This line could imply a transformation or a turning point where the speaker finds hope or resilience amidst adversity. 4. **\"I Survived the Fire\"** - The repetition of \"I Survived the Fire\" emphasizes the speaker's determination and strength in overcoming a challenging situation. 5. **\"I Survived the Pains\"** - This line underscores the speaker's ability to endure and overcome physical or emotional pain. 6. **\"Some Things Never Leave You\"** - The final line suggests that certain experiences or memories are permanent and cannot be forgotten. ### Possible Interpretations 1. **Personal Struggle** - The song could be about the speaker's personal struggle with addiction, trauma, or mental health issues, and their journey to recovery. 2. **Social Commentary** - It could also be a commentary on societal issues like poverty, violence, or discrimination, and the resilience of those affected. 3. **Spiritual Journey** - The lyrics could represent a spiritual or religious journey, where the speaker finds redemption and light in the face of darkness. 4. **Emotional Resilience** - The song could be about the emotional resilience of a person who has experienced significant loss or trauma and has found a way to move forward. ### Musical Style - The song has a blend of hip-hop and soul elements, with a strong emphasis on the spoken word and the use of repetition to emphasize key points. ### Cultural Context - J. Cole's music often explores themes of personal growth, social issues, and the African American experience, making \"Across the Night\" a fitting addition to his discography. Would you like more information on a specific aspect of the song or its interpretation? They just fall like radioactive rings.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

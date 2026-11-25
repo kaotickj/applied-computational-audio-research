@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0042-one-more-shot-maccready-s-story.mp3",
+  "source_sha256": "55bc045a48bca7b2e7ab47028e6ea3aca187074b0b20654f8e99badec54aecee",
+  "title": "One More Shot — MacCready's Story",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "Yeah. They call him Macri. Every story starts with a gun. But there's one story. You don't tell him good neighbor. I was raised with a lamp light burned beneath the stone. Learn young that a hungry kid better stand on his own. Held a little town of children and a rifle in my hand. Learned to keep them breathing before I learned to be a man. I sold my info for bottle caps. Put a price upon my name. You need a man who don't miss. Hey, you know where I remain. I got one more shot. One more bullet in the gun. One more mile through the Commonwealth. One more thing that must be done. I put a round through a gunner. I dropped the death call in the rain. But I couldn't save my loose city. And I can't lose my boy again. I told Lucy I was a soldier. Swore I fought for something good. Never told her I was killing men. Whenever someone paid me to. She carved a little soldier. Put him right into my hand. Funny thing about a lie like that, sometimes it makes a man. And the pharaohs found our hiding place and left my loose in the day. I heard a sad take our boy. Then I ran into the night with Duncan in my arms and nothing left but fight. They say a good shot don't hesitate, don't shake, don't miss his mark. Thank you. Funny how the steadiest hand can still tremble in the dark. I can put a bullet through a man's head at 100 yards, but there ain't a rifle in this wasteland can shoot away a father's scar. I should have told you what I was. Duncan. I'm coming home. I got one more shot. One more bullet in the gun. One more roll through the Commonwealth. One more race against the sun. I kill for caps and live for hire. I've done what I had to do. But every rare mile I walk at night, it's one mile back to you. I got one more shot. And this one better count. Yeah. They call me McCree. Good shot. Good pay. Bad memories. I got one more shot.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T02:38:03.365241+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/55bc045a48bca7b2e7ab47028e6ea3aca187074b0b20654f8e99badec54aecee/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/55bc045a48bca7b2e7ab47028e6ea3aca187074b0b20654f8e99badec54aecee/vocals-cache/645bd95b88bd9629ac44a2ca5069b4f5c3a3ecd73b96580e96ae76b527683c38/vocals.wav",
+  "decoded_duration": 324.4408125,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/55bc045a48bca7b2e7ab47028e6ea3aca187074b0b20654f8e99badec54aecee/vocals-cache/645bd95b88bd9629ac44a2ca5069b4f5c3a3ecd73b96580e96ae76b527683c38/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/55bc045a48bca7b2e7ab47028e6ea3aca187074b0b20654f8e99badec54aecee/runs/903bfb67d1f9462d934f44644ad558e1/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "55bc045a48bca7b2e7ab47028e6ea3aca187074b0b20654f8e99badec54aecee",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "79cbda6939e912b7e6795c5fea286afb84c942c9b448927d8bf102421dacdd30",
+    "duration": 324.4408125,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/55bc045a48bca7b2e7ab47028e6ea3aca187074b0b20654f8e99badec54aecee/vocals-cache/645bd95b88bd9629ac44a2ca5069b4f5c3a3ecd73b96580e96ae76b527683c38/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 324.4408125,
+      "text": "Yeah. They call him Macri. Every story starts with a gun. But there's one story. You don't tell him good neighbor. I was raised with a lamp light burned beneath the stone. Learn young that a hungry kid better stand on his own. Held a little town of children and a rifle in my hand. Learned to keep them breathing before I learned to be a man. I sold my info for bottle caps. Put a price upon my name. You need a man who don't miss. Hey, you know where I remain. I got one more shot. One more bullet in the gun. One more mile through the Commonwealth. One more thing that must be done. I put a round through a gunner. I dropped the death call in the rain. But I couldn't save my loose city. And I can't lose my boy again. I told Lucy I was a soldier. Swore I fought for something good. Never told her I was killing men. Whenever someone paid me to. She carved a little soldier. Put him right into my hand. Funny thing about a lie like that, sometimes it makes a man. And the pharaohs found our hiding place and left my loose in the day. I heard a sad take our boy. Then I ran into the night with Duncan in my arms and nothing left but fight. They say a good shot don't hesitate, don't shake, don't miss his mark. Thank you. Funny how the steadiest hand can still tremble in the dark. I can put a bullet through a man's head at 100 yards, but there ain't a rifle in this wasteland can shoot away a father's scar. I should have told you what I was. Duncan. I'm coming home. I got one more shot. One more bullet in the gun. One more roll through the Commonwealth. One more race against the sun. I kill for caps and live for hire. I've done what I had to do. But every rare mile I walk at night, it's one mile back to you. I got one more shot. And this one better count. Yeah. They call me McCree. Good shot. Good pay. Bad memories. I got one more shot.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 324.4408125,
+      "text": "Yeah. They call him Macri. Every story starts with a gun. But there's one story. You don't tell him good neighbor. I was raised with a lamp light burned beneath the stone. Learn young that a hungry kid better stand on his own. Held a little town of children and a rifle in my hand. Learned to keep them breathing before I learned to be a man. I sold my info for bottle caps. Put a price upon my name. You need a man who don't miss. Hey, you know where I remain. I got one more shot. One more bullet in the gun. One more mile through the Commonwealth. One more thing that must be done. I put a round through a gunner. I dropped the death call in the rain. But I couldn't save my loose city. And I can't lose my boy again. I told Lucy I was a soldier. Swore I fought for something good. Never told her I was killing men. Whenever someone paid me to. She carved a little soldier. Put him right into my hand. Funny thing about a lie like that, sometimes it makes a man. And the pharaohs found our hiding place and left my loose in the day. I heard a sad take our boy. Then I ran into the night with Duncan in my arms and nothing left but fight. They say a good shot don't hesitate, don't shake, don't miss his mark. Thank you. Funny how the steadiest hand can still tremble in the dark. I can put a bullet through a man's head at 100 yards, but there ain't a rifle in this wasteland can shoot away a father's scar. I should have told you what I was. Duncan. I'm coming home. I got one more shot. One more bullet in the gun. One more roll through the Commonwealth. One more race against the sun. I kill for caps and live for hire. I've done what I had to do. But every rare mile I walk at night, it's one mile back to you. I got one more shot. And this one better count. Yeah. They call me McCree. Good shot. Good pay. Bad memories. I got one more shot.",
+      "raw_text": "Yeah. They call him Macri. Every story starts with a gun. But there's one story. You don't tell him good neighbor. I was raised with a lamp light burned beneath the stone. Learn young that a hungry kid better stand on his own. Held a little town of children and a rifle in my hand. Learned to keep them breathing before I learned to be a man. I sold my info for bottle caps. Put a price upon my name. You need a man who don't miss. Hey, you know where I remain. I got one more shot. One more bullet in the gun. One more mile through the Commonwealth. One more thing that must be done. I put a round through a gunner. I dropped the death call in the rain. But I couldn't save my loose city. And I can't lose my boy again. I told Lucy I was a soldier. Swore I fought for something good. Never told her I was killing men. Whenever someone paid me to. She carved a little soldier. Put him right into my hand. Funny thing about a lie like that, sometimes it makes a man. And the pharaohs found our hiding place and left my loose in the day. I heard a sad take our boy. Then I ran into the night with Duncan in my arms and nothing left but fight. They say a good shot don't hesitate, don't shake, don't miss his mark. Thank you. Funny how the steadiest hand can still tremble in the dark. I can put a bullet through a man's head at 100 yards, but there ain't a rifle in this wasteland can shoot away a father's scar. I should have told you what I was. Duncan. I'm coming home. I got one more shot. One more bullet in the gun. One more roll through the Commonwealth. One more race against the sun. I kill for caps and live for hire. I've done what I had to do. But every rare mile I walk at night, it's one mile back to you. I got one more shot. And this one better count. Yeah. They call me McCree. Good shot. Good pay. Bad memories. I got one more shot.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

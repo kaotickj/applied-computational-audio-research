@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0069-blackwater-woman.mp3",
+  "source_sha256": "22bb52e33893685a6fb0a28d239d4a8225d9ee35af5c2348ff644e821bab279a",
+  "title": "Blackwater Woman",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "I'm sorry. The river's been rising. Crawling underneath my door. Lord, that muddy river's rising. Crawling underneath my door. Took the pictures off my mantle. Left the whiskey on the floor. Got a cotton mouth in the garden, got a devil in my bed. Got a cotton mouth in the garden, got a devil in my bed. One of them might kill me, but the other's already dead. Oh, Blackwater Woman, come. Got that mud down to my soul. Thank you. Blackwater Woman. Ain't no preacher making me whole. I've been baptized in trouble. I've been washed in gasoline. Ain't no water in this country gonna wash away what I've seen. Mosquitoes on the screen door, thunder rolling through the pines. Lord, mosquitoes on the screen door, thunder rolling through the pines. That man swore he'd always love me. Then he crossed the county line, I poured his liquor down the sink. Watched it circle with the rain. Yeah, poured his liquor down the sink. Watched it circle with the rain. Funny how the bottle emptied, but it couldn't take the pain. There's a rusted Chevrolet sinking halfway in the clay. Lord, a rusted Chevrolet sinking halfway in the clay. That's the last thing that he left me. And the river wants it anyway. I got bare feet on the float boards, got a shotgun by the wall. Got my bare feet on the float boards, hear that midnight thunder call. If the devil comes collecting, he can knock, but that's all. Oh, Blackwater Woman got that mark down in my soul. I've been baptized water, but I've been washed in gasoline, and there ain't no water in this country gonna wash away what I've seen. Let that muddy river rise, let it take what it can find, but it ain't taking this old woman, not while there's breath in these lungs of mine. I'm sorry.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T02:58:44.409111+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/22bb52e33893685a6fb0a28d239d4a8225d9ee35af5c2348ff644e821bab279a/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/22bb52e33893685a6fb0a28d239d4a8225d9ee35af5c2348ff644e821bab279a/vocals-cache/8af8018a2c886a92794fc6f6c26dd862d84170fbb9bb2e547a2de20bd9e63009/vocals.wav",
+  "decoded_duration": 338.6514375,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/22bb52e33893685a6fb0a28d239d4a8225d9ee35af5c2348ff644e821bab279a/vocals-cache/8af8018a2c886a92794fc6f6c26dd862d84170fbb9bb2e547a2de20bd9e63009/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/22bb52e33893685a6fb0a28d239d4a8225d9ee35af5c2348ff644e821bab279a/runs/d2bb82a4169a486095df55e4d90c589b/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "22bb52e33893685a6fb0a28d239d4a8225d9ee35af5c2348ff644e821bab279a",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "c8a25a3718b534af3b4065a1c7821959b332c989c40a2de3ffabe053d1d01016",
+    "duration": 338.6514375,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/22bb52e33893685a6fb0a28d239d4a8225d9ee35af5c2348ff644e821bab279a/vocals-cache/8af8018a2c886a92794fc6f6c26dd862d84170fbb9bb2e547a2de20bd9e63009/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 338.6514375,
+      "text": "I'm sorry. The river's been rising. Crawling underneath my door. Lord, that muddy river's rising. Crawling underneath my door. Took the pictures off my mantle. Left the whiskey on the floor. Got a cotton mouth in the garden, got a devil in my bed. Got a cotton mouth in the garden, got a devil in my bed. One of them might kill me, but the other's already dead. Oh, Blackwater Woman, come. Got that mud down to my soul. Thank you. Blackwater Woman. Ain't no preacher making me whole. I've been baptized in trouble. I've been washed in gasoline. Ain't no water in this country gonna wash away what I've seen. Mosquitoes on the screen door, thunder rolling through the pines. Lord, mosquitoes on the screen door, thunder rolling through the pines. That man swore he'd always love me. Then he crossed the county line, I poured his liquor down the sink. Watched it circle with the rain. Yeah, poured his liquor down the sink. Watched it circle with the rain. Funny how the bottle emptied, but it couldn't take the pain. There's a rusted Chevrolet sinking halfway in the clay. Lord, a rusted Chevrolet sinking halfway in the clay. That's the last thing that he left me. And the river wants it anyway. I got bare feet on the float boards, got a shotgun by the wall. Got my bare feet on the float boards, hear that midnight thunder call. If the devil comes collecting, he can knock, but that's all. Oh, Blackwater Woman got that mark down in my soul. I've been baptized water, but I've been washed in gasoline, and there ain't no water in this country gonna wash away what I've seen. Let that muddy river rise, let it take what it can find, but it ain't taking this old woman, not while there's breath in these lungs of mine. I'm sorry.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 338.6514375,
+      "text": "I'm sorry. The river's been rising. Crawling underneath my door. Lord, that muddy river's rising. Crawling underneath my door. Took the pictures off my mantle. Left the whiskey on the floor. Got a cotton mouth in the garden, got a devil in my bed. Got a cotton mouth in the garden, got a devil in my bed. One of them might kill me, but the other's already dead. Oh, Blackwater Woman, come. Got that mud down to my soul. Thank you. Blackwater Woman. Ain't no preacher making me whole. I've been baptized in trouble. I've been washed in gasoline. Ain't no water in this country gonna wash away what I've seen. Mosquitoes on the screen door, thunder rolling through the pines. Lord, mosquitoes on the screen door, thunder rolling through the pines. That man swore he'd always love me. Then he crossed the county line, I poured his liquor down the sink. Watched it circle with the rain. Yeah, poured his liquor down the sink. Watched it circle with the rain. Funny how the bottle emptied, but it couldn't take the pain. There's a rusted Chevrolet sinking halfway in the clay. Lord, a rusted Chevrolet sinking halfway in the clay. That's the last thing that he left me. And the river wants it anyway. I got bare feet on the float boards, got a shotgun by the wall. Got my bare feet on the float boards, hear that midnight thunder call. If the devil comes collecting, he can knock, but that's all. Oh, Blackwater Woman got that mark down in my soul. I've been baptized water, but I've been washed in gasoline, and there ain't no water in this country gonna wash away what I've seen. Let that muddy river rise, let it take what it can find, but it ain't taking this old woman, not while there's breath in these lungs of mine. I'm sorry.",
+      "raw_text": "I'm sorry. The river's been rising. Crawling underneath my door. Lord, that muddy river's rising. Crawling underneath my door. Took the pictures off my mantle. Left the whiskey on the floor. Got a cotton mouth in the garden, got a devil in my bed. Got a cotton mouth in the garden, got a devil in my bed. One of them might kill me, but the other's already dead. Oh, Blackwater Woman, come. Got that mud down to my soul. Thank you. Blackwater Woman. Ain't no preacher making me whole. I've been baptized in trouble. I've been washed in gasoline. Ain't no water in this country gonna wash away what I've seen. Mosquitoes on the screen door, thunder rolling through the pines. Lord, mosquitoes on the screen door, thunder rolling through the pines. That man swore he'd always love me. Then he crossed the county line, I poured his liquor down the sink. Watched it circle with the rain. Yeah, poured his liquor down the sink. Watched it circle with the rain. Funny how the bottle emptied, but it couldn't take the pain. There's a rusted Chevrolet sinking halfway in the clay. Lord, a rusted Chevrolet sinking halfway in the clay. That's the last thing that he left me. And the river wants it anyway. I got bare feet on the float boards, got a shotgun by the wall. Got my bare feet on the float boards, hear that midnight thunder call. If the devil comes collecting, he can knock, but that's all. Oh, Blackwater Woman got that mark down in my soul. I've been baptized water, but I've been washed in gasoline, and there ain't no water in this country gonna wash away what I've seen. Let that muddy river rise, let it take what it can find, but it ain't taking this old woman, not while there's breath in these lungs of mine. I'm sorry.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

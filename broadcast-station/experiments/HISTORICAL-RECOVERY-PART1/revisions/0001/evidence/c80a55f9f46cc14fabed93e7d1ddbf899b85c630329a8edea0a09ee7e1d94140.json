@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0100-the-world-keeps-a-ledger.mp3",
+  "source_sha256": "425d3e8bd257e81d35a553e39fe7d72544f88ab97558d8fcc5b7bcbae0a1ecca",
+  "title": "The World Keeps a Ledger",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "There's a crack across my ceiling. Where the winter rain comes through. There's a crack across my ceiling. And the winter rain comes through. Landlord wants another hundred. Like the sky belongs to him too. Got a notice on the table. Got a photograph turned down. Yes, a notice on the table. And a photograph turned down. One says I ain't worth the trouble. One's a man who ain't around. Sold my mother's silver bracelet for a tank of gasoline. Lord, I sold our silver bracelet for a tank of gasoline. 40 years of precious memories gone before the needle reached 16. There's a woman at the checkout counting pennies in her hand. Putting back her baby's supper while the world don't give a damn. Oh, the world keeps a ledger. And my name stays in the red. Counts the dollars that I owe it. Not the tears I've ever shed. You can measure out my troubles. You can take my last regret. But you can't put a price on living. And I ain't finished living yet. There's a preacher on the television selling heaven by the hour. There's a preacher on the television selling heaven by the hour. Says the Lord will send a blessing if I send him what I got left to spare. I got calluses for diamonds. Got these scars instead of gold. Lord, I got calluses for diamonds. Got these scars instead of gold. Spent my youth on somebody's fortune. Now they tell me I'm too old. Don't need nobody's pity. Don't need another prayer. Just tell me where the justice went. And why it never made it here. Or the world keeps a ledger. And my name stays in the red. Counts the dollars that I owe it. Not the tears I've ever shed. You can measure out my troubles. You can take my last regret. But you can't put a price on living. And I ain't finished living yet. There's a crack across my ceiling, but there's still a little light. And if that roof comes down around me, I'll find somewhere else tonight. Thank you.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T03:20:28.430522+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/425d3e8bd257e81d35a553e39fe7d72544f88ab97558d8fcc5b7bcbae0a1ecca/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/425d3e8bd257e81d35a553e39fe7d72544f88ab97558d8fcc5b7bcbae0a1ecca/vocals-cache/9f86d0d717fedfb1c0b405875f0727aca3a6b0ed676eb08cfda36b11dce91c81/vocals.wav",
+  "decoded_duration": 338.28575,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/425d3e8bd257e81d35a553e39fe7d72544f88ab97558d8fcc5b7bcbae0a1ecca/vocals-cache/9f86d0d717fedfb1c0b405875f0727aca3a6b0ed676eb08cfda36b11dce91c81/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/425d3e8bd257e81d35a553e39fe7d72544f88ab97558d8fcc5b7bcbae0a1ecca/runs/e468b0c2df90448d8b34069e5cf3ae0e/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "425d3e8bd257e81d35a553e39fe7d72544f88ab97558d8fcc5b7bcbae0a1ecca",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "86fb41e3f4380f40dae945e724cd98a98eb5e7f16bfbdd7ec352eeee1e07c8d9",
+    "duration": 338.28575,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/425d3e8bd257e81d35a553e39fe7d72544f88ab97558d8fcc5b7bcbae0a1ecca/vocals-cache/9f86d0d717fedfb1c0b405875f0727aca3a6b0ed676eb08cfda36b11dce91c81/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 338.28575,
+      "text": "There's a crack across my ceiling. Where the winter rain comes through. There's a crack across my ceiling. And the winter rain comes through. Landlord wants another hundred. Like the sky belongs to him too. Got a notice on the table. Got a photograph turned down. Yes, a notice on the table. And a photograph turned down. One says I ain't worth the trouble. One's a man who ain't around. Sold my mother's silver bracelet for a tank of gasoline. Lord, I sold our silver bracelet for a tank of gasoline. 40 years of precious memories gone before the needle reached 16. There's a woman at the checkout counting pennies in her hand. Putting back her baby's supper while the world don't give a damn. Oh, the world keeps a ledger. And my name stays in the red. Counts the dollars that I owe it. Not the tears I've ever shed. You can measure out my troubles. You can take my last regret. But you can't put a price on living. And I ain't finished living yet. There's a preacher on the television selling heaven by the hour. There's a preacher on the television selling heaven by the hour. Says the Lord will send a blessing if I send him what I got left to spare. I got calluses for diamonds. Got these scars instead of gold. Lord, I got calluses for diamonds. Got these scars instead of gold. Spent my youth on somebody's fortune. Now they tell me I'm too old. Don't need nobody's pity. Don't need another prayer. Just tell me where the justice went. And why it never made it here. Or the world keeps a ledger. And my name stays in the red. Counts the dollars that I owe it. Not the tears I've ever shed. You can measure out my troubles. You can take my last regret. But you can't put a price on living. And I ain't finished living yet. There's a crack across my ceiling, but there's still a little light. And if that roof comes down around me, I'll find somewhere else tonight. Thank you.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 338.28575,
+      "text": "There's a crack across my ceiling. Where the winter rain comes through. There's a crack across my ceiling. And the winter rain comes through. Landlord wants another hundred. Like the sky belongs to him too. Got a notice on the table. Got a photograph turned down. Yes, a notice on the table. And a photograph turned down. One says I ain't worth the trouble. One's a man who ain't around. Sold my mother's silver bracelet for a tank of gasoline. Lord, I sold our silver bracelet for a tank of gasoline. 40 years of precious memories gone before the needle reached 16. There's a woman at the checkout counting pennies in her hand. Putting back her baby's supper while the world don't give a damn. Oh, the world keeps a ledger. And my name stays in the red. Counts the dollars that I owe it. Not the tears I've ever shed. You can measure out my troubles. You can take my last regret. But you can't put a price on living. And I ain't finished living yet. There's a preacher on the television selling heaven by the hour. There's a preacher on the television selling heaven by the hour. Says the Lord will send a blessing if I send him what I got left to spare. I got calluses for diamonds. Got these scars instead of gold. Lord, I got calluses for diamonds. Got these scars instead of gold. Spent my youth on somebody's fortune. Now they tell me I'm too old. Don't need nobody's pity. Don't need another prayer. Just tell me where the justice went. And why it never made it here. Or the world keeps a ledger. And my name stays in the red. Counts the dollars that I owe it. Not the tears I've ever shed. You can measure out my troubles. You can take my last regret. But you can't put a price on living. And I ain't finished living yet. There's a crack across my ceiling, but there's still a little light. And if that roof comes down around me, I'll find somewhere else tonight. Thank you.",
+      "raw_text": "There's a crack across my ceiling. Where the winter rain comes through. There's a crack across my ceiling. And the winter rain comes through. Landlord wants another hundred. Like the sky belongs to him too. Got a notice on the table. Got a photograph turned down. Yes, a notice on the table. And a photograph turned down. One says I ain't worth the trouble. One's a man who ain't around. Sold my mother's silver bracelet for a tank of gasoline. Lord, I sold our silver bracelet for a tank of gasoline. 40 years of precious memories gone before the needle reached 16. There's a woman at the checkout counting pennies in her hand. Putting back her baby's supper while the world don't give a damn. Oh, the world keeps a ledger. And my name stays in the red. Counts the dollars that I owe it. Not the tears I've ever shed. You can measure out my troubles. You can take my last regret. But you can't put a price on living. And I ain't finished living yet. There's a preacher on the television selling heaven by the hour. There's a preacher on the television selling heaven by the hour. Says the Lord will send a blessing if I send him what I got left to spare. I got calluses for diamonds. Got these scars instead of gold. Lord, I got calluses for diamonds. Got these scars instead of gold. Spent my youth on somebody's fortune. Now they tell me I'm too old. Don't need nobody's pity. Don't need another prayer. Just tell me where the justice went. And why it never made it here. Or the world keeps a ledger. And my name stays in the red. Counts the dollars that I owe it. Not the tears I've ever shed. You can measure out my troubles. You can take my last regret. But you can't put a price on living. And I ain't finished living yet. There's a crack across my ceiling, but there's still a little light. And if that roof comes down around me, I'll find somewhere else tonight. Thank you.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0058-whiskey-in-my-glass.mp3",
+  "source_sha256": "ce27cee6d0a82bca7d33e65bf90ce34516524d24de39230b5960d71d0245b76e",
+  "title": "Whiskey in My Glass",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "I woke up with a taste of rust and a bottle half gone by noon. The sky had that burned up color like an old tent tub in June. I passed the church with the windows out and a doll that wouldn't look at me. A whole town full of broken teeth and not one door with a key. I seen raiders on the overpass laughing like they own the night. I seen a boy with a gaga grin selling pills and praying for life. My hands are cracked, my boots are split. Man got thin with the dust. I keep on walking through the reggae, still ain't dead enough. And I drink to keep from hearing that empty room inside my chest. I keep one eye on the horizon and one on whatever's left. Whiskey in my glass. \"Ashes in my name, I keep on moving, baby, through this long, hard shame. Whiskey in my glade, tell me what survives. If there's a little truth left, I'm gonna keep it alive.\" Your ring still rides in my pocket. Cold as a coin from a grave. I talked to you in the rear view. Like you might still be brave. Some nights I hear your laughter in the hiss of a busted gate. Then the wind drags your face away and leaves me with my state. There's a settlement by the rail yard where they trade in caned up lies. A man that said it knew a place where the water didn't burn your eyes. I almost laughed. I almost stayed. I almost let it be true. But I got this hole in my memory and it's shaped like you. So I drink to keep from here that empty room inside my chest. I keep one eye on the horizon and one on whatever's left. Whiskey in my glass. Pashas in my name. I keep on moving, baby, through this long heartache. Whiskey in my glass. Tell me what survive. If there's a little truth left, I'm gonna keep it alive. Maybe love ain't gone forever. Maybe it just got hard to find in a world where every mercy gets left out in the ground. If I can find one clean sunrise, one hand that won't let go, I'll raise this broken bottle and call. That hole. Whiskey in my glass. Asses in my name. I keep on moving, baby. Through this long, hard shame. Whiskey in my glass. Tell me what survived. If there's a little truth left, I'm gonna keep it alive. Whiskey in my glass, ashes in my name. If I find something worth it, I'll drink to it again. Hello?",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T02:51:02.574088+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/ce27cee6d0a82bca7d33e65bf90ce34516524d24de39230b5960d71d0245b76e/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/ce27cee6d0a82bca7d33e65bf90ce34516524d24de39230b5960d71d0245b76e/vocals-cache/273642cd48301dee5307a2cc3a939242bc6277e50a796041fdfb193db4e7fd60/vocals.wav",
+  "decoded_duration": 349.9101875,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/ce27cee6d0a82bca7d33e65bf90ce34516524d24de39230b5960d71d0245b76e/vocals-cache/273642cd48301dee5307a2cc3a939242bc6277e50a796041fdfb193db4e7fd60/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/ce27cee6d0a82bca7d33e65bf90ce34516524d24de39230b5960d71d0245b76e/runs/511d345b40bc439abea221b21a96be94/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "ce27cee6d0a82bca7d33e65bf90ce34516524d24de39230b5960d71d0245b76e",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "5e2e29b577b99cff1964c15bb47f3b4ec85978aed213658c8f4738e3766d85b7",
+    "duration": 349.9101875,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/ce27cee6d0a82bca7d33e65bf90ce34516524d24de39230b5960d71d0245b76e/vocals-cache/273642cd48301dee5307a2cc3a939242bc6277e50a796041fdfb193db4e7fd60/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 349.9101875,
+      "text": "I woke up with a taste of rust and a bottle half gone by noon. The sky had that burned up color like an old tent tub in June. I passed the church with the windows out and a doll that wouldn't look at me. A whole town full of broken teeth and not one door with a key. I seen raiders on the overpass laughing like they own the night. I seen a boy with a gaga grin selling pills and praying for life. My hands are cracked, my boots are split. Man got thin with the dust. I keep on walking through the reggae, still ain't dead enough. And I drink to keep from hearing that empty room inside my chest. I keep one eye on the horizon and one on whatever's left. Whiskey in my glass. \"Ashes in my name, I keep on moving, baby, through this long, hard shame. Whiskey in my glade, tell me what survives. If there's a little truth left, I'm gonna keep it alive.\" Your ring still rides in my pocket. Cold as a coin from a grave. I talked to you in the rear view. Like you might still be brave. Some nights I hear your laughter in the hiss of a busted gate. Then the wind drags your face away and leaves me with my state. There's a settlement by the rail yard where they trade in caned up lies. A man that said it knew a place where the water didn't burn your eyes. I almost laughed. I almost stayed. I almost let it be true. But I got this hole in my memory and it's shaped like you. So I drink to keep from here that empty room inside my chest. I keep one eye on the horizon and one on whatever's left. Whiskey in my glass. Pashas in my name. I keep on moving, baby, through this long heartache. Whiskey in my glass. Tell me what survive. If there's a little truth left, I'm gonna keep it alive. Maybe love ain't gone forever. Maybe it just got hard to find in a world where every mercy gets left out in the ground. If I can find one clean sunrise, one hand that won't let go, I'll raise this broken bottle and call. That hole. Whiskey in my glass. Asses in my name. I keep on moving, baby. Through this long, hard shame. Whiskey in my glass. Tell me what survived. If there's a little truth left, I'm gonna keep it alive. Whiskey in my glass, ashes in my name. If I find something worth it, I'll drink to it again. Hello?",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 349.9101875,
+      "text": "I woke up with a taste of rust and a bottle half gone by noon. The sky had that burned up color like an old tent tub in June. I passed the church with the windows out and a doll that wouldn't look at me. A whole town full of broken teeth and not one door with a key. I seen raiders on the overpass laughing like they own the night. I seen a boy with a gaga grin selling pills and praying for life. My hands are cracked, my boots are split. Man got thin with the dust. I keep on walking through the reggae, still ain't dead enough. And I drink to keep from hearing that empty room inside my chest. I keep one eye on the horizon and one on whatever's left. Whiskey in my glass. \"Ashes in my name, I keep on moving, baby, through this long, hard shame. Whiskey in my glade, tell me what survives. If there's a little truth left, I'm gonna keep it alive.\" Your ring still rides in my pocket. Cold as a coin from a grave. I talked to you in the rear view. Like you might still be brave. Some nights I hear your laughter in the hiss of a busted gate. Then the wind drags your face away and leaves me with my state. There's a settlement by the rail yard where they trade in caned up lies. A man that said it knew a place where the water didn't burn your eyes. I almost laughed. I almost stayed. I almost let it be true. But I got this hole in my memory and it's shaped like you. So I drink to keep from here that empty room inside my chest. I keep one eye on the horizon and one on whatever's left. Whiskey in my glass. Pashas in my name. I keep on moving, baby, through this long heartache. Whiskey in my glass. Tell me what survive. If there's a little truth left, I'm gonna keep it alive. Maybe love ain't gone forever. Maybe it just got hard to find in a world where every mercy gets left out in the ground. If I can find one clean sunrise, one hand that won't let go, I'll raise this broken bottle and call. That hole. Whiskey in my glass. Asses in my name. I keep on moving, baby. Through this long, hard shame. Whiskey in my glass. Tell me what survived. If there's a little truth left, I'm gonna keep it alive. Whiskey in my glass, ashes in my name. If I find something worth it, I'll drink to it again. Hello?",
+      "raw_text": "I woke up with a taste of rust and a bottle half gone by noon. The sky had that burned up color like an old tent tub in June. I passed the church with the windows out and a doll that wouldn't look at me. A whole town full of broken teeth and not one door with a key. I seen raiders on the overpass laughing like they own the night. I seen a boy with a gaga grin selling pills and praying for life. My hands are cracked, my boots are split. Man got thin with the dust. I keep on walking through the reggae, still ain't dead enough. And I drink to keep from hearing that empty room inside my chest. I keep one eye on the horizon and one on whatever's left. Whiskey in my glass. \"Ashes in my name, I keep on moving, baby, through this long, hard shame. Whiskey in my glade, tell me what survives. If there's a little truth left, I'm gonna keep it alive.\" Your ring still rides in my pocket. Cold as a coin from a grave. I talked to you in the rear view. Like you might still be brave. Some nights I hear your laughter in the hiss of a busted gate. Then the wind drags your face away and leaves me with my state. There's a settlement by the rail yard where they trade in caned up lies. A man that said it knew a place where the water didn't burn your eyes. I almost laughed. I almost stayed. I almost let it be true. But I got this hole in my memory and it's shaped like you. So I drink to keep from here that empty room inside my chest. I keep one eye on the horizon and one on whatever's left. Whiskey in my glass. Pashas in my name. I keep on moving, baby, through this long heartache. Whiskey in my glass. Tell me what survive. If there's a little truth left, I'm gonna keep it alive. Maybe love ain't gone forever. Maybe it just got hard to find in a world where every mercy gets left out in the ground. If I can find one clean sunrise, one hand that won't let go, I'll raise this broken bottle and call. That hole. Whiskey in my glass. Asses in my name. I keep on moving, baby. Through this long, hard shame. Whiskey in my glass. Tell me what survived. If there's a little truth left, I'm gonna keep it alive. Whiskey in my glass, ashes in my name. If I find something worth it, I'll drink to it again. Hello?",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

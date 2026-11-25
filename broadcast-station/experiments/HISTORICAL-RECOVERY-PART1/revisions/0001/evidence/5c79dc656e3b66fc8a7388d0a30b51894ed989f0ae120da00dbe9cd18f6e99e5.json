@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0107-looking-for-a-reason.mp3",
+  "source_sha256": "d2caff2d58eb5a58081931b3e75b73e267b1c5facec25968aefd764a1847e5c7",
+  "title": "Looking for a Reason",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "I'm sorry. I came in past the checkpoint gate with a duffel and a busted mat. The girl just scanned my face too long and waved me through the scrap. The dawn set gray on the grain side, look, like it hadn't slept in days. Every road I know runs thin and mean, and every town looks the same. I saw a rider by the feet, store glass. With that grin like a bad bet. So I kept one hand close to my pocket knife. And my eyes on the road ahead. I'm still looking for reason. To keep my boots on ground. I'm still looking for reason in this broken, busted town. If you got one, baby, send it. If you got one, let it show. I'm still looking for a reason before the cold wind takes my soul. I traded a ring for a can of beans and a memory for a ride. The roads all split like a dead man's hands and the yellow from inside. I seen kids with their faces burned. And old men talking to ash. Everybody reaching for a better life with a pocket full of cash. Some folks swear the world is done. Some folks say that's fake. But I seen a sprout push through the concrete. So I keep my heart awake. I'm still looking for reason to keep my boots on ground. I'm still looking for reason in this broken, busted town. You got one, baby, send it. You got one let it show. I'm still looking for a reason before the cold wind takes my soul. I lost my name in a fire cloud. I lost my home in dust. But I found a girl with a borrowed smile who told me not to rush. Thank you. She said, baby, live for the morning, even if it comes in pain. So I held her hand through the thunderhead, and I learned to walk in rain. I'm still looking for reason to keep my boots on ground. I'm still looking for reason, and this broken, busted down. If you got one, baby, send it. If you got one, let it show. I'm still looking for a reason. Before the cold wind takes my soul.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T03:27:07.028184+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/d2caff2d58eb5a58081931b3e75b73e267b1c5facec25968aefd764a1847e5c7/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/d2caff2d58eb5a58081931b3e75b73e267b1c5facec25968aefd764a1847e5c7/vocals-cache/e9c047cc2df8723dd404836f1fb411a1e4981f1ce59e7a4666b748ae66b77683/vocals.wav",
+  "decoded_duration": 309.4726875,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/d2caff2d58eb5a58081931b3e75b73e267b1c5facec25968aefd764a1847e5c7/vocals-cache/e9c047cc2df8723dd404836f1fb411a1e4981f1ce59e7a4666b748ae66b77683/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/d2caff2d58eb5a58081931b3e75b73e267b1c5facec25968aefd764a1847e5c7/runs/d4fb3e21b1504d05867cef0b8a3065eb/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "d2caff2d58eb5a58081931b3e75b73e267b1c5facec25968aefd764a1847e5c7",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "0b94ec1b813964076514832064162e6248233ce72e2cddc2cf6b0d0445e839dc",
+    "duration": 309.4726875,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/d2caff2d58eb5a58081931b3e75b73e267b1c5facec25968aefd764a1847e5c7/vocals-cache/e9c047cc2df8723dd404836f1fb411a1e4981f1ce59e7a4666b748ae66b77683/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 309.4726875,
+      "text": "I'm sorry. I came in past the checkpoint gate with a duffel and a busted mat. The girl just scanned my face too long and waved me through the scrap. The dawn set gray on the grain side, look, like it hadn't slept in days. Every road I know runs thin and mean, and every town looks the same. I saw a rider by the feet, store glass. With that grin like a bad bet. So I kept one hand close to my pocket knife. And my eyes on the road ahead. I'm still looking for reason. To keep my boots on ground. I'm still looking for reason in this broken, busted town. If you got one, baby, send it. If you got one, let it show. I'm still looking for a reason before the cold wind takes my soul. I traded a ring for a can of beans and a memory for a ride. The roads all split like a dead man's hands and the yellow from inside. I seen kids with their faces burned. And old men talking to ash. Everybody reaching for a better life with a pocket full of cash. Some folks swear the world is done. Some folks say that's fake. But I seen a sprout push through the concrete. So I keep my heart awake. I'm still looking for reason to keep my boots on ground. I'm still looking for reason in this broken, busted town. You got one, baby, send it. You got one let it show. I'm still looking for a reason before the cold wind takes my soul. I lost my name in a fire cloud. I lost my home in dust. But I found a girl with a borrowed smile who told me not to rush. Thank you. She said, baby, live for the morning, even if it comes in pain. So I held her hand through the thunderhead, and I learned to walk in rain. I'm still looking for reason to keep my boots on ground. I'm still looking for reason, and this broken, busted down. If you got one, baby, send it. If you got one, let it show. I'm still looking for a reason. Before the cold wind takes my soul.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 309.4726875,
+      "text": "I'm sorry. I came in past the checkpoint gate with a duffel and a busted mat. The girl just scanned my face too long and waved me through the scrap. The dawn set gray on the grain side, look, like it hadn't slept in days. Every road I know runs thin and mean, and every town looks the same. I saw a rider by the feet, store glass. With that grin like a bad bet. So I kept one hand close to my pocket knife. And my eyes on the road ahead. I'm still looking for reason. To keep my boots on ground. I'm still looking for reason in this broken, busted town. If you got one, baby, send it. If you got one, let it show. I'm still looking for a reason before the cold wind takes my soul. I traded a ring for a can of beans and a memory for a ride. The roads all split like a dead man's hands and the yellow from inside. I seen kids with their faces burned. And old men talking to ash. Everybody reaching for a better life with a pocket full of cash. Some folks swear the world is done. Some folks say that's fake. But I seen a sprout push through the concrete. So I keep my heart awake. I'm still looking for reason to keep my boots on ground. I'm still looking for reason in this broken, busted town. You got one, baby, send it. You got one let it show. I'm still looking for a reason before the cold wind takes my soul. I lost my name in a fire cloud. I lost my home in dust. But I found a girl with a borrowed smile who told me not to rush. Thank you. She said, baby, live for the morning, even if it comes in pain. So I held her hand through the thunderhead, and I learned to walk in rain. I'm still looking for reason to keep my boots on ground. I'm still looking for reason, and this broken, busted down. If you got one, baby, send it. If you got one, let it show. I'm still looking for a reason. Before the cold wind takes my soul.",
+      "raw_text": "I'm sorry. I came in past the checkpoint gate with a duffel and a busted mat. The girl just scanned my face too long and waved me through the scrap. The dawn set gray on the grain side, look, like it hadn't slept in days. Every road I know runs thin and mean, and every town looks the same. I saw a rider by the feet, store glass. With that grin like a bad bet. So I kept one hand close to my pocket knife. And my eyes on the road ahead. I'm still looking for reason. To keep my boots on ground. I'm still looking for reason in this broken, busted town. If you got one, baby, send it. If you got one, let it show. I'm still looking for a reason before the cold wind takes my soul. I traded a ring for a can of beans and a memory for a ride. The roads all split like a dead man's hands and the yellow from inside. I seen kids with their faces burned. And old men talking to ash. Everybody reaching for a better life with a pocket full of cash. Some folks swear the world is done. Some folks say that's fake. But I seen a sprout push through the concrete. So I keep my heart awake. I'm still looking for reason to keep my boots on ground. I'm still looking for reason in this broken, busted town. You got one, baby, send it. You got one let it show. I'm still looking for a reason before the cold wind takes my soul. I lost my name in a fire cloud. I lost my home in dust. But I found a girl with a borrowed smile who told me not to rush. Thank you. She said, baby, live for the morning, even if it comes in pain. So I held her hand through the thunderhead, and I learned to walk in rain. I'm still looking for reason to keep my boots on ground. I'm still looking for reason, and this broken, busted down. If you got one, baby, send it. If you got one, let it show. I'm still looking for a reason. Before the cold wind takes my soul.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0072-green-light-on-the-highway.mp3",
+  "source_sha256": "cdcbe48bdee728a144c3c5bd0cbf3fe3534652bd9b9e21b53569360fc8c065f1",
+  "title": "Green Light on the Highway",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "Somewhere down an hour ago. This is when you start seeing the things you shouldn't. There's a green light on the highway where the old road used to run. Don't know if it's radiation or the memory of the sun. There's a radar camp behind me. There's a death claw up ahead. And there's three good reasons I should have stayed in bed. So I keep walking. Yeah, I keep walking on. Ain't got nobody waiting. Ain't got nowhere else to run. Heavy road in the coming well. Got a graveyard of his own, so I keep walking till I find my way back home. Past a house with no front door, saw a mattress on the floor. Somebody painted safe there, but there ain't no safe no more. Found a picture in the rubble. Of a family dressed in white. Funny how a piece of paper can keep you company every night. I put that picture in my pocket. Don't know why I did. Maybe I was carrying somebody. Before the bombs ever did, so I keep walking. Yeah, I keep walking on. Ain't got nobody waiting. Ain't got nowhere else to run. Every road in the Commonwealth got a graveyard of its own. So I keep walking till I find my way back home. Reached the edge of the city. Just before the morning broke, saw the lights a good neighbor through the dust and smoke. There's a ghoul behind the doorway. There's a drunk beside the wall. There's a woman singing somewhere like the world ain't ended at all. Maybe that's the secret. Maybe that's the trick. Keep one little light burning when everything else goes dark. Because the bombs can take your house, and the raiders take your gold, but they don't get to decide what kind of story you still hold. So I walked into the third rail, With that picture in my hand, bartender pour the whiskey like he knew where I had been. I told him about the highway. He just nodded like he knew. Said, friend, around here, everybody's walking from something too. So I keep walking. Yeah, I keep walking on. Ain't got nobody waiting. But I ain't as alone as I thought. Every road in the Commonwealth got a graveyard of its own. Still, I keep walking. Still trying to find my way back home. Tomorrow I'll probably take that role again. Maybe I'll make it. Maybe I won't. That's the Commonwealth.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T03:00:43.661942+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/cdcbe48bdee728a144c3c5bd0cbf3fe3534652bd9b9e21b53569360fc8c065f1/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/cdcbe48bdee728a144c3c5bd0cbf3fe3534652bd9b9e21b53569360fc8c065f1/vocals-cache/45334d492d9c39b4e5145610cf619786ec52167531194495f6297b10f0ac6466/vocals.wav",
+  "decoded_duration": 320.7575625,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/cdcbe48bdee728a144c3c5bd0cbf3fe3534652bd9b9e21b53569360fc8c065f1/vocals-cache/45334d492d9c39b4e5145610cf619786ec52167531194495f6297b10f0ac6466/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/cdcbe48bdee728a144c3c5bd0cbf3fe3534652bd9b9e21b53569360fc8c065f1/runs/69073640093d4c9bbcab89c8b9a28a21/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "cdcbe48bdee728a144c3c5bd0cbf3fe3534652bd9b9e21b53569360fc8c065f1",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "c8fa539079344e08838aeffb1713fc5ab3d45bd986e19199110c6bc079a74fe9",
+    "duration": 320.7575625,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/cdcbe48bdee728a144c3c5bd0cbf3fe3534652bd9b9e21b53569360fc8c065f1/vocals-cache/45334d492d9c39b4e5145610cf619786ec52167531194495f6297b10f0ac6466/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 320.7575625,
+      "text": "Somewhere down an hour ago. This is when you start seeing the things you shouldn't. There's a green light on the highway where the old road used to run. Don't know if it's radiation or the memory of the sun. There's a radar camp behind me. There's a death claw up ahead. And there's three good reasons I should have stayed in bed. So I keep walking. Yeah, I keep walking on. Ain't got nobody waiting. Ain't got nowhere else to run. Heavy road in the coming well. Got a graveyard of his own, so I keep walking till I find my way back home. Past a house with no front door, saw a mattress on the floor. Somebody painted safe there, but there ain't no safe no more. Found a picture in the rubble. Of a family dressed in white. Funny how a piece of paper can keep you company every night. I put that picture in my pocket. Don't know why I did. Maybe I was carrying somebody. Before the bombs ever did, so I keep walking. Yeah, I keep walking on. Ain't got nobody waiting. Ain't got nowhere else to run. Every road in the Commonwealth got a graveyard of its own. So I keep walking till I find my way back home. Reached the edge of the city. Just before the morning broke, saw the lights a good neighbor through the dust and smoke. There's a ghoul behind the doorway. There's a drunk beside the wall. There's a woman singing somewhere like the world ain't ended at all. Maybe that's the secret. Maybe that's the trick. Keep one little light burning when everything else goes dark. Because the bombs can take your house, and the raiders take your gold, but they don't get to decide what kind of story you still hold. So I walked into the third rail, With that picture in my hand, bartender pour the whiskey like he knew where I had been. I told him about the highway. He just nodded like he knew. Said, friend, around here, everybody's walking from something too. So I keep walking. Yeah, I keep walking on. Ain't got nobody waiting. But I ain't as alone as I thought. Every road in the Commonwealth got a graveyard of its own. Still, I keep walking. Still trying to find my way back home. Tomorrow I'll probably take that role again. Maybe I'll make it. Maybe I won't. That's the Commonwealth.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 320.7575625,
+      "text": "Somewhere down an hour ago. This is when you start seeing the things you shouldn't. There's a green light on the highway where the old road used to run. Don't know if it's radiation or the memory of the sun. There's a radar camp behind me. There's a death claw up ahead. And there's three good reasons I should have stayed in bed. So I keep walking. Yeah, I keep walking on. Ain't got nobody waiting. Ain't got nowhere else to run. Heavy road in the coming well. Got a graveyard of his own, so I keep walking till I find my way back home. Past a house with no front door, saw a mattress on the floor. Somebody painted safe there, but there ain't no safe no more. Found a picture in the rubble. Of a family dressed in white. Funny how a piece of paper can keep you company every night. I put that picture in my pocket. Don't know why I did. Maybe I was carrying somebody. Before the bombs ever did, so I keep walking. Yeah, I keep walking on. Ain't got nobody waiting. Ain't got nowhere else to run. Every road in the Commonwealth got a graveyard of its own. So I keep walking till I find my way back home. Reached the edge of the city. Just before the morning broke, saw the lights a good neighbor through the dust and smoke. There's a ghoul behind the doorway. There's a drunk beside the wall. There's a woman singing somewhere like the world ain't ended at all. Maybe that's the secret. Maybe that's the trick. Keep one little light burning when everything else goes dark. Because the bombs can take your house, and the raiders take your gold, but they don't get to decide what kind of story you still hold. So I walked into the third rail, With that picture in my hand, bartender pour the whiskey like he knew where I had been. I told him about the highway. He just nodded like he knew. Said, friend, around here, everybody's walking from something too. So I keep walking. Yeah, I keep walking on. Ain't got nobody waiting. But I ain't as alone as I thought. Every road in the Commonwealth got a graveyard of its own. Still, I keep walking. Still trying to find my way back home. Tomorrow I'll probably take that role again. Maybe I'll make it. Maybe I won't. That's the Commonwealth.",
+      "raw_text": "Somewhere down an hour ago. This is when you start seeing the things you shouldn't. There's a green light on the highway where the old road used to run. Don't know if it's radiation or the memory of the sun. There's a radar camp behind me. There's a death claw up ahead. And there's three good reasons I should have stayed in bed. So I keep walking. Yeah, I keep walking on. Ain't got nobody waiting. Ain't got nowhere else to run. Heavy road in the coming well. Got a graveyard of his own, so I keep walking till I find my way back home. Past a house with no front door, saw a mattress on the floor. Somebody painted safe there, but there ain't no safe no more. Found a picture in the rubble. Of a family dressed in white. Funny how a piece of paper can keep you company every night. I put that picture in my pocket. Don't know why I did. Maybe I was carrying somebody. Before the bombs ever did, so I keep walking. Yeah, I keep walking on. Ain't got nobody waiting. Ain't got nowhere else to run. Every road in the Commonwealth got a graveyard of its own. So I keep walking till I find my way back home. Reached the edge of the city. Just before the morning broke, saw the lights a good neighbor through the dust and smoke. There's a ghoul behind the doorway. There's a drunk beside the wall. There's a woman singing somewhere like the world ain't ended at all. Maybe that's the secret. Maybe that's the trick. Keep one little light burning when everything else goes dark. Because the bombs can take your house, and the raiders take your gold, but they don't get to decide what kind of story you still hold. So I walked into the third rail, With that picture in my hand, bartender pour the whiskey like he knew where I had been. I told him about the highway. He just nodded like he knew. Said, friend, around here, everybody's walking from something too. So I keep walking. Yeah, I keep walking on. Ain't got nobody waiting. But I ain't as alone as I thought. Every road in the Commonwealth got a graveyard of its own. Still, I keep walking. Still trying to find my way back home. Tomorrow I'll probably take that role again. Maybe I'll make it. Maybe I won't. That's the Commonwealth.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

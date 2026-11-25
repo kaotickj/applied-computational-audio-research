@@ -1,0 +1,202 @@
+{
+  "text": "The next section is prepared separately, so completed audio can play while the reader keeps working.",
+  "model": "english",
+  "device": "rocm",
+  "language": "en",
+  "voice_path": "/home/kaotickj/.local/share/PlaguedAI/voices/467454e0692e48ffbe874cef2e86d0ad.wav",
+  "output_path": "/home/kaotickj/.local/share/plagues-book-reader/benchmarks/reader-20261111T233446Z/part-2.wav",
+  "format": "wav",
+  "max_chars": 220,
+  "pause_ms": 180,
+  "exaggeration": 0.5,
+  "cfg_weight": 0.5,
+  "temperature": 0.8,
+  "job_id": "",
+  "profile": "natural_narration",
+  "voice_id": "legacy:26d1aefa74ad47ed874fe134f835a7cf",
+  "prepared_text": "The next section is prepared separately, so completed audio can play while the reader keeps working.",
+  "render_scope": "full_document",
+  "rocm_python": "/opt/gnb-reading-voice/bin/python",
+  "rocm_overlay": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/overlay",
+  "rocm_gpu_lock": "/run/lock/gnb-ai-gpu.lock",
+  "original_text": "The next section is prepared separately, so completed audio can play while the reader keeps working.",
+  "effective_settings": {
+    "max_chars": 220,
+    "pause_ms": 180,
+    "exaggeration": 0.5,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "conditioning_exaggeration": 0.5
+  },
+  "generation_kwargs": {
+    "temperature": 0.8,
+    "exaggeration": 0.5,
+    "cfg_weight": 0.3
+  },
+  "render_plan": [
+    {
+      "kind": "speech",
+      "text": "The next section is prepared separately, so completed audio can play while the reader keeps working.",
+      "pause_ms": 0,
+      "rate": 1.0,
+      "volume": 1.0,
+      "emphasis": false
+    }
+  ],
+  "engine": "chatterbox",
+  "device_used": "rocm",
+  "sample_rate": 24000,
+  "output_peak_limit": 0.891250938,
+  "created_at": "2026-11-11T23:35:53.158093+00:00",
+  "runtime": {
+    "actual_backend": "rocm",
+    "actual_device": "cuda:0",
+    "hip_version": "7.1.25424",
+    "torch_version": "2.10.0+rocm7.1",
+    "python_version": "3.13.5",
+    "device_name": "AMD Radeon Graphics",
+    "gcn_arch": "gfx1102",
+    "module_parameters": {
+      "t3": {
+        "gpu_parameters": 532405248,
+        "non_gpu_parameters": 0
+      },
+      "s3gen": {
+        "gpu_parameters": 263933767,
+        "non_gpu_parameters": 0
+      },
+      "ve": {
+        "gpu_parameters": 1423618,
+        "non_gpu_parameters": 0
+      }
+    },
+    "forward_evidence": {
+      "s3gen": {
+        "gpu_tensor_seen": true,
+        "device": "cuda:0",
+        "evidence": "CUDA output tensor from parameterized module forward",
+        "dtype": "torch.float32"
+      },
+      "ve": {
+        "gpu_tensor_seen": true,
+        "device": "cuda:0",
+        "evidence": "CUDA output tensor from parameterized module forward",
+        "dtype": "torch.float32"
+      },
+      "t3": {
+        "gpu_tensor_seen": true,
+        "device": "cuda:0",
+        "evidence": "CUDA output tensor from parameterized module forward",
+        "dtype": "torch.float32"
+      }
+    },
+    "cpu_fallback": false,
+    "peak_gpu_allocated_bytes": 3768952320,
+    "gpu_allocator_budget_bytes": 17163091968,
+    "initial_free_gpu_bytes": 17106468864,
+    "gpu_headroom_bytes": 0,
+    "hardware": {
+      "pci_device": "0000:2d:00.0",
+      "vendor": "0x1002",
+      "device": "0x7480",
+      "busy_percent": 9
+    },
+    "initial_gpu_busy_limit_percent": null,
+    "seed": 731,
+    "cpu_threads": 6,
+    "model_dir": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/english",
+    "chatterbox_source": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/overlay/chatterbox/__init__.py",
+    "overlay": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/overlay",
+    "engine_source": "/usr/lib/plagues-voice-studio/_internal/rocm_source/chatterbox_studio/engine.py",
+    "engine_source_sha256": "c8f8b760d731d0272c534894de82bddc817e81d87c8d280bc3626f7f195b2ac6",
+    "fft_compatibility": {
+      "method": "direct_dft16_fold",
+      "scope": "s3gen.mel2wav instance _stft/_istft only",
+      "n_fft": 16,
+      "hop_len": 4,
+      "center": true,
+      "pad_mode": "reflect",
+      "onesided": true,
+      "normalized": false,
+      "magnitude_max": 100
+    },
+    "reference_conditioning_used": true,
+    "reference_fft_compatibility": {
+      "method": "thread_local_direct_reference_dft",
+      "scope": "GPU STFT/RFFT/complex magnitude inside this instance.prepare_conditionals",
+      "supported_rfft_sizes": [
+        16,
+        400,
+        512,
+        1920
+      ],
+      "supported_stft": {
+        "16": {
+          "hop": 4,
+          "center": true
+        },
+        "400": {
+          "hop": 160,
+          "center": true
+        },
+        "1920": {
+          "hop": 480,
+          "center": false
+        }
+      },
+      "cpu_fallback": false,
+      "counters": {
+        "prepare_calls": 1,
+        "prepare_completed": 1,
+        "prepare_failures": 0,
+        "stft_replaced": 3,
+        "rfft_replaced": 1,
+        "cpu_fft_forwarded": 0,
+        "unsupported_fft_calls": 0,
+        "complex_abs_replaced": 3
+      },
+      "cache": {
+        "cpu_constant_bytes": 32913664,
+        "device_constant_bytes": 16456832,
+        "cpu_limit_bytes": 41943040,
+        "device_limit_bytes": 67108864,
+        "resident_sizes": [
+          400,
+          512,
+          1920
+        ],
+        "device_entries": 3
+      }
+    },
+    "parent_death_guard": {
+      "signal": "SIGTERM",
+      "parent_pid": 954736,
+      "scope": "owned Linux ROCm child only"
+    },
+    "dsp_evidence": {
+      "_stft": {
+        "device": "cuda:0",
+        "gpu_outputs": 2,
+        "dtype": "torch.float32",
+        "calls": 1
+      },
+      "_istft": {
+        "device": "cuda:0",
+        "gpu_outputs": 1,
+        "dtype": "torch.float32",
+        "calls": 1
+      }
+    },
+    "convolution_compatibility": {
+      "torch_cudnn_enabled": false,
+      "backend": "native_gpu_convolution",
+      "scope": "ROCm child only; CUDA/HIP tensors and GPU model parameters retained"
+    },
+    "proof_scope": "HIP backend, GPU module parameters and CUDA output tensors observed; CPU preprocessing/watermarking remains.",
+    "sampled_group_peak_rss_bytes": 5367042048,
+    "ram_budget_bytes": null,
+    "timeout_seconds": 300,
+    "diagnostics": "/home/kaotickj/.local/share/plagues-book-reader/benchmarks/reader-20261111T233446Z/.pvs-rocm-diagnostics/4b7570ff5b5848f59ebf0799f4a5f814",
+    "reference_sha256": "48813b5ba065600e198ef52d873b06cbafa0756aa066764c74dd3d256feccce9"
+  }
+}

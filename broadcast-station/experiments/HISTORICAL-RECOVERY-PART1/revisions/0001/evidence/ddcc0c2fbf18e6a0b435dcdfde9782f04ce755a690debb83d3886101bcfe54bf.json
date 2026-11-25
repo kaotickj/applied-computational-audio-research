@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0052-the-commonwealth-ain-t-got-no-love.mp3",
+  "source_sha256": "fd604bfe33fb11b53ad18f0aeaf7106b20a95d864f873f3f448a94348ec0c291",
+  "title": "The Commonwealth Ain't Got No Love",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "The Commonwealth ain't got no love for me. The Commonwealth ain't got no love for me. I lost my home in the fire. and my friends to history. I woke up beneath the ruin with the hole blown away. Found out the hard way, baby, there ain't no yesterday. The commonwealth ain't got no love, no mercy and no grace. Every road I walk down, somebody's trying to take my place. Raiders on the highway, mutants in the stream. Sits walking among us and nobody's got enough to eat. Death claws in the subway, goes beneath the ground. Every time I think I'm saved, something else comes crawling around. The Commonwealth ain't got no love, no mercy and no grace. Every road I walk down, somebody's trying to take my place. I built myself a little house out beside the lake. Found myself a quiet corner, thought I could finally get a break. I had a bed and a fireplace, a roof above my head. Then some damn robot showed up before I even gone to bed. He said, another settlement needs your rain. I said, hell no. He said, General. I said, don't you start with me. He said, they got raiders at the door. I said, they'll have to wait. He said, but General, they're counting on you. I said, cards were worth it's half past eight. I thought I left the old world when the bombs came falling down. But everywhere I turn, baby, somebody needs me now. I fixed the water pump. I cleared the raters out. I built a wall around the place. Then Preston came about. But Commonwealth ain't got no love, no mercy, and no grace. Every road I walk down, somebody's trying to take my place. But Commonwealth ain't got no love, but it sure knows my name. Every time I sit down for a minute, somebody's calling me again. So I packed up my rifle and I headed down the road. I said, I'm done saving everybody. I'm carrying my own load. Then I heard that familiar voice calling from behind. General, there's another settlement. I said, Preston, you read my mind. The Commonwealth, they ain't got no love, no mercy, and no grace. Every road I walk down, somebody's trying to take my place. The commonwealth ain't got no love, and I guess that's just fine. Because if the world's gonna end tomorrow, they're gonna make sure I work both times. The Commonwealth ain't got no love for me. The press and sure do. General.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T02:44:02.154783+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/fd604bfe33fb11b53ad18f0aeaf7106b20a95d864f873f3f448a94348ec0c291/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/fd604bfe33fb11b53ad18f0aeaf7106b20a95d864f873f3f448a94348ec0c291/vocals-cache/241c6fa4a433671315c2d5b6a7b99c5cdf631d420745de4a8d46839e50954794/vocals.wav",
+  "decoded_duration": 420.8326875,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/fd604bfe33fb11b53ad18f0aeaf7106b20a95d864f873f3f448a94348ec0c291/vocals-cache/241c6fa4a433671315c2d5b6a7b99c5cdf631d420745de4a8d46839e50954794/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/fd604bfe33fb11b53ad18f0aeaf7106b20a95d864f873f3f448a94348ec0c291/runs/70894fc2d8f84d8aa46f0fcce4e6bd6d/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "fd604bfe33fb11b53ad18f0aeaf7106b20a95d864f873f3f448a94348ec0c291",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "f82818c710971943c13a7db71a69ed47204b884e85e34e77702839583b662ac2",
+    "duration": 420.8326875,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/fd604bfe33fb11b53ad18f0aeaf7106b20a95d864f873f3f448a94348ec0c291/vocals-cache/241c6fa4a433671315c2d5b6a7b99c5cdf631d420745de4a8d46839e50954794/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 420.8326875,
+      "text": "The Commonwealth ain't got no love for me. The Commonwealth ain't got no love for me. I lost my home in the fire. and my friends to history. I woke up beneath the ruin with the hole blown away. Found out the hard way, baby, there ain't no yesterday. The commonwealth ain't got no love, no mercy and no grace. Every road I walk down, somebody's trying to take my place. Raiders on the highway, mutants in the stream. Sits walking among us and nobody's got enough to eat. Death claws in the subway, goes beneath the ground. Every time I think I'm saved, something else comes crawling around. The Commonwealth ain't got no love, no mercy and no grace. Every road I walk down, somebody's trying to take my place. I built myself a little house out beside the lake. Found myself a quiet corner, thought I could finally get a break. I had a bed and a fireplace, a roof above my head. Then some damn robot showed up before I even gone to bed. He said, another settlement needs your rain. I said, hell no. He said, General. I said, don't you start with me. He said, they got raiders at the door. I said, they'll have to wait. He said, but General, they're counting on you. I said, cards were worth it's half past eight. I thought I left the old world when the bombs came falling down. But everywhere I turn, baby, somebody needs me now. I fixed the water pump. I cleared the raters out. I built a wall around the place. Then Preston came about. But Commonwealth ain't got no love, no mercy, and no grace. Every road I walk down, somebody's trying to take my place. But Commonwealth ain't got no love, but it sure knows my name. Every time I sit down for a minute, somebody's calling me again. So I packed up my rifle and I headed down the road. I said, I'm done saving everybody. I'm carrying my own load. Then I heard that familiar voice calling from behind. General, there's another settlement. I said, Preston, you read my mind. The Commonwealth, they ain't got no love, no mercy, and no grace. Every road I walk down, somebody's trying to take my place. The commonwealth ain't got no love, and I guess that's just fine. Because if the world's gonna end tomorrow, they're gonna make sure I work both times. The Commonwealth ain't got no love for me. The press and sure do. General.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 420.8326875,
+      "text": "The Commonwealth ain't got no love for me. The Commonwealth ain't got no love for me. I lost my home in the fire. and my friends to history. I woke up beneath the ruin with the hole blown away. Found out the hard way, baby, there ain't no yesterday. The commonwealth ain't got no love, no mercy and no grace. Every road I walk down, somebody's trying to take my place. Raiders on the highway, mutants in the stream. Sits walking among us and nobody's got enough to eat. Death claws in the subway, goes beneath the ground. Every time I think I'm saved, something else comes crawling around. The Commonwealth ain't got no love, no mercy and no grace. Every road I walk down, somebody's trying to take my place. I built myself a little house out beside the lake. Found myself a quiet corner, thought I could finally get a break. I had a bed and a fireplace, a roof above my head. Then some damn robot showed up before I even gone to bed. He said, another settlement needs your rain. I said, hell no. He said, General. I said, don't you start with me. He said, they got raiders at the door. I said, they'll have to wait. He said, but General, they're counting on you. I said, cards were worth it's half past eight. I thought I left the old world when the bombs came falling down. But everywhere I turn, baby, somebody needs me now. I fixed the water pump. I cleared the raters out. I built a wall around the place. Then Preston came about. But Commonwealth ain't got no love, no mercy, and no grace. Every road I walk down, somebody's trying to take my place. But Commonwealth ain't got no love, but it sure knows my name. Every time I sit down for a minute, somebody's calling me again. So I packed up my rifle and I headed down the road. I said, I'm done saving everybody. I'm carrying my own load. Then I heard that familiar voice calling from behind. General, there's another settlement. I said, Preston, you read my mind. The Commonwealth, they ain't got no love, no mercy, and no grace. Every road I walk down, somebody's trying to take my place. The commonwealth ain't got no love, and I guess that's just fine. Because if the world's gonna end tomorrow, they're gonna make sure I work both times. The Commonwealth ain't got no love for me. The press and sure do. General.",
+      "raw_text": "The Commonwealth ain't got no love for me. The Commonwealth ain't got no love for me. I lost my home in the fire. and my friends to history. I woke up beneath the ruin with the hole blown away. Found out the hard way, baby, there ain't no yesterday. The commonwealth ain't got no love, no mercy and no grace. Every road I walk down, somebody's trying to take my place. Raiders on the highway, mutants in the stream. Sits walking among us and nobody's got enough to eat. Death claws in the subway, goes beneath the ground. Every time I think I'm saved, something else comes crawling around. The Commonwealth ain't got no love, no mercy and no grace. Every road I walk down, somebody's trying to take my place. I built myself a little house out beside the lake. Found myself a quiet corner, thought I could finally get a break. I had a bed and a fireplace, a roof above my head. Then some damn robot showed up before I even gone to bed. He said, another settlement needs your rain. I said, hell no. He said, General. I said, don't you start with me. He said, they got raiders at the door. I said, they'll have to wait. He said, but General, they're counting on you. I said, cards were worth it's half past eight. I thought I left the old world when the bombs came falling down. But everywhere I turn, baby, somebody needs me now. I fixed the water pump. I cleared the raters out. I built a wall around the place. Then Preston came about. But Commonwealth ain't got no love, no mercy, and no grace. Every road I walk down, somebody's trying to take my place. But Commonwealth ain't got no love, but it sure knows my name. Every time I sit down for a minute, somebody's calling me again. So I packed up my rifle and I headed down the road. I said, I'm done saving everybody. I'm carrying my own load. Then I heard that familiar voice calling from behind. General, there's another settlement. I said, Preston, you read my mind. The Commonwealth, they ain't got no love, no mercy, and no grace. Every road I walk down, somebody's trying to take my place. The commonwealth ain't got no love, and I guess that's just fine. Because if the world's gonna end tomorrow, they're gonna make sure I work both times. The Commonwealth ain't got no love for me. The press and sure do. General.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

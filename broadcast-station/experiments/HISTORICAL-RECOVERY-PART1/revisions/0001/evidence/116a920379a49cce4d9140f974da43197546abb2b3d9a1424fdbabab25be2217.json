@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0025-hattie-boggs-bottlecap-prayer.mp3",
+  "source_sha256": "6b26c06215e92c3dde6c4ca874aa9656c355b5c2333a601fadf06b3bedceaa1f",
+  "title": "Bottlecap Prayer",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "I'm sorry. I laid three caps on the table, set my whiskey by the light. Laid three caps on the table, said, Lord, get me through tonight. Thank you. I ain't asking for a mansion. I ain't asking to be spared. Just give me enough tomorrow to prove somebody cared. This is my bottle cap thread. All I got and all I own, my bottle of hell prayer from a woman who's been too long alone. If heaven still takes payment, take these three and hear me there. I ain't got much left to offer. Just this bottle cap, Fred. I prayed once for a good man, and I learned to pray for sins. Prayed once for a warm bed. Now I settle for offense. Every blessing costs you something. Every promise leaves a scar. Thank you. So I quit asking for forever. Just get me through where we are. This is my bottle cap friend. All I got and all I own. My bottle cap friend from a woman who's made peace with being grown. And heaven still takes. Take these three and meet me there. I ain't asking for a miracle. Just as bottle cap press. Maybe nobody's listening. Maybe nobody ever was. But saying it out loud still does a little something for us. This is my bottle cap prayer for the hungry and the warm. My bottle cap prayer for everybody still waking up each morning. \"Tomorrow Comes Empty\" is a song by the American singer-songwriter, John Prine. The lyrics you've shared seem to be a fragment of a song, possibly from his album \"Bottle It In.\" However, the specific song title and lyrics you've provided might not be complete or accurate without the full context of the album or the song itself. If you could provide more details or clarify the context, I'd be happy to help!",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T08:22:16.428379+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/6b26c06215e92c3dde6c4ca874aa9656c355b5c2333a601fadf06b3bedceaa1f/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/6b26c06215e92c3dde6c4ca874aa9656c355b5c2333a601fadf06b3bedceaa1f/vocals-cache/810a465e81b966c38727666776057f58802a4efa141b41bab2b41918b27797a2/vocals.wav",
+  "decoded_duration": 354.1420625,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/6b26c06215e92c3dde6c4ca874aa9656c355b5c2333a601fadf06b3bedceaa1f/vocals-cache/810a465e81b966c38727666776057f58802a4efa141b41bab2b41918b27797a2/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/6b26c06215e92c3dde6c4ca874aa9656c355b5c2333a601fadf06b3bedceaa1f/runs/4194083824ab4a35b31926df51b4a084/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "6b26c06215e92c3dde6c4ca874aa9656c355b5c2333a601fadf06b3bedceaa1f",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "e2a7e665676c84a32bdf3c7f9c6a55978d9f7fb79c22b65b47ef88fa95dffca1",
+    "duration": 354.1420625,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/6b26c06215e92c3dde6c4ca874aa9656c355b5c2333a601fadf06b3bedceaa1f/vocals-cache/810a465e81b966c38727666776057f58802a4efa141b41bab2b41918b27797a2/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 354.1420625,
+      "text": "I'm sorry. I laid three caps on the table, set my whiskey by the light. Laid three caps on the table, said, Lord, get me through tonight. Thank you. I ain't asking for a mansion. I ain't asking to be spared. Just give me enough tomorrow to prove somebody cared. This is my bottle cap thread. All I got and all I own, my bottle of hell prayer from a woman who's been too long alone. If heaven still takes payment, take these three and hear me there. I ain't got much left to offer. Just this bottle cap, Fred. I prayed once for a good man, and I learned to pray for sins. Prayed once for a warm bed. Now I settle for offense. Every blessing costs you something. Every promise leaves a scar. Thank you. So I quit asking for forever. Just get me through where we are. This is my bottle cap friend. All I got and all I own. My bottle cap friend from a woman who's made peace with being grown. And heaven still takes. Take these three and meet me there. I ain't asking for a miracle. Just as bottle cap press. Maybe nobody's listening. Maybe nobody ever was. But saying it out loud still does a little something for us. This is my bottle cap prayer for the hungry and the warm. My bottle cap prayer for everybody still waking up each morning. \"Tomorrow Comes Empty\" is a song by the American singer-songwriter, John Prine. The lyrics you've shared seem to be a fragment of a song, possibly from his album \"Bottle It In.\" However, the specific song title and lyrics you've provided might not be complete or accurate without the full context of the album or the song itself. If you could provide more details or clarify the context, I'd be happy to help!",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 354.1420625,
+      "text": "I'm sorry. I laid three caps on the table, set my whiskey by the light. Laid three caps on the table, said, Lord, get me through tonight. Thank you. I ain't asking for a mansion. I ain't asking to be spared. Just give me enough tomorrow to prove somebody cared. This is my bottle cap thread. All I got and all I own, my bottle of hell prayer from a woman who's been too long alone. If heaven still takes payment, take these three and hear me there. I ain't got much left to offer. Just this bottle cap, Fred. I prayed once for a good man, and I learned to pray for sins. Prayed once for a warm bed. Now I settle for offense. Every blessing costs you something. Every promise leaves a scar. Thank you. So I quit asking for forever. Just get me through where we are. This is my bottle cap friend. All I got and all I own. My bottle cap friend from a woman who's made peace with being grown. And heaven still takes. Take these three and meet me there. I ain't asking for a miracle. Just as bottle cap press. Maybe nobody's listening. Maybe nobody ever was. But saying it out loud still does a little something for us. This is my bottle cap prayer for the hungry and the warm. My bottle cap prayer for everybody still waking up each morning. \"Tomorrow Comes Empty\" is a song by the American singer-songwriter, John Prine. The lyrics you've shared seem to be a fragment of a song, possibly from his album \"Bottle It In.\" However, the specific song title and lyrics you've provided might not be complete or accurate without the full context of the album or the song itself. If you could provide more details or clarify the context, I'd be happy to help!",
+      "raw_text": "I'm sorry. I laid three caps on the table, set my whiskey by the light. Laid three caps on the table, said, Lord, get me through tonight. Thank you. I ain't asking for a mansion. I ain't asking to be spared. Just give me enough tomorrow to prove somebody cared. This is my bottle cap thread. All I got and all I own, my bottle of hell prayer from a woman who's been too long alone. If heaven still takes payment, take these three and hear me there. I ain't got much left to offer. Just this bottle cap, Fred. I prayed once for a good man, and I learned to pray for sins. Prayed once for a warm bed. Now I settle for offense. Every blessing costs you something. Every promise leaves a scar. Thank you. So I quit asking for forever. Just get me through where we are. This is my bottle cap friend. All I got and all I own. My bottle cap friend from a woman who's made peace with being grown. And heaven still takes. Take these three and meet me there. I ain't asking for a miracle. Just as bottle cap press. Maybe nobody's listening. Maybe nobody ever was. But saying it out loud still does a little something for us. This is my bottle cap prayer for the hungry and the warm. My bottle cap prayer for everybody still waking up each morning. \"Tomorrow Comes Empty\" is a song by the American singer-songwriter, John Prine. The lyrics you've shared seem to be a fragment of a song, possibly from his album \"Bottle It In.\" However, the specific song title and lyrics you've provided might not be complete or accurate without the full context of the album or the song itself. If you could provide more details or clarify the context, I'd be happy to help!",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

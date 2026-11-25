@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0014-nuka-cola-woman.mp3",
+  "source_sha256": "efdcfed5c7dffa8e398c3e36179f559fb712908a55226115e42d23c3334c88bb",
+  "title": "Nuka-Cola Woman",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "She got a red head. She got a bottle in her hand. She's got red hair and a bottle in her hand. She drinks Nuka-Cola like a woman drinks a man. She's my Nuka-Cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. Quantum in her handbag, cherry on her lips. When she starts talking trouble, I better watch those fingertips. She's got a smile like sunshine. Thank you. And a temple like a stone. When that woman says she loves you, you better check your armor for holes. She's my new Coca-Cola woman, sweetest thing I've ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. I asked her where she's going. She said, anywhere but here. I said, can I come with you? She said, buy me another beer. I said, baby, I got three caps. She said, well, that ain't enough. I said, darling, you're expensive. She said, honey, that's my chong. She's got a bottle in her left hand. Switchblade in the right. She'll kiss you in the morning and rob you by midnight. She's my Nuka-Cola woman, sweetest thing I ever knows. She'll steal your heart and your bottle caps, then she'll leave you all alone. I woke up in an alley with a headache and a note. It said, thanks for all the bottle caps, baby. Something about my coat. I don't know where she came from. I don't know where she went. But every time I hear that Nuka-Cola jingle, I remember every cap I spin. She's my new Coca-Cola woman, sweetest thing I've ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. Yeah, she's my new Capella woman. And I'm still over a beard. I'm sorry.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T08:08:53.572412+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/efdcfed5c7dffa8e398c3e36179f559fb712908a55226115e42d23c3334c88bb/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/efdcfed5c7dffa8e398c3e36179f559fb712908a55226115e42d23c3334c88bb/vocals-cache/adf98011c7a24da14b08ffde1853570877431c41a78d6b347a264c53cd5a54eb/vocals.wav",
+  "decoded_duration": 319.921625,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/efdcfed5c7dffa8e398c3e36179f559fb712908a55226115e42d23c3334c88bb/vocals-cache/adf98011c7a24da14b08ffde1853570877431c41a78d6b347a264c53cd5a54eb/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/efdcfed5c7dffa8e398c3e36179f559fb712908a55226115e42d23c3334c88bb/runs/04ee46a791854a2bbe2e1e622948e24d/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "efdcfed5c7dffa8e398c3e36179f559fb712908a55226115e42d23c3334c88bb",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "2e28e3d2787e7a95a51f0acd959f74ab6f6feb2f36d6ef68f6e83d74588e63a5",
+    "duration": 319.921625,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/efdcfed5c7dffa8e398c3e36179f559fb712908a55226115e42d23c3334c88bb/vocals-cache/adf98011c7a24da14b08ffde1853570877431c41a78d6b347a264c53cd5a54eb/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 319.921625,
+      "text": "She got a red head. She got a bottle in her hand. She's got red hair and a bottle in her hand. She drinks Nuka-Cola like a woman drinks a man. She's my Nuka-Cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. Quantum in her handbag, cherry on her lips. When she starts talking trouble, I better watch those fingertips. She's got a smile like sunshine. Thank you. And a temple like a stone. When that woman says she loves you, you better check your armor for holes. She's my new Coca-Cola woman, sweetest thing I've ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. I asked her where she's going. She said, anywhere but here. I said, can I come with you? She said, buy me another beer. I said, baby, I got three caps. She said, well, that ain't enough. I said, darling, you're expensive. She said, honey, that's my chong. She's got a bottle in her left hand. Switchblade in the right. She'll kiss you in the morning and rob you by midnight. She's my Nuka-Cola woman, sweetest thing I ever knows. She'll steal your heart and your bottle caps, then she'll leave you all alone. I woke up in an alley with a headache and a note. It said, thanks for all the bottle caps, baby. Something about my coat. I don't know where she came from. I don't know where she went. But every time I hear that Nuka-Cola jingle, I remember every cap I spin. She's my new Coca-Cola woman, sweetest thing I've ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. Yeah, she's my new Capella woman. And I'm still over a beard. I'm sorry.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 319.921625,
+      "text": "She got a red head. She got a bottle in her hand. She's got red hair and a bottle in her hand. She drinks Nuka-Cola like a woman drinks a man. She's my Nuka-Cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. Quantum in her handbag, cherry on her lips. When she starts talking trouble, I better watch those fingertips. She's got a smile like sunshine. Thank you. And a temple like a stone. When that woman says she loves you, you better check your armor for holes. She's my new Coca-Cola woman, sweetest thing I've ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. I asked her where she's going. She said, anywhere but here. I said, can I come with you? She said, buy me another beer. I said, baby, I got three caps. She said, well, that ain't enough. I said, darling, you're expensive. She said, honey, that's my chong. She's got a bottle in her left hand. Switchblade in the right. She'll kiss you in the morning and rob you by midnight. She's my Nuka-Cola woman, sweetest thing I ever knows. She'll steal your heart and your bottle caps, then she'll leave you all alone. I woke up in an alley with a headache and a note. It said, thanks for all the bottle caps, baby. Something about my coat. I don't know where she came from. I don't know where she went. But every time I hear that Nuka-Cola jingle, I remember every cap I spin. She's my new Coca-Cola woman, sweetest thing I've ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. Yeah, she's my new Capella woman. And I'm still over a beard. I'm sorry.",
+      "raw_text": "She got a red head. She got a bottle in her hand. She's got red hair and a bottle in her hand. She drinks Nuka-Cola like a woman drinks a man. She's my Nuka-Cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. Quantum in her handbag, cherry on her lips. When she starts talking trouble, I better watch those fingertips. She's got a smile like sunshine. Thank you. And a temple like a stone. When that woman says she loves you, you better check your armor for holes. She's my new Coca-Cola woman, sweetest thing I've ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. I asked her where she's going. She said, anywhere but here. I said, can I come with you? She said, buy me another beer. I said, baby, I got three caps. She said, well, that ain't enough. I said, darling, you're expensive. She said, honey, that's my chong. She's got a bottle in her left hand. Switchblade in the right. She'll kiss you in the morning and rob you by midnight. She's my Nuka-Cola woman, sweetest thing I ever knows. She'll steal your heart and your bottle caps, then she'll leave you all alone. I woke up in an alley with a headache and a note. It said, thanks for all the bottle caps, baby. Something about my coat. I don't know where she came from. I don't know where she went. But every time I hear that Nuka-Cola jingle, I remember every cap I spin. She's my new Coca-Cola woman, sweetest thing I've ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. Yeah, she's my new Capella woman. And I'm still over a beard. I'm sorry.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

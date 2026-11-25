@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0064-tin-can-whiskey.mp3",
+  "source_sha256": "7137943d809c6bcf866a63f7364d192598ab4ffb1bef8ad9701b1a6e31f9aba3",
+  "title": "Tin Can Whiskey",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "I woke up for blue days with a bottle and a busted frame. Dog meat found me by the chimney, tail like a flag in the rain. I said, boy, we got a long road. He just looked like he already knew. Pass a church with a broken door and a sky that wouldn't turn blue. So I pour one for the doors I keep, for the bones and the dirt out east. And I laughed at the rotten rust, cause it's hell, but it's still us. Ten can of whiskey, keep me moving. Jin can be scared. Keep me human. The world goes black. And the ground gives away. Pull me one more. I'll find my way. Piper talked fast in Diamond City Like the truth was a prize to steal Nick said, kid, I've seen worse than this With a heart that still knows what's real Kate said, I fight for the moment Preston said there's people in need. And I held that glass like a promise to the wreckage I still believe. So I poured one for the road I chose, for the ones I lost and the ones I know. And I stare down that cold hard fact. The dead don't call, but they still come back. Ten can't be seen. Keep me moving. Ten can't be scared. Keep me human. And the world goes black. And the ground gives way For me one more I'll find my way There's a shack by the river bend Where the lantern leans in the wind You can hear the old world creek And the floorboards under your feet. If you find me there at last, don't ask why my hands still shake. Just set that bottle on the table and let the poor machine break. Chin can whistle. Keep me moving. Ten can be escaped. Keep me young. If the world goes back and the grind down gives way, pour me one more. I'll find my way. Dog meat at my side, ash in my throat. Still I sing, still I go.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T02:57:42.758580+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/7137943d809c6bcf866a63f7364d192598ab4ffb1bef8ad9701b1a6e31f9aba3/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/7137943d809c6bcf866a63f7364d192598ab4ffb1bef8ad9701b1a6e31f9aba3/vocals-cache/2f5eeb6f312bc566d5eb3d799a0e1c2e2ac5c0677b083b7d6c16e841f0a0290c/vocals.wav",
+  "decoded_duration": 319.5298125,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/7137943d809c6bcf866a63f7364d192598ab4ffb1bef8ad9701b1a6e31f9aba3/vocals-cache/2f5eeb6f312bc566d5eb3d799a0e1c2e2ac5c0677b083b7d6c16e841f0a0290c/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/7137943d809c6bcf866a63f7364d192598ab4ffb1bef8ad9701b1a6e31f9aba3/runs/cd093dc51770488e8782098d46e74cc4/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "7137943d809c6bcf866a63f7364d192598ab4ffb1bef8ad9701b1a6e31f9aba3",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "dcb1663e463965c777fb4d2f792e3b87f7bc9f9e239aba8efe0945875ee9c742",
+    "duration": 319.5298125,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/7137943d809c6bcf866a63f7364d192598ab4ffb1bef8ad9701b1a6e31f9aba3/vocals-cache/2f5eeb6f312bc566d5eb3d799a0e1c2e2ac5c0677b083b7d6c16e841f0a0290c/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 319.5298125,
+      "text": "I woke up for blue days with a bottle and a busted frame. Dog meat found me by the chimney, tail like a flag in the rain. I said, boy, we got a long road. He just looked like he already knew. Pass a church with a broken door and a sky that wouldn't turn blue. So I pour one for the doors I keep, for the bones and the dirt out east. And I laughed at the rotten rust, cause it's hell, but it's still us. Ten can of whiskey, keep me moving. Jin can be scared. Keep me human. The world goes black. And the ground gives away. Pull me one more. I'll find my way. Piper talked fast in Diamond City Like the truth was a prize to steal Nick said, kid, I've seen worse than this With a heart that still knows what's real Kate said, I fight for the moment Preston said there's people in need. And I held that glass like a promise to the wreckage I still believe. So I poured one for the road I chose, for the ones I lost and the ones I know. And I stare down that cold hard fact. The dead don't call, but they still come back. Ten can't be seen. Keep me moving. Ten can't be scared. Keep me human. And the world goes black. And the ground gives way For me one more I'll find my way There's a shack by the river bend Where the lantern leans in the wind You can hear the old world creek And the floorboards under your feet. If you find me there at last, don't ask why my hands still shake. Just set that bottle on the table and let the poor machine break. Chin can whistle. Keep me moving. Ten can be escaped. Keep me young. If the world goes back and the grind down gives way, pour me one more. I'll find my way. Dog meat at my side, ash in my throat. Still I sing, still I go.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 319.5298125,
+      "text": "I woke up for blue days with a bottle and a busted frame. Dog meat found me by the chimney, tail like a flag in the rain. I said, boy, we got a long road. He just looked like he already knew. Pass a church with a broken door and a sky that wouldn't turn blue. So I pour one for the doors I keep, for the bones and the dirt out east. And I laughed at the rotten rust, cause it's hell, but it's still us. Ten can of whiskey, keep me moving. Jin can be scared. Keep me human. The world goes black. And the ground gives away. Pull me one more. I'll find my way. Piper talked fast in Diamond City Like the truth was a prize to steal Nick said, kid, I've seen worse than this With a heart that still knows what's real Kate said, I fight for the moment Preston said there's people in need. And I held that glass like a promise to the wreckage I still believe. So I poured one for the road I chose, for the ones I lost and the ones I know. And I stare down that cold hard fact. The dead don't call, but they still come back. Ten can't be seen. Keep me moving. Ten can't be scared. Keep me human. And the world goes black. And the ground gives way For me one more I'll find my way There's a shack by the river bend Where the lantern leans in the wind You can hear the old world creek And the floorboards under your feet. If you find me there at last, don't ask why my hands still shake. Just set that bottle on the table and let the poor machine break. Chin can whistle. Keep me moving. Ten can be escaped. Keep me young. If the world goes back and the grind down gives way, pour me one more. I'll find my way. Dog meat at my side, ash in my throat. Still I sing, still I go.",
+      "raw_text": "I woke up for blue days with a bottle and a busted frame. Dog meat found me by the chimney, tail like a flag in the rain. I said, boy, we got a long road. He just looked like he already knew. Pass a church with a broken door and a sky that wouldn't turn blue. So I pour one for the doors I keep, for the bones and the dirt out east. And I laughed at the rotten rust, cause it's hell, but it's still us. Ten can of whiskey, keep me moving. Jin can be scared. Keep me human. The world goes black. And the ground gives away. Pull me one more. I'll find my way. Piper talked fast in Diamond City Like the truth was a prize to steal Nick said, kid, I've seen worse than this With a heart that still knows what's real Kate said, I fight for the moment Preston said there's people in need. And I held that glass like a promise to the wreckage I still believe. So I poured one for the road I chose, for the ones I lost and the ones I know. And I stare down that cold hard fact. The dead don't call, but they still come back. Ten can't be seen. Keep me moving. Ten can't be scared. Keep me human. And the world goes black. And the ground gives way For me one more I'll find my way There's a shack by the river bend Where the lantern leans in the wind You can hear the old world creek And the floorboards under your feet. If you find me there at last, don't ask why my hands still shake. Just set that bottle on the table and let the poor machine break. Chin can whistle. Keep me moving. Ten can be escaped. Keep me young. If the world goes back and the grind down gives way, pour me one more. I'll find my way. Dog meat at my side, ash in my throat. Still I sing, still I go.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}

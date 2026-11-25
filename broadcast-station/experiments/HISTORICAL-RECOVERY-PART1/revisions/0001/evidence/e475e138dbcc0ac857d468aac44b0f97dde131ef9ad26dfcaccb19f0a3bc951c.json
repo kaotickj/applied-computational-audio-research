@@ -1,0 +1,137 @@
+{
+  "checkpoint": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+  "checkpoint_sha256": "488fd4f16de84438ffc945334278c1b9fb9b7159a806c1080b16111a958c945d",
+  "device": "cpu",
+  "vocabulary": [
+    "-",
+    "|",
+    "E",
+    "T",
+    "A",
+    "O",
+    "N",
+    "I",
+    "H",
+    "S",
+    "R",
+    "D",
+    "L",
+    "U",
+    "M",
+    "W",
+    "C",
+    "F",
+    "G",
+    "Y",
+    "P",
+    "B",
+    "V",
+    "K",
+    "'",
+    "X",
+    "J",
+    "Q",
+    "Z"
+  ],
+  "torch_version": "2.10.0+rocm7.1",
+  "torchaudio_version": "2.10.0+rocm7.1",
+  "results": [
+    {
+      "audio": "synthetic_speech",
+      "duration": 2.845,
+      "frames": 142,
+      "greedy_transcript": "THE LITTLE DOG LULKED SLOWLY THROUGH THE GARDEN ",
+      "blank_probability": 0.4749031662940979,
+      "candidates": [
+        {
+          "candidate": "correct",
+          "text": "The little dog walked slowly through the garden",
+          "tokens": 47,
+          "ctc_loss": 53.30752182006836,
+          "loss_per_frame": 0.375405083239918
+        },
+        {
+          "candidate": "substitution",
+          "text": "The little cat walked slowly through the garden",
+          "tokens": 47,
+          "ctc_loss": 87.70609283447266,
+          "loss_per_frame": 0.6176485410878356
+        },
+        {
+          "candidate": "insertion",
+          "text": "The little brown dog walked slowly through the garden",
+          "tokens": 53,
+          "ctc_loss": 145.44537353515625,
+          "loss_per_frame": 1.024263193909551
+        },
+        {
+          "candidate": "deletion",
+          "text": "The little dog walked through the garden",
+          "tokens": 40,
+          "ctc_loss": 146.57533264160156,
+          "loss_per_frame": 1.0322206524056448
+        },
+        {
+          "candidate": "incorrect",
+          "text": "Seven purple mountains floated high above the ocean",
+          "tokens": 51,
+          "ctc_loss": 502.9085693359375,
+          "loss_per_frame": 3.5416096432108275
+        },
+        {
+          "candidate": "empty",
+          "text": "",
+          "tokens": 0,
+          "ctc_loss": 663.733642578125,
+          "loss_per_frame": 4.674180581536092
+        }
+      ]
+    },
+    {
+      "audio": "absolute_silence",
+      "duration": 12.0,
+      "frames": 599,
+      "greedy_transcript": "",
+      "blank_probability": 0.7461369633674622,
+      "candidates": [
+        {
+          "candidate": "empty",
+          "text": "",
+          "tokens": 0,
+          "ctc_loss": 175.4148406982422,
+          "loss_per_frame": 0.29284614473830084
+        },
+        {
+          "candidate": "invented",
+          "text": "The little dog walked slowly through the garden",
+          "tokens": 47,
+          "ctc_loss": 226.2246856689453,
+          "loss_per_frame": 0.37767059377119416
+        }
+      ]
+    },
+    {
+      "audio": "instrumental",
+      "duration": 12.0,
+      "frames": 599,
+      "greedy_transcript": "A HA HANE HA HA  AN AN NOW TO LO GODBUT TUT TIRN IN TO ",
+      "blank_probability": 0.8462844491004944,
+      "candidates": [
+        {
+          "candidate": "invented",
+          "text": "The little dog walked slowly through the garden",
+          "tokens": 47,
+          "ctc_loss": 188.60565185546875,
+          "loss_per_frame": 0.31486753231296954
+        },
+        {
+          "candidate": "empty",
+          "text": "",
+          "tokens": 0,
+          "ctc_loss": 258.1741027832031,
+          "loss_per_frame": 0.4310085188367331
+        }
+      ]
+    }
+  ]
+}

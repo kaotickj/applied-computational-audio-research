@@ -1,0 +1,94 @@
+{
+  "source": "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/media-packs/goodneighbor/music/goodneighborblues-0106-the-things-that-fire-cannot-burn.mp3",
+  "source_sha256": "a9f744b7ae08e04606eca972c5510ad3574890a271a4e6f26d6a8a506fcd388a",
+  "title": "The Things That Fire Cannot Burn",
+  "mode": "align",
+  "instrumental": false,
+  "config": {
+    "backend": "qwen",
+    "review_device": "rocm",
+    "review_precision": "float32",
+    "review_gpu_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_python": "/opt/gnb-reading-voice/bin/python",
+    "align_python": "/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python",
+    "heart_model": "/home/kaotickj/Documents/Codex/2026-10-28/task-2/lyrics-experiment-20261029/models/HeartTranscriptor-oss/918f88917c17489c1f8dbae0165cd1019c4d5cd3",
+    "ctc_model": "/srv/ai/models/alignment/wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+    "shared_lock": "/run/lock/gnb-ai-gpu.lock",
+    "timeout_seconds": 480,
+    "vocal_alignment": true,
+    "vocal_recognition": true,
+    "handy_engine": "handy-voxtral-mini-3b",
+    "handy_executable": "/home/kaotickj/.local/bin/handy",
+    "handy_device_index": 0,
+    "handy_backend": "Vulkan0",
+    "vocal_timeout_seconds": 1800,
+    "vocal_python": "/home/kaotickj/Recovery-Batch-3/opt/gnb-lyrics-quality/bin/python",
+    "vocal_model": "/srv/ai/models/transcription/htdemucs",
+    "qwen_asr_model": "/srv/ai/models/transcription/qwen3-asr-0.6b",
+    "qwen_aligner_model": "/srv/ai/models/transcription/qwen3-forced-aligner-0.6b"
+  },
+  "local_lock": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review-model.lock",
+  "reference_text": "I'm sorry. Well, I watched my whole world burn, Lord. Never saw a single flame. Yeah, I watched my whole world burn. Never saw a single flame. Just an empty chair across my table. And a woman who forgot my name. I've shaken hands with devils. Lord, I call those devils friends. Yeah, I've shaken hands with devils. Even called those devils friends. They smile while they were cutting me. Let me bleed in the end. But there's some things fire can't bind. Some things time can't take away. Oh, there's some things fire can't bind. No matter what the devil say. You can take my home, break my heart, but you can't take my soul away. Well, time took my tomorrow. Left me yesterday instead. Yeah, time took my tomorrow. Left me yesterday instead. Took the faces of the ones I love. Left their voices in my head. I've been down upon my knees, Lord, with no strength enough to stand. Yeah, I've been down upon my knees with no strength enough to stand. But I crawled up from those ashes with a little mercy in my hands. Cause there's some things fire can't burn. Some things time can't break away. Yeah, there's some things fire can't burn. No matter what the devil say. You can take my home, break my heart. But you can't take my soul away. I ain't saying I'm a good man. Lord knows I've done my wrong. But I won't turn my wounds to weapons just because the hurt ran long. I won't lie because you lied to me. Won't turn bitter because you did me. I won't let the man who broke my heart decide the kind of man I live. When they lay me in that ground, Lord, don't you tell them I was strong. Know when they lay me in that ground, don't you tell them I was strong. Just tell them I kept on loving, even when the love was gone. There's something that's fire can't burn. Something's time can't take away. Lord, there's something's fire can't burn. No matter what the devil say, you can take these bones and turn them to dust. But my love ain't yours to take. Well, the fire gonna take what it can in the years. They gonna take the rest. But the mercy that I showed somebody, the promises I kept, and the love I left behind, they never belonged to the fire. And it never did.",
+  "reference_original": "",
+  "embedded": {
+    "checked_at": "2026-11-25T03:25:58.043455+00:00",
+    "kind": "no_embedded_lyrics",
+    "tags": {},
+    "sources": [],
+    "text": "",
+    "trusted": false,
+    "note": "Generated tags may be wrong. Edit/confirm text before alignment; no automatic approval."
+  },
+  "vocal_cache_dir": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/a9f744b7ae08e04606eca972c5510ad3574890a271a4e6f26d6a8a506fcd388a/vocals-cache",
+  "repeat_override": false,
+  "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/a9f744b7ae08e04606eca972c5510ad3574890a271a4e6f26d6a8a506fcd388a/vocals-cache/4f59c9ce7821691678457a2603c259a17e4734c5628e79d94b368023501bc94a/vocals.wav",
+  "decoded_duration": 444.2645,
+  "handy_input_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/a9f744b7ae08e04606eca972c5510ad3574890a271a4e6f26d6a8a506fcd388a/vocals-cache/4f59c9ce7821691678457a2603c259a17e4734c5628e79d94b368023501bc94a/vocals.wav",
+  "original_wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/a9f744b7ae08e04606eca972c5510ad3574890a271a4e6f26d6a8a506fcd388a/runs/dd854ce49da84c7fa5d1eb9937712ba8/audio.wav",
+  "vocal_preparation": {
+    "identity": {
+      "device": "cuda:0",
+      "version": "htdemucs-native-stereo-float-v2",
+      "source_sha256": "a9f744b7ae08e04606eca972c5510ad3574890a271a4e6f26d6a8a506fcd388a",
+      "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+      "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+    },
+    "wav_sha256": "bbd2e509b11cc1a0c571c48d6bc762272b21e13e7a0c5828fa55886590f7ed96",
+    "duration": 444.2645,
+    "sample_rate": 16000,
+    "channels": 1,
+    "original_offset_seconds": 0,
+    "device": "cuda:0",
+    "torch": "2.10.0+rocm7.1",
+    "hip": "7.1.25424",
+    "gpu_name": "AMD Radeon Graphics",
+    "gpu_peak_allocated_bytes": 650993152,
+    "wav": "/home/kaotickj/.local/share/plagues-broadcast-station-handy/hardware-test-1/lyrics-review/a9f744b7ae08e04606eca972c5510ad3574890a271a4e6f26d6a8a506fcd388a/vocals-cache/4f59c9ce7821691678457a2603c259a17e4734c5628e79d94b368023501bc94a/vocals.wav",
+    "cache_hit": false,
+    "model": "htdemucs",
+    "source_identity_preserved": true
+  },
+  "alignment_windows": [
+    {
+      "start": 0,
+      "end": 444.2645,
+      "text": "I'm sorry. Well, I watched my whole world burn, Lord. Never saw a single flame. Yeah, I watched my whole world burn. Never saw a single flame. Just an empty chair across my table. And a woman who forgot my name. I've shaken hands with devils. Lord, I call those devils friends. Yeah, I've shaken hands with devils. Even called those devils friends. They smile while they were cutting me. Let me bleed in the end. But there's some things fire can't bind. Some things time can't take away. Oh, there's some things fire can't bind. No matter what the devil say. You can take my home, break my heart, but you can't take my soul away. Well, time took my tomorrow. Left me yesterday instead. Yeah, time took my tomorrow. Left me yesterday instead. Took the faces of the ones I love. Left their voices in my head. I've been down upon my knees, Lord, with no strength enough to stand. Yeah, I've been down upon my knees with no strength enough to stand. But I crawled up from those ashes with a little mercy in my hands. Cause there's some things fire can't burn. Some things time can't break away. Yeah, there's some things fire can't burn. No matter what the devil say. You can take my home, break my heart. But you can't take my soul away. I ain't saying I'm a good man. Lord knows I've done my wrong. But I won't turn my wounds to weapons just because the hurt ran long. I won't lie because you lied to me. Won't turn bitter because you did me. I won't let the man who broke my heart decide the kind of man I live. When they lay me in that ground, Lord, don't you tell them I was strong. Know when they lay me in that ground, don't you tell them I was strong. Just tell them I kept on loving, even when the love was gone. There's something that's fire can't burn. Something's time can't take away. Lord, there's something's fire can't burn. No matter what the devil say, you can take these bones and turn them to dust. But my love ain't yours to take. Well, the fire gonna take what it can in the years. They gonna take the rest. But the mercy that I showed somebody, the promises I kept, and the love I left behind, they never belonged to the fire. And it never did.",
+      "evidence": {
+        "kind": "detector_candidate",
+        "source": "Whole-recording Handy transcript; no measured vocal boundaries."
+      }
+    }
+  ],
+  "alignment_source": "audio_only_asr_output",
+  "held_passages": [],
+  "recognition_regions": [
+    {
+      "start": 0,
+      "end": 444.2645,
+      "text": "I'm sorry. Well, I watched my whole world burn, Lord. Never saw a single flame. Yeah, I watched my whole world burn. Never saw a single flame. Just an empty chair across my table. And a woman who forgot my name. I've shaken hands with devils. Lord, I call those devils friends. Yeah, I've shaken hands with devils. Even called those devils friends. They smile while they were cutting me. Let me bleed in the end. But there's some things fire can't bind. Some things time can't take away. Oh, there's some things fire can't bind. No matter what the devil say. You can take my home, break my heart, but you can't take my soul away. Well, time took my tomorrow. Left me yesterday instead. Yeah, time took my tomorrow. Left me yesterday instead. Took the faces of the ones I love. Left their voices in my head. I've been down upon my knees, Lord, with no strength enough to stand. Yeah, I've been down upon my knees with no strength enough to stand. But I crawled up from those ashes with a little mercy in my hands. Cause there's some things fire can't burn. Some things time can't break away. Yeah, there's some things fire can't burn. No matter what the devil say. You can take my home, break my heart. But you can't take my soul away. I ain't saying I'm a good man. Lord knows I've done my wrong. But I won't turn my wounds to weapons just because the hurt ran long. I won't lie because you lied to me. Won't turn bitter because you did me. I won't let the man who broke my heart decide the kind of man I live. When they lay me in that ground, Lord, don't you tell them I was strong. Know when they lay me in that ground, don't you tell them I was strong. Just tell them I kept on loving, even when the love was gone. There's something that's fire can't burn. Something's time can't take away. Lord, there's something's fire can't burn. No matter what the devil say, you can take these bones and turn them to dust. But my love ain't yours to take. Well, the fire gonna take what it can in the years. They gonna take the rest. But the mercy that I showed somebody, the promises I kept, and the love I left behind, they never belonged to the fire. And it never did.",
+      "raw_text": "I'm sorry. Well, I watched my whole world burn, Lord. Never saw a single flame. Yeah, I watched my whole world burn. Never saw a single flame. Just an empty chair across my table. And a woman who forgot my name. I've shaken hands with devils. Lord, I call those devils friends. Yeah, I've shaken hands with devils. Even called those devils friends. They smile while they were cutting me. Let me bleed in the end. But there's some things fire can't bind. Some things time can't take away. Oh, there's some things fire can't bind. No matter what the devil say. You can take my home, break my heart, but you can't take my soul away. Well, time took my tomorrow. Left me yesterday instead. Yeah, time took my tomorrow. Left me yesterday instead. Took the faces of the ones I love. Left their voices in my head. I've been down upon my knees, Lord, with no strength enough to stand. Yeah, I've been down upon my knees with no strength enough to stand. But I crawled up from those ashes with a little mercy in my hands. Cause there's some things fire can't burn. Some things time can't break away. Yeah, there's some things fire can't burn. No matter what the devil say. You can take my home, break my heart. But you can't take my soul away. I ain't saying I'm a good man. Lord knows I've done my wrong. But I won't turn my wounds to weapons just because the hurt ran long. I won't lie because you lied to me. Won't turn bitter because you did me. I won't let the man who broke my heart decide the kind of man I live. When they lay me in that ground, Lord, don't you tell them I was strong. Know when they lay me in that ground, don't you tell them I was strong. Just tell them I kept on loving, even when the love was gone. There's something that's fire can't burn. Something's time can't take away. Lord, there's something's fire can't burn. No matter what the devil say, you can take these bones and turn them to dust. But my love ain't yours to take. Well, the fire gonna take what it can in the years. They gonna take the rest. But the mercy that I showed somebody, the promises I kept, and the love I left behind, they never belonged to the fire. And it never did.",
+      "flags": [],
+      "boundary_evidence": "whole recording; no measured vocal boundaries"
+    }
+  ]
+}
