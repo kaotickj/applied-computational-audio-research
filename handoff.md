@@ -47,7 +47,7 @@ Service source and 31 synthetic acceptance tests added under `tools/research-syn
 
 <!-- research-sync:begin -->
 ## Plague’s Research Sync
-Latest immutable submission: `broadcast-station--33A3-IDENTITY-RESOLUTION--1`.
+Latest immutable submission: `broadcast-station--33B-DOCUMENTARY-REFERENCES--1`.
 Machine-readable records: `research-sync-index/`. Remote receipts are maintained in the private local service state. Application-leg status is recorded separately in each manifest.
 <!-- research-sync:end -->
 
