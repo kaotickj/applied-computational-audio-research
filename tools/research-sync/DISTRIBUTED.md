@@ -104,3 +104,14 @@ See supplementary-material/distributed-research-sync-20261125.
 
 Live integration and production activation remain
 pending until their own verification receipts exist.
+
+
+## Deployment record
+
+2026-11-25: Installed qualified coordinator and
+verified live remote integration. Automatic remote
+polling configured. The existing user timer remains
+enabled and active.
+
+See supplementary-material/distributed-research-sync-20261125/
+deployment-receipt.json.

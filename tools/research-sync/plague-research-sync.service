@@ -4,7 +4,7 @@ After=network-online.target
 
 [Service]
 Type=oneshot
-ExecStart=%h/.local/bin/research-sync run
+ExecStart=%h/.local/bin/research-sync run --remote
 UMask=0077
 Nice=10
 IOSchedulingClass=idle

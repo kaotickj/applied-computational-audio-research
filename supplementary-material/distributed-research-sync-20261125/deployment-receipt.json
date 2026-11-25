@@ -1,0 +1,50 @@
+{
+  "recorded_at": "2026-11-25T21:02:55.196801+00:00",
+  "implementation_commit": "7de3c6cb9e0a07724eeb21d95375b3e7fe8817f0",
+  "submission_commit": "53f46ac910897c65bf7876463f4ee301e754868c",
+  "integration_receipt": {
+    "application_update": {
+      "reason": "Synthetic synchronization infrastructure test; no application code or scientific result changed.",
+      "status": "not-required"
+    },
+    "branch": "main",
+    "commit": "268314ea2eb35d52995805a63df34443298ff2c4",
+    "files": {
+      "broadcast-station/experiments/RESEARCH-SYNC-LIVE-REMOTE-TEST-20261125/revisions/0001/fixture.txt": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+      "broadcast-station/experiments/RESEARCH-SYNC-LIVE-REMOTE-TEST-20261125/revisions/0001/manifest.json": "e5c6a1df3d9931660fe0aa27ffecc7a224d2ab54b2ac7f5b2bf761276ec18eea",
+      "handoff.md": "9154e1745b499c6420d07f4806baa70a516ae86295e570cd1008d27d63ce09b3",
+      "research-sync-index/broadcast-station--RESEARCH-SYNC-LIVE-REMOTE-TEST-20261125--1.json": "ae6889404f1cc5d68b19794aaeee58ad7c370ea11849780d4531b5440785eec1"
+    },
+    "key": "broadcast-station--RESEARCH-SYNC-LIVE-REMOTE-TEST-20261125--1",
+    "manifest_sha256": "e5c6a1df3d9931660fe0aa27ffecc7a224d2ab54b2ac7f5b2bf761276ec18eea",
+    "remote_head": "268314ea2eb35d52995805a63df34443298ff2c4",
+    "repository": "kaotickj/applied-computational-audio-research",
+    "repository_id": 1472274998,
+    "source": {
+      "commit": "0bec6fd22994d4a6727a4714e7308a97d87006e1",
+      "commit_context": "Verified Handy historical baseline for source identity test only, not a claim this test was executed at that application revision.",
+      "repository_id": 1471026644
+    },
+    "verified_at": "2026-11-25T21:01:42.731996+00:00"
+  },
+  "acceptance_tests": {
+    "passed": 43,
+    "failed": 0,
+    "log_sha256": "ca06d0728a2f6cdada645330d097f5c1f6e292c39fe79dfea4f54169826dbffa"
+  },
+  "queue_totals": {
+    "quarantined": 2,
+    "verified": 43
+  },
+  "branch_anomalies": 0,
+  "installed_sha256": {
+    "research_sync.py": "0cc33f2f83d8253760b47dfdfa2758a21ca591e89d56ab8977340316b3cdffc1",
+    "distributed_intake.py": "c844553a8b66d5d0ede2bdf9fea532e4c7b154e3957b8dbf0e934df5791f9123"
+  },
+  "service": "Result=success\nExecMainStatus=0\nExecStart={ path=/home/kaotickj/.local/bin/research-sync ; argv[]=/home/kaotickj/.local/bin/research-sync run --remote ; ignore_errors=no ; start_time=[Wed 2026-11-25 16:02:49 EST] ; stop_time=[Wed 2026-11-25 16:02:51 EST] ; pid=1757479 ; code=exited ; status=0 }",
+  "timer_enabled": "enabled",
+  "timer_active": "active",
+  "scientific_results_changed": false,
+  "server_enforced_single_writer": false,
+  "work_or_codex_invoked_for_upgrade": false
+}

@@ -80,3 +80,23 @@ polling and record deployment receipts.
 
 Strict server-side single-writer permissions and
 submission branch retention remain pending.
+
+
+## Distributed Research Sync deployment
+
+2026-11-25: Distributed coordinator installed and
+live remote integration verified. All 43 isolated
+acceptance tests passed. The synthetic submission
+was integrated without merging its source branch.
+
+Automatic remote polling configured through the
+existing systemd user timer. Manual systemd service
+execution verified successfully.
+
+See supplementary-material/distributed-research-sync-20261125/
+deployment-receipt.json for the complete deployment record.
+
+Routine agents must use immutable research-submit/
+branches. Server-enforced write permissions and branch
+retention remain outstanding. The earlier historical
+research recovery backlog is a separate assignment.

@@ -27,3 +27,10 @@
   reporting. Production activation and live validation
   pending. AI-assisted engineering; no scientific
   conclusions changed.
+
+
+- 2026-11-25: Distributed Research Sync deployed.
+  Live remote submission and integration verified;
+  automatic polling configured through the existing
+  systemd timer. Deployment receipt preserved.
+  No acoustic findings changed.
