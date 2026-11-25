@@ -1,0 +1,40 @@
+{
+  "experiment": "32H4A",
+  "recorded_at": "2026-11-25T22:42:27.302387+00:00",
+  "revision": 1,
+  "status": "incomplete",
+  "process_exit_status": 1,
+  "expected_attempts": 96,
+  "completed_attempts": 0,
+  "completed_by_engine": {},
+  "nonempty_transcriptions_by_engine": {},
+  "thermal_receipts": 1,
+  "maximum_recorded_gpu_c": 82.0,
+  "thermal_pauses": 0,
+  "local_receipt_index_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "configuration": {
+    "inputs_sha256": "b922953f8b1c9506badf7fb03e0db90305e9d74a53ff980d40cdb26bb9bb0eb6",
+    "launcher_sha256": "a0fe167979725f0d00ffc0fe2effa613086b6d6d9d9b15f231774647503d7d5a",
+    "runner_sha256": "78ebb174709a07325a31ee36b4b9b683c0d5903049d6f8f887a8a72a9e810c99",
+    "models": {
+      "qwen": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+      "cohere": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf"
+    },
+    "device_index": 0,
+    "expected_attempts": 96,
+    "thermal_pause_c": 95,
+    "thermal_resume_c": 85,
+    "thermal_cutoff_c": 105,
+    "poll_interval_seconds": 0.25,
+    "acoustic_predictions_consulted": false,
+    "embedded_lyrics_consulted": false
+  },
+  "model_weight_hashes_independently_verified": false,
+  "original_audio_used": true,
+  "acoustic_predictions_consulted": false,
+  "embedded_lyrics_consulted": false,
+  "transcriptions_exported": false,
+  "reference_labels_established": false,
+  "accuracy_claimed": false,
+  "production_certified": false
+}
