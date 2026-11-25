@@ -19,3 +19,11 @@
 - 2026-11-25: Durable research-sync checkpoint: 40 verified packages, 52-row reconciliation, private provenance inventory, Chatterbox Speak As source recovery, source funding configuration. Harden remote-current-tree verification and refuse root. Final deployment and external-storage completeness pending.
 
 - 2026-11-25: 32G4B blind inference completed; synchronized metadata-only integrity receipt for all 200 expected recordings. Raw predictions withheld pending independent label freeze; final scoring, primary evidence import and application handoff pending. Direct GitHub commit, not a local service receipt. No threshold changes, new inference or application repository modifications.
+
+- 2026-11-25: Distributed Research Sync implementation
+  qualified with 43 passing acceptance tests. Added
+  immutable remote branch intake, coordinator commands,
+  persistent branch anomaly records and joined receipt
+  reporting. Production activation and live validation
+  pending. AI-assisted engineering; no scientific
+  conclusions changed.

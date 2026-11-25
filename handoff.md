@@ -60,3 +60,23 @@ Requested funding configuration copied unchanged from Python-Music-Player `.gith
 ## 32G4B blind inference completion — 2026-11-25
 
 The uploaded blind-results JSON has been independently checked for raw SHA-256, exact 200-recording ID set and frozen-rule consistency. See [completion receipt](broadcast-station/results/32G4B/blind-inference-completion-receipt.json). This is a metadata-only academic sync; individual predictions and labels remain sealed until independent labels are frozen. No performance claim or production approval. The application handoff leg remains pending to preserve ongoing Handy recovery, and the local synchronization service must reconcile this direct GitHub commit on resume. Do not rerun inference merely to duplicate this result. Preserve the original file and verify its digest before scoring.
+
+## Distributed Research Sync qualification
+
+2026-11-25: Distributed remote intake and coordinator
+CLI implemented in an isolated local workspace.
+All 43 acceptance tests passed (31 original, 12 new).
+
+Evidence: supplementary-material/distributed-research-sync-20261125.
+Protocol: tools/research-sync/DISTRIBUTED.md.
+
+Existing production state contained 42 verified jobs
+and two quarantined jobs. No database replacement
+or historical import repetition required.
+
+Next: verify this commit, install the qualified program,
+perform live remote submission tests, activate remote
+polling and record deployment receipts.
+
+Strict server-side single-writer permissions and
+submission branch retention remain pending.

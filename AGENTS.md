@@ -25,3 +25,17 @@ Never make this research repository public, enable public distribution, deposit 
 ## Mandatory cross-repository synchronization
 
 Follow [SYNCHRONIZATION.md](SYNCHRONIZATION.md) for every research milestone in either project. Maintain application repositories in addition to this academic record; record both commit references or explicit pending status. Never publish private findings through a public application repository.
+
+## Distributed research submission requirement
+
+Follow tools/research-sync/DISTRIBUTED.md.
+
+Routine remote research producers must submit immutable
+packages through unique research-submit/ branches.
+Do not write directly to main or overwrite shared
+handoff files. The local coordinator integrates evidence
+serially. A branch submission alone is not a verified sync.
+
+Never bypass scientific blinding or publication controls.
+Record both academic and application synchronization
+status, including explicit blockers.

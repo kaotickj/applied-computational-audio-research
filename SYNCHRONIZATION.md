@@ -27,3 +27,15 @@ Verify identity, visibility, active branch and HEAD before each write. Voice Stu
 Sync applies to successful, failed, blocked and exploratory experiments, as well as confirmed findings. It does not require copying the entire application codebase into this research repository or committing unrelated application changes. Existing historical evidence remains an import backlog until verified and committed.
 
 This policy defines an agent-operated workflow at each milestone. It does not install a background synchronization service or authorize publication.
+
+## Distributed agent coordination
+
+Routine remote submissions follow
+[the distributed submission protocol](tools/research-sync/DISTRIBUTED.md).
+
+The integration coordinator is the designated writer
+to main. Agents submit evidence independently; the
+coordinator validates, queues, integrates and verifies it.
+
+The operational policy does not yet constitute
+server-enforced branch permissions.

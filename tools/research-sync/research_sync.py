@@ -254,16 +254,31 @@ def main():
   print('Refuse root execution',file=sys.stderr);return 1
  ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--config',default=str(Path(os.environ.get('XDG_CONFIG_HOME',str(Path.home()/'.config')))/'plague-research-sync/config.toml'))
  sub=ap.add_subparsers(dest='cmd',required=True)
- for name in ('status','submit','validate','run','verify','retry','doctor','report','quarantine'):
+ for name in ('status','submit','validate','run','verify','retry','doctor','report','quarantine','poll','remote-status'):
   p=sub.add_parser(name)
   if name=='submit':p.add_argument('package')
-  if name=='run':p.add_argument('--dry-run',action='store_true')
+  if name=='run':
+   p.add_argument('--dry-run',action='store_true')
+   p.add_argument('--remote',action='store_true')
   if name=='retry':p.add_argument('key')
  args=ap.parse_args()
+ if args.cmd=='run' and args.dry_run and args.remote:
+  ap.error('--remote changes the intake queue; incompatible with --dry-run')
  try:
   s=Sync(args.config)
   if args.cmd=='submit':result=s.submit(args.package)
-  elif args.cmd=='run':result=s.run(args.dry_run)
+  elif args.cmd=='run':
+   if args.remote:
+    import distributed_intake as di
+    result=di.poll(s)+s.run()
+   else:
+    result=s.run(args.dry_run)
+  elif args.cmd=='poll':
+   import distributed_intake as di
+   result=di.poll(s)
+  elif args.cmd=='remote-status':
+   import distributed_intake as di
+   result=di.status(s)
   elif args.cmd in ('status','report','quarantine'):result=[r for r in s.report() if args.cmd!='quarantine' or r['state']=='quarantined']
   elif args.cmd=='doctor':result=dict(destination=s.identity(),head=s.git('rev-parse','HEAD'),clean=not bool(s.git('status','--porcelain')),state=str(s.root),repository=str(s.repo))
   elif args.cmd=='validate':
@@ -276,7 +291,7 @@ def main():
    result=[]
    for key,rec in s.db.execute("SELECT key,receipt FROM jobs WHERE state='verified'").fetchall():
     r=json.loads(rec);p=json.loads(read_regular(s.root/'plans'/key/'plan.json'));result.append(s.remote_verify(r['commit'],p))
-  print(json.dumps(result,indent=2));return 1 if isinstance(result,list) and any(isinstance(r,dict) and r.get('state') in ('blocked','quarantined') for r in result) else 0
+  print(json.dumps(result,indent=2));return 1 if isinstance(result,list) and any(isinstance(r,dict) and r.get('state') in ('blocked','quarantined','rejected') for r in result) else 0
  except (Reject,Blocked,OSError,ValueError,KeyError,subprocess.TimeoutExpired) as e:
   print(json.dumps(dict(error=str(e))),file=sys.stderr);return 1
 if __name__=='__main__':sys.exit(main())
