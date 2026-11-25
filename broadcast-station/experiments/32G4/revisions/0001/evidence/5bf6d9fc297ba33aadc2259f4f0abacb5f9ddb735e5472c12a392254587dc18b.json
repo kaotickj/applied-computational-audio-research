@@ -1,0 +1,25 @@
+{
+  "experiment": "32G4",
+  "status": "frozen_before_independent_validation",
+  "candidate": "32G3",
+  "source_sha256": "b034c39e4647da4553b048dc40a61ff4df47b6ded674b237904e62823f29ceca",
+  "classifier": {
+    "baseline_energy_db_below": -6.0,
+    "baseline_activity_below": 0.75,
+    "yamnet_threshold": 0.25,
+    "yamnet_minimum_consecutive_windows": 3,
+    "additional_coverage_below": 0.02,
+    "additional_pitch_change_below": 0.1,
+    "additional_energy_db_below": -2.0
+  },
+  "missing_evidence_policy": "retain_for_review",
+  "validation_target": {
+    "instrumentals": 100,
+    "vocals": 100,
+    "minimum_instrumentals_detected": 98,
+    "maximum_vocals_suppressed": 0
+  },
+  "threshold_adjustments_permitted": false,
+  "independent_validation_completed": false,
+  "production_certified": false
+}
