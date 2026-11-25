@@ -44,3 +44,9 @@ Follow [SYNCHRONIZATION.md](SYNCHRONIZATION.md). Every research milestone from b
 ## Research Sync implementation milestone — 2026-11-25
 
 Service source and 31 synthetic acceptance tests added under `tools/research-sync/`. Initial test-environment failures and passing rerun logs retained in the task receipts. Deployment and historical imports are not yet certified by this commit. Desktop launcher and local evidence discovery are accessible; dirty Voice Studio worktrees and active Handy recovery remain untouched. Blind 32G4 labels and active holdout outputs are excluded from ingestion. No GPU experiments or cleanup performed.
+
+<!-- research-sync:begin -->
+## Plague’s Research Sync
+Latest immutable submission: `broadcast-station--HISTORICAL-DOSSIERS--1`.
+Machine-readable records: `research-sync-index/`. Remote receipts are maintained in the private local service state. Application-leg status is recorded separately in each manifest.
+<!-- research-sync:end -->
