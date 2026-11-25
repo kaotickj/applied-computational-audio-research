@@ -1,0 +1,2042 @@
+{
+  "experiment": "32G3",
+  "status": "completed",
+  "execution": "CPU retrospective classifier evaluation",
+  "source_hashes": {
+    "/home/kaotickj/instrumental-validation-exp32/experiment-32g/feature-audit-20261125T184910Z.json": "ad3ca493180d55f480f17d2c096be888414a8ffbd826b7582e34b3dc853ee0b0",
+    "/home/kaotickj/instrumental-validation-exp32/experiment-32g/temporal-analysis-20261125T185018Z.json": "118520466948fe03f05d6e7ec518890ea45d6ade9dbebb4b421235e79c9e104e"
+  },
+  "thresholds": {
+    "yamnet_positive_fraction_below": 0.02,
+    "pitch_change_median_below": 0.1,
+    "energy_db_below": -2,
+    "operator": "32F OR (coverage AND pitch AND energy)"
+  },
+  "thresholds_selected_retrospectively": true,
+  "comparisons": {
+    "32F": {
+      "counts": {
+        "instrumental": 100,
+        "vocal": 70,
+        "instrumentals_detected": 94,
+        "vocals_preserved": 70,
+        "vocals_suppressed": 0,
+        "correct": 164
+      },
+      "accuracy_percent": 96.4706,
+      "errors": [
+        "E007",
+        "E020",
+        "E059",
+        "E085",
+        "R018",
+        "R067"
+      ],
+      "changed_decisions": []
+    },
+    "coverage_only": {
+      "counts": {
+        "instrumental": 100,
+        "vocal": 70,
+        "instrumentals_detected": 99,
+        "vocals_preserved": 59,
+        "vocals_suppressed": 11,
+        "correct": 158
+      },
+      "accuracy_percent": 92.9412,
+      "errors": [
+        "E016",
+        "E033",
+        "E040",
+        "E050",
+        "E061",
+        "E089",
+        "E099",
+        "R018",
+        "R033",
+        "R034",
+        "R042",
+        "R070"
+      ],
+      "changed_decisions": [
+        "E007",
+        "E016",
+        "E020",
+        "E033",
+        "E040",
+        "E050",
+        "E059",
+        "E061",
+        "E085",
+        "E089",
+        "E099",
+        "R033",
+        "R034",
+        "R042",
+        "R067",
+        "R070"
+      ]
+    },
+    "coverage_and_pitch": {
+      "counts": {
+        "instrumental": 100,
+        "vocal": 70,
+        "instrumentals_detected": 99,
+        "vocals_preserved": 69,
+        "vocals_suppressed": 1,
+        "correct": 168
+      },
+      "accuracy_percent": 98.8235,
+      "errors": [
+        "E050",
+        "R018"
+      ],
+      "changed_decisions": [
+        "E007",
+        "E020",
+        "E050",
+        "E059",
+        "E085",
+        "R067"
+      ]
+    },
+    "32G3_candidate": {
+      "counts": {
+        "instrumental": 100,
+        "vocal": 70,
+        "instrumentals_detected": 99,
+        "vocals_preserved": 70,
+        "vocals_suppressed": 0,
+        "correct": 169
+      },
+      "accuracy_percent": 99.4118,
+      "errors": [
+        "R018"
+      ],
+      "changed_decisions": [
+        "E007",
+        "E020",
+        "E059",
+        "E085",
+        "R067"
+      ]
+    }
+  },
+  "sensitivity": [
+    {
+      "coverage_threshold": 0.015,
+      "pitch_threshold": 0.08,
+      "energy_threshold_db": -2,
+      "instrumentals_detected": 96,
+      "vocals_suppressed": 0,
+      "errors": [
+        "E007",
+        "E020",
+        "R018",
+        "R067"
+      ]
+    },
+    {
+      "coverage_threshold": 0.015,
+      "pitch_threshold": 0.1,
+      "energy_threshold_db": -2,
+      "instrumentals_detected": 98,
+      "vocals_suppressed": 0,
+      "errors": [
+        "R018",
+        "R067"
+      ]
+    },
+    {
+      "coverage_threshold": 0.015,
+      "pitch_threshold": 0.12,
+      "energy_threshold_db": -2,
+      "instrumentals_detected": 98,
+      "vocals_suppressed": 0,
+      "errors": [
+        "R018",
+        "R067"
+      ]
+    },
+    {
+      "coverage_threshold": 0.015,
+      "pitch_threshold": 0.15,
+      "energy_threshold_db": -2,
+      "instrumentals_detected": 98,
+      "vocals_suppressed": 0,
+      "errors": [
+        "R018",
+        "R067"
+      ]
+    },
+    {
+      "coverage_threshold": 0.02,
+      "pitch_threshold": 0.08,
+      "energy_threshold_db": -2,
+      "instrumentals_detected": 97,
+      "vocals_suppressed": 0,
+      "errors": [
+        "E007",
+        "E020",
+        "R018"
+      ]
+    },
+    {
+      "coverage_threshold": 0.02,
+      "pitch_threshold": 0.1,
+      "energy_threshold_db": -2,
+      "instrumentals_detected": 99,
+      "vocals_suppressed": 0,
+      "errors": [
+        "R018"
+      ]
+    },
+    {
+      "coverage_threshold": 0.02,
+      "pitch_threshold": 0.12,
+      "energy_threshold_db": -2,
+      "instrumentals_detected": 99,
+      "vocals_suppressed": 0,
+      "errors": [
+        "R018"
+      ]
+    },
+    {
+      "coverage_threshold": 0.02,
+      "pitch_threshold": 0.15,
+      "energy_threshold_db": -2,
+      "instrumentals_detected": 99,
+      "vocals_suppressed": 0,
+      "errors": [
+        "R018"
+      ]
+    },
+    {
+      "coverage_threshold": 0.025,
+      "pitch_threshold": 0.08,
+      "energy_threshold_db": -2,
+      "instrumentals_detected": 97,
+      "vocals_suppressed": 0,
+      "errors": [
+        "E007",
+        "E020",
+        "R018"
+      ]
+    },
+    {
+      "coverage_threshold": 0.025,
+      "pitch_threshold": 0.1,
+      "energy_threshold_db": -2,
+      "instrumentals_detected": 99,
+      "vocals_suppressed": 0,
+      "errors": [
+        "R018"
+      ]
+    },
+    {
+      "coverage_threshold": 0.025,
+      "pitch_threshold": 0.12,
+      "energy_threshold_db": -2,
+      "instrumentals_detected": 99,
+      "vocals_suppressed": 0,
+      "errors": [
+        "R018"
+      ]
+    },
+    {
+      "coverage_threshold": 0.025,
+      "pitch_threshold": 0.15,
+      "energy_threshold_db": -2,
+      "instrumentals_detected": 99,
+      "vocals_suppressed": 0,
+      "errors": [
+        "R018"
+      ]
+    },
+    {
+      "coverage_threshold": 0.03,
+      "pitch_threshold": 0.08,
+      "energy_threshold_db": -2,
+      "instrumentals_detected": 97,
+      "vocals_suppressed": 0,
+      "errors": [
+        "E007",
+        "E020",
+        "R018"
+      ]
+    },
+    {
+      "coverage_threshold": 0.03,
+      "pitch_threshold": 0.1,
+      "energy_threshold_db": -2,
+      "instrumentals_detected": 99,
+      "vocals_suppressed": 0,
+      "errors": [
+        "R018"
+      ]
+    },
+    {
+      "coverage_threshold": 0.03,
+      "pitch_threshold": 0.12,
+      "energy_threshold_db": -2,
+      "instrumentals_detected": 99,
+      "vocals_suppressed": 0,
+      "errors": [
+        "R018"
+      ]
+    },
+    {
+      "coverage_threshold": 0.03,
+      "pitch_threshold": 0.15,
+      "energy_threshold_db": -2,
+      "instrumentals_detected": 99,
+      "vocals_suppressed": 0,
+      "errors": [
+        "R018"
+      ]
+    }
+  ],
+  "corpus_results": {
+    "32D": {
+      "counts": {
+        "instrumental": 50,
+        "vocal": 20,
+        "instrumentals_detected": 49,
+        "vocals_preserved": 20,
+        "vocals_suppressed": 0,
+        "correct": 69
+      },
+      "accuracy_percent": 98.5714,
+      "errors": [
+        "R018"
+      ],
+      "changed_decisions": [
+        "R067"
+      ]
+    },
+    "32E1": {
+      "counts": {
+        "instrumental": 50,
+        "vocal": 50,
+        "instrumentals_detected": 50,
+        "vocals_preserved": 50,
+        "vocals_suppressed": 0,
+        "correct": 100
+      },
+      "accuracy_percent": 100.0,
+      "errors": [],
+      "changed_decisions": [
+        "E007",
+        "E020",
+        "E059",
+        "E085"
+      ]
+    }
+  },
+  "catalog_benchmark_gate_passed": true,
+  "independently_audio_verified": false,
+  "independent_validation_completed": false,
+  "production_certified": false,
+  "results": [
+    {
+      "id": "E001",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.6661116541951431,
+      "pitch_change_median": 0.23084521293640137,
+      "yamnet_positive_fraction": 0.125,
+      "prediction32g3": false
+    },
+    {
+      "id": "E002",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -3.7231429550460438,
+      "pitch_change_median": 0.25273963809013367,
+      "yamnet_positive_fraction": 0.06279069767441861,
+      "prediction32g3": false
+    },
+    {
+      "id": "E003",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -36.44455420969134,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E004",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.4405210571297869,
+      "pitch_change_median": 0.2815074026584625,
+      "yamnet_positive_fraction": 0.5351170568561873,
+      "prediction32g3": false
+    },
+    {
+      "id": "E005",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -48.50290703782704,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E006",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -18.186138889648365,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E007",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": false,
+      "energy_db": -5.979037631088872,
+      "pitch_change_median": 0.09486185014247894,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E008",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -2.2517970903583797,
+      "pitch_change_median": 0.18716119229793549,
+      "yamnet_positive_fraction": 0.5941043083900227,
+      "prediction32g3": false
+    },
+    {
+      "id": "E009",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -13.996431464759693,
+      "pitch_change_median": 0.09087952226400375,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E010",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -21.036114290701438,
+      "pitch_change_median": 0.1888067126274109,
+      "yamnet_positive_fraction": 0.022988505747126436,
+      "prediction32g3": true
+    },
+    {
+      "id": "E011",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -23.030808857581853,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E012",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.7424457781274605,
+      "pitch_change_median": 0.30642205476760864,
+      "yamnet_positive_fraction": 0.08169014084507042,
+      "prediction32g3": false
+    },
+    {
+      "id": "E013",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -31.25300937803932,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E014",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -1.455367579655071,
+      "pitch_change_median": 0.28150734305381775,
+      "yamnet_positive_fraction": 0.09671532846715329,
+      "prediction32g3": false
+    },
+    {
+      "id": "E015",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -52.56355095643707,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E016",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -4.0777915976320775,
+      "pitch_change_median": 0.36448344588279724,
+      "yamnet_positive_fraction": 0.019736842105263157,
+      "prediction32g3": false
+    },
+    {
+      "id": "E017",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -1.8640399161192258,
+      "pitch_change_median": 0.2643154263496399,
+      "yamnet_positive_fraction": 0.19718309859154928,
+      "prediction32g3": false
+    },
+    {
+      "id": "E018",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -3.097131094302807,
+      "pitch_change_median": 0.17576083540916443,
+      "yamnet_positive_fraction": 0.19666666666666666,
+      "prediction32g3": false
+    },
+    {
+      "id": "E019",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.18284960810830653,
+      "pitch_change_median": 0.29097098112106323,
+      "yamnet_positive_fraction": 0.07788944723618091,
+      "prediction32g3": false
+    },
+    {
+      "id": "E020",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": false,
+      "energy_db": -3.368760043434096,
+      "pitch_change_median": 0.08146970719099045,
+      "yamnet_positive_fraction": 0.011538461538461539,
+      "prediction32g3": true
+    },
+    {
+      "id": "E021",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.03474363749137222,
+      "pitch_change_median": 0.23879480361938477,
+      "yamnet_positive_fraction": 0.1267605633802817,
+      "prediction32g3": false
+    },
+    {
+      "id": "E022",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -14.401388983512259,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E023",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.562530642123374,
+      "pitch_change_median": 0.18716119229793549,
+      "yamnet_positive_fraction": 0.050724637681159424,
+      "prediction32g3": false
+    },
+    {
+      "id": "E024",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -16.536677065378285,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.010869565217391304,
+      "prediction32g3": true
+    },
+    {
+      "id": "E025",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.37214124018133965,
+      "pitch_change_median": 0.2861606478691101,
+      "yamnet_positive_fraction": 0.08490566037735849,
+      "prediction32g3": false
+    },
+    {
+      "id": "E026",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -3.7951192574940413,
+      "pitch_change_median": 0.2643146514892578,
+      "yamnet_positive_fraction": 0.39330543933054396,
+      "prediction32g3": false
+    },
+    {
+      "id": "E027",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -1.6498999737345947,
+      "pitch_change_median": 0.41718462109565735,
+      "yamnet_positive_fraction": 0.20069204152249134,
+      "prediction32g3": false
+    },
+    {
+      "id": "E028",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -12.639812728195237,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.008,
+      "prediction32g3": true
+    },
+    {
+      "id": "E029",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -1.2209224695039629,
+      "pitch_change_median": 0.09698812663555145,
+      "yamnet_positive_fraction": 0.050970873786407765,
+      "prediction32g3": false
+    },
+    {
+      "id": "E030",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -46.57876270593849,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E031",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -15.106466688442907,
+      "pitch_change_median": 0.11777231097221375,
+      "yamnet_positive_fraction": 0.05012531328320802,
+      "prediction32g3": true
+    },
+    {
+      "id": "E032",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -38.707985833909405,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E033",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.24686141550459878,
+      "pitch_change_median": 0.29594507813453674,
+      "yamnet_positive_fraction": 0.01839080459770115,
+      "prediction32g3": false
+    },
+    {
+      "id": "E034",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -46.244843930734724,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E035",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -1.57895137877849,
+      "pitch_change_median": 0.3010926842689514,
+      "yamnet_positive_fraction": 0.03,
+      "prediction32g3": false
+    },
+    {
+      "id": "E036",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -46.31651738415759,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.002898550724637681,
+      "prediction32g3": true
+    },
+    {
+      "id": "E037",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -1.1252055087898583,
+      "pitch_change_median": 0.3010924756526947,
+      "yamnet_positive_fraction": 0.5138248847926268,
+      "prediction32g3": false
+    },
+    {
+      "id": "E038",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -2.0168818302153766,
+      "pitch_change_median": 0.23879581689834595,
+      "yamnet_positive_fraction": 0.15211267605633802,
+      "prediction32g3": false
+    },
+    {
+      "id": "E039",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -1.1107100132233798,
+      "pitch_change_median": 0.17576122283935547,
+      "yamnet_positive_fraction": 0.7467018469656992,
+      "prediction32g3": false
+    },
+    {
+      "id": "E040",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.6082167606673906,
+      "pitch_change_median": 0.2124238908290863,
+      "yamnet_positive_fraction": 0.012121212121212121,
+      "prediction32g3": false
+    },
+    {
+      "id": "E041",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.4109265942999652,
+      "pitch_change_median": 0.28150734305381775,
+      "yamnet_positive_fraction": 0.3157894736842105,
+      "prediction32g3": false
+    },
+    {
+      "id": "E042",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -1.1149222545224342,
+      "pitch_change_median": 0.30642205476760864,
+      "yamnet_positive_fraction": 0.4059701492537313,
+      "prediction32g3": false
+    },
+    {
+      "id": "E043",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.856256216124412,
+      "pitch_change_median": 0.23238474130630493,
+      "yamnet_positive_fraction": 0.3740831295843521,
+      "prediction32g3": false
+    },
+    {
+      "id": "E044",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -3.5675388007603956,
+      "pitch_change_median": 0.23084521293640137,
+      "yamnet_positive_fraction": 0.286231884057971,
+      "prediction32g3": false
+    },
+    {
+      "id": "E045",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -1.7953191621398048,
+      "pitch_change_median": 0.1897282898426056,
+      "yamnet_positive_fraction": 0.24060150375939848,
+      "prediction32g3": false
+    },
+    {
+      "id": "E046",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -38.4821254940679,
+      "pitch_change_median": 0.34629276394844055,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E047",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -38.26195558034023,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.00975609756097561,
+      "prediction32g3": true
+    },
+    {
+      "id": "E048",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -3.289856083081089,
+      "pitch_change_median": 0.24910268187522888,
+      "yamnet_positive_fraction": 0.1581769436997319,
+      "prediction32g3": false
+    },
+    {
+      "id": "E049",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -5.8344405943132145,
+      "pitch_change_median": 0.3805052638053894,
+      "yamnet_positive_fraction": 0.10909090909090909,
+      "prediction32g3": false
+    },
+    {
+      "id": "E050",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.6720544290386831,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0051813471502590676,
+      "prediction32g3": false
+    },
+    {
+      "id": "E051",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -2.1476599816114668,
+      "pitch_change_median": 0.21506276726722717,
+      "yamnet_positive_fraction": 0.12083333333333333,
+      "prediction32g3": false
+    },
+    {
+      "id": "E052",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -19.897793210347604,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E053",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -16.628884387482273,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E054",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -21.983243121292894,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.007518796992481203,
+      "prediction32g3": true
+    },
+    {
+      "id": "E055",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -52.46403424789218,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E056",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -7.1874073402558425,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.05825242718446602,
+      "prediction32g3": true
+    },
+    {
+      "id": "E057",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -28.284798764667197,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E058",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -4.884510039454748,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E059",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": false,
+      "energy_db": -4.672751084049676,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0028089887640449437,
+      "prediction32g3": true
+    },
+    {
+      "id": "E060",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -24.954060155874515,
+      "pitch_change_median": 0.21506276726722717,
+      "yamnet_positive_fraction": 0.024657534246575342,
+      "prediction32g3": true
+    },
+    {
+      "id": "E061",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.7303741399563213,
+      "pitch_change_median": 0.25273963809013367,
+      "yamnet_positive_fraction": 0.016611295681063124,
+      "prediction32g3": false
+    },
+    {
+      "id": "E062",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -8.064128796760128,
+      "pitch_change_median": 0.16409963369369507,
+      "yamnet_positive_fraction": 0.05434782608695652,
+      "prediction32g3": true
+    },
+    {
+      "id": "E063",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -3.3766941836709123,
+      "pitch_change_median": 0.20733614265918732,
+      "yamnet_positive_fraction": 0.10256410256410256,
+      "prediction32g3": false
+    },
+    {
+      "id": "E064",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.6155511539308776,
+      "pitch_change_median": 0.19562111794948578,
+      "yamnet_positive_fraction": 0.06483790523690773,
+      "prediction32g3": false
+    },
+    {
+      "id": "E065",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -16.5542456685284,
+      "pitch_change_median": 0.1610466092824936,
+      "yamnet_positive_fraction": 0.015060240963855422,
+      "prediction32g3": true
+    },
+    {
+      "id": "E066",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.9864010943937054,
+      "pitch_change_median": 0.3588276207447052,
+      "yamnet_positive_fraction": 0.2692307692307692,
+      "prediction32g3": false
+    },
+    {
+      "id": "E067",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -39.27891080923706,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.00546448087431694,
+      "prediction32g3": true
+    },
+    {
+      "id": "E068",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.954565261334447,
+      "pitch_change_median": 0.1956215798854828,
+      "yamnet_positive_fraction": 0.07667731629392971,
+      "prediction32g3": false
+    },
+    {
+      "id": "E069",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -3.8402155959715993,
+      "pitch_change_median": 0.3361717164516449,
+      "yamnet_positive_fraction": 0.34593023255813954,
+      "prediction32g3": false
+    },
+    {
+      "id": "E070",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.7467892032159005,
+      "pitch_change_median": 0.2726409137248993,
+      "yamnet_positive_fraction": 0.6927899686520376,
+      "prediction32g3": false
+    },
+    {
+      "id": "E071",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -45.308936166074936,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E072",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.7167601596686085,
+      "pitch_change_median": 0.2355455458164215,
+      "yamnet_positive_fraction": 0.2981029810298103,
+      "prediction32g3": false
+    },
+    {
+      "id": "E073",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -10.239730282147486,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.01680672268907563,
+      "prediction32g3": true
+    },
+    {
+      "id": "E074",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -22.303177779145066,
+      "pitch_change_median": 0.317666232585907,
+      "yamnet_positive_fraction": 0.03,
+      "prediction32g3": true
+    },
+    {
+      "id": "E075",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -27.705915447475977,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.007731958762886598,
+      "prediction32g3": true
+    },
+    {
+      "id": "E076",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -25.03918563125318,
+      "pitch_change_median": 0.4383094906806946,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E077",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -47.812421476441294,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E078",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -14.788478079573096,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E079",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -35.219625358362215,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E080",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -42.483436350713745,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E081",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -17.426661193425886,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E082",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -15.809924524859277,
+      "pitch_change_median": 0.11898466944694519,
+      "yamnet_positive_fraction": 0.01647058823529412,
+      "prediction32g3": true
+    },
+    {
+      "id": "E083",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -54.25090305152458,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E084",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -15.024180484347982,
+      "pitch_change_median": 0.0783691257238388,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E085",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": false,
+      "energy_db": -3.9971221308985068,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0026666666666666666,
+      "prediction32g3": true
+    },
+    {
+      "id": "E086",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.4981976927964015,
+      "pitch_change_median": 0.28150734305381775,
+      "yamnet_positive_fraction": 0.24183006535947713,
+      "prediction32g3": false
+    },
+    {
+      "id": "E087",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -7.855993487564119,
+      "pitch_change_median": 0.09233320504426956,
+      "yamnet_positive_fraction": 0.009708737864077669,
+      "prediction32g3": true
+    },
+    {
+      "id": "E088",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -2.9258484798040136,
+      "pitch_change_median": 0.28150734305381775,
+      "yamnet_positive_fraction": 0.44542772861356933,
+      "prediction32g3": false
+    },
+    {
+      "id": "E089",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -2.348866434708142,
+      "pitch_change_median": 0.4274865388870239,
+      "yamnet_positive_fraction": 0.01876675603217158,
+      "prediction32g3": false
+    },
+    {
+      "id": "E090",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -5.155065656103535,
+      "pitch_change_median": 0.2909702658653259,
+      "yamnet_positive_fraction": 0.060215053763440864,
+      "prediction32g3": false
+    },
+    {
+      "id": "E091",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -1.1509366528264795,
+      "pitch_change_median": 0.1794034242630005,
+      "yamnet_positive_fraction": 0.047619047619047616,
+      "prediction32g3": false
+    },
+    {
+      "id": "E092",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -3.734888867893619,
+      "pitch_change_median": 0.17056682705879211,
+      "yamnet_positive_fraction": 0.5531914893617021,
+      "prediction32g3": false
+    },
+    {
+      "id": "E093",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -27.40147150516612,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.007075471698113208,
+      "prediction32g3": true
+    },
+    {
+      "id": "E094",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -48.63430098842535,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E095",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -3.5746996711641,
+      "pitch_change_median": 0.20014432072639465,
+      "yamnet_positive_fraction": 0.136,
+      "prediction32g3": false
+    },
+    {
+      "id": "E096",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -1.1660992031442725,
+      "pitch_change_median": 0.18516045808792114,
+      "yamnet_positive_fraction": 0.3149847094801223,
+      "prediction32g3": false
+    },
+    {
+      "id": "E097",
+      "corpus": "32E1",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -26.922681615421794,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "E098",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -3.5646465553493707,
+      "pitch_change_median": 0.2684137523174286,
+      "yamnet_positive_fraction": 0.12043795620437957,
+      "prediction32g3": false
+    },
+    {
+      "id": "E099",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.5307335026147961,
+      "pitch_change_median": 0.2861606478691101,
+      "yamnet_positive_fraction": 0.013368983957219251,
+      "prediction32g3": false
+    },
+    {
+      "id": "E100",
+      "corpus": "32E1",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -1.6518200479927658,
+      "pitch_change_median": 0.1757604479789734,
+      "yamnet_positive_fraction": 0.4493927125506073,
+      "prediction32g3": false
+    },
+    {
+      "id": "R001",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -11.202917495277685,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.010554089709762533,
+      "prediction32g3": true
+    },
+    {
+      "id": "R003",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -39.03067168648906,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "R004",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -45.38086586204696,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "R005",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -9.025133718315018,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.022435897435897436,
+      "prediction32g3": true
+    },
+    {
+      "id": "R006",
+      "corpus": "32D",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -3.756712285596108,
+      "pitch_change_median": 0.20014497637748718,
+      "yamnet_positive_fraction": 0.03431372549019608,
+      "prediction32g3": false
+    },
+    {
+      "id": "R007",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -14.63767849748027,
+      "pitch_change_median": 0.09087881445884705,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "R009",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -15.247653149282938,
+      "pitch_change_median": 0.0810881108045578,
+      "yamnet_positive_fraction": 0.0026666666666666666,
+      "prediction32g3": true
+    },
+    {
+      "id": "R010",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -16.09658560758438,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.04189944134078212,
+      "prediction32g3": true
+    },
+    {
+      "id": "R011",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -25.437949301470155,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.004048582995951417,
+      "prediction32g3": true
+    },
+    {
+      "id": "R012",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -25.335443647722325,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.02518891687657431,
+      "prediction32g3": true
+    },
+    {
+      "id": "R013",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -22.3930549507718,
+      "pitch_change_median": 0.10153740644454956,
+      "yamnet_positive_fraction": 0.01876675603217158,
+      "prediction32g3": true
+    },
+    {
+      "id": "R014",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -18.662302268225307,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.006920415224913495,
+      "prediction32g3": true
+    },
+    {
+      "id": "R015",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -19.503366758004635,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "R016",
+      "corpus": "32D",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -1.8528797161621768,
+      "pitch_change_median": 0.25273963809013367,
+      "yamnet_positive_fraction": 0.25787965616045844,
+      "prediction32g3": false
+    },
+    {
+      "id": "R017",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -23.216453567045008,
+      "pitch_change_median": 0.1645347774028778,
+      "yamnet_positive_fraction": 0.002793296089385475,
+      "prediction32g3": true
+    },
+    {
+      "id": "R018",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": false,
+      "energy_db": -1.3792293004652547,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.034990791896869246,
+      "prediction32g3": false
+    },
+    {
+      "id": "R019",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -54.45961667906519,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "R020",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -26.015402746114276,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.011142061281337047,
+      "prediction32g3": true
+    },
+    {
+      "id": "R021",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -55.38185181331259,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "R022",
+      "corpus": "32D",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.21713287162130995,
+      "pitch_change_median": 0.3064219653606415,
+      "yamnet_positive_fraction": 0.06826568265682657,
+      "prediction32g3": false
+    },
+    {
+      "id": "R023",
+      "corpus": "32D",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -3.3045269285832175,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.16129032258064516,
+      "prediction32g3": false
+    },
+    {
+      "id": "R024",
+      "corpus": "32D",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.4201364433269501,
+      "pitch_change_median": 0.27700310945510864,
+      "yamnet_positive_fraction": 0.6521739130434783,
+      "prediction32g3": false
+    },
+    {
+      "id": "R025",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -14.100479645792163,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.012096774193548387,
+      "prediction32g3": true
+    },
+    {
+      "id": "R026",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -53.291365078192456,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "R027",
+      "corpus": "32D",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.8910449719003587,
+      "pitch_change_median": 0.3176673650741577,
+      "yamnet_positive_fraction": 0.5825471698113207,
+      "prediction32g3": false
+    },
+    {
+      "id": "R028",
+      "corpus": "32D",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -3.1123443918954683,
+      "pitch_change_median": 0.3569689989089966,
+      "yamnet_positive_fraction": 0.7953216374269005,
+      "prediction32g3": false
+    },
+    {
+      "id": "R029",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -49.872965122014946,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "R030",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -8.041580876503945,
+      "pitch_change_median": 0.12968075275421143,
+      "yamnet_positive_fraction": 0.05571847507331378,
+      "prediction32g3": true
+    },
+    {
+      "id": "R031",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -19.4223657407629,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.03757225433526012,
+      "prediction32g3": true
+    },
+    {
+      "id": "R032",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -10.706854689303071,
+      "pitch_change_median": 0.20248478651046753,
+      "yamnet_positive_fraction": 0.0332541567695962,
+      "prediction32g3": true
+    },
+    {
+      "id": "R033",
+      "corpus": "32D",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.5701033681368506,
+      "pitch_change_median": 0.2603406310081482,
+      "yamnet_positive_fraction": 0.01488833746898263,
+      "prediction32g3": false
+    },
+    {
+      "id": "R034",
+      "corpus": "32D",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.6405643172047272,
+      "pitch_change_median": 0.3162217438220978,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": false
+    },
+    {
+      "id": "R035",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -30.10824430089176,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.004761904761904762,
+      "prediction32g3": true
+    },
+    {
+      "id": "R036",
+      "corpus": "32D",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -4.135972764364853,
+      "pitch_change_median": 0.24213364720344543,
+      "yamnet_positive_fraction": 0.2764505119453925,
+      "prediction32g3": false
+    },
+    {
+      "id": "R037",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -48.770402158979955,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "R038",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -26.302656232230675,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "R039",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -14.854532602045015,
+      "pitch_change_median": 0.2684137523174286,
+      "yamnet_positive_fraction": 0.13192612137203166,
+      "prediction32g3": true
+    },
+    {
+      "id": "R040",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -18.994119121181104,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "R042",
+      "corpus": "32D",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.17253716832956895,
+      "pitch_change_median": 0.19785833358764648,
+      "yamnet_positive_fraction": 0.0026041666666666665,
+      "prediction32g3": false
+    },
+    {
+      "id": "R043",
+      "corpus": "32D",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -4.236181141288162,
+      "pitch_change_median": 0.30642205476760864,
+      "yamnet_positive_fraction": 0.6253369272237197,
+      "prediction32g3": false
+    },
+    {
+      "id": "R044",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -45.469965946617805,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "R045",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -20.436140684355927,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.030456852791878174,
+      "prediction32g3": true
+    },
+    {
+      "id": "R046",
+      "corpus": "32D",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.4298903526121784,
+      "pitch_change_median": 0.29594430327415466,
+      "yamnet_positive_fraction": 0.040372670807453416,
+      "prediction32g3": false
+    },
+    {
+      "id": "R047",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -37.657490197318296,
+      "pitch_change_median": 0.25648361444473267,
+      "yamnet_positive_fraction": 0.01240694789081886,
+      "prediction32g3": true
+    },
+    {
+      "id": "R048",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -36.474371420235954,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "R049",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -12.411578662476215,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.017045454545454544,
+      "prediction32g3": true
+    },
+    {
+      "id": "R050",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -43.00436225986431,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "R051",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -8.405491564825004,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.021235521235521235,
+      "prediction32g3": true
+    },
+    {
+      "id": "R052",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -49.618678226980684,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "R053",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -22.638507761988677,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "R054",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -8.87106682945754,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.007220216606498195,
+      "prediction32g3": true
+    },
+    {
+      "id": "R055",
+      "corpus": "32D",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -1.6212569172708091,
+      "pitch_change_median": 0.3890577256679535,
+      "yamnet_positive_fraction": 0.4281984334203655,
+      "prediction32g3": false
+    },
+    {
+      "id": "R056",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -33.85374243028454,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.002512562814070352,
+      "prediction32g3": true
+    },
+    {
+      "id": "R058",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -8.598000051463668,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "R059",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -47.1151490334352,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "R060",
+      "corpus": "32D",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -3.7719239984096804,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.03899721448467967,
+      "prediction32g3": false
+    },
+    {
+      "id": "R061",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -22.306115485447904,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "R062",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -25.26938439345617,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.016129032258064516,
+      "prediction32g3": true
+    },
+    {
+      "id": "R063",
+      "corpus": "32D",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -4.368058718786236,
+      "pitch_change_median": 0.23879480361938477,
+      "yamnet_positive_fraction": 0.5335276967930029,
+      "prediction32g3": false
+    },
+    {
+      "id": "R064",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -35.99177399836599,
+      "pitch_change_median": 0.25273826718330383,
+      "yamnet_positive_fraction": 0.025280898876404494,
+      "prediction32g3": true
+    },
+    {
+      "id": "R065",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -26.060273382135996,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.012468827930174564,
+      "prediction32g3": true
+    },
+    {
+      "id": "R066",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -53.611566657474086,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "R067",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": false,
+      "energy_db": -5.013930149206126,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.01524390243902439,
+      "prediction32g3": true
+    },
+    {
+      "id": "R068",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -51.54329932719995,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "R069",
+      "corpus": "32D",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -5.271204080528401,
+      "pitch_change_median": 0.18615669012069702,
+      "yamnet_positive_fraction": 0.2757201646090535,
+      "prediction32g3": false
+    },
+    {
+      "id": "R070",
+      "corpus": "32D",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -3.1402205559103473,
+      "pitch_change_median": 0.31194132566452026,
+      "yamnet_positive_fraction": 0.016877637130801686,
+      "prediction32g3": false
+    },
+    {
+      "id": "R071",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -26.932649051631564,
+      "pitch_change_median": 0.24556942284107208,
+      "yamnet_positive_fraction": 0.019337016574585635,
+      "prediction32g3": true
+    },
+    {
+      "id": "R072",
+      "corpus": "32D",
+      "catalog_label": "instrumental",
+      "baseline32f": true,
+      "energy_db": -53.9715361964665,
+      "pitch_change_median": 0.0,
+      "yamnet_positive_fraction": 0.0,
+      "prediction32g3": true
+    },
+    {
+      "id": "R078",
+      "corpus": "32D",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -1.6818004449611208,
+      "pitch_change_median": 0.15956330299377441,
+      "yamnet_positive_fraction": 0.5777777777777777,
+      "prediction32g3": false
+    },
+    {
+      "id": "R080",
+      "corpus": "32D",
+      "catalog_label": "vocal",
+      "baseline32f": false,
+      "energy_db": -0.03573407507917717,
+      "pitch_change_median": 0.23554682731628418,
+      "yamnet_positive_fraction": 0.2608695652173913,
+      "prediction32g3": false
+    }
+  ]
+}
