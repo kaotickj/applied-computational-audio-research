@@ -1,0 +1,38 @@
+{
+  "command": [
+    "../voice-studio-qualification/.venv-linux-build/bin/python",
+    "-m",
+    "pip",
+    "wheel",
+    "--no-index",
+    "--no-deps",
+    "--no-build-isolation",
+    "--wheel-dir",
+    "built-wheels",
+    "./src/perth",
+    "./src/chatterbox"
+  ],
+  "cwd": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env",
+  "before": {
+    "free_bytes": 49321222144,
+    "setup_build_disk_bytes": 2977927168
+  },
+  "status": "failed",
+  "network_package_resolution_disabled": true,
+  "models_offline": true,
+  "disk_cap_bytes": 8589934592,
+  "free_reserve_bytes": 21474836480,
+  "samples": [
+    {
+      "free_bytes": 49321218048,
+      "setup_build_disk_bytes": 2977927168,
+      "elapsed_seconds": 1.324
+    }
+  ],
+  "exit_code": 1,
+  "elapsed_seconds": 1.824,
+  "after": {
+    "free_bytes": 49321209856,
+    "setup_build_disk_bytes": 2977927168
+  }
+}

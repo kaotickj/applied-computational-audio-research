@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "scope": "Exactly four renders; two voices, CFG .5 versus .3 only. No pronunciation changes.",
+  "deadline_utc": "2026-10-25T18:00:00+00:00",
+  "checkpoint_utc": "2026-10-25T17:58:00+00:00",
+  "text": "At the end of the path, a small library stood beside the river. We paused at the open door, then stepped inside to begin the next chapter.",
+  "seed": 731,
+  "profiles": [
+    "custom"
+  ],
+  "jobs": [
+    {
+      "job_id": "builtin_A",
+      "voice_key": "builtin",
+      "arm": "A",
+      "cfg_weight": 0.5,
+      "request_template": "requests/builtin_A.json",
+      "blind_pair": "Pair 1",
+      "blind_label": "Clip A"
+    },
+    {
+      "job_id": "mama_B",
+      "voice_key": "mama_mire",
+      "arm": "B",
+      "cfg_weight": 0.3,
+      "request_template": "requests/mama_B.json",
+      "blind_pair": "Pair 2",
+      "blind_label": "Clip A"
+    },
+    {
+      "job_id": "builtin_B",
+      "voice_key": "builtin",
+      "arm": "B",
+      "cfg_weight": 0.3,
+      "request_template": "requests/builtin_B.json",
+      "blind_pair": "Pair 1",
+      "blind_label": "Clip B"
+    },
+    {
+      "job_id": "mama_A",
+      "voice_key": "mama_mire",
+      "arm": "A",
+      "cfg_weight": 0.5,
+      "request_template": "requests/mama_A.json",
+      "blind_pair": "Pair 2",
+      "blind_label": "Clip B"
+    }
+  ],
+  "interpretation": "Within-voice CFG difference test on one passage/seed; no demonstrated general improvement.",
+  "randomization": "SystemRandom only for private blind labels; model seed remains731."
+}

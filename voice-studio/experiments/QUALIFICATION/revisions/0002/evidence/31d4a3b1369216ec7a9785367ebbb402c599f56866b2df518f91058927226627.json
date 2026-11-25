@@ -1,0 +1,24 @@
+{
+  "utc": "2026-10-25T18:23:16.738419+00:00",
+  "command": [
+    "timeout",
+    "10",
+    "bwrap",
+    "--unshare-all",
+    "--die-with-parent",
+    "--ro-bind",
+    "/",
+    "/",
+    "--",
+    "/bin/true"
+  ],
+  "exit_code": 1,
+  "status": "OS denied before guest execution",
+  "stderr": "bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted",
+  "installed_app_modified": false,
+  "writes_to_host_or_user_data": false,
+  "namespace_capability": "not established",
+  "retried": false,
+  "alternate_access_attempted": false,
+  "blocker": "Clean install lifecycle needs a separately authorized disposable Debian13 guest with supported namespace/VM access and dependency provisioning; existing cache lacks runtime dependency DEBs."
+}

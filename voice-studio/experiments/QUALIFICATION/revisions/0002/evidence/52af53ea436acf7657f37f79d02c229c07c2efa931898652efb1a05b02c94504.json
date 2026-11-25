@@ -1,0 +1,97 @@
+{
+  "command": [
+    ".venv-linux-build/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "--junitxml=../voice-studio-qualification-evidence/full-source-py312.xml"
+  ],
+  "cwd": "../voice-studio-qualification",
+  "before": {
+    "free_bytes": 49246416896,
+    "setup_build_disk_bytes": 3051839488
+  },
+  "status": "failed",
+  "network_package_resolution_disabled": true,
+  "models_offline": true,
+  "disk_cap_bytes": 8589934592,
+  "free_reserve_bytes": 21474836480,
+  "samples": [
+    {
+      "free_bytes": 49246404608,
+      "setup_build_disk_bytes": 3051872256,
+      "elapsed_seconds": 1.396
+    },
+    {
+      "free_bytes": 49241088000,
+      "setup_build_disk_bytes": 3054968832,
+      "elapsed_seconds": 2.643
+    },
+    {
+      "free_bytes": 49238773760,
+      "setup_build_disk_bytes": 3056517120,
+      "elapsed_seconds": 3.845
+    },
+    {
+      "free_bytes": 49238081536,
+      "setup_build_disk_bytes": 3056984064,
+      "elapsed_seconds": 5.013
+    },
+    {
+      "free_bytes": 49236697088,
+      "setup_build_disk_bytes": 3057831936,
+      "elapsed_seconds": 6.199
+    },
+    {
+      "free_bytes": 49236156416,
+      "setup_build_disk_bytes": 3058192384,
+      "elapsed_seconds": 7.349
+    },
+    {
+      "free_bytes": 49236131840,
+      "setup_build_disk_bytes": 3058204672,
+      "elapsed_seconds": 8.489
+    },
+    {
+      "free_bytes": 49236074496,
+      "setup_build_disk_bytes": 3058229248,
+      "elapsed_seconds": 9.642
+    },
+    {
+      "free_bytes": 49236066304,
+      "setup_build_disk_bytes": 3058237440,
+      "elapsed_seconds": 10.804
+    },
+    {
+      "free_bytes": 49235886080,
+      "setup_build_disk_bytes": 3058360320,
+      "elapsed_seconds": 11.96
+    },
+    {
+      "free_bytes": 49235673088,
+      "setup_build_disk_bytes": 3058470912,
+      "elapsed_seconds": 13.094
+    },
+    {
+      "free_bytes": 49235554304,
+      "setup_build_disk_bytes": 3058556928,
+      "elapsed_seconds": 14.238
+    },
+    {
+      "free_bytes": 49234464768,
+      "setup_build_disk_bytes": 3058987008,
+      "elapsed_seconds": 15.419
+    },
+    {
+      "free_bytes": 49233813504,
+      "setup_build_disk_bytes": 3059146752,
+      "elapsed_seconds": 16.625
+    }
+  ],
+  "exit_code": 1,
+  "elapsed_seconds": 17.125,
+  "after": {
+    "free_bytes": 49233743872,
+    "setup_build_disk_bytes": 3059146752
+  }
+}

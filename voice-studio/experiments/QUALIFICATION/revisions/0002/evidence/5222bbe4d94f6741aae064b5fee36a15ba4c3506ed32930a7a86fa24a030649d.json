@@ -1,0 +1,130 @@
+{
+  "status": "passed",
+  "scope": "Real offline local Nano/Turbo tokenizer construction and encode/decode only; not TTS model readiness or speech acceptance.",
+  "original_harness_report": "result.json",
+  "original_harness_preserved": true,
+  "harness_postcondition": "Extra no-PyTorch-import assertion failed despite successful tokenizer operations; root clarified dependency imports are permitted. No rerun.",
+  "checks": {
+    "six_files_hash_verified": true,
+    "consistent_revisions_per_model": true,
+    "both_constructed_and_exact_roundtrip": true,
+    "only_torch_dependency_modules_flagged": true,
+    "no_recorded_weight_or_network_attempts": true,
+    "offline_environment": true,
+    "bounded_two_threads": true
+  },
+  "dependency_import_roots_flagged": [
+    "torch"
+  ],
+  "verification_method": "Reviewed existing report and exact executed code only. No assets, models, executable, reference or audio reread; no runtime rerun.",
+  "execution_boundary": "Only AutoTokenizer.from_pretrained(local_dir,local_files_only=True,trust_remote_code=False), encode(list IDs) and decode were called. No speech/model construction API, weight loader, tensors/GPU placement or synthesis call was made; no TTS modules were in the flagged loaded-module list. Python asset open audit recorded no weight-open attempts.",
+  "metadata_provenance": "Existing local Hugging Face .metadata revision/object hashes; not an online publisher revalidation.",
+  "models": [
+    {
+      "model": "nano",
+      "format": "vocab+merges",
+      "revision": "71ccd1d0081b430592cea481f4307e764e07bc64",
+      "tokenizer_class": "GPT2Tokenizer",
+      "vocabulary_size": 50257,
+      "total_tokenizer_size": 50276,
+      "token_count": 9,
+      "roundtrip_exact": true,
+      "files": [
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 3878,
+          "revision": "71ccd1d0081b430592cea481f4307e764e07bc64",
+          "algorithm": "git_blob_sha1",
+          "expected": "58bc759ea7dab3dd5442f0500e493f170eeba67f",
+          "actual": "58bc759ea7dab3dd5442f0500e493f170eeba67f",
+          "verified": true
+        },
+        {
+          "name": "vocab.json",
+          "size_bytes": 999186,
+          "revision": "71ccd1d0081b430592cea481f4307e764e07bc64",
+          "algorithm": "git_blob_sha1",
+          "expected": "a15dd0028acd1dd2c1c2394c80e1de8f3f12a0e4",
+          "actual": "a15dd0028acd1dd2c1c2394c80e1de8f3f12a0e4",
+          "verified": true
+        },
+        {
+          "name": "merges.txt",
+          "size_bytes": 456318,
+          "revision": "71ccd1d0081b430592cea481f4307e764e07bc64",
+          "algorithm": "git_blob_sha1",
+          "expected": "226b0752cac7789c48f0cb3ec53eda48b7be36cc",
+          "actual": "226b0752cac7789c48f0cb3ec53eda48b7be36cc",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "model": "turbo",
+      "format": "vocab+merges",
+      "revision": "749d1c1a46eb10492095d68fbcf55691ccf137cd",
+      "tokenizer_class": "GPT2Tokenizer",
+      "vocabulary_size": 50257,
+      "total_tokenizer_size": 50276,
+      "token_count": 9,
+      "roundtrip_exact": true,
+      "files": [
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 3878,
+          "revision": "749d1c1a46eb10492095d68fbcf55691ccf137cd",
+          "algorithm": "git_blob_sha1",
+          "expected": "58bc759ea7dab3dd5442f0500e493f170eeba67f",
+          "actual": "58bc759ea7dab3dd5442f0500e493f170eeba67f",
+          "verified": true
+        },
+        {
+          "name": "vocab.json",
+          "size_bytes": 999186,
+          "revision": "749d1c1a46eb10492095d68fbcf55691ccf137cd",
+          "algorithm": "git_blob_sha1",
+          "expected": "a15dd0028acd1dd2c1c2394c80e1de8f3f12a0e4",
+          "actual": "a15dd0028acd1dd2c1c2394c80e1de8f3f12a0e4",
+          "verified": true
+        },
+        {
+          "name": "merges.txt",
+          "size_bytes": 456318,
+          "revision": "749d1c1a46eb10492095d68fbcf55691ccf137cd",
+          "algorithm": "git_blob_sha1",
+          "expected": "226b0752cac7789c48f0cb3ec53eda48b7be36cc",
+          "actual": "226b0752cac7789c48f0cb3ec53eda48b7be36cc",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "original_seconds": 3.9049,
+  "tokenizer_asset_bytes_read_original": 2918764,
+  "observed_python_asset_open_paths_original": [
+    "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/nano/.cache/huggingface/download/merges.txt.metadata",
+    "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/nano/.cache/huggingface/download/tokenizer_config.json.metadata",
+    "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/nano/.cache/huggingface/download/vocab.json.metadata",
+    "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/nano/merges.txt",
+    "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/nano/tokenizer_config.json",
+    "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/nano/vocab.json",
+    "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/turbo/.cache/huggingface/download/merges.txt.metadata",
+    "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/turbo/.cache/huggingface/download/tokenizer_config.json.metadata",
+    "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/turbo/.cache/huggingface/download/vocab.json.metadata",
+    "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/turbo/merges.txt",
+    "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/turbo/tokenizer_config.json",
+    "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/turbo/vocab.json"
+  ],
+  "speech_model_construction": false,
+  "speech_weight_reads": false,
+  "audio_or_synthesis": false,
+  "GPU_jobs": false,
+  "downloads": false,
+  "installation": false,
+  "limitations": [
+    "No Nano/Turbo speech model loading or rendering was tested.",
+    "No real network download/cancel/resume or clean-machine model install was tested.",
+    "The fast tokenizer JSON alternative was not present; both existing installations used vocab.json+merges.txt."
+  ],
+  "tokenizer_implementation_note": "Both AutoTokenizer calls returned GPT2Tokenizer (the slow local vocab+merges implementation), which satisfies the requested construction/encode/decode gate; no fast-class requirement was requested."
+}

@@ -1,0 +1,75 @@
+{
+  "status": "passed",
+  "edition": "DJ Writer 0.9.4 Ollama2 Linux",
+  "debian_package_version": "0.9.4+ollama2",
+  "glibc_minimum": "2.41",
+  "regression_tests": 188,
+  "additional_targeted_tests": {
+    "themed_GUI_and_provider": 6,
+    "packaging_and_no_git_source": 7
+  },
+  "frozen_gui_and_provider_discovery": "passed",
+  "extracted_portable_repeated_startup": "passed",
+  "extracted_debian_gui_startup": "passed",
+  "corresponding_source_hashes_checked": 267,
+  "profile_and_model_markers_preserved": true,
+  "baseline_and_ollama1_assets_preserved": true,
+  "actual_package_manager_install_tested": false,
+  "small_screen_layout": {
+    "theme": "writer_theme.apply_theme",
+    "requested": [
+      900,
+      720
+    ],
+    "actual": [
+      900,
+      720
+    ],
+    "minimum_size_hint": [
+      179,
+      264
+    ],
+    "save_top_y": 673,
+    "save_bottom_y": 708,
+    "viewport_height": 656,
+    "vertical_scroll_maximum": 423
+  },
+  "actual_cpu_model_compatibility": {
+    "status": "passed",
+    "model": "qwen3:0.6b",
+    "provider": "native Ollama /api/chat",
+    "requests": 2,
+    "num_gpu": 0,
+    "num_thread": 2,
+    "num_ctx": 2048,
+    "num_predict_max": 64,
+    "keep_alive": 0,
+    "wall_seconds": 7.16,
+    "resident_models_before": [],
+    "observed_cpu_residency": true,
+    "observations": 13,
+    "max_observed_vram_bytes": 0,
+    "selected_model_resident_after": false,
+    "text": "Mister The Plague & Plague Radio,  \nThe Plague is on.",
+    "structured_text": "This is Mister The Plague on Plague Radio.",
+    "scope": "Actual installed-model adapter completion/JSON compatibility, not a full editorial quality evaluation or full-profile DJ generation. No downloads, training, GPU lease or server configuration changes."
+  },
+  "slower_model_bounded_attempt": {
+    "status": "deadline_reached",
+    "model": "qwen3:4b",
+    "request_deadline_seconds": 40,
+    "num_gpu": 0,
+    "num_thread": 2,
+    "num_ctx": 2048,
+    "num_predict_max": 96,
+    "keep_alive": 0,
+    "completed_draft": false,
+    "selected_model_resident_after": false,
+    "server_changed": false
+  },
+  "limits": [
+    "Debian 13 / glibc2.41 x86-64 required for this local DJ build.",
+    "Native API/text/JSON compatibility established; full-profile editorial quality and larger-model CPU performance still need user acceptance.",
+    "No model downloads/training, GPU lease, server reconfiguration, or unrelated workload interruption."
+  ]
+}

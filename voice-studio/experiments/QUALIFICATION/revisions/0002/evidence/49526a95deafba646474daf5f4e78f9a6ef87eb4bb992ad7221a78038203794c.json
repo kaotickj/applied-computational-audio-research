@@ -1,0 +1,46 @@
+{
+  "kind": "supported-Python source-overlay GUI acceptance, not fresh package",
+  "baseline_sha": "5b3ed5e7a811e7950820359a3b91ce45dcb810aa",
+  "version": "1.0.0rc1",
+  "python": "3.12.15",
+  "qt": "6.11.0",
+  "numpy": "1.26.4",
+  "installed_executable": "/usr/lib/plagues-voice-studio/PlaguesVoiceStudio030Experimental",
+  "source": "/home/kaotickj/Documents/Codex/2026-10-23/task-2/voice-studio-rc",
+  "isolated_state": true,
+  "inference": false,
+  "playback": false,
+  "downloads": false,
+  "tests_collected_before_final_index_patch": 339,
+  "changed_source_at_gui_test": {
+    "app.py": "cf492877ee4f09e5ef6981f13b47d377fc2ebf0d7d089d3c72ab7e0ffc72bbe6",
+    "engine_lab.py": "117b4ce407bcd37979a9af7a6046a6d34c0287a0d630a653c8b81420631c02c7",
+    "model_manager.py": "e1fb346e58986b7b513fc7bc0c9a1b3b40b69ea2fef8f0d63bba26998894f9f5",
+    "bethesda_widget.py": "e02d9f6700d0fe1118802bac72349d643ee642531a0ec6a1a07247bab049112f",
+    "ui_smoke_test.py": "ff2690375f39a80b1b4c7a889fb41122e6a06bb90f48171b596d1bffd12d6a75",
+    "optional_engines.py": "ccd57befbd5d3cab65fa0233bc3d87bba6701d7f39e3208d151fe8cf4cd964e9"
+  },
+  "source_suite": {
+    "passed": 342,
+    "skipped": 1,
+    "subtests_passed": 4,
+    "seconds": 11.43,
+    "log": "source-overlay-suite-312-final.log",
+    "junit": "source-overlay-suite-312-final.xml",
+    "skipped_reason": "Windows-only owned interpreter process-tree cancellation on Linux"
+  },
+  "source_unchanged_during_suite": true,
+  "source_snapshot": "tested-source-snapshot.json",
+  "fresh_frozen_package": false,
+  "real_model_installation": false,
+  "real_model_loading": false,
+  "candidate_commit": "486d618ca016d22b4d433687faa595b5c297a3a1",
+  "candidate_tree": "380c9fea247c391d181a6fb13ad6128dfeddecf4",
+  "all_tested_snapshot_files_match_HEAD": true,
+  "gui_final": {
+    "status": "passed",
+    "candidate_commit": "486d618ca016d22b4d433687faa595b5c297a3a1",
+    "report": "source-overlay-ui-312-final.json",
+    "log": "source-overlay-ui-312-final.log"
+  }
+}

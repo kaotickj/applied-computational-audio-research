@@ -1,0 +1,50 @@
+{
+  "recorded_utc": "2026-10-25T19:09:32.749715+00:00",
+  "status": "installed_verified",
+  "package": [
+    "install ok installed",
+    "1.0.0~rc2-1",
+    "amd64"
+  ],
+  "build": {
+    "version": "1.0.0rc2",
+    "commit": "ebb921addeb59193565bbf296888a933ab12bdb8",
+    "platform": "Linux-6.12.113+deb13-amd64-x86_64-with-glibc2.41",
+    "python": "3.12.15",
+    "libc": [
+      "glibc",
+      "2.41"
+    ],
+    "edition": "Linux x86-64 experimental, CPU, model-on-demand"
+  },
+  "executable_sha256": "8d9eb14d07124a0af56f35f54d708f10497000a69d93018da4c8bef247d899ee",
+  "candidate_deb_sha256": "83a1bfb74a05c80626997266d158984dbe087b84f2c1b0f1002aaf763145993d",
+  "rollback": {
+    "path": "/root/plagues-voice-studio-backups/20261025T185517Z/plagues-voice-studio_1.0.0~rc1-1_amd64.deb",
+    "bytes": 395780484,
+    "sha256": "9dac709d199b657c208b53a93980816141bf1f9527b7b1b650df822433a44f4d",
+    "command": [
+      "dpkg",
+      "--install",
+      "--",
+      "/root/plagues-voice-studio-backups/20261025T185517Z/plagues-voice-studio_1.0.0~rc1-1_amd64.deb"
+    ],
+    "dpkg_no_act_exit_code": 0
+  },
+  "private_backup": "/root/plagues-voice-studio-backups/20261025T185517Z",
+  "snapshot_files_copied": 47,
+  "personal_entries_verified_unchanged": 56,
+  "reference_records_verified_unchanged": 5,
+  "metadata_plugin_bytes": 137676,
+  "rollback_dry_run_exit_code": 0,
+  "candidate_dry_run_exit_code": 0,
+  "dpkg_install_exit_code": 0,
+  "install_seconds": 44.463,
+  "minimum_observed_free_bytes": 35819487232,
+  "current_free_bytes": 37415780352,
+  "normal_gui_started_by_agent": false,
+  "render_started_by_agent": false,
+  "pushed": false,
+  "manual_acceptance": "pending; no push before Jay manual test",
+  "preservation_scope": "Checked immediately after installation, before manual user edits; no restoration of later user changes is automatic."
+}

@@ -1,0 +1,104 @@
+{
+  "qualification_commit": "337e84bd376862d011490d8345dbfab0cd6f1cdd",
+  "preserved_candidate_commit": "c1efe821618473942b06ff0807bc3ad09ca69837",
+  "build": {
+    "status": "blocked_missing_prerequisite",
+    "attempt_exit_code": 127,
+    "failed_action": "PVS_BUILD_PYTHON=python3.12 bash scripts/build_linux.sh",
+    "target": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification",
+    "reason": "scripts/build_linux.sh line11: python3.12 command not found",
+    "package_or_model_downloaded": false,
+    "installed_app_changed": false,
+    "log": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/offline-build-attempt.log"
+  },
+  "repair": {
+    "status": "not_started_pending_bounded_dependency_setup_approval",
+    "python": "CPython3.12.15 x86_64-unknown-linux-gnu install_only_stripped, Astral20261021",
+    "python_download_bytes": 34479606,
+    "python_sha256": "6d7521138fd33afddc1ccd08abb007d9a2829e38117c2576f9efdc0ec73ce772",
+    "python_release": "https://github.com/astral-sh/python-build-standalone/releases/tag/20261021",
+    "interpreter_destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/python/bin/python3.12",
+    "venv_destination": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/.venv-linux-build",
+    "cached_wheels_pending_integrity_verification": 29,
+    "missing_pinned_wheels": 93,
+    "missing_wheel_bytes": 443355315,
+    "pip_bootstrap": "pip26.2.1",
+    "pip_download_bytes": 1816632,
+    "pinned_source_repos": [
+      "https://github.com/resemble-ai/chatterbox/tree/5de7a54aa4e5e2baadb0182dde554908b48b85c2",
+      "https://github.com/resemble-ai/Perth/tree/ff1c8ac55a976971245cdd53c18d6131ca00d993"
+    ],
+    "expected_new_transfer_bytes_before_git_overhead": 482158360,
+    "proposed_download_ceiling_bytes": 750000000,
+    "estimated_additional_disk_gib": "4-6 including environment and local package outputs",
+    "proposed_disk_ceiling_gib": 8,
+    "disk_estimate_is_not_measured": true,
+    "system_package_changes_indicated": false,
+    "models_to_download": [],
+    "existing_watermark_asset_to_verify_and_reuse": "/usr/lib/plagues-voice-studio/_internal/perth/perth_net/pretrained/implicit/perth_net_250000.pth.tar",
+    "watermark_asset_bytes": 37429684,
+    "source_fetch_must_exclude_existing_watermark_model_blob": true,
+    "source_fetch_note": "Use filtered sparse source retrieval; do not download a whole Perth archive containing the model. Verify existing asset before private reuse.",
+    "metadata": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/build-repair-metadata.json",
+    "cache_correlation": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/build-repair-cache-correlation.json"
+  },
+  "non_audio_checks": {
+    "startup_settings_help": 23,
+    "help_targeted_tests": 5,
+    "real_qt_widgets": true,
+    "media_objects": "inert doubles only; no alternate sound-server access",
+    "ml_imports_or_subprocess_attempts": 0,
+    "source_clean_after": true
+  },
+  "matched_synthesis_plan": {
+    "status": "not_attempted_pending_root_broadcast_clear_and_compatible_runtime",
+    "engine": "Chatterbox Original English",
+    "device": "cpu",
+    "gpu_jobs": 0,
+    "threads": 6,
+    "seed": 731,
+    "runs": 2,
+    "schedule": "sequential fresh processes; no concurrent generators",
+    "text": "The museum opens at nine. Visitors can explore the northern gallery before the afternoon tour. Please keep this passage calm and clear. The next room contains a map of the harbor and a short history of the people who lived nearby.",
+    "reference": "Resolve the existing approved approximately17.6-second reference by stable voice ID; do not copy, modify or play it during preparation.",
+    "comparison": [
+      "custom legacy defaults",
+      "clear_narration"
+    ],
+    "effective_settings_intentionally_equal": true,
+    "purpose": "reproducibility and regression check, not a claim of acoustic improvement",
+    "estimated_ram_budget_gib": 12,
+    "cpu_run_timeout_seconds": 300,
+    "estimates_not_measurements": true,
+    "measure": [
+      "candidate/runtime/model identity",
+      "wall time",
+      "peak RSS",
+      "output duration/sample rate/RMS",
+      "sidecar manuscript/prepared text/settings/render plan"
+    ],
+    "listening_status": "separate, pending; file checks cannot establish intelligibility or identity",
+    "permission_to_run_inference_received": false
+  },
+  "qwen_customvoice": {
+    "installed_model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+    "revision": "0c0e3051f131929182e2c023b9537f8b1c68adfe",
+    "runtime": "/opt/gnb-reading-voice",
+    "package": "qwen-tts0.1.1",
+    "torch": "2.10.0+rocm7.1",
+    "supports": "generate_custom_voice with preset speaker and optional separate instruction",
+    "cloning_supported": false,
+    "current_studio_adapter": "Base-only generate_voice_clone",
+    "base_download_planned": false,
+    "support_is_separate_capability_slice": true,
+    "minimal_future_changes": [
+      "explicit CustomVoice model capability/local source",
+      "speaker chooser and neutral-default separate instruction",
+      "reference/transcript controls unavailable for CustomVoice",
+      "verify model type; no silent substitution",
+      "dispatch/sidecar/settings/cancellation/mock tests before real synthesis"
+    ],
+    "estimated_cpu_ram_budget_gib": "16-24; unmeasured",
+    "radeon_support_verified": false
+  }
+}

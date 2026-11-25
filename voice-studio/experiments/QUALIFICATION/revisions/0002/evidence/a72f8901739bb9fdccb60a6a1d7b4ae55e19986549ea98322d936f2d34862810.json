@@ -1,0 +1,256 @@
+{
+  "audit": "Read-only platform release gate audit; no build, inference, audio access/playback, network, download, install, push or workflow dispatch performed.",
+  "recorded_at_utc": "2026-10-25T18:09:38.799023+00:00",
+  "source_snapshot": {
+    "branch": "codex/natural-narration-qualified",
+    "head": "aac92f9aa15d6630aaff8293cd0459b267b8096d",
+    "status_short": [
+      "M src/chatterbox_studio/app.py",
+      " M src/chatterbox_studio/help_center.py",
+      " M src/chatterbox_studio/jobs.py",
+      " M tests/test_narration_help.py",
+      " M tests/test_narration_profiles.py",
+      "?? tests/test_natural_narration_acceptance.py"
+    ],
+    "uncommitted_diff_sha256": "0a8d45624a6ebd3ca9481f0d2c611522004d08b5fb475eabcd2f924af731fe61",
+    "snapshot_note": "Concurrent implementation is in progress. Existing AAC artifacts qualify committed AAC only, not this dirty working tree."
+  },
+  "qualified_artifact_commit": "aac92f9aa15d6630aaff8293cd0459b267b8096d",
+  "matrix": [
+    {
+      "platform": "Linux Debian13 amd64 CPU",
+      "gate": "Pinned source regression",
+      "status": "PASS_FOR_AAC",
+      "evidence": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/full-source-py312-librosa.json",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/full-source-py312-librosa.xml"
+      ],
+      "scope": "400 passed, 1 Windows cancellation skipped, 4 subtests; final saved suite has no failures."
+    },
+    {
+      "platform": "Linux Debian13 amd64 CPU",
+      "gate": "Frozen imports, owned-source comparison, real Qt no-audio GUI",
+      "status": "PASS_FOR_AAC",
+      "evidence": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/frozen-runtime-report-aac92f9.json",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/frozen-owned-source-report-aac92f9.json",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/frozen-ui-no-audio-report-aac92f9.json"
+      ],
+      "scope": "GUI used inert media; no desktop playback acceptance."
+    },
+    {
+      "platform": "Linux Debian13 amd64 CPU",
+      "gate": "Portable and Debian package construction/static checks",
+      "status": "PASS_FOR_AAC",
+      "evidence": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/package-portable-aac92f9.json",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/package-deb-aac92f9.json",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/deb-linked-staging.json",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/setup-build-results.json"
+      ],
+      "scope": "Portable 21 independent checks, Debian 41; .deb not installed. Source report has artifact paths/digests."
+    },
+    {
+      "platform": "Linux Debian13 amd64 CPU",
+      "gate": "Frozen Original English synthesis with existing built-in/custom references",
+      "status": "PASS_BOUNDED_AAC",
+      "evidence": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/synthesis-independent-aac92f9.json",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/cross-voice-cfg-prep-20261025/private-provenance/independent-validation-20261025T173002Z.json"
+      ],
+      "scope": "Saved provenance validates exact AAC, bounded fixed passage/seed results; not other engines, GPUs or general quality."
+    },
+    {
+      "platform": "Linux Debian13 amd64 CPU",
+      "gate": "Human listening",
+      "status": "PASS_EXACT_FILES_ONLY",
+      "evidence": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/human-listening-acceptance-20261025.json",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/cross-voice-cfg-prep-20261025/private-provenance/human-listening-preference-20261025.json"
+      ],
+      "scope": "One 7.6s sample accepted. Two blind pairs preferred CFG0.3 on one passage/seed with built-in and Mama Mire references; Natural Narration UI/profile itself is unbuilt."
+    },
+    {
+      "platform": "Linux Debian13 amd64 CPU",
+      "gate": "Natural Narration working tree source/package qualification",
+      "status": "UNRUN_IN_SAVED_AAC_EVIDENCE",
+      "evidence": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/src/chatterbox_studio/jobs.py",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/src/chatterbox_studio/app.py"
+      ],
+      "scope": "At audit snapshot, uncommitted changes add Original-English-only profile/CFG0.3. Rebuild/test/rebind final source before release."
+    },
+    {
+      "platform": "Linux Debian13 amd64 CPU",
+      "gate": "Actual desktop playback",
+      "status": "UNRUN",
+      "evidence": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/setup-build-results.json",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/frozen-ui-no-audio-report-aac92f9.json"
+      ]
+    },
+    {
+      "platform": "Linux Debian13 amd64 CPU",
+      "gate": "Fresh disposable install/reinstall/upgrade/remove and user-data preservation",
+      "status": "UNRUN_CURRENT_CANDIDATE",
+      "evidence": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/setup-build-results.json",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/deb-linked-staging.json"
+      ],
+      "scope": "Historical workflow and old installed RC do not qualify newly built .deb."
+    },
+    {
+      "platform": "Ubuntu24.04 or other Linux distributions",
+      "gate": "Local AAC artifact compatibility",
+      "status": "UNESTABLISHED",
+      "evidence": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/dist/linux-qualified-aac92f9/PlaguesVoiceStudio030Experimental/BUILD-INFO.json",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/LINUX.md"
+      ],
+      "scope": "Local AAC built on Debian13 glibc2.41, whereas LINUX.md describes Ubuntu24.04/glibc2.39 baseline. Do not claim baseline compatibility from this artifact."
+    },
+    {
+      "platform": "Linux optional engines/GPU",
+      "gate": "Current-candidate Qwen/Index/Kokoro and Radeon acceleration",
+      "status": "UNRUN_CURRENT_CANDIDATE",
+      "evidence": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/setup-build-results.json",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/LINUX.md"
+      ],
+      "scope": "Current synthesis evidence is Chatterbox Original CPU. Old runtime/config inventory is not current engine acceptance."
+    },
+    {
+      "platform": "Windows",
+      "gate": "Source suite including native cancellation, frozen imports/UI/source identity, portable/installer creation",
+      "status": "UNRUN_CURRENT_CANDIDATE",
+      "evidence": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/.github/workflows/windows-build.yml",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/scripts/build_windows.ps1"
+      ],
+      "scope": "Historical a543df7 and published RC run claims do not validate AAC or Natural Narration."
+    },
+    {
+      "platform": "Windows",
+      "gate": "Fresh installed startup/reinstall/uninstall/data-preservation acceptance",
+      "status": "UNRUN_CURRENT_CANDIDATE",
+      "evidence": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/.github/workflows/windows-build.yml",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/scripts/test_installer.ps1"
+      ]
+    },
+    {
+      "platform": "Windows",
+      "gate": "New profile real synthesis and desktop listening",
+      "status": "UNRUN_CURRENT_CANDIDATE",
+      "evidence": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/scripts/test_frozen_speech.ps1"
+      ],
+      "scope": "Existing hosted workflow does not synthesize; historical speech script does not specify new generation_profile."
+    },
+    {
+      "platform": "Windows and Linux",
+      "gate": "Bethesda structural/resampling/GUI logic tests",
+      "status": "PASS_LINUX_SOFTWARE_ONLY_FOR_AAC",
+      "evidence": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/full-source-py312-librosa.xml",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/BETHESDA_RELEASE_CHECK.md",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/.github/workflows/bethesda-tests.yml"
+      ],
+      "scope": "Actual FFmpeg resampling, simulated FaceFX/xWMA outputs. Parametrized platform tests are not native Windows acceptance."
+    },
+    {
+      "platform": "Linux",
+      "gate": "Bethesda LIP/XWM/FUZ production",
+      "status": "EXCLUDED_BY_DESIGN",
+      "evidence": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/LINUX.md",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/BETHESDA_RELEASE_CHECK.md",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/ChatterboxStudio.spec",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/tests/test_bethesda_platform.py"
+      ],
+      "scope": "Production tab/module/handoff omitted; ordinary WAV/MP3 retained; no integrated/tested Wine route."
+    },
+    {
+      "platform": "Windows Bethesda",
+      "gate": "Real LIP/XWM/FUZ conversion and game dialogue/lip-sync",
+      "status": "UNRUN",
+      "evidence": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/BETHESDA_RELEASE_CHECK.md"
+      ],
+      "required_external_tools": [
+        "FaceFXWrapper",
+        "FonixData.cdf",
+        "WMAEncodeRS or Creation Kit xwmaencode",
+        "A configured game dialogue response with exact Creation Kit response filename"
+      ],
+      "scope": "Record only game/encoder combinations actually tested."
+    }
+  ],
+  "historical_failures_resolved_in_aac": [
+    {
+      "failure": "First source suite host-socket dependency",
+      "superseded_by": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/full-source-py312-recheck.xml"
+    },
+    {
+      "failure": "First frozen 8d47912 Librosa/Numba source cache locator",
+      "superseded_by": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/frozen-runtime-report-aac92f9.json"
+    }
+  ],
+  "workflow_inventory": {
+    "linux": {
+      "triggers": [
+        "workflow_dispatch only"
+      ],
+      "source": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/.github/workflows/linux-build.yml",
+      "jobs": [
+        "build",
+        "extracted_startup",
+        "debian_installer"
+      ],
+      "note": "No current workflow triggered; local Linux builds remain policy default."
+    },
+    "windows": {
+      "triggers": [
+        "workflow_dispatch",
+        "push main/develop/release/**",
+        "push v* tags"
+      ],
+      "source": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/.github/workflows/windows-build.yml",
+      "required_jobs": [
+        "windows",
+        "installer_acceptance",
+        "installer_smoke"
+      ],
+      "tag_publication": "v* tags publish automatically after gating jobs pass."
+    },
+    "bethesda": {
+      "triggers": [
+        "workflow_dispatch",
+        "pull_request main/develop",
+        "push develop matching src/**,tests/**,workflow path"
+      ],
+      "source": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/.github/workflows/bethesda-tests.yml",
+      "matrix": [
+        "ubuntu-latest",
+        "windows-2022"
+      ],
+      "python": "3.11",
+      "scope": "Focused automated simulated-tool checks, no TTS models."
+    }
+  },
+  "minimal_windows_major_test_proposal": {
+    "new_workflow_indispensable": false,
+    "proposal": "After authorization and final-source availability, manually dispatch existing windows-build.yml on the final non-tag branch; bind exact head SHA and require windows, installer_acceptance, installer_smoke. Do not use a release tag as a test trigger.",
+    "additional_new_profile_acceptance": "Explicit final-profile/selected-passage coverage must accompany source/package checks. Any real Windows TTS/listening remains separate, bounded and coordinated.",
+    "no_model_download_constraint": "-Slim omits Chatterbox weights, but pip fetches pinned Perth source containing a 37429684-byte pretrained watermark asset. Unmodified hosted dependency setup needs approved existing-asset reuse or explicit exception; no action taken."
+  },
+  "critical_release_blockers_or_scope_decisions": [
+    "Freeze final source/commit after Natural Narration changes; AAC packages are older and must not be relabeled as final Natural Narration builds.",
+    "Produce final Linux package/source-identity evidence and satisfy or explicitly scope out fresh disposable installer acceptance and desktop playback.",
+    "Windows release needs native current-source workflow evidence; historical RC passes are insufficient.",
+    "Real Bethesda conversion/in-game acceptance remains absent; may remain an explicit experimental/unverified Windows capability rather than a claim of verified game support.",
+    "Reconcile stale docs: RELEASE_READINESS is Oct20 historical; CLEAR_NARRATION_CANDIDATE still says real synthesis/package/listening pending; qualification-summary.json records pre-repair blocked state superseded by setup-build-results.json.",
+    "Current version remains 1.0.0rc1 and Debian1.0.0~rc1-1, matching existing release/installed package. Choose unique release identity/package ordering before publication rather than replacing an old RC asset ambiguously.",
+    "Align Linux artifact platform statement with actual Debian13/glibc2.41 local build; Ubuntu24.04/glibc2.39 compatibility is unestablished."
+  ]
+}

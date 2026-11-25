@@ -1,0 +1,386 @@
+{
+  "status": "recorded plan only; live transport/source/capacity gates not executed",
+  "source_read_hold": true,
+  "reason": "Observed repeated USB disconnects and lost write; root owns data-first recovery.",
+  "mutation_performed": false,
+  "tests": "6 temp metadata/planner/header fixtures passed; no prepare/commit/rollback modes executed",
+  "counts": {
+    "named_records": 15,
+    "unique_audio_hashes": 13,
+    "copy_files": 8,
+    "hardlink_files": 1,
+    "copy_bytes": 192639380
+  },
+  "actions": [
+    {
+      "name": "Billy-Bob",
+      "action": "copy",
+      "source": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voices/3999d412b4ed49ac8acce8e74f707654.wav",
+      "destination": "/home/kaotickj/.local/share/PlaguedAI/voices/3999d412b4ed49ac8acce8e74f707654.wav",
+      "bytes": 68812482,
+      "sha256": "de226640d029ab5be2e6dbe76d15a28c2eb52c36ce4968db7022584902f8a86a"
+    },
+    {
+      "name": "Monica Sellers",
+      "action": "hardlink",
+      "source": "/home/kaotickj/.local/share/PlaguedAI/voices/a92cee5b4cb54bfe9ebeece5d0223a8e.wav",
+      "destination": "/home/kaotickj/.local/share/PlaguedAI/voices/0f9ff30c828944a69de315aa5f31684d.wav",
+      "bytes": 1572232,
+      "sha256": "62ed87dc5c59dfdcff35aa0fd9eeea9e6e037aa954cde7ffb71224b0eb2fd5b2"
+    },
+    {
+      "name": "Johnny Watts",
+      "action": "copy",
+      "source": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voices/cdddb3c5695c479db52b064b70f0dcac.wav",
+      "destination": "/home/kaotickj/.local/share/PlaguedAI/voices/cdddb3c5695c479db52b064b70f0dcac.wav",
+      "bytes": 13500098,
+      "sha256": "dfda27c891294bf18e5cd4b2f7ecb9b831ecdeca9630f37f64f2c9818115ab5d"
+    },
+    {
+      "name": "Kaotick Jay",
+      "action": "copy",
+      "source": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voices/296a1deb722e4a7b93e7a8501112bb0f.wav",
+      "destination": "/home/kaotickj/.local/share/PlaguedAI/voices/296a1deb722e4a7b93e7a8501112bb0f.wav",
+      "bytes": 19213840,
+      "sha256": "f93b59a8d4c480d01258fe0e253b800617fc6c4bf6dc2a2864f600afe4fe6585"
+    },
+    {
+      "name": "Hattie Boggs",
+      "action": "reuse",
+      "source": "/home/kaotickj/.local/share/PlaguedAI/voices/eae7e83c3681426ca9ba59a4d7e2cacd.mp3",
+      "destination": "/home/kaotickj/.local/share/PlaguedAI/voices/eae7e83c3681426ca9ba59a4d7e2cacd.mp3",
+      "bytes": 1503443,
+      "sha256": "2ffff96cfe0279b7e2d4b57835758c088674030877de89ce34d37ff79459cf6e"
+    },
+    {
+      "name": "Tal Conroy",
+      "action": "copy",
+      "source": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voices/ec2751423ad84c288e62317d9942be7f.wav",
+      "destination": "/home/kaotickj/.local/share/PlaguedAI/voices/ec2751423ad84c288e62317d9942be7f.wav",
+      "bytes": 7674954,
+      "sha256": "3c9a3f6cc272afa191735cc2bfd596a5815da5f3c3a8c6011fd8c76886b02464"
+    },
+    {
+      "name": "Sabrina Reader",
+      "action": "copy",
+      "source": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voices/467454e0692e48ffbe874cef2e86d0ad.wav",
+      "destination": "/home/kaotickj/.local/share/PlaguedAI/voices/467454e0692e48ffbe874cef2e86d0ad.wav",
+      "bytes": 22761272,
+      "sha256": "48813b5ba065600e198ef52d873b06cbafa0756aa066764c74dd3d256feccce9"
+    },
+    {
+      "name": "DJT",
+      "action": "copy",
+      "source": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voices/e710bd8b23764e2d9d157825bd72b0b8.wav",
+      "destination": "/home/kaotickj/.local/share/PlaguedAI/voices/e710bd8b23764e2d9d157825bd72b0b8.wav",
+      "bytes": 46019992,
+      "sha256": "bba6859ca63b954f17d1635c0915e52185b6453e90c0310fdda8a7137594cc38"
+    },
+    {
+      "name": "Mister Roboto",
+      "action": "copy",
+      "source": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voices/83c3ba7b62ca42058e97db443c51af16.wav",
+      "destination": "/home/kaotickj/.local/share/PlaguedAI/voices/83c3ba7b62ca42058e97db443c51af16.wav",
+      "bytes": 8502978,
+      "sha256": "00c9ef68f8d0342edd4b44826e8b39a82fc95982e0e14e52357fae01bad643a8"
+    },
+    {
+      "name": "Brian",
+      "action": "copy",
+      "source": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voices/4869720da3ed489c9751c6c2b8bc36ca.wav",
+      "destination": "/home/kaotickj/.local/share/PlaguedAI/voices/4869720da3ed489c9751c6c2b8bc36ca.wav",
+      "bytes": 6153764,
+      "sha256": "ab0036cea0ac5030e3be0d28d745fba241cbb48a6092fbf317130be0004279d6"
+    }
+  ],
+  "original_five_dicts_unchanged": true,
+  "original_records": [
+    {
+      "id": "b50c77d29ef74b7bbc75c6c72846f5b1",
+      "name": "Mister The Plague",
+      "file": "052298bc49d345eb8fbde7474f5aaf4b.wav",
+      "duration": 83.5
+    },
+    {
+      "id": "fb64395d3f854880bee9b17768394f08",
+      "name": "Sabrina Talker",
+      "file": "a92cee5b4cb54bfe9ebeece5d0223a8e.wav",
+      "duration": 24.6
+    },
+    {
+      "id": "9f21b84b306943469b2c36c14513aaaa",
+      "name": "Mama Mire",
+      "file": "Mama_Mire_DJ_Approved.wav",
+      "duration": 17.5855
+    },
+    {
+      "id": "1d965b5676a4455380b96fd3239b0f1d",
+      "name": "Johnny Boom Boom",
+      "file": "1b315d65747a4e3fbbd0a6bcc3cc81d9.mp3",
+      "duration": 114.9
+    },
+    {
+      "id": "917e5905abc847d2878096afa227c2b4",
+      "name": "Mama-Mire-correct-name-original-pacing",
+      "file": "d08e88fe11a44369b0186fee6fc06920.wav",
+      "duration": 17.6
+    }
+  ],
+  "proposed_records": [
+    {
+      "id": "b50c77d29ef74b7bbc75c6c72846f5b1",
+      "name": "Mister The Plague",
+      "file": "052298bc49d345eb8fbde7474f5aaf4b.wav",
+      "duration": 83.5
+    },
+    {
+      "id": "fb64395d3f854880bee9b17768394f08",
+      "name": "Sabrina Talker",
+      "file": "a92cee5b4cb54bfe9ebeece5d0223a8e.wav",
+      "duration": 24.6
+    },
+    {
+      "id": "9f21b84b306943469b2c36c14513aaaa",
+      "name": "Mama Mire",
+      "file": "Mama_Mire_DJ_Approved.wav",
+      "duration": 17.5855
+    },
+    {
+      "id": "1d965b5676a4455380b96fd3239b0f1d",
+      "name": "Johnny Boom Boom",
+      "file": "1b315d65747a4e3fbbd0a6bcc3cc81d9.mp3",
+      "duration": 114.9
+    },
+    {
+      "id": "917e5905abc847d2878096afa227c2b4",
+      "name": "Mama-Mire-correct-name-original-pacing",
+      "file": "d08e88fe11a44369b0186fee6fc06920.wav",
+      "duration": 17.6
+    },
+    {
+      "id": "63ee7228c7f049899cfb766e1d45f51b",
+      "name": "Billy-Bob",
+      "file": "3999d412b4ed49ac8acce8e74f707654.wav",
+      "duration": 89.6,
+      "reference_provenance": {
+        "original_record": {
+          "id": "63ee7228c7f049899cfb766e1d45f51b",
+          "name": "Billy-Bob",
+          "file": "3999d412b4ed49ac8acce8e74f707654.wav",
+          "duration": 89.6
+        },
+        "source_root": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI",
+        "source_index": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voices.json",
+        "sha256": "de226640d029ab5be2e6dbe76d15a28c2eb52c36ce4968db7022584902f8a86a",
+        "bytes": 68812482,
+        "consolidation_manifest": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voice-consolidation.json"
+      }
+    },
+    {
+      "id": "076c95d33516413b8dbd8852a213a89a",
+      "name": "Monica Sellers",
+      "file": "0f9ff30c828944a69de315aa5f31684d.wav",
+      "duration": 24.6,
+      "reference_provenance": {
+        "original_record": {
+          "id": "076c95d33516413b8dbd8852a213a89a",
+          "name": "Monica Sellers",
+          "file": "0f9ff30c828944a69de315aa5f31684d.wav",
+          "duration": 24.6
+        },
+        "source_root": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI",
+        "source_index": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voices.json",
+        "sha256": "62ed87dc5c59dfdcff35aa0fd9eeea9e6e037aa954cde7ffb71224b0eb2fd5b2",
+        "bytes": 1572232,
+        "consolidation_manifest": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voice-consolidation.json"
+      }
+    },
+    {
+      "id": "36abc2a04ea84e33b68f48f3c079fc12",
+      "name": "Johnny Watts",
+      "file": "cdddb3c5695c479db52b064b70f0dcac.wav",
+      "duration": 17.6,
+      "reference_provenance": {
+        "original_record": {
+          "id": "36abc2a04ea84e33b68f48f3c079fc12",
+          "name": "Johnny Watts",
+          "file": "cdddb3c5695c479db52b064b70f0dcac.wav",
+          "duration": 17.6
+        },
+        "source_root": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI",
+        "source_index": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voices.json",
+        "sha256": "dfda27c891294bf18e5cd4b2f7ecb9b831ecdeca9630f37f64f2c9818115ab5d",
+        "bytes": 13500098,
+        "consolidation_manifest": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voice-consolidation.json"
+      }
+    },
+    {
+      "id": "legacy:3b3f9f76dd3e492b986c73346847b5fc",
+      "name": "Kaotick Jay",
+      "file": "296a1deb722e4a7b93e7a8501112bb0f.wav",
+      "duration": 100.0,
+      "reference_provenance": {
+        "original_record": {
+          "id": "legacy:3b3f9f76dd3e492b986c73346847b5fc",
+          "name": "Kaotick Jay",
+          "file": "296a1deb722e4a7b93e7a8501112bb0f.wav",
+          "duration": 100.0
+        },
+        "source_root": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI",
+        "source_index": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voices.json",
+        "sha256": "f93b59a8d4c480d01258fe0e253b800617fc6c4bf6dc2a2864f600afe4fe6585",
+        "bytes": 19213840,
+        "consolidation_manifest": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voice-consolidation.json"
+      }
+    },
+    {
+      "id": "legacy:bbeafd197c27422f818704c7d4ac8cdf",
+      "name": "Hattie Boggs",
+      "file": "eae7e83c3681426ca9ba59a4d7e2cacd.mp3",
+      "duration": 62.6,
+      "reference_provenance": {
+        "original_record": {
+          "id": "legacy:bbeafd197c27422f818704c7d4ac8cdf",
+          "name": "Hattie Boggs",
+          "file": "4a0a65bafd824f29b08fd78b047508c2.mp3",
+          "duration": 62.6
+        },
+        "source_root": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI",
+        "source_index": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voices.json",
+        "sha256": "2ffff96cfe0279b7e2d4b57835758c088674030877de89ce34d37ff79459cf6e",
+        "bytes": 1503443,
+        "consolidation_manifest": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voice-consolidation.json"
+      }
+    },
+    {
+      "id": "legacy:5b3bd524c7924641b6c9641c5fd98834",
+      "name": "Tal Conroy",
+      "file": "ec2751423ad84c288e62317d9942be7f.wav",
+      "duration": 119.9,
+      "reference_provenance": {
+        "original_record": {
+          "id": "legacy:5b3bd524c7924641b6c9641c5fd98834",
+          "name": "Tal Conroy",
+          "file": "ec2751423ad84c288e62317d9942be7f.wav",
+          "duration": 119.9
+        },
+        "source_root": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI",
+        "source_index": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voices.json",
+        "sha256": "3c9a3f6cc272afa191735cc2bfd596a5815da5f3c3a8c6011fd8c76886b02464",
+        "bytes": 7674954,
+        "consolidation_manifest": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voice-consolidation.json"
+      }
+    },
+    {
+      "id": "legacy:26d1aefa74ad47ed874fe134f835a7cf",
+      "name": "Sabrina Reader",
+      "file": "467454e0692e48ffbe874cef2e86d0ad.wav",
+      "duration": 118.5,
+      "reference_provenance": {
+        "original_record": {
+          "id": "legacy:26d1aefa74ad47ed874fe134f835a7cf",
+          "name": "Sabrina Reader",
+          "file": "467454e0692e48ffbe874cef2e86d0ad.wav",
+          "duration": 118.5
+        },
+        "source_root": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI",
+        "source_index": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voices.json",
+        "sha256": "48813b5ba065600e198ef52d873b06cbafa0756aa066764c74dd3d256feccce9",
+        "bytes": 22761272,
+        "consolidation_manifest": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voice-consolidation.json"
+      }
+    },
+    {
+      "id": "legacy:ad7528f4a9d84b838215acd4121311d1",
+      "name": "DJT",
+      "file": "e710bd8b23764e2d9d157825bd72b0b8.wav",
+      "duration": 119.8,
+      "reference_provenance": {
+        "original_record": {
+          "id": "legacy:ad7528f4a9d84b838215acd4121311d1",
+          "name": "DJT",
+          "file": "e710bd8b23764e2d9d157825bd72b0b8.wav",
+          "duration": 119.8
+        },
+        "source_root": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI",
+        "source_index": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voices.json",
+        "sha256": "bba6859ca63b954f17d1635c0915e52185b6453e90c0310fdda8a7137594cc38",
+        "bytes": 46019992,
+        "consolidation_manifest": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voice-consolidation.json"
+      }
+    },
+    {
+      "id": "legacy:b6a7dc8fc03a462ba1c465bdd871e58f",
+      "name": "Mister Roboto",
+      "file": "83c3ba7b62ca42058e97db443c51af16.wav",
+      "duration": 11.1,
+      "reference_provenance": {
+        "original_record": {
+          "id": "legacy:b6a7dc8fc03a462ba1c465bdd871e58f",
+          "name": "Mister Roboto",
+          "file": "83c3ba7b62ca42058e97db443c51af16.wav",
+          "duration": 11.1
+        },
+        "source_root": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI",
+        "source_index": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voices.json",
+        "sha256": "00c9ef68f8d0342edd4b44826e8b39a82fc95982e0e14e52357fae01bad643a8",
+        "bytes": 8502978,
+        "consolidation_manifest": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voice-consolidation.json"
+      }
+    },
+    {
+      "id": "2c9923d14b2c4c4b8619bd3b922ba610",
+      "name": "Brian",
+      "file": "4869720da3ed489c9751c6c2b8bc36ca.wav",
+      "duration": 96.2,
+      "reference_provenance": {
+        "original_record": {
+          "id": "2c9923d14b2c4c4b8619bd3b922ba610",
+          "name": "Brian",
+          "file": "4869720da3ed489c9751c6c2b8bc36ca.wav",
+          "duration": 96.2
+        },
+        "source_root": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI",
+        "source_index": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/apps/voice-studio/voices.json",
+        "sha256": "ab0036cea0ac5030e3be0d28d745fba241cbb48a6092fbf317130be0004279d6",
+        "bytes": 6153764,
+        "consolidation_manifest": "/media/kaotickj/A6D66C5AD66C2CAD/Users/warha_fx/AppData/Local/PlaguedAI/voice-consolidation.json"
+      }
+    }
+  ],
+  "retained_alias_provenance": [
+    {
+      "original_record": {
+        "id": "legacy:99ab6c0da517402b85d56a51d24c3834",
+        "name": "Mister The Plague",
+        "file": "3d2047ea3c18433fac01b11aa41d7107.wav",
+        "duration": 83.5
+      },
+      "retained_record": {
+        "id": "b50c77d29ef74b7bbc75c6c72846f5b1",
+        "name": "Mister The Plague",
+        "file": "052298bc49d345eb8fbde7474f5aaf4b.wav",
+        "duration": 83.5
+      },
+      "sha256": "0b02c30ab03bdbbfb1c5648843223d613b8cd3ffdf29a9d9cb05fb7885bbc6a9"
+    },
+    {
+      "original_record": {
+        "id": "legacy:38b48f9d390f491db7c1adcbcffedf46",
+        "name": "Johnny Boom Boom",
+        "file": "17cccf6e82f34bd78a2f5c80fce3da6c.mp3",
+        "duration": 114.9
+      },
+      "retained_record": {
+        "id": "1d965b5676a4455380b96fd3239b0f1d",
+        "name": "Johnny Boom Boom",
+        "file": "1b315d65747a4e3fbbd0a6bcc3cc81d9.mp3",
+        "duration": 114.9
+      },
+      "sha256": "01a003212a1bab6f7227c79046845777e8855929256d042128a674b1d6b3b61b"
+    }
+  ],
+  "hardlink_note": "Monica has its own filename and historical ID/name; its inode shares Sabrina Talker audio. Unlinking either name leaves the other path intact. Editing bytes in place would affect both; app treats references as immutable.",
+  "rollback": "CAS restore original registry only after Studio closes; retain copied audio and hardlink; do not delete any source or prepared audio.",
+  "approval_scope": "Already authorized consolidation; technical root clearance records verified transport/readonly mount and is not a new user permission request."
+}

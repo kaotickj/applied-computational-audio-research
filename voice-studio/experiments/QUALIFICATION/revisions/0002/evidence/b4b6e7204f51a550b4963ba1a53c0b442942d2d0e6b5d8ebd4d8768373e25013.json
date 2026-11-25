@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "test": "Kokoro isolated inference from application process",
+  "audio": "/home/kaotickj/Documents/Codex/builds/voice-studio-artifacts/validation/Kokoro_Michael_frozen_check_20261021-025624_626ca89.wav",
+  "runtime": {
+    "backend": "cpu",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "onnxruntime": "1.31.0",
+    "model_path": "/var/lib/gnb-voice/kokoro-v1.0.int8.onnx",
+    "profile": {
+      "path": "/home/kaotickj/Documents/Codex/builds/voice-studio-artifacts/validation/Kokoro_Michael_frozen_check_20261021-025624_626ca89.wav.profile_2026-10-21_02-56-24_565.json",
+      "provider_events": {
+        "CPUExecutionProvider": 3210
+      }
+    }
+  }
+}

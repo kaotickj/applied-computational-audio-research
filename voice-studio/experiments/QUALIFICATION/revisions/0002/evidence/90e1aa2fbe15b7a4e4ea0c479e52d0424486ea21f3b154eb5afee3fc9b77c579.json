@@ -1,0 +1,93 @@
+{
+  "status": "source_software_qa_passed_frozen_package_ui_pending_root",
+  "head": "a3cbb1353b67113a161357f45a4df8de134eb426",
+  "version": "1.0.0rc3",
+  "source_sha256": {
+    "LINUX.md": "03f9073284c85323275b6e3adf6d3b9285038f8949dc6c64052ed15ad8d7e265",
+    "OPTIONAL_ENGINES.md": "af0bb7af5db8b99954e236d3dbcdb9dd4bc0e9e9ecae49d4a5344e9a242cba58",
+    "README.md": "7545672a7f6eb64a1c9c2b9a5a93fdfec715047b499dd7b26b231d9eed8ed15c",
+    "assets/version_info.txt": "5fe6a1a58d0775e519637d50cef8c4344a2823b132f0e313633229da7185b865",
+    "installer.iss": "bee8867e9e102bba8acaf869af5e2ce59ce3a307b0c9c951cffdf791adba18f3",
+    "plugins/script-prep/build_plugin.py": "46a409ce7d448957fc85e530c2ffa5a86ee51cd8bd8feb44daa516cc2a73b906",
+    "plugins/script-prep/preparation.py": "bd271b35413524b723d93f3c64fe10779e5d0aede44928cde69c56e3ab448aaa",
+    "pyproject.toml": "c00063152844971a256fac5b59c587b25259d1ca0d18f7f61f94b64271ae0ea8",
+    "scripts/package_linux.py": "2fd6a461495b386f8708044ee3fe8a80a90c96038dc89ba075e7cb518bb134fe",
+    "scripts/verify_frozen_source.py": "7f56208a24d6decc237d20bdde0cb87b97e1ccca072498030f51ad346d676302",
+    "src/chatterbox_studio/__init__.py": "734a9a6cb5e04dac24d4b05e39d249db6f798c7ca6b1048b7e5746cf337c704f",
+    "src/chatterbox_studio/engine.py": "65e7597538da820781f40c93bacf16ebef487564f2e254e57df9926abbbd561c",
+    "src/chatterbox_studio/engine_lab.py": "f52ba896b7424e8524331dd34ff30f9bfc876e321441992e92ff1e9eac10d4b7",
+    "src/chatterbox_studio/jobs.py": "8ea90257eaaf89ee742e2c75ac828e387995511eca5d6d335965d545e8f63a04",
+    "src/chatterbox_studio/native_vulkan.py": "9f2923d73cc404204d2193c74303f35e03c3ea9431e5c07ad6d7e9cbd8f3121e",
+    "src/chatterbox_studio/optional_engines.py": "4105c1ee85e35379bec7966fe6f3df47549dfe37ba4b713a26690098d44c175b",
+    "src/chatterbox_studio/text_preparation.py": "8d254ef28885a2edd6435d020d4af422f5775e00408e6481493d7ddf3c0cac8e",
+    "tests/test_engine_model_cache.py": "3658445254a39bed7958afd9696f786715e0247b2b11d6810f9474be50bb7c1e",
+    "tests/test_narration_profile_ui.py": "4772d830f9474d15b7da7b7701b7d9b8627959b1381cdfc121ed0504c29be55f",
+    "tests/test_narration_profiles.py": "5fb1c81fdc9429b6152e3c360e8f181d5582de6f1bfa3821b78bf84abb4b5a20",
+    "tests/test_native_vulkan_acceptance.py": "9035a785d61a2217509f0df6f24a967f9d7255f8bbfc06a394f1d072e1a883d5",
+    "tests/test_optional_engines.py": "0ea2e2158f5b298c7640a08d14e3452e571a80939de3f0761073a7407f0d3530",
+    "tests/test_script_prep.py": "73f0201306ef19d59d9eccd49bba1bef0721e2158804ceca5d53cc3ba481fe0c",
+    "tests/test_time_preparation.py": "82d969ef3463b49790afce19642e12174003b882cc01493cf30c411a04e69c9b"
+  },
+  "prior_18_candidate_hashes_match": true,
+  "git_status_porcelain": "",
+  "tests": {
+    "command_file": "targeted-tests.sh",
+    "passed": 151,
+    "failed": 0,
+    "skipped": 0,
+    "exit": 0,
+    "seconds": 6.13,
+    "scope": "Prior147 optional/native/clock tests plus4 synthetic engine cache recovery tests"
+  },
+  "lifecycle": {
+    "command_file": "styled-lifecycle.sh",
+    "exit": 0,
+    "result": {
+      "status": "passed",
+      "version": "1.0.0rc3",
+      "main_windows_shown_closed": 2,
+      "engine_lab_shown": 2,
+      "settings_reference_backend_roundtrip": true,
+      "real_audio_or_model_loads": false,
+      "cpu_affinity": [
+        0,
+        1
+      ]
+    },
+    "seconds": 0.323475464,
+    "production_style": "Fusion + application CSS before constructors",
+    "scope": "MainWindow show/close/reopen at940x650 and1330x880; EngineLab shown twice; QSettings/referenceA-to-B/backend control+save/reload checks; original manuscript/prepared clock text; no active workers"
+  },
+  "earlier_this_run": {
+    "plain_style_lifecycle": {
+      "exit": 0,
+      "output": "{\"status\": \"passed\", \"version\": \"1.0.0rc3\", \"main_windows_shown_closed\": 2, \"engine_lab_shown\": 2, \"settings_reference_backend_roundtrip\": true, \"real_audio_or_model_loads\": false, \"cpu_affinity\": [0, 1]}\n"
+    },
+    "fixture_failure": {
+      "chunk_id": "43775b",
+      "wall_time_seconds": 0.362840738,
+      "exit_code": 1,
+      "original_token_count": 94,
+      "output": "Traceback (most recent call last):\n  File \"<stdin>\", line 29, in <module>\n  File \"/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/src/chatterbox_studio/app.py\", line 654, in _refresh_voices\n    self.voice.addItem(f\"{item['name']}  ({item['duration']}s)\", item['id'])\n                                           ~~~~^^^^^^^^^^^^\nKeyError: 'duration'\n"
+    }
+  },
+  "historical_qt_issue": {
+    "previous_exit": 139,
+    "disposition": "Not reproduced by relevant current styled source lifecycle. Earlier broader mixed pytest/Qt lifecycle remains historically failed and unqualified; cause not proven and failed gate not relabeled passed."
+  },
+  "isolation": {
+    "homes": "Temporary HOME, XDG data/config/cache, shared AI, Hugging Face and both Studio homes before imports/constructors; existing inert-media test fixture and file-only QSettings, synthetic private references",
+    "priority": "nice10",
+    "cpu": "Affinity restricted to logical CPUs0,1; common math-thread environment limits2 and Qt global thread pool2",
+    "external_work": "Manual rsync not queried or interrupted; no Windows/source-drive/model assets read; no real engine/nativeCLI/audio/GPU execution"
+  },
+  "installation_findings": [],
+  "remaining_gates": [
+    "Root frozen artifact/source identity checks and no-audio frozen UI acceptance before installation.",
+    "Runtime nativeQwen synthesis/performance/listening remains unqualified; Index native generation stays deliberately disabled."
+  ],
+  "not_performed": [
+    "No source/test edits or commits by QA.",
+    "No build, install, app GUI launch in real desktop, downloads, driver or credential changes, push/Actions."
+  ]
+}

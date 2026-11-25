@@ -1,0 +1,175 @@
+{
+  "checkpoint_utc": "2026-10-25T18:16:33.009536+00:00",
+  "branch": "codex/natural-narration-qualified",
+  "source_commit": "ebb921addeb59193565bbf296888a933ab12bdb8",
+  "version": "1.0.0rc2",
+  "source_clean": true,
+  "previous_qualified_artifacts_commit": "aac92f9aa15d6630aaff8293cd0459b267b8096d",
+  "source_changes": [
+    "Opt-in Original English Natural Narration CFG0.3; legacy/custom/Clear unchanged",
+    "Nano/Turbo tokenizer-completeness and repair eligibility",
+    "DEB glibc floor derived from validated build provenance",
+    "Distinct RC2 identity and corrected platform/acceptance docs"
+  ],
+  "gates": [
+    {
+      "platform": "all/source",
+      "gate": "Full source regression",
+      "status": "passed",
+      "evidence": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-readiness-20261025/rc2-source-regression.xml",
+      "result": "458 passed,1 Windows-only skipped,17 subtests passed"
+    },
+    {
+      "platform": "all/source",
+      "gate": "Dependency and version consistency",
+      "status": "passed",
+      "result": "pip check:No broken requirements; check_release_version:1.0.0rc2; whitespace checks passed"
+    },
+    {
+      "platform": "all/source",
+      "gate": "Independent production review",
+      "status": "passed",
+      "result": "No blocking findings in profiles/readiness/glibc metadata/legacy identities"
+    },
+    {
+      "platform": "Linux Debian13",
+      "gate": "RC2 frozen runtime/source identity/GUI without audio",
+      "status": "passed",
+      "reason": "Frozen runtime/no-audioGUI and53owned-source checks passed; actualarchiveQA23portable/45DEB passed."
+    },
+    {
+      "platform": "Linux Debian13",
+      "gate": "Real OriginalEnglish quality evidence",
+      "status": "passed_bounded_prior_build",
+      "result": "PriorAACfixedCFG.3 preferred over.5 for bothbuilt-in andapprovedMamaMire voice onone138charpassage/seed731; no universalclaim"
+    },
+    {
+      "platform": "Linux Debian13",
+      "gate": "Final RC2 profile real synthesis",
+      "status": "unrun",
+      "reason": "Requires newcandidate packagegate; existing.3 audio proves prioradaptercontrastonly"
+    },
+    {
+      "platform": "Linux Debian13",
+      "gate": "Clean packageinstall/upgrade/reinstall/removal anduserdata preservation",
+      "status": "upgrade_and_preservation_passed_clean_lifecycle_unrun",
+      "reason": "Actual e07RC1\u2192RC2upgrade passed,47filesbackedup,56personalentries+5references unchanged. Cleaninstall/reinstall/removal remainsunrun."
+    },
+    {
+      "platform": "Linux Debian13",
+      "gate": "Desktop sound playback",
+      "status": "unrun",
+      "reason": "Execution sandbox denies soundserver; explicitnoaudioUItests do not establishplayback; no bypass"
+    },
+    {
+      "platform": "Linux Debian13",
+      "gate": "Live modeldownload/repair/cancel/retry",
+      "status": "unrun",
+      "reason": "Softwareinjectedfailurefixtures pass; no live transfer performed"
+    },
+    {
+      "platform": "Linux optional engines",
+      "gate": "Qwen/Index/Kokoro candidate real synthesis",
+      "status": "unrun",
+      "reason": "ExistingQwenCustomVoice mismatches currentBasecloneadapter; no silentmodel/API switch"
+    },
+    {
+      "platform": "Ubuntu24.04",
+      "gate": "Currentcandidatecompatibility",
+      "status": "unrun",
+      "reason": "LocalbuildhostDebian13/glibc2.41; Ubuntu2.39 requiresseparatebuildandacceptance"
+    },
+    {
+      "platform": "Windows",
+      "gate": "CurrentRC2build/install/nativecancellation",
+      "status": "unrun",
+      "reason": "No Windowscandidate orauthorizedmajor-testActionsrunyet; historicalRC1notqualifying"
+    },
+    {
+      "platform": "WindowsBethesda",
+      "gate": "RealFaceFX/xWMA/gameacceptance",
+      "status": "unrun",
+      "reason": "Actualexternaltools/gamevalidationnotexecuted; simulatedtestsinsufficient"
+    },
+    {
+      "platform": "LinuxBethesda",
+      "gate": "ProductionLIP/XWM/FUZworkflow",
+      "status": "excluded",
+      "reason": "Windowsonlytab/module/handoffexcluded; generalWAV/MP3stillavailable"
+    },
+    {
+      "platform": "Linux source",
+      "gate": "Runtime import smoke",
+      "status": "passed",
+      "evidence": "voice-studio-qualification-evidence/release-readiness-20261025/rc2-source-selftest.json",
+      "limit": "Source launcher only; frozen candidate remains unrun."
+    },
+    {
+      "platform": "Linux source",
+      "gate": "GUI/help startup without audio",
+      "status": "passed",
+      "evidence": "voice-studio-qualification-evidence/release-readiness-20261025/rc2-source-ui-noaudio.json",
+      "limit": "Explicit media stand-ins; not desktop playback."
+    },
+    {
+      "platform": "Linux source",
+      "gate": "Profile keyboard/layout reachability",
+      "status": "passed",
+      "result": "6 temporary independent checks; bothClear/Natural at1330x880 and940x650; no sourceedits",
+      "evidence": "voice-studio-qualification-evidence/release-readiness-20261025/natural-ui-ebb921a/summary.json",
+      "limit": "Isolated Qt widgets/media stand-ins; not desktop playback."
+    },
+    {
+      "platform": "Linux existingNano/Turboassets",
+      "gate": "Real offline tokenizer construction",
+      "status": "passed_bounded",
+      "result": "Both GPT2Tokenizer constructors and exact9token encode/decode roundtrips passed; six smallfiles match existingHub metadata.",
+      "evidence": "voice-studio-qualification-evidence/release-readiness/tokenizer-offline-ebb921a-20261025T181842Z/assessment.json",
+      "limit": "No speechweights/inference/network/GPU; originalharnessimportassertion failurepreserved andassessed separately."
+    },
+    {
+      "platform": "Linux executionenvironment",
+      "gate": "Rootless clean guest capability",
+      "status": "blocked_OS_denied",
+      "evidence": "voice-studio-qualification-evidence/release-readiness-20261025/rootless-namespace-probe.json",
+      "result": "bwrap failed NETLINK_ROUTE socket withOperationnotpermitted beforeguestexecution; no retry/alternateaccess."
+    }
+  ],
+  "build_budget_checkpoint": {
+    "available_bytes": 40988803072,
+    "minimum_free_bytes": 21474836480,
+    "prior_setup_limit_bytes": 8589934592,
+    "prior_setup_retained_gib": 7.181,
+    "expected_additional_release_output_gib": "3-4",
+    "state": "Authorized additional local RC2 build3\u20134GiB; setup operation remains accounted separately and unchanged; minimum20GiBfree enforced. No deletions/downloads."
+  },
+  "actions_run": false,
+  "pushed": false,
+  "installed_app_replaced": true,
+  "publication": "not authorized/performed",
+  "frozen_candidate": {
+    "source_commit": "ebb921addeb59193565bbf296888a933ab12bdb8",
+    "version": "1.0.0rc2",
+    "sha256": "8d9eb14d07124a0af56f35f54d708f10497000a69d93018da4c8bef247d899ee",
+    "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/dist/linux-rc2-ebb921a/PlaguesVoiceStudio030Experimental/PlaguesVoiceStudio030Experimental",
+    "freeze_seconds": 129.75,
+    "additional_freeze_gib": 1.709,
+    "free_gib_after_freeze": 36.458
+  },
+  "installed_app_replacement_authorization": "Jay explicitly authorized installing exactqualifiedRC2withrollback afterpackagegates; no activeGUI/renderinterruption; manualtestingbeforepush; installationnotyetperformed.",
+  "installed_state": {
+    "version": "1.0.0rc2",
+    "debian_version": "1.0.0~rc2-1",
+    "commit": "ebb921addeb59193565bbf296888a933ab12bdb8",
+    "receipt": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/install-rc2-preflight-20261025/installation-receipt.json",
+    "normal_gui_started": true,
+    "render_started": false,
+    "manual_acceptance": "User-requestedGUIlaunchedonexistingdesktop; humanacceptanceresultspending. No push."
+  },
+  "installed_diagnostics": {
+    "status": "passed",
+    "evidence": "voice-studio-qualification-evidence/install-rc2-preflight-20261025/installed-checks-attempt2/outcomes.json",
+    "scope": "Actualsystemlauncher asJay, isolatedemptysettings/cache, imports+explicitnoaudioGUI only; normalGUI/rendernotstarted."
+  },
+  "manual_test_start": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/install-rc2-preflight-20261025/manual-test-started.json"
+}

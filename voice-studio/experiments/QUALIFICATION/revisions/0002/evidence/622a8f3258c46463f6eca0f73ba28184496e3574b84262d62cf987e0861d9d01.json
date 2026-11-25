@@ -1,0 +1,126 @@
+{
+  "audit_date": "2026-10-25",
+  "source_head_at_audit": "ebb921addeb59193565bbf296888a933ab12bdb8",
+  "source_status_at_audit": [],
+  "artifact_commit": "aac92f9aa15d6630aaff8293cd0459b267b8096d",
+  "artifact_version": "1.0.0rc1",
+  "artifact_debian_version": "1.0.0~rc1-1",
+  "planned_source_version": "1.0.0rc2",
+  "planned_debian_version": "1.0.0~rc2-1",
+  "checks": [
+    {
+      "gate": "AAC frozen runtime imports",
+      "status": "pass",
+      "scope": "Actual frozen executable --self-test, no synthesis",
+      "evidence": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/frozen-runtime-report-aac92f9.json"
+    },
+    {
+      "gate": "AAC frozen widgets and settings",
+      "status": "pass",
+      "scope": "Actual frozen --ui-self-test-no-audio; inert media, real_audio=false, playback=false",
+      "evidence": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/frozen-ui-no-audio-report-aac92f9.json"
+    },
+    {
+      "gate": "AAC tar integrity and payload identity",
+      "status": "pass",
+      "scope": "Streaming archive/checksum/path/link/mode checks; not extracted or launched",
+      "evidence": "/home/kaotickj/Documents/Codex/2026-10-25/task/qualification-evidence/portable-aac92f9-inspection.json"
+    },
+    {
+      "gate": "AAC DEB integrity and data boundaries",
+      "status": "pass",
+      "scope": "Archive checksum/control/payload inspection. usr-only, root-owned, no maintainer scripts or conffiles. Not installed or launched.",
+      "evidence": "/home/kaotickj/Documents/Codex/2026-10-25/task/qualification-evidence/debian-aac92f9-inspection.json"
+    },
+    {
+      "gate": "Installed app preserved",
+      "status": "pass",
+      "scope": "Read-only dpkg-query, installed BUILD-INFO e07bbf8, executable SHA256 still4cfa499945024a0f48776e148f6f39fcb88f4d2b09ee6b808df1aa58f3411e25",
+      "installed_version": "1.0.0~rc1-1"
+    },
+    {
+      "gate": "Current release source represented by artifacts",
+      "status": "fail",
+      "scope": "Existing AAC artifacts predate uncommitted Natural Narration and RC2 source changes; final clean commit must be rebuilt and requalified"
+    },
+    {
+      "gate": "AAC conservative glibc declaration",
+      "status": "fail",
+      "scope": "AAC BUILD-INFO glibc2.41 versus existing DEB Depends>=2.39. Source repair now derives max(2.39,validated build glibc), but AAC DEB is unchanged"
+    },
+    {
+      "gate": "Source glibc repair and RC ordering fixtures",
+      "status": "pass",
+      "scope": "18 targeted tests +17 subtests; tiny synthetic ELF packages only, not actual app installation. Real DEB control checked at2.39,2.41,lower2.28 floor; malformed/injection metadata rejected; rc1<rc2<final"
+    },
+    {
+      "gate": "RC2 final version/help/docs/package identity",
+      "status": "unrun",
+      "scope": "Root updating identity and Natural Narration documentation; no final RC2 artifact exists at this audit point"
+    },
+    {
+      "gate": "Fresh Debian13 dependency installation",
+      "status": "unrun",
+      "scope": "No current AAC/RC2 apt or dpkg installation receipt found; historical workflow definition is not execution evidence"
+    },
+    {
+      "gate": "Old app upgrade, reinstall, removal with user data sentinels",
+      "status": "unrun",
+      "scope": "No current actual package-manager lifecycle in disposable guest or on host. Archive boundaries and unit tests do not establish full lifecycle"
+    },
+    {
+      "gate": "Physical relocation / extracted path with spaces",
+      "status": "unrun",
+      "scope": "Launcher text is relative and archive links internal; no actual extracted/relocated launch receipt. A symlink entry-path test would be narrower than fresh extraction"
+    },
+    {
+      "gate": "Native desktop audio startup and playback",
+      "status": "unrun",
+      "scope": "No-audio widget tests do not establish audio device/server operation; do not bypass sandbox denial"
+    }
+  ],
+  "safe_followups_without_payload_copy": [
+    "Run existing synthetic migration/voice/profile/settings tests and tiny DEB control fixtures; these remain unit/format checks.",
+    "Invoke existing portable launcher from a foreign cwd through a workspace symlink path containing spaces, with private XDG/PLAGUED_AI_HOME/HF/Numba caches and explicit no-audio diagnostic. This checks launcher entry-path handling, not physical extraction.",
+    "If needed, create a hard-linked immutable onedir tree for actual physical path-space relocation without copying1.5GiB of file data. Keep private caches, verify original artifact unchanged, and label hard-linked relocation rather than clean extraction.",
+    "Use isolated dpkg --no-act metadata simulation if permitted, clearly labelled dry-run; it is not clean install/upgrade acceptance."
+  ],
+  "actual_install_test_requires": [
+    "Explicit scope for a disposable Debian13 VM/container/rootfs with no writable host HOME/model/app mounts; no active-app replacement.",
+    "Permission to execute its package manager and install oldRC1 then newRC2, reinstall, and remove only inside that disposable guest.",
+    "Existing trusted guest/base or separately approved verified image/dependency downloads; earlier Docker socket inventory was OS-denied and must not be bypassed.",
+    "A separately bounded additional disk allowance; remaining8GiB setup allowance is onlyabout0.82GiB, less than the1.46GiB unpacked payload. Provisional4GiB additional peak budget should be checked before allocation while preserving20GiB free.",
+    "Seed private settings, voice/profile IDs, dictionary, export/audio and user-plugin sentinels; hash before/after actual upgrade/reinstall/removal and validate launch via installed wrapper.",
+    "Native audio/listening acceptance remains separate; no-audio installed diagnostics can validate installed widgets without requesting audio access."
+  ],
+  "version_edit_files": [
+    "src/chatterbox_studio/__init__.py: __version__",
+    "pyproject.toml: project.version",
+    "installer.iss: AppVersion and VersionInfoVersion1.0.0.2",
+    "assets/version_info.txt: FileVersion/ProductVersion and numeric filevers/prodvers=(1,0,0,2)",
+    "tests/test_release_candidate.py: matchingRC2 identity and replaceRC2 invalid-tag case",
+    "tests/test_linux_deb_packaging.py: rc1<rc2<final order (implemented)",
+    "README.md/LINUX.md/current release notes/readiness: current labels/provenance; preserve historicalRC1 validation and publication receipts"
+  ],
+  "preserve_upgrade_identifiers": [
+    "Debian package nameplagues-voice-studio",
+    "Windows AppGuid2CC3087C-D88B-47D6-AF68-A949593B7BF2",
+    "legacy executable/install directories",
+    "QSettingsKaotickJay/PlaguesVoiceStudio",
+    "sharedPlaguedAI data layout"
+  ],
+  "audit_actions": {
+    "network": false,
+    "inference": false,
+    "actual_payload_build": false,
+    "install": false,
+    "artifact_deletion": false,
+    "large_payload_copy": false,
+    "source_edits": [
+      "scripts/package_linux_deb.py",
+      "tests/test_linux_deb_packaging.py"
+    ],
+    "source_edits_authorized_by_parent": true,
+    "new_package_builds": "only tiny ELF fixtures for requested dependency control tests"
+  }
+}

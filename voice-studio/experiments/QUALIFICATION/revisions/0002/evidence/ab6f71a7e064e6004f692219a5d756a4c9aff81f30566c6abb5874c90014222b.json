@@ -1,0 +1,166 @@
+{
+  "status": "local_candidate_build_and_bounded_frozen_synthesis_qualified",
+  "candidate_commit": "aac92f9aa15d6630aaff8293cd0459b267b8096d",
+  "candidate_branch": "codex/clear-narration-qualified",
+  "candidate_source": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification",
+  "original_candidate_preserved": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio",
+  "source_clean": true,
+  "runtime": {
+    "python": "3.12.15",
+    "torch": "2.6.0+cpu",
+    "torchaudio": "2.6.0+cpu",
+    "chatterbox": "0.1.7",
+    "perth": "1.1.0",
+    "pyqt6": "6.11.0",
+    "qt6": "6.11.2",
+    "pyinstaller": "6.22.3",
+    "interpreter": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/python/bin/python3.12",
+    "venv": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/.venv-linux-build",
+    "complete_package_inventory": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/environment-packages.json"
+  },
+  "setup": {
+    "scope": "Jay approved isolated pinned dependency/build hooks only; active app not replaced",
+    "download_cap_bytes": 750000000,
+    "download_ledger_upper_bound_bytes": 485353709,
+    "model_download_bytes": 0,
+    "download_ledger_active_transfers": 0,
+    "setup_build_disk_cap_bytes": 8589934592,
+    "peak_observed_setup_build_disk_bytes": 7703461888,
+    "current_setup_build_disk_bytes": 7703461888,
+    "free_space_reserve_bytes": 21474836480,
+    "minimum_observed_free_bytes": 43975069696,
+    "system_package_changes": false,
+    "credentials_changes": false,
+    "pinned_source_hooks_executed": [
+      "chatterbox setuptools.build_meta",
+      "Perth uv_build",
+      "local app setuptools.build_meta editable"
+    ],
+    "verified_cache_wheels": 29,
+    "downloaded_pinned_wheels": 93,
+    "verified_pinned_source_files": 102
+  },
+  "validation": {
+    "source_tests_passed": 400,
+    "source_tests_skipped": 1,
+    "source_skip_reason": "Windows child-process cancellation on Linux",
+    "source_subtests_passed": 4,
+    "native_frozen_model_library_imports": "passed",
+    "native_frozen_ui": "passed_no_audio",
+    "playback_tested": false,
+    "full_owned_source_comparison": "passed",
+    "independent_frozen_checks": 68,
+    "independent_portable_checks": 21,
+    "independent_debian_checks": 41,
+    "package_installed": false,
+    "clean_machine_install_acceptance": "not performed",
+    "independent_saved_synthesis_result_checks": 49,
+    "independent_saved_synthesis_report": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/synthesis-independent-aac92f9.json"
+  },
+  "artifacts": [
+    {
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/artifacts/linux-qualified-aac92f9/PlaguesVoiceStudio-1.0.0rc1-Linux-x86_64-Portable.tar.gz",
+      "bytes": 547624832,
+      "sha256": "1b2dade59f461516648001278cefd71b0d3e1dbcadfafbd06081d780be33335c"
+    },
+    {
+      "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/artifacts/linux-installer-qualified-aac92f9/plagues-voice-studio_1.0.0~rc1-1_amd64.deb",
+      "bytes": 393510288,
+      "sha256": "830a62e1f3fa12007ee9487b477fea53a9c4b8aaadc367ec175138e418375750"
+    }
+  ],
+  "preserved_failed_first_build": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/dist/linux-qualified-8d47912",
+  "packaging_defect_resolved": {
+    "failure": "Librosa/Numba missing source locator in PYZ",
+    "fix": "Collect Librosa as external Python source; JIT/caching not disabled",
+    "first_failure_report": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/frozen-runtime-report-8d47912.json"
+  },
+  "synthesis": {
+    "status": "both file checks passed",
+    "execution": "actual frozen packaged candidate",
+    "reference_and_model": "same existing approved reference and Original English model; no copies/downloads of speech weights",
+    "request_text_characters": 138,
+    "six_cpu_affinity_slots": true,
+    "torch_threads": 6,
+    "nice": 10,
+    "gpu_jobs": 0,
+    "per_run_wall_cap_seconds": 300,
+    "terminate_at_seconds": 295,
+    "kill_at_seconds": 299,
+    "rss_budget_bytes": 12884901888,
+    "rss_guard": "sampled at250ms; not a kernel cgroup limit",
+    "results": [
+      {
+        "label": "baseline",
+        "wall_seconds": 75.701,
+        "peak_rss_bytes_kernel": 7065735168,
+        "peak_process_group_rss_bytes_sampled": 6142369792,
+        "duration_seconds": 7.6,
+        "sample_rate": 24000,
+        "frames": 182400,
+        "rms": 0.10954821013271272,
+        "peak": 0.618896484375,
+        "clipped_samples": 0,
+        "application_frozen": true,
+        "audio": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/synthesis-plan/runs/20261025T163023Z-332a6d93/baseline/speech-chatterbox-speech-report_20261025-123032_bc3c1af.wav",
+        "metadata": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/synthesis-plan/runs/20261025T163023Z-332a6d93/baseline/speech-chatterbox-speech-report_20261025-123032_bc3c1af.json",
+        "wav_sha256": "ed3e2bb54bbcbcb99af4680ad16753a5e7771f3a0089f1a4fc0b5d266ae3d667",
+        "pcm_sha256": "5fec7543695de2ffbfaebcd02ef47e7d0b8a93d5ff83dc73c76724141e951096",
+        "stop_reason": null,
+        "returncode": 0
+      },
+      {
+        "label": "clear",
+        "wall_seconds": 59.398,
+        "peak_rss_bytes_kernel": 7025369088,
+        "peak_process_group_rss_bytes_sampled": 6916468736,
+        "duration_seconds": 7.6,
+        "sample_rate": 24000,
+        "frames": 182400,
+        "rms": 0.10954821013271272,
+        "peak": 0.618896484375,
+        "clipped_samples": 0,
+        "application_frozen": true,
+        "audio": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/synthesis-plan/runs/20261025T163023Z-332a6d93/clear/speech-chatterbox-speech-report_20261025-123148_c564dcc.wav",
+        "metadata": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/synthesis-plan/runs/20261025T163023Z-332a6d93/clear/speech-chatterbox-speech-report_20261025-123148_c564dcc.json",
+        "wav_sha256": "ed3e2bb54bbcbcb99af4680ad16753a5e7771f3a0089f1a4fc0b5d266ae3d667",
+        "pcm_sha256": "5fec7543695de2ffbfaebcd02ef47e7d0b8a93d5ff83dc73c76724141e951096",
+        "stop_reason": null,
+        "returncode": 0
+      }
+    ],
+    "identical_pcm": true,
+    "identical_wav": true,
+    "interpretation": "Matched-default consistency regression, not acoustic improvement; ordering/cache effects prevent attributing time difference to profile",
+    "listening_acceptance": "not performed",
+    "cpu_slot": "explicitly released toCharles after both processes exited"
+  },
+  "active_installed_app": {
+    "package": "plagues-voice-studio1.0.0~rc1-1",
+    "source_commit": "e07bbf8362d14dcd3d7c78feb78a69949bbd022e",
+    "executable_sha256_before_and_after": "4cfa499945024a0f48776e148f6f39fcb88f4d2b09ee6b808df1aa58f3411e25",
+    "replaced": false
+  },
+  "remaining_acceptance": [
+    "human listening for omissions/repeats/pronunciation/intelligibility/pacing/identity/unwanted effects",
+    "actual desktop playback",
+    "fresh install/upgrade testing in disposable environment"
+  ],
+  "not_performed": [
+    "APT/system Python changes",
+    "new model downloads",
+    "training",
+    "paid APIs/services",
+    "credential/security changes",
+    "active app install/replacement",
+    "artifact deletion",
+    "Git pushes or Actions runs"
+  ],
+  "evidence": {
+    "hash_manifest": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/build-repair-metadata.json",
+    "source_manifests": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/source-evidence",
+    "download_ledger": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/download-ledger.json",
+    "source_wheel_hashes": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/source-wheel-hashes.json",
+    "synthesis_comparison": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/synthesis-plan/runs/20261025T163023Z-332a6d93/comparison.json"
+  }
+}

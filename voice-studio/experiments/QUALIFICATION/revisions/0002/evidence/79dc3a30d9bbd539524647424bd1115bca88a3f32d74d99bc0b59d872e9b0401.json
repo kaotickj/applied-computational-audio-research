@@ -1,0 +1,65 @@
+{
+  "recorded_utc": "2026-10-25T18:00:07.996433+00:00",
+  "source": "Trusted parent delegation reporting Jay completed blind listening; choices recorded before answer key was revealed.",
+  "outcome": "Both preferred clips use CFG0.3 over CFG0.5.",
+  "criterion": "Perceived naturalness only.",
+  "preferences": [
+    {
+      "pair": "Pair 1",
+      "preferred_clip": "Clip B",
+      "verbatim_user_statement": "Pair 1, clip b sounds more natural",
+      "voice": "Original English built-in",
+      "voice_id": "",
+      "cfg_weight": 0.3,
+      "comparator_cfg_weight": 0.5,
+      "library_file_id": "libfile_b62d1a56923081918d8e1912eb54ca2a",
+      "file_id": "file_00000000af9481f59e1beb9348c5ff23",
+      "wav_sha256": "e00e1f5e553141644226c14bb8dbc91dce0ad636d36b750ed264ff775afc8d3b",
+      "duration_seconds": 6.48,
+      "compared_delivered_files": [
+        {
+          "clip": "Clip A",
+          "library_file_id": "libfile_61df6f7c8934819183807632cc38fe9b",
+          "wav_sha256": "9a7be6d5266b498461361ba5447abd33c591b0869fe0f66291e6faf781fa01a8"
+        },
+        {
+          "clip": "Clip B",
+          "library_file_id": "libfile_b62d1a56923081918d8e1912eb54ca2a",
+          "wav_sha256": "e00e1f5e553141644226c14bb8dbc91dce0ad636d36b750ed264ff775afc8d3b"
+        }
+      ]
+    },
+    {
+      "pair": "Pair 2",
+      "preferred_clip": "Clip A",
+      "verbatim_user_statement": "Pair 2, clip A sounds more natural.",
+      "voice": "Mama Mire approved custom reference",
+      "voice_id": "9f21b84b306943469b2c36c14513aaaa",
+      "cfg_weight": 0.3,
+      "comparator_cfg_weight": 0.5,
+      "library_file_id": "libfile_f2f6d77678c88191aa522f995f4aee9b",
+      "file_id": "file_00000000fb9081f58f7c92576923aef3",
+      "wav_sha256": "c8f92ab1e10278f7c5f2cb06799f9ab1d95fc34d2fbd4072e5559f52ea99edbd",
+      "duration_seconds": 8.52,
+      "compared_delivered_files": [
+        {
+          "clip": "Clip A",
+          "library_file_id": "libfile_f2f6d77678c88191aa522f995f4aee9b",
+          "wav_sha256": "c8f92ab1e10278f7c5f2cb06799f9ab1d95fc34d2fbd4072e5559f52ea99edbd"
+        },
+        {
+          "clip": "Clip B",
+          "library_file_id": "libfile_9fd9533d31948191a65fad47e2a4d96c",
+          "wav_sha256": "ed3e2bb54bbcbcb99af4680ad16753a5e7771f3a0089f1a4fc0b5d266ae3d667"
+        }
+      ]
+    }
+  ],
+  "same_setting_preferred": true,
+  "text": "At the end of the path, a small library stood beside the river. We paused at the open door, then stepped inside to begin the next chapter.",
+  "seed": 731,
+  "interpretation": "Jay preferred CFG0.3 for both tested voices on this one short neutral passage and seed. This is evidence of a naturalness preference for these exact files, not universal improvement, full voice/application acceptance, pronunciation accuracy or proof all words were preserved.",
+  "defaults_changed": false,
+  "new_renders": 0,
+  "installation_authorized": false
+}

@@ -1,0 +1,54 @@
+........................................................................ [ 18%]
+.................................................................... [ 35%]
+........................................................................ [ 53%]
+.......................s................................................ [ 71%]
+.................F...................................................... [ 89%]
+............................................                             [100%]
+=================================== FAILURES ===================================
+_ test_vulkan_capture_layer_filter_is_scoped_to_child_and_preserves_user_filters _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7ff0a10d8b60>
+tmp_path = PosixPath('/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-build-env/tmp/pytest-of-kaotickj/pytest-0/test_vulkan_capture_layer_filt0')
+
+    def test_vulkan_capture_layer_filter_is_scoped_to_child_and_preserves_user_filters(monkeypatch,tmp_path):
+        import os,sys
+        from unittest.mock import patch
+        sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'plugins'))
+        from writer_core.runtime import WriterRuntime
+        from writer_core.settings import default_settings
+        monkeypatch.setenv('VK_LOADER_LAYERS_DISABLE','user-custom-layer')
+        settings=dict(default_settings(),backend='Vulkan')
+        runtime=WriterRuntime(settings,tmp_path)
+        with patch('writer_core.runtime.subprocess.Popen') as start:
+>           runtime._start(tmp_path/'llama-server.exe',tmp_path/'writer.gguf')
+
+tests/test_shared_storage.py:158: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+plugins/writer_core/runtime.py:52: in _start
+    with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as probe:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <socket.socket fd=-1, family=0, type=0, proto=0>
+family = <AddressFamily.AF_INET: 2>, type = <SocketKind.SOCK_STREAM: 1>
+proto = 0, fileno = None
+
+    def __init__(self, family=-1, type=-1, proto=-1, fileno=None):
+        # For user code address family and type values are IntEnum members, but
+        # for the underlying _socket.socket they're just integers. The
+        # constructor of _socket.socket converts the given argument to an
+        # integer automatically.
+        if fileno is None:
+            if family == -1:
+                family = AF_INET
+            if type == -1:
+                type = SOCK_STREAM
+            if proto == -1:
+                proto = 0
+>       _socket.socket.__init__(self, family, type, proto, fileno)
+E       PermissionError: [Errno 1] Operation not permitted
+
+../voice-studio-build-env/python/lib/python3.12/socket.py:233: PermissionError
+=========================== short test summary info ============================
+FAILED tests/test_shared_storage.py::test_vulkan_capture_layer_filter_is_scoped_to_child_and_preserves_user_filters
+1 failed, 398 passed, 1 skipped, 4 subtests passed in 14.65s

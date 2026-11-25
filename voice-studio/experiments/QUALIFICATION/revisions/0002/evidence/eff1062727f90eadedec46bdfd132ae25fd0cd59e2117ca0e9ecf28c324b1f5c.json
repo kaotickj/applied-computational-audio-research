@@ -1,0 +1,29 @@
+{
+  "engine": "kokoro",
+  "model": "Kokoro-82M/v1.0-INT8",
+  "language": "English (US)",
+  "text": "This is a local voice check. The music will be back in a moment.",
+  "voice_path": "",
+  "ref_text": "",
+  "emotion": "neutral",
+  "speed": 1.0,
+  "device": "auto",
+  "preset_voice": "am_michael",
+  "model_dir": "/var/lib/gnb-voice",
+  "runtime": {
+    "backend": "cpu",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "onnxruntime": "1.31.0",
+    "model_path": "/var/lib/gnb-voice/kokoro-v1.0.int8.onnx",
+    "profile": {
+      "path": "/home/kaotickj/Documents/Codex/builds/voice-studio-artifacts/validation/Kokoro_Michael_frozen_check_20261021-025624_626ca89.wav.profile_2026-10-21_02-56-24_565.json",
+      "provider_events": {
+        "CPUExecutionProvider": 3210
+      }
+    }
+  },
+  "duration_seconds": 3.5,
+  "diagnostic_log": "/home/kaotickj/Documents/Codex/builds/voice-studio-artifacts/validation/logs/kokoro-generate-20261021-025624-4031795c.log"
+}

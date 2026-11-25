@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "python": "3.12.15",
+  "kind": "source-overlay platform/export/lifecycle acceptance; not fresh package",
+  "baseline_commit": "486d618ca016d22b4d433687faa595b5c297a3a1",
+  "unique_current_targeted_tests": 121,
+  "unaffected_initial_passes": 101,
+  "corrected_files_passes": 20,
+  "original_gate": {
+    "passed": 119,
+    "failed": 1,
+    "failure": "stale implementation-string assertion; original reports retained"
+  },
+  "correction": "Removed obsolete string assertion; added actual Qt Model Manager busy close-event protection with absent Bethesda tab",
+  "initial_junit": "platform-gating-tests-312.xml",
+  "correction_junit": "platform-gating-correction-312.xml",
+  "final_gui": "platform-gating-ui-312.json",
+  "gui_passed": true,
+  "application_source_unchanged_since_gui": true,
+  "changed_file_hashes": {
+    "BETHESDA_RELEASE_CHECK.md": "629eb037301cb3ca45890b08291666b7ebceedf60b71076c8bed601ba4ee5def",
+    "ChatterboxStudio.spec": "ea2ecba626aa0261c293446a57c29dec917d9e3d704ca19d832f2b2bc899e284",
+    "LINUX.md": "b84fd3c7b7d5eb4c2615813c3e78bb087810b557dee33af598b9a57b06277862",
+    "README.md": "c260d0c2b469a40a3d1acf757c614728e2b52886b53a5c588dae699edf81be68",
+    "src/chatterbox_studio/about_dialog.py": "d5d2530f0790bf4a7c0885b9dc9f93fba9d1e841efda8cbca99ac756381a8277",
+    "src/chatterbox_studio/app.py": "b0591e1d57c8aec106dfaff5410e8d2acd1f73c246172dba579260ea7dfb40f5",
+    "src/chatterbox_studio/engine_lab.py": "85e860806c09000c7c68dac330e608245a0de46288bc10c26236e84608f986f6",
+    "src/chatterbox_studio/export_browser.py": "6a46c5204101a9959827082c982ef0f50904eacd69b6f2ff2e76b61348027b35",
+    "src/chatterbox_studio/help_center.py": "bf4f3f1a6298c02f7018b6e0c7c07e4fca2648df3d53f2befdd7c23a16dcc06a",
+    "src/chatterbox_studio/plugin_manager.py": "a6a118ad23db4841164f31110d4d871a0b5c8a75e195dc0fc49abae3e9aa164f",
+    "src/chatterbox_studio/ui_smoke_test.py": "5bf89e98a102cbbb24256efb277372b4f10d613bbc09e5442e49c79112541e69",
+    "tests/test_bethesda_platform.py": "ebe58de21964e0619d2a8abf925d28540f180bf6938e2e83c89ef98afd487b23",
+    "tests/test_ui_redesign.py": "7f85849cde36368560bf76be834e44458e76ee663c9038342955e1981cfdb138"
+  },
+  "Windows_runtime_tested": false,
+  "fresh_package_tested": false,
+  "real_model_acquisition_or_inference": false,
+  "real_Bethesda_tools_or_ingame_validation": false,
+  "playback": false
+}

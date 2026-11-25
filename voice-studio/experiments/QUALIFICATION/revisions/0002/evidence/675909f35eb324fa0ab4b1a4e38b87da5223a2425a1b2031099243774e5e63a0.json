@@ -1,0 +1,44 @@
+{
+  "event": "human_listening_acceptance",
+  "status": "accepted_exact_sample_only",
+  "recorded_at_utc": "2026-10-25T17:04:47.978098+00:00",
+  "accepted_on_client_date": "2026-10-25",
+  "client_timezone": "America/New_York",
+  "approver": "Jay",
+  "approval_statement": "I approve the audio file.",
+  "approval_provenance": "Direct human statement relayed in the root delegation for this exact Library ID and SHA256.",
+  "sample": {
+    "library_file_id": "libfile_ea584c6fa9fc8191ae00926f731af556",
+    "file_name": "Voice Studio - Clear Narration - Mama Mire - 7.6s.wav",
+    "wav_sha256": "ed3e2bb54bbcbcb99af4680ad16753a5e7771f3a0089f1a4fc0b5d266ae3d667",
+    "duration_seconds": 7.6,
+    "sample_rate": 24000,
+    "channels": 1,
+    "pcm_bits": 16,
+    "reference_filename": "Mama_Mire_DJ_Approved.wav",
+    "voice_id": "9f21b84b306943469b2c36c14513aaaa",
+    "engine": "Chatterbox",
+    "model": "Original English"
+  },
+  "scope": "Human listening acceptance of this exact 7.6-second audio file.",
+  "not_implied": [
+    "improved expressiveness",
+    "app-wide acoustic improvement",
+    "all voices or engines accepted",
+    "desktop Voice Studio playback accepted",
+    "fresh installation or upgrade accepted",
+    "permission to install or replace the active app"
+  ],
+  "individual_rubric_scores_provided": false,
+  "matched_default_comparison": {
+    "baseline_and_clear_byte_identical": true,
+    "interpretation": "Consistency at matched effective defaults; no expressive improvement demonstrated."
+  },
+  "preservation": {
+    "audio_unchanged": true,
+    "library_identity_unchanged": true,
+    "no_new_library_version_or_share": true,
+    "candidate_unchanged": true,
+    "no_build_download_inference_or_installation_started": true
+  }
+}

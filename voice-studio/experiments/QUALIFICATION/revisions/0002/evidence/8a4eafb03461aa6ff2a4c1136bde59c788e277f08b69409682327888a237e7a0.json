@@ -1,0 +1,89 @@
+{
+  "branch": "codex/gpu-and-time-preparation",
+  "base_commit": "8ed5d5a2a5caf1b794761ea2a54b664d97604ffc",
+  "committed": false,
+  "source_files": {
+    "plugins/script-prep/build_plugin.py": "46a409ce7d448957fc85e530c2ffa5a86ee51cd8bd8feb44daa516cc2a73b906",
+    "plugins/script-prep/preparation.py": "bd271b35413524b723d93f3c64fe10779e5d0aede44928cde69c56e3ab448aaa",
+    "src/chatterbox_studio/jobs.py": "8ea90257eaaf89ee742e2c75ac828e387995511eca5d6d335965d545e8f63a04",
+    "src/chatterbox_studio/optional_engines.py": "ae42b6075fbfa4fc94ad0bbaa1ce8d20acc17beaaa46105981ebaca0d40f47e7",
+    "src/chatterbox_studio/engine_lab.py": "979c657adac05bb180e439adc0bd3e31bd65967eafa643582f0faabc023bc3a6",
+    "tests/test_narration_profiles.py": "5fb1c81fdc9429b6152e3c360e8f181d5582de6f1bfa3821b78bf84abb4b5a20",
+    "tests/test_narration_profile_ui.py": "4772d830f9474d15b7da7b7701b7d9b8627959b1381cdfc121ed0504c29be55f",
+    "tests/test_optional_engines.py": "0ea2e2158f5b298c7640a08d14e3452e571a80939de3f0761073a7407f0d3530",
+    "tests/test_script_prep.py": "73f0201306ef19d59d9eccd49bba1bef0721e2158804ceca5d53cc3ba481fe0c",
+    "src/chatterbox_studio/text_preparation.py": "8d254ef28885a2edd6435d020d4af422f5775e00408e6481493d7ddf3c0cac8e",
+    "tests/test_time_preparation.py": "82d969ef3463b49790afce19642e12174003b882cc01493cf30c411a04e69c9b"
+  },
+  "patch_sha256": "f1518d9e42f7fa0e9815bc13f677667e5430c03b034b7b9e3a542ad95eedb10d",
+  "excluded_parallel_root_work": [
+    "src/chatterbox_studio/engine.py",
+    "tests/test_engine_model_cache.py"
+  ],
+  "verification": [
+    {
+      "command": ".venv-linux-build/bin/python -m pytest -q tests/test_time_preparation.py tests/test_optional_engines.py tests/test_narration_profiles.py tests/test_natural_narration_acceptance.py",
+      "exit": 0,
+      "passed": 136,
+      "skipped": 0,
+      "seconds": 6.11
+    },
+    {
+      "command": ".venv-linux-build/bin/python -m pytest -q tests/test_narration_profile_ui.py",
+      "exit": 0,
+      "passed": 9,
+      "skipped": 0,
+      "seconds": 1.0,
+      "includes": "10 successive optional text previews with DeferredDelete drained"
+    },
+    {
+      "command": ".venv-linux-build/bin/python -m pytest -q tests/test_script_prep.py",
+      "exit": 0,
+      "passed": 24,
+      "skipped": 0,
+      "seconds": 0.12,
+      "includes": "temporary portable ZIP fixture, exact shared helper, older-host missing-module fallback"
+    },
+    {
+      "command": ".venv-linux-build/bin/python -m pytest -q tests/test_script_prep.py::test_gui_menu_handoff_and_review_invalidation tests/test_narration_profile_ui.py::test_selection_and_repeated_preview_preserve_manuscript tests/test_narration_profile_ui.py::test_settings_remain_usable_at_supported_window_sizes",
+      "exit": 0,
+      "passed": 4,
+      "skipped": 0,
+      "seconds": 0.53,
+      "purpose": "focused mixed-Qt lifecycle reproduction did not reproduce crash"
+    },
+    {
+      "command": "git diff --check",
+      "exit": 0
+    }
+  ],
+  "unresolved_combined_suite_failure": {
+    "command": ".venv-linux-build/bin/python -m pytest -q tests/test_time_preparation.py tests/test_script_prep.py tests/test_optional_engines.py tests/test_narration_profiles.py tests/test_narration_profile_ui.py tests/test_natural_narration_acceptance.py",
+    "exit": 139,
+    "output_excerpt": "Fatal Python error: Segmentation fault\nCurrent thread 0x00007f92d99ec740 (most recent call first):\n  File tests/test_narration_profile_ui.py, line 205 in test_settings_remain_usable_at_supported_window_sizes\n  File _pytest/python.py, line 167 in pytest_pyfunc_call\n  File pluggy/_execution.py, line 147 in _multicall\n  File _pytest/runner.py, line 184 in pytest_runtest_call",
+    "facts": [
+      "Crash was at existing window.show path before newly added optional preview test ran.",
+      "Separate Qt scopes and focused mixed reproduction passed.",
+      "QApplication ownership/lifecycle is suspected but not proven; do not call combined gate passed.",
+      "Progress also contained one failing new export-reader assertion: initially compared tuple to string; corrected to tuple[0] and all final separated tests passed."
+    ]
+  },
+  "actual_upstream_punctuation_check": {
+    "method": "AST-extracted installed pure punc_norm functions only; no ML imports",
+    "modules": [
+      "chatterbox/tts.py",
+      "chatterbox/tts_turbo.py"
+    ],
+    "raw": {
+      "9:05am": "9,05am.",
+      "9:05 a.m.": "9,05 a.m."
+    },
+    "prepared": "Nine oh five a.m."
+  },
+  "limits": [
+    "No real model synthesis or listening; spoken pronunciation remains unvalidated.",
+    "No active app, user files, settings, references, runtimes, models or GPU were changed.",
+    "No candidate app/package/archive deliverable built, no install, commit or push.",
+    "Root requested pause for preservation/discovery triage; no further edits/tests after checkpoint."
+  ]
+}

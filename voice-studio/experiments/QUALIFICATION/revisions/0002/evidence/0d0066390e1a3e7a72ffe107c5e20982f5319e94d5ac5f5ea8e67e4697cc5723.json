@@ -1,0 +1,36 @@
+{
+  "recorded_utc": "2026-10-25T19:32:35.837768+00:00",
+  "installed_version": "1.0.0rc2",
+  "commit": "ebb921addeb59193565bbf296888a933ab12bdb8",
+  "user_feedback": "Generation is better all around. output is generated faster, is more concise, and sounds more natural. One worry - I had 11 voices before recent changes. I now have 5. What happened to the others?",
+  "feedback_interpretation": "Subjective user report, not measured latency or blanket manual/release acceptance.",
+  "priority_clarification": "Jay says not a huge concern; originals available for later re-import. No request to locate/upload originals now.",
+  "current_index": "/home/kaotickj/.local/share/PlaguedAI/voices.json",
+  "pre_upgrade_index": "/root/plagues-voice-studio-backups/20261025T185517Z/rootfs/home/kaotickj/.local/share/PlaguedAI/voices.json",
+  "pre_upgrade_count": 5,
+  "current_count": 5,
+  "byte_identical": true,
+  "index_sha256": "05c85ea291cca9af840735af3fb21fed1d20db541d8f5e24ecb32736ed472ab5",
+  "names": [
+    "Mister The Plague",
+    "Sabrina Talker",
+    "Mama Mire",
+    "Johnny Boom Boom",
+    "Mama-Mire-correct-name-original-pacing"
+  ],
+  "all_five_indexed_files_present": true,
+  "indexed_files_missing": [],
+  "unindexed_audio_files": [
+    "eae7e83c3681426ca9ba59a4d7e2cacd.mp3"
+  ],
+  "other_scoped_Linux_legacy_indexes": "Absent both in pre-upgrade snapshot and current filesystem.",
+  "discovery_source_comparison": "pvs_library.py/voices.py/paths.py/plagued_ai/voices.py unchanged e07bbf8 through ebb921a. No new model/profile filtering of imported references.",
+  "historical_eleven": "SHARED_AI_STORAGE.md documents eleven imported references in the Windows setup; Kokoro six presets explicitly separate. Cited historical migration artifact absent locally. Exact missing six names and when/where inventories diverged cannot be established from available indexes.",
+  "bounded_conclusion": "No reduction of this Debian index caused by the RC2 installation is demonstrated; current library already had five before upgrade. Do not generalize this to all earlier changes or claim six originals were located.",
+  "safe_recovery": "When convenient, use Voice Add to import only missing original exemplars into this Debian library, with distinct names if an existing name conflicts. Import copies to new filenames/IDs, preserves originals, and does not overwrite existing records. No automatic repair/re-import needed from current evidence.",
+  "writes_to_user_data": false,
+  "app_code_changed": false,
+  "audio_read_or_rendered": false,
+  "reinstall_or_push": false,
+  "manual_acceptance": "Not established; no push authorization."
+}

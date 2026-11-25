@@ -1,0 +1,8 @@
+dpkg-deb: error: paste subprocess was killed by signal (Broken pipe)
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc3-a3cbb13-freeze/build_rc3.py", line 283, in <module>
+    elif sys.argv[1:] == ['--audit-deb']: audit_deb()
+                                          ^^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc3-a3cbb13-freeze/build_rc3.py", line 172, in audit_deb
+    raise RuntimeError('Payload ownership/mode differs: ' + name)
+RuntimeError: Payload ownership/mode differs: _internal

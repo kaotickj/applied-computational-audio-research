@@ -1,0 +1,20 @@
+{
+  "recorded_utc": "2026-10-25T21:37:47.548826+00:00",
+  "user_request": "Read-only duplicate assessment on main Linux drive, not Seagate or Windows",
+  "root": "/home/kaotickj",
+  "filesystem_device": 65025,
+  "scope": "User-owned regular archives/installer images and media >=64MiB, exact main filesystem only",
+  "limits": {"seconds":20,"entries":1000000},
+  "selected_scope_walk_complete": true,
+  "entries_examined": 92898,
+  "protected_other_filesystem_and_symlink_skips": 2648,
+  "errors": 0,
+  "hardlink_aliases_excluded": 0,
+  "same_size_candidate_groups": 0,
+  "verified_reclaimable_bytes": 0,
+  "content_hash_reads": 0,
+  "mutations": false,
+  "excluded": "Git trees, model/runtime/build stores, backups/rollback, credentials, live configs, hidden application stores and other mounted filesystems",
+  "interpretation": "No large candidate duplicates in this conservative selected scope. This does not establish the entire drive is duplicate-free or justify deleting protected data. No old cleanup task resumed.",
+  "private_full_receipt": "/root/plagues-voice-studio-backups/post-sata-assessment-20261025T204428Z/main-linux-dedup-metadata.json"
+}

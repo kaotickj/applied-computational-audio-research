@@ -1,0 +1,76 @@
+{
+  "status": "software subset passed; live-model boundaries explicit",
+  "software_run": {
+    "passed": 69,
+    "skipped": 1,
+    "seconds": 7.94,
+    "xml": "model-workflow-software-independent.xml",
+    "python": "actual isolated Python 3.12 venv; no overlays/shims"
+  },
+  "natural_profile_run": {
+    "passed": 84,
+    "seconds": 9.43,
+    "xml": "natural-profile-independent.xml",
+    "new_independent_cases": 10
+  },
+  "coverage": [
+    {
+      "gate": "Chatterbox discovery",
+      "evidence": "tests/test_model_downloads.py:39",
+      "real": "temporary filesystem and production required-file selection",
+      "mocked_or_unproved": "Fixture weights are nonempty dummy bytes; no model initialization or weight integrity proven by Installed status."
+    },
+    {
+      "gate": "Download/install/cancel/retry",
+      "evidence": [
+        "tests/test_model_downloads.py:52",
+        "tests/test_model_downloads.py:71",
+        "tests/test_model_downloads.py:170"
+      ],
+      "real": "production download state, partial-file preservation, temporary user-audio sentinel preservation and retry path",
+      "mocked_or_unproved": "Hugging Face calls, network failure, disk-full error and completed-file reuse are simulated. No real transfer, interrupted in-flight file, byte-range resume or fresh-machine install."
+    },
+    {
+      "gate": "Tokenizer installation/repair",
+      "evidence": [
+        "tests/test_tokenizer_assets.py:27",
+        "tests/test_tokenizer_assets.py:37",
+        "tests/test_tokenizer_assets.py:101"
+      ],
+      "real": "local ZIP extraction, checksum rejection, file boundaries, reuse and real Qt repair/busy controls",
+      "mocked_or_unproved": "Synthetic archive/checksum constants; ML tokenizer constructors are stubs; no publisher download."
+    },
+    {
+      "gate": "Qwen/offline readiness",
+      "evidence": [
+        "tests/test_model_downloads.py:124",
+        "tests/test_model_downloads.py:150",
+        "tests/test_offline_verify.py:12",
+        "tests/test_speech_loading.py:55"
+      ],
+      "real": "embedded cache-check script executes, required-file completeness logic and offline flags tested",
+      "mocked_or_unproved": "Synthetic snapshots/nonempty headers and fake Hub; no real Qwen model load/clone. Offline bundle marker is completeness metadata, not live inference."
+    },
+    {
+      "gate": "Optional engine transport/cancellation",
+      "evidence": [
+        "tests/test_optional_engines.py:91",
+        "tests/test_optional_engine_alpha4.py:53",
+        "tests/test_optional_engine_alpha4.py:77"
+      ],
+      "real": "owned miniature stdlib Python subprocess, stdout/log/JSON transport and timer-driven cancellation",
+      "mocked_or_unproved": "No AI libraries/models. Owned-descendant Windows cancellation test at test_optional_engine_alpha4.py:16 skipped on Debian."
+    }
+  ],
+  "real_runtime_evidence_scope": "Prior AAC frozen CPU Original English runs exercised built-in and approved reference, CFG .5/.3; new Natural profile mapping independently passes synthetic adapter tests. No new inference performed here.",
+  "not_established_by_this_subset": [
+    "Actual on-demand model downloads or clean-machine installation",
+    "Live candidate Nano/Turbo/Multilingual/Qwen/Index/Kokoro inference",
+    "Windows owned-descendant cancellation on Debian",
+    "New Natural-profile frozen artifact identity until rebuilt and requalified"
+  ],
+  "failing_software_gates": [],
+  "review_findings": [],
+  "network_downloads_or_models_used": false,
+  "user_settings_or_audio_accessed": false
+}

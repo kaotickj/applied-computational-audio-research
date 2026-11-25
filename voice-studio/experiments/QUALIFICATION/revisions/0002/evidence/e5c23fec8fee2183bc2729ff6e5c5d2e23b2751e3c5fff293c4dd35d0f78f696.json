@@ -1,0 +1,218 @@
+{
+  "completed_utc": "2026-10-25T17:33:56.168556+00:00",
+  "reviewed_utc": "2026-10-25T17:38:02.291142+00:00",
+  "status": "all four renders and47 independent checks passed; four blind clips saved in Library",
+  "source_commit": "aac92f9aa15d6630aaff8293cd0459b267b8096d",
+  "frozen_sha256": "54712b08c576133dc1161ba0f074cc46b5a1386829a20eb4fb1e152207c5ec0b",
+  "text": "At the end of the path, a small library stood beside the river. We paused at the open door, then stepped inside to begin the next chapter.",
+  "scope": "Exactly four renders; two voices, CFG .5 versus .3 only. No pronunciation changes.",
+  "source_software_and_installed_defaults_changed": false,
+  "cpu_slot": "released; all groups drained",
+  "listening": "No comparative listening acceptance recorded. Prior exact accepted Mama baseline reproduces the same SHA.",
+  "interpretation": "All four jobs produced valid distinct WAVs. Single passage/seed and one sequential run per setting; timings are descriptive and include startup, not a controlled speed comparison. Human judgments of completeness, naturalness, identity and unwanted effects pending.",
+  "resources": {
+    "cpu_threads": 6,
+    "gpu_used": false,
+    "sampled_ram_budget_bytes": 12884901888,
+    "seconds_per_job_cap": 300,
+    "nice": 10,
+    "free_bytes_at_postcheck": 41994493952,
+    "memory_measurement_note": "Kernel peak covers reaped child, not aggregate group peak; group RSS sampled at 250ms, not cgroup-enforced.",
+    "final_storage": {
+      "free_bytes": 41992597504,
+      "setup_build_disk_bytes": 7710093312
+    }
+  },
+  "asset_postcheck": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/cross-voice-cfg-prep-20261025/runs/20261025T173002Z-9403b51e/asset-preservation-postcheck.json",
+  "results": [
+    {
+      "job_id": "builtin_A",
+      "voice": "builtin",
+      "blind_pair": "Pair 1",
+      "blind_label": "Clip A",
+      "settings": {
+        "max_chars": 220,
+        "pause_ms": 180,
+        "exaggeration": 0.5,
+        "cfg_weight": 0.5,
+        "temperature": 0.8,
+        "conditioning_exaggeration": 0.5
+      },
+      "generation_kwargs": {
+        "temperature": 0.8,
+        "exaggeration": 0.5,
+        "cfg_weight": 0.5
+      },
+      "render_plan": [
+        {
+          "kind": "speech",
+          "text": "At the end of the path, a small library stood beside the river. We paused at the open door, then stepped inside to begin the next chapter.",
+          "pause_ms": 0,
+          "rate": 1.0,
+          "volume": 1.0,
+          "emphasis": false
+        }
+      ],
+      "voice_id": "",
+      "voice_path": "",
+      "profile": "custom",
+      "model": "english",
+      "device": "cpu",
+      "seed": 731,
+      "wall_seconds_including_startup": 56.518,
+      "application_elapsed_seconds": 55.172,
+      "duration_seconds": 6.24,
+      "peak_rss_bytes_kernel": 7065530368,
+      "peak_process_group_rss_bytes_sampled": 7011352576,
+      "wav_sha256": "9a7be6d5266b498461361ba5447abd33c591b0869fe0f66291e6faf781fa01a8",
+      "pcm_sha256": "d6eb000e9f38fff5ffaaa4b16919cfaa7cd880ad011eb2fb7cb6ef3c322b8731",
+      "clipped_samples": 0
+    },
+    {
+      "job_id": "builtin_B",
+      "voice": "builtin",
+      "blind_pair": "Pair 1",
+      "blind_label": "Clip B",
+      "settings": {
+        "max_chars": 220,
+        "pause_ms": 180,
+        "exaggeration": 0.5,
+        "cfg_weight": 0.3,
+        "temperature": 0.8,
+        "conditioning_exaggeration": 0.5
+      },
+      "generation_kwargs": {
+        "temperature": 0.8,
+        "exaggeration": 0.5,
+        "cfg_weight": 0.3
+      },
+      "render_plan": [
+        {
+          "kind": "speech",
+          "text": "At the end of the path, a small library stood beside the river. We paused at the open door, then stepped inside to begin the next chapter.",
+          "pause_ms": 0,
+          "rate": 1.0,
+          "volume": 1.0,
+          "emphasis": false
+        }
+      ],
+      "voice_id": "",
+      "voice_path": "",
+      "profile": "custom",
+      "model": "english",
+      "device": "cpu",
+      "seed": 731,
+      "wall_seconds_including_startup": 45.932,
+      "application_elapsed_seconds": 44.826,
+      "duration_seconds": 6.48,
+      "peak_rss_bytes_kernel": 7027429376,
+      "peak_process_group_rss_bytes_sampled": 6521532416,
+      "wav_sha256": "e00e1f5e553141644226c14bb8dbc91dce0ad636d36b750ed264ff775afc8d3b",
+      "pcm_sha256": "64545b1e797a76e7ab8180489cde36b5376477b2264ff0b54e0ef8380918831b",
+      "clipped_samples": 0
+    },
+    {
+      "job_id": "mama_B",
+      "voice": "mama_mire",
+      "blind_pair": "Pair 2",
+      "blind_label": "Clip A",
+      "settings": {
+        "max_chars": 220,
+        "pause_ms": 180,
+        "exaggeration": 0.5,
+        "cfg_weight": 0.3,
+        "temperature": 0.8,
+        "conditioning_exaggeration": 0.5
+      },
+      "generation_kwargs": {
+        "temperature": 0.8,
+        "exaggeration": 0.5,
+        "cfg_weight": 0.3
+      },
+      "render_plan": [
+        {
+          "kind": "speech",
+          "text": "At the end of the path, a small library stood beside the river. We paused at the open door, then stepped inside to begin the next chapter.",
+          "pause_ms": 0,
+          "rate": 1.0,
+          "volume": 1.0,
+          "emphasis": false
+        }
+      ],
+      "voice_id": "9f21b84b306943469b2c36c14513aaaa",
+      "voice_path": "/home/kaotickj/.local/share/PlaguedAI/voices/Mama_Mire_DJ_Approved.wav",
+      "profile": "custom",
+      "model": "english",
+      "device": "cpu",
+      "seed": 731,
+      "wall_seconds_including_startup": 64.532,
+      "application_elapsed_seconds": 62.258,
+      "duration_seconds": 8.52,
+      "peak_rss_bytes_kernel": 7025328128,
+      "peak_process_group_rss_bytes_sampled": 6416318464,
+      "wav_sha256": "c8f92ab1e10278f7c5f2cb06799f9ab1d95fc34d2fbd4072e5559f52ea99edbd",
+      "pcm_sha256": "82c5c3f21a5d74bdb151275f45ddef6c8853e8e8079fb0deeff715a5d5ae6e36",
+      "clipped_samples": 0
+    },
+    {
+      "job_id": "mama_A",
+      "voice": "mama_mire",
+      "blind_pair": "Pair 2",
+      "blind_label": "Clip B",
+      "settings": {
+        "max_chars": 220,
+        "pause_ms": 180,
+        "exaggeration": 0.5,
+        "cfg_weight": 0.5,
+        "temperature": 0.8,
+        "conditioning_exaggeration": 0.5
+      },
+      "generation_kwargs": {
+        "temperature": 0.8,
+        "exaggeration": 0.5,
+        "cfg_weight": 0.5
+      },
+      "render_plan": [
+        {
+          "kind": "speech",
+          "text": "At the end of the path, a small library stood beside the river. We paused at the open door, then stepped inside to begin the next chapter.",
+          "pause_ms": 0,
+          "rate": 1.0,
+          "volume": 1.0,
+          "emphasis": false
+        }
+      ],
+      "voice_id": "9f21b84b306943469b2c36c14513aaaa",
+      "voice_path": "/home/kaotickj/.local/share/PlaguedAI/voices/Mama_Mire_DJ_Approved.wav",
+      "profile": "custom",
+      "model": "english",
+      "device": "cpu",
+      "seed": 731,
+      "wall_seconds_including_startup": 54.178,
+      "application_elapsed_seconds": 53.078,
+      "duration_seconds": 7.6,
+      "peak_rss_bytes_kernel": 7029555200,
+      "peak_process_group_rss_bytes_sampled": 6072508416,
+      "wav_sha256": "ed3e2bb54bbcbcb99af4680ad16753a5e7771f3a0089f1a4fc0b5d266ae3d667",
+      "pcm_sha256": "5fec7543695de2ffbfaebcd02ef47e7d0b8a93d5ff83dc73c76724141e951096",
+      "clipped_samples": 0
+    }
+  ],
+  "independent_validation": {
+    "checks_passed": 47,
+    "report": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/cross-voice-cfg-prep-20261025/private-provenance/independent-validation-20261025T173002Z.json"
+  },
+  "library_delivery": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/cross-voice-cfg-prep-20261025/private-provenance/library-delivery-completed.json",
+  "remaining_acceptance": [
+    "Jay completed blind naturalness preference:CFG0.3 selected for both tested voices on exact delivered files. Other listening criteria and broad generalization were not evaluated.",
+    "Desktop sound playback and fresh installed-app acceptance remain separate. No active-app replacement authorized.",
+    "Pronunciation comparison deferred until actual problem term is supplied."
+  ],
+  "listener_manifest": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/cross-voice-cfg-prep-20261025/listening-delivery/listener-manifest.json",
+  "comparative_human_listening": {
+    "criterion": "naturalness",
+    "preferred_cfg_weight_both_voices": 0.3,
+    "evidence": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/cross-voice-cfg-prep-20261025/private-provenance/human-listening-preference-20261025.json",
+    "scope": "Exact delivered files, one passage/seed; no universal quality claim."
+  }
+}

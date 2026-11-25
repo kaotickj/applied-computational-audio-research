@@ -1,0 +1,156 @@
+{
+  "status": "proposal_only_not_run",
+  "recorded_at_utc": "2026-10-25T17:07:05.673757+00:00",
+  "goal": "Evaluate audible pronunciation and delivery/naturalness differences within each of two representative voices. Do not repeat identical-default comparisons as improvement evidence.",
+  "candidate_commit": "aac92f9aa15d6630aaff8293cd0459b267b8096d",
+  "frozen_executable_sha256": "54712b08c576133dc1161ba0f074cc46b5a1386829a20eb4fb1e152207c5ec0b",
+  "engine": "Chatterbox Original English",
+  "profile": "custom",
+  "clear_narration_preset_changed": false,
+  "voices": [
+    {
+      "label": "existing built-in/default voice",
+      "voice_id": "",
+      "voice_path": "",
+      "conditioning_file_present": true,
+      "conditioning_file_bytes": 107374,
+      "live_builtin_render_accepted": false,
+      "if_unavailable": "Stop and report; do not substitute or download."
+    },
+    {
+      "label": "approved saved Mama Mire reference",
+      "voice_id": "9f21b84b306943469b2c36c14513aaaa",
+      "reference_filename": "Mama_Mire_DJ_Approved.wav",
+      "previous_acceptance_scope": "Only the approved7.6-second Library sample."
+    }
+  ],
+  "prerequisites": [
+    "Root reviews this six-output expansion and allocates a fresh serial CPU window; no run is authorized by this proposal.",
+    "Jay selects one actual pronunciation problem term and confirms intended stress/vowels and reviewed spoken replacement.",
+    "Lock one20-30-word manuscript under220characters; dictionary output stays under220 so all arms remain one segment.",
+    "Prepare six explicit requests and extend the evidence-only validator for arm-specific settings; do not change the app or build.",
+    "Confirm exact frozen identity and existing asset integrity/offline resolution before running; do not acquire models."
+  ],
+  "illustrative_manuscript": {
+    "text": "Today, Kavren found the missing key beside the library. We checked the map, closed the door, and walked home together before sunset.",
+    "characters": 132,
+    "words": 22,
+    "not_a_user_pronunciation_preference": true,
+    "term": "Kavren",
+    "target_pronunciation": "KAV-ren, illustrative only; replace with user-confirmed real term",
+    "replacement_caution": "Kav ren may add an unnatural gap; the user must review the prepared form before scheduling."
+  },
+  "fixed_controls": {
+    "seed": 731,
+    "temperature": 0.8,
+    "exaggeration": 0.5,
+    "conditioning_exaggeration": 0.5,
+    "max_chars": 220,
+    "pause_ms": 180,
+    "local_rate": 1,
+    "local_volume": 1,
+    "emphasis": false,
+    "vocal_event_tags": [],
+    "scope": "full_document"
+  },
+  "arms_per_voice": [
+    {
+      "id": "A",
+      "purpose": "baseline",
+      "cfg_weight": 0.5,
+      "render_text": "locked original manuscript"
+    },
+    {
+      "id": "B",
+      "purpose": "delivery/naturalness contrast",
+      "cfg_weight": 0.3,
+      "render_text": "exactly A text",
+      "only_changed_variable": "generation CFG",
+      "hypothesis": "Documented Original-English fast-reference pacing option; slower or more natural speech is not guaranteed. Reference conditioning remains.5."
+    },
+    {
+      "id": "C",
+      "purpose": "pronunciation contrast",
+      "cfg_weight": 0.5,
+      "render_text": "A text with exactly one reviewed dictionary occurrence replaced",
+      "only_changed_variable": "prepared render input at the target term",
+      "preparation": {
+        "numbers": false,
+        "abbreviations": false,
+        "pauses": false,
+        "temporary_entries_only": true,
+        "original_manuscript_preserved": true
+      }
+    }
+  ],
+  "render_count": 6,
+  "serial_only": true,
+  "run_order": "Validate built-in A first. Counterbalance later arms across voices; randomize listening labels within each voice.",
+  "resource_proposal": {
+    "device": "cpu",
+    "gpu_jobs": 0,
+    "threads_and_affinity_slots": 6,
+    "nice": 10,
+    "rss_budget_gib": 12,
+    "rss_guard": "250ms sampled watchdog, not kernel cgroup",
+    "wall_cap_seconds_per_run": 300,
+    "terminate_at_seconds": 295,
+    "kill_at_seconds": 299,
+    "maximum_synthesis_minutes": 30,
+    "max_audio_seconds_per_file": 15,
+    "total_output_cap_mib": 25,
+    "free_space_reserve_gib": 20,
+    "respect_existing_setup_build_disk_cap_gib": 8,
+    "existing_models_and_reference_only": true,
+    "no_downloads_or_training": true
+  },
+  "listening_design": {
+    "blind_labels_within_voice": true,
+    "compare": [
+      {
+        "pair": "A/B",
+        "score": [
+          "word preservation",
+          "naturalness",
+          "comfortable pacing",
+          "voice identity",
+          "unwanted events"
+        ]
+      },
+      {
+        "pair": "A/C",
+        "score": [
+          "intended pronunciation",
+          "word preservation apart from intentional respelling",
+          "naturalness",
+          "pacing",
+          "voice identity",
+          "unwanted events"
+        ]
+      }
+    ],
+    "retain_per_file_acceptance": true,
+    "ties_or_baseline_preference_valid": true,
+    "if_baseline_term_already_correct": "Record preservation or harm, not improvement.",
+    "generalization_limit": "One passage/seed and two voices are bounded case evidence, not all-voice/app acoustic acceptance.",
+    "latency_limit": "Report measurements, but order/cache effects prevent causal profile speed claims."
+  },
+  "optional_later_expression_test": {
+    "included_in_this_six_output_plan": false,
+    "contrast": "Exaggeration.5 vs.7 with CFG.5 and all else fixed; evaluate separately across the same two voices if desired.",
+    "do_not_combine_cfg_and_exaggeration_changes": true
+  },
+  "remaining_acceptance": [
+    "Controlled cross-voice listening of pronunciation and delivery contrasts; other voices/engines remain separately unaccepted.",
+    "Actual Voice Studio desktop playback and keyboard/preview/selected-passage/cancellation workflow, plus longer-passage continuity and reference switching.",
+    "Fresh installation/upgrade in a disposable environment with voice/audio/settings preservation checks before any separately authorized active-app replacement."
+  ],
+  "current_action_scope": {
+    "human_listening_acceptance_recorded_for_exact_existing_sample": true,
+    "new_builds": 0,
+    "new_inference_runs": 0,
+    "new_downloads": 0,
+    "new_library_uploads": 0,
+    "installed_changes": false
+  }
+}

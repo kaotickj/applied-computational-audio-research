@@ -1,0 +1,117 @@
+{
+  "source_commit": "337e84bd376862d011490d8345dbfab0cd6f1cdd",
+  "source_clean_before": true,
+  "mode": "external source harness with media-only doubles",
+  "native_audio_startup_exercised": false,
+  "playback_exercised": false,
+  "model_inference_exercised": false,
+  "production_code_changed": false,
+  "built_in_non_audio_flag": false,
+  "checks": [
+    {
+      "name": "existing source --ui-self-test exits successfully under inert media",
+      "status": "passed"
+    },
+    {
+      "name": "source self-test reports passed",
+      "status": "passed"
+    },
+    {
+      "name": "fresh startup defaults to Current settings",
+      "status": "passed"
+    },
+    {
+      "name": "startup remains idle",
+      "status": "passed"
+    },
+    {
+      "name": "model manager remains idle",
+      "status": "passed"
+    },
+    {
+      "name": "optional engines remain idle",
+      "status": "passed"
+    },
+    {
+      "name": "Clear Narration effective settings are explicit",
+      "status": "passed"
+    },
+    {
+      "name": "opt-in profile survives reopening",
+      "status": "passed"
+    },
+    {
+      "name": "custom effective values survive profile switch and reopening",
+      "status": "passed"
+    },
+    {
+      "name": "settings file stays isolated",
+      "status": "passed"
+    },
+    {
+      "name": "settings fallbacks are disabled",
+      "status": "passed"
+    },
+    {
+      "name": "F1 opens Help",
+      "status": "passed"
+    },
+    {
+      "name": "F1 focuses Help search",
+      "status": "passed"
+    },
+    {
+      "name": "Help initially lists all local topics",
+      "status": "passed"
+    },
+    {
+      "name": "Help search finds Script tags",
+      "status": "passed"
+    },
+    {
+      "name": "Help renders local markup examples",
+      "status": "passed"
+    },
+    {
+      "name": "Help text size changes without changing article text",
+      "status": "passed"
+    },
+    {
+      "name": "Help no-match state clears stale article",
+      "status": "passed"
+    },
+    {
+      "name": "Help clear search restores local topic list",
+      "status": "passed"
+    },
+    {
+      "name": "preview original manuscript is read-only and exact",
+      "status": "passed"
+    },
+    {
+      "name": "preview starts no job",
+      "status": "passed"
+    },
+    {
+      "name": "no ML libraries were imported",
+      "status": "passed"
+    },
+    {
+      "name": "no subprocesses were launched",
+      "status": "passed"
+    }
+  ],
+  "errors": [],
+  "status": "passed",
+  "media_double_counts": {
+    "players": 3,
+    "outputs": 3,
+    "stops": 4
+  },
+  "source_clean_after": true,
+  "source_status_unchanged": true,
+  "blocked_model_import_attempts": [],
+  "attempted_subprocesses": [],
+  "python": "/opt/gnb-reading-voice/bin/python",
+  "python_version": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]"
+}

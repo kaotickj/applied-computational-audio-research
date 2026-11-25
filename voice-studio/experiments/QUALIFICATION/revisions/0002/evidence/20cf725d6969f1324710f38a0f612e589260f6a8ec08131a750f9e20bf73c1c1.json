@@ -1,0 +1,22 @@
+{
+  "scope": "Saved inventory plus bounded known Linux directory/required-file lstat and size checks only. No Windows path access, drive query, model-byte read, hash or inference.",
+  "linux_model_set_count": 6,
+  "linux_model_sets": [
+    {"model":"Chatterbox Original English","path":"/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/english","regular_file_bytes":3191966992,"required_assets_present":true,"symlink_assets":false,"prior_actual_cpu_generation":true,"prior_verification":"synthesis-plan/runs/20261025T163023Z-332a6d93/assets-verified.json"},
+    {"model":"Chatterbox Multilingual V3","path":"/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/multilingual-v3","regular_file_bytes":3208951924,"required_assets_present":true,"symlink_assets":false,"hash_or_load_test_now":false},
+    {"model":"Chatterbox Nano","path":"/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/nano","regular_file_bytes":2998584368,"required_assets_present":true,"symlink_assets":false,"hash_or_load_test_now":false,"note":"Directory includes both s3gen and s3gen_meanflow weights."},
+    {"model":"Chatterbox Turbo","path":"/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/turbo","regular_file_bytes":4044165216,"required_assets_present":true,"symlink_assets":false,"hash_or_load_test_now":false,"note":"Directory includes both s3gen and s3gen_meanflow weights."},
+    {"model":"Qwen3-TTS1.7B CustomVoice","path":"/var/lib/gnb-reading-voice/models/qwen3-tts-1.7b-customvoice","regular_file_bytes_including_speech_tokenizer":4520218951,"required_assets_present":true,"symlink_assets":false,"note":"Independent preset-speaker model. Does not substitute for either offered Base reference-cloning model."},
+    {"model":"Kokoro INT8 ONNX","path":"/var/lib/gnb-voice","files":{"kokoro-v1.0.int8.onnx":114119327,"voices-v1.0.bin":28214398},"regular_file_bytes":142333725,"required_assets_present":true,"symlink_assets":false,"note":"Existing ONNX runtime assets; not native Kokoro GGUF format."}
+  ],
+  "additional_local_multilingual_tokenizer":{"path":"/home/kaotickj/.local/share/PlaguedAI/models/tokenizers/pkuseg/spacy_ontonotes","files":{"features.msgpack":22685181,"weights.npz":37508754},"regular_file_bytes":60193935,"matches_required_sizes":true},
+  "windows_provenance_only_established":[
+    {"model":"Qwen3-TTS Base0.6B","saved_location":"PlaguedAI/models/native-audio/qwen-tts-0.6B on Windows volume","independent_linux_copy_established":false},
+    {"model":"Qwen3-TTS Base1.7B","saved_location":"PlaguedAI/models/native-audio/qwen-tts-1.7B on Windows volume","independent_linux_copy_established":false},
+    {"model":"IndexTTS2.5","saved_raw_location":"PlaguedAI/models/index-tts/2.5 on Windows volume","saved_native_location":"PlaguedAI/models/native-audio/index25 on Windows volume","independent_linux_copy_established":false}
+  ],
+  "negative_check_limits":"Known canonical Linux Index/raw/native and Qwen/native paths and both standard user Base Hugging Face cache paths were absent. This bounded check is not a search of every possible Linux directory.",
+  "runtime_only":"/opt/gnb-reading-voice and retained Linux audio.cpp CLIs do not themselves establish copies of Qwen Base or Index weights.",
+  "cross_drive_byte_identity_established":false,
+  "changes_to_models_or_runtime":false
+}

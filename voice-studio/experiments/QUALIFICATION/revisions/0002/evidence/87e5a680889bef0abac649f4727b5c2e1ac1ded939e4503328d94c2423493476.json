@@ -1,0 +1,73 @@
+{
+  "command": [
+    "nice",
+    "-n",
+    "10",
+    "dist/linux-qualified-aac92f9/PlaguesVoiceStudio030Experimental/PlaguesVoiceStudio030Experimental",
+    "--self-test",
+    "../voice-studio-qualification-evidence/frozen-runtime-report-aac92f9.json"
+  ],
+  "cwd": "../voice-studio-qualification",
+  "before": {
+    "free_bytes": 45464502272,
+    "setup_build_disk_bytes": 6757814272
+  },
+  "status": "passed",
+  "network_package_resolution_disabled": true,
+  "models_offline": true,
+  "disk_cap_bytes": 8589934592,
+  "free_reserve_bytes": 21474836480,
+  "samples": [
+    {
+      "free_bytes": 45464428544,
+      "setup_build_disk_bytes": 6757822464,
+      "elapsed_seconds": 5.048
+    },
+    {
+      "free_bytes": 45464145920,
+      "setup_build_disk_bytes": 6757822464,
+      "elapsed_seconds": 6.471
+    },
+    {
+      "free_bytes": 45464145920,
+      "setup_build_disk_bytes": 6757842944,
+      "elapsed_seconds": 7.948
+    },
+    {
+      "free_bytes": 45464072192,
+      "setup_build_disk_bytes": 6757842944,
+      "elapsed_seconds": 9.491
+    },
+    {
+      "free_bytes": 45463932928,
+      "setup_build_disk_bytes": 6757842944,
+      "elapsed_seconds": 10.926
+    },
+    {
+      "free_bytes": 45463924736,
+      "setup_build_disk_bytes": 6757842944,
+      "elapsed_seconds": 12.347
+    },
+    {
+      "free_bytes": 45463826432,
+      "setup_build_disk_bytes": 6757941248,
+      "elapsed_seconds": 13.801
+    },
+    {
+      "free_bytes": 45463543808,
+      "setup_build_disk_bytes": 6758215680,
+      "elapsed_seconds": 15.258
+    },
+    {
+      "free_bytes": 45463437312,
+      "setup_build_disk_bytes": 6758219776,
+      "elapsed_seconds": 16.691
+    }
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 17.191,
+  "after": {
+    "free_bytes": 45463437312,
+    "setup_build_disk_bytes": 6758219776
+  }
+}

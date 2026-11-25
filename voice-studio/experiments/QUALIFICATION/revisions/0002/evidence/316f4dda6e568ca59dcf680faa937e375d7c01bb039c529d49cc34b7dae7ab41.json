@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-25",
+  "scope": "Read-only Linux installation acceptance assessment; no namespace, VM/container, package-manager install or network operation executed",
+  "tools": {
+    "docker": "/usr/bin/docker",
+    "podman": null,
+    "bwrap": "/usr/bin/bwrap",
+    "unshare": "/usr/bin/unshare",
+    "proot": null,
+    "systemd-nspawn": null,
+    "debootstrap": null,
+    "mmdebstrap": null,
+    "fakeroot": "/usr/bin/fakeroot",
+    "fakechroot": null,
+    "dpkg": "/usr/bin/dpkg",
+    "dpkg-deb": "/usr/bin/dpkg-deb",
+    "apt-get": "/usr/bin/apt-get",
+    "desktop-file-validate": "/usr/bin/desktop-file-validate",
+    "xvfb-run": null,
+    "fuse-overlayfs": null,
+    "archivemount": null,
+    "squashfuse": null,
+    "guestfish": null,
+    "qemu-system-x86_64": null,
+    "VBoxManage": "/usr/bin/VBoxManage",
+    "newuidmap": null,
+    "newgidmap": null
+  },
+  "chroot_absolute_path": "/usr/sbin/chroot",
+  "capabilities": {
+    "process_status": {
+      "Uid": "1000\t1000\t1000\t1000",
+      "Gid": "1000\t1000\t1000\t1000",
+      "CapEff": "0000000000000000",
+      "NoNewPrivs": "1",
+      "Seccomp": "2"
+    },
+    "uid_map": "1000          0          1",
+    "unprivileged_userns_clone": "1",
+    "max_user_namespaces": "2147483647",
+    "namespace_probe_run": false,
+    "overlay_support_advertised_by_bwrap_help": true,
+    "overlay_mount_capability_verified": false,
+    "docker_daemon_access": "previous OS denial on/var/run/docker.sock; not retried",
+    "virtualbox_guest_inventory": "not inspected; CLI presence alone does not establish an existing clean guest"
+  },
+  "offline_dependencies": {
+    "host_runtime_libraries": "previous read-only inventory established required libraries installed on host; this is not a clean guest",
+    "apt_cache_deb_count": 239,
+    "direct_runtime_dependency_count": 31,
+    "cached_direct_dependencies": {},
+    "missing_cached_direct_dependencies": [
+      "libc6",
+      "libgcc-s1",
+      "libstdc++6",
+      "zlib1g",
+      "ffmpeg",
+      "libsndfile1",
+      "libegl1",
+      "libgl1",
+      "libopengl0",
+      "libpulse0",
+      "libasound2t64",
+      "libglib2.0-0t64",
+      "libdbus-1-3",
+      "libfontconfig1",
+      "libfreetype6",
+      "libx11-6",
+      "libx11-xcb1",
+      "libxext6",
+      "libxrender1",
+      "libsm6",
+      "libice6",
+      "libxkbcommon-x11-0",
+      "libxcb-cursor0",
+      "libxcb-icccm4",
+      "libxcb-keysyms1",
+      "libxcb-shape0",
+      "libxcb-xinerama0",
+      "libxcb-xkb1",
+      "libxcb-randr0",
+      "libxcb-render-util0",
+      "libxcb-image0"
+    ],
+    "conclusion": "Host installed libraries can support a host-dependent read-only bind/overlay smoke test. Current apt cache cannot provision a clean dependency installation offline;0/31 direct runtime packages cached."
+  },
+  "existing_packages": {
+    "old_rc1": "/home/kaotickj/Documents/Codex/builds/voice-studio-artifacts/installer/plagues-voice-studio_1.0.0~rc1-1_amd64.deb",
+    "old_rc1_bytes": 395780484,
+    "old_rc1_expected_manifest_sha256": "9dac709d199b657c208b53a93980816141bf1f9527b7b1b650df822433a44f4d",
+    "old_rc1_actual_sha256_this_audit": "not recomputed; verify before use",
+    "aac_rc1": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/artifacts/linux-installer-qualified-aac92f9/plagues-voice-studio_1.0.0~rc1-1_amd64.deb",
+    "aac_rc1_is_not_new_natural_profile": "true; final RC2 package still needed"
+  },
+  "smallest_next_action": {
+    "action": "Strict rootless namespace capability probe with/bin/true; no package operation and no large files",
+    "proposed_command": "bwrap --unshare-user --unshare-net --ro-bind / / --die-with-parent /bin/true",
+    "performed": false,
+    "authorization": "Parent go-ahead required for the next phase under local qualification scope. If policy/OS rejects, report exact denial; do not use permissive namespace fallbacks or bypass restrictions."
+  },
+  "no_duplicate_partial_lifecycle_route": {
+    "status": "proposed, not capability-verified",
+    "precondition": "Strict user/mount namespace plus private overlay capability must be established first",
+    "design": [
+      "Use a private overlay root and private package database with no writable host HOME/model/system mounts; disable network.",
+      "Reuse existing candidate payload read-only at its normal/usr/lib/plagues-voice-studio path. Install only wrapper/desktop/docs/control through dpkg with explicit path exclusion for the large application payload.",
+      "Use private dependency status seeded from host installed package metadata; clearly label dependency checks host-dependent.",
+      "Run RC1 then RC2 registration/update, reinstall, and removal only in that private overlay; installed wrapper can exercise --ui-self-test-no-audio against read-only mounted matching payload.",
+      "Seed private settings, voice/profile IDs, pronunciation dictionary, exports/audio, model markers and user-plugin sentinels; verify hashes across each phase.",
+      "This is a real but PARTIAL package-manager lifecycle. It does not establish full payload extraction/removal or fresh dependency resolution; never call it a clean install."
+    ],
+    "estimated_output": "small metadata/overlay-only output; measure first and remain inside approved8GiB and20GiB-free constraints",
+    "possible_blockers": [
+      "Seccomp/user-namespace/overlay denial",
+      "no isolated absolute-path execution if namespaces unavailable",
+      "private dpkgroot permissions/ownership support unverified"
+    ]
+  },
+  "complete_clean_install_route": {
+    "status": "unrun; no proven no-duplicate full install route available",
+    "requirements": [
+      "An explicitly authorized disposable Debian13 VM/container/rootfs, supplied from an existing trusted base or separately approved verified image/dependency acquisition.",
+      "Actual apt/dpkg clean installation, oldRC1-to-finalRC2 upgrade, reinstall and removal inside that guest; no host installed app change.",
+      "Verify the real installed wrapper, desktop entry, package version/architecture, native runtime import check and no-audio UI lifecycle.",
+      "Hash seeded private user-state sentinels before/after every install/upgrade/removal phase; preserve proof and package artifacts.",
+      "Full dpkg unpack necessarily materializes the roughly1.46GiB application payload. Current remaining setup allowance (~0.82GiB) cannot hold another full copy. Need an explicit revised disk budget or separately authorized storage/cleanup decision before this route.",
+      "Provisional additional4GiB peak budget for guest/runtime/payload and upgrade staging, subject to checking the chosen base; keep20GiB free and stop before allocation exceeds the approved boundary."
+    ],
+    "approval_boundaries": [
+      "No approval to modify Jay active installation is implied or needed for guest-only tests",
+      "Privileged/container-daemon access needs explicit scoped authorization; prior Docker socket denial must not be bypassed",
+      "Guest image/dependency downloads and new maintainer-script execution need bounded setup authorization if not already available",
+      "Native desktop audio and human listening remain separate; do not bypass sound-server sandbox denial"
+    ]
+  },
+  "existing_test_assets": {
+    "workflow": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/.github/workflows/linux-build.yml",
+    "workflow_scope": "Historical/manual Linux acceptance template installs in Debian13 container, then tests reinstall/removal and two data markers. No current execution receipt for AAC or RC2. No explicit old-version-to-new-version Linux upgrade in template.",
+    "tiny_deb_tests": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/tests/test_linux_deb_packaging.py",
+    "tiny_deb_scope": "Real dpkg-deb control/archive tests with tiny structural ELF fixture; not app installation.",
+    "migration_unit_tests": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/tests/test_storage_migration.py",
+    "migration_scope": "Synthetic paths, profiles, voice references, settings and preserved heavy directories; not actual installed Linux upgrade."
+  },
+  "audit_actions": {
+    "namespace_creation": false,
+    "docker_socket_retry": false,
+    "vm_start": false,
+    "package_install": false,
+    "image_or_package_download": false,
+    "artifact_delete": false,
+    "large_payload_copy": false,
+    "inference": false
+  }
+}

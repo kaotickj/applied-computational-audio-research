@@ -1,0 +1,64 @@
+{
+  "status": "passed",
+  "archive": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc2-ebb921a-freeze/packages/portable/PlaguesVoiceStudio-1.0.0rc2-Linux-x86_64-Portable.tar.gz",
+  "checks": {
+    "checksum_entry_present": true,
+    "main_executable_mode": true,
+    "main_executable_elf": true,
+    "launcher_executable_mode": true,
+    "compressed_stream_consumed": true,
+    "gzip_and_tar_integrity": true,
+    "archive_sha256_matches": true,
+    "archive_sha256_matches_root_pin": true,
+    "member_paths_and_duplicates": true,
+    "member_types": true,
+    "required_members": true,
+    "links_stay_within_archive_and_resolve": true,
+    "no_model_weight_files": true,
+    "executable_matches_inspected_candidate": true,
+    "manifest_source_commit": true,
+    "manifest_python312": true,
+    "manifest_app_version": true,
+    "relocatable_launcher": true,
+    "librosa_external_sources_present": true,
+    "librosa_external_hash:__init__.py": true,
+    "librosa_external_hash:core/audio.py": true,
+    "librosa_external_hash:core/spectrum.py": true,
+    "librosa_external_hash:util/utils.py": true
+  },
+  "details": {
+    "member_count": 6504,
+    "link_count": 63,
+    "modes": {
+      "0o775": 1023,
+      "0o664": 4794,
+      "0o755": 624,
+      "0o777": 63
+    },
+    "bad_paths": [],
+    "bad_member_types": [],
+    "bad_links": [],
+    "model_weight_files": [],
+    "build_manifest": {
+      "version": "1.0.0rc2",
+      "commit": "ebb921addeb59193565bbf296888a933ab12bdb8",
+      "platform": "Linux-6.12.113+deb13-amd64-x86_64-with-glibc2.41",
+      "python": "3.12.15",
+      "libc": [
+        "glibc",
+        "2.41"
+      ],
+      "edition": "Linux x86-64 experimental, CPU, model-on-demand"
+    },
+    "executable_sha256": "8d9eb14d07124a0af56f35f54d708f10497000a69d93018da4c8bef247d899ee",
+    "librosa_external_python_file_count": 36,
+    "compressed_bytes_read": 547614057
+  },
+  "extracted": false,
+  "app_launched": false,
+  "model_libraries_imported": false,
+  "inference_performed": false,
+  "errors": [],
+  "archive_sha256": "bd98baca435e1ae44f28204d8d5c86f6feb4a0ce36b262d939251d35c0a1bb53",
+  "seconds": 5.048684004010283
+}

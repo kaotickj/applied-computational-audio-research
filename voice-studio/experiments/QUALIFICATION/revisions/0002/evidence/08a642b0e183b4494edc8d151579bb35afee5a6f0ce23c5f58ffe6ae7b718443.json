@@ -1,0 +1,2393 @@
+{
+  "status": "failed",
+  "source_commit": "a3cbb1353b67113a161357f45a4df8de134eb426",
+  "version": "1.0.0rc3",
+  "phases": [
+    {
+      "name": "editable-metadata",
+      "command": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/.venv-linux-build/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "--no-index",
+        "--no-deps",
+        "--no-build-isolation",
+        "--no-compile",
+        "--editable",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification"
+      ],
+      "status": "passed",
+      "samples": [
+        {
+          "free_bytes": 54693523456,
+          "additional_unique_allocated_bytes": 86016,
+          "additional_unique_logical_bytes": 42510,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 0.0
+        },
+        {
+          "free_bytes": 54693490688,
+          "additional_unique_allocated_bytes": 98304,
+          "additional_unique_logical_bytes": 43504,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 0.51
+        },
+        {
+          "free_bytes": 54693429248,
+          "additional_unique_allocated_bytes": 200704,
+          "additional_unique_logical_bytes": 112035,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 1.01
+        },
+        {
+          "free_bytes": 54693429248,
+          "additional_unique_allocated_bytes": 200704,
+          "additional_unique_logical_bytes": 112398,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 1.51
+        }
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.01,
+      "after": {
+        "free_bytes": 54693634048,
+        "additional_unique_allocated_bytes": 94208,
+        "additional_unique_logical_bytes": 49038,
+        "observed_owned_unlinked_allocated_bytes": 0,
+        "editable_metadata_accounting": "Conservatively includes all current app metadata files."
+      }
+    },
+    {
+      "name": "frozen-self-test",
+      "command": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/dist/linux-rc3-a3cbb13/PlaguesVoiceStudio030Experimental/PlaguesVoiceStudio030Experimental",
+        "--self-test",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc3-a3cbb13-freeze/frozen-self-test.json"
+      ],
+      "status": "passed",
+      "samples": [
+        {
+          "free_bytes": 52864540672,
+          "additional_unique_allocated_bytes": 1835040768,
+          "additional_unique_logical_bytes": 1822472831,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 0.07
+        },
+        {
+          "free_bytes": 52864581632,
+          "additional_unique_allocated_bytes": 1835040768,
+          "additional_unique_logical_bytes": 1822473208,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 0.64
+        },
+        {
+          "free_bytes": 52864581632,
+          "additional_unique_allocated_bytes": 1835040768,
+          "additional_unique_logical_bytes": 1822473579,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 1.22
+        },
+        {
+          "free_bytes": 52864655360,
+          "additional_unique_allocated_bytes": 1835040768,
+          "additional_unique_logical_bytes": 1822473950,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 1.79
+        },
+        {
+          "free_bytes": 52864696320,
+          "additional_unique_allocated_bytes": 1835040768,
+          "additional_unique_logical_bytes": 1822474321,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 2.36
+        },
+        {
+          "free_bytes": 52864737280,
+          "additional_unique_allocated_bytes": 1835040768,
+          "additional_unique_logical_bytes": 1822474692,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 2.93
+        },
+        {
+          "free_bytes": 52864778240,
+          "additional_unique_allocated_bytes": 1835040768,
+          "additional_unique_logical_bytes": 1822475063,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 3.5
+        },
+        {
+          "free_bytes": 52864831488,
+          "additional_unique_allocated_bytes": 1835040768,
+          "additional_unique_logical_bytes": 1822475433,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 4.07
+        },
+        {
+          "free_bytes": 52864888832,
+          "additional_unique_allocated_bytes": 1835040768,
+          "additional_unique_logical_bytes": 1822475804,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 4.64
+        },
+        {
+          "free_bytes": 52864843776,
+          "additional_unique_allocated_bytes": 1835139072,
+          "additional_unique_logical_bytes": 1822567712,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 5.21
+        },
+        {
+          "free_bytes": 52864573440,
+          "additional_unique_allocated_bytes": 1835409408,
+          "additional_unique_logical_bytes": 1822831248,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 5.78
+        },
+        {
+          "free_bytes": 52864561152,
+          "additional_unique_allocated_bytes": 1835417600,
+          "additional_unique_logical_bytes": 1822833974,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 6.35
+        },
+        {
+          "free_bytes": 52864651264,
+          "additional_unique_allocated_bytes": 1835417600,
+          "additional_unique_logical_bytes": 1822834345,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 6.92
+        },
+        {
+          "free_bytes": 52864692224,
+          "additional_unique_allocated_bytes": 1835417600,
+          "additional_unique_logical_bytes": 1822833038,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 7.5
+        },
+        {
+          "free_bytes": 52864729088,
+          "additional_unique_allocated_bytes": 1835417600,
+          "additional_unique_logical_bytes": 1822833408,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 8.07
+        }
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 8.57,
+      "after": {
+        "free_bytes": 52864729088,
+        "additional_unique_allocated_bytes": 1835417600,
+        "additional_unique_logical_bytes": 1822833779,
+        "observed_owned_unlinked_allocated_bytes": 0,
+        "editable_metadata_accounting": "Conservatively includes all current app metadata files."
+      }
+    },
+    {
+      "name": "frozen-ui-no-audio",
+      "command": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/dist/linux-rc3-a3cbb13/PlaguesVoiceStudio030Experimental/PlaguesVoiceStudio030Experimental",
+        "--ui-self-test-no-audio",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc3-a3cbb13-freeze/frozen-ui-no-audio.json"
+      ],
+      "status": "passed",
+      "samples": [
+        {
+          "free_bytes": 52864729088,
+          "additional_unique_allocated_bytes": 1835417600,
+          "additional_unique_logical_bytes": 1822834637,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 0.08
+        },
+        {
+          "free_bytes": 52864606208,
+          "additional_unique_allocated_bytes": 1835552768,
+          "additional_unique_logical_bytes": 1822938064,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 0.65
+        }
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.15,
+      "after": {
+        "free_bytes": 52864671744,
+        "additional_unique_allocated_bytes": 1835544576,
+        "additional_unique_logical_bytes": 1822934605,
+        "observed_owned_unlinked_allocated_bytes": 0,
+        "editable_metadata_accounting": "Conservatively includes all current app metadata files."
+      }
+    },
+    {
+      "name": "frozen-source-verify",
+      "command": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/.venv-linux-build/bin/python",
+        "scripts/verify_frozen_source.py",
+        "--exe",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/dist/linux-rc3-a3cbb13/PlaguesVoiceStudio030Experimental/PlaguesVoiceStudio030Experimental",
+        "--report",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc3-a3cbb13-freeze/frozen-source-verify.json"
+      ],
+      "status": "passed",
+      "samples": [
+        {
+          "free_bytes": 52864724992,
+          "additional_unique_allocated_bytes": 1835548672,
+          "additional_unique_logical_bytes": 1822935626,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 0.07
+        }
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.57,
+      "after": {
+        "free_bytes": 52864716800,
+        "additional_unique_allocated_bytes": 1835556864,
+        "additional_unique_logical_bytes": 1822938422,
+        "observed_owned_unlinked_allocated_bytes": 0,
+        "editable_metadata_accounting": "Conservatively includes all current app metadata files."
+      }
+    },
+    {
+      "name": "debian",
+      "command": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/.venv-linux-build/bin/python",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc3-a3cbb13-freeze/build_rc3.py",
+        "--deb-child"
+      ],
+      "status": "passed",
+      "samples": [
+        {
+          "free_bytes": 52864765952,
+          "additional_unique_allocated_bytes": 1835556864,
+          "additional_unique_logical_bytes": 1822939167,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 0.07
+        },
+        {
+          "free_bytes": 52864765952,
+          "additional_unique_allocated_bytes": 1835556864,
+          "additional_unique_logical_bytes": 1822939544,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 0.64
+        },
+        {
+          "free_bytes": 52864823296,
+          "additional_unique_allocated_bytes": 1835556864,
+          "additional_unique_logical_bytes": 1822939915,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 1.21
+        },
+        {
+          "free_bytes": 52863361024,
+          "additional_unique_allocated_bytes": 1835556864,
+          "additional_unique_logical_bytes": 1822942323,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 1.81
+        },
+        {
+          "free_bytes": 52860870656,
+          "additional_unique_allocated_bytes": 1835556864,
+          "additional_unique_logical_bytes": 1822942734,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 2.45
+        },
+        {
+          "free_bytes": 52860223488,
+          "additional_unique_allocated_bytes": 1836040192,
+          "additional_unique_logical_bytes": 1823389027,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 3.15
+        },
+        {
+          "free_bytes": 52860276736,
+          "additional_unique_allocated_bytes": 1836040192,
+          "additional_unique_logical_bytes": 1823389398,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 3.94
+        },
+        {
+          "free_bytes": 52860309504,
+          "additional_unique_allocated_bytes": 1836040192,
+          "additional_unique_logical_bytes": 1823389769,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 4.72
+        },
+        {
+          "free_bytes": 52860379136,
+          "additional_unique_allocated_bytes": 1836044288,
+          "additional_unique_logical_bytes": 1823390140,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 5.52
+        },
+        {
+          "free_bytes": 52860440576,
+          "additional_unique_allocated_bytes": 1836044288,
+          "additional_unique_logical_bytes": 1823390511,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 6.31
+        },
+        {
+          "free_bytes": 52860440576,
+          "additional_unique_allocated_bytes": 1836044288,
+          "additional_unique_logical_bytes": 1823390882,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 7.1
+        },
+        {
+          "free_bytes": 52860538880,
+          "additional_unique_allocated_bytes": 1836044288,
+          "additional_unique_logical_bytes": 1823391252,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 7.89
+        },
+        {
+          "free_bytes": 52860575744,
+          "additional_unique_allocated_bytes": 1836044288,
+          "additional_unique_logical_bytes": 1823391623,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 8.58
+        },
+        {
+          "free_bytes": 52860575744,
+          "additional_unique_allocated_bytes": 1836044288,
+          "additional_unique_logical_bytes": 1823391994,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 9.38
+        },
+        {
+          "free_bytes": 52860649472,
+          "additional_unique_allocated_bytes": 1836044288,
+          "additional_unique_logical_bytes": 1823392365,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 10.17
+        },
+        {
+          "free_bytes": 52860649472,
+          "additional_unique_allocated_bytes": 1836044288,
+          "additional_unique_logical_bytes": 1823392737,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 10.86
+        },
+        {
+          "free_bytes": 52860727296,
+          "additional_unique_allocated_bytes": 1836044288,
+          "additional_unique_logical_bytes": 1823393109,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 11.66
+        },
+        {
+          "free_bytes": 52860796928,
+          "additional_unique_allocated_bytes": 1836048384,
+          "additional_unique_logical_bytes": 1823393481,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 12.45
+        },
+        {
+          "free_bytes": 52810641408,
+          "additional_unique_allocated_bytes": 1886277632,
+          "additional_unique_logical_bytes": 1873627197,
+          "observed_owned_unlinked_allocated_bytes": 50233344,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 13.25
+        },
+        {
+          "free_bytes": 52810723328,
+          "additional_unique_allocated_bytes": 1886281728,
+          "additional_unique_logical_bytes": 1873627576,
+          "observed_owned_unlinked_allocated_bytes": 50233344,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 14.05
+        },
+        {
+          "free_bytes": 52810719232,
+          "additional_unique_allocated_bytes": 1886281728,
+          "additional_unique_logical_bytes": 1873627955,
+          "observed_owned_unlinked_allocated_bytes": 50233344,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 14.84
+        },
+        {
+          "free_bytes": 52810792960,
+          "additional_unique_allocated_bytes": 1886281728,
+          "additional_unique_logical_bytes": 1873628334,
+          "observed_owned_unlinked_allocated_bytes": 50233344,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 15.64
+        },
+        {
+          "free_bytes": 52810825728,
+          "additional_unique_allocated_bytes": 1886281728,
+          "additional_unique_logical_bytes": 1873628713,
+          "observed_owned_unlinked_allocated_bytes": 50233344,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 16.44
+        },
+        {
+          "free_bytes": 52810899456,
+          "additional_unique_allocated_bytes": 1886281728,
+          "additional_unique_logical_bytes": 1873629092,
+          "observed_owned_unlinked_allocated_bytes": 50233344,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 17.24
+        },
+        {
+          "free_bytes": 52810960896,
+          "additional_unique_allocated_bytes": 1886281728,
+          "additional_unique_logical_bytes": 1873629471,
+          "observed_owned_unlinked_allocated_bytes": 50233344,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 18.05
+        },
+        {
+          "free_bytes": 52810895360,
+          "additional_unique_allocated_bytes": 1886281728,
+          "additional_unique_logical_bytes": 1873629850,
+          "observed_owned_unlinked_allocated_bytes": 50233344,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 19.31
+        },
+        {
+          "free_bytes": 52780019712,
+          "additional_unique_allocated_bytes": 1917378560,
+          "additional_unique_logical_bytes": 1904727061,
+          "observed_owned_unlinked_allocated_bytes": 81330176,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 26.07
+        },
+        {
+          "free_bytes": 52765126656,
+          "additional_unique_allocated_bytes": 1932615680,
+          "additional_unique_logical_bytes": 1919964560,
+          "observed_owned_unlinked_allocated_bytes": 96567296,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 32.29
+        },
+        {
+          "free_bytes": 52765372416,
+          "additional_unique_allocated_bytes": 1932615680,
+          "additional_unique_logical_bytes": 1919964939,
+          "observed_owned_unlinked_allocated_bytes": 96567296,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 34.57
+        },
+        {
+          "free_bytes": 52765405184,
+          "additional_unique_allocated_bytes": 1932636160,
+          "additional_unique_logical_bytes": 1919965318,
+          "observed_owned_unlinked_allocated_bytes": 96567296,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 35.42
+        },
+        {
+          "free_bytes": 52765466624,
+          "additional_unique_allocated_bytes": 1932640256,
+          "additional_unique_logical_bytes": 1919965697,
+          "observed_owned_unlinked_allocated_bytes": 96567296,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 36.21
+        },
+        {
+          "free_bytes": 52749418496,
+          "additional_unique_allocated_bytes": 1948667904,
+          "additional_unique_logical_bytes": 1935989628,
+          "observed_owned_unlinked_allocated_bytes": 112594944,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 49.54
+        },
+        {
+          "free_bytes": 52749844480,
+          "additional_unique_allocated_bytes": 1948663808,
+          "additional_unique_logical_bytes": 1935990008,
+          "observed_owned_unlinked_allocated_bytes": 112590848,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 52.61
+        },
+        {
+          "free_bytes": 52749897728,
+          "additional_unique_allocated_bytes": 1948663808,
+          "additional_unique_logical_bytes": 1935990388,
+          "observed_owned_unlinked_allocated_bytes": 112590848,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 53.36
+        },
+        {
+          "free_bytes": 52749897728,
+          "additional_unique_allocated_bytes": 1948663808,
+          "additional_unique_logical_bytes": 1935990768,
+          "observed_owned_unlinked_allocated_bytes": 112590848,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 54.23
+        },
+        {
+          "free_bytes": 52749983744,
+          "additional_unique_allocated_bytes": 1948663808,
+          "additional_unique_logical_bytes": 1935991148,
+          "observed_owned_unlinked_allocated_bytes": 112590848,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 55.03
+        },
+        {
+          "free_bytes": 52742807552,
+          "additional_unique_allocated_bytes": 1955840000,
+          "additional_unique_logical_bytes": 1943167720,
+          "observed_owned_unlinked_allocated_bytes": 119767040,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 55.83
+        },
+        {
+          "free_bytes": 52742881280,
+          "additional_unique_allocated_bytes": 1955840000,
+          "additional_unique_logical_bytes": 1943168100,
+          "observed_owned_unlinked_allocated_bytes": 119767040,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 56.6
+        },
+        {
+          "free_bytes": 52742942720,
+          "additional_unique_allocated_bytes": 1955840000,
+          "additional_unique_logical_bytes": 1943168479,
+          "observed_owned_unlinked_allocated_bytes": 119767040,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 57.4
+        },
+        {
+          "free_bytes": 52733890560,
+          "additional_unique_allocated_bytes": 1964916736,
+          "additional_unique_logical_bytes": 1952245594,
+          "observed_owned_unlinked_allocated_bytes": 128843776,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 58.19
+        },
+        {
+          "free_bytes": 52734013440,
+          "additional_unique_allocated_bytes": 1964920832,
+          "additional_unique_logical_bytes": 1952245974,
+          "observed_owned_unlinked_allocated_bytes": 128843776,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 58.98
+        },
+        {
+          "free_bytes": 52734078976,
+          "additional_unique_allocated_bytes": 1964920832,
+          "additional_unique_logical_bytes": 1952246354,
+          "observed_owned_unlinked_allocated_bytes": 128843776,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 59.77
+        },
+        {
+          "free_bytes": 52734140416,
+          "additional_unique_allocated_bytes": 1964920832,
+          "additional_unique_logical_bytes": 1952246734,
+          "observed_owned_unlinked_allocated_bytes": 128843776,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 60.56
+        },
+        {
+          "free_bytes": 52734181376,
+          "additional_unique_allocated_bytes": 1964920832,
+          "additional_unique_logical_bytes": 1952247114,
+          "observed_owned_unlinked_allocated_bytes": 128843776,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 61.35
+        },
+        {
+          "free_bytes": 52728061952,
+          "additional_unique_allocated_bytes": 1971113984,
+          "additional_unique_logical_bytes": 1958440646,
+          "observed_owned_unlinked_allocated_bytes": 135036928,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 62.15
+        },
+        {
+          "free_bytes": 52722917376,
+          "additional_unique_allocated_bytes": 1976356864,
+          "additional_unique_logical_bytes": 1963683906,
+          "observed_owned_unlinked_allocated_bytes": 140279808,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 62.95
+        },
+        {
+          "free_bytes": 52722917376,
+          "additional_unique_allocated_bytes": 1976356864,
+          "additional_unique_logical_bytes": 1963684286,
+          "observed_owned_unlinked_allocated_bytes": 140279808,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 63.74
+        },
+        {
+          "free_bytes": 52722982912,
+          "additional_unique_allocated_bytes": 1976356864,
+          "additional_unique_logical_bytes": 1963684666,
+          "observed_owned_unlinked_allocated_bytes": 140279808,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 64.53
+        },
+        {
+          "free_bytes": 52723060736,
+          "additional_unique_allocated_bytes": 1976356864,
+          "additional_unique_logical_bytes": 1963685046,
+          "observed_owned_unlinked_allocated_bytes": 140279808,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 65.29
+        },
+        {
+          "free_bytes": 52723101696,
+          "additional_unique_allocated_bytes": 1976356864,
+          "additional_unique_logical_bytes": 1963685426,
+          "observed_owned_unlinked_allocated_bytes": 140279808,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 66.08
+        },
+        {
+          "free_bytes": 52723163136,
+          "additional_unique_allocated_bytes": 1976356864,
+          "additional_unique_logical_bytes": 1963685806,
+          "observed_owned_unlinked_allocated_bytes": 140279808,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 66.91
+        },
+        {
+          "free_bytes": 52723216384,
+          "additional_unique_allocated_bytes": 1976360960,
+          "additional_unique_logical_bytes": 1963686186,
+          "observed_owned_unlinked_allocated_bytes": 140279808,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 67.71
+        },
+        {
+          "free_bytes": 52723302400,
+          "additional_unique_allocated_bytes": 1976360960,
+          "additional_unique_logical_bytes": 1963686566,
+          "observed_owned_unlinked_allocated_bytes": 140279808,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 68.5
+        },
+        {
+          "free_bytes": 52723314688,
+          "additional_unique_allocated_bytes": 1976360960,
+          "additional_unique_logical_bytes": 1963686945,
+          "observed_owned_unlinked_allocated_bytes": 140279808,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 69.3
+        },
+        {
+          "free_bytes": 52723388416,
+          "additional_unique_allocated_bytes": 1976360960,
+          "additional_unique_logical_bytes": 1963687324,
+          "observed_owned_unlinked_allocated_bytes": 140279808,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 70.04
+        },
+        {
+          "free_bytes": 52707594240,
+          "additional_unique_allocated_bytes": 1992187904,
+          "additional_unique_logical_bytes": 1979514648,
+          "observed_owned_unlinked_allocated_bytes": 156106752,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 70.85
+        },
+        {
+          "free_bytes": 52707594240,
+          "additional_unique_allocated_bytes": 1992187904,
+          "additional_unique_logical_bytes": 1979515028,
+          "observed_owned_unlinked_allocated_bytes": 156106752,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 71.64
+        },
+        {
+          "free_bytes": 52707729408,
+          "additional_unique_allocated_bytes": 1992187904,
+          "additional_unique_logical_bytes": 1979515408,
+          "observed_owned_unlinked_allocated_bytes": 156106752,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 72.45
+        },
+        {
+          "free_bytes": 52707799040,
+          "additional_unique_allocated_bytes": 1992187904,
+          "additional_unique_logical_bytes": 1979515788,
+          "observed_owned_unlinked_allocated_bytes": 156106752,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 73.24
+        },
+        {
+          "free_bytes": 52707852288,
+          "additional_unique_allocated_bytes": 1992187904,
+          "additional_unique_logical_bytes": 1979516168,
+          "observed_owned_unlinked_allocated_bytes": 156106752,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 74.01
+        },
+        {
+          "free_bytes": 52707885056,
+          "additional_unique_allocated_bytes": 1992187904,
+          "additional_unique_logical_bytes": 1979516548,
+          "observed_owned_unlinked_allocated_bytes": 156106752,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 74.8
+        },
+        {
+          "free_bytes": 52707942400,
+          "additional_unique_allocated_bytes": 1992187904,
+          "additional_unique_logical_bytes": 1979516927,
+          "observed_owned_unlinked_allocated_bytes": 156106752,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 75.58
+        },
+        {
+          "free_bytes": 52707991552,
+          "additional_unique_allocated_bytes": 1992192000,
+          "additional_unique_logical_bytes": 1979517307,
+          "observed_owned_unlinked_allocated_bytes": 156106752,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 76.37
+        },
+        {
+          "free_bytes": 52708077568,
+          "additional_unique_allocated_bytes": 1992192000,
+          "additional_unique_logical_bytes": 1979517687,
+          "observed_owned_unlinked_allocated_bytes": 156106752,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 77.18
+        },
+        {
+          "free_bytes": 52708126720,
+          "additional_unique_allocated_bytes": 1992192000,
+          "additional_unique_logical_bytes": 1979518067,
+          "observed_owned_unlinked_allocated_bytes": 156106752,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 77.95
+        },
+        {
+          "free_bytes": 52695740416,
+          "additional_unique_allocated_bytes": 2004578304,
+          "additional_unique_logical_bytes": 1991904751,
+          "observed_owned_unlinked_allocated_bytes": 168493056,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 78.76
+        },
+        {
+          "free_bytes": 52695609344,
+          "additional_unique_allocated_bytes": 2004578304,
+          "additional_unique_logical_bytes": 1991905131,
+          "observed_owned_unlinked_allocated_bytes": 168493056,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 79.44
+        },
+        {
+          "free_bytes": 52695609344,
+          "additional_unique_allocated_bytes": 2004578304,
+          "additional_unique_logical_bytes": 1991905511,
+          "observed_owned_unlinked_allocated_bytes": 168493056,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 80.2
+        },
+        {
+          "free_bytes": 52695683072,
+          "additional_unique_allocated_bytes": 2004578304,
+          "additional_unique_logical_bytes": 1991905890,
+          "observed_owned_unlinked_allocated_bytes": 168493056,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 81.0
+        },
+        {
+          "free_bytes": 52695732224,
+          "additional_unique_allocated_bytes": 2004578304,
+          "additional_unique_logical_bytes": 1991906269,
+          "observed_owned_unlinked_allocated_bytes": 168493056,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 81.81
+        },
+        {
+          "free_bytes": 52692840448,
+          "additional_unique_allocated_bytes": 2004578304,
+          "additional_unique_logical_bytes": 1991906649,
+          "observed_owned_unlinked_allocated_bytes": 168493056,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 82.62
+        },
+        {
+          "free_bytes": 52606816256,
+          "additional_unique_allocated_bytes": 2004578304,
+          "additional_unique_logical_bytes": 1991907029,
+          "observed_owned_unlinked_allocated_bytes": 168493056,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 83.44
+        },
+        {
+          "free_bytes": 52606881792,
+          "additional_unique_allocated_bytes": 2004578304,
+          "additional_unique_logical_bytes": 1991907409,
+          "observed_owned_unlinked_allocated_bytes": 168493056,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 84.26
+        },
+        {
+          "free_bytes": 52605165568,
+          "additional_unique_allocated_bytes": 2004582400,
+          "additional_unique_logical_bytes": 1991907789,
+          "observed_owned_unlinked_allocated_bytes": 168493056,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 85.08
+        },
+        {
+          "free_bytes": 52605239296,
+          "additional_unique_allocated_bytes": 2004582400,
+          "additional_unique_logical_bytes": 1991908169,
+          "observed_owned_unlinked_allocated_bytes": 168493056,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 85.87
+        },
+        {
+          "free_bytes": 52605280256,
+          "additional_unique_allocated_bytes": 2004582400,
+          "additional_unique_logical_bytes": 1991908549,
+          "observed_owned_unlinked_allocated_bytes": 168493056,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 86.67
+        },
+        {
+          "free_bytes": 52402294784,
+          "additional_unique_allocated_bytes": 2004582400,
+          "additional_unique_logical_bytes": 1991908929,
+          "observed_owned_unlinked_allocated_bytes": 168493056,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 87.47
+        },
+        {
+          "free_bytes": 52402364416,
+          "additional_unique_allocated_bytes": 2004582400,
+          "additional_unique_logical_bytes": 1991909309,
+          "observed_owned_unlinked_allocated_bytes": 168493056,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 88.27
+        },
+        {
+          "free_bytes": 52301414400,
+          "additional_unique_allocated_bytes": 2004582400,
+          "additional_unique_logical_bytes": 1991909689,
+          "observed_owned_unlinked_allocated_bytes": 168493056,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 88.93
+        },
+        {
+          "free_bytes": 52232560640,
+          "additional_unique_allocated_bytes": 2022768640,
+          "additional_unique_logical_bytes": 2010096309,
+          "observed_owned_unlinked_allocated_bytes": 186679296,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 91.8
+        },
+        {
+          "free_bytes": 52018941952,
+          "additional_unique_allocated_bytes": 2022768640,
+          "additional_unique_logical_bytes": 2010096688,
+          "observed_owned_unlinked_allocated_bytes": 186679296,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 92.58
+        },
+        {
+          "free_bytes": 53050138624,
+          "additional_unique_allocated_bytes": 2022768640,
+          "additional_unique_logical_bytes": 2010097068,
+          "observed_owned_unlinked_allocated_bytes": 186679296,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 93.38
+        },
+        {
+          "free_bytes": 52883992576,
+          "additional_unique_allocated_bytes": 2022768640,
+          "additional_unique_logical_bytes": 2010097448,
+          "observed_owned_unlinked_allocated_bytes": 186679296,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 94.28
+        },
+        {
+          "free_bytes": 52861718528,
+          "additional_unique_allocated_bytes": 2022768640,
+          "additional_unique_logical_bytes": 2010097828,
+          "observed_owned_unlinked_allocated_bytes": 186679296,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 95.1
+        },
+        {
+          "free_bytes": 52903940096,
+          "additional_unique_allocated_bytes": 2022772736,
+          "additional_unique_logical_bytes": 2010098207,
+          "observed_owned_unlinked_allocated_bytes": 186679296,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 95.89
+        },
+        {
+          "free_bytes": 53062258688,
+          "additional_unique_allocated_bytes": 2022772736,
+          "additional_unique_logical_bytes": 2010098587,
+          "observed_owned_unlinked_allocated_bytes": 186679296,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 96.71
+        },
+        {
+          "free_bytes": 53062230016,
+          "additional_unique_allocated_bytes": 2022772736,
+          "additional_unique_logical_bytes": 2010098967,
+          "observed_owned_unlinked_allocated_bytes": 186679296,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 97.51
+        },
+        {
+          "free_bytes": 53062279168,
+          "additional_unique_allocated_bytes": 2022772736,
+          "additional_unique_logical_bytes": 2010099347,
+          "observed_owned_unlinked_allocated_bytes": 186679296,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 98.35
+        },
+        {
+          "free_bytes": 53062160384,
+          "additional_unique_allocated_bytes": 2022772736,
+          "additional_unique_logical_bytes": 2010099727,
+          "observed_owned_unlinked_allocated_bytes": 186679296,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 99.12
+        },
+        {
+          "free_bytes": 53062356992,
+          "additional_unique_allocated_bytes": 2022772736,
+          "additional_unique_logical_bytes": 2010100107,
+          "observed_owned_unlinked_allocated_bytes": 186679296,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 99.98
+        },
+        {
+          "free_bytes": 53062500352,
+          "additional_unique_allocated_bytes": 2022772736,
+          "additional_unique_logical_bytes": 2010100487,
+          "observed_owned_unlinked_allocated_bytes": 186679296,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 100.82
+        },
+        {
+          "free_bytes": 53005721600,
+          "additional_unique_allocated_bytes": 2022772736,
+          "additional_unique_logical_bytes": 2010100868,
+          "observed_owned_unlinked_allocated_bytes": 186679296,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 101.69
+        },
+        {
+          "free_bytes": 52981719040,
+          "additional_unique_allocated_bytes": 2022772736,
+          "additional_unique_logical_bytes": 2010101249,
+          "observed_owned_unlinked_allocated_bytes": 186679296,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 102.42
+        },
+        {
+          "free_bytes": 52947714048,
+          "additional_unique_allocated_bytes": 2036666368,
+          "additional_unique_logical_bytes": 2023995262,
+          "observed_owned_unlinked_allocated_bytes": 200572928,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 103.23
+        },
+        {
+          "free_bytes": 52926459904,
+          "additional_unique_allocated_bytes": 2036670464,
+          "additional_unique_logical_bytes": 2023995643,
+          "observed_owned_unlinked_allocated_bytes": 200572928,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 104.0
+        },
+        {
+          "free_bytes": 52922986496,
+          "additional_unique_allocated_bytes": 2036670464,
+          "additional_unique_logical_bytes": 2023996023,
+          "observed_owned_unlinked_allocated_bytes": 200572928,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 104.79
+        },
+        {
+          "free_bytes": 52923052032,
+          "additional_unique_allocated_bytes": 2036670464,
+          "additional_unique_logical_bytes": 2023996404,
+          "observed_owned_unlinked_allocated_bytes": 200572928,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 105.64
+        },
+        {
+          "free_bytes": 52923097088,
+          "additional_unique_allocated_bytes": 2036670464,
+          "additional_unique_logical_bytes": 2023996785,
+          "observed_owned_unlinked_allocated_bytes": 200572928,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 106.35
+        },
+        {
+          "free_bytes": 52923097088,
+          "additional_unique_allocated_bytes": 2036670464,
+          "additional_unique_logical_bytes": 2023997166,
+          "observed_owned_unlinked_allocated_bytes": 200572928,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 107.14
+        },
+        {
+          "free_bytes": 52923207680,
+          "additional_unique_allocated_bytes": 2036670464,
+          "additional_unique_logical_bytes": 2023997547,
+          "observed_owned_unlinked_allocated_bytes": 200572928,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 108.51
+        },
+        {
+          "free_bytes": 52859613184,
+          "additional_unique_allocated_bytes": 2036670464,
+          "additional_unique_logical_bytes": 2023997928,
+          "observed_owned_unlinked_allocated_bytes": 200572928,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 109.27
+        },
+        {
+          "free_bytes": 52852334592,
+          "additional_unique_allocated_bytes": 2044014592,
+          "additional_unique_logical_bytes": 2031338341,
+          "observed_owned_unlinked_allocated_bytes": 207917056,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 110.01
+        },
+        {
+          "free_bytes": 52852334592,
+          "additional_unique_allocated_bytes": 2044014592,
+          "additional_unique_logical_bytes": 2031338722,
+          "observed_owned_unlinked_allocated_bytes": 207917056,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 110.81
+        },
+        {
+          "free_bytes": 52852441088,
+          "additional_unique_allocated_bytes": 2044014592,
+          "additional_unique_logical_bytes": 2031339103,
+          "observed_owned_unlinked_allocated_bytes": 207917056,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 111.65
+        },
+        {
+          "free_bytes": 52762775552,
+          "additional_unique_allocated_bytes": 2044014592,
+          "additional_unique_logical_bytes": 2031339484,
+          "observed_owned_unlinked_allocated_bytes": 207917056,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 112.48
+        },
+        {
+          "free_bytes": 52762779648,
+          "additional_unique_allocated_bytes": 2044018688,
+          "additional_unique_logical_bytes": 2031339865,
+          "observed_owned_unlinked_allocated_bytes": 207917056,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 113.29
+        },
+        {
+          "free_bytes": 52752302080,
+          "additional_unique_allocated_bytes": 2044018688,
+          "additional_unique_logical_bytes": 2031340246,
+          "observed_owned_unlinked_allocated_bytes": 207917056,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 114.11
+        },
+        {
+          "free_bytes": 52687073280,
+          "additional_unique_allocated_bytes": 2044018688,
+          "additional_unique_logical_bytes": 2031340627,
+          "observed_owned_unlinked_allocated_bytes": 207917056,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 114.94
+        },
+        {
+          "free_bytes": 52687118336,
+          "additional_unique_allocated_bytes": 2044018688,
+          "additional_unique_logical_bytes": 2031341008,
+          "observed_owned_unlinked_allocated_bytes": 207917056,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 115.73
+        },
+        {
+          "free_bytes": 52593225728,
+          "additional_unique_allocated_bytes": 2050572288,
+          "additional_unique_logical_bytes": 2037894989,
+          "observed_owned_unlinked_allocated_bytes": 214470656,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 116.55
+        },
+        {
+          "free_bytes": 52504690688,
+          "additional_unique_allocated_bytes": 2050572288,
+          "additional_unique_logical_bytes": 2037895370,
+          "observed_owned_unlinked_allocated_bytes": 214470656,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 117.32
+        },
+        {
+          "free_bytes": 52436713472,
+          "additional_unique_allocated_bytes": 2050572288,
+          "additional_unique_logical_bytes": 2037895751,
+          "observed_owned_unlinked_allocated_bytes": 214470656,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 118.15
+        },
+        {
+          "free_bytes": 52436713472,
+          "additional_unique_allocated_bytes": 2050572288,
+          "additional_unique_logical_bytes": 2037896132,
+          "observed_owned_unlinked_allocated_bytes": 214470656,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 118.96
+        },
+        {
+          "free_bytes": 52385660928,
+          "additional_unique_allocated_bytes": 2050572288,
+          "additional_unique_logical_bytes": 2037896513,
+          "observed_owned_unlinked_allocated_bytes": 214470656,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 119.76
+        },
+        {
+          "free_bytes": 52377907200,
+          "additional_unique_allocated_bytes": 2050572288,
+          "additional_unique_logical_bytes": 2037896894,
+          "observed_owned_unlinked_allocated_bytes": 214470656,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 120.56
+        },
+        {
+          "free_bytes": 52349321216,
+          "additional_unique_allocated_bytes": 2050572288,
+          "additional_unique_logical_bytes": 2037897275,
+          "observed_owned_unlinked_allocated_bytes": 214470656,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 121.26
+        },
+        {
+          "free_bytes": 52344737792,
+          "additional_unique_allocated_bytes": 2055196672,
+          "additional_unique_logical_bytes": 2042517944,
+          "observed_owned_unlinked_allocated_bytes": 219090944,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 122.05
+        },
+        {
+          "free_bytes": 52344803328,
+          "additional_unique_allocated_bytes": 2055196672,
+          "additional_unique_logical_bytes": 2042518325,
+          "observed_owned_unlinked_allocated_bytes": 219090944,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 122.85
+        },
+        {
+          "free_bytes": 52137562112,
+          "additional_unique_allocated_bytes": 2055196672,
+          "additional_unique_logical_bytes": 2042518706,
+          "observed_owned_unlinked_allocated_bytes": 219090944,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 123.67
+        },
+        {
+          "free_bytes": 52137607168,
+          "additional_unique_allocated_bytes": 2055196672,
+          "additional_unique_logical_bytes": 2042519087,
+          "observed_owned_unlinked_allocated_bytes": 219090944,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 124.46
+        },
+        {
+          "free_bytes": 51990536192,
+          "additional_unique_allocated_bytes": 2055196672,
+          "additional_unique_logical_bytes": 2042519468,
+          "observed_owned_unlinked_allocated_bytes": 219090944,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 125.23
+        },
+        {
+          "free_bytes": 51633373184,
+          "additional_unique_allocated_bytes": 2064470016,
+          "additional_unique_logical_bytes": 2051793193,
+          "observed_owned_unlinked_allocated_bytes": 228364288,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 125.99
+        },
+        {
+          "free_bytes": 51456077824,
+          "additional_unique_allocated_bytes": 2064470016,
+          "additional_unique_logical_bytes": 2051793574,
+          "observed_owned_unlinked_allocated_bytes": 228364288,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 126.8
+        },
+        {
+          "free_bytes": 51170725888,
+          "additional_unique_allocated_bytes": 2064470016,
+          "additional_unique_logical_bytes": 2051793954,
+          "observed_owned_unlinked_allocated_bytes": 228364288,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 127.6
+        },
+        {
+          "free_bytes": 51125153792,
+          "additional_unique_allocated_bytes": 2064470016,
+          "additional_unique_logical_bytes": 2051794334,
+          "observed_owned_unlinked_allocated_bytes": 228364288,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 128.4
+        },
+        {
+          "free_bytes": 50772123648,
+          "additional_unique_allocated_bytes": 2064470016,
+          "additional_unique_logical_bytes": 2051794714,
+          "observed_owned_unlinked_allocated_bytes": 228364288,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 129.22
+        },
+        {
+          "free_bytes": 50772074496,
+          "additional_unique_allocated_bytes": 2064470016,
+          "additional_unique_logical_bytes": 2051795095,
+          "observed_owned_unlinked_allocated_bytes": 228364288,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 130.0
+        },
+        {
+          "free_bytes": 50772090880,
+          "additional_unique_allocated_bytes": 2064474112,
+          "additional_unique_logical_bytes": 2051795475,
+          "observed_owned_unlinked_allocated_bytes": 228364288,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 130.8
+        },
+        {
+          "free_bytes": 50772127744,
+          "additional_unique_allocated_bytes": 2064474112,
+          "additional_unique_logical_bytes": 2051795855,
+          "observed_owned_unlinked_allocated_bytes": 228364288,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 131.6
+        },
+        {
+          "free_bytes": 50749259776,
+          "additional_unique_allocated_bytes": 2087378944,
+          "additional_unique_logical_bytes": 2074701067,
+          "observed_owned_unlinked_allocated_bytes": 251269120,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 132.34
+        },
+        {
+          "free_bytes": 50737721344,
+          "additional_unique_allocated_bytes": 2098978816,
+          "additional_unique_logical_bytes": 2086301320,
+          "observed_owned_unlinked_allocated_bytes": 262868992,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 133.14
+        },
+        {
+          "free_bytes": 50737688576,
+          "additional_unique_allocated_bytes": 2098978816,
+          "additional_unique_logical_bytes": 2086301701,
+          "observed_owned_unlinked_allocated_bytes": 262868992,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 133.99
+        },
+        {
+          "free_bytes": 50737684480,
+          "additional_unique_allocated_bytes": 2098978816,
+          "additional_unique_logical_bytes": 2086302082,
+          "observed_owned_unlinked_allocated_bytes": 262868992,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 134.69
+        },
+        {
+          "free_bytes": 51270037504,
+          "additional_unique_allocated_bytes": 2098978816,
+          "additional_unique_logical_bytes": 2086302463,
+          "observed_owned_unlinked_allocated_bytes": 262868992,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 135.37
+        },
+        {
+          "free_bytes": 52725301248,
+          "additional_unique_allocated_bytes": 2098978816,
+          "additional_unique_logical_bytes": 2086302844,
+          "observed_owned_unlinked_allocated_bytes": 262868992,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 136.16
+        },
+        {
+          "free_bytes": 52770209792,
+          "additional_unique_allocated_bytes": 2098978816,
+          "additional_unique_logical_bytes": 2086303225,
+          "observed_owned_unlinked_allocated_bytes": 262868992,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 136.98
+        },
+        {
+          "free_bytes": 52986531840,
+          "additional_unique_allocated_bytes": 2098978816,
+          "additional_unique_logical_bytes": 2086303606,
+          "observed_owned_unlinked_allocated_bytes": 262868992,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 137.78
+        },
+        {
+          "free_bytes": 52986421248,
+          "additional_unique_allocated_bytes": 2098982912,
+          "additional_unique_logical_bytes": 2086303987,
+          "observed_owned_unlinked_allocated_bytes": 262868992,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 138.6
+        },
+        {
+          "free_bytes": 52980850688,
+          "additional_unique_allocated_bytes": 2103996416,
+          "additional_unique_logical_bytes": 2091317871,
+          "observed_owned_unlinked_allocated_bytes": 267882496,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 139.58
+        },
+        {
+          "free_bytes": 52975833088,
+          "additional_unique_allocated_bytes": 2109960192,
+          "additional_unique_logical_bytes": 2097282028,
+          "observed_owned_unlinked_allocated_bytes": 273846272,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 143.85
+        },
+        {
+          "free_bytes": 52971536384,
+          "additional_unique_allocated_bytes": 2114318336,
+          "additional_unique_logical_bytes": 2101640553,
+          "observed_owned_unlinked_allocated_bytes": 278204416,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 144.7
+        },
+        {
+          "free_bytes": 52961759232,
+          "additional_unique_allocated_bytes": 2124214272,
+          "additional_unique_logical_bytes": 2111536869,
+          "observed_owned_unlinked_allocated_bytes": 288100352,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 151.88
+        },
+        {
+          "free_bytes": 52961513472,
+          "additional_unique_allocated_bytes": 2124509184,
+          "additional_unique_logical_bytes": 2111832162,
+          "observed_owned_unlinked_allocated_bytes": 288395264,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 152.64
+        },
+        {
+          "free_bytes": 52961566720,
+          "additional_unique_allocated_bytes": 2124509184,
+          "additional_unique_logical_bytes": 2111832543,
+          "observed_owned_unlinked_allocated_bytes": 288395264,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 153.44
+        },
+        {
+          "free_bytes": 52961652736,
+          "additional_unique_allocated_bytes": 2124509184,
+          "additional_unique_logical_bytes": 2111832924,
+          "observed_owned_unlinked_allocated_bytes": 288395264,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 154.24
+        },
+        {
+          "free_bytes": 52961591296,
+          "additional_unique_allocated_bytes": 2124509184,
+          "additional_unique_logical_bytes": 2111833305,
+          "observed_owned_unlinked_allocated_bytes": 288395264,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 155.05
+        },
+        {
+          "free_bytes": 52961640448,
+          "additional_unique_allocated_bytes": 2124509184,
+          "additional_unique_logical_bytes": 2111833686,
+          "observed_owned_unlinked_allocated_bytes": 288395264,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 155.87
+        },
+        {
+          "free_bytes": 52961718272,
+          "additional_unique_allocated_bytes": 2124509184,
+          "additional_unique_logical_bytes": 2111834067,
+          "observed_owned_unlinked_allocated_bytes": 288395264,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 156.7
+        },
+        {
+          "free_bytes": 52961755136,
+          "additional_unique_allocated_bytes": 2124513280,
+          "additional_unique_logical_bytes": 2111834447,
+          "observed_owned_unlinked_allocated_bytes": 288395264,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 157.51
+        },
+        {
+          "free_bytes": 52961722368,
+          "additional_unique_allocated_bytes": 2124513280,
+          "additional_unique_logical_bytes": 2111834828,
+          "observed_owned_unlinked_allocated_bytes": 288395264,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 158.24
+        },
+        {
+          "free_bytes": 52961759232,
+          "additional_unique_allocated_bytes": 2124513280,
+          "additional_unique_logical_bytes": 2111835209,
+          "observed_owned_unlinked_allocated_bytes": 288395264,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 159.03
+        },
+        {
+          "free_bytes": 52961746944,
+          "additional_unique_allocated_bytes": 2124513280,
+          "additional_unique_logical_bytes": 2111835590,
+          "observed_owned_unlinked_allocated_bytes": 288395264,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 159.84
+        },
+        {
+          "free_bytes": 52952989696,
+          "additional_unique_allocated_bytes": 2133295104,
+          "additional_unique_logical_bytes": 2120617795,
+          "observed_owned_unlinked_allocated_bytes": 297177088,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 160.67
+        },
+        {
+          "free_bytes": 52946755584,
+          "additional_unique_allocated_bytes": 2133295104,
+          "additional_unique_logical_bytes": 2120618176,
+          "observed_owned_unlinked_allocated_bytes": 297177088,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 161.53
+        },
+        {
+          "free_bytes": 52933054464,
+          "additional_unique_allocated_bytes": 2133295104,
+          "additional_unique_logical_bytes": 2120618557,
+          "observed_owned_unlinked_allocated_bytes": 297177088,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 162.36
+        },
+        {
+          "free_bytes": 52918329344,
+          "additional_unique_allocated_bytes": 2133295104,
+          "additional_unique_logical_bytes": 2120618938,
+          "observed_owned_unlinked_allocated_bytes": 297177088,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 163.25
+        },
+        {
+          "free_bytes": 52905836544,
+          "additional_unique_allocated_bytes": 2133295104,
+          "additional_unique_logical_bytes": 2120619319,
+          "observed_owned_unlinked_allocated_bytes": 297177088,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 164.13
+        },
+        {
+          "free_bytes": 52893351936,
+          "additional_unique_allocated_bytes": 2133295104,
+          "additional_unique_logical_bytes": 2120619700,
+          "observed_owned_unlinked_allocated_bytes": 297177088,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 164.81
+        },
+        {
+          "free_bytes": 52881911808,
+          "additional_unique_allocated_bytes": 2133295104,
+          "additional_unique_logical_bytes": 2120620081,
+          "observed_owned_unlinked_allocated_bytes": 297177088,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 165.56
+        },
+        {
+          "free_bytes": 52860559360,
+          "additional_unique_allocated_bytes": 2137788416,
+          "additional_unique_logical_bytes": 2125109678,
+          "observed_owned_unlinked_allocated_bytes": 301666304,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 166.39
+        },
+        {
+          "free_bytes": 52825964544,
+          "additional_unique_allocated_bytes": 2137788416,
+          "additional_unique_logical_bytes": 2125110059,
+          "observed_owned_unlinked_allocated_bytes": 301666304,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 167.23
+        },
+        {
+          "free_bytes": 52793081856,
+          "additional_unique_allocated_bytes": 2140344320,
+          "additional_unique_logical_bytes": 2127666344,
+          "observed_owned_unlinked_allocated_bytes": 304222208,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 168.07
+        },
+        {
+          "free_bytes": 52786835456,
+          "additional_unique_allocated_bytes": 2140344320,
+          "additional_unique_logical_bytes": 2127666725,
+          "observed_owned_unlinked_allocated_bytes": 304222208,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 168.9
+        },
+        {
+          "free_bytes": 52783738880,
+          "additional_unique_allocated_bytes": 2140344320,
+          "additional_unique_logical_bytes": 2127667105,
+          "observed_owned_unlinked_allocated_bytes": 304222208,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 169.68
+        },
+        {
+          "free_bytes": 52783894528,
+          "additional_unique_allocated_bytes": 2140344320,
+          "additional_unique_logical_bytes": 2127667486,
+          "observed_owned_unlinked_allocated_bytes": 304222208,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 171.75
+        },
+        {
+          "free_bytes": 52783894528,
+          "additional_unique_allocated_bytes": 2140344320,
+          "additional_unique_logical_bytes": 2127667867,
+          "observed_owned_unlinked_allocated_bytes": 304222208,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 172.54
+        },
+        {
+          "free_bytes": 52952289280,
+          "additional_unique_allocated_bytes": 2140344320,
+          "additional_unique_logical_bytes": 2127668248,
+          "observed_owned_unlinked_allocated_bytes": 304222208,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 173.41
+        },
+        {
+          "free_bytes": 52952301568,
+          "additional_unique_allocated_bytes": 2140344320,
+          "additional_unique_logical_bytes": 2127668629,
+          "observed_owned_unlinked_allocated_bytes": 304222208,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 174.38
+        },
+        {
+          "free_bytes": 52948840448,
+          "additional_unique_allocated_bytes": 2140344320,
+          "additional_unique_logical_bytes": 2127669010,
+          "observed_owned_unlinked_allocated_bytes": 304222208,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 175.2
+        },
+        {
+          "free_bytes": 52930084864,
+          "additional_unique_allocated_bytes": 2151780352,
+          "additional_unique_logical_bytes": 2139105422,
+          "observed_owned_unlinked_allocated_bytes": 315658240,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 176.08
+        },
+        {
+          "free_bytes": 52912181248,
+          "additional_unique_allocated_bytes": 2151784448,
+          "additional_unique_logical_bytes": 2139105803,
+          "observed_owned_unlinked_allocated_bytes": 315658240,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 176.92
+        },
+        {
+          "free_bytes": 52893032448,
+          "additional_unique_allocated_bytes": 2151784448,
+          "additional_unique_logical_bytes": 2139106184,
+          "observed_owned_unlinked_allocated_bytes": 315658240,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 177.8
+        },
+        {
+          "free_bytes": 52870836224,
+          "additional_unique_allocated_bytes": 2151784448,
+          "additional_unique_logical_bytes": 2139106564,
+          "observed_owned_unlinked_allocated_bytes": 315658240,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 178.69
+        },
+        {
+          "free_bytes": 52848553984,
+          "additional_unique_allocated_bytes": 2151784448,
+          "additional_unique_logical_bytes": 2139106945,
+          "observed_owned_unlinked_allocated_bytes": 315658240,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 179.55
+        },
+        {
+          "free_bytes": 52848562176,
+          "additional_unique_allocated_bytes": 2151784448,
+          "additional_unique_logical_bytes": 2139107326,
+          "observed_owned_unlinked_allocated_bytes": 315658240,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 180.4
+        },
+        {
+          "free_bytes": 52589678592,
+          "additional_unique_allocated_bytes": 2166300672,
+          "additional_unique_logical_bytes": 2153623930,
+          "observed_owned_unlinked_allocated_bytes": 330174464,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 190.98
+        },
+        {
+          "free_bytes": 52583956480,
+          "additional_unique_allocated_bytes": 2166300672,
+          "additional_unique_logical_bytes": 2153624311,
+          "observed_owned_unlinked_allocated_bytes": 330174464,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 192.69
+        },
+        {
+          "free_bytes": 52584759296,
+          "additional_unique_allocated_bytes": 2166300672,
+          "additional_unique_logical_bytes": 2153624692,
+          "observed_owned_unlinked_allocated_bytes": 330174464,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 193.86
+        },
+        {
+          "free_bytes": 52584755200,
+          "additional_unique_allocated_bytes": 2166300672,
+          "additional_unique_logical_bytes": 2153625073,
+          "observed_owned_unlinked_allocated_bytes": 330174464,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 194.71
+        },
+        {
+          "free_bytes": 52584833024,
+          "additional_unique_allocated_bytes": 2166300672,
+          "additional_unique_logical_bytes": 2153625454,
+          "observed_owned_unlinked_allocated_bytes": 330174464,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 195.52
+        },
+        {
+          "free_bytes": 52582739968,
+          "additional_unique_allocated_bytes": 2166304768,
+          "additional_unique_logical_bytes": 2153625835,
+          "observed_owned_unlinked_allocated_bytes": 330174464,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 196.34
+        },
+        {
+          "free_bytes": 52582842368,
+          "additional_unique_allocated_bytes": 2166304768,
+          "additional_unique_logical_bytes": 2153626216,
+          "observed_owned_unlinked_allocated_bytes": 330174464,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 197.15
+        },
+        {
+          "free_bytes": 52940627968,
+          "additional_unique_allocated_bytes": 2171449344,
+          "additional_unique_logical_bytes": 2158771173,
+          "observed_owned_unlinked_allocated_bytes": 335319040,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 197.95
+        },
+        {
+          "free_bytes": 52940681216,
+          "additional_unique_allocated_bytes": 2171449344,
+          "additional_unique_logical_bytes": 2158771554,
+          "observed_owned_unlinked_allocated_bytes": 335319040,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 198.76
+        },
+        {
+          "free_bytes": 52934492160,
+          "additional_unique_allocated_bytes": 2177609728,
+          "additional_unique_logical_bytes": 2164932319,
+          "observed_owned_unlinked_allocated_bytes": 341479424,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 199.59
+        },
+        {
+          "free_bytes": 52934590464,
+          "additional_unique_allocated_bytes": 2177609728,
+          "additional_unique_logical_bytes": 2164932700,
+          "observed_owned_unlinked_allocated_bytes": 341479424,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 200.4
+        },
+        {
+          "free_bytes": 52933496832,
+          "additional_unique_allocated_bytes": 2177609728,
+          "additional_unique_logical_bytes": 2164933080,
+          "observed_owned_unlinked_allocated_bytes": 341479424,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 201.23
+        },
+        {
+          "free_bytes": 52933476352,
+          "additional_unique_allocated_bytes": 2177609728,
+          "additional_unique_logical_bytes": 2164933461,
+          "observed_owned_unlinked_allocated_bytes": 341479424,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 201.95
+        },
+        {
+          "free_bytes": 52933533696,
+          "additional_unique_allocated_bytes": 2177609728,
+          "additional_unique_logical_bytes": 2164933842,
+          "observed_owned_unlinked_allocated_bytes": 341479424,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 202.76
+        },
+        {
+          "free_bytes": 52933570560,
+          "additional_unique_allocated_bytes": 2177609728,
+          "additional_unique_logical_bytes": 2164934223,
+          "observed_owned_unlinked_allocated_bytes": 341479424,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 203.57
+        },
+        {
+          "free_bytes": 52928978944,
+          "additional_unique_allocated_bytes": 2182197248,
+          "additional_unique_logical_bytes": 2169522124,
+          "observed_owned_unlinked_allocated_bytes": 346066944,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 204.38
+        },
+        {
+          "free_bytes": 52928954368,
+          "additional_unique_allocated_bytes": 2182201344,
+          "additional_unique_logical_bytes": 2169522505,
+          "observed_owned_unlinked_allocated_bytes": 346066944,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 205.22
+        },
+        {
+          "free_bytes": 52928995328,
+          "additional_unique_allocated_bytes": 2182201344,
+          "additional_unique_logical_bytes": 2169522886,
+          "observed_owned_unlinked_allocated_bytes": 346066944,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 206.05
+        },
+        {
+          "free_bytes": 52923854848,
+          "additional_unique_allocated_bytes": 2187345920,
+          "additional_unique_logical_bytes": 2174667843,
+          "observed_owned_unlinked_allocated_bytes": 351211520,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 206.94
+        },
+        {
+          "free_bytes": 52923609088,
+          "additional_unique_allocated_bytes": 2187345920,
+          "additional_unique_logical_bytes": 2174668224,
+          "observed_owned_unlinked_allocated_bytes": 351211520,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 207.78
+        },
+        {
+          "free_bytes": 52923396096,
+          "additional_unique_allocated_bytes": 2187345920,
+          "additional_unique_logical_bytes": 2174668605,
+          "observed_owned_unlinked_allocated_bytes": 351211520,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 208.61
+        },
+        {
+          "free_bytes": 52923392000,
+          "additional_unique_allocated_bytes": 2187345920,
+          "additional_unique_logical_bytes": 2174668986,
+          "observed_owned_unlinked_allocated_bytes": 351211520,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 209.41
+        },
+        {
+          "free_bytes": 52923559936,
+          "additional_unique_allocated_bytes": 2187345920,
+          "additional_unique_logical_bytes": 2174669367,
+          "observed_owned_unlinked_allocated_bytes": 351211520,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 210.18
+        },
+        {
+          "free_bytes": 52920209408,
+          "additional_unique_allocated_bytes": 2190753792,
+          "additional_unique_logical_bytes": 2178077620,
+          "observed_owned_unlinked_allocated_bytes": 354619392,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 210.98
+        },
+        {
+          "free_bytes": 52920262656,
+          "additional_unique_allocated_bytes": 2190753792,
+          "additional_unique_logical_bytes": 2178078001,
+          "observed_owned_unlinked_allocated_bytes": 354619392,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 211.8
+        },
+        {
+          "free_bytes": 52920360960,
+          "additional_unique_allocated_bytes": 2190753792,
+          "additional_unique_logical_bytes": 2178078381,
+          "observed_owned_unlinked_allocated_bytes": 354619392,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 212.6
+        },
+        {
+          "free_bytes": 52920315904,
+          "additional_unique_allocated_bytes": 2190753792,
+          "additional_unique_logical_bytes": 2178078761,
+          "observed_owned_unlinked_allocated_bytes": 354619392,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 213.44
+        },
+        {
+          "free_bytes": 52915642368,
+          "additional_unique_allocated_bytes": 2195509248,
+          "additional_unique_logical_bytes": 2182830502,
+          "observed_owned_unlinked_allocated_bytes": 359370752,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 214.23
+        },
+        {
+          "free_bytes": 52915630080,
+          "additional_unique_allocated_bytes": 2195509248,
+          "additional_unique_logical_bytes": 2182830883,
+          "observed_owned_unlinked_allocated_bytes": 359370752,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 215.03
+        },
+        {
+          "free_bytes": 52915712000,
+          "additional_unique_allocated_bytes": 2195509248,
+          "additional_unique_logical_bytes": 2182831264,
+          "observed_owned_unlinked_allocated_bytes": 359370752,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 215.85
+        },
+        {
+          "free_bytes": 52912287744,
+          "additional_unique_allocated_bytes": 2198982656,
+          "additional_unique_logical_bytes": 2186305053,
+          "observed_owned_unlinked_allocated_bytes": 362844160,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 216.52
+        },
+        {
+          "free_bytes": 52912324608,
+          "additional_unique_allocated_bytes": 2198982656,
+          "additional_unique_logical_bytes": 2186305434,
+          "observed_owned_unlinked_allocated_bytes": 362844160,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 217.33
+        },
+        {
+          "free_bytes": 52912369664,
+          "additional_unique_allocated_bytes": 2198982656,
+          "additional_unique_logical_bytes": 2186305815,
+          "observed_owned_unlinked_allocated_bytes": 362844160,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 218.14
+        },
+        {
+          "free_bytes": 52912410624,
+          "additional_unique_allocated_bytes": 2198982656,
+          "additional_unique_logical_bytes": 2186306196,
+          "observed_owned_unlinked_allocated_bytes": 362844160,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 218.95
+        },
+        {
+          "free_bytes": 52911767552,
+          "additional_unique_allocated_bytes": 2198982656,
+          "additional_unique_logical_bytes": 2186306577,
+          "observed_owned_unlinked_allocated_bytes": 362844160,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 219.83
+        },
+        {
+          "free_bytes": 52911783936,
+          "additional_unique_allocated_bytes": 2198982656,
+          "additional_unique_logical_bytes": 2186306958,
+          "observed_owned_unlinked_allocated_bytes": 362844160,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 220.64
+        },
+        {
+          "free_bytes": 52911841280,
+          "additional_unique_allocated_bytes": 2198982656,
+          "additional_unique_logical_bytes": 2186307339,
+          "observed_owned_unlinked_allocated_bytes": 362844160,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 221.46
+        },
+        {
+          "free_bytes": 52905680896,
+          "additional_unique_allocated_bytes": 2205143040,
+          "additional_unique_logical_bytes": 2192468104,
+          "observed_owned_unlinked_allocated_bytes": 369004544,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 222.18
+        },
+        {
+          "free_bytes": 52905611264,
+          "additional_unique_allocated_bytes": 2205147136,
+          "additional_unique_logical_bytes": 2192468485,
+          "observed_owned_unlinked_allocated_bytes": 369004544,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 223.01
+        },
+        {
+          "free_bytes": 52905025536,
+          "additional_unique_allocated_bytes": 2205868032,
+          "additional_unique_logical_bytes": 2193189762,
+          "observed_owned_unlinked_allocated_bytes": 369725440,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 223.77
+        },
+        {
+          "free_bytes": 52904030208,
+          "additional_unique_allocated_bytes": 2206851072,
+          "additional_unique_logical_bytes": 2194173183,
+          "observed_owned_unlinked_allocated_bytes": 370708480,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 224.44
+        },
+        {
+          "free_bytes": 52904099840,
+          "additional_unique_allocated_bytes": 2206851072,
+          "additional_unique_logical_bytes": 2194173564,
+          "observed_owned_unlinked_allocated_bytes": 370708480,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 225.18
+        },
+        {
+          "free_bytes": 52904116224,
+          "additional_unique_allocated_bytes": 2206851072,
+          "additional_unique_logical_bytes": 2194173945,
+          "observed_owned_unlinked_allocated_bytes": 370708480,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 225.91
+        },
+        {
+          "free_bytes": 52904144896,
+          "additional_unique_allocated_bytes": 2206851072,
+          "additional_unique_logical_bytes": 2194174326,
+          "observed_owned_unlinked_allocated_bytes": 370708480,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 226.71
+        },
+        {
+          "free_bytes": 52904181760,
+          "additional_unique_allocated_bytes": 2206851072,
+          "additional_unique_logical_bytes": 2194174707,
+          "observed_owned_unlinked_allocated_bytes": 370708480,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 227.51
+        },
+        {
+          "free_bytes": 52901818368,
+          "additional_unique_allocated_bytes": 2209210368,
+          "additional_unique_logical_bytes": 2196534384,
+          "observed_owned_unlinked_allocated_bytes": 373067776,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 228.32
+        },
+        {
+          "free_bytes": 52897714176,
+          "additional_unique_allocated_bytes": 2209210368,
+          "additional_unique_logical_bytes": 2196534765,
+          "observed_owned_unlinked_allocated_bytes": 373067776,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 229.02
+        },
+        {
+          "free_bytes": 52897714176,
+          "additional_unique_allocated_bytes": 2209210368,
+          "additional_unique_logical_bytes": 2196535146,
+          "observed_owned_unlinked_allocated_bytes": 373067776,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 229.82
+        },
+        {
+          "free_bytes": 52897771520,
+          "additional_unique_allocated_bytes": 2209214464,
+          "additional_unique_logical_bytes": 2196535527,
+          "observed_owned_unlinked_allocated_bytes": 373067776,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 230.63
+        },
+        {
+          "free_bytes": 52893339648,
+          "additional_unique_allocated_bytes": 2213736448,
+          "additional_unique_logical_bytes": 2201057892,
+          "observed_owned_unlinked_allocated_bytes": 377589760,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 231.44
+        },
+        {
+          "free_bytes": 52893335552,
+          "additional_unique_allocated_bytes": 2213736448,
+          "additional_unique_logical_bytes": 2201058273,
+          "observed_owned_unlinked_allocated_bytes": 377589760,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 232.12
+        },
+        {
+          "free_bytes": 52893401088,
+          "additional_unique_allocated_bytes": 2213736448,
+          "additional_unique_logical_bytes": 2201058654,
+          "observed_owned_unlinked_allocated_bytes": 377589760,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 232.93
+        },
+        {
+          "free_bytes": 52893470720,
+          "additional_unique_allocated_bytes": 2213736448,
+          "additional_unique_logical_bytes": 2201059035,
+          "observed_owned_unlinked_allocated_bytes": 377589760,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 233.74
+        },
+        {
+          "free_bytes": 52890750976,
+          "additional_unique_allocated_bytes": 2216456192,
+          "additional_unique_logical_bytes": 2203779160,
+          "observed_owned_unlinked_allocated_bytes": 380309504,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 234.61
+        },
+        {
+          "free_bytes": 52890824704,
+          "additional_unique_allocated_bytes": 2216456192,
+          "additional_unique_logical_bytes": 2203779541,
+          "observed_owned_unlinked_allocated_bytes": 380309504,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 235.41
+        },
+        {
+          "free_bytes": 52890890240,
+          "additional_unique_allocated_bytes": 2216456192,
+          "additional_unique_logical_bytes": 2203779922,
+          "observed_owned_unlinked_allocated_bytes": 380309504,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 236.11
+        },
+        {
+          "free_bytes": 52890877952,
+          "additional_unique_allocated_bytes": 2216456192,
+          "additional_unique_logical_bytes": 2203780303,
+          "observed_owned_unlinked_allocated_bytes": 380309504,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 236.9
+        },
+        {
+          "free_bytes": 52888231936,
+          "additional_unique_allocated_bytes": 2219175936,
+          "additional_unique_logical_bytes": 2206500427,
+          "observed_owned_unlinked_allocated_bytes": 383029248,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 237.67
+        },
+        {
+          "free_bytes": 52888322048,
+          "additional_unique_allocated_bytes": 2219175936,
+          "additional_unique_logical_bytes": 2206500808,
+          "observed_owned_unlinked_allocated_bytes": 383029248,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 238.34
+        },
+        {
+          "free_bytes": 52888354816,
+          "additional_unique_allocated_bytes": 2219180032,
+          "additional_unique_logical_bytes": 2206501189,
+          "observed_owned_unlinked_allocated_bytes": 383029248,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 239.06
+        },
+        {
+          "free_bytes": 52888354816,
+          "additional_unique_allocated_bytes": 2219180032,
+          "additional_unique_logical_bytes": 2206501570,
+          "observed_owned_unlinked_allocated_bytes": 383029248,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 239.86
+        },
+        {
+          "free_bytes": 52885483520,
+          "additional_unique_allocated_bytes": 2222129152,
+          "additional_unique_logical_bytes": 2209451071,
+          "observed_owned_unlinked_allocated_bytes": 385978368,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 240.56
+        },
+        {
+          "free_bytes": 52885487616,
+          "additional_unique_allocated_bytes": 2222129152,
+          "additional_unique_logical_bytes": 2209451452,
+          "observed_owned_unlinked_allocated_bytes": 385978368,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 241.38
+        },
+        {
+          "free_bytes": 52885549056,
+          "additional_unique_allocated_bytes": 2222129152,
+          "additional_unique_logical_bytes": 2209451833,
+          "observed_owned_unlinked_allocated_bytes": 385978368,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 242.2
+        },
+        {
+          "free_bytes": 52888666112,
+          "additional_unique_allocated_bytes": 2222129152,
+          "additional_unique_logical_bytes": 2209452213,
+          "observed_owned_unlinked_allocated_bytes": 385978368,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 243.02
+        },
+        {
+          "free_bytes": 52885254144,
+          "additional_unique_allocated_bytes": 2225537024,
+          "additional_unique_logical_bytes": 2212860466,
+          "observed_owned_unlinked_allocated_bytes": 389386240,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 243.87
+        },
+        {
+          "free_bytes": 52885385216,
+          "additional_unique_allocated_bytes": 2225537024,
+          "additional_unique_logical_bytes": 2212860847,
+          "observed_owned_unlinked_allocated_bytes": 389386240,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 244.53
+        },
+        {
+          "free_bytes": 52883722240,
+          "additional_unique_allocated_bytes": 2227273728,
+          "additional_unique_logical_bytes": 2214597932,
+          "observed_owned_unlinked_allocated_bytes": 391122944,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 245.18
+        },
+        {
+          "free_bytes": 52883771392,
+          "additional_unique_allocated_bytes": 2227273728,
+          "additional_unique_logical_bytes": 2214598313,
+          "observed_owned_unlinked_allocated_bytes": 391122944,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 245.84
+        },
+        {
+          "free_bytes": 52883836928,
+          "additional_unique_allocated_bytes": 2227273728,
+          "additional_unique_logical_bytes": 2214598694,
+          "observed_owned_unlinked_allocated_bytes": 391122944,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 246.49
+        },
+        {
+          "free_bytes": 52883873792,
+          "additional_unique_allocated_bytes": 2227277824,
+          "additional_unique_logical_bytes": 2214599075,
+          "observed_owned_unlinked_allocated_bytes": 391122944,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 247.15
+        },
+        {
+          "free_bytes": 52881424384,
+          "additional_unique_allocated_bytes": 2229596160,
+          "additional_unique_logical_bytes": 2216918368,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 247.81
+        },
+        {
+          "free_bytes": 52881481728,
+          "additional_unique_allocated_bytes": 2229596160,
+          "additional_unique_logical_bytes": 2216918741,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 260.77
+        },
+        {
+          "free_bytes": 52886552576,
+          "additional_unique_allocated_bytes": 2229125120,
+          "additional_unique_logical_bytes": 2216472285,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 261.34
+        },
+        {
+          "free_bytes": 52886552576,
+          "additional_unique_allocated_bytes": 2229125120,
+          "additional_unique_logical_bytes": 2216472658,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 261.92
+        },
+        {
+          "free_bytes": 52886642688,
+          "additional_unique_allocated_bytes": 2229125120,
+          "additional_unique_logical_bytes": 2216473031,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 262.49
+        }
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 262.99,
+      "after": {
+        "free_bytes": 52886638592,
+        "additional_unique_allocated_bytes": 2229129216,
+        "additional_unique_logical_bytes": 2216474192,
+        "observed_owned_unlinked_allocated_bytes": 0,
+        "editable_metadata_accounting": "Conservatively includes all current app metadata files."
+      }
+    },
+    {
+      "name": "debian-audit",
+      "command": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/.venv-linux-build/bin/python",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc3-a3cbb13-freeze/build_rc3.py",
+        "--audit-deb"
+      ],
+      "status": "running",
+      "samples": [
+        {
+          "free_bytes": 52886695936,
+          "additional_unique_allocated_bytes": 2229129216,
+          "additional_unique_logical_bytes": 2216474965,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 0.08
+        },
+        {
+          "free_bytes": 52886740992,
+          "additional_unique_allocated_bytes": 2229129216,
+          "additional_unique_logical_bytes": 2216475342,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 0.65
+        },
+        {
+          "free_bytes": 52886740992,
+          "additional_unique_allocated_bytes": 2229129216,
+          "additional_unique_logical_bytes": 2216475713,
+          "observed_owned_unlinked_allocated_bytes": 0,
+          "editable_metadata_accounting": "Conservatively includes all current app metadata files.",
+          "phase_elapsed_seconds": 1.22
+        }
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 1.73,
+      "after": {
+        "free_bytes": 52886855680,
+        "additional_unique_allocated_bytes": 2229137408,
+        "additional_unique_logical_bytes": 2216476729,
+        "observed_owned_unlinked_allocated_bytes": 0,
+        "editable_metadata_accounting": "Conservatively includes all current app metadata files."
+      }
+    }
+  ],
+  "cap_bytes": 4294967296,
+  "reserve_bytes": 21474836480,
+  "headroom_bytes": 536870912,
+  "accounting_roots": [
+    "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/build/linux-rc3-a3cbb13",
+    "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/dist/linux-rc3-a3cbb13",
+    "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc3-a3cbb13-freeze"
+  ],
+  "priority": "nice19/idleIO/two cores",
+  "installed": false,
+  "models_loaded": false,
+  "inference": false,
+  "downloads": false,
+  "portable_archive": false,
+  "updated_at_utc": "2026-10-25T22:54:31.179414+00:00",
+  "before": {
+    "free_bytes": 54693527552,
+    "additional_unique_allocated_bytes": 86016,
+    "additional_unique_logical_bytes": 41693,
+    "observed_owned_unlinked_allocated_bytes": 0,
+    "editable_metadata_accounting": "Conservatively includes all current app metadata files."
+  },
+  "active_process_group": null,
+  "cleanup_hold": false,
+  "executable_sha256": "ed63add070b3c6fdafe3ed6e3d04403ad200bb37ae65f76f8e761f58c476e6c5",
+  "build_info": {
+    "version": "1.0.0rc3",
+    "commit": "a3cbb1353b67113a161357f45a4df8de134eb426",
+    "platform": "Linux-6.12.113+deb13-amd64-x86_64-with-glibc2.41",
+    "python": "3.12.15",
+    "libc": [
+      "glibc",
+      "2.41"
+    ],
+    "edition": "Linux x86-64 experimental; CPU Chatterbox; optional native engines unqualified"
+  },
+  "error": "RuntimeError('debian-audit failed or retained descendants')",
+  "after": {
+    "free_bytes": 52886855680,
+    "additional_unique_allocated_bytes": 2229137408,
+    "additional_unique_logical_bytes": 2216477107,
+    "observed_owned_unlinked_allocated_bytes": 0,
+    "editable_metadata_accounting": "Conservatively includes all current app metadata files."
+  },
+  "elapsed_seconds": 411.76,
+  "minimum_observed_free_bytes": 50737684480,
+  "maximum_observed_new_unique_allocated_bytes": 2229596160,
+  "maximum_observed_owned_unlinked_allocated_bytes": 391122944
+}

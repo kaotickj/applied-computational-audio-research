@@ -1,0 +1,199 @@
+{
+  "status": "passed",
+  "source_commit": "ebb921addeb59193565bbf296888a933ab12bdb8",
+  "exe": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/dist/linux-rc2-ebb921a/PlaguesVoiceStudio030Experimental/PlaguesVoiceStudio030Experimental",
+  "expected_sha256": "8d9eb14d07124a0af56f35f54d708f10497000a69d93018da4c8bef247d899ee",
+  "attempts": [
+    {
+      "name": "self-test",
+      "command": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/dist/linux-rc2-ebb921a/PlaguesVoiceStudio030Experimental/PlaguesVoiceStudio030Experimental",
+        "--self-test",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-readiness-20261025/rc2-frozen-ebb921a/self-test.json"
+      ],
+      "timeout_seconds": 180,
+      "status": "passed",
+      "started_at_utc": "2026-10-25T18:33:30.732662+00:00",
+      "entry_pid": 3,
+      "returncode": 0,
+      "elapsed_seconds": 8.007,
+      "active_process_group_members": [],
+      "failure": null
+    },
+    {
+      "name": "ui-self-test-no-audio",
+      "command": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/dist/linux-rc2-ebb921a/PlaguesVoiceStudio030Experimental/PlaguesVoiceStudio030Experimental",
+        "--ui-self-test-no-audio",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-readiness-20261025/rc2-frozen-ebb921a/ui-self-test-no-audio.json"
+      ],
+      "timeout_seconds": 180,
+      "status": "passed",
+      "started_at_utc": "2026-10-25T18:33:38.932905+00:00",
+      "entry_pid": 7,
+      "returncode": 0,
+      "elapsed_seconds": 1.004,
+      "active_process_group_members": [],
+      "failure": null
+    },
+    {
+      "name": "owned-source",
+      "command": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/.venv-linux-build/bin/python",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/scripts/verify_frozen_source.py",
+        "--exe",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/dist/linux-rc2-ebb921a/PlaguesVoiceStudio030Experimental/PlaguesVoiceStudio030Experimental",
+        "--report",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-readiness-20261025/rc2-frozen-ebb921a/owned-source.json"
+      ],
+      "timeout_seconds": 180,
+      "status": "passed",
+      "started_at_utc": "2026-10-25T18:33:40.069891+00:00",
+      "entry_pid": 11,
+      "returncode": 0,
+      "elapsed_seconds": 0.253,
+      "active_process_group_members": [],
+      "failure": null
+    }
+  ],
+  "budget_samples": [
+    {
+      "free_bytes": 39142817792,
+      "additional_unique_allocated_bytes": 1834799104,
+      "additional_unique_logical_bytes": 1822277019,
+      "outside_monitor_report_allocated_bytes": 0
+    },
+    {
+      "free_bytes": 39142887424,
+      "additional_unique_allocated_bytes": 1834807296,
+      "additional_unique_logical_bytes": 1822277019,
+      "outside_monitor_report_allocated_bytes": 8192
+    },
+    {
+      "free_bytes": 39142887424,
+      "additional_unique_allocated_bytes": 1834807296,
+      "additional_unique_logical_bytes": 1822277019,
+      "outside_monitor_report_allocated_bytes": 8192
+    },
+    {
+      "free_bytes": 39142887424,
+      "additional_unique_allocated_bytes": 1834807296,
+      "additional_unique_logical_bytes": 1822277019,
+      "outside_monitor_report_allocated_bytes": 8192
+    },
+    {
+      "free_bytes": 39142768640,
+      "additional_unique_allocated_bytes": 1834807296,
+      "additional_unique_logical_bytes": 1822277019,
+      "outside_monitor_report_allocated_bytes": 8192
+    },
+    {
+      "free_bytes": 39142768640,
+      "additional_unique_allocated_bytes": 1834807296,
+      "additional_unique_logical_bytes": 1822277019,
+      "outside_monitor_report_allocated_bytes": 8192
+    },
+    {
+      "free_bytes": 39142600704,
+      "additional_unique_allocated_bytes": 1835089920,
+      "additional_unique_logical_bytes": 1822546108,
+      "outside_monitor_report_allocated_bytes": 8192
+    },
+    {
+      "free_bytes": 39142506496,
+      "additional_unique_allocated_bytes": 1835180032,
+      "additional_unique_logical_bytes": 1822634048,
+      "outside_monitor_report_allocated_bytes": 8192
+    },
+    {
+      "free_bytes": 39142502400,
+      "additional_unique_allocated_bytes": 1835184128,
+      "additional_unique_logical_bytes": 1822631694,
+      "outside_monitor_report_allocated_bytes": 12288
+    },
+    {
+      "free_bytes": 39142453248,
+      "additional_unique_allocated_bytes": 1835184128,
+      "additional_unique_logical_bytes": 1822631694,
+      "outside_monitor_report_allocated_bytes": 12288
+    },
+    {
+      "free_bytes": 39142469632,
+      "additional_unique_allocated_bytes": 1835184128,
+      "additional_unique_logical_bytes": 1822631694,
+      "outside_monitor_report_allocated_bytes": 12288
+    },
+    {
+      "free_bytes": 39142330368,
+      "additional_unique_allocated_bytes": 1835311104,
+      "additional_unique_logical_bytes": 1822730331,
+      "outside_monitor_report_allocated_bytes": 20480
+    },
+    {
+      "free_bytes": 39142326272,
+      "additional_unique_allocated_bytes": 1835315200,
+      "additional_unique_logical_bytes": 1822730331,
+      "outside_monitor_report_allocated_bytes": 24576
+    },
+    {
+      "free_bytes": 39142318080,
+      "additional_unique_allocated_bytes": 1835323392,
+      "additional_unique_logical_bytes": 1822730331,
+      "outside_monitor_report_allocated_bytes": 32768
+    }
+  ],
+  "state_path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc2-ebb921a-freeze/frozen-check-state",
+  "old_setup_guard_used": false,
+  "models_loaded": false,
+  "speech_performed": false,
+  "real_audio_initialized": false,
+  "network_requested": false,
+  "packaging_performed": false,
+  "installed_app_changed": false,
+  "actual_sha256": "8d9eb14d07124a0af56f35f54d708f10497000a69d93018da4c8bef247d899ee",
+  "isolation_environment": {
+    "XDG_CACHE_HOME": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc2-ebb921a-freeze/frozen-check-state/cache/xdg",
+    "XDG_CONFIG_DIRS": "/etc/xdg",
+    "XDG_CONFIG_HOME": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc2-ebb921a-freeze/frozen-check-state/config",
+    "XDG_CURRENT_DESKTOP": "XFCE",
+    "XDG_DATA_DIRS": "/usr/share/xfce4:/home/kaotickj/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share",
+    "XDG_GREETER_DATA_DIR": "/var/lib/lightdm/data/kaotickj",
+    "XDG_MENU_PREFIX": "xfce-",
+    "XDG_RUNTIME_DIR": "/run/user/1000",
+    "XDG_SEAT": "seat0",
+    "XDG_SEAT_PATH": "/org/freedesktop/DisplayManager/Seat0",
+    "XDG_SESSION_CLASS": "user",
+    "XDG_SESSION_DESKTOP": "xfce",
+    "XDG_SESSION_ID": "2",
+    "XDG_SESSION_PATH": "/org/freedesktop/DisplayManager/Session0",
+    "XDG_SESSION_TYPE": "x11",
+    "XDG_VTNR": "7",
+    "HF_HOME": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc2-ebb921a-freeze/frozen-check-state/cache/hf",
+    "HF_HUB_CACHE": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc2-ebb921a-freeze/frozen-check-state/cache/hf/hub",
+    "NUMBA_CACHE_DIR": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc2-ebb921a-freeze/frozen-check-state/cache/numba",
+    "XDG_DATA_HOME": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc2-ebb921a-freeze/frozen-check-state/data",
+    "XDG_STATE_HOME": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc2-ebb921a-freeze/frozen-check-state/state",
+    "TMPDIR": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc2-ebb921a-freeze/frozen-check-state/tmp",
+    "PLAGUED_AI_HOME": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc2-ebb921a-freeze/frozen-check-state/shared",
+    "PLAGUES_VOICE_STUDIO_HOME": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc2-ebb921a-freeze/frozen-check-state/shared/apps/voice-studio",
+    "HF_HUB_OFFLINE": "1",
+    "HF_DATASETS_OFFLINE": "1",
+    "HF_HUB_DISABLE_TELEMETRY": "1",
+    "PIP_NO_INDEX": "1",
+    "CUDA_VISIBLE_DEVICES": "",
+    "HIP_VISIBLE_DEVICES": "",
+    "ROCR_VISIBLE_DEVICES": "",
+    "OMP_NUM_THREADS": "2",
+    "QT_QPA_PLATFORM": "offscreen"
+  },
+  "updated_at_utc": "2026-10-25T18:33:40.539579+00:00",
+  "active_step": null,
+  "all_three_sequential": true,
+  "budget_after": {
+    "free_bytes": 39142318080,
+    "additional_unique_allocated_bytes": 1835323392,
+    "additional_unique_logical_bytes": 1822730331,
+    "outside_monitor_report_allocated_bytes": 32768
+  },
+  "source_status": ""
+}

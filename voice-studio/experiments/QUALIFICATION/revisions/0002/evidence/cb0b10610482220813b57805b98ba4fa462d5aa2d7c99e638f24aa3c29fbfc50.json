@@ -1,0 +1,71 @@
+{
+  "status": "passed",
+  "scope": "One streaming validation pass per completed package; no extraction/install/launch",
+  "budget_before": {
+    "free_bytes": 38197022720,
+    "additional_unique_allocated_bytes": 2777919488,
+    "additional_unique_logical_bytes": 2765306305,
+    "outside_monitor_report_bytes": 0
+  },
+  "results": [
+    {
+      "name": "portable",
+      "returncode": 0,
+      "seconds": 5.122,
+      "command": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/.venv-linux-build/bin/python",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/qualification-evidence/inspect_portable_archive.py",
+        "--archive",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc2-ebb921a-freeze/packages/portable/PlaguesVoiceStudio-1.0.0rc2-Linux-x86_64-Portable.tar.gz",
+        "--checksums",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc2-ebb921a-freeze/packages/portable/SHA256SUMS.txt",
+        "--expected-commit",
+        "ebb921addeb59193565bbf296888a933ab12bdb8",
+        "--expected-exe-sha256",
+        "8d9eb14d07124a0af56f35f54d708f10497000a69d93018da4c8bef247d899ee",
+        "--expected-app-version",
+        "1.0.0rc2",
+        "--expected-sha256",
+        "bd98baca435e1ae44f28204d8d5c86f6feb4a0ce36b262d939251d35c0a1bb53",
+        "--report",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-readiness-20261025/rc2-frozen-ebb921a/package-checks/portable.json"
+      ]
+    },
+    {
+      "name": "debian",
+      "returncode": 0,
+      "seconds": 2.527,
+      "command": [
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/.venv-linux-build/bin/python",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/qualification-evidence/inspect_debian_archive.py",
+        "--project",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification",
+        "--deb",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc2-ebb921a-freeze/packages/debian/plagues-voice-studio_1.0.0~rc2-1_amd64.deb",
+        "--checksums",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc2-ebb921a-freeze/packages/debian/SHA256SUMS.txt",
+        "--expected-commit",
+        "ebb921addeb59193565bbf296888a933ab12bdb8",
+        "--expected-exe-sha256",
+        "8d9eb14d07124a0af56f35f54d708f10497000a69d93018da4c8bef247d899ee",
+        "--expected-app-version",
+        "1.0.0rc2",
+        "--expected-package-version",
+        "1.0.0~rc2-1",
+        "--expected-glibc",
+        "2.41",
+        "--expected-sha256",
+        "83a1bfb74a05c80626997266d158984dbe087b84f2c1b0f1002aaf763145993d",
+        "--report",
+        "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-readiness-20261025/rc2-frozen-ebb921a/package-checks/debian.json"
+      ]
+    }
+  ],
+  "old_setup_guard_used": false,
+  "budget_after": {
+    "free_bytes": 38196998144,
+    "additional_unique_allocated_bytes": 2777944064,
+    "additional_unique_logical_bytes": 2765306305,
+    "outside_monitor_report_bytes": 24576
+  }
+}

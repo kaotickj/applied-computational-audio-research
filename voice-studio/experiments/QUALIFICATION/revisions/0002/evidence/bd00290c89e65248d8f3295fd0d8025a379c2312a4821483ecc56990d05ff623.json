@@ -1,0 +1,33 @@
+{
+  "command": [
+    ".venv-linux-build/bin/python",
+    "scripts/verify_frozen_source.py",
+    "--exe",
+    "dist/linux-qualified-aac92f9/PlaguesVoiceStudio030Experimental/PlaguesVoiceStudio030Experimental",
+    "--report",
+    "../voice-studio-qualification-evidence/frozen-owned-source-report-aac92f9.json"
+  ],
+  "cwd": "../voice-studio-qualification",
+  "before": {
+    "free_bytes": 45463392256,
+    "setup_build_disk_bytes": 6758342656
+  },
+  "status": "passed",
+  "network_package_resolution_disabled": true,
+  "models_offline": true,
+  "disk_cap_bytes": 8589934592,
+  "free_reserve_bytes": 21474836480,
+  "samples": [
+    {
+      "free_bytes": 45463072768,
+      "setup_build_disk_bytes": 6758354944,
+      "elapsed_seconds": 2.01
+    }
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 2.51,
+  "after": {
+    "free_bytes": 45463052288,
+    "setup_build_disk_bytes": 6758354944
+  }
+}

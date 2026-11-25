@@ -1,0 +1,96 @@
+{
+  "status": "qualified_candidate_not_installed_by_builder",
+  "version": "1.0.0rc3",
+  "source_commit": "a3cbb1353b67113a161357f45a4df8de134eb426",
+  "artifact": {
+    "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc3-a3cbb13-freeze/packages/debian/plagues-voice-studio_1.0.0~rc3-1_amd64.deb",
+    "alias": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/artifacts/linux-installer-rc3-a3cbb13/plagues-voice-studio_1.0.0~rc3-1_amd64.deb",
+    "bytes": 393438596,
+    "sha256": "cb9328cad17524185ef87403961253ce343ec0d6ca37fb1ec055a166c4ac7276"
+  },
+  "executable": {
+    "path": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification/dist/linux-rc3-a3cbb13/PlaguesVoiceStudio030Experimental/PlaguesVoiceStudio030Experimental",
+    "sha256": "ed63add070b3c6fdafe3ed6e3d04403ad200bb37ae65f76f8e761f58c476e6c5"
+  },
+  "build_info": {
+    "version": "1.0.0rc3",
+    "commit": "a3cbb1353b67113a161357f45a4df8de134eb426",
+    "platform": "Linux-6.12.113+deb13-amd64-x86_64-with-glibc2.41",
+    "python": "3.12.15",
+    "libc": [
+      "glibc",
+      "2.41"
+    ],
+    "edition": "Linux x86-64 experimental; CPU Chatterbox; optional native engines unqualified"
+  },
+  "gates": {
+    "runtime": "passed",
+    "ui_no_audio": "passed",
+    "frozen_source": "passed",
+    "archive_payload": "passed",
+    "source_preservation": "passed"
+  },
+  "canonical_gate_receipt": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc3-a3cbb13-freeze/qualification-recovery.json",
+  "original_attempt_receipt_preserved": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc3-a3cbb13-freeze/pipeline-status.json",
+  "audit_history": "Initial evidence auditor wrongly expected source directory0775; corrected to established package0755, without altering archive or weakening regular-file/symlink SHA/mode/ownership checks. Same-DEB audit passed.",
+  "single_freeze_seconds": 133.73,
+  "build_and_initial_gates_seconds": 411.76,
+  "same_deb_corrected_qualification_seconds": 10.06,
+  "phase_timings": [
+    {
+      "name": "editable-metadata",
+      "seconds": 2.01,
+      "exit_code": 0
+    },
+    {
+      "name": "frozen-self-test",
+      "seconds": 8.57,
+      "exit_code": 0
+    },
+    {
+      "name": "frozen-ui-no-audio",
+      "seconds": 1.15,
+      "exit_code": 0
+    },
+    {
+      "name": "frozen-source-verify",
+      "seconds": 0.57,
+      "exit_code": 0
+    },
+    {
+      "name": "debian",
+      "seconds": 262.99,
+      "exit_code": 0
+    },
+    {
+      "name": "debian-audit",
+      "seconds": 1.73,
+      "exit_code": 1
+    },
+    {
+      "name": "debian-audit-corrected",
+      "seconds": 9.43,
+      "exit_code": 0
+    }
+  ],
+  "minimum_observed_build_free_bytes": 50737684480,
+  "maximum_observed_accounted_file_allocation_bytes": 2229596160,
+  "maximum_observed_owned_unlinked_file_bytes": 391122944,
+  "final_named_allocated_bytes_including_directories_alias_and_conservative_app_metadata": 2233573376,
+  "included_directory_allocated_bytes": 4349952,
+  "cap_bytes": 4294967296,
+  "reserve_bytes": 21474836480,
+  "footprint_note": "Live monitor deduplicated named file inodes and own-process unlinked regular files; final total additionally includes directory allocation and artifact alias. Current editable app metadata conservatively included.",
+  "no_portable_archive": true,
+  "all_old_outputs_preserved": true,
+  "no_source_edits_or_commits": true,
+  "no_system_package_install_or_active_app_change": true,
+  "no_models_or_gpu_inference_or_downloads": true,
+  "no_transfer_process_read_or_signal": true,
+  "priority": "two CPU cores, nice19, idle I/O",
+  "frozen_self_test": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc3-a3cbb13-freeze/frozen-self-test.json",
+  "frozen_ui_no_audio_test": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc3-a3cbb13-freeze/frozen-ui-no-audio.json",
+  "frozen_source_verification": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc3-a3cbb13-freeze/frozen-source-verify.json",
+  "deb_streaming_audit": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc3-a3cbb13-freeze/packages/deb-audit.json",
+  "payload_preservation": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-qualification-evidence/release-rc3-a3cbb13-freeze/packages/deb-payload-preservation.json"
+}
