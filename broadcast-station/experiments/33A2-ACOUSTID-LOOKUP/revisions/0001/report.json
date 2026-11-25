@@ -1,0 +1,39 @@
+{
+  "experiment": "33A2",
+  "recorded_at": "2026-11-25T23:14:38.048141+00:00",
+  "configuration": {
+    "experiment": "33A2",
+    "input_index_sha256": "8c1814cab5992c797b7a3d20524e4266e00495266a4138fa00dbfd1f98455cc4",
+    "keyfile_present": true,
+    "lookup_endpoint": "https://api.acoustid.org/v2/lookup",
+    "request_method": "POST",
+    "minimum_request_interval_seconds": 1.0,
+    "meta": "recordings releasegroups compress",
+    "automatic_identity_acceptance": false,
+    "raw_audio_upload_permitted": false,
+    "private_material_lookup_permitted": false,
+    "classifier_predictions_consulted": false,
+    "transcription_results_consulted": false
+  },
+  "eligible_recordings": 20,
+  "completed_lookups": 20,
+  "classification_counts": {
+    "ambiguous_identity": 8,
+    "unmapped_fingerprint": 4,
+    "no_match": 3,
+    "single_strong_match": 5
+  },
+  "lookup_failures": 0,
+  "single_strong_matches": 5,
+  "ambiguous_identities": 8,
+  "no_matches": 3,
+  "unmapped_fingerprints": 4,
+  "weak_matches": 0,
+  "local_response_index_sha256": "fd9ae1fbe9fc82b276be17474fbaae44bc0651a085332b48d48610672b1ef729",
+  "raw_audio_uploaded": false,
+  "private_recordings_excluded": true,
+  "automatic_identity_acceptance": false,
+  "reference_labels_established": false,
+  "gpu_used": false,
+  "production_certified": false
+}
