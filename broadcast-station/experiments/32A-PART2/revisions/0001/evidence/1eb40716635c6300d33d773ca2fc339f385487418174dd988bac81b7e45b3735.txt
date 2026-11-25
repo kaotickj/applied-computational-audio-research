@@ -1,0 +1,29 @@
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+Torch: 2.10.0+rocm7.1
+ROCm: 7.1.25424
+GPU: AMD Radeon Graphics
+Separated tracks will be stored in /home/kaotickj/instrumental-validation-exp32e/experiment-32a-gpu/E087/attempt-e3mc29d0/separation/955717e8
+Separating track /home/kaotickj/instrumental-validation-exp32e/prepared/E087-stereo.wav
+  0%|                                                                                  | 0.0/52.65 [00:00<?, ?seconds/s]MIOpen(HIP): Warning [IsEnoughWorkspace] [GetSolutionsFallback WTI] Solver <GemmFwdRest>, workspace required: 49533120, provided ptr: 0 size: 0
+MIOpen(HIP): Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 49533120, provided ptr: 0 size: 0
+MIOpen(HIP): Warning [IsEnoughWorkspace] [GetSolutionsFallback WTI] Solver <GemmFwdRest>, workspace required: 193536, provided ptr: 0 size: 0
+MIOpen(HIP): Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 193536, provided ptr: 0 size: 0
+MIOpen(HIP): Warning [IsEnoughWorkspace] [GetSolutionsFallback WTI] Solver <GemmFwdRest>, workspace required: 24766848, provided ptr: 0 size: 0
+MIOpen(HIP): Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 24766848, provided ptr: 0 size: 0
+MIOpen(HIP): Warning [IsEnoughWorkspace] [GetSolutionsFallback WTI] Solver <GemmFwdRest>, workspace required: 387072, provided ptr: 0 size: 0
+MIOpen(HIP): Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 387072, provided ptr: 0 size: 0
+MIOpen(HIP): Warning [IsEnoughWorkspace] [GetSolutionsFallback WTI] Solver <GemmFwdRest>, workspace required: 12384000, provided ptr: 0 size: 0
+MIOpen(HIP): Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 12384000, provided ptr: 0 size: 0
+MIOpen(HIP): Warning [IsEnoughWorkspace] [GetSolutionsFallback WTI] Solver <GemmFwdRest>, workspace required: 774144, provided ptr: 0 size: 0
+MIOpen(HIP): Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 774144, provided ptr: 0 size: 0
+MIOpen(HIP): Warning [IsEnoughWorkspace] [GetSolutionsFallback WTI] Solver <GemmFwdRest>, workspace required: 6193152, provided ptr: 0 size: 0
+MIOpen(HIP): Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 6193152, provided ptr: 0 size: 0
+MIOpen(HIP): Warning [IsEnoughWorkspace] [GetSolutionsFallback WTI] Solver <GemmFwdRest>, workspace required: 1548288, provided ptr: 0 size: 0
+MIOpen(HIP): Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 1548288, provided ptr: 0 size: 0
+/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/lib/python3.13/site-packages/torch/nn/modules/activation.py:1431: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:320.)
+  return torch._native_multi_head_attention(
+/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/lib/python3.13/site-packages/torch/nn/modules/activation.py:1431: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+  return torch._native_multi_head_attention(
+ 11%|████████                                                                 | 5.85/52.65 [00:04<00:33,  1.39seconds/s] 22%|████████████████▏                                                        | 11.7/52.65 [00:04<00:13,  3.00seconds/s] 33%|███████████████████▋                                       | 17.549999999999997/52.65 [00:04<00:07,  4.81seconds/s] 44%|████████████████████████████████▍                                        | 23.4/52.65 [00:05<00:04,  6.77seconds/s] 56%|████████████████████████████████████████                                | 29.25/52.65 [00:05<00:02,  8.74seconds/s] 67%|███████████████████████████████████████▎                   | 35.099999999999994/52.65 [00:05<00:01, 10.63seconds/s] 78%|█████████████████████████████████████████████▉             | 40.949999999999996/52.65 [00:06<00:00, 12.32seconds/s] 89%|████████████████████████████████████████████████████████████████▉        | 46.8/52.65 [00:06<00:00, 13.76seconds/s]100%|████████████████████████████████████████████████████████████████████████| 52.65/52.65 [00:06<00:00, 14.26seconds/s]100%|████████████████████████████████████████████████████████████████████████| 52.65/52.65 [00:06<00:00,  7.62seconds/s]
+PASS: PCM WAV saved: /home/kaotickj/instrumental-validation-exp32e/experiment-32a-gpu/E087/attempt-e3mc29d0/separation/955717e8/E087-stereo/vocals.wav
+PASS: PCM WAV saved: /home/kaotickj/instrumental-validation-exp32e/experiment-32a-gpu/E087/attempt-e3mc29d0/separation/955717e8/E087-stereo/no_vocals.wav
