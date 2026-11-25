@@ -1,0 +1,76 @@
+{
+  "id": "R022",
+  "prediction": "vocal_candidate",
+  "yamnet_full": {
+    "duration": 260.062,
+    "windows": 542,
+    "positive_windows": 5,
+    "longest_positive_run": 2,
+    "maximum_speech": 0.26171875,
+    "maximum_singing": 0.26171875,
+    "vocal_detected": false
+  },
+  "yamnet_stem": {
+    "duration": 260.062,
+    "windows": 542,
+    "positive_windows": 37,
+    "longest_positive_run": 4,
+    "maximum_speech": 0.95703125,
+    "maximum_singing": 0.33203125,
+    "vocal_detected": true
+  },
+  "cohere_full": {
+    "mode": "full",
+    "audio_sha256": "547386d71c2c4efc2ecaada26851b25c900529ed1f56c8aee173a0cb7efd1a48",
+    "attempt_directory": "/home/kaotickj/instrumental-validation-exp32/experiment-32b/R022/full-7xgcezwa",
+    "returncode": 1,
+    "thermal": {
+      "peak_gpu_c": 70.0,
+      "events": [],
+      "wall_seconds": 5.260638879000908,
+      "returncode": 1,
+      "sensors": [
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp1_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp2_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp3_input"
+      ]
+    },
+    "status": "repetition_abort",
+    "text": "",
+    "model_evidence": "verified_saved_settings",
+    "backend_evidence": "not_returned"
+  },
+  "cohere_stem": {
+    "mode": "stem",
+    "audio_sha256": "7c55e8ce7fc02b93a29aa339c9909acc8031125701cf0b69d97de242d850d34e",
+    "attempt_directory": "/home/kaotickj/instrumental-validation-exp32/experiment-32b/R022/stem-oanmq_vl",
+    "returncode": 0,
+    "thermal": {
+      "peak_gpu_c": 70.0,
+      "events": [],
+      "wall_seconds": 9.519564335991163,
+      "returncode": 0,
+      "sensors": [
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp1_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp2_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp3_input"
+      ]
+    },
+    "status": "completed",
+    "text": "Man, can my careth and my consolo. Tu, quanta smania, te pigliata me. In tosta vita, abbandono te solo, sempre m'eparsen tuo I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. Mana gotarrobat. I'm not going to be able to do this. I'm not going to be able to do this. I'm not going to be able to do this. But I'm going to go to the farm. Fien mastrin, fien mastrava mia, forum lava chiusa. The Pandasia, the Pandasia, the Pretu, the We pray for the Lord.",
+    "raw_result": {
+      "audio_secs": 260.062,
+      "best_ms": 8241,
+      "bound_backend": "Vulkan0",
+      "load_ms": 748,
+      "model": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+      "requested_device": "settings",
+      "rtf": 31.557092585851233,
+      "text": "Man, can my careth and my consolo. Tu, quanta smania, te pigliata me. In tosta vita, abbandono te solo, sempre m'eparsen tuo I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. Mana gotarrobat. I'm not going to be able to do this. I'm not going to be able to do this. I'm not going to be able to do this. But I'm going to go to the farm. Fien mastrin, fien mastrava mia, forum lava chiusa. The Pandasia, the Pandasia, the Pretu, the We pray for the Lord.",
+      "transcribe_ms": [
+        8241
+      ]
+    }
+  },
+  "transcript_similarity": null
+}

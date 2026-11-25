@@ -1,0 +1,87 @@
+{
+  "id": "R036",
+  "prediction": "vocal_candidate",
+  "yamnet_full": {
+    "duration": 140.435375,
+    "windows": 293,
+    "positive_windows": 1,
+    "longest_positive_run": 1,
+    "maximum_speech": 0.26171875,
+    "maximum_singing": 0.19921875,
+    "vocal_detected": false
+  },
+  "yamnet_stem": {
+    "duration": 140.435375,
+    "windows": 293,
+    "positive_windows": 81,
+    "longest_positive_run": 9,
+    "maximum_speech": 0.98828125,
+    "maximum_singing": 0.33203125,
+    "vocal_detected": true
+  },
+  "cohere_full": {
+    "mode": "full",
+    "audio_sha256": "8b4ee45ed5fd80c01fccbba14053a74c6db6993e48fc4bdd982de9303405b857",
+    "attempt_directory": "/home/kaotickj/instrumental-validation-exp32/experiment-32b/R036/full-yb13jvfw",
+    "returncode": 0,
+    "thermal": {
+      "peak_gpu_c": 72.0,
+      "events": [],
+      "wall_seconds": 12.274613991001388,
+      "returncode": 0,
+      "sensors": [
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp1_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp2_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp3_input"
+      ]
+    },
+    "status": "completed",
+    "text": "While the rain was softly falling in a forest made beyond the prairie far away, beneath a palm tree, so they say, there stood an Indian chief one day. There he spied a pretty maiden of a copper shade, and as he gazed she drooped her head to hide her cheek with blushes red, while these sweet words he said. Come be my rainbow, my pretty rainbow, my heart beguile, give me a smile. Once in a while in rain or sunshine, my rainbow, keep your love light aglow. I love you so, my sweet rainbow. Come be my rainbow, my pretty rainbow, my heart beguile. Once in a blinding rain of sunshine, my rainbow, the girl of light and glow. I love you so, my secret home. The rainbow shone up smiling from the summer sky, and when she saw this sign, she sighed. Now can't you see it, Faye, she cried. Come, love, and be my happy bride. Brighter than the rainbow beamed the love-light in her eye, and as they wandered home that night, beneath the moonbeam's silvery light, off he sang with delight. Come be my rainbow, my pretty rainbow, my heart's exile. Give me your smile. Once in a while in rain or sunshine, my rainbow keeps your love like a flower. I love you so, my sweet rainbow. Come be my rainbow, my pretty rainbow, my heart's desire. Give me a smile. Once in a while in rain or sunshine, my rainbow keeps your love like a flower. I love you so, my sweet rainbow.",
+    "raw_result": {
+      "audio_secs": 140.435375,
+      "best_ms": 11138,
+      "bound_backend": "Vulkan0",
+      "load_ms": 742,
+      "model": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+      "requested_device": "settings",
+      "rtf": 12.608670766744478,
+      "text": "While the rain was softly falling in a forest made beyond the prairie far away, beneath a palm tree, so they say, there stood an Indian chief one day. There he spied a pretty maiden of a copper shade, and as he gazed she drooped her head to hide her cheek with blushes red, while these sweet words he said. Come be my rainbow, my pretty rainbow, my heart beguile, give me a smile. Once in a while in rain or sunshine, my rainbow, keep your love light aglow. I love you so, my sweet rainbow. Come be my rainbow, my pretty rainbow, my heart beguile. Once in a blinding rain of sunshine, my rainbow, the girl of light and glow. I love you so, my secret home. The rainbow shone up smiling from the summer sky, and when she saw this sign, she sighed. Now can't you see it, Faye, she cried. Come, love, and be my happy bride. Brighter than the rainbow beamed the love-light in her eye, and as they wandered home that night, beneath the moonbeam's silvery light, off he sang with delight. Come be my rainbow, my pretty rainbow, my heart's exile. Give me your smile. Once in a while in rain or sunshine, my rainbow keeps your love like a flower. I love you so, my sweet rainbow. Come be my rainbow, my pretty rainbow, my heart's desire. Give me a smile. Once in a while in rain or sunshine, my rainbow keeps your love like a flower. I love you so, my sweet rainbow.",
+      "transcribe_ms": [
+        11138
+      ]
+    }
+  },
+  "cohere_stem": {
+    "mode": "stem",
+    "audio_sha256": "759d459e9d620c49504c8d0147848f794b1550d028dd2f53c4f8f213e66cfbc5",
+    "attempt_directory": "/home/kaotickj/instrumental-validation-exp32/experiment-32b/R036/stem-01_l5m91",
+    "returncode": 0,
+    "thermal": {
+      "peak_gpu_c": 73.0,
+      "events": [],
+      "wall_seconds": 12.273196034002467,
+      "returncode": 0,
+      "sensors": [
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp1_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp2_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp3_input"
+      ]
+    },
+    "status": "completed",
+    "text": "While the rain was softly falling in a forest glade beyond the prairie far away, beneath a palm tree, so they say, there stood an Indian sheep one day. There he spied a pretty maiden of a copper shade, and as he gazed, she drooped her head to hide her cheek with blushes red, while these sweet words he said. Come be my rainbow, my pretty rainbow, my heart beguile. Give me a smile once in a while in rain or sunshine, my rainbow. Keep your love light aglow. I love you so, my sweet rainbow. Come be my rainbow, my pretty rainbow, my heart beguile. Give me a smile, one thin of white rain of the sky, my rainbow, because of light and glow. I love you so, my secret woe. The rainbow shone up smiling from the summer sky, and when she saw this sign, she sighed. Now, can't you see it's fate, he cried. Come, love, and be my happy bride. Brighter than the rainbow beamed the love light in her eye, and as they wandered home that night, beneath the moonbeam's silvery light, off he sang with delight. Come be my rainbow, my pretty rainbow, my heart beguile. Give me a smile. One thin of white and rain of sunshine, my rainbow, because of light and glow. I love you so, my sweet rainbow. Come be my rainbow, my pretty rainbow, my heart beguile. Give me a smile. One thin of white and rain of sunshine, my rainbow, because of light and glow. I love you so, my sweet rainbow.",
+    "raw_result": {
+      "audio_secs": 140.435375,
+      "best_ms": 11092,
+      "bound_backend": "Vulkan0",
+      "load_ms": 746,
+      "model": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+      "requested_device": "settings",
+      "rtf": 12.660960602235845,
+      "text": "While the rain was softly falling in a forest glade beyond the prairie far away, beneath a palm tree, so they say, there stood an Indian sheep one day. There he spied a pretty maiden of a copper shade, and as he gazed, she drooped her head to hide her cheek with blushes red, while these sweet words he said. Come be my rainbow, my pretty rainbow, my heart beguile. Give me a smile once in a while in rain or sunshine, my rainbow. Keep your love light aglow. I love you so, my sweet rainbow. Come be my rainbow, my pretty rainbow, my heart beguile. Give me a smile, one thin of white rain of the sky, my rainbow, because of light and glow. I love you so, my secret woe. The rainbow shone up smiling from the summer sky, and when she saw this sign, she sighed. Now, can't you see it's fate, he cried. Come, love, and be my happy bride. Brighter than the rainbow beamed the love light in her eye, and as they wandered home that night, beneath the moonbeam's silvery light, off he sang with delight. Come be my rainbow, my pretty rainbow, my heart beguile. Give me a smile. One thin of white and rain of sunshine, my rainbow, because of light and glow. I love you so, my sweet rainbow. Come be my rainbow, my pretty rainbow, my heart beguile. Give me a smile. One thin of white and rain of sunshine, my rainbow, because of light and glow. I love you so, my sweet rainbow.",
+      "transcribe_ms": [
+        11092
+      ]
+    }
+  },
+  "transcript_similarity": 0.8403041825095057
+}

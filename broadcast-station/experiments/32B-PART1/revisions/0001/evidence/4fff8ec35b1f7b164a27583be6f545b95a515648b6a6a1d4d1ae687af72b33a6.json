@@ -1,0 +1,65 @@
+{
+  "id": "R010",
+  "prediction": "undetermined",
+  "yamnet_full": {
+    "duration": 171.6841875,
+    "windows": 358,
+    "positive_windows": 13,
+    "longest_positive_run": 9,
+    "maximum_speech": 0.73828125,
+    "maximum_singing": 0.01171875,
+    "vocal_detected": true
+  },
+  "yamnet_stem": {
+    "duration": 171.6841875,
+    "windows": 358,
+    "positive_windows": 15,
+    "longest_positive_run": 15,
+    "maximum_speech": 0.96875,
+    "maximum_singing": 0.0,
+    "vocal_detected": true
+  },
+  "cohere_full": {
+    "mode": "full",
+    "audio_sha256": "a387484f4cbf9905378c6c7418e0550134dc3cdec87025e85b9d1c1bdd74d8f5",
+    "attempt_directory": "/home/kaotickj/instrumental-validation-exp32/experiment-32b/R010/full-we52x5cl",
+    "returncode": 1,
+    "thermal": {
+      "peak_gpu_c": 65.0,
+      "events": [],
+      "wall_seconds": 3.256050381998648,
+      "returncode": 1,
+      "sensors": [
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp1_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp2_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp3_input"
+      ]
+    },
+    "status": "repetition_abort",
+    "text": "",
+    "model_evidence": "verified_saved_settings",
+    "backend_evidence": "not_returned"
+  },
+  "cohere_stem": {
+    "mode": "stem",
+    "audio_sha256": "2049f5acd22b6babfeda23abecc1e70c17285a2472a23cfc8adb9b2c94308b95",
+    "attempt_directory": "/home/kaotickj/instrumental-validation-exp32/experiment-32b/R010/stem-_zw6tvjg",
+    "returncode": 1,
+    "thermal": {
+      "peak_gpu_c": 68.0,
+      "events": [],
+      "wall_seconds": 3.5072669580113143,
+      "returncode": 1,
+      "sensors": [
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp1_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp2_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp3_input"
+      ]
+    },
+    "status": "repetition_abort",
+    "text": "",
+    "model_evidence": "verified_saved_settings",
+    "backend_evidence": "not_returned"
+  },
+  "transcript_similarity": null
+}

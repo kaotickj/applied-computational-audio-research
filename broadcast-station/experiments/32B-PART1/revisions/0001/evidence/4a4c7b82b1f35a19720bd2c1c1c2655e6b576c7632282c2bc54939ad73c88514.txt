@@ -1,0 +1,37 @@
+[2026-11-25][17:21:37][handy_app_lib][INFO] GTK backend: GDK_BACKEND=None, HANDY_GDK_BACKEND=None (applied: false)
+[2026-11-25][17:21:37][handy_app_lib][INFO] Gamescope WSI layer policy: DISABLE_GAMESCOPE_WSI=Some("1") (set by Handy: true)
+[2026-11-25][17:21:37][handy_app_lib::system_languages][INFO] System languages: ["en-US"]
+[2026-11-25][17:21:37][handy_app_lib::managers::model][INFO] Seeded 73 catalog model(s) into the registry
+[2026-11-25][17:21:38][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded Vulkan backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-vulkan.so
+[2026-11-25][17:21:38][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so
+[2026-11-25][17:21:38][transcribe_worker][INFO] [transcribe_cpp] transcribe_init_backends: 2 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU
+[2026-11-25][17:21:38][handy_app_lib::managers::transcription][INFO] transcribe-cpp initialized with 2 compute device(s): [Vulkan0 (vulkan), CPU (cpu)]
+[2026-11-25][17:21:38][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded Vulkan backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-vulkan.so
+[2026-11-25][17:21:38][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so
+[2026-11-25][17:21:38][transcribe_worker][INFO] [transcribe_cpp] transcribe_init_backends: 2 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU
+[2026-11-25][17:21:38][transcribe_worker][INFO] [transcribe_cpp] cohere: using vulkan backend: Vulkan0
+[2026-11-25][17:21:38][transcribe_worker][INFO] [transcribe_cpp] cohere: weights copied: 0.0 MiB in Vulkan0 (device keeps weights in its own memory)
+[2026-11-25][17:21:38][transcribe_worker][INFO] [transcribe_cpp] cohere: fused Q bias into pos_u/pos_v for 48 encoder blocks
+[2026-11-25][17:21:38][handy_app_lib::managers::transcription][INFO] Loaded transcribe-cpp model 'handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf' (requested Auto, requested device Auto, bound backend 'Vulkan0', bound device 'AMD Radeon RX 7600 XT (RADV NAVI33)', supports_streaming=false, supports_translate=false, supports_language_detect=false)
+[2026-11-25][17:21:38][handy_app_lib::managers::transcription][INFO] Transcription language: en (Selected)
+[2026-11-25][17:21:38][transcribe_cpp][INFO] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so
+[2026-11-25][17:21:38][transcribe_cpp][INFO] transcribe_init_backends: 1 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: CPU
+[2026-11-25][17:21:38][transcribe_cpp][INFO] silero_vad: using cpu backend (strict)
+[2026-11-25][17:21:38][transcribe_cpp][INFO] silero_vad: weights memory-mapped: 1.2 MiB in CPU_Mapped
+[2026-11-25][17:21:39][transcribe_worker][INFO] [transcribe_cpp] cohere kv_cache: allocated 39.6 MB (f16) (self: 1024 session x 8 layers, cross: 243 T_enc x 8 layers)
+[2026-11-25][17:21:40][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 1 (19.4s of audio) in 1.15s (17x real time)
+[2026-11-25][17:21:41][transcribe_worker][INFO] [transcribe_cpp] cohere kv_cache: allocated 42.9 MB (f16) (self: 1024 session x 8 layers, cross: 348 T_enc x 8 layers)
+[2026-11-25][17:21:42][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 2 (27.8s of audio) in 2.59s (11x real time)
+[2026-11-25][17:21:44][transcribe_worker][INFO] [transcribe_cpp] cohere kv_cache: allocated 44.1 MB (f16) (self: 1024 session x 8 layers, cross: 387 T_enc x 8 layers)
+[2026-11-25][17:21:45][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 3 (30.9s of audio) in 2.59s (12x real time)
+[2026-11-25][17:21:47][transcribe_worker][INFO] [transcribe_cpp] cohere kv_cache: allocated 46.3 MB (f16) (self: 1024 session x 8 layers, cross: 457 T_enc x 8 layers)
+[2026-11-25][17:21:49][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 4 (36.5s of audio) in 3.48s (10x real time)
+[2026-11-25][17:21:50][transcribe_worker][INFO] [transcribe_cpp] cohere kv_cache: allocated 46.4 MB (f16) (self: 1024 session x 8 layers, cross: 461 T_enc x 8 layers)
+[2026-11-25][17:21:51][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 5 (36.8s of audio) in 2.83s (13x real time)
+[2026-11-25][17:21:53][transcribe_worker][INFO] [transcribe_cpp] cohere kv_cache: allocated 43.5 MB (f16) (self: 1024 session x 8 layers, cross: 367 T_enc x 8 layers)
+[2026-11-25][17:21:54][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 6 (29.3s of audio) in 2.53s (12x real time)
+[2026-11-25][17:21:55][transcribe_worker][INFO] [transcribe_cpp] cohere kv_cache: allocated 43.2 MB (f16) (self: 1024 session x 8 layers, cross: 360 T_enc x 8 layers)
+[2026-11-25][17:21:56][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 7 (28.7s of audio) in 1.75s (16x real time)
+[2026-11-25][17:21:56][handy_app_lib::managers::transcription::chunked][INFO] Decoded 209.6s of audio in 7 chunks
+[2026-11-25][17:21:56][handy_app_lib::managers::transcription][INFO] Transcription completed in 17.25s for 209.56s of audio (12.15x real-time)
+[2026-11-25][17:21:56][handy_app_lib::managers::transcription][INFO] Transcription result: [REDACTED]

@@ -1,0 +1,76 @@
+{
+  "id": "R004",
+  "prediction": "undetermined",
+  "yamnet_full": {
+    "duration": 197.73675,
+    "windows": 412,
+    "positive_windows": 0,
+    "longest_positive_run": 0,
+    "maximum_speech": 0.19921875,
+    "maximum_singing": 0.03125,
+    "vocal_detected": false
+  },
+  "yamnet_stem": {
+    "duration": 197.73675,
+    "windows": 412,
+    "positive_windows": 0,
+    "longest_positive_run": 0,
+    "maximum_speech": 0.04296875,
+    "maximum_singing": 0.0,
+    "vocal_detected": false
+  },
+  "cohere_full": {
+    "mode": "full",
+    "audio_sha256": "5ae27d4b06abbb415223e0184b64c7ca87d578752ffd0b2d72ab9b2f300015e2",
+    "attempt_directory": "/home/kaotickj/instrumental-validation-exp32/experiment-32b/R004/full-gj1f463l",
+    "returncode": 0,
+    "thermal": {
+      "peak_gpu_c": 67.0,
+      "events": [],
+      "wall_seconds": 5.009853886003839,
+      "returncode": 0,
+      "sensors": [
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp1_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp2_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp3_input"
+      ]
+    },
+    "status": "completed",
+    "text": "The world is a very important part of the world. And the world is a very important part of the world. And the world is a very important part of the world. And the world is a very important part of the world. And the world is a very important part of the world. And the world is a very important part of the world.",
+    "raw_result": {
+      "audio_secs": 197.73675,
+      "best_ms": 3800,
+      "bound_backend": "Vulkan0",
+      "load_ms": 760,
+      "model": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+      "requested_device": "settings",
+      "rtf": 52.03598684210527,
+      "text": "The world is a very important part of the world. And the world is a very important part of the world. And the world is a very important part of the world. And the world is a very important part of the world. And the world is a very important part of the world. And the world is a very important part of the world.",
+      "transcribe_ms": [
+        3800
+      ]
+    }
+  },
+  "cohere_stem": {
+    "mode": "stem",
+    "audio_sha256": "46239cf101470d205bc5b437fabd616952dd154e66a12cdc89377f8d02916e8b",
+    "attempt_directory": "/home/kaotickj/instrumental-validation-exp32/experiment-32b/R004/stem-9dp2__m4",
+    "returncode": 1,
+    "thermal": {
+      "peak_gpu_c": 66.0,
+      "events": [],
+      "wall_seconds": 2.7557667329965625,
+      "returncode": 1,
+      "sensors": [
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp1_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp2_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp3_input"
+      ]
+    },
+    "status": "repetition_abort",
+    "text": "",
+    "model_evidence": "verified_saved_settings",
+    "backend_evidence": "not_returned"
+  },
+  "transcript_similarity": null
+}

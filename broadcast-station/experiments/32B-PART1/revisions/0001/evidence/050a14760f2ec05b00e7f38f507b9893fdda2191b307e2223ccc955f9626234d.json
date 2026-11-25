@@ -1,0 +1,76 @@
+{
+  "id": "R016",
+  "prediction": "vocal_candidate",
+  "yamnet_full": {
+    "duration": 167.142,
+    "windows": 349,
+    "positive_windows": 1,
+    "longest_positive_run": 1,
+    "maximum_speech": 0.5,
+    "maximum_singing": 0.19921875,
+    "vocal_detected": false
+  },
+  "yamnet_stem": {
+    "duration": 167.142,
+    "windows": 349,
+    "positive_windows": 90,
+    "longest_positive_run": 11,
+    "maximum_speech": 0.26171875,
+    "maximum_singing": 0.5859375,
+    "vocal_detected": true
+  },
+  "cohere_full": {
+    "mode": "full",
+    "audio_sha256": "70a1dc22a7f9ce2821a72df6c358dac65bef086b7b60b12729959be3c21ee4ea",
+    "attempt_directory": "/home/kaotickj/instrumental-validation-exp32/experiment-32b/R016/full-adwrmwru",
+    "returncode": 0,
+    "thermal": {
+      "peak_gpu_c": 64.0,
+      "events": [],
+      "wall_seconds": 4.258306174000609,
+      "returncode": 0,
+      "sensors": [
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp1_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp2_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp3_input"
+      ]
+    },
+    "status": "completed",
+    "text": "I was in in your boy then your girl Ninon tajibi la meni, ayabu lachda. Ninon tajibi lachda. Inked among the Yadirma Taira, Megundeva Tori.",
+    "raw_result": {
+      "audio_secs": 167.142,
+      "best_ms": 3084,
+      "bound_backend": "Vulkan0",
+      "load_ms": 744,
+      "model": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+      "requested_device": "settings",
+      "rtf": 54.1964980544747,
+      "text": "I was in in your boy then your girl Ninon tajibi la meni, ayabu lachda. Ninon tajibi lachda. Inked among the Yadirma Taira, Megundeva Tori.",
+      "transcribe_ms": [
+        3084
+      ]
+    }
+  },
+  "cohere_stem": {
+    "mode": "stem",
+    "audio_sha256": "25a3be4fde2ec5474b27747b576c06673e213d9b8cc34e534dbdd900dde4c6c7",
+    "attempt_directory": "/home/kaotickj/instrumental-validation-exp32/experiment-32b/R016/stem-0qs7soch",
+    "returncode": 1,
+    "thermal": {
+      "peak_gpu_c": 68.0,
+      "events": [],
+      "wall_seconds": 3.506910013005836,
+      "returncode": 1,
+      "sensors": [
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp1_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp2_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp3_input"
+      ]
+    },
+    "status": "repetition_abort",
+    "text": "",
+    "model_evidence": "verified_saved_settings",
+    "backend_evidence": "not_returned"
+  },
+  "transcript_similarity": null
+}

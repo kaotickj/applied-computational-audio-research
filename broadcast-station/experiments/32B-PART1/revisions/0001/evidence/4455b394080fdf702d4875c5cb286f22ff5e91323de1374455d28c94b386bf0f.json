@@ -1,0 +1,76 @@
+{
+  "id": "R060",
+  "prediction": "undetermined",
+  "yamnet_full": {
+    "duration": 172.1616875,
+    "windows": 359,
+    "positive_windows": 3,
+    "longest_positive_run": 1,
+    "maximum_speech": 0.4140625,
+    "maximum_singing": 0.26171875,
+    "vocal_detected": false
+  },
+  "yamnet_stem": {
+    "duration": 172.1616875,
+    "windows": 359,
+    "positive_windows": 14,
+    "longest_positive_run": 2,
+    "maximum_speech": 0.26171875,
+    "maximum_singing": 0.33203125,
+    "vocal_detected": false
+  },
+  "cohere_full": {
+    "mode": "full",
+    "audio_sha256": "e87e45fb61737c043576af80b28c822027418fd85433616ed8d80d9c2a6be38a",
+    "attempt_directory": "/home/kaotickj/instrumental-validation-exp32/experiment-32b/R060/full-_33thmy6",
+    "returncode": 0,
+    "thermal": {
+      "peak_gpu_c": 64.0,
+      "events": [],
+      "wall_seconds": 3.7578243860043585,
+      "returncode": 0,
+      "sensors": [
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp1_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp2_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp3_input"
+      ]
+    },
+    "status": "completed",
+    "text": "Abide with me.",
+    "raw_result": {
+      "audio_secs": 172.1616875,
+      "best_ms": 2626,
+      "bound_backend": "Vulkan0",
+      "load_ms": 756,
+      "model": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+      "requested_device": "settings",
+      "rtf": 65.56042936024372,
+      "text": "Abide with me.",
+      "transcribe_ms": [
+        2626
+      ]
+    }
+  },
+  "cohere_stem": {
+    "mode": "stem",
+    "audio_sha256": "ea54567743eb6fb5bae72e8155ccf03ceffc0d64fca4787bd1227c3b1b6a8bb3",
+    "attempt_directory": "/home/kaotickj/instrumental-validation-exp32/experiment-32b/R060/stem-h2gmh6wx",
+    "returncode": 1,
+    "thermal": {
+      "peak_gpu_c": 66.0,
+      "events": [],
+      "wall_seconds": 3.508125104010105,
+      "returncode": 1,
+      "sensors": [
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp1_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp2_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp3_input"
+      ]
+    },
+    "status": "repetition_abort",
+    "text": "",
+    "model_evidence": "verified_saved_settings",
+    "backend_evidence": "not_returned"
+  },
+  "transcript_similarity": null
+}

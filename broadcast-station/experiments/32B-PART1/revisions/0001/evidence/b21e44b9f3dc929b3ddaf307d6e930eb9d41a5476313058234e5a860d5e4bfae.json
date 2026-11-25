@@ -1,0 +1,76 @@
+{
+  "id": "R018",
+  "prediction": "undetermined",
+  "yamnet_full": {
+    "duration": 260.4096875,
+    "windows": 543,
+    "positive_windows": 0,
+    "longest_positive_run": 0,
+    "maximum_speech": 0.05859375,
+    "maximum_singing": 0.1484375,
+    "vocal_detected": false
+  },
+  "yamnet_stem": {
+    "duration": 260.4096875,
+    "windows": 543,
+    "positive_windows": 19,
+    "longest_positive_run": 8,
+    "maximum_speech": 0.5,
+    "maximum_singing": 0.4140625,
+    "vocal_detected": true
+  },
+  "cohere_full": {
+    "mode": "full",
+    "audio_sha256": "4aa300334dcea66b42b49f8e82d1869476dd53761c9f85d04ed3e843b3708ccb",
+    "attempt_directory": "/home/kaotickj/instrumental-validation-exp32/experiment-32b/R018/full-n6pkvflg",
+    "returncode": 0,
+    "thermal": {
+      "peak_gpu_c": 64.0,
+      "events": [],
+      "wall_seconds": 5.008199748990592,
+      "returncode": 0,
+      "sensors": [
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp1_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp2_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp3_input"
+      ]
+    },
+    "status": "empty",
+    "text": "",
+    "raw_result": {
+      "audio_secs": 260.4096875,
+      "best_ms": 3819,
+      "bound_backend": "Vulkan0",
+      "load_ms": 745,
+      "model": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+      "requested_device": "settings",
+      "rtf": 68.18792550405865,
+      "text": "",
+      "transcribe_ms": [
+        3819
+      ]
+    }
+  },
+  "cohere_stem": {
+    "mode": "stem",
+    "audio_sha256": "cb87ce0e86dba3f6215a3718d73f4445e1145a894e652f84713d4e18df1cd600",
+    "attempt_directory": "/home/kaotickj/instrumental-validation-exp32/experiment-32b/R018/stem-m7dt55yi",
+    "returncode": 1,
+    "thermal": {
+      "peak_gpu_c": 67.0,
+      "events": [],
+      "wall_seconds": 5.509760715009179,
+      "returncode": 1,
+      "sensors": [
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp1_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp2_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp3_input"
+      ]
+    },
+    "status": "repetition_abort",
+    "text": "",
+    "model_evidence": "verified_saved_settings",
+    "backend_evidence": "not_returned"
+  },
+  "transcript_similarity": null
+}

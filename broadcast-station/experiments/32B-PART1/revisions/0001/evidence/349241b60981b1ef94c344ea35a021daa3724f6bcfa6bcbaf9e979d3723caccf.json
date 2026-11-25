@@ -1,0 +1,76 @@
+{
+  "id": "R080",
+  "prediction": "vocal_candidate",
+  "yamnet_full": {
+    "duration": 110.2976875,
+    "windows": 230,
+    "positive_windows": 26,
+    "longest_positive_run": 2,
+    "maximum_speech": 0.73828125,
+    "maximum_singing": 0.4140625,
+    "vocal_detected": false
+  },
+  "yamnet_stem": {
+    "duration": 110.2976875,
+    "windows": 230,
+    "positive_windows": 60,
+    "longest_positive_run": 4,
+    "maximum_speech": 0.91796875,
+    "maximum_singing": 0.4140625,
+    "vocal_detected": true
+  },
+  "cohere_full": {
+    "mode": "full",
+    "audio_sha256": "01664ef1807705fae65d477a69ca5a167c2d9fb44eccedc97e66ee2bd0f1ddd2",
+    "attempt_directory": "/home/kaotickj/instrumental-validation-exp32/experiment-32b/R080/full-8zfw7adm",
+    "returncode": 0,
+    "thermal": {
+      "peak_gpu_c": 72.0,
+      "events": [],
+      "wall_seconds": 10.019601766995038,
+      "returncode": 0,
+      "sensors": [
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp1_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp2_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp3_input"
+      ]
+    },
+    "status": "completed",
+    "text": "To war has gone Duke Marlborough, Mirantomirantomirantana. To war has gone Duke Marlborough, and he has not come home. And he has not come home, and he has not come home. But he'll return in April, Mirantomirantomirantana. But he'll return in April, or surely will in May. Or surely will in May. Or surely will in May. But Maytime now is passing, Mirotomirotomirotana. But Maytime now is passing, until he does not come. And still he does not come. And still he does not come. His wife now mounts her tower, Mirotomirotomirotana. His wife now mounts her tower, some news of him to gain. Some news of him to gain. Some news of him to gain. She sees a page approaching, Miron Tom, Miron Tom, Hirontana. She sees a page approaching, what tidings dost thou bring? What tidings dost thou bring? What tidings dost thou bring? The news that now I give you, Miron Tom, Miron Tom, Hirontana, the news that now I give you will fill your eyes with tears, will fill your eyes with tears. Will fill your eyes with tears. Duke Marlborough fell in battle. Milon, Tom, Milon, Tom, Milon, tenor. Duke Marlborough fell in battle. He sleeps now in his grave.",
+    "raw_result": {
+      "audio_secs": 110.2976875,
+      "best_ms": 8833,
+      "bound_backend": "Vulkan0",
+      "load_ms": 748,
+      "model": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+      "requested_device": "settings",
+      "rtf": 12.487001867995017,
+      "text": "To war has gone Duke Marlborough, Mirantomirantomirantana. To war has gone Duke Marlborough, and he has not come home. And he has not come home, and he has not come home. But he'll return in April, Mirantomirantomirantana. But he'll return in April, or surely will in May. Or surely will in May. Or surely will in May. But Maytime now is passing, Mirotomirotomirotana. But Maytime now is passing, until he does not come. And still he does not come. And still he does not come. His wife now mounts her tower, Mirotomirotomirotana. His wife now mounts her tower, some news of him to gain. Some news of him to gain. Some news of him to gain. She sees a page approaching, Miron Tom, Miron Tom, Hirontana. She sees a page approaching, what tidings dost thou bring? What tidings dost thou bring? What tidings dost thou bring? The news that now I give you, Miron Tom, Miron Tom, Hirontana, the news that now I give you will fill your eyes with tears, will fill your eyes with tears. Will fill your eyes with tears. Duke Marlborough fell in battle. Milon, Tom, Milon, Tom, Milon, tenor. Duke Marlborough fell in battle. He sleeps now in his grave.",
+      "transcribe_ms": [
+        8833
+      ]
+    }
+  },
+  "cohere_stem": {
+    "mode": "stem",
+    "audio_sha256": "98cf80300bf6e6fba6a07f17ac30799405176e7b67edd53e44995f8f8366e8de",
+    "attempt_directory": "/home/kaotickj/instrumental-validation-exp32/experiment-32b/R080/stem-fjz9t7l0",
+    "returncode": 1,
+    "thermal": {
+      "peak_gpu_c": 72.0,
+      "events": [],
+      "wall_seconds": 8.267461269002524,
+      "returncode": 1,
+      "sensors": [
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp1_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp2_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp3_input"
+      ]
+    },
+    "status": "repetition_abort",
+    "text": "",
+    "model_evidence": "verified_saved_settings",
+    "backend_evidence": "not_returned"
+  },
+  "transcript_similarity": null
+}

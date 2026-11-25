@@ -1,0 +1,76 @@
+{
+  "id": "R023",
+  "prediction": "vocal_candidate",
+  "yamnet_full": {
+    "duration": 178.5569375,
+    "windows": 372,
+    "positive_windows": 2,
+    "longest_positive_run": 1,
+    "maximum_speech": 0.5859375,
+    "maximum_singing": 0.19921875,
+    "vocal_detected": false
+  },
+  "yamnet_stem": {
+    "duration": 178.5569375,
+    "windows": 372,
+    "positive_windows": 60,
+    "longest_positive_run": 3,
+    "maximum_speech": 0.73828125,
+    "maximum_singing": 0.4140625,
+    "vocal_detected": true
+  },
+  "cohere_full": {
+    "mode": "full",
+    "audio_sha256": "abcaca3c5a760e37f88ec83c32c26384a6aee4fd5f9a86f2833c9727c9716d90",
+    "attempt_directory": "/home/kaotickj/instrumental-validation-exp32/experiment-32b/R023/full-_62ox0v2",
+    "returncode": 1,
+    "thermal": {
+      "peak_gpu_c": 68.0,
+      "events": [],
+      "wall_seconds": 7.012620954003069,
+      "returncode": 1,
+      "sensors": [
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp1_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp2_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp3_input"
+      ]
+    },
+    "status": "repetition_abort",
+    "text": "",
+    "model_evidence": "verified_saved_settings",
+    "backend_evidence": "not_returned"
+  },
+  "cohere_stem": {
+    "mode": "stem",
+    "audio_sha256": "7e5bf5ac7a2959b6131e099c884250878609de7363c8d0b5b6f48dc74ed3a1eb",
+    "attempt_directory": "/home/kaotickj/instrumental-validation-exp32/experiment-32b/R023/stem-5th8cn2f",
+    "returncode": 0,
+    "thermal": {
+      "peak_gpu_c": 65.0,
+      "events": [],
+      "wall_seconds": 5.259805832989514,
+      "returncode": 0,
+      "sensors": [
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp1_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp2_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp3_input"
+      ]
+    },
+    "status": "completed",
+    "text": "My darling, while I sing your lullaby, feel not no danger, Lena, my darling, for your broader virtues, now you, Lena dear. My darling, nothing ever can come here. Brightest flowers bloom for thee. Leave my baby, my baby, oh boy. Bright be the morning, my darling, then your opulent eyes and beam glow all around your lina. Peace be with thee, love, my darling, blue. And cloudless be the sky, my lina, dear. Angels have a See you next week.",
+    "raw_result": {
+      "audio_secs": 178.5569375,
+      "best_ms": 4145,
+      "bound_backend": "Vulkan0",
+      "load_ms": 743,
+      "model": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+      "requested_device": "settings",
+      "rtf": 43.07766887816647,
+      "text": "My darling, while I sing your lullaby, feel not no danger, Lena, my darling, for your broader virtues, now you, Lena dear. My darling, nothing ever can come here. Brightest flowers bloom for thee. Leave my baby, my baby, oh boy. Bright be the morning, my darling, then your opulent eyes and beam glow all around your lina. Peace be with thee, love, my darling, blue. And cloudless be the sky, my lina, dear. Angels have a See you next week.",
+      "transcribe_ms": [
+        4145
+      ]
+    }
+  },
+  "transcript_similarity": null
+}
