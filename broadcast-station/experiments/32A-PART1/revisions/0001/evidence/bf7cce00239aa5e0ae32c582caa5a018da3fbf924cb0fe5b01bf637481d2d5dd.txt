@@ -1,0 +1,25 @@
+Traceback (most recent call last):
+  File "<string>", line 19, in <module>
+    main()
+    ~~~~^^
+  File "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/user-data-plague-radio/model-setup/versions/quality-5e8a362920674aab9a8d97bd63a589c5/runtime/lib/python3.13/site-packages/demucs/separate.py", line 133, in main
+    model = get_model_from_args(args)
+  File "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/user-data-plague-radio/model-setup/versions/quality-5e8a362920674aab9a8d97bd63a589c5/runtime/lib/python3.13/site-packages/demucs/pretrained.py", line 96, in get_model_from_args
+    return get_model(name=args.name, repo=args.repo)
+  File "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/user-data-plague-radio/model-setup/versions/quality-5e8a362920674aab9a8d97bd63a589c5/runtime/lib/python3.13/site-packages/demucs/pretrained.py", line 76, in get_model
+    model = any_repo.get_model(name)
+  File "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/user-data-plague-radio/model-setup/versions/quality-5e8a362920674aab9a8d97bd63a589c5/runtime/lib/python3.13/site-packages/demucs/repo.py", line 146, in get_model
+    return self.model_repo.get_model(name_or_sig)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/user-data-plague-radio/model-setup/versions/quality-5e8a362920674aab9a8d97bd63a589c5/runtime/lib/python3.13/site-packages/demucs/repo.py", line 101, in get_model
+    return load_model(file)
+  File "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/user-data-plague-radio/model-setup/versions/quality-5e8a362920674aab9a8d97bd63a589c5/runtime/lib/python3.13/site-packages/demucs/states.py", line 59, in load_model
+    package = torch.load(path, 'cpu')
+  File "/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/user-data-plague-radio/model-setup/versions/quality-5e8a362920674aab9a8d97bd63a589c5/runtime/lib/python3.13/site-packages/torch/serialization.py", line 1529, in load
+    raise pickle.UnpicklingError(_get_wo_message(str(e))) from None
+_pickle.UnpicklingError: Weights only load failed. This file can still be loaded, to do so you have two options, [1mdo those steps only if you trust the source of the checkpoint[0m. 
+	(1) In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution. Do it only if you got the file from a trusted source.
+	(2) Alternatively, to load with `weights_only=True` please check the recommended steps in the following error message.
+	WeightsUnpickler error: Unsupported global: GLOBAL fractions.Fraction was not an allowed global by default. Please use `torch.serialization.add_safe_globals([fractions.Fraction])` or the `torch.serialization.safe_globals([fractions.Fraction])` context manager to allowlist this global if you trust this class/function.
+
+Check the documentation of torch.load to learn more about types accepted by default with weights_only https://pytorch.org/docs/stable/generated/torch.load.html.

@@ -1,0 +1,29 @@
+{
+  "experiment": "32A",
+  "config": {
+    "inputs_sha256": "faa0d1a28e21cc4a2218ddc19d95ee6f736edbed3a62dc202f13e4318b97e84f",
+    "demucs_checkpoint": "/srv/ai/models/transcription/htdemucs/955717e8-8726e21a.th",
+    "demucs_sha256": "8726e21a993978c7ba086d3872e7608d7d5bfca646ca4aca459ffda844faa8b4",
+    "demucs_device": "cpu",
+    "demucs_shifts": 1,
+    "demucs_overlap": 0.25,
+    "demucs_seed": 320026,
+    "yamnet_sha256": "4d8b4a53282dc83ef04e3e7dbc4fbc98082e34e44ed798e16c3a0cdd4c584faf",
+    "labels_sha256": "8e1267a120c1932b7273c0d0e0c5529edbb9a35512b437b1c8982baa59047051",
+    "window_samples": 15600,
+    "stride_samples": 7680,
+    "threshold": 0.25,
+    "minimum_positive_run": 3,
+    "worker_sha256": "5f398ecb108ffd44af350a2f4b6cde1043152ad98009427189d8c6a142fd0e8d"
+  },
+  "results": [
+    {
+      "id": "R001",
+      "status": "failed",
+      "prediction": "undetermined",
+      "error": "Command '['timeout', '-k', '10s', '1800', '/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/user-data-plague-radio/model-setup/versions/quality-5e8a362920674aab9a8d97bd63a589c5/runtime/bin/python', '-c', '\\nimport random\\nimport numpy as np\\nimport torch\\n\\nfrom demucs.separate import main\\n\\nrandom.seed(320026)\\nnp.random.seed(320026)\\ntorch.manual_seed(320026)\\ntorch.set_num_threads(4)\\n\\nimport os\\nfrom demucs.htdemucs import HTDemucs\\n\\nos.environ[\"TORCH_FORCE_WEIGHTS_ONLY_LOAD\"] = \"1\"\\n\\nwith torch.serialization.safe_globals([HTDemucs]):\\n    main()\\n', '-n', '955717e8', '--repo', '/srv/ai/models/transcription/htdemucs', '--device', 'cpu', '--two-stems', 'vocals', '--shifts', '1', '--overlap', '0.25', '-j', '1', '-o', '/home/kaotickj/instrumental-validation-exp32/experiment-32a/R001/attempt-c2q196mf/separation', '/home/kaotickj/instrumental-validation-exp32/prepared/R001-stereo.wav']' returned non-zero exit status 1.",
+      "work_directory": "/home/kaotickj/instrumental-validation-exp32/experiment-32a/R001/attempt-c2q196mf",
+      "wall_seconds": 1.0310982810042333
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "experiment": "32A",
+  "config": {
+    "inputs_sha256": "faa0d1a28e21cc4a2218ddc19d95ee6f736edbed3a62dc202f13e4318b97e84f",
+    "demucs_checkpoint": "/srv/ai/models/transcription/htdemucs/955717e8-8726e21a.th",
+    "demucs_sha256": "8726e21a993978c7ba086d3872e7608d7d5bfca646ca4aca459ffda844faa8b4",
+    "demucs_device": "cuda:0",
+    "demucs_shifts": 1,
+    "demucs_overlap": 0.25,
+    "demucs_seed": 320026,
+    "yamnet_sha256": "4d8b4a53282dc83ef04e3e7dbc4fbc98082e34e44ed798e16c3a0cdd4c584faf",
+    "labels_sha256": "8e1267a120c1932b7273c0d0e0c5529edbb9a35512b437b1c8982baa59047051",
+    "window_samples": 15600,
+    "stride_samples": 7680,
+    "threshold": 0.25,
+    "minimum_positive_run": 3,
+    "worker_sha256": "f3cfc87b017700e79112b29df4bab6f107b79f02534e9ac7ea3eded1f4bfd00b"
+  },
+  "results": [
+    {
+      "id": "R001",
+      "status": "failed",
+      "prediction": "undetermined",
+      "error": "Command '[PosixPath('/home/kaotickj/Documents/Codex/2026-11-15/task-5/gpu-review/runtime-local/bin/python'), '-c', '\\nimport random\\nimport numpy as np\\nimport torch\\n\\nimport sys\\nimport torchaudio\\nassert torch.version.hip, \\'ROCm required\\'\\nassert torch.cuda.is_available(), \\'GPU unavailable\\'\\nsys.path.append(\\'/home/kaotickj/Documents/Codex/builds/goodneighbor-broadcast-player/user-data-plague-radio/model-setup/versions/quality-5e8a362920674aab9a8d97bd63a589c5/runtime/lib/python3.13/site-packages\\')\\nfrom demucs.separate import main\\nprint(\\'Torch:\\', torch.__version__)\\nprint(\\'ROCm:\\', torch.version.hip)\\nprint(\\'GPU:\\', torch.cuda.get_device_name(0))\\n\\n\\nrandom.seed(320026)\\nnp.random.seed(320026)\\ntorch.manual_seed(320026)\\ntorch.set_num_threads(4)\\n\\nimport os\\nfrom demucs.htdemucs import HTDemucs\\n\\nos.environ[\"TORCH_FORCE_WEIGHTS_ONLY_LOAD\"] = \"1\"\\n\\nimport importlib\\nfrom fractions import Fraction\\n\\ntry:\\n    scalar = importlib.import_module(\\n        \"numpy._core.multiarray\"\\n    ).scalar\\nexcept ImportError:\\n    scalar = importlib.import_module(\\n        \"numpy.core.multiarray\"\\n    ).scalar\\n\\nallowed = [\\n    HTDemucs,\\n    Fraction,\\n    np.dtype,\\n    (scalar, \"numpy.core.multiarray.scalar\"),\\n    scalar\\n]\\n\\nfor dtype in (\\n    np.bool_,\\n    np.int8, np.int16, np.int32, np.int64,\\n    np.uint8, np.uint16, np.uint32, np.uint64,\\n    np.float16, np.float32, np.float64,\\n    np.complex64, np.complex128\\n):\\n    allowed.append(type(np.dtype(dtype)))\\n\\nwith torch.serialization.safe_globals(allowed):\\n    main()\\n', '-n', '955717e8', '--repo', PosixPath('/srv/ai/models/transcription/htdemucs'), '--device', 'cuda:0', '--two-stems', 'vocals', '--shifts', '1', '--overlap', '0.25', '-j', '1', '-o', PosixPath('/home/kaotickj/instrumental-validation-exp32/experiment-32a-gpu/R001/attempt-jvg0ek9g/separation'), PosixPath('/home/kaotickj/instrumental-validation-exp32/prepared/R001-stereo.wav')]' returned non-zero exit status 1.",
+      "work_directory": "/home/kaotickj/instrumental-validation-exp32/experiment-32a-gpu/R001/attempt-jvg0ek9g",
+      "wall_seconds": 16.800925401999848
+    }
+  ]
+}
