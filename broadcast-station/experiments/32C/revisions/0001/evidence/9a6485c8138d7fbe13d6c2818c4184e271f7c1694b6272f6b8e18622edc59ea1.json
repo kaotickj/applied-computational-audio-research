@@ -1,0 +1,117 @@
+{
+  "id": "R067",
+  "prediction32b": "vocal_candidate",
+  "full": {
+    "audio_sha256": "0a927d260fd0f217c46d59e5d70259f60411f39ea9f53cb20f93e9ce074a1fc5",
+    "scores_sha256": "12e8510ca4244da39f1106c22b8ab68687e59ef64ff381e6dfe847b4f0ff8e8f",
+    "reused_from": null,
+    "baseline_reproduced": true,
+    "windows": 328,
+    "groups": {
+      "baseline": {
+        "maximum": 0.19921875,
+        "positive_windows": 0,
+        "positive_fraction": 0.0,
+        "longest_positive_run": 0,
+        "detected": false
+      },
+      "singing": {
+        "maximum": 0.05859375,
+        "positive_windows": 0,
+        "positive_fraction": 0.0,
+        "longest_positive_run": 0,
+        "detected": false
+      },
+      "speech": {
+        "maximum": 0.19921875,
+        "positive_windows": 0,
+        "positive_fraction": 0.0,
+        "longest_positive_run": 0,
+        "detected": false
+      },
+      "nonverbal": {
+        "maximum": 0.01171875,
+        "positive_windows": 0,
+        "positive_fraction": 0.0,
+        "longest_positive_run": 0,
+        "detected": false
+      },
+      "lexical_voice": {
+        "maximum": 0.19921875,
+        "positive_windows": 0,
+        "positive_fraction": 0.0,
+        "longest_positive_run": 0,
+        "detected": false
+      },
+      "extended_voice": {
+        "maximum": 0.19921875,
+        "positive_windows": 0,
+        "positive_fraction": 0.0,
+        "longest_positive_run": 0,
+        "detected": false
+      }
+    },
+    "wall_seconds": 0.30023692500253674
+  },
+  "stem": {
+    "audio_sha256": "4394b275b4cbf764fc8d44464c775ac01ee0dcf405834c078071abf0e57ecd61",
+    "scores_sha256": "26dae6bc183b03d53157c119a1dfac84b6c8d47979b49d88e6ac74f0e2e48f11",
+    "reused_from": null,
+    "baseline_reproduced": true,
+    "windows": 328,
+    "groups": {
+      "baseline": {
+        "maximum": 0.33203125,
+        "positive_windows": 5,
+        "positive_fraction": 0.01524390243902439,
+        "longest_positive_run": 3,
+        "detected": true
+      },
+      "singing": {
+        "maximum": 0.33203125,
+        "positive_windows": 5,
+        "positive_fraction": 0.01524390243902439,
+        "longest_positive_run": 3,
+        "detected": true
+      },
+      "speech": {
+        "maximum": 0.19921875,
+        "positive_windows": 0,
+        "positive_fraction": 0.0,
+        "longest_positive_run": 0,
+        "detected": false
+      },
+      "nonverbal": {
+        "maximum": 0.05859375,
+        "positive_windows": 0,
+        "positive_fraction": 0.0,
+        "longest_positive_run": 0,
+        "detected": false
+      },
+      "lexical_voice": {
+        "maximum": 0.33203125,
+        "positive_windows": 5,
+        "positive_fraction": 0.01524390243902439,
+        "longest_positive_run": 3,
+        "detected": true
+      },
+      "extended_voice": {
+        "maximum": 0.33203125,
+        "positive_windows": 5,
+        "positive_fraction": 0.01524390243902439,
+        "longest_positive_run": 3,
+        "detected": true
+      }
+    },
+    "wall_seconds": 0.28253122500609607
+  },
+  "repetition_full": {
+    "phrase": "a very important part of the world and i think that's",
+    "repetitions": 4,
+    "words": 44,
+    "total_words": 78
+  },
+  "repetition_stem": null,
+  "cohere_full_status": "completed",
+  "cohere_stem_status": "repetition_abort"
+}

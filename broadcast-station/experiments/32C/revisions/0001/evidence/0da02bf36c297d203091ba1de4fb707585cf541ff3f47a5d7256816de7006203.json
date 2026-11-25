@@ -1,0 +1,3701 @@
+{
+  "audio_sha256": "9e8f12cac2f442fc9cabcdeaf4fa38d3adaa9a0738d4a987438030b601520f80",
+  "scores_sha256": "50f2a4b8f4a6d53cd5da096f38438261a48fa89da08f7ba7ce68728f8b2627c0",
+  "reused_from": null,
+  "baseline_reproduced": true,
+  "windows": 360,
+  "groups": {
+    "baseline": {
+      "maximum": 0.5,
+      "positive_windows": 7,
+      "positive_fraction": 0.019444444444444445,
+      "longest_positive_run": 2,
+      "detected": false
+    },
+    "singing": {
+      "maximum": 0.109375,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "speech": {
+      "maximum": 0.5,
+      "positive_windows": 7,
+      "positive_fraction": 0.019444444444444445,
+      "longest_positive_run": 2,
+      "detected": false
+    },
+    "nonverbal": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "lexical_voice": {
+      "maximum": 0.5,
+      "positive_windows": 7,
+      "positive_fraction": 0.019444444444444445,
+      "longest_positive_run": 2,
+      "detected": false
+    },
+    "extended_voice": {
+      "maximum": 0.5,
+      "positive_windows": 7,
+      "positive_fraction": 0.019444444444444445,
+      "longest_positive_run": 2,
+      "detected": false
+    }
+  },
+  "classes": {
+    "Speech": {
+      "maximum": 0.5,
+      "positive_windows": 7,
+      "positive_fraction": 0.019444444444444445,
+      "longest_positive_run": 2,
+      "detected": false
+    },
+    "Child speech, kid speaking": {
+      "maximum": 0.03125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Conversation": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Narration, monologue": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Babbling": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Speech synthesizer": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Shout": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Bellow": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Whoop": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Yell": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Children shouting": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Screaming": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Whispering": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Laughter": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Baby laughter": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Giggle": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Snicker": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Belly laugh": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Chuckle, chortle": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Crying, sobbing": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Baby cry, infant cry": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Whimper": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Wail, moan": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Sigh": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Singing": {
+      "maximum": 0.109375,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Choir": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Yodeling": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Chant": {
+      "maximum": 0.04296875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Mantra": {
+      "maximum": 0.03125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Child singing": {
+      "maximum": 0.08203125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Synthetic singing": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Rapping": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Humming": {
+      "maximum": 0.109375,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Groan": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Grunt": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Whistling": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Breathing": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Wheeze": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Snoring": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Gasp": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Pant": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Snort": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Cough": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Throat clearing": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Sneeze": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Sniff": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Run": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Shuffle": {
+      "maximum": 0.015625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Walk, footsteps": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Chewing, mastication": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Biting": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Gargling": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Stomach rumble": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Burping, eructation": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Hiccup": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Fart": {
+      "maximum": 0.04296875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Hands": {
+      "maximum": 0.01953125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Finger snapping": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Clapping": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Heart sounds, heartbeat": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Heart murmur": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Cheering": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Applause": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Chatter": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Crowd": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Hubbub, speech noise, speech babble": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Children playing": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Animal": {
+      "maximum": 0.109375,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Domestic animals, pets": {
+      "maximum": 0.01953125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Dog": {
+      "maximum": 0.015625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Bark": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Yip": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Howl": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Bow-wow": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Growling": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Whimper (dog)": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Cat": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Purr": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Meow": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Hiss": {
+      "maximum": 0.01953125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Caterwaul": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Livestock, farm animals, working animals": {
+      "maximum": 0.04296875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Horse": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Clip-clop": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Neigh, whinny": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Cattle, bovinae": {
+      "maximum": 0.03125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Moo": {
+      "maximum": 0.01953125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Cowbell": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Pig": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Oink": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Goat": {
+      "maximum": 0.03125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Bleat": {
+      "maximum": 0.01953125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Sheep": {
+      "maximum": 0.05859375,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Fowl": {
+      "maximum": 0.015625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Chicken, rooster": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Cluck": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Crowing, cock-a-doodle-doo": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Turkey": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Gobble": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Duck": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Quack": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Goose": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Honk": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Wild animals": {
+      "maximum": 0.109375,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Roaring cats (lions, tigers)": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Roar": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Bird": {
+      "maximum": 0.1484375,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Bird vocalization, bird call, bird song": {
+      "maximum": 0.01953125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Chirp, tweet": {
+      "maximum": 0.015625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Squawk": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Pigeon, dove": {
+      "maximum": 0.33203125,
+      "positive_windows": 1,
+      "positive_fraction": 0.002777777777777778,
+      "longest_positive_run": 1,
+      "detected": false
+    },
+    "Coo": {
+      "maximum": 0.08203125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Crow": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Caw": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Owl": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Hoot": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Bird flight, flapping wings": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Canidae, dogs, wolves": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Rodents, rats, mice": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Mouse": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Patter": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Insect": {
+      "maximum": 0.04296875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Cricket": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Mosquito": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Fly, housefly": {
+      "maximum": 0.03125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Buzz": {
+      "maximum": 0.03125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Bee, wasp, etc.": {
+      "maximum": 0.04296875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Frog": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Croak": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Snake": {
+      "maximum": 0.01953125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Rattle": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Whale vocalization": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Music": {
+      "maximum": 0.91796875,
+      "positive_windows": 155,
+      "positive_fraction": 0.4305555555555556,
+      "longest_positive_run": 14,
+      "detected": true
+    },
+    "Musical instrument": {
+      "maximum": 0.1484375,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Plucked string instrument": {
+      "maximum": 0.26171875,
+      "positive_windows": 1,
+      "positive_fraction": 0.002777777777777778,
+      "longest_positive_run": 1,
+      "detected": false
+    },
+    "Guitar": {
+      "maximum": 0.01953125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Electric guitar": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Bass guitar": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Acoustic guitar": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Steel guitar, slide guitar": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Tapping (guitar technique)": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Strum": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Banjo": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Sitar": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Mandolin": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Zither": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Ukulele": {
+      "maximum": 0.66796875,
+      "positive_windows": 10,
+      "positive_fraction": 0.027777777777777776,
+      "longest_positive_run": 2,
+      "detected": false
+    },
+    "Keyboard (musical)": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Piano": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Electric piano": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Organ": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Electronic organ": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Hammond organ": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Synthesizer": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Sampler": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Harpsichord": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Percussion": {
+      "maximum": 0.05859375,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Drum kit": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Drum machine": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Drum": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Snare drum": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Rimshot": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Drum roll": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Bass drum": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Timpani": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Tabla": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Cymbal": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Hi-hat": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Wood block": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Tambourine": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Rattle (instrument)": {
+      "maximum": 0.03125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Maraca": {
+      "maximum": 0.01953125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Gong": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Tubular bells": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Mallet percussion": {
+      "maximum": 0.04296875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Marimba, xylophone": {
+      "maximum": 0.03125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Glockenspiel": {
+      "maximum": 0.04296875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Vibraphone": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Steelpan": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Orchestra": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Brass instrument": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "French horn": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Trumpet": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Trombone": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Bowed string instrument": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "String section": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Violin, fiddle": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Pizzicato": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Cello": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Double bass": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Wind instrument, woodwind instrument": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Flute": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Saxophone": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Clarinet": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Harp": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Bell": {
+      "maximum": 0.015625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Church bell": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Jingle bell": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Bicycle bell": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Tuning fork": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Chime": {
+      "maximum": 0.015625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Wind chime": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Change ringing (campanology)": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Harmonica": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Accordion": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Bagpipes": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Didgeridoo": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Shofar": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Theremin": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Singing bowl": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Scratching (performance technique)": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Pop music": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Hip hop music": {
+      "maximum": 0.01953125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Beatboxing": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Rock music": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Heavy metal": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Punk rock": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Grunge": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Progressive rock": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Rock and roll": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Psychedelic rock": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Rhythm and blues": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Soul music": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Reggae": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Country": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Swing music": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Bluegrass": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Funk": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Folk music": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Middle Eastern music": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Jazz": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Disco": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Classical music": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Opera": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Electronic music": {
+      "maximum": 0.015625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "House music": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Techno": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Dubstep": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Drum and bass": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Electronica": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Electronic dance music": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Ambient music": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Trance music": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Music of Latin America": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Salsa music": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Flamenco": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Blues": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Music for children": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "New-age music": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Vocal music": {
+      "maximum": 0.03125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "A capella": {
+      "maximum": 0.01953125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Music of Africa": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Afrobeat": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Christian music": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Gospel music": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Music of Asia": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Carnatic music": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Music of Bollywood": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Ska": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Traditional music": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Independent music": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Song": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Background music": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Theme music": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Jingle (music)": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Soundtrack music": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Lullaby": {
+      "maximum": 0.08203125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Video game music": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Christmas music": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Dance music": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Wedding music": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Happy music": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Sad music": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Tender music": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Exciting music": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Angry music": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Scary music": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Wind": {
+      "maximum": 0.015625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Rustling leaves": {
+      "maximum": 0.04296875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Wind noise (microphone)": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Thunderstorm": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Thunder": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Water": {
+      "maximum": 0.08203125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Rain": {
+      "maximum": 0.1484375,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Raindrop": {
+      "maximum": 0.08203125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Rain on surface": {
+      "maximum": 0.109375,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Stream": {
+      "maximum": 0.01953125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Waterfall": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Ocean": {
+      "maximum": 0.015625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Waves, surf": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Steam": {
+      "maximum": 0.015625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Gurgling": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Fire": {
+      "maximum": 0.05859375,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Crackle": {
+      "maximum": 0.01953125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Vehicle": {
+      "maximum": 0.03125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Boat, Water vehicle": {
+      "maximum": 0.01953125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Sailboat, sailing ship": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Rowboat, canoe, kayak": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Motorboat, speedboat": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Ship": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Motor vehicle (road)": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Car": {
+      "maximum": 0.015625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Vehicle horn, car horn, honking": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Toot": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Car alarm": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Power windows, electric windows": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Skidding": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Tire squeal": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Car passing by": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Race car, auto racing": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Truck": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Air brake": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Air horn, truck horn": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Reversing beeps": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Ice cream truck, ice cream van": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Bus": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Emergency vehicle": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Police car (siren)": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Ambulance (siren)": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Fire engine, fire truck (siren)": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Motorcycle": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Traffic noise, roadway noise": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Rail transport": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Train": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Train whistle": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Train horn": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Railroad car, train wagon": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Train wheels squealing": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Subway, metro, underground": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Aircraft": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Aircraft engine": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Jet engine": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Propeller, airscrew": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Helicopter": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Fixed-wing aircraft, airplane": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Bicycle": {
+      "maximum": 0.01953125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Skateboard": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Engine": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Light engine (high frequency)": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Dental drill, dentist's drill": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Lawn mower": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Chainsaw": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Medium engine (mid frequency)": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Heavy engine (low frequency)": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Engine knocking": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Engine starting": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Idling": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Accelerating, revving, vroom": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Door": {
+      "maximum": 0.04296875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Doorbell": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Ding-dong": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Sliding door": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Slam": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Knock": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Tap": {
+      "maximum": 0.03125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Squeak": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Cupboard open or close": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Drawer open or close": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Dishes, pots, and pans": {
+      "maximum": 0.03125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Cutlery, silverware": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Chopping (food)": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Frying (food)": {
+      "maximum": 0.5,
+      "positive_windows": 3,
+      "positive_fraction": 0.008333333333333333,
+      "longest_positive_run": 2,
+      "detected": false
+    },
+    "Microwave oven": {
+      "maximum": 0.015625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Blender": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Water tap, faucet": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Sink (filling or washing)": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Bathtub (filling or washing)": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Hair dryer": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Toilet flush": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Toothbrush": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Electric toothbrush": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Vacuum cleaner": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Zipper (clothing)": {
+      "maximum": 0.05859375,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Keys jangling": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Coin (dropping)": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Scissors": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Electric shaver, electric razor": {
+      "maximum": 0.01953125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Shuffling cards": {
+      "maximum": 0.015625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Typing": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Typewriter": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Computer keyboard": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Writing": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Alarm": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Telephone": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Telephone bell ringing": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Ringtone": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Telephone dialing, DTMF": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Dial tone": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Busy signal": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Alarm clock": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Siren": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Civil defense siren": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Buzzer": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Smoke detector, smoke alarm": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Fire alarm": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Foghorn": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Whistle": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Steam whistle": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Mechanisms": {
+      "maximum": 0.015625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Ratchet, pawl": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Clock": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Tick": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Tick-tock": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Gears": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Pulleys": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Sewing machine": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Mechanical fan": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Air conditioning": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Cash register": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Printer": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Camera": {
+      "maximum": 0.03125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Single-lens reflex camera": {
+      "maximum": 0.04296875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Tools": {
+      "maximum": 0.01953125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Hammer": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Jackhammer": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Sawing": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Filing (rasp)": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Sanding": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Power tool": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Drill": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Explosion": {
+      "maximum": 0.01953125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Gunshot, gunfire": {
+      "maximum": 0.015625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Machine gun": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Fusillade": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Artillery fire": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Cap gun": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Fireworks": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Firecracker": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Burst, pop": {
+      "maximum": 0.03125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Eruption": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Boom": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Wood": {
+      "maximum": 0.015625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Chop": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Splinter": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Crack": {
+      "maximum": 0.01953125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Glass": {
+      "maximum": 0.03125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Chink, clink": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Shatter": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Liquid": {
+      "maximum": 0.19921875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Splash, splatter": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Slosh": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Squish": {
+      "maximum": 0.04296875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Drip": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Pour": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Trickle, dribble": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Gush": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Fill (with liquid)": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Spray": {
+      "maximum": 0.109375,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Pump (liquid)": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Stir": {
+      "maximum": 0.33203125,
+      "positive_windows": 1,
+      "positive_fraction": 0.002777777777777778,
+      "longest_positive_run": 1,
+      "detected": false
+    },
+    "Boiling": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Sonar": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Arrow": {
+      "maximum": 0.05859375,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Whoosh, swoosh, swish": {
+      "maximum": 0.08203125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Thump, thud": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Thunk": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Electronic tuner": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Effects unit": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Chorus effect": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Basketball bounce": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Bang": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Slap, smack": {
+      "maximum": 0.01953125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Whack, thwack": {
+      "maximum": 0.03125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Smash, crash": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Breaking": {
+      "maximum": 0.01953125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Bouncing": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Whip": {
+      "maximum": 0.04296875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Flap": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Scratch": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Scrape": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Rub": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Roll": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Crushing": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Crumpling, crinkling": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Tearing": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Beep, bleep": {
+      "maximum": 0.015625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Ping": {
+      "maximum": 0.04296875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Ding": {
+      "maximum": 0.0078125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Clang": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Squeal": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Creak": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Rustle": {
+      "maximum": 0.01953125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Whir": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Clatter": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Sizzle": {
+      "maximum": 0.5,
+      "positive_windows": 3,
+      "positive_fraction": 0.008333333333333333,
+      "longest_positive_run": 2,
+      "detected": false
+    },
+    "Clicking": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Clickety-clack": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Rumble": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Plop": {
+      "maximum": 0.04296875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Jingle, tinkle": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Hum": {
+      "maximum": 0.05859375,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Zing": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Boing": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Crunch": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Silence": {
+      "maximum": 0.26171875,
+      "positive_windows": 1,
+      "positive_fraction": 0.002777777777777778,
+      "longest_positive_run": 1,
+      "detected": false
+    },
+    "Sine wave": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Harmonic": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Chirp tone": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Sound effect": {
+      "maximum": 0.05859375,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Pulse": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Inside, small room": {
+      "maximum": 0.109375,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Inside, large room or hall": {
+      "maximum": 0.01953125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Inside, public space": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Outside, urban or manmade": {
+      "maximum": 0.015625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Outside, rural or natural": {
+      "maximum": 0.04296875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Reverberation": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Echo": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Noise": {
+      "maximum": 0.08203125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Environmental noise": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Static": {
+      "maximum": 0.26171875,
+      "positive_windows": 1,
+      "positive_fraction": 0.002777777777777778,
+      "longest_positive_run": 1,
+      "detected": false
+    },
+    "Mains hum": {
+      "maximum": 0.015625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Distortion": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Sidetone": {
+      "maximum": 0.0,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Cacophony": {
+      "maximum": 0.03125,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "White noise": {
+      "maximum": 0.19921875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Pink noise": {
+      "maximum": 0.05859375,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Throbbing": {
+      "maximum": 0.015625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Vibration": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Television": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Radio": {
+      "maximum": 0.01171875,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    },
+    "Field recording": {
+      "maximum": 0.00390625,
+      "positive_windows": 0,
+      "positive_fraction": 0.0,
+      "longest_positive_run": 0,
+      "detected": false
+    }
+  },
+  "wall_seconds": 0.3061145569954533
+}

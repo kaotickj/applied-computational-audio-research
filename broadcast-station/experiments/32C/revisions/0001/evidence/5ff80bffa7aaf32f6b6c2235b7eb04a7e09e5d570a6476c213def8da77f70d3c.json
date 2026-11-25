@@ -1,0 +1,117 @@
+{
+  "id": "R031",
+  "prediction32b": "vocal_candidate",
+  "full": {
+    "audio_sha256": "315e23730d51f0606cff883e8a359d2def318eb18e23ba7ca85750adbe1a1375",
+    "scores_sha256": "77b62c6a7a5fc926e5bed44dfaf511e2815c8acea29e2e53b683c7fae4d71b39",
+    "reused_from": null,
+    "baseline_reproduced": true,
+    "windows": 346,
+    "groups": {
+      "baseline": {
+        "maximum": 0.05859375,
+        "positive_windows": 0,
+        "positive_fraction": 0.0,
+        "longest_positive_run": 0,
+        "detected": false
+      },
+      "singing": {
+        "maximum": 0.08203125,
+        "positive_windows": 0,
+        "positive_fraction": 0.0,
+        "longest_positive_run": 0,
+        "detected": false
+      },
+      "speech": {
+        "maximum": 0.05859375,
+        "positive_windows": 0,
+        "positive_fraction": 0.0,
+        "longest_positive_run": 0,
+        "detected": false
+      },
+      "nonverbal": {
+        "maximum": 0.00390625,
+        "positive_windows": 0,
+        "positive_fraction": 0.0,
+        "longest_positive_run": 0,
+        "detected": false
+      },
+      "lexical_voice": {
+        "maximum": 0.08203125,
+        "positive_windows": 0,
+        "positive_fraction": 0.0,
+        "longest_positive_run": 0,
+        "detected": false
+      },
+      "extended_voice": {
+        "maximum": 0.08203125,
+        "positive_windows": 0,
+        "positive_fraction": 0.0,
+        "longest_positive_run": 0,
+        "detected": false
+      }
+    },
+    "wall_seconds": 0.2941484920011135
+  },
+  "stem": {
+    "audio_sha256": "cff15193824c7fb9d10f5f3b61a862aca7c26b325c8a497580b57b923682e9d2",
+    "scores_sha256": "05828caf401b7fa0bd762e0742b6f4fe4cf0fbb276b50f12ea644b85b7b561dd",
+    "reused_from": null,
+    "baseline_reproduced": true,
+    "windows": 346,
+    "groups": {
+      "baseline": {
+        "maximum": 0.5,
+        "positive_windows": 13,
+        "positive_fraction": 0.03757225433526012,
+        "longest_positive_run": 4,
+        "detected": true
+      },
+      "singing": {
+        "maximum": 0.19921875,
+        "positive_windows": 0,
+        "positive_fraction": 0.0,
+        "longest_positive_run": 0,
+        "detected": false
+      },
+      "speech": {
+        "maximum": 0.5,
+        "positive_windows": 13,
+        "positive_fraction": 0.03757225433526012,
+        "longest_positive_run": 4,
+        "detected": true
+      },
+      "nonverbal": {
+        "maximum": 0.08203125,
+        "positive_windows": 0,
+        "positive_fraction": 0.0,
+        "longest_positive_run": 0,
+        "detected": false
+      },
+      "lexical_voice": {
+        "maximum": 0.5,
+        "positive_windows": 13,
+        "positive_fraction": 0.03757225433526012,
+        "longest_positive_run": 4,
+        "detected": true
+      },
+      "extended_voice": {
+        "maximum": 0.5,
+        "positive_windows": 13,
+        "positive_fraction": 0.03757225433526012,
+        "longest_positive_run": 4,
+        "detected": true
+      }
+    },
+    "wall_seconds": 0.3020120389992371
+  },
+  "repetition_full": null,
+  "repetition_stem": {
+    "phrase": "i'm going to go to bed",
+    "repetitions": 7,
+    "words": 42,
+    "total_words": 110
+  },
+  "cohere_full_status": "repetition_abort",
+  "cohere_stem_status": "completed"
+}

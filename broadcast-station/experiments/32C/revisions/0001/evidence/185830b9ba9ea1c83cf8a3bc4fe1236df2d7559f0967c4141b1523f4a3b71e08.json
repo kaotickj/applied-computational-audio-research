@@ -1,0 +1,112 @@
+{
+  "id": "R027",
+  "prediction32b": "undetermined",
+  "full": {
+    "audio_sha256": "8df2439fa70cc1e852035f8b486f97825ee5e12bed6d0f444db92c082cb978dd",
+    "scores_sha256": "ed47d4c6faae7d280f10af0d6cbdfdc262aeaab7f6645140a875fd7f992fe738",
+    "reused_from": null,
+    "baseline_reproduced": true,
+    "windows": 424,
+    "groups": {
+      "baseline": {
+        "maximum": 0.94140625,
+        "positive_windows": 116,
+        "positive_fraction": 0.27358490566037735,
+        "longest_positive_run": 115,
+        "detected": true
+      },
+      "singing": {
+        "maximum": 0.19921875,
+        "positive_windows": 0,
+        "positive_fraction": 0.0,
+        "longest_positive_run": 0,
+        "detected": false
+      },
+      "speech": {
+        "maximum": 0.94140625,
+        "positive_windows": 116,
+        "positive_fraction": 0.27358490566037735,
+        "longest_positive_run": 115,
+        "detected": true
+      },
+      "nonverbal": {
+        "maximum": 0.109375,
+        "positive_windows": 0,
+        "positive_fraction": 0.0,
+        "longest_positive_run": 0,
+        "detected": false
+      },
+      "lexical_voice": {
+        "maximum": 0.94140625,
+        "positive_windows": 116,
+        "positive_fraction": 0.27358490566037735,
+        "longest_positive_run": 115,
+        "detected": true
+      },
+      "extended_voice": {
+        "maximum": 0.94140625,
+        "positive_windows": 116,
+        "positive_fraction": 0.27358490566037735,
+        "longest_positive_run": 115,
+        "detected": true
+      }
+    },
+    "wall_seconds": 0.3810573880036827
+  },
+  "stem": {
+    "audio_sha256": "eb0b3a56cec344e26a173febc3645265582113fb22bae8cc36718f728cba176b",
+    "scores_sha256": "28742c35fc472a3f8017742b389b544f3f122bb8c6542d11b02f3d238308180b",
+    "reused_from": null,
+    "baseline_reproduced": true,
+    "windows": 424,
+    "groups": {
+      "baseline": {
+        "maximum": 0.98828125,
+        "positive_windows": 247,
+        "positive_fraction": 0.5825471698113207,
+        "longest_positive_run": 117,
+        "detected": true
+      },
+      "singing": {
+        "maximum": 0.4140625,
+        "positive_windows": 13,
+        "positive_fraction": 0.030660377358490566,
+        "longest_positive_run": 2,
+        "detected": false
+      },
+      "speech": {
+        "maximum": 0.98828125,
+        "positive_windows": 235,
+        "positive_fraction": 0.5542452830188679,
+        "longest_positive_run": 117,
+        "detected": true
+      },
+      "nonverbal": {
+        "maximum": 0.5859375,
+        "positive_windows": 1,
+        "positive_fraction": 0.0023584905660377358,
+        "longest_positive_run": 1,
+        "detected": false
+      },
+      "lexical_voice": {
+        "maximum": 0.98828125,
+        "positive_windows": 248,
+        "positive_fraction": 0.5849056603773585,
+        "longest_positive_run": 117,
+        "detected": true
+      },
+      "extended_voice": {
+        "maximum": 0.98828125,
+        "positive_windows": 249,
+        "positive_fraction": 0.5872641509433962,
+        "longest_positive_run": 117,
+        "detected": true
+      }
+    },
+    "wall_seconds": 0.3888687150029
+  },
+  "repetition_full": null,
+  "repetition_stem": null,
+  "cohere_full_status": "repetition_abort",
+  "cohere_stem_status": "repetition_abort"
+}
