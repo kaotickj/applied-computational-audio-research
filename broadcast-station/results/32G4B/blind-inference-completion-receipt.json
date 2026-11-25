@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "experiment": "32G4B",
+  "record_type": "manual academic milestone receipt",
+  "recorded_date": "2026-11-25",
+  "scientific_status": "blind inference completed; independent labeling and scoring pending",
+  "evidence_class": "confirmatory protocol execution, not confirmatory efficacy result",
+  "source": {
+    "repository_id": 1471026644,
+    "application_revision": null,
+    "revision_note": "Exact application checkout not verified in this conversation; do not infer it from prior imports.",
+    "uploaded_filename": "blind-results(6).json",
+    "local_original": "~/instrumental-validation-exp32g4/experiment-32g4b/blind-results.json (expected runner output path; local file not independently inspected)",
+    "bytes": 463416,
+    "sha256": "8d52f2c957f00a58fe4ae62d929147ae904cd3fadff56bb08facf0dbc2999a9f"
+  },
+  "verification": {
+    "method": "Independent Python JSON parse, SHA-256 over uploaded raw bytes, exact ID-set check, digest syntax check and classifier replay on non-abstained rows; no labels accessed",
+    "expected_recordings": 200,
+    "unique_recordings": 200,
+    "exact_expected_id_set": true,
+    "audio_hours": 9.852025034722223,
+    "artifact_hash_fields_valid_format": true,
+    "non_abstained_rule_agreement": "193/193",
+    "abstentions": 7,
+    "safe_retention_on_abstention": "7/7",
+    "thresholds_adjusted_reported": false,
+    "ground_truth_consulted_reported": false,
+    "reported_frozen_protocol_sha256": "5bf6d9fc297ba33aadc2259f4f0abacb5f9ddb735e5472c12a392254587dc18b",
+    "reported_input_manifest_sha256": "6bcf918eab170c639ae1295a9ae4a5592427f197125485f6b488fe0b16ef0de0",
+    "reported_validation_runner_sha256": "fc73dca9da69239e5884129a06178b7de8544284b65de7d0d9c339fe6f9489ee",
+    "limitations": "Artifact hash syntax checked; underlying artifacts and source runtime not independently verified here. No ground truth or accuracy scoring performed."
+  },
+  "acceptance_gate": {
+    "instrumental_detection_minimum": 0.98,
+    "vocal_suppressions_maximum": 0,
+    "status": "not evaluated"
+  },
+  "synchronization": {
+    "method": "direct GitHub commit; not a local research-sync service receipt",
+    "academic_status": "completion metadata and integrity digest only",
+    "raw_predictions": "withheld until independent labels frozen; preserve original sealed file",
+    "application_leg": "pending: active Handy recovery preserved, no application code change needed for this inference milestone; reconcile handoff after local work resumes",
+    "next": "Freeze independent audio labels, verify hashes, score unchanged predictions, sync primary evidence and scored results after blinding restrictions lifted."
+  },
+  "ai_assistance": "AI-assisted integrity verification and record preparation."
+}
