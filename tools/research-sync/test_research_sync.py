@@ -115,12 +115,13 @@ class Tests(unittest.TestCase):
   ao,ae=a.communicate(timeout=10);bo,be=b.communicate(timeout=10)
   self.assertEqual(a.returncode,0,ae);self.assertEqual(b.returncode,0,be);self.assertEqual(len(self.s.report()),1)
  def test_divergent_remote_blocks(self):
-  self.s.submit(self.pkg)
-  with patch.object(rs,'command',side_effect=self.fake),patch.object(self.s,'remote_verify',side_effect=rs.Blocked('offline')):self.s.run()
+  self.s.submit(self.pkg);realgit=self.s.git
+  def block_push(*args):
+   if args[0]=='push':raise rs.Blocked('connection failed before push')
+   return realgit(*args)
+  with patch.object(rs,'command',side_effect=self.fake),patch.object(self.s,'git',side_effect=block_push):self.s.run()
   clone=self.p/'other';self.git('clone','-b','main',str(self.remote),str(clone));self.git('-C',str(clone),'config','user.email','test@example.invalid');self.git('-C',str(clone),'config','user.name','Test')
-  self.git('-C',str(clone),'reset','--hard','HEAD^');(clone/'conflict.txt').write_text('divergence fixture');self.git('-C',str(clone),'add','conflict.txt');self.git('-C',str(clone),'commit','-m','conflicting fixture')
-  # Force is used only by the isolated adversarial test fixture, never the service.
-  self.git('-C',str(clone),'push','--force','origin','main');before=self.git('--git-dir',str(self.remote),'rev-parse','main')
+  (clone/'conflict.txt').write_text('divergence fixture');self.git('-C',str(clone),'add','conflict.txt');self.git('-C',str(clone),'commit','-m','conflicting fixture');self.git('-C',str(clone),'push','origin','main');before=self.git('--git-dir',str(self.remote),'rev-parse','main')
   self.s.db.execute('UPDATE jobs SET next_retry=0');self.s.db.commit();self.runok();self.assertEqual(self.s.report()[0]['state'],'blocked');self.assertEqual(before,self.git('--git-dir',str(self.remote),'rev-parse','main'))
  def test_state_symlink_rejected(self):
   (self.state/'events.jsonl').symlink_to(self.cfg)

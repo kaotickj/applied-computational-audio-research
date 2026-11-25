@@ -203,6 +203,7 @@ class Sync:
  def remote_verify(self,commit,plan):
   self.identity();self.git('fetch','origin','refs/heads/main:refs/remotes/origin/main')
   self.git('merge-base','--is-ancestor',commit,'refs/remotes/origin/main');self.check_tree(commit,plan)
+  self.check_tree('refs/remotes/origin/main',dict(files={p:h for p,h in plan['files'].items() if p!='handoff.md'}))
   # Independent GitHub API receipt, in addition to fetched Git objects.
   c=json.loads(command(['gh','api','repos/'+DEST+'/commits/'+commit]))
   if c.get('sha')!=commit:raise Blocked('remote commit verification unavailable')
@@ -249,6 +250,8 @@ class Sync:
 
 def main():
  os.umask(0o077)
+ if os.geteuid()==0:
+  print('Refuse root execution',file=sys.stderr);return 1
  ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--config',default=str(Path(os.environ.get('XDG_CONFIG_HOME',str(Path.home()/'.config')))/'plague-research-sync/config.toml'))
  sub=ap.add_subparsers(dest='cmd',required=True)
  for name in ('status','submit','validate','run','verify','retry','doctor','report','quarantine'):

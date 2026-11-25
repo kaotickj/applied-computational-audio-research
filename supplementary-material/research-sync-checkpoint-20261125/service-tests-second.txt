@@ -1,0 +1,356 @@
+test_altered_file (test_research_sync.Tests.test_altered_file) ... ERROR
+test_bounded_retries (test_research_sync.Tests.test_bounded_retries) ... ERROR
+test_corrupt_queue_quarantined (test_research_sync.Tests.test_corrupt_queue_quarantined) ... ERROR
+test_dirty_work_preserved (test_research_sync.Tests.test_dirty_work_preserved) ... ERROR
+test_disk_full_retains_queue (test_research_sync.Tests.test_disk_full_retains_queue) ... ERROR
+test_dry_run (test_research_sync.Tests.test_dry_run) ... ERROR
+test_duplicate (test_research_sync.Tests.test_duplicate) ... ERROR
+test_empty_no_network (test_research_sync.Tests.test_empty_no_network) ... ERROR
+test_handoff_bad_markers (test_research_sync.Tests.test_handoff_bad_markers) ... ERROR
+test_historical_revision (test_research_sync.Tests.test_historical_revision) ... ERROR
+test_immutable_conflict (test_research_sync.Tests.test_immutable_conflict) ... ERROR
+test_interruption_after_commit (test_research_sync.Tests.test_interruption_after_commit) ... ERROR
+test_interruption_during_files (test_research_sync.Tests.test_interruption_during_files) ... ERROR
+test_lock_concurrent_cli (test_research_sync.Tests.test_lock_concurrent_cli) ... ERROR
+test_network_auth_unavailable (test_research_sync.Tests.test_network_auth_unavailable) ... ERROR
+test_normal_receipt_and_handoff (test_research_sync.Tests.test_normal_receipt_and_handoff) ... ERROR
+test_prohibited_audio (test_research_sync.Tests.test_prohibited_audio) ... ERROR
+test_prohibited_npz (test_research_sync.Tests.test_prohibited_npz) ... ERROR
+test_public_destination (test_research_sync.Tests.test_public_destination) ... ERROR
+test_remote_advancement (test_research_sync.Tests.test_remote_advancement) ... ERROR
+test_secret (test_research_sync.Tests.test_secret) ... ERROR
+test_symlink (test_research_sync.Tests.test_symlink) ... ERROR
+test_traversal (test_research_sync.Tests.test_traversal) ... ERROR
+test_unlisted (test_research_sync.Tests.test_unlisted) ... ERROR
+test_wrong_branch (test_research_sync.Tests.test_wrong_branch) ... ERROR
+test_wrong_identity (test_research_sync.Tests.test_wrong_identity) ... ERROR
+test_wrong_remote (test_research_sync.Tests.test_wrong_remote) ... ERROR
+
+======================================================================
+ERROR: test_altered_file (test_research_sync.Tests.test_altered_file)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+======================================================================
+ERROR: test_bounded_retries (test_research_sync.Tests.test_bounded_retries)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+======================================================================
+ERROR: test_corrupt_queue_quarantined (test_research_sync.Tests.test_corrupt_queue_quarantined)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+======================================================================
+ERROR: test_dirty_work_preserved (test_research_sync.Tests.test_dirty_work_preserved)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+======================================================================
+ERROR: test_disk_full_retains_queue (test_research_sync.Tests.test_disk_full_retains_queue)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+======================================================================
+ERROR: test_dry_run (test_research_sync.Tests.test_dry_run)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+======================================================================
+ERROR: test_duplicate (test_research_sync.Tests.test_duplicate)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+======================================================================
+ERROR: test_empty_no_network (test_research_sync.Tests.test_empty_no_network)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+======================================================================
+ERROR: test_handoff_bad_markers (test_research_sync.Tests.test_handoff_bad_markers)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+======================================================================
+ERROR: test_historical_revision (test_research_sync.Tests.test_historical_revision)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+======================================================================
+ERROR: test_immutable_conflict (test_research_sync.Tests.test_immutable_conflict)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+======================================================================
+ERROR: test_interruption_after_commit (test_research_sync.Tests.test_interruption_after_commit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+======================================================================
+ERROR: test_interruption_during_files (test_research_sync.Tests.test_interruption_during_files)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+======================================================================
+ERROR: test_lock_concurrent_cli (test_research_sync.Tests.test_lock_concurrent_cli)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+======================================================================
+ERROR: test_network_auth_unavailable (test_research_sync.Tests.test_network_auth_unavailable)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+======================================================================
+ERROR: test_normal_receipt_and_handoff (test_research_sync.Tests.test_normal_receipt_and_handoff)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+======================================================================
+ERROR: test_prohibited_audio (test_research_sync.Tests.test_prohibited_audio)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+======================================================================
+ERROR: test_prohibited_npz (test_research_sync.Tests.test_prohibited_npz)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+======================================================================
+ERROR: test_public_destination (test_research_sync.Tests.test_public_destination)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+======================================================================
+ERROR: test_remote_advancement (test_research_sync.Tests.test_remote_advancement)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+======================================================================
+ERROR: test_secret (test_research_sync.Tests.test_secret)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+======================================================================
+ERROR: test_symlink (test_research_sync.Tests.test_symlink)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+======================================================================
+ERROR: test_traversal (test_research_sync.Tests.test_traversal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+======================================================================
+ERROR: test_unlisted (test_research_sync.Tests.test_unlisted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+======================================================================
+ERROR: test_wrong_branch (test_research_sync.Tests.test_wrong_branch)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+======================================================================
+ERROR: test_wrong_identity (test_research_sync.Tests.test_wrong_identity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+======================================================================
+ERROR: test_wrong_remote (test_research_sync.Tests.test_wrong_remote)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/test_research_sync.py", line 11, in setUp
+    self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/kaotickj/Documents/Codex/2026-11-25/referenced-chatgpt-conversation-this-is-an-2/work/academic/tools/research-sync/research_sync.py", line 107, in __init__
+    if any((p/'.git').exists() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research_sync.Reject: outbox inside repository
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.719s
+
+FAILED (errors=27)

@@ -50,3 +50,9 @@ Service source and 31 synthetic acceptance tests added under `tools/research-syn
 Latest immutable submission: `voice-studio--RECOVERED-CONTROLS-ARCHIVES-1--1`.
 Machine-readable records: `research-sync-index/`. Remote receipts are maintained in the private local service state. Application-leg status is recorded separately in each manifest.
 <!-- research-sync:end -->
+
+## Durable execution checkpoint — 2026-11-25
+
+40 research packages remotely verified at this checkpoint. See `supplementary-material/research-sync-checkpoint-20261125/` for receipts, 52-row Broadcast reconciliation, file inventories, test failures and passing tests, and exact resume instructions. Work remains in progress. Timer installed but not yet enabled. External mounted-backup discovery still running; protected 32G4 outputs/labels excluded. Application workflow branches verified; active integration remains pending. Speak As includes Chatterbox direct audio conversion, separately from Seed-VC and IndexTTS transcription/re-synthesis; selective historical source package prepared for next sync. Two original packages quarantined before publication after scope review found unrelated game-repair records; corrected immutable revision 2 imported. No source data removed, no inference launched, active worktrees preserved.
+
+Requested funding configuration copied unchanged from Python-Music-Player `.github/FUNDING.yml`, source Git blob `360f7de2729665232bd9458affbeb474754400d6`, SHA-256 `49cc612f21ce9e3b44faafe886b71c57f8b58c8f1a75c3f22b664adf4f751614`.

@@ -15,3 +15,5 @@
 - No application repository modified; no historical evidence imported and no background service installed.
 
 - 2026-11-25: Implement private Research Sync CLI, transactional queue, identity validation and 31 synthetic tests. AI-assisted implementation; scientific conclusions unchanged. Live verification pending.
+
+- 2026-11-25: Durable research-sync checkpoint: 40 verified packages, 52-row reconciliation, private provenance inventory, Chatterbox Speak As source recovery, source funding configuration. Harden remote-current-tree verification and refuse root. Final deployment and external-storage completeness pending.
