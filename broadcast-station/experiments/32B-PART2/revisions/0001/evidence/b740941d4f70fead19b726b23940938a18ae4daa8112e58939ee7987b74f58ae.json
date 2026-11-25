@@ -1,0 +1,87 @@
+{
+  "id": "R046",
+  "prediction": "vocal_candidate",
+  "yamnet_full": {
+    "duration": 154.26225,
+    "windows": 322,
+    "positive_windows": 3,
+    "longest_positive_run": 1,
+    "maximum_speech": 0.5,
+    "maximum_singing": 0.19921875,
+    "vocal_detected": false
+  },
+  "yamnet_stem": {
+    "duration": 154.26225,
+    "windows": 322,
+    "positive_windows": 13,
+    "longest_positive_run": 3,
+    "maximum_speech": 0.80078125,
+    "maximum_singing": 0.19921875,
+    "vocal_detected": true
+  },
+  "cohere_full": {
+    "mode": "full",
+    "audio_sha256": "acafb4feabf0572019fd7d72736b3c87e3391a1f6d0aad4436331e0cea25c2c2",
+    "attempt_directory": "/home/kaotickj/instrumental-validation-exp32/experiment-32b/R046/full-grt73zho",
+    "returncode": 0,
+    "thermal": {
+      "peak_gpu_c": 72.0,
+      "events": [],
+      "wall_seconds": 8.263649599000928,
+      "returncode": 0,
+      "sensors": [
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp1_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp2_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp3_input"
+      ]
+    },
+    "status": "completed",
+    "text": "When far from the land that I am proud to call my own, I repine till the heart of me is torn, and I dream of the past and the happiness I've known, while my soul seems to whisper o'er and o'er. Tell me when a shark. I again see your land. There is no other, but I know that I am longing for my home, my son, my land, for my heart, my love, my loved ones. Where else could you meet with a welcome half so sweet? Though it is poor and disheartened, you come home. Here a friend is a friend, and he will be to the end. So forever I'm singing as I roam. Tell me when a shudder. I again see our land. There is no other, but I know the task to bear. I am longing for my home, my sovereign land, for my heart, my hope, my loved ones.",
+    "raw_result": {
+      "audio_secs": 154.26225,
+      "best_ms": 7092,
+      "bound_backend": "Vulkan0",
+      "load_ms": 748,
+      "model": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+      "requested_device": "settings",
+      "rtf": 21.751586294416246,
+      "text": "When far from the land that I am proud to call my own, I repine till the heart of me is torn, and I dream of the past and the happiness I've known, while my soul seems to whisper o'er and o'er. Tell me when a shark. I again see your land. There is no other, but I know that I am longing for my home, my son, my land, for my heart, my love, my loved ones. Where else could you meet with a welcome half so sweet? Though it is poor and disheartened, you come home. Here a friend is a friend, and he will be to the end. So forever I'm singing as I roam. Tell me when a shudder. I again see our land. There is no other, but I know the task to bear. I am longing for my home, my sovereign land, for my heart, my hope, my loved ones.",
+      "transcribe_ms": [
+        7092
+      ]
+    }
+  },
+  "cohere_stem": {
+    "mode": "stem",
+    "audio_sha256": "f7b044ae180b513c9de555050797fc8c12d5cc43671448d7b5022882fb7d4846",
+    "attempt_directory": "/home/kaotickj/instrumental-validation-exp32/experiment-32b/R046/stem-hobxoejb",
+    "returncode": 0,
+    "thermal": {
+      "peak_gpu_c": 72.0,
+      "events": [],
+      "wall_seconds": 7.76455236999027,
+      "returncode": 0,
+      "sensors": [
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp1_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp2_input",
+        "/sys/devices/pci0000:00/0000:00:03.1/0000:2b:00.0/0000:2c:00.0/0000:2d:00.0/hwmon/hwmon0/temp3_input"
+      ]
+    },
+    "status": "completed",
+    "text": "When far from the land that I am proud to call my own, I repine till the heart of me is torn, and I dream of the past and the happiness I've known, while my soul seems to whisper. There is no other, but I know that I am longing for my home, my land, for my heart, my loved ones. Could you meet with a welcome half so sweet? Though tis poor and disheartened, you come home. Here a friend is a friend, and he will be to the end. So forever I'm singing as I roam. I again see our land. There is no other, but I know the path to bear. I am longing for my home, my land, for my heart, my hope, my loved ones.",
+    "raw_result": {
+      "audio_secs": 154.26225,
+      "best_ms": 6636,
+      "bound_backend": "Vulkan0",
+      "load_ms": 745,
+      "model": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+      "requested_device": "settings",
+      "rtf": 23.24627034358047,
+      "text": "When far from the land that I am proud to call my own, I repine till the heart of me is torn, and I dream of the past and the happiness I've known, while my soul seems to whisper. There is no other, but I know that I am longing for my home, my land, for my heart, my loved ones. Could you meet with a welcome half so sweet? Though tis poor and disheartened, you come home. Here a friend is a friend, and he will be to the end. So forever I'm singing as I roam. I again see our land. There is no other, but I know the path to bear. I am longing for my home, my land, for my heart, my hope, my loved ones.",
+      "transcribe_ms": [
+        6636
+      ]
+    }
+  },
+  "transcript_similarity": 0.8951048951048951
+}
