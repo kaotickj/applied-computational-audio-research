@@ -1,0 +1,312 @@
+{
+  "model": "/srv/ai/models/transcription/qwen3-asr-1.7b",
+  "vocabulary": "Fallout, Commonwealth, Goodneighbor, Nuka-Cola, Red Rocket, Diamond City, Codsworth, Brahmin, Deathclaw, Deathclaws, ghoul, ghouls, radstorm, radstorms, Geiger, Minutemen, Preston Garvey, Magnolia, Hancock, Cambridge, Vault-Tec, Pip-Boy, Brotherhood of Steel, Mr. Handy, super mutants, bottlecaps, Wonderglue, Mirelurk, Radroach, Vertibird, Dogmeat, Sanctuary Hills, Institute, raiders.",
+  "temperature_limit_c": 105.0,
+  "previous_benchmark": "/home/kaotickj/qwen-expanded-benchmark-v1q40_0s/report.json",
+  "planned_jobs": 20,
+  "reference_is_verified_performance": false,
+  "summary": {
+    "A_baseline": {
+      "statuses": {
+        "completed": 2,
+        "safety_stop": 1
+      },
+      "vocal_completed": 2,
+      "vocal_expected": 3,
+      "reference_words": 671,
+      "substitutions": 79,
+      "deletions": 10,
+      "insertions": 18,
+      "word_accuracy": 0.8405365126676603,
+      "instrumentals_completed": 0,
+      "instrumentals_expected": 2,
+      "instrumentals_empty": 0,
+      "instrumental_generated_words": 0
+    },
+    "B_english": {
+      "statuses": {
+        "completed": 2
+      },
+      "vocal_completed": 2,
+      "vocal_expected": 3,
+      "reference_words": 671,
+      "substitutions": 79,
+      "deletions": 11,
+      "insertions": 18,
+      "word_accuracy": 0.8390461997019374,
+      "instrumentals_completed": 0,
+      "instrumentals_expected": 2,
+      "instrumentals_empty": 0,
+      "instrumental_generated_words": 0
+    },
+    "C_context": {
+      "statuses": {
+        "completed": 2
+      },
+      "vocal_completed": 2,
+      "vocal_expected": 3,
+      "reference_words": 671,
+      "substitutions": 77,
+      "deletions": 11,
+      "insertions": 18,
+      "word_accuracy": 0.842026825633383,
+      "instrumentals_completed": 0,
+      "instrumentals_expected": 2,
+      "instrumentals_empty": 0,
+      "instrumental_generated_words": 0
+    },
+    "D_combined": {
+      "statuses": {
+        "completed": 2
+      },
+      "vocal_completed": 2,
+      "vocal_expected": 3,
+      "reference_words": 671,
+      "substitutions": 78,
+      "deletions": 10,
+      "insertions": 18,
+      "word_accuracy": 0.842026825633383,
+      "instrumentals_completed": 0,
+      "instrumentals_expected": 2,
+      "instrumentals_empty": 0,
+      "instrumental_generated_words": 0
+    }
+  },
+  "results": [
+    {
+      "job": 1,
+      "title": "Nuka-Cola Woman",
+      "configuration": "A_baseline",
+      "classification": "vocal",
+      "reference": "she's got red hair she's got a bottle in her hand she's got red hair and a bottle in her hand she drinks nuka cola like a woman drinks a man she's my nuka cola woman sweetest thing i've ever known she'll steal your heart and your bottlecaps then she'll leave you all alone quantum in her handbag cherry on her lips when she starts talking trouble better watch those fingertips she's got a smile like sunshine and a temper like a storm when that woman says she loves you you'd better check your armor for holes she's my nuka cola woman sweetest thing i've ever known she'll steal your heart and your bottlecaps then she'll leave you all alone i asked her where she's going she said anywhere but here i said can i come with you she said buy me another beer i said baby i got three caps she said well that ain't enough i said darlin you're expensive she said honey that's my charm she's got a bottle in her left hand a switchblade in the right she'll kiss you in the morning then rob you by midnight she's my nuka cola woman sweetest thing i've ever known she'll steal your heart and your bottlecaps then she'll leave you all alone i woke up in an alley with a headache and a note it said thanks for all the bottlecaps baby and something about my coat i don't know where she came from i don't know where she went but every time i hear that nuka cola jingle i remember every cap i spent she's my nuka cola woman sweetest thing i've ever known she'll steal your heart and your bottlecaps then she'll leave you all alone yeah she's my nuka cola woman and i still owe her a beer",
+      "status": "completed",
+      "peak_gpu_c": 104.0,
+      "returncode": 0,
+      "transcript": "She got a red head, she got a bottle in her hand. She got a red head and a bottle in her hand. She drinks nuka cola like a woman drinks a man. She's my nuka cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. Juana in her handbag, cherry on her lips. When she starts talking trouble, better watch those finger tips. She got a smile like sunshine and a temper like a stone. When that woman says she loves you, you better check your armor for holes. She's my nuka cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. I asked where she's going, she said anywhere but here. I said can I come with you? She said buy me another beer. I said baby I got three caps, she said well that ain't enough. I said darling you're expensive, she said honey that's my charm. She got a bottle in the left hand, sweet splend in the right. She'll kiss you in the morning and rob you by midnight. She's my nuka cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. I woke up in the alley with a headache and a nose. They said thanks for all the bottle caps, baby, something by my coat. I don't know where she came from, I don't know where she went. But every time I hear that nuka cola jingle, I remember every cap I spent. She's my nuka cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. Yeah, she's my nuka cola woman. And I still have a beer.",
+      "runtime": {
+        "text": "She got a red head, she got a bottle in her hand. She got a red head and a bottle in her hand. She drinks nuka cola like a woman drinks a man. She's my nuka cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. Juana in her handbag, cherry on her lips. When she starts talking trouble, better watch those finger tips. She got a smile like sunshine and a temper like a stone. When that woman says she loves you, you better check your armor for holes. She's my nuka cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. I asked where she's going, she said anywhere but here. I said can I come with you? She said buy me another beer. I said baby I got three caps, she said well that ain't enough. I said darling you're expensive, she said honey that's my charm. She got a bottle in the left hand, sweet splend in the right. She'll kiss you in the morning and rob you by midnight. She's my nuka cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. I woke up in the alley with a headache and a nose. They said thanks for all the bottle caps, baby, something by my coat. I don't know where she came from, I don't know where she went. But every time I hear that nuka cola jingle, I remember every cap I spent. She's my nuka cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. Yeah, she's my nuka cola woman. And I still have a beer.",
+        "language": "English",
+        "device": "AMD Radeon Graphics",
+        "dtype": "torch.bfloat16",
+        "torch": "2.10.0+rocm7.1"
+      },
+      "metrics": {
+        "reference_words": 304,
+        "hypothesis_words": 309,
+        "substitutions": 32,
+        "deletions": 2,
+        "insertions": 7,
+        "total_errors": 41,
+        "word_accuracy": 0.8651315789473684
+      },
+      "elapsed_seconds": 201.236
+    },
+    {
+      "job": 2,
+      "title": "Nuka-Cola Woman",
+      "configuration": "B_english",
+      "classification": "vocal",
+      "reference": "she's got red hair she's got a bottle in her hand she's got red hair and a bottle in her hand she drinks nuka cola like a woman drinks a man she's my nuka cola woman sweetest thing i've ever known she'll steal your heart and your bottlecaps then she'll leave you all alone quantum in her handbag cherry on her lips when she starts talking trouble better watch those fingertips she's got a smile like sunshine and a temper like a storm when that woman says she loves you you'd better check your armor for holes she's my nuka cola woman sweetest thing i've ever known she'll steal your heart and your bottlecaps then she'll leave you all alone i asked her where she's going she said anywhere but here i said can i come with you she said buy me another beer i said baby i got three caps she said well that ain't enough i said darlin you're expensive she said honey that's my charm she's got a bottle in her left hand a switchblade in the right she'll kiss you in the morning then rob you by midnight she's my nuka cola woman sweetest thing i've ever known she'll steal your heart and your bottlecaps then she'll leave you all alone i woke up in an alley with a headache and a note it said thanks for all the bottlecaps baby and something about my coat i don't know where she came from i don't know where she went but every time i hear that nuka cola jingle i remember every cap i spent she's my nuka cola woman sweetest thing i've ever known she'll steal your heart and your bottlecaps then she'll leave you all alone yeah she's my nuka cola woman and i still owe her a beer",
+      "status": "completed",
+      "peak_gpu_c": 95.0,
+      "returncode": 0,
+      "transcript": "She got a red head, she got a bottle in her hand.She got a red head and a bottle in her hand.She drinks nuka cola like a woman drinks a man.She's my nuka cola woman, sweetest thing I ever known.She'll steal your heart and your bottle caps, then she'll leave you all alone.Water in her handbag, cherry on her lips.When she starts talking trouble, better watch those finger tips.She got a smile like sunshine and a temper like a stone.When that woman says she loves you, you better check your armor first.She's my nuka cola woman, sweetest thing I ever known.She'll steal your heart and your bottle caps, then she'll leave you all alone.I asked where she's going, she said anywhere but here.I said can I come with you, she said buy me another beer.I said baby I got three caps, she said well that ain't enough.I said darling you're expensive, she said honey that's my charm.She got a bottle in the left hand, sweet splend in the right.She'll kiss you in the morning and rob you by midnight.She's my nuka cola woman, sweetest thing I ever known.She'll steal your heart and your bottle caps, then she'll leave you all alone.I woke up in the alley with a headache and a nose.It said thanks for all the bottle caps, baby something about my coat.I don't know where she came from, I don't know where she went.But every time I hear that nuka cola jingle, I remember every cap I spent.She's my nuka cola woman, sweetest thing I ever known.She'll steal your heart and your bottle caps, then she'll leave you all alone.Yeah, she's my nuka cola woman.And I still have a beer.",
+      "runtime": {
+        "text": "She got a red head, she got a bottle in her hand.She got a red head and a bottle in her hand.She drinks nuka cola like a woman drinks a man.She's my nuka cola woman, sweetest thing I ever known.She'll steal your heart and your bottle caps, then she'll leave you all alone.Water in her handbag, cherry on her lips.When she starts talking trouble, better watch those finger tips.She got a smile like sunshine and a temper like a stone.When that woman says she loves you, you better check your armor first.She's my nuka cola woman, sweetest thing I ever known.She'll steal your heart and your bottle caps, then she'll leave you all alone.I asked where she's going, she said anywhere but here.I said can I come with you, she said buy me another beer.I said baby I got three caps, she said well that ain't enough.I said darling you're expensive, she said honey that's my charm.She got a bottle in the left hand, sweet splend in the right.She'll kiss you in the morning and rob you by midnight.She's my nuka cola woman, sweetest thing I ever known.She'll steal your heart and your bottle caps, then she'll leave you all alone.I woke up in the alley with a headache and a nose.It said thanks for all the bottle caps, baby something about my coat.I don't know where she came from, I don't know where she went.But every time I hear that nuka cola jingle, I remember every cap I spent.She's my nuka cola woman, sweetest thing I ever known.She'll steal your heart and your bottle caps, then she'll leave you all alone.Yeah, she's my nuka cola woman.And I still have a beer.",
+        "language": "English",
+        "device": "AMD Radeon Graphics",
+        "dtype": "torch.bfloat16",
+        "torch": "2.10.0+rocm7.1"
+      },
+      "metrics": {
+        "reference_words": 304,
+        "hypothesis_words": 308,
+        "substitutions": 31,
+        "deletions": 3,
+        "insertions": 7,
+        "total_errors": 41,
+        "word_accuracy": 0.8651315789473684
+      },
+      "elapsed_seconds": 49.588
+    },
+    {
+      "job": 3,
+      "title": "Nuka-Cola Woman",
+      "configuration": "C_context",
+      "classification": "vocal",
+      "reference": "she's got red hair she's got a bottle in her hand she's got red hair and a bottle in her hand she drinks nuka cola like a woman drinks a man she's my nuka cola woman sweetest thing i've ever known she'll steal your heart and your bottlecaps then she'll leave you all alone quantum in her handbag cherry on her lips when she starts talking trouble better watch those fingertips she's got a smile like sunshine and a temper like a storm when that woman says she loves you you'd better check your armor for holes she's my nuka cola woman sweetest thing i've ever known she'll steal your heart and your bottlecaps then she'll leave you all alone i asked her where she's going she said anywhere but here i said can i come with you she said buy me another beer i said baby i got three caps she said well that ain't enough i said darlin you're expensive she said honey that's my charm she's got a bottle in her left hand a switchblade in the right she'll kiss you in the morning then rob you by midnight she's my nuka cola woman sweetest thing i've ever known she'll steal your heart and your bottlecaps then she'll leave you all alone i woke up in an alley with a headache and a note it said thanks for all the bottlecaps baby and something about my coat i don't know where she came from i don't know where she went but every time i hear that nuka cola jingle i remember every cap i spent she's my nuka cola woman sweetest thing i've ever known she'll steal your heart and your bottlecaps then she'll leave you all alone yeah she's my nuka cola woman and i still owe her a beer",
+      "status": "completed",
+      "peak_gpu_c": 94.0,
+      "returncode": 0,
+      "transcript": "She got a red head, she got a bottle in her hand.She got a red head and a bottle in her hand.She drinks Nuka-Cola like a woman drinks a man.She's my Nuka-Cola woman, sweetest thing I ever known.She'll steal your heart and your bottle caps, then she'll leave you all alone.Quarter in her handbag, cherry on her lips.When she starts talking trouble, better watch those finger tips.She got a smile like sunshine and a temper like a storm.When that woman says she loves you, you better check your armor first.She's my Nuka-Cola woman, sweetest thing I ever known.She'll steal your heart and your bottle caps, then she'll leave you all alone.I asked where she's going, she said anywhere but here.I said can I come with you, she said buy me another beer.I said baby I got three caps, she said well that ain't enough.I said darling you're expensive, she said honey that's my charm.She got a bottle in the left hand, sweet splend in the right.She'll kiss you in the morning and rob you by midnight.She's my Nuka-Cola woman, sweetest thing I ever known.She'll steal your heart and your bottle caps, then she'll leave you all alone.I woke up in the alley with a headache and a nose.It said thanks for all the bottle caps, baby something about my coat.I don't know where she came from, I don't know where she went.But every time I hear that Nuka-Cola jingle, I remember every cap I spent.She's my Nuka-Cola woman, sweetest thing I ever known.She'll steal your heart and your bottle caps, then she'll leave you all alone.Yeah, she's my Nuka-Cola woman.And I still have a beer.",
+      "runtime": {
+        "text": "She got a red head, she got a bottle in her hand.She got a red head and a bottle in her hand.She drinks Nuka-Cola like a woman drinks a man.She's my Nuka-Cola woman, sweetest thing I ever known.She'll steal your heart and your bottle caps, then she'll leave you all alone.Quarter in her handbag, cherry on her lips.When she starts talking trouble, better watch those finger tips.She got a smile like sunshine and a temper like a storm.When that woman says she loves you, you better check your armor first.She's my Nuka-Cola woman, sweetest thing I ever known.She'll steal your heart and your bottle caps, then she'll leave you all alone.I asked where she's going, she said anywhere but here.I said can I come with you, she said buy me another beer.I said baby I got three caps, she said well that ain't enough.I said darling you're expensive, she said honey that's my charm.She got a bottle in the left hand, sweet splend in the right.She'll kiss you in the morning and rob you by midnight.She's my Nuka-Cola woman, sweetest thing I ever known.She'll steal your heart and your bottle caps, then she'll leave you all alone.I woke up in the alley with a headache and a nose.It said thanks for all the bottle caps, baby something about my coat.I don't know where she came from, I don't know where she went.But every time I hear that Nuka-Cola jingle, I remember every cap I spent.She's my Nuka-Cola woman, sweetest thing I ever known.She'll steal your heart and your bottle caps, then she'll leave you all alone.Yeah, she's my Nuka-Cola woman.And I still have a beer.",
+        "language": "English",
+        "device": "AMD Radeon Graphics",
+        "dtype": "torch.bfloat16",
+        "torch": "2.10.0+rocm7.1"
+      },
+      "metrics": {
+        "reference_words": 304,
+        "hypothesis_words": 308,
+        "substitutions": 30,
+        "deletions": 3,
+        "insertions": 7,
+        "total_errors": 40,
+        "word_accuracy": 0.868421052631579
+      },
+      "elapsed_seconds": 50.587
+    },
+    {
+      "job": 4,
+      "title": "Nuka-Cola Woman",
+      "configuration": "D_combined",
+      "classification": "vocal",
+      "reference": "she's got red hair she's got a bottle in her hand she's got red hair and a bottle in her hand she drinks nuka cola like a woman drinks a man she's my nuka cola woman sweetest thing i've ever known she'll steal your heart and your bottlecaps then she'll leave you all alone quantum in her handbag cherry on her lips when she starts talking trouble better watch those fingertips she's got a smile like sunshine and a temper like a storm when that woman says she loves you you'd better check your armor for holes she's my nuka cola woman sweetest thing i've ever known she'll steal your heart and your bottlecaps then she'll leave you all alone i asked her where she's going she said anywhere but here i said can i come with you she said buy me another beer i said baby i got three caps she said well that ain't enough i said darlin you're expensive she said honey that's my charm she's got a bottle in her left hand a switchblade in the right she'll kiss you in the morning then rob you by midnight she's my nuka cola woman sweetest thing i've ever known she'll steal your heart and your bottlecaps then she'll leave you all alone i woke up in an alley with a headache and a note it said thanks for all the bottlecaps baby and something about my coat i don't know where she came from i don't know where she went but every time i hear that nuka cola jingle i remember every cap i spent she's my nuka cola woman sweetest thing i've ever known she'll steal your heart and your bottlecaps then she'll leave you all alone yeah she's my nuka cola woman and i still owe her a beer",
+      "status": "completed",
+      "peak_gpu_c": 93.0,
+      "returncode": 0,
+      "transcript": "She got a red head, she got a bottle in her hand. She got a red head and a bottle in her hand. She drinks Nuka-Cola like a woman drinks a man. She's my Nuka-Cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. Water in her handbag, cherry on her lips. When she starts talking trouble, better watch those finger tips. She got a smile like sunshine and a temper like a storm. When that woman says she loves you, you better check your armor for holes. She's my Nuka-Cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. I asked where she's going. She said anywhere but here. I said can I come with you? She said buy me another beer. I said baby I got three caps. She said well that ain't enough. I said darling you're expensive. She said honey that's my charm. She got a bottle in the left hand, sweet splend in the right. She'll kiss you in the morning and rob you by midnight. She's my Nuka-Cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. I woke up in the alley with a headache and a nose. They said thanks for all the bottle caps, baby. Something about my coat. I don't know where she came from. I don't know where she went. But every time I hear that Nuka-Cola jingle, I remember every cap I spent. She's my Nuka-Cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. Yeah, she's my Nuka-Cola woman. And I still wear a beard.",
+      "runtime": {
+        "text": "She got a red head, she got a bottle in her hand. She got a red head and a bottle in her hand. She drinks Nuka-Cola like a woman drinks a man. She's my Nuka-Cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. Water in her handbag, cherry on her lips. When she starts talking trouble, better watch those finger tips. She got a smile like sunshine and a temper like a storm. When that woman says she loves you, you better check your armor for holes. She's my Nuka-Cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. I asked where she's going. She said anywhere but here. I said can I come with you? She said buy me another beer. I said baby I got three caps. She said well that ain't enough. I said darling you're expensive. She said honey that's my charm. She got a bottle in the left hand, sweet splend in the right. She'll kiss you in the morning and rob you by midnight. She's my Nuka-Cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. I woke up in the alley with a headache and a nose. They said thanks for all the bottle caps, baby. Something about my coat. I don't know where she came from. I don't know where she went. But every time I hear that Nuka-Cola jingle, I remember every cap I spent. She's my Nuka-Cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. Yeah, she's my Nuka-Cola woman. And I still wear a beard.",
+        "language": "English",
+        "device": "AMD Radeon Graphics",
+        "dtype": "torch.bfloat16",
+        "torch": "2.10.0+rocm7.1"
+      },
+      "metrics": {
+        "reference_words": 304,
+        "hypothesis_words": 309,
+        "substitutions": 31,
+        "deletions": 2,
+        "insertions": 7,
+        "total_errors": 40,
+        "word_accuracy": 0.868421052631579
+      },
+      "elapsed_seconds": 53.59
+    },
+    {
+      "job": 5,
+      "title": "Red Rocket Whiskey",
+      "configuration": "A_baseline",
+      "classification": "vocal",
+      "reference": "i woke up in a tin roof shack with a bottle and a broken map the sun came up like a shaved down blade on a junkyard world that never got saved my boots got dust in every seam my last good luck was a fever dream i found your name on a dented wall right past the hole where the old towers fall and i been walking that dead rail line with a burn in my chest and a bite of time if i call your name will you hear me through all this rust all this ruin all this blue red rocket whiskey burns right down red rocket whiskey keeps me around if the world goes empty i still got this red rocket whiskey and your goodbye kiss i traded caps for a cracked guitar played for a meal in a busted bar raiders laughed with their missing teeth while the radio prayed through the static heat saw a kid with a paper crown ruling over a dead dog town he said mister where do the strong ones go i said son they sink but they shine slow and i been walking that dead rail line with a burn in my chest and a bite of time if i call your name will you hear me through all this rust all this ruin all this blue red rocket whiskey burns right down red rocket whiskey keeps me around if the world goes empty i still got this red rocket whiskey and your goodbye kiss i met a man by a burned out tank said he lost his home and he lost his rank he poured one shot in the dust for the dead then he tipped that bottle and shook his head we don't need crowns we don't need gold just a hot hand friend in the cold cold cold red rocket whiskey burns right down red rocket whiskey keeps me around if the world goes empty i still got this red rocket whiskey and your goodbye kiss red rocket whiskey take my pain red rocket whiskey call my name if the dawn comes empty i'll still exist red rocket whiskey and your goodbye kiss",
+      "status": "completed",
+      "peak_gpu_c": 104.0,
+      "returncode": 0,
+      "transcript": "I woke up in a tin roof shack, with a bottle and a broken back. The sun came up like a shade down black. On a junkyard world that never got saved. My boots got dust in every seam. My leather's good enough for a fever dream. I found your name on a dead wall, right past the hole where the old town's gone. And I've been walking that dead rail with a burn in my chest and a burned out eye. If I call your name, we get mixed through all this rust, all this ruin, all this blue, all this blue. Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes out, I still got this. Red Rocket whiskey and your goodbye kiss. I traded caps for a cracked guitar, played for a meal in a busted bar. Red as red with that missing teeth, while the radio plays to the static key. Saw a kid with a paper crown ruling over dead downtown. He said, \"Mister, where do the strong ones go?\" I said, \"Somebody's sick, but they shot us slow.\" And I've been walking that dead rail with a burn in my chest and a burned out eye. If I call your name, we get mixed through all this rust, all this ruin, all this blue, all this blue. Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes out, I still got this. Red Rocket whiskey and your goodbye kiss. I met a man a burned out town. Said he lost his home and he lost his rain. He poured one shot in the dust for the dead, then he tipped that bottle and shook his head. With all the crowns, with all the gold, just a hard head and a friend in the cold, cold, cold, cold. Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes out, I still got this. Red Rocket whiskey and your goodbye kiss. Red Rocket whiskey take my pain. Red Rocket whiskey call my name. If the dawn comes empty, I still exist. Red Rocket whiskey and your goodbye kiss.",
+      "runtime": {
+        "text": "I woke up in a tin roof shack, with a bottle and a broken back. The sun came up like a shade down black. On a junkyard world that never got saved. My boots got dust in every seam. My leather's good enough for a fever dream. I found your name on a dead wall, right past the hole where the old town's gone. And I've been walking that dead rail with a burn in my chest and a burned out eye. If I call your name, we get mixed through all this rust, all this ruin, all this blue, all this blue. Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes out, I still got this. Red Rocket whiskey and your goodbye kiss. I traded caps for a cracked guitar, played for a meal in a busted bar. Red as red with that missing teeth, while the radio plays to the static key. Saw a kid with a paper crown ruling over dead downtown. He said, \"Mister, where do the strong ones go?\" I said, \"Somebody's sick, but they shot us slow.\" And I've been walking that dead rail with a burn in my chest and a burned out eye. If I call your name, we get mixed through all this rust, all this ruin, all this blue, all this blue. Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes out, I still got this. Red Rocket whiskey and your goodbye kiss. I met a man a burned out town. Said he lost his home and he lost his rain. He poured one shot in the dust for the dead, then he tipped that bottle and shook his head. With all the crowns, with all the gold, just a hard head and a friend in the cold, cold, cold, cold. Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes out, I still got this. Red Rocket whiskey and your goodbye kiss. Red Rocket whiskey take my pain. Red Rocket whiskey call my name. If the dawn comes empty, I still exist. Red Rocket whiskey and your goodbye kiss.",
+        "language": "English",
+        "device": "AMD Radeon Graphics",
+        "dtype": "torch.bfloat16",
+        "torch": "2.10.0+rocm7.1"
+      },
+      "metrics": {
+        "reference_words": 367,
+        "hypothesis_words": 370,
+        "substitutions": 47,
+        "deletions": 8,
+        "insertions": 11,
+        "total_errors": 66,
+        "word_accuracy": 0.8201634877384196
+      },
+      "elapsed_seconds": 206.264
+    },
+    {
+      "job": 6,
+      "title": "Red Rocket Whiskey",
+      "configuration": "B_english",
+      "classification": "vocal",
+      "reference": "i woke up in a tin roof shack with a bottle and a broken map the sun came up like a shaved down blade on a junkyard world that never got saved my boots got dust in every seam my last good luck was a fever dream i found your name on a dented wall right past the hole where the old towers fall and i been walking that dead rail line with a burn in my chest and a bite of time if i call your name will you hear me through all this rust all this ruin all this blue red rocket whiskey burns right down red rocket whiskey keeps me around if the world goes empty i still got this red rocket whiskey and your goodbye kiss i traded caps for a cracked guitar played for a meal in a busted bar raiders laughed with their missing teeth while the radio prayed through the static heat saw a kid with a paper crown ruling over a dead dog town he said mister where do the strong ones go i said son they sink but they shine slow and i been walking that dead rail line with a burn in my chest and a bite of time if i call your name will you hear me through all this rust all this ruin all this blue red rocket whiskey burns right down red rocket whiskey keeps me around if the world goes empty i still got this red rocket whiskey and your goodbye kiss i met a man by a burned out tank said he lost his home and he lost his rank he poured one shot in the dust for the dead then he tipped that bottle and shook his head we don't need crowns we don't need gold just a hot hand friend in the cold cold cold red rocket whiskey burns right down red rocket whiskey keeps me around if the world goes empty i still got this red rocket whiskey and your goodbye kiss red rocket whiskey take my pain red rocket whiskey call my name if the dawn comes empty i'll still exist red rocket whiskey and your goodbye kiss",
+      "status": "completed",
+      "peak_gpu_c": 95.0,
+      "returncode": 0,
+      "transcript": "I woke up in a tin roof shack, with a bottle and a broken back. The sun came up like a shade down black. On a junkyard world that never got saved. My boots got dust in every seam. My leather's good enough for a fever dream. I found your name on a dead wall, right past the hole where the old town's gone. And I've been walking that dead rail with a burn in my chest and a burned out eye. If I call your name, we get mixed through all this rust, all this ruin, all this blue, all this blue. Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes out, I still got this. Red Rocket whiskey and your goodbye kiss. I traded caps for a cracked guitar, played for a meal in a busted bar. Red as red with that missing teeth, while the radio plays to the static key. Saw a kid with a paper crown, ruling over dead downtown. He said, \"Mister, where do the strong ones go?\" I said, \"Somebody's sick, but they shot us slow.\" And I've been walking that dead rail with a burn in my chest and a burned out eye. If I call your name, we get mixed through all this rust, all this ruin, all this blue, all this blue. Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes out, I still got this. Red Rocket whiskey and your goodbye kiss. I met a man a burned out town, said he lost his home and he lost his rain. He poured one shot in the dust for the dead, then he tipped that bottle and shook his head. With all the cracks, with all the gold, just a hard head and a friend in the cold, cold, cold, cold. Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes out, I still got this. Red Rocket whiskey and your goodbye kiss. Red Rocket whiskey take my pain. Red Rocket whiskey call my name. If the dawn comes empty, I still exist. Red Rocket whiskey and your goodbye kiss.",
+      "runtime": {
+        "text": "I woke up in a tin roof shack, with a bottle and a broken back. The sun came up like a shade down black. On a junkyard world that never got saved. My boots got dust in every seam. My leather's good enough for a fever dream. I found your name on a dead wall, right past the hole where the old town's gone. And I've been walking that dead rail with a burn in my chest and a burned out eye. If I call your name, we get mixed through all this rust, all this ruin, all this blue, all this blue. Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes out, I still got this. Red Rocket whiskey and your goodbye kiss. I traded caps for a cracked guitar, played for a meal in a busted bar. Red as red with that missing teeth, while the radio plays to the static key. Saw a kid with a paper crown, ruling over dead downtown. He said, \"Mister, where do the strong ones go?\" I said, \"Somebody's sick, but they shot us slow.\" And I've been walking that dead rail with a burn in my chest and a burned out eye. If I call your name, we get mixed through all this rust, all this ruin, all this blue, all this blue. Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes out, I still got this. Red Rocket whiskey and your goodbye kiss. I met a man a burned out town, said he lost his home and he lost his rain. He poured one shot in the dust for the dead, then he tipped that bottle and shook his head. With all the cracks, with all the gold, just a hard head and a friend in the cold, cold, cold, cold. Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes out, I still got this. Red Rocket whiskey and your goodbye kiss. Red Rocket whiskey take my pain. Red Rocket whiskey call my name. If the dawn comes empty, I still exist. Red Rocket whiskey and your goodbye kiss.",
+        "language": "English",
+        "device": "AMD Radeon Graphics",
+        "dtype": "torch.bfloat16",
+        "torch": "2.10.0+rocm7.1"
+      },
+      "metrics": {
+        "reference_words": 367,
+        "hypothesis_words": 370,
+        "substitutions": 48,
+        "deletions": 8,
+        "insertions": 11,
+        "total_errors": 67,
+        "word_accuracy": 0.8174386920980926
+      },
+      "elapsed_seconds": 59.619
+    },
+    {
+      "job": 7,
+      "title": "Red Rocket Whiskey",
+      "configuration": "C_context",
+      "classification": "vocal",
+      "reference": "i woke up in a tin roof shack with a bottle and a broken map the sun came up like a shaved down blade on a junkyard world that never got saved my boots got dust in every seam my last good luck was a fever dream i found your name on a dented wall right past the hole where the old towers fall and i been walking that dead rail line with a burn in my chest and a bite of time if i call your name will you hear me through all this rust all this ruin all this blue red rocket whiskey burns right down red rocket whiskey keeps me around if the world goes empty i still got this red rocket whiskey and your goodbye kiss i traded caps for a cracked guitar played for a meal in a busted bar raiders laughed with their missing teeth while the radio prayed through the static heat saw a kid with a paper crown ruling over a dead dog town he said mister where do the strong ones go i said son they sink but they shine slow and i been walking that dead rail line with a burn in my chest and a bite of time if i call your name will you hear me through all this rust all this ruin all this blue red rocket whiskey burns right down red rocket whiskey keeps me around if the world goes empty i still got this red rocket whiskey and your goodbye kiss i met a man by a burned out tank said he lost his home and he lost his rank he poured one shot in the dust for the dead then he tipped that bottle and shook his head we don't need crowns we don't need gold just a hot hand friend in the cold cold cold red rocket whiskey burns right down red rocket whiskey keeps me around if the world goes empty i still got this red rocket whiskey and your goodbye kiss red rocket whiskey take my pain red rocket whiskey call my name if the dawn comes empty i'll still exist red rocket whiskey and your goodbye kiss",
+      "status": "completed",
+      "peak_gpu_c": 95.0,
+      "returncode": 0,
+      "transcript": "I woke up in a tin roof shack, with a bottle and a broken map. The sun came up like a shade down blade. On a junkyard world that never got saved. My boots got dust in every seam. My leather's good enough for a fever dream. I found your name on a dead wall, right past the hole where the old town's gone. And I've been walking that dead rail with a burn in my chest and a burned out town. If I call your name, we get mixed through all this rust, all this ruin, all this blue, all this blue. Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes out, I still got this. Red Rocket whiskey and your goodbye kiss. I traded caps for a cracked guitar, played for a meal in a busted bar. Red as red with that missing teeth, while the radio plays to the static key. Saw a kid with a paper crown, ruling over dead downtown. He said, \"Mr. Red, do the strong ones go out?\" I said, \"Sorry, but they shot us.\" And I've been walking that dead rail line with a burn in my chest and a burned out town. If I call your name, we get mixed through all this rust, all this ruin, all this blue, all this blue. Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes out, I still got this. Red Rocket whiskey and your goodbye kiss. I met a man a burned out town. Said he lost his home and he lost his rain. He poured one shot in the dust for the dead, then he tipped that bottle and shook his head. With all the crowns, with all the gold, just a hard head and a friend in the cold, cold, cold, cold. Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes out, I still got this. Red Rocket whiskey and your goodbye kiss. Red Rocket whiskey take my pain. Red Rocket whiskey call my name. If the dawn comes empty, I still exist. Red Rocket whiskey and your goodbye kiss.",
+      "runtime": {
+        "text": "I woke up in a tin roof shack, with a bottle and a broken map. The sun came up like a shade down blade. On a junkyard world that never got saved. My boots got dust in every seam. My leather's good enough for a fever dream. I found your name on a dead wall, right past the hole where the old town's gone. And I've been walking that dead rail with a burn in my chest and a burned out town. If I call your name, we get mixed through all this rust, all this ruin, all this blue, all this blue. Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes out, I still got this. Red Rocket whiskey and your goodbye kiss. I traded caps for a cracked guitar, played for a meal in a busted bar. Red as red with that missing teeth, while the radio plays to the static key. Saw a kid with a paper crown, ruling over dead downtown. He said, \"Mr. Red, do the strong ones go out?\" I said, \"Sorry, but they shot us.\" And I've been walking that dead rail line with a burn in my chest and a burned out town. If I call your name, we get mixed through all this rust, all this ruin, all this blue, all this blue. Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes out, I still got this. Red Rocket whiskey and your goodbye kiss. I met a man a burned out town. Said he lost his home and he lost his rain. He poured one shot in the dust for the dead, then he tipped that bottle and shook his head. With all the crowns, with all the gold, just a hard head and a friend in the cold, cold, cold, cold. Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes out, I still got this. Red Rocket whiskey and your goodbye kiss. Red Rocket whiskey take my pain. Red Rocket whiskey call my name. If the dawn comes empty, I still exist. Red Rocket whiskey and your goodbye kiss.",
+        "language": "English",
+        "device": "AMD Radeon Graphics",
+        "dtype": "torch.bfloat16",
+        "torch": "2.10.0+rocm7.1"
+      },
+      "metrics": {
+        "reference_words": 367,
+        "hypothesis_words": 370,
+        "substitutions": 47,
+        "deletions": 8,
+        "insertions": 11,
+        "total_errors": 66,
+        "word_accuracy": 0.8201634877384196
+      },
+      "elapsed_seconds": 60.614
+    },
+    {
+      "job": 8,
+      "title": "Red Rocket Whiskey",
+      "configuration": "D_combined",
+      "classification": "vocal",
+      "reference": "i woke up in a tin roof shack with a bottle and a broken map the sun came up like a shaved down blade on a junkyard world that never got saved my boots got dust in every seam my last good luck was a fever dream i found your name on a dented wall right past the hole where the old towers fall and i been walking that dead rail line with a burn in my chest and a bite of time if i call your name will you hear me through all this rust all this ruin all this blue red rocket whiskey burns right down red rocket whiskey keeps me around if the world goes empty i still got this red rocket whiskey and your goodbye kiss i traded caps for a cracked guitar played for a meal in a busted bar raiders laughed with their missing teeth while the radio prayed through the static heat saw a kid with a paper crown ruling over a dead dog town he said mister where do the strong ones go i said son they sink but they shine slow and i been walking that dead rail line with a burn in my chest and a bite of time if i call your name will you hear me through all this rust all this ruin all this blue red rocket whiskey burns right down red rocket whiskey keeps me around if the world goes empty i still got this red rocket whiskey and your goodbye kiss i met a man by a burned out tank said he lost his home and he lost his rank he poured one shot in the dust for the dead then he tipped that bottle and shook his head we don't need crowns we don't need gold just a hot hand friend in the cold cold cold red rocket whiskey burns right down red rocket whiskey keeps me around if the world goes empty i still got this red rocket whiskey and your goodbye kiss red rocket whiskey take my pain red rocket whiskey call my name if the dawn comes empty i'll still exist red rocket whiskey and your goodbye kiss",
+      "status": "completed",
+      "peak_gpu_c": 95.0,
+      "returncode": 0,
+      "transcript": "I woke up in a tin roof shack, with a bottle and a broken map. The sun came up like a shade down blade. On a junkyard world that never got saved. My boots got dust in every seam. My leather's good enough for a fever dream. I found your name on a dead wall, right past the hole where the old town's gone. And I've been walking that dead rail with a burn in my chest and a burned out town. If I call your name, we get mixed through all this rust, all this ruin, all this blue, all this blue. Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes out, I still got this. Red Rocket whiskey and your goodbye kiss. I traded caps for a cracked guitar, played for a meal in a busted bar. Red as red with that missing teeth, while the radio plays to the static key. Saw a kid with a paper crown, ruling over dead downtown. He said, \"Mr. Red, do the strong ones go out?\" I said, \"Sorry, but they shot us.\" And I've been walking that dead rail line with a burn in my chest and a burned out town. If I call your name, we get mixed through all this rust, all this ruin, all this blue, all this blue. Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes out, I still got this. Red Rocket whiskey and your goodbye kiss. I met a man a burned out town. Said he lost his home and he lost his rain. He poured one shot in the dust for the dead, then he tipped that bottle and shook his head. With all the crowns, with all the gold, just a hard head and a friend in the cold, cold, cold, cold. Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes out, I still got this. Red Rocket whiskey and your goodbye kiss. Red Rocket whiskey take my pain. Red Rocket whiskey call my name. If the dawn comes empty, I still exist. Red Rocket whiskey and your goodbye kiss.",
+      "runtime": {
+        "text": "I woke up in a tin roof shack, with a bottle and a broken map. The sun came up like a shade down blade. On a junkyard world that never got saved. My boots got dust in every seam. My leather's good enough for a fever dream. I found your name on a dead wall, right past the hole where the old town's gone. And I've been walking that dead rail with a burn in my chest and a burned out town. If I call your name, we get mixed through all this rust, all this ruin, all this blue, all this blue. Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes out, I still got this. Red Rocket whiskey and your goodbye kiss. I traded caps for a cracked guitar, played for a meal in a busted bar. Red as red with that missing teeth, while the radio plays to the static key. Saw a kid with a paper crown, ruling over dead downtown. He said, \"Mr. Red, do the strong ones go out?\" I said, \"Sorry, but they shot us.\" And I've been walking that dead rail line with a burn in my chest and a burned out town. If I call your name, we get mixed through all this rust, all this ruin, all this blue, all this blue. Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes out, I still got this. Red Rocket whiskey and your goodbye kiss. I met a man a burned out town. Said he lost his home and he lost his rain. He poured one shot in the dust for the dead, then he tipped that bottle and shook his head. With all the crowns, with all the gold, just a hard head and a friend in the cold, cold, cold, cold. Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes out, I still got this. Red Rocket whiskey and your goodbye kiss. Red Rocket whiskey take my pain. Red Rocket whiskey call my name. If the dawn comes empty, I still exist. Red Rocket whiskey and your goodbye kiss.",
+        "language": "English",
+        "device": "AMD Radeon Graphics",
+        "dtype": "torch.bfloat16",
+        "torch": "2.10.0+rocm7.1"
+      },
+      "metrics": {
+        "reference_words": 367,
+        "hypothesis_words": 370,
+        "substitutions": 47,
+        "deletions": 8,
+        "insertions": 11,
+        "total_errors": 66,
+        "word_accuracy": 0.8201634877384196
+      },
+      "elapsed_seconds": 60.617
+    },
+    {
+      "job": 9,
+      "title": "Radiation Blues",
+      "configuration": "A_baseline",
+      "classification": "vocal",
+      "reference": "yeah mmm sun went down over the commonwealth and i heard that old geiger sing boom boom boom i got three caps in my pocket mon and a pistol with one round got a deathclaw by the red rocket sign and a ghoul beneath the ground i been walkin since the morning past the rail line in cambridge every road i take lord seems to lead me back again i got that radiation blues yeah that radiation blues ain't got nothin left to lose but these old radiation blues saw a woman down in diamond city she had fire in her eyes she said mister where you headed i said girl i don't know why she laughed and poured the whiskey said you better stay tonight then the sirens started screaming by the old state house the whole sky went white i got that radiation blues yeah that radiation blues when the whole world's gone and left you what you gonna do i got that radiation blues boom boom boom preston called me tuesday morning said we got another town i said preston save your breath man i'm still puttin the last one down he said general they need you i said general needs a drink he said i'll mark it on your map then lord i nearly couldn't think i got that minuteman blues yeah that minuteman blues every settlement i pass through got another job to do i got that minuteman blues now the radstorm's rolling and the sky is turning green i hear something in the darkness that i really shouldn't see guitar starts crying yeah i know that sound that's not a brahmin that's not a raider that's shit boom boom boom don't you hear that thunder baby boom boom boom something's coming down that road boom boom boom and i ain't got no ammunition boom boom boom lord have mercy on me i got that radiation blues yeah that radiation blues world took everything i knew left me with these blues i got that radiation blues yeah another settlement needs my help lord somebody hide the map boom boom boom boom",
+      "status": "safety_stop",
+      "peak_gpu_c": 104.0,
+      "error": "GPU temperature: 105.0 C",
+      "elapsed_seconds": 66.228
+    }
+  ]
+}

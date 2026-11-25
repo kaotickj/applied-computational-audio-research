@@ -1,0 +1,36 @@
+Plague's Broadcast Station — Experiments 26–28 evidence review
+2026-11-25
+
+Overall decision: NO-GO for production. Research is incomplete; this run completed an offline exploratory comparison and evidence audits, not independent audio validation.
+
+Access and provenance
+Debian 13 filesystem and AMD temperature sensors are readable. /dev/dri is absent in this execution environment; no new GPU inference was attempted. Existing Qwen3-ASR, Cohere and Canary Q8_0 files were located in the Hugging Face cache, and YAMNet in .local/share/lyrics-research. No models were downloaded. Exact paths, source SHA-256 hashes and model sizes are in evidence-manifest.json.
+Actual benchmark directories: /home/kaotickj/cohere-expanded-benchmark-u03wlzpz, /home/kaotickj/qwen-expanded-benchmark-v1q40_0s, /home/kaotickj/canary-expanded-benchmark-xu8vz3y3, /home/kaotickj/qwen-control-benchmark-n06xize_. Each contains report.json. Ordinary-English audio paths and embedded lyric references are in qwen-control-benchmark-n06xize_/inventory.json. The CPU aligner worker was located at /home/kaotickj/targeted-review-exp24-bpjm_vc3/align_worker.py. The original benchmark runners and Experiment 25 majority implementation were not located in the searches performed. No verified independent performance or word-boundary reference was established.
+
+Experiment 26 — conservative Fallout orthography comparison
+A new reconstructed majority method retained Qwen except where Cohere and Canary proposed identical edit spans. This is NOT a reproduction of the earlier 95.58% majority result. The candidate applied a fixed small Fallout spacing/hyphen dictionary before voting. Both outputs were scored with identical normalization, so spelling changes cannot masquerade as meaningful accuracy gains. No semantic guesses (for example girl to ghoul) were accepted. No repetition deduplication was performed.
+Paired full-mix Fallout: 6 recordings, 1,814 canonical reference tokens, 136 edit errors, 92.5028%, 32 insertion discrepancies.
+Paired isolated Fallout vocals: 6 recordings, 1,748 tokens, 110 errors, 93.7071%, 26 insertion discrepancies. These mixes are not independent songs.
+Ordinary-English control: 9 recordings, 1,721 tokens, 85 errors, 95.0610%, 9 insertion discrepancies. Normalization differs from the earlier reported experiment.
+Candidate and baseline were identical after normalization for all 21 recording/mode cases. Measured gain: zero. This narrow spelling approach is no-go as a sufficient solution. Semantic/context-aware correction effectiveness remains unmeasured. Further research should focus on audio-verified disputed terminology rather than expanding replacement rules from benchmark answers.
+References explicitly say reference_is_verified_performance=false. These are edit agreement scores, not meaningful performance accuracy, and insertion discrepancies are not automatically hallucinations.
+
+Experiment 27 — selective timing repair readiness
+Audited nine saved alignments containing 1,722 entries. Flagged 232: 192 nonpositive-duration entries and 40 words longer than two seconds. No overlap or negative-start flags. Long sung words are candidates for listening review, not proven errors. No timestamps were changed, and repeated lyrics were retained.
+Saved negative controls returned timings for invented text over silence and instrumental audio. Saved word-verification tests assigned positive durations to a wrong substitution and an inserted word. Therefore forced alignment is not independent word verification.
+Decision: go for targeted annotation and subsequent repair research; no-go for claiming improved timing or accepting automatic repairs. No new alignment inference or before/after boundary accuracy measurement was performed.
+
+Experiment 28 — independent validation audit
+Full-mix Fallout coverage: 10 vocal tracks; Qwen completed 6, Cohere 8, either 8, all three engines 6. Ordinary English: 10 vocal tracks; Qwen 9, Cohere 10, either 10, all three 9. Excluded failures must not disappear from an end-to-end denominator. Prior repetition-abort statuses were not assumed to prove illegitimate repetition.
+Decision: NO-GO. Independently measured meaningful accuracy and hallucination count are unknown, not zero. Development recordings and embedded intended lyrics cannot certify the threshold. Require independently checked sung references, a frozen pipeline and held-out full-song evaluation including recovery failures, legitimate repetition, and instrumental regression cases. Instrumental identification was not re-optimized or rerun here.
+
+Safety and remaining work
+All test executions in this run had explicit timeouts. No GPU inference ran; there were no inference-related pause/resume/emergency events. An initial sensor snapshot ranged from 43 to 46 C across the AMD GPU sensors; it is not an inference peak. Thermal safeguards were not exercised or validated by this run. Before any future inference, use a separate supervisor monitoring all GPU temperature channels, pause the inference process group at 95 C, resume at 85 C, terminate at 105 C, fail closed on lost sensors, and retain a monotonic wall-clock deadline while the worker is stopped. Neither GPU access nor this supervisor should be assumed from old logs.
+Broadcast Station, its GitHub repository and Handy settings were not modified. No server work was performed.
+
+Deliverables
+experiment-26.json: per-recording transcripts, exact accepted edit spans, paired metrics and method.
+experiment-27.json: every flagged word and saved control summaries.
+experiment-28.json: validation gate and coverage.
+evidence-manifest.json: original paths and report hashes.
+reproduce-offline-audit.py: offline analysis source; contains no model execution or download calls. The workspace execution was timeout --kill-after=5s 60s python3 work/audit_research.py.

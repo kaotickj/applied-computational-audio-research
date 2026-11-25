@@ -1,0 +1,1019 @@
+{
+  "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+  "requested_device": 0,
+  "gpu_temperature_limit_c": 105.0,
+  "planned_jobs": 34,
+  "reference_type": "original_embedded_lyrics",
+  "reference_is_verified_performance": false,
+  "summary": {
+    "full_mix": {
+      "planned_jobs": 17,
+      "statuses": {
+        "completed": 6,
+        "repetition_abort": 11
+      },
+      "vocal_completed": 6,
+      "vocal_expected": 10,
+      "reference_words_scored": 1821,
+      "substitutions": 92,
+      "deletions": 20,
+      "insertions": 33,
+      "word_accuracy": 0.9203734211971444,
+      "instrumentals_expected": 7,
+      "instrumentals_completed": 0,
+      "instrumentals_empty": 0,
+      "instrumentals_nonempty": 0,
+      "instrumental_hallucinated_words": 0,
+      "instrumentals_failed": 7
+    },
+    "isolated_vocals": {
+      "planned_jobs": 17,
+      "statuses": {
+        "completed": 15,
+        "repetition_abort": 2
+      },
+      "vocal_completed": 10,
+      "vocal_expected": 10,
+      "reference_words_scored": 3124,
+      "substitutions": 142,
+      "deletions": 34,
+      "insertions": 44,
+      "word_accuracy": 0.9295774647887324,
+      "instrumentals_expected": 7,
+      "instrumentals_completed": 5,
+      "instrumentals_empty": 4,
+      "instrumentals_nonempty": 1,
+      "instrumental_hallucinated_words": 3,
+      "instrumentals_failed": 2
+    }
+  },
+  "results": [
+    {
+      "job": 1,
+      "title": "Atomic Blues",
+      "mode": "full_mix",
+      "classification": "vocal",
+      "reference": "down at the dug out another glass of firewater this glow in the dark ain't no neon sign just the fallout baby from a love of mine atomic blues got them atomic blues heart's a wasteland honey nothing left to lose my baby she left me for a ghoul with a shiny car said my radiation tan wasn't her style left me stranded for a thousand miles another sip another burn this ain't no lesson i wanna learn atomic blues got them atomic blues heart's a wasteland honey nothing left to lose the wind howls through the broken city just like my soul it ain't pretty survival's a game",
+      "yamnet_vocal_detected": true,
+      "status": "completed",
+      "peak_gpu_c": 74.0,
+      "returncode": 0,
+      "raw_result": {
+        "audio_secs": 238.7330625,
+        "best_ms": 4882,
+        "bound_backend": "Vulkan0",
+        "load_ms": 722,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 48.90066827120033,
+        "text": "Down at the dugout. Another glass of firewater. This glow in the dark ain't no neon sign. Just a fallout, baby, from a love of mine. Atomic blues. Goddamn atomic blues. I'm the wasteman, honey. Nothing left to lose. My baby she left me for a girl with a shiny car. Said my radiation tan wasn't her style. Left me stranded for a thousand miles. Another sip, another burn. This ain't no lesson I wanna learn. Oh, atomic blues, got them atomic blues. In the wasteland, honey, nothing left to lose. Ooh, the wind howls through the broken city. Just like my soul, it ain't pretty. Survival's a game.",
+        "transcribe_ms": [
+          4882
+        ]
+      },
+      "bound_backend": "Vulkan0",
+      "bound_device": null,
+      "transcript": "Down at the dugout. Another glass of firewater. This glow in the dark ain't no neon sign. Just a fallout, baby, from a love of mine. Atomic blues. Goddamn atomic blues. I'm the wasteman, honey. Nothing left to lose. My baby she left me for a girl with a shiny car. Said my radiation tan wasn't her style. Left me stranded for a thousand miles. Another sip, another burn. This ain't no lesson I wanna learn. Oh, atomic blues, got them atomic blues. In the wasteland, honey, nothing left to lose. Ooh, the wind howls through the broken city. Just like my soul, it ain't pretty. Survival's a game.",
+      "metrics": {
+        "reference_words": 109,
+        "hypothesis_words": 109,
+        "substitutions": 9,
+        "deletions": 2,
+        "insertions": 2,
+        "total_errors": 13,
+        "wer": 0.11926605504587157,
+        "word_accuracy": 0.8807339449541285
+      },
+      "elapsed_seconds": 6.277
+    },
+    {
+      "job": 2,
+      "title": "Atomic Blues",
+      "mode": "isolated_vocals",
+      "classification": "vocal",
+      "reference": "down at the dug out another glass of firewater this glow in the dark ain't no neon sign just the fallout baby from a love of mine atomic blues got them atomic blues heart's a wasteland honey nothing left to lose my baby she left me for a ghoul with a shiny car said my radiation tan wasn't her style left me stranded for a thousand miles another sip another burn this ain't no lesson i wanna learn atomic blues got them atomic blues heart's a wasteland honey nothing left to lose the wind howls through the broken city just like my soul it ain't pretty survival's a game",
+      "yamnet_vocal_detected": true,
+      "status": "completed",
+      "peak_gpu_c": 79.0,
+      "returncode": 0,
+      "raw_result": {
+        "audio_secs": 238.7330625,
+        "best_ms": 4740,
+        "bound_backend": "Vulkan0",
+        "load_ms": 719,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 50.365624999999994,
+        "text": "Down at the dugout, another glass of firewater. This glow in the dark ain't no neon sign, just a fallout baby from a love of mine. Atomic blue. Got them atomic blues. Heart's a wasteland, honey. Nothing left to lose. My baby, she left me for a girl with a shiny car. Said my radiation tent wasn't her style. Left me stranded for a thousand miles. Another sib, another burst. This ain't no lesson I wanna learn. Oh, atomic blues, goddamn atomic blues. I'm the wasteland, honey. Nothing left to lose. The wind howls through the broken city. Just like my soul, it ain't pretty. Survival's a game.",
+        "transcribe_ms": [
+          4740
+        ]
+      },
+      "bound_backend": "Vulkan0",
+      "bound_device": null,
+      "transcript": "Down at the dugout, another glass of firewater. This glow in the dark ain't no neon sign, just a fallout baby from a love of mine. Atomic blue. Got them atomic blues. Heart's a wasteland, honey. Nothing left to lose. My baby, she left me for a girl with a shiny car. Said my radiation tent wasn't her style. Left me stranded for a thousand miles. Another sib, another burst. This ain't no lesson I wanna learn. Oh, atomic blues, goddamn atomic blues. I'm the wasteland, honey. Nothing left to lose. The wind howls through the broken city. Just like my soul, it ain't pretty. Survival's a game.",
+      "metrics": {
+        "reference_words": 109,
+        "hypothesis_words": 108,
+        "substitutions": 10,
+        "deletions": 2,
+        "insertions": 1,
+        "total_errors": 13,
+        "wer": 0.11926605504587157,
+        "word_accuracy": 0.8807339449541285
+      },
+      "elapsed_seconds": 6.126
+    },
+    {
+      "job": 3,
+      "title": "Magnolia Broke My Heart in Goodneighbor",
+      "mode": "full_mix",
+      "classification": "vocal",
+      "reference": "i came down to goodneighbor with dust upon my boots had a pocket full of caps and a head full of bad news then magnolia started singing under that third rail light lord she looked across the room and she ruined me that night oh magnolia magnolia what the hell'd you do to me you broke my heart my pride my will and damn near broke my knee i've been shot at by super mutants i've fought deathclaws in the dark but nothing in the commonwealth hits harder than a broken heart i bought her drinks with bottle caps i told her i was tough she smiled that little sideways smile lord that should've been enough but i followed her like a fool through the neon and the smoke she took my soul my last damn cap and left me with this joke oh magnolia magnolia you sweet sweet wasteland queen you turned this hardened survivor into something sad and mean i've crawled through radioactive storms and slept out in the rain but i'd walk straight through the glowing sea just to hear you sing again hancock said son forget her the bartender poured me rye but every time that woman sings i swear i damn near die so here's to all the lonely fools who thought that love was smart in the commonwealth the bombs ain't gone they're just falling in your heart oh magnolia magnolia you know exactly what you did you broke my heart in goodneighbor and then you hid behind that grin so pour me one more dirty drink and let the old world end cause i'd give every cap i've got to let you break it all again yeah i survived the bombs i survived the raiders i survived the damn institute spoken quiet and defeated but magnolia lord have mercy that woman broke my heart",
+      "yamnet_vocal_detected": true,
+      "status": "repetition_abort",
+      "peak_gpu_c": 84.0,
+      "returncode": 1,
+      "diagnostic": "cks (714.0 MiB not duplicated)\n[2026-11-25][13:26:52][handy_app_lib::managers::transcription][INFO] Loaded transcribe-cpp model 'handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf' (requested Auto, requested device Index(0), bound backend 'Vulkan0', bound device 'AMD Radeon RX 7600 XT (RADV NAVI33)', supports_streaming=false, supports_translate=false, supports_language_detect=true)\n[2026-11-25][13:26:52][handy_app_lib::managers::transcription][INFO] Transcription language: auto (Model)\n[2026-11-25][13:26:52][transcribe_cpp][INFO] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:26:52][transcribe_cpp][INFO] transcribe_init_backends: 1 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: CPU\n[2026-11-25][13:26:52][transcribe_cpp][INFO] silero_vad: using cpu backend (strict)\n[2026-11-25][13:26:52][transcribe_cpp][INFO] silero_vad: weights memory-mapped: 1.2 MiB in CPU_Mapped\n[2026-11-25][13:26:53][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 1 (29.1s of audio) in 0.64s (46x real time)\n[2026-11-25][13:26:54][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 2 (21.4s of audio) in 0.65s (33x real time)\n[2026-11-25][13:26:55][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 3 (33.2s of audio) in 0.90s (37x real time)\n[2026-11-25][13:26:55][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 4 (31.1s of audio) in 0.76s (41x real time)\n[2026-11-25][13:26:56][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 5 (23.6s of audio) in 0.80s (29x real time)\n[2026-11-25][13:26:57][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 6 (30.1s of audio) in 0.69s (44x real time)\n[2026-11-25][13:26:57][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 7 (17.2s of audio) in 0.51s (34x real time)\n[2026-11-25][13:26:58][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 8 (40.0s of audio) in 0.42s (95x real time)\n[2026-11-25][13:26:58][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 9 (7.3s of audio) in 0.37s (20x real time)\n[2026-11-25][13:27:00][transcribe_worker][WARN] [transcribe_cpp] qwen3_asr run: output began repeating a 2-token block; decode stopped with the repeats dropped (6 tokens kept). The transcript may be incomplete.\n[2026-11-25][13:27:00][handy_app_lib::managers::transcription::chunked][INFO] Chunk decoding stopped: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\nerror: transcribe failed: transcribe-cpp transcription failed: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\n\n",
+      "elapsed_seconds": 9.376
+    },
+    {
+      "job": 4,
+      "title": "Magnolia Broke My Heart in Goodneighbor",
+      "mode": "isolated_vocals",
+      "classification": "vocal",
+      "reference": "i came down to goodneighbor with dust upon my boots had a pocket full of caps and a head full of bad news then magnolia started singing under that third rail light lord she looked across the room and she ruined me that night oh magnolia magnolia what the hell'd you do to me you broke my heart my pride my will and damn near broke my knee i've been shot at by super mutants i've fought deathclaws in the dark but nothing in the commonwealth hits harder than a broken heart i bought her drinks with bottle caps i told her i was tough she smiled that little sideways smile lord that should've been enough but i followed her like a fool through the neon and the smoke she took my soul my last damn cap and left me with this joke oh magnolia magnolia you sweet sweet wasteland queen you turned this hardened survivor into something sad and mean i've crawled through radioactive storms and slept out in the rain but i'd walk straight through the glowing sea just to hear you sing again hancock said son forget her the bartender poured me rye but every time that woman sings i swear i damn near die so here's to all the lonely fools who thought that love was smart in the commonwealth the bombs ain't gone they're just falling in your heart oh magnolia magnolia you know exactly what you did you broke my heart in goodneighbor and then you hid behind that grin so pour me one more dirty drink and let the old world end cause i'd give every cap i've got to let you break it all again yeah i survived the bombs i survived the raiders i survived the damn institute spoken quiet and defeated but magnolia lord have mercy that woman broke my heart",
+      "yamnet_vocal_detected": true,
+      "status": "completed",
+      "peak_gpu_c": 82.0,
+      "returncode": 0,
+      "raw_result": {
+        "audio_secs": 428.85225,
+        "best_ms": 10729,
+        "bound_backend": "Vulkan0",
+        "load_ms": 799,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 39.9713160592786,
+        "text": "I came down a good neighbor, with dust upon my boots. Had a pocket full of caps. And a head full of bad news. Then Magnolia started singing under that third rail light. Lord, she looked across the room and she ruined me that night. Oh, Magnolia. Magnolia, what the hell you do to me? You broke my heart, my pride, my will, and damn near broke my knees. I've been shot at by super mutants. I fought death claws in the dark, but nothing in the Commonwealth hits harder than a broken heart. I bought her drinks with bottle caps. I told her I was tough. She smiled that little sideways smile. Lord, that should have been enough. But I followed her like a fool through the neon and the smoke. She took my soul, my last damn cap, and left me with this joke. Oh, Magnolia. Magnolia, your sweet, sweet wasteland queen. You turn this hardened survivor into something sad and mean. I've crawled through radioactive storms. Slept out in the rain, but I'd walk straight through the glowing sea. Just to hear you sing again. Hancock said, \"Son, forget her.\" The bartender poured me wine, but every time that woman sings, I swear I damn near die. So here's to all the lonely fools who thought that love was smart. In the Commonwealth, the bombs ain't gone. They're just falling in your heart. Oh, Magnolia, Magnolia, you know exactly what you did. You broke my heart, and good neighbor, and then you hid behind that grin. So pour me one more dirty drink, and let the old world in. 'Cause I'd give every cap I've got to let you break it all again. Yes, I survived the bombs. I survived the raiders. I survived the damn institute. Oh my! Why haven't defeated? But magnolia, Lord have mercy. That woman broke my heart.",
+        "transcribe_ms": [
+          10729
+        ]
+      },
+      "bound_backend": "Vulkan0",
+      "bound_device": null,
+      "transcript": "I came down a good neighbor, with dust upon my boots. Had a pocket full of caps. And a head full of bad news. Then Magnolia started singing under that third rail light. Lord, she looked across the room and she ruined me that night. Oh, Magnolia. Magnolia, what the hell you do to me? You broke my heart, my pride, my will, and damn near broke my knees. I've been shot at by super mutants. I fought death claws in the dark, but nothing in the Commonwealth hits harder than a broken heart. I bought her drinks with bottle caps. I told her I was tough. She smiled that little sideways smile. Lord, that should have been enough. But I followed her like a fool through the neon and the smoke. She took my soul, my last damn cap, and left me with this joke. Oh, Magnolia. Magnolia, your sweet, sweet wasteland queen. You turn this hardened survivor into something sad and mean. I've crawled through radioactive storms. Slept out in the rain, but I'd walk straight through the glowing sea. Just to hear you sing again. Hancock said, \"Son, forget her.\" The bartender poured me wine, but every time that woman sings, I swear I damn near die. So here's to all the lonely fools who thought that love was smart. In the Commonwealth, the bombs ain't gone. They're just falling in your heart. Oh, Magnolia, Magnolia, you know exactly what you did. You broke my heart, and good neighbor, and then you hid behind that grin. So pour me one more dirty drink, and let the old world in. 'Cause I'd give every cap I've got to let you break it all again. Yes, I survived the bombs. I survived the raiders. I survived the damn institute. Oh my! Why haven't defeated? But magnolia, Lord have mercy. That woman broke my heart.",
+      "metrics": {
+        "reference_words": 311,
+        "hypothesis_words": 315,
+        "substitutions": 17,
+        "deletions": 1,
+        "insertions": 5,
+        "total_errors": 23,
+        "wer": 0.07395498392282958,
+        "word_accuracy": 0.9260450160771704
+      },
+      "elapsed_seconds": 12.164
+    },
+    {
+      "job": 5,
+      "title": "Nuka-Cola Woman",
+      "mode": "full_mix",
+      "classification": "vocal",
+      "reference": "she's got red hair she's got a bottle in her hand she's got red hair and a bottle in her hand she drinks nuka cola like a woman drinks a man she's my nuka cola woman sweetest thing i've ever known she'll steal your heart and your bottlecaps then she'll leave you all alone quantum in her handbag cherry on her lips when she starts talking trouble better watch those fingertips she's got a smile like sunshine and a temper like a storm when that woman says she loves you you'd better check your armor for holes she's my nuka cola woman sweetest thing i've ever known she'll steal your heart and your bottlecaps then she'll leave you all alone i asked her where she's going she said anywhere but here i said can i come with you she said buy me another beer i said baby i got three caps she said well that ain't enough i said darlin you're expensive she said honey that's my charm she's got a bottle in her left hand a switchblade in the right she'll kiss you in the morning then rob you by midnight she's my nuka cola woman sweetest thing i've ever known she'll steal your heart and your bottlecaps then she'll leave you all alone i woke up in an alley with a headache and a note it said thanks for all the bottlecaps baby and something about my coat i don't know where she came from i don't know where she went but every time i hear that nuka cola jingle i remember every cap i spent she's my nuka cola woman sweetest thing i've ever known she'll steal your heart and your bottlecaps then she'll leave you all alone yeah she's my nuka cola woman and i still owe her a beer",
+      "yamnet_vocal_detected": true,
+      "status": "completed",
+      "peak_gpu_c": 84.0,
+      "returncode": 0,
+      "raw_result": {
+        "audio_secs": 319.921625,
+        "best_ms": 8785,
+        "bound_backend": "Vulkan0",
+        "load_ms": 723,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 36.41680421172453,
+        "text": "She got red hair. She got a bottle in her hand. She's got red hair and a bottle in her hand. She drinks Nuka Cola like a woman drinks a man. She's my Nuka Cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. Quantum in her handbag, cherry on her lips. When she starts talking trouble, better watch those fingertips. She got a smile like sunshine. And a temper like a storm. When that woman says she loves you, you better check your armor for holes. She's my new Coca-Cola woman, sweetest thing I've ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. I asked where she going. She said anywhere but here. I said can I come with you? She said buy me another beer. I said baby I got three caps. She said well that ain't enough. I said darling you're expensive. She said honey that's my charm. She got a bottle in the left hand, switchblade in the right. She'll kiss you in the morning, then rob you by midnight. She's my New Coke cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. I woke up in an alley with a headache and a nose. They said thanks for all the bottle caps, baby. Something about my coat. I don't know where she came from. I don't know where she went. But every time I hear that Coca-Cola jingle, I remember every cap I spent. She's my Coca-Cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. Yeah, she's my Mucopolysaccharide woman. And I still order beer.",
+        "transcribe_ms": [
+          8785
+        ]
+      },
+      "bound_backend": "Vulkan0",
+      "bound_device": null,
+      "transcript": "She got red hair. She got a bottle in her hand. She's got red hair and a bottle in her hand. She drinks Nuka Cola like a woman drinks a man. She's my Nuka Cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. Quantum in her handbag, cherry on her lips. When she starts talking trouble, better watch those fingertips. She got a smile like sunshine. And a temper like a storm. When that woman says she loves you, you better check your armor for holes. She's my new Coca-Cola woman, sweetest thing I've ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. I asked where she going. She said anywhere but here. I said can I come with you? She said buy me another beer. I said baby I got three caps. She said well that ain't enough. I said darling you're expensive. She said honey that's my charm. She got a bottle in the left hand, switchblade in the right. She'll kiss you in the morning, then rob you by midnight. She's my New Coke cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. I woke up in an alley with a headache and a nose. They said thanks for all the bottle caps, baby. Something about my coat. I don't know where she came from. I don't know where she went. But every time I hear that Coca-Cola jingle, I remember every cap I spent. She's my Coca-Cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. Yeah, she's my Mucopolysaccharide woman. And I still order beer.",
+      "metrics": {
+        "reference_words": 304,
+        "hypothesis_words": 305,
+        "substitutions": 26,
+        "deletions": 5,
+        "insertions": 6,
+        "total_errors": 37,
+        "wer": 0.12171052631578948,
+        "word_accuracy": 0.8782894736842105
+      },
+      "elapsed_seconds": 10.362
+    },
+    {
+      "job": 6,
+      "title": "Nuka-Cola Woman",
+      "mode": "isolated_vocals",
+      "classification": "vocal",
+      "reference": "she's got red hair she's got a bottle in her hand she's got red hair and a bottle in her hand she drinks nuka cola like a woman drinks a man she's my nuka cola woman sweetest thing i've ever known she'll steal your heart and your bottlecaps then she'll leave you all alone quantum in her handbag cherry on her lips when she starts talking trouble better watch those fingertips she's got a smile like sunshine and a temper like a storm when that woman says she loves you you'd better check your armor for holes she's my nuka cola woman sweetest thing i've ever known she'll steal your heart and your bottlecaps then she'll leave you all alone i asked her where she's going she said anywhere but here i said can i come with you she said buy me another beer i said baby i got three caps she said well that ain't enough i said darlin you're expensive she said honey that's my charm she's got a bottle in her left hand a switchblade in the right she'll kiss you in the morning then rob you by midnight she's my nuka cola woman sweetest thing i've ever known she'll steal your heart and your bottlecaps then she'll leave you all alone i woke up in an alley with a headache and a note it said thanks for all the bottlecaps baby and something about my coat i don't know where she came from i don't know where she went but every time i hear that nuka cola jingle i remember every cap i spent she's my nuka cola woman sweetest thing i've ever known she'll steal your heart and your bottlecaps then she'll leave you all alone yeah she's my nuka cola woman and i still owe her a beer",
+      "yamnet_vocal_detected": true,
+      "status": "completed",
+      "peak_gpu_c": 88.0,
+      "returncode": 0,
+      "raw_result": {
+        "audio_secs": 319.921625,
+        "best_ms": 8825,
+        "bound_backend": "Vulkan0",
+        "load_ms": 725,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 36.25174220963173,
+        "text": "She got red hair. She got a bottle in her hand. She's got red hair and a bottle in her hand. She drinks Nu Coca-Cola like a woman drinks a man. She's my Nu Coca-Cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. Quantum in her handbag, cherry on her lips. When she starts talking trouble, better watch those fingertips. She got a smile like sunshine. And a temper like a storm. When that woman says she loves you, you better check your armor for holes. She's my new Coca-Cola woman, sweetest thing I've ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. I asked her where she going. She said anywhere but here. I said can I come with you? She said buy me another beer. I said baby I got three caps. She said well that ain't enough. I said darling you're expensive. She said, \"Honey, that's my charm.\" She's got a bottle in her left hand. Switchblade in the right. She'll kiss you in the morning, then rob you by midnight. She's my new Coca-Cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. I woke up in an alley with a headache and a note. It said thanks for all the bottle caps, baby. Something about my coat. I don't know where she came from. I don't know where she went. But every time I hear that Coca-Cola jingle, I remember every cap I spent. She's my new Coca-Cola woman, sweetest thing I've ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. Yeah, she's my new Capella woman. And I still owe a beer.",
+        "transcribe_ms": [
+          8825
+        ]
+      },
+      "bound_backend": "Vulkan0",
+      "bound_device": null,
+      "transcript": "She got red hair. She got a bottle in her hand. She's got red hair and a bottle in her hand. She drinks Nu Coca-Cola like a woman drinks a man. She's my Nu Coca-Cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. Quantum in her handbag, cherry on her lips. When she starts talking trouble, better watch those fingertips. She got a smile like sunshine. And a temper like a storm. When that woman says she loves you, you better check your armor for holes. She's my new Coca-Cola woman, sweetest thing I've ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. I asked her where she going. She said anywhere but here. I said can I come with you? She said buy me another beer. I said baby I got three caps. She said well that ain't enough. I said darling you're expensive. She said, \"Honey, that's my charm.\" She's got a bottle in her left hand. Switchblade in the right. She'll kiss you in the morning, then rob you by midnight. She's my new Coca-Cola woman, sweetest thing I ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. I woke up in an alley with a headache and a note. It said thanks for all the bottle caps, baby. Something about my coat. I don't know where she came from. I don't know where she went. But every time I hear that Coca-Cola jingle, I remember every cap I spent. She's my new Coca-Cola woman, sweetest thing I've ever known. She'll steal your heart and your bottle caps, then she'll leave you all alone. Yeah, she's my new Capella woman. And I still owe a beer.",
+      "metrics": {
+        "reference_words": 304,
+        "hypothesis_words": 311,
+        "substitutions": 23,
+        "deletions": 2,
+        "insertions": 9,
+        "total_errors": 34,
+        "wer": 0.1118421052631579,
+        "word_accuracy": 0.8881578947368421
+      },
+      "elapsed_seconds": 10.161
+    },
+    {
+      "job": 7,
+      "title": "Radiation Blues",
+      "mode": "full_mix",
+      "classification": "vocal",
+      "reference": "yeah mmm sun went down over the commonwealth and i heard that old geiger sing boom boom boom i got three caps in my pocket mon and a pistol with one round got a deathclaw by the red rocket sign and a ghoul beneath the ground i been walkin since the morning past the rail line in cambridge every road i take lord seems to lead me back again i got that radiation blues yeah that radiation blues ain't got nothin left to lose but these old radiation blues saw a woman down in diamond city she had fire in her eyes she said mister where you headed i said girl i don't know why she laughed and poured the whiskey said you better stay tonight then the sirens started screaming by the old state house the whole sky went white i got that radiation blues yeah that radiation blues when the whole world's gone and left you what you gonna do i got that radiation blues boom boom boom preston called me tuesday morning said we got another town i said preston save your breath man i'm still puttin the last one down he said general they need you i said general needs a drink he said i'll mark it on your map then lord i nearly couldn't think i got that minuteman blues yeah that minuteman blues every settlement i pass through got another job to do i got that minuteman blues now the radstorm's rolling and the sky is turning green i hear something in the darkness that i really shouldn't see guitar starts crying yeah i know that sound that's not a brahmin that's not a raider that's shit boom boom boom don't you hear that thunder baby boom boom boom something's coming down that road boom boom boom and i ain't got no ammunition boom boom boom lord have mercy on me i got that radiation blues yeah that radiation blues world took everything i knew left me with these blues i got that radiation blues yeah another settlement needs my help lord somebody hide the map boom boom boom boom",
+      "yamnet_vocal_detected": true,
+      "status": "repetition_abort",
+      "peak_gpu_c": 85.0,
+      "returncode": 1,
+      "diagnostic": "ks (714.0 MiB not duplicated)\n[2026-11-25][13:27:34][handy_app_lib::managers::transcription][INFO] Loaded transcribe-cpp model 'handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf' (requested Auto, requested device Index(0), bound backend 'Vulkan0', bound device 'AMD Radeon RX 7600 XT (RADV NAVI33)', supports_streaming=false, supports_translate=false, supports_language_detect=true)\n[2026-11-25][13:27:34][handy_app_lib::managers::transcription][INFO] Transcription language: auto (Model)\n[2026-11-25][13:27:34][transcribe_cpp][INFO] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:27:34][transcribe_cpp][INFO] transcribe_init_backends: 1 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: CPU\n[2026-11-25][13:27:34][transcribe_cpp][INFO] silero_vad: using cpu backend (strict)\n[2026-11-25][13:27:34][transcribe_cpp][INFO] silero_vad: weights memory-mapped: 1.2 MiB in CPU_Mapped\n[2026-11-25][13:27:35][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 1 (26.4s of audio) in 0.43s (61x real time)\n[2026-11-25][13:27:36][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 2 (27.2s of audio) in 1.08s (25x real time)\n[2026-11-25][13:27:37][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 3 (27.3s of audio) in 0.95s (29x real time)\n[2026-11-25][13:27:38][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 4 (28.8s of audio) in 1.18s (24x real time)\n[2026-11-25][13:27:39][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 5 (20.4s of audio) in 0.57s (36x real time)\n[2026-11-25][13:27:40][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 6 (32.7s of audio) in 1.27s (26x real time)\n[2026-11-25][13:27:41][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 7 (22.4s of audio) in 0.64s (35x real time)\n[2026-11-25][13:27:42][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 8 (32.2s of audio) in 0.81s (40x real time)\n[2026-11-25][13:27:42][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 9 (40.0s of audio) in 0.62s (65x real time)\n[2026-11-25][13:27:43][transcribe_worker][WARN] [transcribe_cpp] qwen3_asr run: output began repeating a 2-token block; decode stopped with the repeats dropped (6 tokens kept). The transcript may be incomplete.\n[2026-11-25][13:27:43][handy_app_lib::managers::transcription::chunked][INFO] Chunk decoding stopped: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\nerror: transcribe failed: transcribe-cpp transcription failed: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\n\n",
+      "elapsed_seconds": 10.876
+    },
+    {
+      "job": 8,
+      "title": "Radiation Blues",
+      "mode": "isolated_vocals",
+      "classification": "vocal",
+      "reference": "yeah mmm sun went down over the commonwealth and i heard that old geiger sing boom boom boom i got three caps in my pocket mon and a pistol with one round got a deathclaw by the red rocket sign and a ghoul beneath the ground i been walkin since the morning past the rail line in cambridge every road i take lord seems to lead me back again i got that radiation blues yeah that radiation blues ain't got nothin left to lose but these old radiation blues saw a woman down in diamond city she had fire in her eyes she said mister where you headed i said girl i don't know why she laughed and poured the whiskey said you better stay tonight then the sirens started screaming by the old state house the whole sky went white i got that radiation blues yeah that radiation blues when the whole world's gone and left you what you gonna do i got that radiation blues boom boom boom preston called me tuesday morning said we got another town i said preston save your breath man i'm still puttin the last one down he said general they need you i said general needs a drink he said i'll mark it on your map then lord i nearly couldn't think i got that minuteman blues yeah that minuteman blues every settlement i pass through got another job to do i got that minuteman blues now the radstorm's rolling and the sky is turning green i hear something in the darkness that i really shouldn't see guitar starts crying yeah i know that sound that's not a brahmin that's not a raider that's shit boom boom boom don't you hear that thunder baby boom boom boom something's coming down that road boom boom boom and i ain't got no ammunition boom boom boom lord have mercy on me i got that radiation blues yeah that radiation blues world took everything i knew left me with these blues i got that radiation blues yeah another settlement needs my help lord somebody hide the map boom boom boom boom",
+      "yamnet_vocal_detected": true,
+      "status": "completed",
+      "peak_gpu_c": 86.0,
+      "returncode": 0,
+      "raw_result": {
+        "audio_secs": 404.610625,
+        "best_ms": 10704,
+        "bound_backend": "Vulkan0",
+        "load_ms": 732,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 37.79994628176383,
+        "text": "Yeah. Sun went down over the Commonwealth, and I heard that old guy get sing. Boom, boom, boom. I got three caps in my pocket, ma, and a pistol with one round. Got a death claw by the red rocket sign and a goop beneath the ground. I've been walking since the morning past the rail line in Cambridge. Every road I take, Lord, seems to lead me back again. I got that radiation blues, yeah, that radiation blue. Ain't got nothing left to lose but these old radiation blues. Saw a woman down in Diamond City. She had fire in her eyes. She said, \"Mister, where you headed?\" I said, \"Girl, I don't know why.\" She laughed and poured the whiskey. Said, \"You better stay tonight.\" Then the sirens started screaming by the old state house. The whole sky went white. I got that radiation blues, yeah, that radiation blues. When the whole world's gone and left you, what you gonna do? I got that radiation blues. Boom, boom, boom, boom. Preston called me Tuesday morning. Said we got another town. I said, Preston, save your breath, man. I'm still putting the last one down. He said, General, they need you. I said, General needs a drink. He said, \"I mark it on your map.\" Then, Lord, I nearly couldn't think. I got that Minuteman blues, yeah, that Minuteman blues. Every settlement I pass through got another job to do. I got that Minuteman blues. Now the red storm's rolling and the sky is turning green. I hear something in the darkness that I really shouldn't see. Guitar starts crying. Yeah. I know that sound. That's not a Brahmin. That's not a Raider. Oh yeah. Boom! Boom! Boom! Boom! Don't you hear that thunder, baby? Something's comin' down that road. I ain't got no ammunition. Lord have mercy on me. I got that radiation blues, yeah, that radiation blues. World took everything I knew. Left me with these blues. I got that radiation blues. Yeah, another settlement needs my help, Lord. Somebody hide the map.",
+        "transcribe_ms": [
+          10704
+        ]
+      },
+      "bound_backend": "Vulkan0",
+      "bound_device": null,
+      "transcript": "Yeah. Sun went down over the Commonwealth, and I heard that old guy get sing. Boom, boom, boom. I got three caps in my pocket, ma, and a pistol with one round. Got a death claw by the red rocket sign and a goop beneath the ground. I've been walking since the morning past the rail line in Cambridge. Every road I take, Lord, seems to lead me back again. I got that radiation blues, yeah, that radiation blue. Ain't got nothing left to lose but these old radiation blues. Saw a woman down in Diamond City. She had fire in her eyes. She said, \"Mister, where you headed?\" I said, \"Girl, I don't know why.\" She laughed and poured the whiskey. Said, \"You better stay tonight.\" Then the sirens started screaming by the old state house. The whole sky went white. I got that radiation blues, yeah, that radiation blues. When the whole world's gone and left you, what you gonna do? I got that radiation blues. Boom, boom, boom, boom. Preston called me Tuesday morning. Said we got another town. I said, Preston, save your breath, man. I'm still putting the last one down. He said, General, they need you. I said, General needs a drink. He said, \"I mark it on your map.\" Then, Lord, I nearly couldn't think. I got that Minuteman blues, yeah, that Minuteman blues. Every settlement I pass through got another job to do. I got that Minuteman blues. Now the red storm's rolling and the sky is turning green. I hear something in the darkness that I really shouldn't see. Guitar starts crying. Yeah. I know that sound. That's not a Brahmin. That's not a Raider. Oh yeah. Boom! Boom! Boom! Boom! Don't you hear that thunder, baby? Something's comin' down that road. I ain't got no ammunition. Lord have mercy on me. I got that radiation blues, yeah, that radiation blues. World took everything I knew. Left me with these blues. I got that radiation blues. Yeah, another settlement needs my help, Lord. Somebody hide the map.",
+      "metrics": {
+        "reference_words": 356,
+        "hypothesis_words": 346,
+        "substitutions": 14,
+        "deletions": 15,
+        "insertions": 5,
+        "total_errors": 34,
+        "wer": 0.09550561797752809,
+        "word_accuracy": 0.9044943820224719
+      },
+      "elapsed_seconds": 12.175
+    },
+    {
+      "job": 9,
+      "title": "Red Rocket Whiskey",
+      "mode": "full_mix",
+      "classification": "vocal",
+      "reference": "i woke up in a tin roof shack with a bottle and a broken map the sun came up like a shaved down blade on a junkyard world that never got saved my boots got dust in every seam my last good luck was a fever dream i found your name on a dented wall right past the hole where the old towers fall and i been walking that dead rail line with a burn in my chest and a bite of time if i call your name will you hear me through all this rust all this ruin all this blue red rocket whiskey burns right down red rocket whiskey keeps me around if the world goes empty i still got this red rocket whiskey and your goodbye kiss i traded caps for a cracked guitar played for a meal in a busted bar raiders laughed with their missing teeth while the radio prayed through the static heat saw a kid with a paper crown ruling over a dead dog town he said mister where do the strong ones go i said son they sink but they shine slow and i been walking that dead rail line with a burn in my chest and a bite of time if i call your name will you hear me through all this rust all this ruin all this blue red rocket whiskey burns right down red rocket whiskey keeps me around if the world goes empty i still got this red rocket whiskey and your goodbye kiss i met a man by a burned out tank said he lost his home and he lost his rank he poured one shot in the dust for the dead then he tipped that bottle and shook his head we don't need crowns we don't need gold just a hot hand friend in the cold cold cold red rocket whiskey burns right down red rocket whiskey keeps me around if the world goes empty i still got this red rocket whiskey and your goodbye kiss red rocket whiskey take my pain red rocket whiskey call my name if the dawn comes empty i'll still exist red rocket whiskey and your goodbye kiss",
+      "yamnet_vocal_detected": true,
+      "status": "completed",
+      "peak_gpu_c": 82.0,
+      "returncode": 0,
+      "raw_result": {
+        "audio_secs": 352.36575,
+        "best_ms": 10508,
+        "bound_backend": "Vulkan0",
+        "load_ms": 706,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 33.533093833269895,
+        "text": "I woke up in a ten room shack. With a bottle and a broken man, the sun came up like a shaved down blade on a junkyard world that never got saved. My boots got dust in every seam. My last good luck was a fever dream. Dream. I found your name on a painted wall, right past the hole where the old towers fall. And I've been walking that dead end with a burn in my chest and a bite of time. If I call your name, will you hear me through all this rust, all this ruin, all this blue, all this blue? Red rocket whiskey. Burns right now. Red Rockin' whiskey keeps me around. If the world goes empty, I still got this. Red Rockin' whiskey, your goodbye kiss. I traded cash for. Played for a meal in a busted bar. Redheads laugh with their missing teeth while the radio plays go to static heat. Saw a kid. With a paper crown, ruling over dead dog town. He said, \"Mister, where do the strong ones go?\" I said, \"Some they sink, but they shine.\" Slow and I've been walking that dead end line, with the burn in my chest, and a bite of time. If I call your name, will you hear me through all this rust, all this ruin, all this blue, all this blue? Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes to dust, I still got this. Red Rocket whiskey and your goodbye kiss. I met a man by a burned-out tank. Said he lost his home and he lost his rank. He poured one shot in the dust for the dead. Then he tipped that. And shook his head. We don't need crowns. We don't need gold. Just a hot hand friend. In the cold, cold, cold, cold Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes empty. I still got this Red Rocket whiskey and your goodbye kiss. Red Rocket whiskey, take my pain. Red Rocket whiskey, call my name. If the dawn comes empty, I still exist. Red Rocket whiskey. And your goodbye kiss.",
+        "transcribe_ms": [
+          10508
+        ]
+      },
+      "bound_backend": "Vulkan0",
+      "bound_device": null,
+      "transcript": "I woke up in a ten room shack. With a bottle and a broken man, the sun came up like a shaved down blade on a junkyard world that never got saved. My boots got dust in every seam. My last good luck was a fever dream. Dream. I found your name on a painted wall, right past the hole where the old towers fall. And I've been walking that dead end with a burn in my chest and a bite of time. If I call your name, will you hear me through all this rust, all this ruin, all this blue, all this blue? Red rocket whiskey. Burns right now. Red Rockin' whiskey keeps me around. If the world goes empty, I still got this. Red Rockin' whiskey, your goodbye kiss. I traded cash for. Played for a meal in a busted bar. Redheads laugh with their missing teeth while the radio plays go to static heat. Saw a kid. With a paper crown, ruling over dead dog town. He said, \"Mister, where do the strong ones go?\" I said, \"Some they sink, but they shine.\" Slow and I've been walking that dead end line, with the burn in my chest, and a bite of time. If I call your name, will you hear me through all this rust, all this ruin, all this blue, all this blue? Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes to dust, I still got this. Red Rocket whiskey and your goodbye kiss. I met a man by a burned-out tank. Said he lost his home and he lost his rank. He poured one shot in the dust for the dead. Then he tipped that. And shook his head. We don't need crowns. We don't need gold. Just a hot hand friend. In the cold, cold, cold, cold Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes empty. I still got this Red Rocket whiskey and your goodbye kiss. Red Rocket whiskey, take my pain. Red Rocket whiskey, call my name. If the dawn comes empty, I still exist. Red Rocket whiskey. And your goodbye kiss.",
+      "metrics": {
+        "reference_words": 367,
+        "hypothesis_words": 369,
+        "substitutions": 21,
+        "deletions": 7,
+        "insertions": 9,
+        "total_errors": 37,
+        "wer": 0.1008174386920981,
+        "word_accuracy": 0.8991825613079019
+      },
+      "elapsed_seconds": 11.881
+    },
+    {
+      "job": 10,
+      "title": "Red Rocket Whiskey",
+      "mode": "isolated_vocals",
+      "classification": "vocal",
+      "reference": "i woke up in a tin roof shack with a bottle and a broken map the sun came up like a shaved down blade on a junkyard world that never got saved my boots got dust in every seam my last good luck was a fever dream i found your name on a dented wall right past the hole where the old towers fall and i been walking that dead rail line with a burn in my chest and a bite of time if i call your name will you hear me through all this rust all this ruin all this blue red rocket whiskey burns right down red rocket whiskey keeps me around if the world goes empty i still got this red rocket whiskey and your goodbye kiss i traded caps for a cracked guitar played for a meal in a busted bar raiders laughed with their missing teeth while the radio prayed through the static heat saw a kid with a paper crown ruling over a dead dog town he said mister where do the strong ones go i said son they sink but they shine slow and i been walking that dead rail line with a burn in my chest and a bite of time if i call your name will you hear me through all this rust all this ruin all this blue red rocket whiskey burns right down red rocket whiskey keeps me around if the world goes empty i still got this red rocket whiskey and your goodbye kiss i met a man by a burned out tank said he lost his home and he lost his rank he poured one shot in the dust for the dead then he tipped that bottle and shook his head we don't need crowns we don't need gold just a hot hand friend in the cold cold cold red rocket whiskey burns right down red rocket whiskey keeps me around if the world goes empty i still got this red rocket whiskey and your goodbye kiss red rocket whiskey take my pain red rocket whiskey call my name if the dawn comes empty i'll still exist red rocket whiskey and your goodbye kiss",
+      "yamnet_vocal_detected": true,
+      "status": "completed",
+      "peak_gpu_c": 85.0,
+      "returncode": 0,
+      "raw_result": {
+        "audio_secs": 352.36575,
+        "best_ms": 9884,
+        "bound_backend": "Vulkan0",
+        "load_ms": 728,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 35.65011634965601,
+        "text": "I woke up in a tin roof shack with a bottle and a broken man. The sun came up like a shaved down blade on a junkyard world that never got saved. My boots got dust in every seam. My last good luck was a fever dream. I found your name on a dented wall, right past the hole where the old towel's hung. And I've been walking that dead end with a burn in my chest and a bite of time. If I call your name, will you hear me through all this rust, all this ruin, all this blood, all this blue? Red Rocket Whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes empty, I still got this. Red Rocket whiskey, your goodbye kiss. I traded caps for a cracked guitar. Played for a meal in a busted bar. Radars laugh with their missing teeth while the radio plays through the static heat. Saw a kid with a paper crown. Ruling over dead dog town, he said, \"Mister, where do the strong ones go?\" I said, \"Some they sink, but they shine.\" Slow and I've been walking that dead end line with the burn in my chest and a bite of time. If I call your name, will you hear me through all this rust, all this ruin, all this blue, all this blue? Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes up, I still got this. Red Rocket Whiskey and your goodbye kiss. I met a man by a burned-out tank. Said he lost his home and he lost his rank. He poured one shot in the dust for the dead. Then he tipped that bottle and shook his head. We don't need crowns. We don't need gold, just a hot hand friend. And the cold, cold, cold, cold Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes empty, I still got this Red Rocket whiskey and your goodbye kiss. Red Rocket whiskey. Take my pain, Red Rocket whiskey. Call my name. If the dawn comes empty, I still exist. Red Rocket whiskey and your goodbye kiss.",
+        "transcribe_ms": [
+          9884
+        ]
+      },
+      "bound_backend": "Vulkan0",
+      "bound_device": null,
+      "transcript": "I woke up in a tin roof shack with a bottle and a broken man. The sun came up like a shaved down blade on a junkyard world that never got saved. My boots got dust in every seam. My last good luck was a fever dream. I found your name on a dented wall, right past the hole where the old towel's hung. And I've been walking that dead end with a burn in my chest and a bite of time. If I call your name, will you hear me through all this rust, all this ruin, all this blood, all this blue? Red Rocket Whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes empty, I still got this. Red Rocket whiskey, your goodbye kiss. I traded caps for a cracked guitar. Played for a meal in a busted bar. Radars laugh with their missing teeth while the radio plays through the static heat. Saw a kid with a paper crown. Ruling over dead dog town, he said, \"Mister, where do the strong ones go?\" I said, \"Some they sink, but they shine.\" Slow and I've been walking that dead end line with the burn in my chest and a bite of time. If I call your name, will you hear me through all this rust, all this ruin, all this blue, all this blue? Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes up, I still got this. Red Rocket Whiskey and your goodbye kiss. I met a man by a burned-out tank. Said he lost his home and he lost his rank. He poured one shot in the dust for the dead. Then he tipped that bottle and shook his head. We don't need crowns. We don't need gold, just a hot hand friend. And the cold, cold, cold, cold Red Rocket whiskey burns right down. Red Rocket whiskey keeps me around. If the world goes empty, I still got this Red Rocket whiskey and your goodbye kiss. Red Rocket whiskey. Take my pain, Red Rocket whiskey. Call my name. If the dawn comes empty, I still exist. Red Rocket whiskey and your goodbye kiss.",
+      "metrics": {
+        "reference_words": 367,
+        "hypothesis_words": 371,
+        "substitutions": 15,
+        "deletions": 3,
+        "insertions": 7,
+        "total_errors": 25,
+        "wer": 0.0681198910081744,
+        "word_accuracy": 0.9318801089918256
+      },
+      "elapsed_seconds": 11.181
+    },
+    {
+      "job": 11,
+      "title": "Smoky Blues",
+      "mode": "full_mix",
+      "classification": "bracket_only",
+      "reference": "",
+      "yamnet_vocal_detected": false,
+      "status": "repetition_abort",
+      "peak_gpu_c": 72.0,
+      "returncode": 1,
+      "diagnostic": "pt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU\n[2026-11-25][13:28:19][handy_app_lib::managers::transcription][INFO] transcribe-cpp initialized with 2 compute device(s): [Vulkan0 (vulkan), CPU (cpu)]\n[2026-11-25][13:28:19][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded Vulkan backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-vulkan.so\n[2026-11-25][13:28:19][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:28:19][transcribe_worker][INFO] [transcribe_cpp] transcribe_init_backends: 2 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU\n[2026-11-25][13:28:19][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: using selected vulkan device: Vulkan0\n[2026-11-25][13:28:19][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: weights copied: 0.0 MiB in Vulkan0 (device keeps weights in its own memory)\n[2026-11-25][13:28:20][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: gate+up aliased for 28/28 blocks (714.0 MiB not duplicated)\n[2026-11-25][13:28:20][handy_app_lib::managers::transcription][INFO] Loaded transcribe-cpp model 'handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf' (requested Auto, requested device Index(0), bound backend 'Vulkan0', bound device 'AMD Radeon RX 7600 XT (RADV NAVI33)', supports_streaming=false, supports_translate=false, supports_language_detect=true)\n[2026-11-25][13:28:20][handy_app_lib::managers::transcription][INFO] Transcription language: auto (Model)\n[2026-11-25][13:28:20][transcribe_cpp][INFO] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:28:20][transcribe_cpp][INFO] transcribe_init_backends: 1 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: CPU\n[2026-11-25][13:28:20][transcribe_cpp][INFO] silero_vad: using cpu backend (strict)\n[2026-11-25][13:28:20][transcribe_cpp][INFO] silero_vad: weights memory-mapped: 1.2 MiB in CPU_Mapped\n[2026-11-25][13:28:21][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 1 (40.0s of audio) in 0.54s (74x real time)\n[2026-11-25][13:28:22][transcribe_worker][WARN] [transcribe_cpp] qwen3_asr run: output began repeating a 2-token block; decode stopped with the repeats dropped (6 tokens kept). The transcript may be incomplete.\n[2026-11-25][13:28:22][handy_app_lib::managers::transcription::chunked][INFO] Chunk decoding stopped: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\nerror: transcribe failed: transcribe-cpp transcription failed: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\n\n",
+      "elapsed_seconds": 3.72
+    },
+    {
+      "job": 12,
+      "title": "Smoky Blues",
+      "mode": "isolated_vocals",
+      "classification": "bracket_only",
+      "reference": "",
+      "yamnet_vocal_detected": false,
+      "status": "repetition_abort",
+      "peak_gpu_c": 74.0,
+      "returncode": 1,
+      "diagnostic": "ed with 2 compute device(s): [Vulkan0 (vulkan), CPU (cpu)]\n[2026-11-25][13:28:23][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded Vulkan backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-vulkan.so\n[2026-11-25][13:28:23][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:28:23][transcribe_worker][INFO] [transcribe_cpp] transcribe_init_backends: 2 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU\n[2026-11-25][13:28:23][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: using selected vulkan device: Vulkan0\n[2026-11-25][13:28:23][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: weights copied: 0.0 MiB in Vulkan0 (device keeps weights in its own memory)\n[2026-11-25][13:28:23][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: gate+up aliased for 28/28 blocks (714.0 MiB not duplicated)\n[2026-11-25][13:28:24][handy_app_lib::managers::transcription][INFO] Loaded transcribe-cpp model 'handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf' (requested Auto, requested device Index(0), bound backend 'Vulkan0', bound device 'AMD Radeon RX 7600 XT (RADV NAVI33)', supports_streaming=false, supports_translate=false, supports_language_detect=true)\n[2026-11-25][13:28:24][handy_app_lib::managers::transcription][INFO] Transcription language: auto (Model)\n[2026-11-25][13:28:24][transcribe_cpp][INFO] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:28:24][transcribe_cpp][INFO] transcribe_init_backends: 1 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: CPU\n[2026-11-25][13:28:24][transcribe_cpp][INFO] silero_vad: using cpu backend (strict)\n[2026-11-25][13:28:24][transcribe_cpp][INFO] silero_vad: weights memory-mapped: 1.2 MiB in CPU_Mapped\n[2026-11-25][13:28:24][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 1 (13.6s of audio) in 0.25s (55x real time)\n[2026-11-25][13:28:25][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 2 (40.0s of audio) in 0.39s (102x real time)\n[2026-11-25][13:28:26][transcribe_worker][WARN] [transcribe_cpp] qwen3_asr run: output began repeating a 2-token block; decode stopped with the repeats dropped (6 tokens kept). The transcript may be incomplete.\n[2026-11-25][13:28:26][handy_app_lib::managers::transcription::chunked][INFO] Chunk decoding stopped: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\nerror: transcribe failed: transcribe-cpp transcription failed: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\n\n",
+      "elapsed_seconds": 3.621
+    },
+    {
+      "job": 13,
+      "title": "Smoky Third Rail",
+      "mode": "full_mix",
+      "classification": "bracket_only",
+      "reference": "",
+      "yamnet_vocal_detected": false,
+      "status": "repetition_abort",
+      "peak_gpu_c": 71.0,
+      "returncode": 1,
+      "diagnostic": "pt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU\n[2026-11-25][13:28:27][handy_app_lib::managers::transcription][INFO] transcribe-cpp initialized with 2 compute device(s): [Vulkan0 (vulkan), CPU (cpu)]\n[2026-11-25][13:28:27][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded Vulkan backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-vulkan.so\n[2026-11-25][13:28:27][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:28:27][transcribe_worker][INFO] [transcribe_cpp] transcribe_init_backends: 2 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU\n[2026-11-25][13:28:27][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: using selected vulkan device: Vulkan0\n[2026-11-25][13:28:27][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: weights copied: 0.0 MiB in Vulkan0 (device keeps weights in its own memory)\n[2026-11-25][13:28:27][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: gate+up aliased for 28/28 blocks (714.0 MiB not duplicated)\n[2026-11-25][13:28:27][handy_app_lib::managers::transcription][INFO] Loaded transcribe-cpp model 'handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf' (requested Auto, requested device Index(0), bound backend 'Vulkan0', bound device 'AMD Radeon RX 7600 XT (RADV NAVI33)', supports_streaming=false, supports_translate=false, supports_language_detect=true)\n[2026-11-25][13:28:27][handy_app_lib::managers::transcription][INFO] Transcription language: auto (Model)\n[2026-11-25][13:28:27][transcribe_cpp][INFO] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:28:27][transcribe_cpp][INFO] transcribe_init_backends: 1 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: CPU\n[2026-11-25][13:28:27][transcribe_cpp][INFO] silero_vad: using cpu backend (strict)\n[2026-11-25][13:28:27][transcribe_cpp][INFO] silero_vad: weights memory-mapped: 1.2 MiB in CPU_Mapped\n[2026-11-25][13:28:28][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 1 (40.0s of audio) in 0.48s (83x real time)\n[2026-11-25][13:28:30][transcribe_worker][WARN] [transcribe_cpp] qwen3_asr run: output began repeating a 2-token block; decode stopped with the repeats dropped (6 tokens kept). The transcript may be incomplete.\n[2026-11-25][13:28:30][handy_app_lib::managers::transcription::chunked][INFO] Chunk decoding stopped: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\nerror: transcribe failed: transcribe-cpp transcription failed: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\n\n",
+      "elapsed_seconds": 3.771
+    },
+    {
+      "job": 14,
+      "title": "Smoky Third Rail",
+      "mode": "isolated_vocals",
+      "classification": "bracket_only",
+      "reference": "",
+      "yamnet_vocal_detected": false,
+      "status": "completed",
+      "peak_gpu_c": 65.0,
+      "returncode": 0,
+      "raw_result": {
+        "audio_secs": 274.4163125,
+        "best_ms": 3133,
+        "bound_backend": "Vulkan0",
+        "load_ms": 734,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 87.58899218001915,
+        "text": "",
+        "transcribe_ms": [
+          3133
+        ]
+      },
+      "bound_backend": "Vulkan0",
+      "bound_device": null,
+      "transcript": "",
+      "metrics": {
+        "reference_words": 0,
+        "hypothesis_words": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "total_errors": 0,
+        "wer": null,
+        "word_accuracy": null
+      },
+      "elapsed_seconds": 4.62
+    },
+    {
+      "job": 15,
+      "title": "The Commonwealth Ain't Got No Love",
+      "mode": "full_mix",
+      "classification": "vocal",
+      "reference": "the commonwealth ain't got no love for me the commonwealth ain't got no love for me i lost my home in the fire and my friends to history i woke up beneath the ruins with the whole world blown away found out the hard way baby there ain't no yesterday the commonwealth ain't got no love no mercy and no grace every road i walk down somebody's trying to take my place raiders on the highway mutants in the street synths walking among us and nobody's got enough to eat deathclaws in the subway ghouls beneath the ground every time i think i'm safe something else comes crawling around the commonwealth ain't got no love no mercy and no grace every road i walk down somebody's trying to take my place i built myself a little house out beside the lake found myself a quiet corner thought i could finally get a break i had a bed and a fireplace a roof above my head then some damn robot showed up before i'd even gone to bed he said another settlement needs your aid i said hell no he said general i said don't you start with me he said they've got raiders at the door i said they'll have to wait he said but general they're counting on you i said codsworth it's half past eight i thought i left the old world when the bombs came falling down but everywhere i turn baby somebody needs me now i fixed the water pump i cleared the raiders out i built a wall around the place then preston came about the commonwealth ain't got no love no mercy and no grace every road i walk down somebody's trying to take my place the commonwealth ain't got no love but it sure knows my name every time i sit down for a minute somebody's calling me again so i packed up my rifle and i headed down the road i said i'm done saving everybody i'm carrying my own load then i heard that familiar voice calling from behind general there's another settlement i said preston you read my mind the commonwealth ain't got no love no mercy and no grace every road i walk down somebody's trying to take my place the commonwealth ain't got no love and i guess that's just fine cause if the world's gonna end tomorrow they're gonna make sure i work overtime the commonwealth ain't got no love for me but preston sure does general",
+      "yamnet_vocal_detected": true,
+      "status": "completed",
+      "peak_gpu_c": 86.0,
+      "returncode": 0,
+      "raw_result": {
+        "audio_secs": 420.8326875,
+        "best_ms": 11979,
+        "bound_backend": "Vulkan0",
+        "load_ms": 766,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 35.13086964688205,
+        "text": "The Commonwealth ain't got no love for me. The Commonwealth ain't got no love for me. I lost my home in the fire. And my friends to history. I woke up beneath the ruins, with the hole blown away. Found out the hard way, baby. There ain't no yesterday. The commonwealth ain't got no love, no mercy and no grace. Every road I walk down, somebody's trying to take my place. Raiders on the highway, mutants in the street, siss walking among us, and nobody's got enough to eat. Death claws in the subway, ghosts beneath the ground. Every time I think I'm safe, something else comes crawling around. The Commonwealth ain't got no love, no mercy and no grace. Every road I walk down, somebody's tryin' to take my place. I built myself a little house out beside the lake. Found myself a quiet corner, thought I could finally get a break. I had a bed and a fireplace, a roof above my head. Then some damn robot showed up before I even go to bed. He said, Another settlement needs your aid. I said, Hell no. He said, \"General.\" I said, \"Don't you start with me.\" He said, \"They got raiders at the door.\" I said they'll have to wait. He said, but General, they're counting on you. I said, Cosworth, it's half past eight. I thought I left the old world when the bombs came falling down, but everywhere I turn, baby, somebody needs me now. I fix the water pump. I cleared the raiders out. I built a wall around the place. Then Preston came about. The Commonwealth ain't got no love, no mercy and no grace. Every road I walk down, somebody's trying to take my place. The Commonwealth ain't got no love, but it sure knows my name. Every time I sit down for a minute, somebody's calling me again. So I packed up my rifle and I headed down the road. I said I'm done saving. Everybody, I'm carrying my own load. Then I heard that familiar voice calling from behind. General, there's another settlement. I said, Preston, you read my mind. The Commonwealth ain't got no love, no mercy, and no grace. Every Every road I walk down, somebody's trying to take my place. The Commonwealth ain't got no love, and I guess. That's just fine. 'Cause if the world's gonna end tomorrow, they're gonna make sure I work overtime. The Commonwealth ain't got no love for me. The President sure does, General. I'm gonna make you mine.",
+        "transcribe_ms": [
+          11979
+        ]
+      },
+      "bound_backend": "Vulkan0",
+      "bound_device": null,
+      "transcript": "The Commonwealth ain't got no love for me. The Commonwealth ain't got no love for me. I lost my home in the fire. And my friends to history. I woke up beneath the ruins, with the hole blown away. Found out the hard way, baby. There ain't no yesterday. The commonwealth ain't got no love, no mercy and no grace. Every road I walk down, somebody's trying to take my place. Raiders on the highway, mutants in the street, siss walking among us, and nobody's got enough to eat. Death claws in the subway, ghosts beneath the ground. Every time I think I'm safe, something else comes crawling around. The Commonwealth ain't got no love, no mercy and no grace. Every road I walk down, somebody's tryin' to take my place. I built myself a little house out beside the lake. Found myself a quiet corner, thought I could finally get a break. I had a bed and a fireplace, a roof above my head. Then some damn robot showed up before I even go to bed. He said, Another settlement needs your aid. I said, Hell no. He said, \"General.\" I said, \"Don't you start with me.\" He said, \"They got raiders at the door.\" I said they'll have to wait. He said, but General, they're counting on you. I said, Cosworth, it's half past eight. I thought I left the old world when the bombs came falling down, but everywhere I turn, baby, somebody needs me now. I fix the water pump. I cleared the raiders out. I built a wall around the place. Then Preston came about. The Commonwealth ain't got no love, no mercy and no grace. Every road I walk down, somebody's trying to take my place. The Commonwealth ain't got no love, but it sure knows my name. Every time I sit down for a minute, somebody's calling me again. So I packed up my rifle and I headed down the road. I said I'm done saving. Everybody, I'm carrying my own load. Then I heard that familiar voice calling from behind. General, there's another settlement. I said, Preston, you read my mind. The Commonwealth ain't got no love, no mercy, and no grace. Every Every road I walk down, somebody's trying to take my place. The Commonwealth ain't got no love, and I guess. That's just fine. 'Cause if the world's gonna end tomorrow, they're gonna make sure I work overtime. The Commonwealth ain't got no love for me. The President sure does, General. I'm gonna make you mine.",
+      "metrics": {
+        "reference_words": 420,
+        "hypothesis_words": 426,
+        "substitutions": 12,
+        "deletions": 1,
+        "insertions": 7,
+        "total_errors": 20,
+        "wer": 0.047619047619047616,
+        "word_accuracy": 0.9523809523809523
+      },
+      "elapsed_seconds": 13.949
+    },
+    {
+      "job": 16,
+      "title": "The Commonwealth Ain't Got No Love",
+      "mode": "isolated_vocals",
+      "classification": "vocal",
+      "reference": "the commonwealth ain't got no love for me the commonwealth ain't got no love for me i lost my home in the fire and my friends to history i woke up beneath the ruins with the whole world blown away found out the hard way baby there ain't no yesterday the commonwealth ain't got no love no mercy and no grace every road i walk down somebody's trying to take my place raiders on the highway mutants in the street synths walking among us and nobody's got enough to eat deathclaws in the subway ghouls beneath the ground every time i think i'm safe something else comes crawling around the commonwealth ain't got no love no mercy and no grace every road i walk down somebody's trying to take my place i built myself a little house out beside the lake found myself a quiet corner thought i could finally get a break i had a bed and a fireplace a roof above my head then some damn robot showed up before i'd even gone to bed he said another settlement needs your aid i said hell no he said general i said don't you start with me he said they've got raiders at the door i said they'll have to wait he said but general they're counting on you i said codsworth it's half past eight i thought i left the old world when the bombs came falling down but everywhere i turn baby somebody needs me now i fixed the water pump i cleared the raiders out i built a wall around the place then preston came about the commonwealth ain't got no love no mercy and no grace every road i walk down somebody's trying to take my place the commonwealth ain't got no love but it sure knows my name every time i sit down for a minute somebody's calling me again so i packed up my rifle and i headed down the road i said i'm done saving everybody i'm carrying my own load then i heard that familiar voice calling from behind general there's another settlement i said preston you read my mind the commonwealth ain't got no love no mercy and no grace every road i walk down somebody's trying to take my place the commonwealth ain't got no love and i guess that's just fine cause if the world's gonna end tomorrow they're gonna make sure i work overtime the commonwealth ain't got no love for me but preston sure does general",
+      "yamnet_vocal_detected": true,
+      "status": "completed",
+      "peak_gpu_c": 85.0,
+      "returncode": 0,
+      "raw_result": {
+        "audio_secs": 420.8326875,
+        "best_ms": 11891,
+        "bound_backend": "Vulkan0",
+        "load_ms": 774,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 35.39085758136406,
+        "text": "The Commonwealth ain't got no love for me. The Commonwealth ain't got no love for me. I lost my home in the fire. And my friends to history. I woke up beneath the ruins, with the hole blown away. Found out the hard way, baby, there ain't no yesterday. The commonwealth ain't got no love, no mercy and no grace. Every road I walk down, somebody's trying to take my place. Raiders on the highway, mutants in the street. Sits walking among us, and nobody's got enough to eat. Death claws in the subway, goes beneath the ground. Every time I think I'm saved, something else comes crawling around. The Commonwealth ain't got no love, no mercy, and no grace. Every road I walk down, somebody's trying to take my place. I built myself a little house out by side the lake. Found myself a quiet corner, thought I could finally get a break. I had a bed and a fireplace, a roof above my head. Then some damn robot showed up before I even go to bed. He said, \"Another settlement needs your aid.\" I said, \"Hell no.\" He said, \"General.\" I said, \"Don't you start with me.\" He said they got raiders at the door. I said they'll have to wait. He said, but General, they're counting on you. I said, Cards worth? It's half past eight. I thought I left the old world when the bombs came falling down, but everywhere I turn, baby, somebody needs me now. I fixed the water pump. I cleared the raiders out. I built a wall around the place. Then Preston came about. The Commonwealth ain't got no love, no mercy, and no grace. Every road I walk down, somebody's trying to take my place. The Commonwealth ain't got no love, but it sure knows my name. Every time I sit down for a minute, somebody's calling me again. So I packed up my rifle and I headed down the road. I said I'm done saving everybody. I'm carrying my own load. Then I heard that familiar voice calling from behind. General, there's another settlement. I said, Preston, you read my mind. The Commonwealth ain't got no love, no mercy, and no grace. Every road I walk down, somebody's trying to take my place. The Commonwealth ain't got no love, and I guess that's just fine. 'Cause if the world's gonna end tomorrow, they're gonna make sure I work overtime. The Commonwealth ain't got no love for me. The president sure does.",
+        "transcribe_ms": [
+          11891
+        ]
+      },
+      "bound_backend": "Vulkan0",
+      "bound_device": null,
+      "transcript": "The Commonwealth ain't got no love for me. The Commonwealth ain't got no love for me. I lost my home in the fire. And my friends to history. I woke up beneath the ruins, with the hole blown away. Found out the hard way, baby, there ain't no yesterday. The commonwealth ain't got no love, no mercy and no grace. Every road I walk down, somebody's trying to take my place. Raiders on the highway, mutants in the street. Sits walking among us, and nobody's got enough to eat. Death claws in the subway, goes beneath the ground. Every time I think I'm saved, something else comes crawling around. The Commonwealth ain't got no love, no mercy, and no grace. Every road I walk down, somebody's trying to take my place. I built myself a little house out by side the lake. Found myself a quiet corner, thought I could finally get a break. I had a bed and a fireplace, a roof above my head. Then some damn robot showed up before I even go to bed. He said, \"Another settlement needs your aid.\" I said, \"Hell no.\" He said, \"General.\" I said, \"Don't you start with me.\" He said they got raiders at the door. I said they'll have to wait. He said, but General, they're counting on you. I said, Cards worth? It's half past eight. I thought I left the old world when the bombs came falling down, but everywhere I turn, baby, somebody needs me now. I fixed the water pump. I cleared the raiders out. I built a wall around the place. Then Preston came about. The Commonwealth ain't got no love, no mercy, and no grace. Every road I walk down, somebody's trying to take my place. The Commonwealth ain't got no love, but it sure knows my name. Every time I sit down for a minute, somebody's calling me again. So I packed up my rifle and I headed down the road. I said I'm done saving everybody. I'm carrying my own load. Then I heard that familiar voice calling from behind. General, there's another settlement. I said, Preston, you read my mind. The Commonwealth ain't got no love, no mercy, and no grace. Every road I walk down, somebody's trying to take my place. The Commonwealth ain't got no love, and I guess that's just fine. 'Cause if the world's gonna end tomorrow, they're gonna make sure I work overtime. The Commonwealth ain't got no love for me. The president sure does.",
+      "metrics": {
+        "reference_words": 420,
+        "hypothesis_words": 421,
+        "substitutions": 12,
+        "deletions": 2,
+        "insertions": 3,
+        "total_errors": 17,
+        "wer": 0.04047619047619048,
+        "word_accuracy": 0.9595238095238096
+      },
+      "elapsed_seconds": 13.197
+    },
+    {
+      "job": 17,
+      "title": "The Devil's Sitting at My Table-reprise",
+      "mode": "full_mix",
+      "classification": "bracket_only",
+      "reference": "",
+      "yamnet_vocal_detected": false,
+      "status": "repetition_abort",
+      "peak_gpu_c": 66.0,
+      "returncode": 1,
+      "diagnostic": "3:29:02][transcribe_worker][INFO] [transcribe_cpp] transcribe_init_backends: 2 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU\n[2026-11-25][13:29:02][handy_app_lib::managers::transcription][INFO] transcribe-cpp initialized with 2 compute device(s): [Vulkan0 (vulkan), CPU (cpu)]\n[2026-11-25][13:29:02][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded Vulkan backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-vulkan.so\n[2026-11-25][13:29:02][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:29:02][transcribe_worker][INFO] [transcribe_cpp] transcribe_init_backends: 2 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU\n[2026-11-25][13:29:02][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: using selected vulkan device: Vulkan0\n[2026-11-25][13:29:02][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: weights copied: 0.0 MiB in Vulkan0 (device keeps weights in its own memory)\n[2026-11-25][13:29:03][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: gate+up aliased for 28/28 blocks (714.0 MiB not duplicated)\n[2026-11-25][13:29:03][handy_app_lib::managers::transcription][INFO] Loaded transcribe-cpp model 'handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf' (requested Auto, requested device Index(0), bound backend 'Vulkan0', bound device 'AMD Radeon RX 7600 XT (RADV NAVI33)', supports_streaming=false, supports_translate=false, supports_language_detect=true)\n[2026-11-25][13:29:03][handy_app_lib::managers::transcription][INFO] Transcription language: auto (Model)\n[2026-11-25][13:29:03][transcribe_cpp][INFO] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:29:03][transcribe_cpp][INFO] transcribe_init_backends: 1 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: CPU\n[2026-11-25][13:29:03][transcribe_cpp][INFO] silero_vad: using cpu backend (strict)\n[2026-11-25][13:29:03][transcribe_cpp][INFO] silero_vad: weights memory-mapped: 1.2 MiB in CPU_Mapped\n[2026-11-25][13:29:05][transcribe_worker][WARN] [transcribe_cpp] qwen3_asr run: output began repeating a 2-token block; decode stopped with the repeats dropped (6 tokens kept). The transcript may be incomplete.\n[2026-11-25][13:29:05][handy_app_lib::managers::transcription::chunked][INFO] Chunk decoding stopped: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\nerror: transcribe failed: transcribe-cpp transcription failed: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\n\n",
+      "elapsed_seconds": 3.27
+    },
+    {
+      "job": 18,
+      "title": "The Devil's Sitting at My Table-reprise",
+      "mode": "isolated_vocals",
+      "classification": "bracket_only",
+      "reference": "",
+      "yamnet_vocal_detected": false,
+      "status": "completed",
+      "peak_gpu_c": 65.0,
+      "returncode": 0,
+      "raw_result": {
+        "audio_secs": 271.569,
+        "best_ms": 3187,
+        "bound_backend": "Vulkan0",
+        "load_ms": 741,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 85.21148415437716,
+        "text": "",
+        "transcribe_ms": [
+          3187
+        ]
+      },
+      "bound_backend": "Vulkan0",
+      "bound_device": null,
+      "transcript": "",
+      "metrics": {
+        "reference_words": 0,
+        "hypothesis_words": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "total_errors": 0,
+        "wer": null,
+        "word_accuracy": null
+      },
+      "elapsed_seconds": 4.621
+    },
+    {
+      "job": 19,
+      "title": "The Devil's Sitting at My Table",
+      "mode": "full_mix",
+      "classification": "bracket_only",
+      "reference": "",
+      "yamnet_vocal_detected": false,
+      "status": "repetition_abort",
+      "peak_gpu_c": 72.0,
+      "returncode": 1,
+      "diagnostic": "zed with 2 compute device(s): [Vulkan0 (vulkan), CPU (cpu)]\n[2026-11-25][13:29:10][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded Vulkan backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-vulkan.so\n[2026-11-25][13:29:10][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:29:10][transcribe_worker][INFO] [transcribe_cpp] transcribe_init_backends: 2 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU\n[2026-11-25][13:29:10][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: using selected vulkan device: Vulkan0\n[2026-11-25][13:29:10][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: weights copied: 0.0 MiB in Vulkan0 (device keeps weights in its own memory)\n[2026-11-25][13:29:11][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: gate+up aliased for 28/28 blocks (714.0 MiB not duplicated)\n[2026-11-25][13:29:11][handy_app_lib::managers::transcription][INFO] Loaded transcribe-cpp model 'handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf' (requested Auto, requested device Index(0), bound backend 'Vulkan0', bound device 'AMD Radeon RX 7600 XT (RADV NAVI33)', supports_streaming=false, supports_translate=false, supports_language_detect=true)\n[2026-11-25][13:29:11][handy_app_lib::managers::transcription][INFO] Transcription language: auto (Model)\n[2026-11-25][13:29:11][transcribe_cpp][INFO] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:29:11][transcribe_cpp][INFO] transcribe_init_backends: 1 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: CPU\n[2026-11-25][13:29:11][transcribe_cpp][INFO] silero_vad: using cpu backend (strict)\n[2026-11-25][13:29:11][transcribe_cpp][INFO] silero_vad: weights memory-mapped: 1.2 MiB in CPU_Mapped\n[2026-11-25][13:29:12][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 1 (40.0s of audio) in 0.56s (72x real time)\n[2026-11-25][13:29:12][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 2 (40.0s of audio) in 0.44s (91x real time)\n[2026-11-25][13:29:14][transcribe_worker][WARN] [transcribe_cpp] qwen3_asr run: output began repeating a 2-token block; decode stopped with the repeats dropped (6 tokens kept). The transcript may be incomplete.\n[2026-11-25][13:29:14][handy_app_lib::managers::transcription::chunked][INFO] Chunk decoding stopped: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\nerror: transcribe failed: transcribe-cpp transcription failed: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\n\n",
+      "elapsed_seconds": 4.271
+    },
+    {
+      "job": 20,
+      "title": "The Devil's Sitting at My Table",
+      "mode": "isolated_vocals",
+      "classification": "bracket_only",
+      "reference": "",
+      "yamnet_vocal_detected": false,
+      "status": "completed",
+      "peak_gpu_c": 65.0,
+      "returncode": 0,
+      "raw_result": {
+        "audio_secs": 288.6530625,
+        "best_ms": 3339,
+        "bound_backend": "Vulkan0",
+        "load_ms": 753,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 86.44895552560646,
+        "text": "",
+        "transcribe_ms": [
+          3339
+        ]
+      },
+      "bound_backend": "Vulkan0",
+      "bound_device": null,
+      "transcript": "",
+      "metrics": {
+        "reference_words": 0,
+        "hypothesis_words": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "total_errors": 0,
+        "wer": null,
+        "word_accuracy": null
+      },
+      "elapsed_seconds": 4.622
+    },
+    {
+      "job": 21,
+      "title": "The Sight Ain't Free",
+      "mode": "full_mix",
+      "classification": "vocal",
+      "reference": "i was a young girl when i first saw the flame saw trouble coming down before trouble had a name folks called me crazy then they called me wise funny how a woman gets believed after everybody dies i loved a man once lord he begged me to quit said that sight was evil and i'd been chained to it so i turned my back and tried to live without the pain then the day we needed answers i never saw him again oh the sight ain't free no the sight ain't kind it'll show you what's coming but it won't change your mind give me one more drink let the old girl see i've buried too many people to let tomorrow bury me quincy had a warning quincy had a chance i saw guns on the horizon saw the gunners advance some believed my vision some just laughed and cursed then the shooting started and the worst became the worst they call me mama now but i wasn't always tame there was a time they whispered murphy the madwoman's name i don't swing fists much anymore these old bones ain't what they were but i've still got one thing left that the young folks never learned oh the sight ain't free no the sight ain't kind it'll show you what's coming but it won't change your mind give me one more drink let the old girl see i've buried too many people to let tomorrow bury me so bring me that jet child and turn down the light there's ghosts in the doorway and they're asking me tonight i can't save everybody lord knows i tried but maybe i can see tomorrow before tomorrow decides",
+      "yamnet_vocal_detected": true,
+      "status": "completed",
+      "peak_gpu_c": 78.0,
+      "returncode": 0,
+      "raw_result": {
+        "audio_secs": 313.521625,
+        "best_ms": 8904,
+        "bound_backend": "Vulkan0",
+        "load_ms": 716,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 35.211323562443845,
+        "text": "Oh, oh, oh. I was a young girl when I first saw the flame. Saw trouble coming down before trouble had a name. Folks called me crazy, and they called me wise. Funny how a woman gets believed after everybody dies. I loved a man once. Lord, he begged me to quit. Said that side was evil, and I've been chained to it. So I turned my back and tried to live without the pain. Then the day we needed answers, I never saw him again. No. No, the side ain't free. No, the side ain't kind. It'll show you what's coming, but it won't change your mind. Give me one more drink. Let the old girl see. I buried too many people to let tomorrow bury me. Quincy had a warning. Quincy had a chance. I saw guns on the horizon. Saw the gunners advance. Some believe my vision. Some just left and cursed. Then the shooting started, and the worst became the worst. They call me my mama now, but I wasn't always tame. There was a time they whispered Murphy, the mad woman's name. I don't swing fists much anymore. These old bones ain't what they were. But I still got one thing left that the young folks never learn. No, the sign ain't free. No, the sign ain't kind. It'll show you what's coming, but it won't change your mind. Give me one more drink. Let the old girls see. I buried. Too many people to let tomorrow bury me. So bring me that jet child and turn down the light. There's ghosts in the doorway and they're asking me tonight. I can't save everybody. Lord knows I tried, but. Maybe I can see tomorrow before tomorrow decides.",
+        "transcribe_ms": [
+          8904
+        ]
+      },
+      "bound_backend": "Vulkan0",
+      "bound_device": null,
+      "transcript": "Oh, oh, oh. I was a young girl when I first saw the flame. Saw trouble coming down before trouble had a name. Folks called me crazy, and they called me wise. Funny how a woman gets believed after everybody dies. I loved a man once. Lord, he begged me to quit. Said that side was evil, and I've been chained to it. So I turned my back and tried to live without the pain. Then the day we needed answers, I never saw him again. No. No, the side ain't free. No, the side ain't kind. It'll show you what's coming, but it won't change your mind. Give me one more drink. Let the old girl see. I buried too many people to let tomorrow bury me. Quincy had a warning. Quincy had a chance. I saw guns on the horizon. Saw the gunners advance. Some believe my vision. Some just left and cursed. Then the shooting started, and the worst became the worst. They call me my mama now, but I wasn't always tame. There was a time they whispered Murphy, the mad woman's name. I don't swing fists much anymore. These old bones ain't what they were. But I still got one thing left that the young folks never learn. No, the sign ain't free. No, the sign ain't kind. It'll show you what's coming, but it won't change your mind. Give me one more drink. Let the old girls see. I buried. Too many people to let tomorrow bury me. So bring me that jet child and turn down the light. There's ghosts in the doorway and they're asking me tonight. I can't save everybody. Lord knows I tried, but. Maybe I can see tomorrow before tomorrow decides.",
+      "metrics": {
+        "reference_words": 286,
+        "hypothesis_words": 292,
+        "substitutions": 17,
+        "deletions": 0,
+        "insertions": 6,
+        "total_errors": 23,
+        "wer": 0.08041958041958042,
+        "word_accuracy": 0.9195804195804196
+      },
+      "elapsed_seconds": 10.359
+    },
+    {
+      "job": 22,
+      "title": "The Sight Ain't Free",
+      "mode": "isolated_vocals",
+      "classification": "vocal",
+      "reference": "i was a young girl when i first saw the flame saw trouble coming down before trouble had a name folks called me crazy then they called me wise funny how a woman gets believed after everybody dies i loved a man once lord he begged me to quit said that sight was evil and i'd been chained to it so i turned my back and tried to live without the pain then the day we needed answers i never saw him again oh the sight ain't free no the sight ain't kind it'll show you what's coming but it won't change your mind give me one more drink let the old girl see i've buried too many people to let tomorrow bury me quincy had a warning quincy had a chance i saw guns on the horizon saw the gunners advance some believed my vision some just laughed and cursed then the shooting started and the worst became the worst they call me mama now but i wasn't always tame there was a time they whispered murphy the madwoman's name i don't swing fists much anymore these old bones ain't what they were but i've still got one thing left that the young folks never learned oh the sight ain't free no the sight ain't kind it'll show you what's coming but it won't change your mind give me one more drink let the old girl see i've buried too many people to let tomorrow bury me so bring me that jet child and turn down the light there's ghosts in the doorway and they're asking me tonight i can't save everybody lord knows i tried but maybe i can see tomorrow before tomorrow decides",
+      "yamnet_vocal_detected": true,
+      "status": "completed",
+      "peak_gpu_c": 80.0,
+      "returncode": 0,
+      "raw_result": {
+        "audio_secs": 313.521625,
+        "best_ms": 8282,
+        "bound_backend": "Vulkan0",
+        "load_ms": 743,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 37.855786645737744,
+        "text": "I was a young girl when I first saw the flame. Saw trouble coming down before trouble had a name. Folks called me crazy, and they called me wise. Funny how a woman gets believed after everybody dies. I loved a man once. Lord, he begged me to quit. Said that side was evil, and I've been chained to it. So I turned my back and tried to live without the pain. Than the day we needed answers, I never saw him again. Though the sight ain't free, though the sight ain't kind, it'll show you what's coming, but it won't change your mind. Give me one more. Let the old girl see. I buried too many people to let tomorrow bury me. Quincy had a warning. Quincy had a chance. I saw guns on the horizon. Saw the gunners advance. Some believe my vision, some just left and cursed. Then the shooting started, and the worst became the worst. They call me my mama now, but I wasn't always tame. There was a time they whispered Murphy, the mad woman's name. I don't swing fist much anymore. These old bones ain't what they were, but I still got one thing left that the young folks never learned. All the I ain't free. No, the sign ain't kind. It'll show you what's coming, but it won't change your mind. Give me one more drink. Let the old girl see. I buried too many people to let tomorrow bury me. So bring me that jet child and turn down the light. There's ghosts in the doorway and they're asking me tonight. I can't save everybody. Lord knows I tried. But maybe I can see tomorrow before tomorrow decides.",
+        "transcribe_ms": [
+          8282
+        ]
+      },
+      "bound_backend": "Vulkan0",
+      "bound_device": null,
+      "transcript": "I was a young girl when I first saw the flame. Saw trouble coming down before trouble had a name. Folks called me crazy, and they called me wise. Funny how a woman gets believed after everybody dies. I loved a man once. Lord, he begged me to quit. Said that side was evil, and I've been chained to it. So I turned my back and tried to live without the pain. Than the day we needed answers, I never saw him again. Though the sight ain't free, though the sight ain't kind, it'll show you what's coming, but it won't change your mind. Give me one more. Let the old girl see. I buried too many people to let tomorrow bury me. Quincy had a warning. Quincy had a chance. I saw guns on the horizon. Saw the gunners advance. Some believe my vision, some just left and cursed. Then the shooting started, and the worst became the worst. They call me my mama now, but I wasn't always tame. There was a time they whispered Murphy, the mad woman's name. I don't swing fist much anymore. These old bones ain't what they were, but I still got one thing left that the young folks never learned. All the I ain't free. No, the sign ain't kind. It'll show you what's coming, but it won't change your mind. Give me one more drink. Let the old girl see. I buried too many people to let tomorrow bury me. So bring me that jet child and turn down the light. There's ghosts in the doorway and they're asking me tonight. I can't save everybody. Lord knows I tried. But maybe I can see tomorrow before tomorrow decides.",
+      "metrics": {
+        "reference_words": 286,
+        "hypothesis_words": 287,
+        "substitutions": 16,
+        "deletions": 1,
+        "insertions": 2,
+        "total_errors": 19,
+        "wer": 0.06643356643356643,
+        "word_accuracy": 0.9335664335664335
+      },
+      "elapsed_seconds": 9.66
+    },
+    {
+      "job": 23,
+      "title": "Three AM Blues",
+      "mode": "full_mix",
+      "classification": "bracket_only",
+      "reference": "",
+      "yamnet_vocal_detected": false,
+      "status": "repetition_abort",
+      "peak_gpu_c": 69.0,
+      "returncode": 1,
+      "diagnostic": "pt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU\n[2026-11-25][13:29:39][handy_app_lib::managers::transcription][INFO] transcribe-cpp initialized with 2 compute device(s): [Vulkan0 (vulkan), CPU (cpu)]\n[2026-11-25][13:29:39][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded Vulkan backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-vulkan.so\n[2026-11-25][13:29:39][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:29:39][transcribe_worker][INFO] [transcribe_cpp] transcribe_init_backends: 2 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU\n[2026-11-25][13:29:39][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: using selected vulkan device: Vulkan0\n[2026-11-25][13:29:39][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: weights copied: 0.0 MiB in Vulkan0 (device keeps weights in its own memory)\n[2026-11-25][13:29:40][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: gate+up aliased for 28/28 blocks (714.0 MiB not duplicated)\n[2026-11-25][13:29:40][handy_app_lib::managers::transcription][INFO] Loaded transcribe-cpp model 'handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf' (requested Auto, requested device Index(0), bound backend 'Vulkan0', bound device 'AMD Radeon RX 7600 XT (RADV NAVI33)', supports_streaming=false, supports_translate=false, supports_language_detect=true)\n[2026-11-25][13:29:40][handy_app_lib::managers::transcription][INFO] Transcription language: auto (Model)\n[2026-11-25][13:29:40][transcribe_cpp][INFO] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:29:40][transcribe_cpp][INFO] transcribe_init_backends: 1 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: CPU\n[2026-11-25][13:29:40][transcribe_cpp][INFO] silero_vad: using cpu backend (strict)\n[2026-11-25][13:29:40][transcribe_cpp][INFO] silero_vad: weights memory-mapped: 1.2 MiB in CPU_Mapped\n[2026-11-25][13:29:41][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 1 (40.0s of audio) in 0.52s (78x real time)\n[2026-11-25][13:29:42][transcribe_worker][WARN] [transcribe_cpp] qwen3_asr run: output began repeating a 2-token block; decode stopped with the repeats dropped (6 tokens kept). The transcript may be incomplete.\n[2026-11-25][13:29:42][handy_app_lib::managers::transcription::chunked][INFO] Chunk decoding stopped: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\nerror: transcribe failed: transcribe-cpp transcription failed: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\n\n",
+      "elapsed_seconds": 3.821
+    },
+    {
+      "job": 24,
+      "title": "Three AM Blues",
+      "mode": "isolated_vocals",
+      "classification": "bracket_only",
+      "reference": "",
+      "yamnet_vocal_detected": false,
+      "status": "completed",
+      "peak_gpu_c": 65.0,
+      "returncode": 0,
+      "raw_result": {
+        "audio_secs": 349.779625,
+        "best_ms": 4091,
+        "bound_backend": "Vulkan0",
+        "load_ms": 733,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 85.4997861158641,
+        "text": "",
+        "transcribe_ms": [
+          4091
+        ]
+      },
+      "bound_backend": "Vulkan0",
+      "bound_device": null,
+      "transcript": "",
+      "metrics": {
+        "reference_words": 0,
+        "hypothesis_words": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "total_errors": 0,
+        "wer": null,
+        "word_accuracy": null
+      },
+      "elapsed_seconds": 5.623
+    },
+    {
+      "job": 25,
+      "title": "Trashcan Carla's Travelling Sales",
+      "mode": "full_mix",
+      "classification": "vocal",
+      "reference": "i was walkin down the highway past a burned out red rocket sign got a hole in my pocket and a pipe rifle past its prime then i heard them brahmin bells comin down that broken road and there she was trashcan carla haulin half the commonwealth load oh trashcan carla what you got in that old cart a rusty gun a busted fan and somethin that'll fix my heart you got junk from boston to quincy lord knows where you've been but if i need it you got it so i'll be back again i said carla i need a weapon she said boy you're in luck she pulled a rifle from the wagon right beside a pile of junk i said how much she named the price nearly knocked me on my ass i traded caps a toaster two spoons and an old cracked piece of glass oh trashcan carla what you got in that old cart a suit of armor duct tape and a toaster from before the bombs fell apart you got junk from boston to quincy lord knows where you've been but if i need it you got it so i'll be back again she rolls through sanctuary then she's gone before the dawn next thing you know she's in bunker hill like she teleported on ain't nobody askin questions cause we all know better than that you don't ask where carla gets it you just ask if she's got it she got springs and screws and wonderglue she got gears and oil and steel she got three old cameras a bowling ball and something you can probably eat for a meal and if she ain't got what you're lookin for she'll probably have it next week how she finds this stuff out in the wastes ain't none of us gonna speak oh trashcan carla queen of the commonwealth road got a brahmin got a wagon and a goddamn mystery load from the ruins down to bunker hill she's been everywhere i've been and if i need it she probably got it so i'll be waitin when trashcan carla rolls in got somethin for ya yeah carla i know you always do",
+      "yamnet_vocal_detected": true,
+      "status": "repetition_abort",
+      "peak_gpu_c": 86.0,
+      "returncode": 1,
+      "diagnostic": "/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:29:49][transcribe_cpp][INFO] transcribe_init_backends: 1 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: CPU\n[2026-11-25][13:29:49][transcribe_cpp][INFO] silero_vad: using cpu backend (strict)\n[2026-11-25][13:29:49][transcribe_cpp][INFO] silero_vad: weights memory-mapped: 1.2 MiB in CPU_Mapped\n[2026-11-25][13:29:51][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 1 (30.4s of audio) in 0.62s (49x real time)\n[2026-11-25][13:29:52][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 2 (30.3s of audio) in 0.92s (33x real time)\n[2026-11-25][13:29:52][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 3 (26.6s of audio) in 0.87s (30x real time)\n[2026-11-25][13:29:53][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 4 (26.3s of audio) in 0.92s (29x real time)\n[2026-11-25][13:29:54][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 5 (30.1s of audio) in 1.07s (28x real time)\n[2026-11-25][13:29:55][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 6 (23.4s of audio) in 0.70s (34x real time)\n[2026-11-25][13:29:56][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 7 (20.9s of audio) in 0.71s (29x real time)\n[2026-11-25][13:29:56][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 8 (24.6s of audio) in 0.36s (69x real time)\n[2026-11-25][13:29:57][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 9 (32.8s of audio) in 0.90s (36x real time)\n[2026-11-25][13:29:58][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 10 (29.5s of audio) in 1.04s (28x real time)\n[2026-11-25][13:29:59][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 11 (25.0s of audio) in 0.75s (34x real time)\n[2026-11-25][13:29:59][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 12 (9.4s of audio) in 0.43s (22x real time)\n[2026-11-25][13:30:00][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 13 (40.0s of audio) in 0.58s (69x real time)\n[2026-11-25][13:30:01][transcribe_worker][WARN] [transcribe_cpp] qwen3_asr run: output began repeating a 2-token block; decode stopped with the repeats dropped (6 tokens kept). The transcript may be incomplete.\n[2026-11-25][13:30:01][handy_app_lib::managers::transcription::chunked][INFO] Chunk decoding stopped: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\nerror: transcribe failed: transcribe-cpp transcription failed: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\n\n",
+      "elapsed_seconds": 13.38
+    },
+    {
+      "job": 26,
+      "title": "Trashcan Carla's Travelling Sales",
+      "mode": "isolated_vocals",
+      "classification": "vocal",
+      "reference": "i was walkin down the highway past a burned out red rocket sign got a hole in my pocket and a pipe rifle past its prime then i heard them brahmin bells comin down that broken road and there she was trashcan carla haulin half the commonwealth load oh trashcan carla what you got in that old cart a rusty gun a busted fan and somethin that'll fix my heart you got junk from boston to quincy lord knows where you've been but if i need it you got it so i'll be back again i said carla i need a weapon she said boy you're in luck she pulled a rifle from the wagon right beside a pile of junk i said how much she named the price nearly knocked me on my ass i traded caps a toaster two spoons and an old cracked piece of glass oh trashcan carla what you got in that old cart a suit of armor duct tape and a toaster from before the bombs fell apart you got junk from boston to quincy lord knows where you've been but if i need it you got it so i'll be back again she rolls through sanctuary then she's gone before the dawn next thing you know she's in bunker hill like she teleported on ain't nobody askin questions cause we all know better than that you don't ask where carla gets it you just ask if she's got it she got springs and screws and wonderglue she got gears and oil and steel she got three old cameras a bowling ball and something you can probably eat for a meal and if she ain't got what you're lookin for she'll probably have it next week how she finds this stuff out in the wastes ain't none of us gonna speak oh trashcan carla queen of the commonwealth road got a brahmin got a wagon and a goddamn mystery load from the ruins down to bunker hill she's been everywhere i've been and if i need it she probably got it so i'll be waitin when trashcan carla rolls in got somethin for ya yeah carla i know you always do",
+      "yamnet_vocal_detected": true,
+      "status": "completed",
+      "peak_gpu_c": 83.0,
+      "returncode": 0,
+      "raw_result": {
+        "audio_secs": 448.8098125,
+        "best_ms": 11646,
+        "bound_backend": "Vulkan0",
+        "load_ms": 718,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 38.53767924609308,
+        "text": "I was walking the highway past the burned-out red rocket sign. Got a hole in my pocket. A pipe rifle past its prime. Then I heard them Brahmin bells coming down that broken road. There she was, trash can Carla hauling half the Commonwealth load. Oh, trash can Carla, what you got in that old car? A rusty gun, a busted fan, and something that'll fix my heart. You got junk from Boston to Quincy. Lord knows where you've been, but if I need it, you got it. So I'll be back again. I said, Carla, I need a weapon. She said, Boy, you're in luck. She pulled a rifle from the wagon right beside a pile of junk. I said, How much? She named the price. Nearly knocked me on my ass. I traded caps, a toaster, two spoons, and an old cracked piece of glass. Poor Trash King Carla, what you got in that old cart? A suit of armor, duct tape, and a toaster from before the bombs fell apart. You got junk from Boston to Quincy. Lord knows where you've been, but if I need it, you got it. So I'll be back again. She rolls through Sanctuary, then she's gone before the dawn. Next thing you know, she's in Bunker Hill like she teleported on. Ain't nobody asking questions, 'cause we all know better than that. You don't ask where Carla gets it. You just ask if she's got it. Oh, she got springs and screws and wonder glue. She got gears and oil and steel. She got three old cameras, a bowling ball, and something you can probably eat for a meal. And if she ain't got what you're looking for, she'll probably have it next week. How she finds this stuff out in the wastes, ain't none of us gonna speak. Oh. Old trash can, Carla, queen of the Commonwealth Road. Got a brum and got a wagon and a goddamn mystery load. From the ruins down to Bunker Hill, she's been everywhere I've been, and if I need it, she probably got it. So I'll be waiting when Trash Can Carla rolls in. Got something for you. Yeah, Carla. You always do.",
+        "transcribe_ms": [
+          11646
+        ]
+      },
+      "bound_backend": "Vulkan0",
+      "bound_device": null,
+      "transcript": "I was walking the highway past the burned-out red rocket sign. Got a hole in my pocket. A pipe rifle past its prime. Then I heard them Brahmin bells coming down that broken road. There she was, trash can Carla hauling half the Commonwealth load. Oh, trash can Carla, what you got in that old car? A rusty gun, a busted fan, and something that'll fix my heart. You got junk from Boston to Quincy. Lord knows where you've been, but if I need it, you got it. So I'll be back again. I said, Carla, I need a weapon. She said, Boy, you're in luck. She pulled a rifle from the wagon right beside a pile of junk. I said, How much? She named the price. Nearly knocked me on my ass. I traded caps, a toaster, two spoons, and an old cracked piece of glass. Poor Trash King Carla, what you got in that old cart? A suit of armor, duct tape, and a toaster from before the bombs fell apart. You got junk from Boston to Quincy. Lord knows where you've been, but if I need it, you got it. So I'll be back again. She rolls through Sanctuary, then she's gone before the dawn. Next thing you know, she's in Bunker Hill like she teleported on. Ain't nobody asking questions, 'cause we all know better than that. You don't ask where Carla gets it. You just ask if she's got it. Oh, she got springs and screws and wonder glue. She got gears and oil and steel. She got three old cameras, a bowling ball, and something you can probably eat for a meal. And if she ain't got what you're looking for, she'll probably have it next week. How she finds this stuff out in the wastes, ain't none of us gonna speak. Oh. Old trash can, Carla, queen of the Commonwealth Road. Got a brum and got a wagon and a goddamn mystery load. From the ruins down to Bunker Hill, she's been everywhere I've been, and if I need it, she probably got it. So I'll be waiting when Trash Can Carla rolls in. Got something for you. Yeah, Carla. You always do.",
+      "metrics": {
+        "reference_words": 367,
+        "hypothesis_words": 371,
+        "substitutions": 19,
+        "deletions": 5,
+        "insertions": 9,
+        "total_errors": 33,
+        "wer": 0.08991825613079019,
+        "word_accuracy": 0.9100817438692098
+      },
+      "elapsed_seconds": 13.182
+    },
+    {
+      "job": 27,
+      "title": "Waiting at the Red Rocket",
+      "mode": "full_mix",
+      "classification": "vocal",
+      "reference": "i left the porch light burning though the power's been gone for years put a chair beside the window and poured myself a beer you said you'd meet me someday when the fighting finally stopped so i keep on watching that old road though i know you never got i'm waiting at the red rocket watching shadows cross the road i'm waiting at the red rocket carrying this heavy load every night i tell myself tomorrow you'll come home i'm waiting at the red rocket but i'm waiting here alone i found your old leather jacket hanging where you left it last still smells a little like you and a whole lot like the past the world went up in fire then it buried all the stars now i watch the commonwealth from this broken down old yard i'm waiting at the red rocket watching shadows cross the road i'm waiting at the red rocket carrying this heavy load every night i tell myself tomorrow you'll come home i'm waiting at the red rocket but i'm waiting here alone maybe somebody saw you maybe somebody knows maybe you're walking somewhere down some long forgotten road or maybe i've been waiting for something i already know maybe i ain't waiting for you maybe i just can't let go i'm waiting at the red rocket watching shadows cross the road i'm waiting at the red rocket carrying this heavy load maybe you ain't coming home maybe i already know i'm waiting at the red rocket and i guess it's time to go i left the porch light burning just in case",
+      "yamnet_vocal_detected": true,
+      "status": "repetition_abort",
+      "peak_gpu_c": 75.0,
+      "returncode": 1,
+      "diagnostic": "FO] [transcribe_cpp] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:30:15][transcribe_worker][INFO] [transcribe_cpp] transcribe_init_backends: 2 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU\n[2026-11-25][13:30:15][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: using selected vulkan device: Vulkan0\n[2026-11-25][13:30:15][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: weights copied: 0.0 MiB in Vulkan0 (device keeps weights in its own memory)\n[2026-11-25][13:30:16][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: gate+up aliased for 28/28 blocks (714.0 MiB not duplicated)\n[2026-11-25][13:30:16][handy_app_lib::managers::transcription][INFO] Loaded transcribe-cpp model 'handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf' (requested Auto, requested device Index(0), bound backend 'Vulkan0', bound device 'AMD Radeon RX 7600 XT (RADV NAVI33)', supports_streaming=false, supports_translate=false, supports_language_detect=true)\n[2026-11-25][13:30:16][handy_app_lib::managers::transcription][INFO] Transcription language: auto (Model)\n[2026-11-25][13:30:16][transcribe_cpp][INFO] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:30:16][transcribe_cpp][INFO] transcribe_init_backends: 1 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: CPU\n[2026-11-25][13:30:16][transcribe_cpp][INFO] silero_vad: using cpu backend (strict)\n[2026-11-25][13:30:16][transcribe_cpp][INFO] silero_vad: weights memory-mapped: 1.2 MiB in CPU_Mapped\n[2026-11-25][13:30:17][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 1 (8.1s of audio) in 0.39s (21x real time)\n[2026-11-25][13:30:18][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 2 (40.0s of audio) in 0.92s (43x real time)\n[2026-11-25][13:30:19][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 3 (40.0s of audio) in 1.03s (39x real time)\n[2026-11-25][13:30:20][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 4 (40.0s of audio) in 0.84s (48x real time)\n[2026-11-25][13:30:21][transcribe_worker][WARN] [transcribe_cpp] qwen3_asr run: output began repeating a 2-token block; decode stopped with the repeats dropped (6 tokens kept). The transcript may be incomplete.\n[2026-11-25][13:30:21][handy_app_lib::managers::transcription::chunked][INFO] Chunk decoding stopped: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\nerror: transcribe failed: transcribe-cpp transcription failed: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\n\n",
+      "elapsed_seconds": 6.924
+    },
+    {
+      "job": 28,
+      "title": "Waiting at the Red Rocket",
+      "mode": "isolated_vocals",
+      "classification": "vocal",
+      "reference": "i left the porch light burning though the power's been gone for years put a chair beside the window and poured myself a beer you said you'd meet me someday when the fighting finally stopped so i keep on watching that old road though i know you never got i'm waiting at the red rocket watching shadows cross the road i'm waiting at the red rocket carrying this heavy load every night i tell myself tomorrow you'll come home i'm waiting at the red rocket but i'm waiting here alone i found your old leather jacket hanging where you left it last still smells a little like you and a whole lot like the past the world went up in fire then it buried all the stars now i watch the commonwealth from this broken down old yard i'm waiting at the red rocket watching shadows cross the road i'm waiting at the red rocket carrying this heavy load every night i tell myself tomorrow you'll come home i'm waiting at the red rocket but i'm waiting here alone maybe somebody saw you maybe somebody knows maybe you're walking somewhere down some long forgotten road or maybe i've been waiting for something i already know maybe i ain't waiting for you maybe i just can't let go i'm waiting at the red rocket watching shadows cross the road i'm waiting at the red rocket carrying this heavy load maybe you ain't coming home maybe i already know i'm waiting at the red rocket and i guess it's time to go i left the porch light burning just in case",
+      "yamnet_vocal_detected": true,
+      "status": "completed",
+      "peak_gpu_c": 79.0,
+      "returncode": 0,
+      "raw_result": {
+        "audio_secs": 472.529,
+        "best_ms": 9849,
+        "bound_backend": "Vulkan0",
+        "load_ms": 726,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 47.97735810742207,
+        "text": "I left the porch light burning, though the power's been gone for years. Put a chair beside the window and poured myself a beer. You said you'd meet me someday when the fighting finally stops. So I keep on watching that old road, though I know you never got. I'm waiting at the red rocket, watching shadows cross the road. I'm waiting at the red rocket, carrying this heavy load. Every night I tell myself tomorrow you'll come home. I'm waiting at the red rocket, but I'm waiting here alone. I found your old leather jacket. Hanging where you left it last, still smells a little like you and a whole lot like the past. The world went up in fire. Then it buried all the stars. Now I watch the Commonwealth from this broken down old yard. I'm waiting at the Red Rocket. Watching shadows cross the road. I'm waiting at the red light, carrying this heavy load. Every night I tell myself. Tomorrow you'll come home. I'm waiting at the Red Rocking, but I'm waiting here alone. Maybe somebody saw you. Maybe somebody knows. Maybe you're walking somewhere down some long-forgotten road, or maybe I've been waiting for something I've. Already know. Maybe I ain't waiting for you. Maybe I just can't let go. I'm waiting up the lead rocket. Watching shadows cross the road. I'm waiting at the red light, carrying this heavy load. Maybe you ain't coming home. Maybe I will. Let it know. I'm waiting at the red rocket, and I guess it's time to go. I left the porch light burning just in case.",
+        "transcribe_ms": [
+          9849
+        ]
+      },
+      "bound_backend": "Vulkan0",
+      "bound_device": null,
+      "transcript": "I left the porch light burning, though the power's been gone for years. Put a chair beside the window and poured myself a beer. You said you'd meet me someday when the fighting finally stops. So I keep on watching that old road, though I know you never got. I'm waiting at the red rocket, watching shadows cross the road. I'm waiting at the red rocket, carrying this heavy load. Every night I tell myself tomorrow you'll come home. I'm waiting at the red rocket, but I'm waiting here alone. I found your old leather jacket. Hanging where you left it last, still smells a little like you and a whole lot like the past. The world went up in fire. Then it buried all the stars. Now I watch the Commonwealth from this broken down old yard. I'm waiting at the Red Rocket. Watching shadows cross the road. I'm waiting at the red light, carrying this heavy load. Every night I tell myself. Tomorrow you'll come home. I'm waiting at the Red Rocking, but I'm waiting here alone. Maybe somebody saw you. Maybe somebody knows. Maybe you're walking somewhere down some long-forgotten road, or maybe I've been waiting for something I've. Already know. Maybe I ain't waiting for you. Maybe I just can't let go. I'm waiting up the lead rocket. Watching shadows cross the road. I'm waiting at the red light, carrying this heavy load. Maybe you ain't coming home. Maybe I will. Let it know. I'm waiting at the red rocket, and I guess it's time to go. I left the porch light burning just in case.",
+      "metrics": {
+        "reference_words": 269,
+        "hypothesis_words": 271,
+        "substitutions": 8,
+        "deletions": 0,
+        "insertions": 2,
+        "total_errors": 10,
+        "wer": 0.03717472118959108,
+        "word_accuracy": 0.9628252788104089
+      },
+      "elapsed_seconds": 11.154
+    },
+    {
+      "job": 29,
+      "title": "What the Night Remembers",
+      "mode": "full_mix",
+      "classification": "bracket_only",
+      "reference": "",
+      "yamnet_vocal_detected": false,
+      "status": "repetition_abort",
+      "peak_gpu_c": 70.0,
+      "returncode": 1,
+      "diagnostic": "pt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU\n[2026-11-25][13:30:33][handy_app_lib::managers::transcription][INFO] transcribe-cpp initialized with 2 compute device(s): [Vulkan0 (vulkan), CPU (cpu)]\n[2026-11-25][13:30:33][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded Vulkan backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-vulkan.so\n[2026-11-25][13:30:33][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:30:33][transcribe_worker][INFO] [transcribe_cpp] transcribe_init_backends: 2 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU\n[2026-11-25][13:30:33][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: using selected vulkan device: Vulkan0\n[2026-11-25][13:30:33][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: weights copied: 0.0 MiB in Vulkan0 (device keeps weights in its own memory)\n[2026-11-25][13:30:34][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: gate+up aliased for 28/28 blocks (714.0 MiB not duplicated)\n[2026-11-25][13:30:34][handy_app_lib::managers::transcription][INFO] Loaded transcribe-cpp model 'handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf' (requested Auto, requested device Index(0), bound backend 'Vulkan0', bound device 'AMD Radeon RX 7600 XT (RADV NAVI33)', supports_streaming=false, supports_translate=false, supports_language_detect=true)\n[2026-11-25][13:30:34][handy_app_lib::managers::transcription][INFO] Transcription language: auto (Model)\n[2026-11-25][13:30:34][transcribe_cpp][INFO] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:30:34][transcribe_cpp][INFO] transcribe_init_backends: 1 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: CPU\n[2026-11-25][13:30:34][transcribe_cpp][INFO] silero_vad: using cpu backend (strict)\n[2026-11-25][13:30:34][transcribe_cpp][INFO] silero_vad: weights memory-mapped: 1.2 MiB in CPU_Mapped\n[2026-11-25][13:30:35][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 1 (40.0s of audio) in 0.46s (87x real time)\n[2026-11-25][13:30:36][transcribe_worker][WARN] [transcribe_cpp] qwen3_asr run: output began repeating a 2-token block; decode stopped with the repeats dropped (6 tokens kept). The transcript may be incomplete.\n[2026-11-25][13:30:36][handy_app_lib::managers::transcription::chunked][INFO] Chunk decoding stopped: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\nerror: transcribe failed: transcribe-cpp transcription failed: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\n\n",
+      "elapsed_seconds": 3.871
+    },
+    {
+      "job": 30,
+      "title": "What the Night Remembers",
+      "mode": "isolated_vocals",
+      "classification": "bracket_only",
+      "reference": "",
+      "yamnet_vocal_detected": false,
+      "status": "repetition_abort",
+      "peak_gpu_c": 69.0,
+      "returncode": 1,
+      "diagnostic": "pt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU\n[2026-11-25][13:30:37][handy_app_lib::managers::transcription][INFO] transcribe-cpp initialized with 2 compute device(s): [Vulkan0 (vulkan), CPU (cpu)]\n[2026-11-25][13:30:37][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded Vulkan backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-vulkan.so\n[2026-11-25][13:30:37][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:30:37][transcribe_worker][INFO] [transcribe_cpp] transcribe_init_backends: 2 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU\n[2026-11-25][13:30:37][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: using selected vulkan device: Vulkan0\n[2026-11-25][13:30:37][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: weights copied: 0.0 MiB in Vulkan0 (device keeps weights in its own memory)\n[2026-11-25][13:30:38][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: gate+up aliased for 28/28 blocks (714.0 MiB not duplicated)\n[2026-11-25][13:30:38][handy_app_lib::managers::transcription][INFO] Loaded transcribe-cpp model 'handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf' (requested Auto, requested device Index(0), bound backend 'Vulkan0', bound device 'AMD Radeon RX 7600 XT (RADV NAVI33)', supports_streaming=false, supports_translate=false, supports_language_detect=true)\n[2026-11-25][13:30:38][handy_app_lib::managers::transcription][INFO] Transcription language: auto (Model)\n[2026-11-25][13:30:38][transcribe_cpp][INFO] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:30:38][transcribe_cpp][INFO] transcribe_init_backends: 1 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: CPU\n[2026-11-25][13:30:38][transcribe_cpp][INFO] silero_vad: using cpu backend (strict)\n[2026-11-25][13:30:38][transcribe_cpp][INFO] silero_vad: weights memory-mapped: 1.2 MiB in CPU_Mapped\n[2026-11-25][13:30:39][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 1 (40.0s of audio) in 0.46s (87x real time)\n[2026-11-25][13:30:40][transcribe_worker][WARN] [transcribe_cpp] qwen3_asr run: output began repeating a 1-token block; decode stopped with the repeats dropped (5 tokens kept). The transcript may be incomplete.\n[2026-11-25][13:30:40][handy_app_lib::managers::transcription::chunked][INFO] Chunk decoding stopped: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\nerror: transcribe failed: transcribe-cpp transcription failed: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\n\n",
+      "elapsed_seconds": 3.621
+    },
+    {
+      "job": 31,
+      "title": "Whiskey in My Cup",
+      "mode": "full_mix",
+      "classification": "vocal",
+      "reference": "i pour one out for the broken road ash in my boots and a heart too cold your name still burns in the campfire smoke but the world went black when the green fire spoke tin roof shelter bent up tin can i learned to live with a shaking hand got a rusted gun and a lucky dime and a love that died in a different time if i call your name will it cut through the rain if i reach for you will there be anything to hold me to whiskey in my cup dust in my lung i keep moving on though the night is long whiskey in my cup i won't give up i'm still standing here in the fallout we used to dance where the dry creek ran now a rad soaked wind owns the land heard your laugh in a broken door now i hear the dead in the cellar floor found your ring in a baby food tin by a sign half buried in the dust and wind held it tight till my knuckles turned white like love could survive in the poison light if i call your name will it cut through the rain if i reach for you will there be anything to hold me to whiskey in my cup dust in my lung i keep moving on though the night is long whiskey in my cup i won't give up i'm still standing here in the fallout some folks pray to the sky some folks pray for rain i pray my bones stay tough and my soul stay sane if the world ends twice i'll still be here with a scarred up smile and a trembling tear whiskey in my cup dust in my lung i keep moving on though the night is long whiskey in my cup i won't give up i'm still standing here in the fallout smoke on the horizon your ghost in my chest one last swallow then i'll do my best",
+      "yamnet_vocal_detected": true,
+      "status": "completed",
+      "peak_gpu_c": 80.0,
+      "returncode": 0,
+      "raw_result": {
+        "audio_secs": 314.1485625,
+        "best_ms": 9474,
+        "bound_backend": "Vulkan0",
+        "load_ms": 752,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 33.1590207409753,
+        "text": "I pour one out for the broken road. Cash in my boots and a heart too cold. Your name still burns in the campfire smoke, but the world went black when the green fire spoke. Tin roof shelter, bent up tin can. I learned to live with a shaking hand. Got a rusted gun and a lucky dime, and a love that died in a different time. If I call your name, will it cut through the rain? If I reach for For you, will there be anything to hold me to? Whiskey in my cup, dust in my lungs. I keep moving on, though the night is long. Whiskey in my cup, I won't give up. I'm still standing here in the fallout. Used to dance where the dry creek ran. Now red soaped wind owns the land. Heard your laugh in a broken door. Now I hear the dead in the cellophane. Found your ring in a baby food tin. By sign half buried in the dust and wind. Held it tight till my knuckles turned white. Why, like love could survive in the poison light? If I call your name, will it cut through the rain? If I reach for you, will there be anything to hold me to? Whiskey in my cup, dust in my lungs. I keep moving on, though the night is long. Whiskey in my cup. Up, I won't give up. I'm still standing here in the fallout. Some folks pray to the sky, some folks pray for rain. I pray my bones stay tough and my soul stay sane. If the world ends twice, I'll still be here. With a scarred up smile and a trembling tear. Whiskey in my cup, dust in my lungs. I keep moving on, though the night is long. Whiskey in my cup, I won't give up. I'm still standing here. The fallout, smoke on the horizon, your ghost in my chest. One last swallow, then I'll do my best.",
+        "transcribe_ms": [
+          9474
+        ]
+      },
+      "bound_backend": "Vulkan0",
+      "bound_device": null,
+      "transcript": "I pour one out for the broken road. Cash in my boots and a heart too cold. Your name still burns in the campfire smoke, but the world went black when the green fire spoke. Tin roof shelter, bent up tin can. I learned to live with a shaking hand. Got a rusted gun and a lucky dime, and a love that died in a different time. If I call your name, will it cut through the rain? If I reach for For you, will there be anything to hold me to? Whiskey in my cup, dust in my lungs. I keep moving on, though the night is long. Whiskey in my cup, I won't give up. I'm still standing here in the fallout. Used to dance where the dry creek ran. Now red soaped wind owns the land. Heard your laugh in a broken door. Now I hear the dead in the cellophane. Found your ring in a baby food tin. By sign half buried in the dust and wind. Held it tight till my knuckles turned white. Why, like love could survive in the poison light? If I call your name, will it cut through the rain? If I reach for you, will there be anything to hold me to? Whiskey in my cup, dust in my lungs. I keep moving on, though the night is long. Whiskey in my cup. Up, I won't give up. I'm still standing here in the fallout. Some folks pray to the sky, some folks pray for rain. I pray my bones stay tough and my soul stay sane. If the world ends twice, I'll still be here. With a scarred up smile and a trembling tear. Whiskey in my cup, dust in my lungs. I keep moving on, though the night is long. Whiskey in my cup, I won't give up. I'm still standing here. The fallout, smoke on the horizon, your ghost in my chest. One last swallow, then I'll do my best.",
+      "metrics": {
+        "reference_words": 335,
+        "hypothesis_words": 333,
+        "substitutions": 7,
+        "deletions": 5,
+        "insertions": 3,
+        "total_errors": 15,
+        "wer": 0.04477611940298507,
+        "word_accuracy": 0.9552238805970149
+      },
+      "elapsed_seconds": 10.869
+    },
+    {
+      "job": 32,
+      "title": "Whiskey in My Cup",
+      "mode": "isolated_vocals",
+      "classification": "vocal",
+      "reference": "i pour one out for the broken road ash in my boots and a heart too cold your name still burns in the campfire smoke but the world went black when the green fire spoke tin roof shelter bent up tin can i learned to live with a shaking hand got a rusted gun and a lucky dime and a love that died in a different time if i call your name will it cut through the rain if i reach for you will there be anything to hold me to whiskey in my cup dust in my lung i keep moving on though the night is long whiskey in my cup i won't give up i'm still standing here in the fallout we used to dance where the dry creek ran now a rad soaked wind owns the land heard your laugh in a broken door now i hear the dead in the cellar floor found your ring in a baby food tin by a sign half buried in the dust and wind held it tight till my knuckles turned white like love could survive in the poison light if i call your name will it cut through the rain if i reach for you will there be anything to hold me to whiskey in my cup dust in my lung i keep moving on though the night is long whiskey in my cup i won't give up i'm still standing here in the fallout some folks pray to the sky some folks pray for rain i pray my bones stay tough and my soul stay sane if the world ends twice i'll still be here with a scarred up smile and a trembling tear whiskey in my cup dust in my lung i keep moving on though the night is long whiskey in my cup i won't give up i'm still standing here in the fallout smoke on the horizon your ghost in my chest one last swallow then i'll do my best",
+      "yamnet_vocal_detected": true,
+      "status": "completed",
+      "peak_gpu_c": 82.0,
+      "returncode": 0,
+      "raw_result": {
+        "audio_secs": 314.1485625,
+        "best_ms": 9061,
+        "bound_backend": "Vulkan0",
+        "load_ms": 720,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 34.670407515726744,
+        "text": "I pour one out for the broken road. Ash in my boots and a heart too cold. Your name still burns in the campfire smoke, but the world went black when the green fire spoke. Tin roof shelter, bent up tin can. I learned to live with a shaking hand. Got a rusty gun and a lucky dime, and a love that died in a different time. If I call your name. Will it cut through the rain? If I reach for you, will there be anything to hold me to? Whiskey in my cup, dust in my lungs. I keep moving on, though the night is long. Whiskey in my cup. I won't give up. I'm still standing here in the fallout. Used to dance with the dry creek ran. Now red soaked wind owns the land. Heard your laugh in a broken door. Now I hear the dead in the cellar float. Found your ring in a baby food tin by sign half buried in the dust and wind. Held it tight till my knuckles turned white. Like love could survive in the poison light if I call your name. Will it cut through the rain? If I reach for you, will there be anything to hold me to? Whiskey in my cup, dust in my lungs. I keep moving on, though the night is long. Whiskey in my cup. I won't give up. I'm still standing here in the fallout. Some folks pray to the sky. Some folks pray for rain. I pray my bones stay tough. And my soul stays sane. If the world ends twice, I'll still be here with a scarred up smile and a trembling tear. Whiskey in my cup, dust in my lungs. I keep moving on, though the night is long. Whiskey in my cup, and I won't give up. I'm still standing here in the fallout. Smoke on the horizon. Your ghost in my chest. One last swallow, then I'll do my best.",
+        "transcribe_ms": [
+          9061
+        ]
+      },
+      "bound_backend": "Vulkan0",
+      "bound_device": null,
+      "transcript": "I pour one out for the broken road. Ash in my boots and a heart too cold. Your name still burns in the campfire smoke, but the world went black when the green fire spoke. Tin roof shelter, bent up tin can. I learned to live with a shaking hand. Got a rusty gun and a lucky dime, and a love that died in a different time. If I call your name. Will it cut through the rain? If I reach for you, will there be anything to hold me to? Whiskey in my cup, dust in my lungs. I keep moving on, though the night is long. Whiskey in my cup. I won't give up. I'm still standing here in the fallout. Used to dance with the dry creek ran. Now red soaked wind owns the land. Heard your laugh in a broken door. Now I hear the dead in the cellar float. Found your ring in a baby food tin by sign half buried in the dust and wind. Held it tight till my knuckles turned white. Like love could survive in the poison light if I call your name. Will it cut through the rain? If I reach for you, will there be anything to hold me to? Whiskey in my cup, dust in my lungs. I keep moving on, though the night is long. Whiskey in my cup. I won't give up. I'm still standing here in the fallout. Some folks pray to the sky. Some folks pray for rain. I pray my bones stay tough. And my soul stays sane. If the world ends twice, I'll still be here with a scarred up smile and a trembling tear. Whiskey in my cup, dust in my lungs. I keep moving on, though the night is long. Whiskey in my cup, and I won't give up. I'm still standing here in the fallout. Smoke on the horizon. Your ghost in my chest. One last swallow, then I'll do my best.",
+      "metrics": {
+        "reference_words": 335,
+        "hypothesis_words": 333,
+        "substitutions": 8,
+        "deletions": 3,
+        "insertions": 1,
+        "total_errors": 12,
+        "wer": 0.03582089552238806,
+        "word_accuracy": 0.9641791044776119
+      },
+      "elapsed_seconds": 10.669
+    },
+    {
+      "job": 33,
+      "title": "WhiskeyandSilence",
+      "mode": "full_mix",
+      "classification": "bracket_only",
+      "reference": "",
+      "yamnet_vocal_detected": false,
+      "status": "repetition_abort",
+      "peak_gpu_c": 67.0,
+      "returncode": 1,
+      "diagnostic": "3:31:02][transcribe_worker][INFO] [transcribe_cpp] transcribe_init_backends: 2 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU\n[2026-11-25][13:31:02][handy_app_lib::managers::transcription][INFO] transcribe-cpp initialized with 2 compute device(s): [Vulkan0 (vulkan), CPU (cpu)]\n[2026-11-25][13:31:02][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded Vulkan backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-vulkan.so\n[2026-11-25][13:31:02][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:31:02][transcribe_worker][INFO] [transcribe_cpp] transcribe_init_backends: 2 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU\n[2026-11-25][13:31:03][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: using selected vulkan device: Vulkan0\n[2026-11-25][13:31:03][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: weights copied: 0.0 MiB in Vulkan0 (device keeps weights in its own memory)\n[2026-11-25][13:31:03][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: gate+up aliased for 28/28 blocks (714.0 MiB not duplicated)\n[2026-11-25][13:31:03][handy_app_lib::managers::transcription][INFO] Loaded transcribe-cpp model 'handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf' (requested Auto, requested device Index(0), bound backend 'Vulkan0', bound device 'AMD Radeon RX 7600 XT (RADV NAVI33)', supports_streaming=false, supports_translate=false, supports_language_detect=true)\n[2026-11-25][13:31:03][handy_app_lib::managers::transcription][INFO] Transcription language: auto (Model)\n[2026-11-25][13:31:03][transcribe_cpp][INFO] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:31:03][transcribe_cpp][INFO] transcribe_init_backends: 1 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: CPU\n[2026-11-25][13:31:03][transcribe_cpp][INFO] silero_vad: using cpu backend (strict)\n[2026-11-25][13:31:03][transcribe_cpp][INFO] silero_vad: weights memory-mapped: 1.2 MiB in CPU_Mapped\n[2026-11-25][13:31:05][transcribe_worker][WARN] [transcribe_cpp] qwen3_asr run: output began repeating a 2-token block; decode stopped with the repeats dropped (6 tokens kept). The transcript may be incomplete.\n[2026-11-25][13:31:05][handy_app_lib::managers::transcription::chunked][INFO] Chunk decoding stopped: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\nerror: transcribe failed: transcribe-cpp transcription failed: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\n\n",
+      "elapsed_seconds": 3.871
+    },
+    {
+      "job": 34,
+      "title": "WhiskeyandSilence",
+      "mode": "isolated_vocals",
+      "classification": "bracket_only",
+      "reference": "",
+      "yamnet_vocal_detected": false,
+      "status": "completed",
+      "peak_gpu_c": 69.0,
+      "returncode": 0,
+      "raw_result": {
+        "audio_secs": 463.177125,
+        "best_ms": 5587,
+        "bound_backend": "Vulkan0",
+        "load_ms": 716,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 82.90265348129587,
+        "text": "Oh, oh, oh.",
+        "transcribe_ms": [
+          5587
+        ]
+      },
+      "bound_backend": "Vulkan0",
+      "bound_device": null,
+      "transcript": "Oh, oh, oh.",
+      "metrics": {
+        "reference_words": 0,
+        "hypothesis_words": 3,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 3,
+        "total_errors": 3,
+        "wer": null,
+        "word_accuracy": null
+      },
+      "elapsed_seconds": 7.124
+    }
+  ]
+}

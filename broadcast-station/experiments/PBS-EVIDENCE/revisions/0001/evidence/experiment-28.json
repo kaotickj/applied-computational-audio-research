@@ -1,0 +1,29 @@
+{
+  "status": "NO-GO; independent validation cannot be certified",
+  "coverage": {
+    "fallout": {
+      "vocal_recordings": 10,
+      "qwen_completed": 6,
+      "cohere_completed": 8,
+      "any_qwen_or_cohere_completed": 8,
+      "three_models_completed": 6
+    },
+    "ordinary_english": {
+      "vocal_recordings": 10,
+      "qwen_completed": 9,
+      "cohere_completed": 10,
+      "any_qwen_or_cohere_completed": 10,
+      "three_models_completed": 9
+    }
+  },
+  "meaningful_accuracy": null,
+  "detected_hallucinations": null,
+  "reasons": [
+    "Embedded lyrics explicitly marked reference_is_verified_performance=false.",
+    "No independent held-out performance reference established.",
+    "Word insertions against unverified lyrics are discrepancies, not confirmed hallucinations.",
+    "Incomplete inference cases excluded from paired scoring must remain visible in coverage.",
+    "Reused development recordings cannot certify independent end-to-end performance."
+  ],
+  "production_modified": false
+}

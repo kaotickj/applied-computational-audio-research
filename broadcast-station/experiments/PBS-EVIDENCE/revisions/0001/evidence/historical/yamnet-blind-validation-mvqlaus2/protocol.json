@@ -1,0 +1,14 @@
+{
+  "model_sha256": "4d8b4a53282dc83ef04e3e7dbc4fbc98082e34e44ed798e16c3a0cdd4c584faf",
+  "manifest_sha256": "7293b60ad9e497614ce9ac015e4247af8f333b3933c5a68b5bc7356461987530",
+  "sample_rate": 16000,
+  "window_samples": 15600,
+  "stride_samples": 7680,
+  "threshold": 0.25,
+  "minimum_consecutive_windows": 3,
+  "score": "max(Speech, Singing)",
+  "input": "isolated_vocals",
+  "ground_truth": "independent owner classification",
+  "predictions_blinded": true,
+  "threshold_frozen": true
+}

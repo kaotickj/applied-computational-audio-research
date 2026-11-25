@@ -1,0 +1,282 @@
+{
+  "correct": {
+    "status": "completed",
+    "actual_text": "The little dog walked slowly through the garden",
+    "supplied_text": "The little dog walked slowly through the garden",
+    "words": [
+      {
+        "text": "The",
+        "start": 0.16,
+        "end": 0.32,
+        "duration": 0.16
+      },
+      {
+        "text": "little",
+        "start": 0.32,
+        "end": 0.64,
+        "duration": 0.32
+      },
+      {
+        "text": "dog",
+        "start": 0.64,
+        "end": 1.04,
+        "duration": 0.4
+      },
+      {
+        "text": "walked",
+        "start": 1.04,
+        "end": 1.28,
+        "duration": 0.24
+      },
+      {
+        "text": "slowly",
+        "start": 1.28,
+        "end": 1.76,
+        "duration": 0.48
+      },
+      {
+        "text": "through",
+        "start": 1.76,
+        "end": 2.08,
+        "duration": 0.32
+      },
+      {
+        "text": "the",
+        "start": 2.08,
+        "end": 2.16,
+        "duration": 0.08
+      },
+      {
+        "text": "garden",
+        "start": 2.16,
+        "end": 2.72,
+        "duration": 0.56
+      }
+    ],
+    "zero_duration_words": 0
+  },
+  "one_substitution": {
+    "status": "completed",
+    "actual_text": "The little dog walked slowly through the garden",
+    "supplied_text": "The little cat walked slowly through the garden",
+    "words": [
+      {
+        "text": "The",
+        "start": 0.16,
+        "end": 0.32,
+        "duration": 0.16
+      },
+      {
+        "text": "little",
+        "start": 0.32,
+        "end": 0.64,
+        "duration": 0.32
+      },
+      {
+        "text": "cat",
+        "start": 0.64,
+        "end": 0.96,
+        "duration": 0.32
+      },
+      {
+        "text": "walked",
+        "start": 1.04,
+        "end": 1.28,
+        "duration": 0.24
+      },
+      {
+        "text": "slowly",
+        "start": 1.28,
+        "end": 1.76,
+        "duration": 0.48
+      },
+      {
+        "text": "through",
+        "start": 1.76,
+        "end": 2.08,
+        "duration": 0.32
+      },
+      {
+        "text": "the",
+        "start": 2.08,
+        "end": 2.16,
+        "duration": 0.08
+      },
+      {
+        "text": "garden",
+        "start": 2.16,
+        "end": 2.72,
+        "duration": 0.56
+      }
+    ],
+    "zero_duration_words": 0
+  },
+  "one_insertion": {
+    "status": "completed",
+    "actual_text": "The little dog walked slowly through the garden",
+    "supplied_text": "The little brown dog walked slowly through the garden",
+    "words": [
+      {
+        "text": "The",
+        "start": 0.16,
+        "end": 0.32,
+        "duration": 0.16
+      },
+      {
+        "text": "little",
+        "start": 0.32,
+        "end": 0.64,
+        "duration": 0.32
+      },
+      {
+        "text": "brown",
+        "start": 0.64,
+        "end": 0.96,
+        "duration": 0.32
+      },
+      {
+        "text": "dog",
+        "start": 0.96,
+        "end": 1.12,
+        "duration": 0.16
+      },
+      {
+        "text": "walked",
+        "start": 1.12,
+        "end": 1.28,
+        "duration": 0.16
+      },
+      {
+        "text": "slowly",
+        "start": 1.28,
+        "end": 1.76,
+        "duration": 0.48
+      },
+      {
+        "text": "through",
+        "start": 1.76,
+        "end": 2.08,
+        "duration": 0.32
+      },
+      {
+        "text": "the",
+        "start": 2.08,
+        "end": 2.16,
+        "duration": 0.08
+      },
+      {
+        "text": "garden",
+        "start": 2.16,
+        "end": 2.72,
+        "duration": 0.56
+      }
+    ],
+    "zero_duration_words": 0
+  },
+  "one_deletion": {
+    "status": "completed",
+    "actual_text": "The little dog walked slowly through the garden",
+    "supplied_text": "The little dog walked through the garden",
+    "words": [
+      {
+        "text": "The",
+        "start": 0.16,
+        "end": 0.32,
+        "duration": 0.16
+      },
+      {
+        "text": "little",
+        "start": 0.32,
+        "end": 0.64,
+        "duration": 0.32
+      },
+      {
+        "text": "dog",
+        "start": 0.64,
+        "end": 1.04,
+        "duration": 0.4
+      },
+      {
+        "text": "walked",
+        "start": 1.04,
+        "end": 1.28,
+        "duration": 0.24
+      },
+      {
+        "text": "through",
+        "start": 1.28,
+        "end": 1.44,
+        "duration": 0.16
+      },
+      {
+        "text": "the",
+        "start": 1.44,
+        "end": 1.76,
+        "duration": 0.32
+      },
+      {
+        "text": "garden",
+        "start": 2.16,
+        "end": 2.72,
+        "duration": 0.56
+      }
+    ],
+    "zero_duration_words": 0
+  },
+  "incorrect": {
+    "status": "completed",
+    "actual_text": "The little dog walked slowly through the garden",
+    "supplied_text": "Seven purple mountains floated high above the ocean",
+    "words": [
+      {
+        "text": "Seven",
+        "start": 0.16,
+        "end": 0.64,
+        "duration": 0.48
+      },
+      {
+        "text": "purple",
+        "start": 0.64,
+        "end": 1.12,
+        "duration": 0.48
+      },
+      {
+        "text": "mountains",
+        "start": 1.12,
+        "end": 1.44,
+        "duration": 0.32
+      },
+      {
+        "text": "floated",
+        "start": 1.44,
+        "end": 1.84,
+        "duration": 0.4
+      },
+      {
+        "text": "high",
+        "start": 1.84,
+        "end": 1.84,
+        "duration": 0.0
+      },
+      {
+        "text": "above",
+        "start": 2.08,
+        "end": 2.08,
+        "duration": 0.0
+      },
+      {
+        "text": "the",
+        "start": 2.08,
+        "end": 2.64,
+        "duration": 0.56
+      },
+      {
+        "text": "ocean",
+        "start": 2.64,
+        "end": 2.72,
+        "duration": 0.08
+      }
+    ],
+    "zero_duration_words": 2
+  }
+}
