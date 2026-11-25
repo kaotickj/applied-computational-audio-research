@@ -1,0 +1,43 @@
+{
+  "settings": {
+    "source": "",
+    "file": "/media/kaotickj/New Volume/Dance in the Glow.mp3",
+    "gpu": false,
+    "window": 10,
+    "interval": 5,
+    "limit": 120,
+    "threads": 2,
+    "cli": "/opt/gnb-whisper-vulkan-src/build/bin/whisper-cli",
+    "model": "/var/lib/gnb-lyrics/models/whisper-vulkan/ggml-large-v3-q5_0.bin",
+    "gpu_lock": "/run/lock/gnb-ai-gpu.lock"
+  },
+  "results": [
+    {
+      "start": 0,
+      "end": 10.0,
+      "text": "不会",
+      "processing_seconds": 47.515,
+      "window_seconds": 10.0,
+      "result_age_seconds": 47.5,
+      "uncovered_audio_seconds": 0,
+      "decode_over_window": 4.751,
+      "refresh_target_met": false,
+      "recognizer_log_tail": "AVI33) (radv) | uma: 0 | fp16: 1 | bf16: 0 | fp4: 0 | warp size: 64 | shared memory: 65536 | int dot: 1 | matrix cores: KHR_coopmat\nwhisper_init_from_file_with_params_no_state: loading model from '/var/lib/gnb-lyrics/models/whisper-vulkan/ggml-large-v3-q5_0.bin'\nwhisper_init_with_params_no_state: use gpu    = 0\nwhisper_init_with_params_no_state: flash attn = 0\nwhisper_init_with_params_no_state: gpu_device = 0\nwhisper_init_with_params_no_state: dtw        = 0\nwhisper_init_with_params_no_state: devices    = 2\nwhisper_init_with_params_no_state: backends   = 2\nwhisper_model_load: loading model\nwhisper_model_load: n_vocab       = 51866\nwhisper_model_load: n_audio_ctx   = 1500\nwhisper_model_load: n_audio_state = 1280\nwhisper_model_load: n_audio_head  = 20\nwhisper_model_load: n_audio_layer = 32\nwhisper_model_load: n_text_ctx    = 448\nwhisper_model_load: n_text_state  = 1280\nwhisper_model_load: n_text_head   = 20\nwhisper_model_load: n_text_layer  = 32\nwhisper_model_load: n_mels        = 128\nwhisper_model_load: ftype         = 8\nwhisper_model_load: qntvr         = 2\nwhisper_model_load: type          = 5 (large v3)\nwhisper_model_load: adding 1609 extra tokens\nwhisper_model_load: n_langs       = 100\nwhisper_model_load:          CPU total size =  1080.47 MB\nwhisper_model_load: model size    = 1080.47 MB\nwhisper_backend_init_gpu: no GPU found\nwhisper_init_state: kv self size  =   83.89 MB\nwhisper_init_state: kv cross size =  251.66 MB\nwhisper_init_state: kv pad  size  =    7.86 MB\nwhisper_init_state: compute buffer (conv)   =   36.15 MB\nwhisper_init_state: compute buffer (encode) =  212.31 MB\nwhisper_init_state: compute buffer (cross)  =    9.27 MB\nwhisper_init_state: compute buffer (decode) =   99.12 MB\nread_audio_data: reading audio data from '/tmp/live-lyrics-test-jtbq8ni4/window.wav' ...\nread_audio_data: trying to decode with miniaudio\n\nsystem_info: n_threads = 2 / 12 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | \n\nmain: processing '/tmp/live-lyrics-test-jtbq8ni4/window.wav' (160000 samples, 10.0 sec), 2 threads, 1 processors, 1 beams + best of 1, lang = en, task = transcribe, timestamps = 1 ...\n\n\n[00:00:00.000 --> 00:00:23.280]  不会\noutput_json: saving output to '/tmp/live-lyrics-test-jtbq8ni4/recognition.json'\n\nwhisper_print_timings:     load time =   209.64 ms\nwhisper_print_timings:     fallbacks =   5 p /   0 h\nwhisper_print_timings:      mel time =    18.83 ms\nwhisper_print_timings:   sample time =   133.80 ms /     1 runs (   133.80 ms per run)\nwhisper_print_timings:   encode time = 35633.95 ms /     1 runs ( 35633.95 ms per run)\nwhisper_print_timings:   decode time = 10856.20 ms /   284 runs (    38.23 ms per run)\nwhisper_print_timings:   batchd time =   531.58 ms /    18 runs (    29.53 ms per run)\nwhisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)\nwhisper_print_timings:    total time = 47464.35 ms\n"
+    },
+    {
+      "start": 47.5,
+      "end": 57.5,
+      "text": "лен",
+      "processing_seconds": 47.727,
+      "window_seconds": 10.0,
+      "result_age_seconds": 47.8,
+      "uncovered_audio_seconds": 37.5,
+      "decode_over_window": 4.773,
+      "refresh_target_met": false,
+      "recognizer_log_tail": "VI33) (radv) | uma: 0 | fp16: 1 | bf16: 0 | fp4: 0 | warp size: 64 | shared memory: 65536 | int dot: 1 | matrix cores: KHR_coopmat\nwhisper_init_from_file_with_params_no_state: loading model from '/var/lib/gnb-lyrics/models/whisper-vulkan/ggml-large-v3-q5_0.bin'\nwhisper_init_with_params_no_state: use gpu    = 0\nwhisper_init_with_params_no_state: flash attn = 0\nwhisper_init_with_params_no_state: gpu_device = 0\nwhisper_init_with_params_no_state: dtw        = 0\nwhisper_init_with_params_no_state: devices    = 2\nwhisper_init_with_params_no_state: backends   = 2\nwhisper_model_load: loading model\nwhisper_model_load: n_vocab       = 51866\nwhisper_model_load: n_audio_ctx   = 1500\nwhisper_model_load: n_audio_state = 1280\nwhisper_model_load: n_audio_head  = 20\nwhisper_model_load: n_audio_layer = 32\nwhisper_model_load: n_text_ctx    = 448\nwhisper_model_load: n_text_state  = 1280\nwhisper_model_load: n_text_head   = 20\nwhisper_model_load: n_text_layer  = 32\nwhisper_model_load: n_mels        = 128\nwhisper_model_load: ftype         = 8\nwhisper_model_load: qntvr         = 2\nwhisper_model_load: type          = 5 (large v3)\nwhisper_model_load: adding 1609 extra tokens\nwhisper_model_load: n_langs       = 100\nwhisper_model_load:          CPU total size =  1080.47 MB\nwhisper_model_load: model size    = 1080.47 MB\nwhisper_backend_init_gpu: no GPU found\nwhisper_init_state: kv self size  =   83.89 MB\nwhisper_init_state: kv cross size =  251.66 MB\nwhisper_init_state: kv pad  size  =    7.86 MB\nwhisper_init_state: compute buffer (conv)   =   36.15 MB\nwhisper_init_state: compute buffer (encode) =  212.31 MB\nwhisper_init_state: compute buffer (cross)  =    9.27 MB\nwhisper_init_state: compute buffer (decode) =   99.12 MB\nread_audio_data: reading audio data from '/tmp/live-lyrics-test-jtbq8ni4/window.wav' ...\nread_audio_data: trying to decode with miniaudio\n\nsystem_info: n_threads = 2 / 12 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | \n\nmain: processing '/tmp/live-lyrics-test-jtbq8ni4/window.wav' (160000 samples, 10.0 sec), 2 threads, 1 processors, 1 beams + best of 1, lang = en, task = transcribe, timestamps = 1 ...\n\n\n[00:00:00.000 --> 00:00:25.680]  лен\noutput_json: saving output to '/tmp/live-lyrics-test-jtbq8ni4/recognition.json'\n\nwhisper_print_timings:     load time =   205.48 ms\nwhisper_print_timings:     fallbacks =   5 p /   1 h\nwhisper_print_timings:      mel time =    18.93 ms\nwhisper_print_timings:   sample time =   130.04 ms /     1 runs (   130.04 ms per run)\nwhisper_print_timings:   encode time = 36376.85 ms /     1 runs ( 36376.85 ms per run)\nwhisper_print_timings:   decode time = 10275.72 ms /   267 runs (    38.49 ms per run)\nwhisper_print_timings:   batchd time =   538.58 ms /    18 runs (    29.92 ms per run)\nwhisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)\nwhisper_print_timings:    total time = 47630.32 ms\n"
+    }
+  ],
+  "note": "Rolling windows overlap. Text is provisional. No audio is retained.",
+  "elapsed_seconds": 120.108,
+  "outcome": "Test time limit reached"
+}

@@ -1,0 +1,25 @@
+[2026-11-25][13:29:10][handy_app_lib][INFO] GTK backend: GDK_BACKEND=None, HANDY_GDK_BACKEND=None (applied: false)
+[2026-11-25][13:29:10][handy_app_lib][INFO] Gamescope WSI layer policy: DISABLE_GAMESCOPE_WSI=Some("1") (set by Handy: true)
+[2026-11-25][13:29:10][handy_app_lib::system_languages][INFO] System languages: ["en-US"]
+[2026-11-25][13:29:10][handy_app_lib::managers::model][INFO] Seeded 73 catalog model(s) into the registry
+[2026-11-25][13:29:10][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded Vulkan backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-vulkan.so
+[2026-11-25][13:29:10][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so
+[2026-11-25][13:29:10][transcribe_worker][INFO] [transcribe_cpp] transcribe_init_backends: 2 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU
+[2026-11-25][13:29:10][handy_app_lib::managers::transcription][INFO] transcribe-cpp initialized with 2 compute device(s): [Vulkan0 (vulkan), CPU (cpu)]
+[2026-11-25][13:29:10][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded Vulkan backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-vulkan.so
+[2026-11-25][13:29:10][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so
+[2026-11-25][13:29:10][transcribe_worker][INFO] [transcribe_cpp] transcribe_init_backends: 2 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU
+[2026-11-25][13:29:10][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: using selected vulkan device: Vulkan0
+[2026-11-25][13:29:10][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: weights copied: 0.0 MiB in Vulkan0 (device keeps weights in its own memory)
+[2026-11-25][13:29:11][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: gate+up aliased for 28/28 blocks (714.0 MiB not duplicated)
+[2026-11-25][13:29:11][handy_app_lib::managers::transcription][INFO] Loaded transcribe-cpp model 'handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf' (requested Auto, requested device Index(0), bound backend 'Vulkan0', bound device 'AMD Radeon RX 7600 XT (RADV NAVI33)', supports_streaming=false, supports_translate=false, supports_language_detect=true)
+[2026-11-25][13:29:11][handy_app_lib::managers::transcription][INFO] Transcription language: auto (Model)
+[2026-11-25][13:29:11][transcribe_cpp][INFO] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so
+[2026-11-25][13:29:11][transcribe_cpp][INFO] transcribe_init_backends: 1 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: CPU
+[2026-11-25][13:29:11][transcribe_cpp][INFO] silero_vad: using cpu backend (strict)
+[2026-11-25][13:29:11][transcribe_cpp][INFO] silero_vad: weights memory-mapped: 1.2 MiB in CPU_Mapped
+[2026-11-25][13:29:12][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 1 (40.0s of audio) in 0.56s (72x real time)
+[2026-11-25][13:29:12][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 2 (40.0s of audio) in 0.44s (91x real time)
+[2026-11-25][13:29:14][transcribe_worker][WARN] [transcribe_cpp] qwen3_asr run: output began repeating a 2-token block; decode stopped with the repeats dropped (6 tokens kept). The transcript may be incomplete.
+[2026-11-25][13:29:14][handy_app_lib::managers::transcription::chunked][INFO] Chunk decoding stopped: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)
+error: transcribe failed: transcribe-cpp transcription failed: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)

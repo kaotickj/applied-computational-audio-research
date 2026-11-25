@@ -1,0 +1,18 @@
+All commands ran from the isolated broadcast-lyrics-review checkout. Native source: 31e6dd15dcb85ab249c3d461e77e95cb2f9e0f3e (clean).
+
+Build environment: workspace .venv, created with python3 -m venv. Its pbs-readonly-runtime.pth points at the pre-existing goodneighbor-broadcast-player/.venv/lib/python3.13/site-packages; that runtime was not changed. Only workspace dependencies were added with .venv/bin/python -m pip install 'keyring>=25.7,<26'. Exact resulting versions and platform: build-runtime.json.
+
+PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 QT_QPA_PLATFORM=offscreen QT_MEDIA_BACKEND=ffmpeg LIBGL_ALWAYS_SOFTWARE=1 .venv/bin/python -m pytest -q -k 'not real_ten_second_recording and not local_stream_refusal'
+
+PYTHONDONTWRITEBYTECODE=1 .venv/bin/python scripts/build_linux_installer.py --record-source
+PYTHONDONTWRITEBYTECODE=1 PYINSTALLER_CONFIG_DIR="$PWD/build/0.2.3-final-pyinstaller-cache" OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 nice -n 10 .venv/bin/python -m PyInstaller --clean --noconfirm --distpath dist/0.2.3-final --workpath build/0.2.3-final-native PlaguesBroadcastStation.spec
+cp run-linux.sh README.md INSTALLER.md THIRD_PARTY_NOTICES.md requirements-lyrics.txt dist/0.2.3-final/PlaguesBroadcastStation/
+cp -R docs dist/0.2.3-final/PlaguesBroadcastStation/
+chmod +x dist/0.2.3-final/PlaguesBroadcastStation/run-linux.sh
+PYTHONDONTWRITEBYTECODE=1 .venv/bin/python scripts/check_credential_bundle.py dist/0.2.3-final/PlaguesBroadcastStation/PlaguesBroadcastStation
+PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 nice -n 10 .venv/bin/python scripts/build_linux_installer.py --bundle dist/0.2.3-final/PlaguesBroadcastStation
+PYTHONDONTWRITEBYTECODE=1 QT_QPA_PLATFORM=offscreen QT_MEDIA_BACKEND=ffmpeg LIBGL_ALWAYS_SOFTWARE=1 OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 nice -n 10 .venv/bin/python scripts/check_linux_packages.py --previous-installer "$PWD/artifacts/PlaguesBroadcastStation-0.2.2-linux-x86_64.run" --report-dir "$PWD/artifacts/0.2.3-evidence"
+
+Qt tests/previews/native GUI smoke required execution outside the restricted Qt-audio sandbox; approval was scoped to disposable fixtures/offscreen processes. No live app, real native credential service, streams, real data/shortcuts/models were changed. QA independently used inert PlaybackEngine signals to keep actual Task/eventloop tests audio-free; retained scripts/logs document that isolation.
+
+QT_QPA_PLATFORM=offscreen QT_MEDIA_BACKEND=ffmpeg LIBGL_ALWAYS_SOFTWARE=1 .venv/bin/python scripts/preview_broadcast_profile.py --output-dir artifacts/0.2.3-evidence

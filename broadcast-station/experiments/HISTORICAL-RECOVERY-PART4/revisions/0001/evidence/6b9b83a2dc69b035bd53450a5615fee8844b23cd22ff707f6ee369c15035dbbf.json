@@ -1,0 +1,54 @@
+{
+  "candidate_version": "0.2.3",
+  "package_sha256": "3693fa4effcf7c35ac1aea819fcd339c0b8f37889b33480c7409fab2dbd3f077",
+  "portable_sha256": "5acdc1c22c6fe1fe47fea451a04be74d0a484ef3e122a19aacf67aed346c9bee",
+  "stable_version": "Plague's Broadcast Station 0.2.3 (0.2.3-31e6dd15dcb8-b4d48ca565bf; source 31e6dd15dcb8)",
+  "fresh_repeat": "passed; session/model/art/lyric approval and review-history bytes+mtimes unchanged",
+  "legacy_adoption": "passed; exact backup, stable launcher and preserved icon/working directory",
+  "real_upgrade_rollback": {
+    "previous_version": "Plague's Broadcast Station 0.2.2 (0.2.2-fcf40d1bd07b-e8ab62fb82d7; source fcf40d1bd07b)",
+    "previous_release": "0.2.2-fcf40d1bd07b-e8ab62fb82d7",
+    "result": "actual previous native package upgraded, rolled back and returned; all persisted bytes+mtimes unchanged"
+  },
+  "damaged_package": "refused before activation; current selection and all persisted data preserved",
+  "portable": "native modes/symlinks/full manifest verified; extracted executable and portable launcher passed",
+  "credential_bundle": {
+    "required_native_modules": [
+      "_cffi_backend",
+      "cryptography",
+      "gnb_player.broadcast_profile",
+      "jaraco.context",
+      "jaraco.functools",
+      "jeepney",
+      "keyring",
+      "keyring.backend",
+      "keyring.backends.SecretService",
+      "secretstorage"
+    ],
+    "alternate_backends": "absent from packaged PYZ",
+    "native_keyring_probe": "none; archive inspection only"
+  },
+  "protected_profile_preservation": "opaque profile marker preserved byte-for-byte and mtime; same OS user/canonical data-dir retains native namespace; no real credentials accessed",
+  "installed_operator": "stayed running offscreen for 3 seconds; only own disposable process terminated",
+  "installed_model_setup": "stayed running offscreen for 3 seconds; only own disposable process terminated",
+  "portable_operator": "stayed running offscreen for 3 seconds; only own disposable process terminated",
+  "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "ffprobe": "ffprobe version 7.1.5-0+deb13u1 Copyright (c) 2007-2026 the FFmpeg developers",
+  "packaged_extraction_worker": "standalone import succeeded with copied shared-lock lyrics.py and no Qt/model initialization",
+  "source_manifest": {
+    "app_id": "plagues-broadcast-station",
+    "architecture": "x86_64",
+    "build_python": "3.13.5",
+    "build_system": "Linux-6.12.113+deb13-amd64-x86_64-with-glibc2.41",
+    "bundle_sha256": "b4d48ca565bf40178b9ebad9105c83cc11d13e56412fb0441ba676deb1a895cc",
+    "platform": "Linux",
+    "release": "0.2.3-31e6dd15dcb8-b4d48ca565bf",
+    "schema": 1,
+    "source_commit": "31e6dd15dcb85ab249c3d461e77e95cb2f9e0f3e",
+    "source_dirty": false,
+    "source_tree_sha256": "65865aa89c4fb1d66cec9e06b34b67a2b65149cea1cff82ffa63ce0db84bea0e",
+    "version": "0.2.3"
+  },
+  "model_downloads": "none; native model installer refused execution without an explicit install action",
+  "production_changes": "none; all installations, state, GUI processes and menu entries were disposable"
+}

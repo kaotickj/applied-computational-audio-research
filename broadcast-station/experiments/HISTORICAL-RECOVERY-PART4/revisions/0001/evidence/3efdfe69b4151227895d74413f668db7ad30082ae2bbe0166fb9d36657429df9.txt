@@ -1,0 +1,36 @@
+[2026-11-25][13:28:08][handy_app_lib][INFO] GTK backend: GDK_BACKEND=None, HANDY_GDK_BACKEND=None (applied: false)
+[2026-11-25][13:28:08][handy_app_lib][INFO] Gamescope WSI layer policy: DISABLE_GAMESCOPE_WSI=Some("1") (set by Handy: true)
+[2026-11-25][13:28:08][handy_app_lib::system_languages][INFO] System languages: ["en-US"]
+[2026-11-25][13:28:08][handy_app_lib::managers::model][INFO] Seeded 73 catalog model(s) into the registry
+[2026-11-25][13:28:08][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded Vulkan backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-vulkan.so
+[2026-11-25][13:28:08][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so
+[2026-11-25][13:28:08][transcribe_worker][INFO] [transcribe_cpp] transcribe_init_backends: 2 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU
+[2026-11-25][13:28:08][handy_app_lib::managers::transcription][INFO] transcribe-cpp initialized with 2 compute device(s): [Vulkan0 (vulkan), CPU (cpu)]
+[2026-11-25][13:28:08][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded Vulkan backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-vulkan.so
+[2026-11-25][13:28:08][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so
+[2026-11-25][13:28:08][transcribe_worker][INFO] [transcribe_cpp] transcribe_init_backends: 2 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU
+[2026-11-25][13:28:08][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: using selected vulkan device: Vulkan0
+[2026-11-25][13:28:08][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: weights copied: 0.0 MiB in Vulkan0 (device keeps weights in its own memory)
+[2026-11-25][13:28:09][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: gate+up aliased for 28/28 blocks (714.0 MiB not duplicated)
+[2026-11-25][13:28:09][handy_app_lib::managers::transcription][INFO] Loaded transcribe-cpp model 'handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf' (requested Auto, requested device Index(0), bound backend 'Vulkan0', bound device 'AMD Radeon RX 7600 XT (RADV NAVI33)', supports_streaming=false, supports_translate=false, supports_language_detect=true)
+[2026-11-25][13:28:09][handy_app_lib::managers::transcription][INFO] Transcription language: auto (Model)
+[2026-11-25][13:28:09][transcribe_cpp][INFO] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so
+[2026-11-25][13:28:09][transcribe_cpp][INFO] transcribe_init_backends: 1 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: CPU
+[2026-11-25][13:28:09][transcribe_cpp][INFO] silero_vad: using cpu backend (strict)
+[2026-11-25][13:28:09][transcribe_cpp][INFO] silero_vad: weights memory-mapped: 1.2 MiB in CPU_Mapped
+[2026-11-25][13:28:09][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 1 (17.2s of audio) in 0.26s (66x real time)
+[2026-11-25][13:28:10][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 2 (31.5s of audio) in 0.53s (60x real time)
+[2026-11-25][13:28:11][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 3 (25.6s of audio) in 0.59s (44x real time)
+[2026-11-25][13:28:11][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 4 (25.3s of audio) in 0.62s (41x real time)
+[2026-11-25][13:28:12][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 5 (25.9s of audio) in 0.95s (27x real time)
+[2026-11-25][13:28:13][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 6 (28.4s of audio) in 0.63s (45x real time)
+[2026-11-25][13:28:14][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 7 (24.8s of audio) in 0.76s (33x real time)
+[2026-11-25][13:28:15][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 8 (28.4s of audio) in 1.36s (21x real time)
+[2026-11-25][13:28:15][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 9 (24.9s of audio) in 0.56s (45x real time)
+[2026-11-25][13:28:16][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 10 (30.0s of audio) in 1.06s (28x real time)
+[2026-11-25][13:28:17][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 11 (29.9s of audio) in 0.75s (40x real time)
+[2026-11-25][13:28:18][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 12 (29.6s of audio) in 0.58s (51x real time)
+[2026-11-25][13:28:19][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 13 (30.6s of audio) in 0.69s (44x real time)
+[2026-11-25][13:28:19][handy_app_lib::managers::transcription::chunked][INFO] Decoded 352.4s of audio in 13 chunks
+[2026-11-25][13:28:19][handy_app_lib::managers::transcription][INFO] Transcription completed in 9.88s for 352.37s of audio (35.66x real-time)
+[2026-11-25][13:28:19][handy_app_lib::managers::transcription][INFO] Transcription result: [REDACTED]

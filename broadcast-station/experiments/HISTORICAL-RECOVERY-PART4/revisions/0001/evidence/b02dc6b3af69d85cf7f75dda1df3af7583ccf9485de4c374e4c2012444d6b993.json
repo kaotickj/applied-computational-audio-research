@@ -1,0 +1,49 @@
+{
+  "checked_utc": "2026-10-24T01:36:10.963136+00:00",
+  "scope": "read-only public unit/source coordination evidence",
+  "unit_gpu_settings": [
+    {
+      "path": "/etc/systemd/system/gnb-lyrics.service",
+      "sha256": "a651c930aa94ed102fe7a80a9e7b9fdef330cfe5590396ad27bb708e40703d07",
+      "selected_gpu_settings": []
+    },
+    {
+      "path": "/etc/systemd/system/gnb-lyrics.service.d/10-auto-index.conf",
+      "sha256": "24558c90d8894e7a3a99a9139d1db2638060c6d826ef5a3d088e8cf26ec5d0e6",
+      "selected_gpu_settings": []
+    },
+    {
+      "path": "/etc/systemd/system/gnb-lyrics.service.d/20-radeon.conf",
+      "sha256": "423665f10f75718d815736bd1d3084b778435bfc653685c2a58f727459980ae4",
+      "selected_gpu_settings": [
+        {
+          "line": 6,
+          "key": "GNB_LYRICS_GPU",
+          "value": "1"
+        },
+        {
+          "line": 7,
+          "key": "GNB_LYRICS_GPU_LOCK",
+          "value": "/run/lock/gnb-ai-gpu.lock"
+        }
+      ]
+    }
+  ],
+  "deployed_sources": {
+    "/home/goodneighborblues/releases/grand-opening-20261019/scripts/lyrics_worker.py": {
+      "sha256": "2ae3deb0ebd86e5aa6216f0881c2f6cbedbad630a2f11ffb983ed94713682f21"
+    },
+    "/home/goodneighborblues/releases/grand-opening-20261019/scripts/lyrics_acceleration.py": {
+      "sha256": "b9d599aa8409270543bae05ebd4ed7e971bc5d65afdb7e499df0c82c6e34bcdb"
+    }
+  },
+  "worker_behavior": "GPU reservation occurs before attempts increment; scheduled automation/import/station-import work returns waiting_capacity when the cooperative GPU lease is busy. Manual CPU work remains possible.",
+  "timer_pause_planned": false,
+  "no_runtime_environment_or_private_config_read": true,
+  "no_shared_lock_open_or_acquisition": true,
+  "limits": [
+    "Static unit/source evidence does not prove every unrelated GPU client cooperates",
+    "Loaded systemd Environment was not queried; no denied bus action was retried",
+    "Trial must require operator review of actual cooperative participants and a quiet window; if not established, refuse instead of pausing timer automatically"
+  ]
+}

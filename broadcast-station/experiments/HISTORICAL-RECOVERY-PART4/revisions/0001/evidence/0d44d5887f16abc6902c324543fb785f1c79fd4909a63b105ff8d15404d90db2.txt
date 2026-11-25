@@ -1,0 +1,19 @@
+0.00.029.064 I srv  llama_server: initializing ...
+0.00.029.074 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.029.195 W srv  llama_server: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.030.716 I srv    load_model: loading model '/srv/ai/models/text/Gemma-The-Writer-Mighty-Sword-9B-D_AU-Q4_k_m.gguf'
+0.00.452.428 W load: control-looking token:    213 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.02.066.540 I cmn          init: llama threadpool init, n_threads = 6
+0.02.164.948 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 8192, kv_unified = 'false'
+0.02.167.354 I srv  llama_server: model loaded
+0.02.167.362 I srv  llama_server: listening on http://127.0.0.1:48493
+0.02.258.908 I slot get_availabl: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.02.258.945 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.06.841.383 I slot print_timing: id  0 | task 0 | n_gen =    117, tg =  38.56 t/s, tg_3s =  38.89 t/s
+0.07.338.021 I slot print_timing: id  0 | task 0 | prompt eval time =    1573.81 ms /   804 tokens (    1.96 ms per token,   510.86 tokens per second)
+0.07.338.025 I slot print_timing: id  0 | task 0 |        eval time =    3505.23 ms /   136 tokens (   25.96 ms per token,    38.51 tokens per second)
+0.07.338.025 I slot print_timing: id  0 | task 0 |       total time =    5079.04 ms /   940 tokens
+0.07.338.030 I slot print_timing: id  0 | task 0 |    graphs reused =        135
+0.07.338.030 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.07.338.098 I slot      release: id  0 | task 0 | stop processing: n_tokens = 939, truncated = 0
+0.07.338.937 I srv    operator(): operator(): cleaning up before exit...

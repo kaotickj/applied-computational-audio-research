@@ -1,0 +1,529 @@
+{
+  "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+  "corpus": "user_supplied_non_fallout_controls",
+  "reference_is_verified_performance": false,
+  "thermal_policy": {
+    "pause_c": 95.0,
+    "resume_c": 85.0,
+    "emergency_c": 105.0,
+    "poll_seconds": 0.25
+  },
+  "summary": {
+    "full_mix/all_vocals": {
+      "jobs": 10,
+      "statuses": {
+        "completed": 9,
+        "repetition_abort": 1
+      },
+      "reference_words": 1721,
+      "word_errors": 100,
+      "word_accuracy": 0.9418942475305055,
+      "instrumental_generated_words": null
+    },
+    "full_mix/aab_evidence": {
+      "jobs": 5,
+      "statuses": {
+        "completed": 4,
+        "repetition_abort": 1
+      },
+      "reference_words": 840,
+      "word_errors": 47,
+      "word_accuracy": 0.944047619047619,
+      "instrumental_generated_words": null
+    },
+    "full_mix/no_detected_aab": {
+      "jobs": 5,
+      "statuses": {
+        "completed": 5
+      },
+      "reference_words": 881,
+      "word_errors": 53,
+      "word_accuracy": 0.9398410896708286,
+      "instrumental_generated_words": null
+    },
+    "full_mix/instrumentals": {
+      "jobs": 1,
+      "statuses": {
+        "repetition_abort": 1
+      },
+      "reference_words": 0,
+      "word_errors": 0,
+      "word_accuracy": null,
+      "instrumental_generated_words": 0
+    },
+    "isolated_vocals/all_vocals": {
+      "jobs": 0,
+      "statuses": {},
+      "reference_words": 0,
+      "word_errors": 0,
+      "word_accuracy": null,
+      "instrumental_generated_words": null
+    },
+    "isolated_vocals/aab_evidence": {
+      "jobs": 0,
+      "statuses": {},
+      "reference_words": 0,
+      "word_errors": 0,
+      "word_accuracy": null,
+      "instrumental_generated_words": null
+    },
+    "isolated_vocals/no_detected_aab": {
+      "jobs": 0,
+      "statuses": {},
+      "reference_words": 0,
+      "word_errors": 0,
+      "word_accuracy": null,
+      "instrumental_generated_words": null
+    },
+    "isolated_vocals/instrumentals": {
+      "jobs": 0,
+      "statuses": {},
+      "reference_words": 0,
+      "word_errors": 0,
+      "word_accuracy": null,
+      "instrumental_generated_words": 0
+    }
+  },
+  "results": [
+    {
+      "job": 1,
+      "title": "Ain't No Mo' Whiskey",
+      "classification": "vocal",
+      "reference": "my paycheck came a week late landlord met me at the door my paycheck came a week late landlord met me at the door he took his i took the rest down to that liquor store bought a bottle broke the seal and settled in my chair bought a bottle broke the seal and settled in my chair when i held it to the lamplight wasn't nothin left but air bought another bottle set it where the first one stood bought another bottle set it where the first one stood didn't help my money trouble but that whiskey sure was good i asked that man for credit he just pointed to the sign i asked that man for credit he just pointed to the sign all that whiskey on his shelves and not a single drop was mine ain't no mo whiskey ain't no mo whiskey money runs out whiskey stops pourin ain't no mo whiskey got two empties on the table and my glass is sittin dry got two empties on the table and my glass is sittin dry i'd be pourin me another if i had the cash to buy ain't no mo whiskey ain't no mo whiskey money runs out whiskey stops pourin ain't no mo whiskey ain't no mo whiskey ain't no money for mo",
+      "structure": {
+        "explicit_aab": false,
+        "adjacent_repeated_lines": 8,
+        "exact_aab_patterns": 8,
+        "aab_evidence": true
+      },
+      "mode": "full_mix",
+      "status": "completed",
+      "pause_count": 0,
+      "cooling_seconds": 0.0,
+      "thermal_events": [],
+      "peak_gpu_c": 82.0,
+      "inference_wall_seconds": 8.016,
+      "active_inference_seconds": 8.016,
+      "returncode": 0,
+      "transcript": "My paycheck came a week late. Landlord met me at the door. My paycheck came a week late. Landlord met me at the door. He took his, I took the rest down to that liquor store. Bought a bottle, broke the seal, and settled in my chair. Bought a bottle, broke the seal, settled in my chair. When I held it to the lamp light, wasn't nothing left but air. Bought another bottle. Said it where the first one stood. Bought another bottle. Said it where the first one stood. Didn't help my money trouble, but that whiskey sure was good. I asked that man for credit. He just pointed to the sign. I asked that man for credit. He just pointed to the sign. All that whiskey on his shelves. And not a single drop was mine. Ain't no more whiskey. Ain't no more whiskey. Money runs out, whiskey stops pouring. Ain't no more whiskey. Got two empties on the table, and my glass is sitting dry. Got two empties on the table. And my glass is sitting dry. I'd be pouring me another if I had the cash to buy. Ain't no more whiskey. Ain't no more whiskey. Money runs out. Whiskey stops pouring. Ain't no more whiskey. Ain't no more whiskey. Ain't no money for more.",
+      "raw_result": {
+        "audio_secs": 272.8,
+        "best_ms": 6806,
+        "bound_backend": "Vulkan0",
+        "load_ms": 791,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 40.0822803408757,
+        "text": "My paycheck came a week late. Landlord met me at the door. My paycheck came a week late. Landlord met me at the door. He took his, I took the rest down to that liquor store. Bought a bottle, broke the seal, and settled in my chair. Bought a bottle, broke the seal, settled in my chair. When I held it to the lamp light, wasn't nothing left but air. Bought another bottle. Said it where the first one stood. Bought another bottle. Said it where the first one stood. Didn't help my money trouble, but that whiskey sure was good. I asked that man for credit. He just pointed to the sign. I asked that man for credit. He just pointed to the sign. All that whiskey on his shelves. And not a single drop was mine. Ain't no more whiskey. Ain't no more whiskey. Money runs out, whiskey stops pouring. Ain't no more whiskey. Got two empties on the table, and my glass is sitting dry. Got two empties on the table. And my glass is sitting dry. I'd be pouring me another if I had the cash to buy. Ain't no more whiskey. Ain't no more whiskey. Money runs out. Whiskey stops pouring. Ain't no more whiskey. Ain't no more whiskey. Ain't no money for more.",
+        "transcribe_ms": [
+          6806
+        ]
+      },
+      "metrics": {
+        "reference_words": 219,
+        "hypothesis_words": 219,
+        "substitutions": 17,
+        "deletions": 1,
+        "insertions": 1,
+        "total_errors": 19,
+        "word_accuracy": 0.91324200913242
+      }
+    },
+    {
+      "job": 2,
+      "title": "Easy Money Blues",
+      "classification": "vocal",
+      "reference": "they call me easy money but i work from six till five they call me easy money but i work from six till five everybody spends my paycheck i'm just keeping it alive my landlord takes the first cut the grocer takes the next my landlord takes the first cut the grocer takes the next by the time i count what's left there ain't no reason to write a check my woman calls me easy says i'm generous to a fault my woman calls me easy says i'm generous to a fault she keeps the keys to my pocket and the combination to my vault my brother needed twenty said he'd pay me back by june my brother needed twenty said he'd pay me back by june that was three long years ago now he's asking me again this afternoon i went down to the bank asked the teller what i had i went down to the bank asked the teller what i had she turned that little book around and lord the news was bad i bought myself a bottle thought i'd celebrate my pay i bought myself a bottle thought i'd celebrate my pay then the light bill hit the mailbox and my whiskey went away they call me easy money but there ain't nothing easy here they call me easy money but there ain't nothing easy here i'm the richest man on payday and the poorest man all year",
+      "structure": {
+        "explicit_aab": false,
+        "adjacent_repeated_lines": 7,
+        "exact_aab_patterns": 7,
+        "aab_evidence": true
+      },
+      "mode": "full_mix",
+      "status": "completed",
+      "pause_count": 0,
+      "cooling_seconds": 0.0,
+      "thermal_events": [],
+      "peak_gpu_c": 83.0,
+      "inference_wall_seconds": 8.265,
+      "active_inference_seconds": 8.265,
+      "returncode": 0,
+      "transcript": "They call me easy money, but I work from six till five. They call me easy money, but I work from six till five. Everybody spends my paycheck. I'm just keeping it alive. My landlord takes the first cut, the grocer takes the next. My landlord takes the first cut, the grocer takes the next. By the time I count what's left. There ain't no reason to write a check. My woman calls me easy, says I'm generous to a fault. My woman calls me easy, says I'm generous to a fault. She keeps the keys to my pocket. And the combination to my vault. My brother needed twenty. Said he'd pay me back by June. My brother needed twenty. Said he'd pay me back by June. That was three long years ago. Now he's asking me again this afternoon. I went down to the bank. Asked the teller what I had. I went down to the bank. Asked the teller what I had. She turned that little book around, and Lord, they knew it was bad. I bought myself a bottle, thought I'd celebrate my pay. I bought myself a bottle, thought I'd celebrate my pay. Then the light bill hit the mailbox, and my wages. Whiskey went away. They call me easy money, but they ain't nothing easy here. They call me easy money, but they ain't nothing easy here. I'm the richest man on payday and the poorest man all year.",
+      "raw_result": {
+        "audio_secs": 247.0,
+        "best_ms": 7261,
+        "bound_backend": "Vulkan0",
+        "load_ms": 737,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 34.01735298168296,
+        "text": "They call me easy money, but I work from six till five. They call me easy money, but I work from six till five. Everybody spends my paycheck. I'm just keeping it alive. My landlord takes the first cut, the grocer takes the next. My landlord takes the first cut, the grocer takes the next. By the time I count what's left. There ain't no reason to write a check. My woman calls me easy, says I'm generous to a fault. My woman calls me easy, says I'm generous to a fault. She keeps the keys to my pocket. And the combination to my vault. My brother needed twenty. Said he'd pay me back by June. My brother needed twenty. Said he'd pay me back by June. That was three long years ago. Now he's asking me again this afternoon. I went down to the bank. Asked the teller what I had. I went down to the bank. Asked the teller what I had. She turned that little book around, and Lord, they knew it was bad. I bought myself a bottle, thought I'd celebrate my pay. I bought myself a bottle, thought I'd celebrate my pay. Then the light bill hit the mailbox, and my wages. Whiskey went away. They call me easy money, but they ain't nothing easy here. They call me easy money, but they ain't nothing easy here. I'm the richest man on payday and the poorest man all year.",
+        "transcribe_ms": [
+          7261
+        ]
+      },
+      "metrics": {
+        "reference_words": 242,
+        "hypothesis_words": 244,
+        "substitutions": 4,
+        "deletions": 0,
+        "insertions": 2,
+        "total_errors": 6,
+        "word_accuracy": 0.9752066115702479
+      }
+    },
+    {
+      "job": 3,
+      "title": "Good Shoes in the Pawnshop",
+      "classification": "vocal",
+      "reference": "my good shoes in the pawnshop my old ones coming apart my good shoes in the pawnshop my old ones coming apart got a date with miss lucille and saturday's about to start i pawned my sunday jacket got six dollars and a dime i pawned my sunday jacket got six dollars and a dime spent four of them on whiskey now i'm running out of time i went down to that pawnshop said mister hear my plea i went down to that pawnshop said mister hear my plea he said your shoes are right behind me but they ain't walking out for free miss lucille came to my doorway wearing satin and perfume miss lucille came to my doorway wearing satin and perfume she looked down at my bare feet said you planning to leave this room i said woman i got rhythm and these feet still know the floor i said woman i got rhythm and these feet still know the floor she said then dance yourself to that pawnshop and don't come back no more my good shoes in the pawnshop my saturday night's gone bad my good shoes in the pawnshop my saturday night's gone bad come monday i'll go get em if there's money left to be had",
+      "structure": {
+        "explicit_aab": false,
+        "adjacent_repeated_lines": 6,
+        "exact_aab_patterns": 6,
+        "aab_evidence": true
+      },
+      "mode": "full_mix",
+      "status": "repetition_abort",
+      "pause_count": 0,
+      "cooling_seconds": 0.0,
+      "thermal_events": [],
+      "peak_gpu_c": 81.0,
+      "inference_wall_seconds": 5.509,
+      "active_inference_seconds": 5.509,
+      "returncode": 1,
+      "diagnostic": "model(s) into the registry\n[2026-11-25][13:53:20][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded Vulkan backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-vulkan.so\n[2026-11-25][13:53:20][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:53:20][transcribe_worker][INFO] [transcribe_cpp] transcribe_init_backends: 2 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU\n[2026-11-25][13:53:20][handy_app_lib::managers::transcription][INFO] transcribe-cpp initialized with 2 compute device(s): [Vulkan0 (vulkan), CPU (cpu)]\n[2026-11-25][13:53:20][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded Vulkan backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-vulkan.so\n[2026-11-25][13:53:20][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:53:20][transcribe_worker][INFO] [transcribe_cpp] transcribe_init_backends: 2 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU\n[2026-11-25][13:53:20][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: using selected vulkan device: Vulkan0\n[2026-11-25][13:53:20][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: weights copied: 0.0 MiB in Vulkan0 (device keeps weights in its own memory)\n[2026-11-25][13:53:21][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: gate+up aliased for 28/28 blocks (714.0 MiB not duplicated)\n[2026-11-25][13:53:21][handy_app_lib::managers::transcription][INFO] Loaded transcribe-cpp model 'handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf' (requested Auto, requested device Index(0), bound backend 'Vulkan0', bound device 'AMD Radeon RX 7600 XT (RADV NAVI33)', supports_streaming=false, supports_translate=false, supports_language_detect=true)\n[2026-11-25][13:53:21][handy_app_lib::managers::transcription][INFO] Transcription language: auto (Model)\n[2026-11-25][13:53:21][transcribe_cpp][INFO] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:53:21][transcribe_cpp][INFO] transcribe_init_backends: 1 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: CPU\n[2026-11-25][13:53:21][transcribe_cpp][INFO] silero_vad: using cpu backend (strict)\n[2026-11-25][13:53:21][transcribe_cpp][INFO] silero_vad: weights memory-mapped: 1.2 MiB in CPU_Mapped\n[2026-11-25][13:53:21][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 1 (22.6s of audio) in 0.49s (46x real time)\n[2026-11-25][13:53:22][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 2 (25.7s of audio) in 0.80s (32x real time)\n[2026-11-25][13:53:23][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 3 (13.8s of audio) in 0.50s (28x real time)\n[2026-11-25][13:53:24][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 4 (40.0s of audio) in 1.18s (34x real time)\n[2026-11-25][13:53:25][transcribe_worker][WARN] [transcribe_cpp] qwen3_asr run: output began repeating a 2-token block; decode stopped with the repeats dropped (6 tokens kept). The transcript may be incomplete.\n[2026-11-25][13:53:25][handy_app_lib::managers::transcription::chunked][INFO] Chunk decoding stopped: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\nerror: transcribe failed: transcribe-cpp transcription failed: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\n"
+    },
+    {
+      "job": 4,
+      "title": "I Left Out What I Said",
+      "classification": "vocal",
+      "reference": "i told the man beside me you had put me out tonight yes i told the man beside me you had put me out tonight he pushed the peanuts over man that woman don't sound right you had three fittings today then you sewed till after ten you had three fittings today then you sewed till after ten i said you sat at home all day i didn't tell him then he asked me what had started it i watched that ice go round he asked me what had started it i watched that ice go round i'd called your work a hobby now i couldn't make a sound he said did you say sorry i could barely meet his eye he said did you say sorry i could barely meet his eye i said i told her i was tired he let that answer lie the machine was still running when i came back through the hall yes that machine was running when i came back through the hall i waited till you stopped it you didn't speak at all i left out what i said may i'm sorry",
+      "structure": {
+        "explicit_aab": false,
+        "adjacent_repeated_lines": 3,
+        "exact_aab_patterns": 3,
+        "aab_evidence": true
+      },
+      "mode": "full_mix",
+      "status": "completed",
+      "pause_count": 0,
+      "cooling_seconds": 0.0,
+      "thermal_events": [],
+      "peak_gpu_c": 80.0,
+      "inference_wall_seconds": 6.761,
+      "active_inference_seconds": 6.761,
+      "returncode": 0,
+      "transcript": "I told the man beside me you had put me out tonight. As I told the man beside me, you had put me out tonight. You pushed the peanuts over, man. That woman don't sound right. You had three fittings today. Then you sold till after ten. You had three fittings today. Then you sold till after ten. I said you sat at home all day. I didn't tell him that. He asked me what it's. I watched that ice go round. He asked me what had started it. I watched that ice go round. I called your work a hobby. Now I couldn't make a sound. He said, Did you say sorry? I could barely meet his eyes. He said, Did you say sorry? I could barely meet his eye. I said I told her I was tired. He let that answer lie. The machine was still running when I came back through the hall. Yes, that machine was running. When I came back through the hall, I waited till you stopped. You didn't speak at all. I left out what I said. Man, I'm sorry.",
+      "raw_result": {
+        "audio_secs": 232.4,
+        "best_ms": 5748,
+        "bound_backend": "Vulkan0",
+        "load_ms": 745,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 40.431454418928325,
+        "text": "I told the man beside me you had put me out tonight. As I told the man beside me, you had put me out tonight. You pushed the peanuts over, man. That woman don't sound right. You had three fittings today. Then you sold till after ten. You had three fittings today. Then you sold till after ten. I said you sat at home all day. I didn't tell him that. He asked me what it's. I watched that ice go round. He asked me what had started it. I watched that ice go round. I called your work a hobby. Now I couldn't make a sound. He said, Did you say sorry? I could barely meet his eyes. He said, Did you say sorry? I could barely meet his eye. I said I told her I was tired. He let that answer lie. The machine was still running when I came back through the hall. Yes, that machine was running. When I came back through the hall, I waited till you stopped. You didn't speak at all. I left out what I said. Man, I'm sorry.",
+        "transcribe_ms": [
+          5748
+        ]
+      },
+      "metrics": {
+        "reference_words": 190,
+        "hypothesis_words": 187,
+        "substitutions": 9,
+        "deletions": 3,
+        "insertions": 0,
+        "total_errors": 12,
+        "word_accuracy": 0.9368421052631579
+      }
+    },
+    {
+      "job": 5,
+      "title": "Key on the Table",
+      "classification": "vocal",
+      "reference": "i came off the night shift your spare key by my cup came off the night shift your spare key by my cup i left it on the table couldn't pick it up you said we split the bills i still eat here alone you said we split the bills i still eat here alone i put my work coat on and left you on your own that truck was running fine i could've left right then truck was running fine could've left right then i wiped a clean wrench with a rag then wiped that wrench again i got the tools but not the words got the tools baby but not the words i kept on lacing up my boots like i hadn't heard i got the tools but not the words got the tools baby but not the words i called and said it's me baby that was all you heard your pillow still smells like you i can't sleep there no more your pillow still smells like you i can't sleep there no more your key's up on the table i'm down here on the floor",
+      "structure": {
+        "explicit_aab": false,
+        "adjacent_repeated_lines": 2,
+        "exact_aab_patterns": 2,
+        "aab_evidence": true
+      },
+      "mode": "full_mix",
+      "status": "completed",
+      "pause_count": 0,
+      "cooling_seconds": 0.0,
+      "thermal_events": [],
+      "peak_gpu_c": 83.0,
+      "inference_wall_seconds": 7.514,
+      "active_inference_seconds": 7.514,
+      "returncode": 0,
+      "transcript": "Oh, oh, oh. I came off the night shift. Your spare key by my cup. Came off the night shift. Your spare key by my cup. I left it on the table. Couldn't pick it up. You said we split the bills. I still eat here alone. You said we split the bills. I still eat here alone. I put my work coat on and left you on your own. That truck was running fine. I coulda left right then. Shrug was running fast. Coulda left right then. I wiped a clean wrench with a rag, then wiped that wrench again. I got the tools, but not the work. Got the tools, baby, but not the words. I kept on lacing up my boots like I hadn't hurt. I got the tools, but not the words. Got the tools, baby, but not the words. I called and said it's me, baby. That was all you heard. Your pillow still smells like you. I can't sleep there no more. Your pillow still smells like you. I can't sleep there no more. Your keys up on the table. I'm down here on the floor.",
+      "raw_result": {
+        "audio_secs": 274.92,
+        "best_ms": 6438,
+        "bound_backend": "Vulkan0",
+        "load_ms": 744,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 42.70270270270271,
+        "text": "Oh, oh, oh. I came off the night shift. Your spare key by my cup. Came off the night shift. Your spare key by my cup. I left it on the table. Couldn't pick it up. You said we split the bills. I still eat here alone. You said we split the bills. I still eat here alone. I put my work coat on and left you on your own. That truck was running fine. I coulda left right then. Shrug was running fast. Coulda left right then. I wiped a clean wrench with a rag, then wiped that wrench again. I got the tools, but not the work. Got the tools, baby, but not the words. I kept on lacing up my boots like I hadn't hurt. I got the tools, but not the words. Got the tools, baby, but not the words. I called and said it's me, baby. That was all you heard. Your pillow still smells like you. I can't sleep there no more. Your pillow still smells like you. I can't sleep there no more. Your keys up on the table. I'm down here on the floor.",
+        "transcribe_ms": [
+          6438
+        ]
+      },
+      "metrics": {
+        "reference_words": 189,
+        "hypothesis_words": 192,
+        "substitutions": 7,
+        "deletions": 0,
+        "insertions": 3,
+        "total_errors": 10,
+        "word_accuracy": 0.9470899470899471
+      }
+    },
+    {
+      "job": 6,
+      "title": "Don't Bet Against Louise",
+      "classification": "vocal",
+      "reference": "louise sat down in house shoes with her crossword folded flat yes she sat down in house shoes with her crossword folded flat i said this won't take long boys she said i agree with that i heard her little sigh and figured i could read her hand yeah i heard her little sigh and figured i could read her hand she slid her glasses down and said it's on you big man i had nothing but a bluff but i raised the bet again i had nothing but a bluff and that expensive little grin louise said that's a pretty smile and pushed her money in i showed those sorry cards she laid a winner next to mine yes i showed those sorry cards she laid a winner next to mine she raked the pot and said same time next week'll suit me fine louise picked up her crossword said there's one you might explain she tapped her pencil on the page there's one you might explain five letters meaning sucker i said don't you write my name",
+      "structure": {
+        "explicit_aab": false,
+        "adjacent_repeated_lines": 0,
+        "exact_aab_patterns": 0,
+        "aab_evidence": false
+      },
+      "mode": "full_mix",
+      "status": "completed",
+      "pause_count": 0,
+      "cooling_seconds": 0.0,
+      "thermal_events": [],
+      "peak_gpu_c": 82.0,
+      "inference_wall_seconds": 6.512,
+      "active_inference_seconds": 6.512,
+      "returncode": 0,
+      "transcript": "Oh, oh, oh, oh. Louise sat down in house shoes with a crossword folded flat. Yeah, she sat down in house shoes with a crossword folded flat. I said this won't take long, boys. She said I agree with that. I heard a little sigh and figured I could read her hand. Yeah, I heard a little. Little sigh, and figured I could read her hand. She slid her glasses down and said, \"It's on you, big man.\" I had nothing but a bluff, but I raised the bet again. I had nothing but a bluff, and that expensive little Louis said, \"That's a pretty smile,\" and pushed her money. I showed those sorry cards. She laid a winner next to mine. Yes, I. Showed those sorry cards. She laid a winner next to mine. She raked the pot and said, Same time. Next week'll suit me fine. Louise picked up her crossword. Said there's one you might explain. She tapped her pencil on the page. There's one you might explain. Five letters meaning sucker. I said, Don't you write my name?",
+      "raw_result": {
+        "audio_secs": 184.8,
+        "best_ms": 5363,
+        "bound_backend": "Vulkan0",
+        "load_ms": 725,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 34.45832556404997,
+        "text": "Oh, oh, oh, oh. Louise sat down in house shoes with a crossword folded flat. Yeah, she sat down in house shoes with a crossword folded flat. I said this won't take long, boys. She said I agree with that. I heard a little sigh and figured I could read her hand. Yeah, I heard a little. Little sigh, and figured I could read her hand. She slid her glasses down and said, \"It's on you, big man.\" I had nothing but a bluff, but I raised the bet again. I had nothing but a bluff, and that expensive little Louis said, \"That's a pretty smile,\" and pushed her money. I showed those sorry cards. She laid a winner next to mine. Yes, I. Showed those sorry cards. She laid a winner next to mine. She raked the pot and said, Same time. Next week'll suit me fine. Louise picked up her crossword. Said there's one you might explain. She tapped her pencil on the page. There's one you might explain. Five letters meaning sucker. I said, Don't you write my name?",
+        "transcribe_ms": [
+          5363
+        ]
+      },
+      "metrics": {
+        "reference_words": 179,
+        "hypothesis_words": 182,
+        "substitutions": 6,
+        "deletions": 2,
+        "insertions": 5,
+        "total_errors": 13,
+        "word_accuracy": 0.9273743016759777
+      }
+    },
+    {
+      "job": 7,
+      "title": "Greenville by Noon",
+      "classification": "vocal",
+      "reference": "mama called me wednesday said you always say you'll come i don't need a special reason can't you visit just for fun greenville by noon if the traffic lets me through don't put off your plans for me i'll come along with you left joliet before midnight pulled off when i needed sleep rolled my jacket for a pillow woke with creases on my cheek i called her at the last rest stop she said i've got rehearsal at two you're welcome to ride along clarence but i ain't waiting all day on you greenville by noon if the traffic lets me through don't put off your plans for me i'll come along with you she had a picture from my schooldays set it where i couldn't miss said you cried about that haircut now you're paying good money for less i found her at the piano with the music on the stand i took the low part underneath she kept time with her left hand",
+      "structure": {
+        "explicit_aab": false,
+        "adjacent_repeated_lines": 0,
+        "exact_aab_patterns": 0,
+        "aab_evidence": false
+      },
+      "mode": "full_mix",
+      "status": "completed",
+      "pause_count": 0,
+      "cooling_seconds": 0.0,
+      "thermal_events": [],
+      "peak_gpu_c": 83.0,
+      "inference_wall_seconds": 5.51,
+      "active_inference_seconds": 5.51,
+      "returncode": 0,
+      "transcript": "Mama called me Wednesday. Said you always. Say you'll come. I don't need a special reason. Can't you visit just for fun? Greenville by noon, if the traffic lets me through. Don't put off your plans for me. I'll come along with you. Left Joliet before midnight. Put off when I need. Need to sleep. Rolled my jacket for a pillow. Woke with creases on my cheek. I caught her at the last rest stop. She said I got rehearsal to. You're welcome to ride along, Clarence, but I ain't waiting all day on you. Greenville by noon if the traffic lets me through. Don't put off your plans for me. I'll come along with you. She had a picture from my school days. Set it where I couldn't miss. Said you cried about that haircut. Now you're paying good money for less. I found her at the piano with the music on the stand. I took the low part underneath. She kept time with her left hand.",
+      "raw_result": {
+        "audio_secs": 149.6,
+        "best_ms": 4528,
+        "bound_backend": "Vulkan0",
+        "load_ms": 734,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 33.03886925795053,
+        "text": "Mama called me Wednesday. Said you always. Say you'll come. I don't need a special reason. Can't you visit just for fun? Greenville by noon, if the traffic lets me through. Don't put off your plans for me. I'll come along with you. Left Joliet before midnight. Put off when I need. Need to sleep. Rolled my jacket for a pillow. Woke with creases on my cheek. I caught her at the last rest stop. She said I got rehearsal to. You're welcome to ride along, Clarence, but I ain't waiting all day on you. Greenville by noon if the traffic lets me through. Don't put off your plans for me. I'll come along with you. She had a picture from my school days. Set it where I couldn't miss. Said you cried about that haircut. Now you're paying good money for less. I found her at the piano with the music on the stand. I took the low part underneath. She kept time with her left hand.",
+        "transcribe_ms": [
+          4528
+        ]
+      },
+      "metrics": {
+        "reference_words": 166,
+        "hypothesis_words": 168,
+        "substitutions": 6,
+        "deletions": 1,
+        "insertions": 3,
+        "total_errors": 10,
+        "word_accuracy": 0.9397590361445783
+      }
+    },
+    {
+      "job": 8,
+      "title": "Let the Record Finish",
+      "classification": "vocal",
+      "reference": "you slid that new record from its sleeve pushed the little coffee table to the wall i said what about that laundry you said it won't get up and crawl let the record finish let it turn another round keep your cheek against my shoulder i like what we've got going now my phone lit up beside the keys the screen said someone from the shop i turned it off and set it down you said good now don't you stop let the record finish let that bass come walking through there's a little more room by the sofa i got a turn saved up for you the needle clicked the music stopped i kept my hand there on your back you turned it over kissed my ear don't you go putting that table back let the record finish we can leave those shoes right there you pulled that pin out of your hair may i ain't going anywhere",
+      "structure": {
+        "explicit_aab": false,
+        "adjacent_repeated_lines": 0,
+        "exact_aab_patterns": 0,
+        "aab_evidence": false
+      },
+      "mode": "full_mix",
+      "status": "completed",
+      "pause_count": 0,
+      "cooling_seconds": 0.0,
+      "thermal_events": [],
+      "peak_gpu_c": 78.0,
+      "inference_wall_seconds": 6.762,
+      "active_inference_seconds": 6.762,
+      "returncode": 0,
+      "transcript": "You slid that new record from its sleeve. Pushed the little coffee table to the wall. I said, What about that laundry? You said it won't get up and crawl. Let the record finish. Let it turn another round. Keep your cheek against my shoulder. I like what we got going now. My phone lit up beside the keys. The screen said someone from the shop. I turned it off and set it down. You said good now, don't you stop? Let the record finish. Let that bass come walking through. There's a little more room by the sofa. I got a turn saved up for you. The needle clicks. The music stopped. I kept my hand there on your back. You turned it over, kissed my ear. Don't you go. Putting that table back. Let the record finish. We can leave those shoes right there. You pulled that pin out of your hair, man. I ain't going anywhere. Oh.",
+      "raw_result": {
+        "audio_secs": 233.92,
+        "best_ms": 5645,
+        "bound_backend": "Vulkan0",
+        "load_ms": 733,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 41.43844109831709,
+        "text": "You slid that new record from its sleeve. Pushed the little coffee table to the wall. I said, What about that laundry? You said it won't get up and crawl. Let the record finish. Let it turn another round. Keep your cheek against my shoulder. I like what we got going now. My phone lit up beside the keys. The screen said someone from the shop. I turned it off and set it down. You said good now, don't you stop? Let the record finish. Let that bass come walking through. There's a little more room by the sofa. I got a turn saved up for you. The needle clicks. The music stopped. I kept my hand there on your back. You turned it over, kissed my ear. Don't you go. Putting that table back. Let the record finish. We can leave those shoes right there. You pulled that pin out of your hair, man. I ain't going anywhere. Oh.",
+        "transcribe_ms": [
+          5645
+        ]
+      },
+      "metrics": {
+        "reference_words": 159,
+        "hypothesis_words": 160,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 1,
+        "total_errors": 4,
+        "word_accuracy": 0.9748427672955975
+      }
+    },
+    {
+      "job": 9,
+      "title": "Nina's Got the Wheel",
+      "classification": "vocal",
+      "reference": "nina pulled up saturday moved her jacket off the seat i had a hand out for the car keys she put a coffee there for me i said get left by the drugstore that's the quickest way i know she said they're working on that bridge it closed three weeks ago nina's got the wheel i'm riding where she goes i know every turn to the old place this new one i don't know a woman at the red light called nina by her name i used to know who knew my girl i had to ask her who that was her name was on the buzzer i brushed it with my thumb she came back down two steps for me you gonna stand there or come nina's got the wheel i'm riding where she goes i know every turn to the old place this new one i don't know she said there's lunch around the corner and they let you pick the sides i reached down for my car keys she said daddy you didn't drive",
+      "structure": {
+        "explicit_aab": false,
+        "adjacent_repeated_lines": 0,
+        "exact_aab_patterns": 0,
+        "aab_evidence": false
+      },
+      "mode": "full_mix",
+      "status": "completed",
+      "pause_count": 0,
+      "cooling_seconds": 0.0,
+      "thermal_events": [],
+      "peak_gpu_c": 81.0,
+      "inference_wall_seconds": 6.262,
+      "active_inference_seconds": 6.262,
+      "returncode": 0,
+      "transcript": "Nina pulled up Saturday. Moved her jacket off the seat. I had a hand out for the car keys. She put a coffee there for me. I said get left by the drugstore. That's the quickest way I know. She said they're working on that bridge. It closed three weeks ago. Nina's got the wheel. I'm riding where she goes. I know every turn to the old place. This new one, I don't know. A woman at the red light called Nina by her name. I used to know who knew my girl. I had to ask her who that was. Her name was on the buzzer. I brushed it with my thumb. She came back down two steps for me. You gonna stand there or come? Nina's got the wheel. I'm riding where she goes. I know every turn to the old place, this new one. She said there's lunch around the corner, and they let you pick the sides. I reached down for my car keys. She said, \"Daddy, you didn't drive.\"",
+      "raw_result": {
+        "audio_secs": 180.0,
+        "best_ms": 4984,
+        "bound_backend": "Vulkan0",
+        "load_ms": 830,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 36.115569823434996,
+        "text": "Nina pulled up Saturday. Moved her jacket off the seat. I had a hand out for the car keys. She put a coffee there for me. I said get left by the drugstore. That's the quickest way I know. She said they're working on that bridge. It closed three weeks ago. Nina's got the wheel. I'm riding where she goes. I know every turn to the old place. This new one, I don't know. A woman at the red light called Nina by her name. I used to know who knew my girl. I had to ask her who that was. Her name was on the buzzer. I brushed it with my thumb. She came back down two steps for me. You gonna stand there or come? Nina's got the wheel. I'm riding where she goes. I know every turn to the old place, this new one. She said there's lunch around the corner, and they let you pick the sides. I reached down for my car keys. She said, \"Daddy, you didn't drive.\"",
+        "transcribe_ms": [
+          4984
+        ]
+      },
+      "metrics": {
+        "reference_words": 177,
+        "hypothesis_words": 174,
+        "substitutions": 0,
+        "deletions": 3,
+        "insertions": 0,
+        "total_errors": 3,
+        "word_accuracy": 0.9830508474576272
+      }
+    },
+    {
+      "job": 10,
+      "title": "Pea Patch Road",
+      "classification": "vocal",
+      "reference": "i got mud on my boots from the pea patch road cold red clay on my heel and a trouble i can't unload my shack leans east like it know my name wind come through the boards say boy you still to blame lord i been low been low so long lord i been low but i keep rollin on mama's iron bed got a rusted spring i lay there at night hear that old wolf sing coffee tastes thin from a chipped tin cup i shake this poor house but it won't wake up lord i been low been low so long lord i been low but i keep rollin on i went to the crossroads with a pocket full of prayer county road dust and a jawbone stare i told that moon keep your eye on me it just hung up there like a witness tree if the river rise up i'll wade through the clay if my baby don't come i'll still find my way lord i been low been low so long lord i been low but i keep rollin on pea patch road take me home tonight pea patch road till the dark turn right",
+      "structure": {
+        "explicit_aab": false,
+        "adjacent_repeated_lines": 0,
+        "exact_aab_patterns": 0,
+        "aab_evidence": false
+      },
+      "mode": "full_mix",
+      "status": "completed",
+      "pause_count": 0,
+      "cooling_seconds": 0.0,
+      "thermal_events": [],
+      "peak_gpu_c": 83.0,
+      "inference_wall_seconds": 7.013,
+      "active_inference_seconds": 7.013,
+      "returncode": 0,
+      "transcript": "I got mud on my boots from the pea patch road. Cool red clay on my heel and a trouble I can't unload. My shack leans east like it knows my name. Wind come through the board, say boy you're still to blame. Lord I've been low, been low so long. Lord I've been low, but I keep rolling on. Mama's iron bed got a rusty spring. I lay there at night, hear that old wolf sing. Coffee. Tastes thin from a chip tin cup. I shake this poor house, but it won't wake up. Lord, I've been low, been low so long. Lord, I've been low, but I keep rolling on. I went to the crossroads with a pocket full of prayer, county road dust and a jawbone stare. I told that moon keep your eye on me. It just hung up there like a witness tree. If the river rises, I'll wade through the clay. If my baby don't call, I still find my way. Lord, I've been low, been low so long. Lord, I've been low, but I keep rolling on. Peepatch roll, take me home tonight. Pea Patch Road till the dark turned right.",
+      "raw_result": {
+        "audio_secs": 206.76,
+        "best_ms": 6003,
+        "bound_backend": "Vulkan0",
+        "load_ms": 720,
+        "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "requested_device": "index 0",
+        "rtf": 34.44277861069465,
+        "text": "I got mud on my boots from the pea patch road. Cool red clay on my heel and a trouble I can't unload. My shack leans east like it knows my name. Wind come through the board, say boy you're still to blame. Lord I've been low, been low so long. Lord I've been low, but I keep rolling on. Mama's iron bed got a rusty spring. I lay there at night, hear that old wolf sing. Coffee. Tastes thin from a chip tin cup. I shake this poor house, but it won't wake up. Lord, I've been low, been low so long. Lord, I've been low, but I keep rolling on. I went to the crossroads with a pocket full of prayer, county road dust and a jawbone stare. I told that moon keep your eye on me. It just hung up there like a witness tree. If the river rises, I'll wade through the clay. If my baby don't call, I still find my way. Lord, I've been low, been low so long. Lord, I've been low, but I keep rolling on. Peepatch roll, take me home tonight. Pea Patch Road till the dark turned right.",
+        "transcribe_ms": [
+          6003
+        ]
+      },
+      "metrics": {
+        "reference_words": 200,
+        "hypothesis_words": 198,
+        "substitutions": 21,
+        "deletions": 2,
+        "insertions": 0,
+        "total_errors": 23,
+        "word_accuracy": 0.885
+      }
+    },
+    {
+      "job": 11,
+      "title": "Smoke and Sax",
+      "classification": "bracket_only",
+      "reference": "",
+      "structure": {
+        "explicit_aab": false,
+        "adjacent_repeated_lines": 0,
+        "exact_aab_patterns": 0,
+        "aab_evidence": false
+      },
+      "mode": "full_mix",
+      "status": "repetition_abort",
+      "pause_count": 0,
+      "cooling_seconds": 0.0,
+      "thermal_events": [],
+      "peak_gpu_c": 74.0,
+      "inference_wall_seconds": 3.257,
+      "active_inference_seconds": 3.257,
+      "returncode": 1,
+      "diagnostic": "[2026-11-25][13:54:14][handy_app_lib][INFO] GTK backend: GDK_BACKEND=None, HANDY_GDK_BACKEND=None (applied: false)\n[2026-11-25][13:54:14][handy_app_lib][INFO] Gamescope WSI layer policy: DISABLE_GAMESCOPE_WSI=Some(\"1\") (set by Handy: true)\n[2026-11-25][13:54:14][handy_app_lib::system_languages][INFO] System languages: [\"en-US\"]\n[2026-11-25][13:54:14][handy_app_lib::managers::model][INFO] Seeded 73 catalog model(s) into the registry\n[2026-11-25][13:54:14][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded Vulkan backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-vulkan.so\n[2026-11-25][13:54:14][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:54:14][transcribe_worker][INFO] [transcribe_cpp] transcribe_init_backends: 2 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU\n[2026-11-25][13:54:14][handy_app_lib::managers::transcription][INFO] transcribe-cpp initialized with 2 compute device(s): [Vulkan0 (vulkan), CPU (cpu)]\n[2026-11-25][13:54:14][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded Vulkan backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-vulkan.so\n[2026-11-25][13:54:14][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:54:14][transcribe_worker][INFO] [transcribe_cpp] transcribe_init_backends: 2 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU\n[2026-11-25][13:54:14][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: using selected vulkan device: Vulkan0\n[2026-11-25][13:54:14][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: weights copied: 0.0 MiB in Vulkan0 (device keeps weights in its own memory)\n[2026-11-25][13:54:14][transcribe_worker][INFO] [transcribe_cpp] qwen3_asr: gate+up aliased for 28/28 blocks (714.0 MiB not duplicated)\n[2026-11-25][13:54:14][handy_app_lib::managers::transcription][INFO] Loaded transcribe-cpp model 'handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf' (requested Auto, requested device Index(0), bound backend 'Vulkan0', bound device 'AMD Radeon RX 7600 XT (RADV NAVI33)', supports_streaming=false, supports_translate=false, supports_language_detect=true)\n[2026-11-25][13:54:14][handy_app_lib::managers::transcription][INFO] Transcription language: auto (Model)\n[2026-11-25][13:54:14][transcribe_cpp][INFO] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so\n[2026-11-25][13:54:14][transcribe_cpp][INFO] transcribe_init_backends: 1 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: CPU\n[2026-11-25][13:54:14][transcribe_cpp][INFO] silero_vad: using cpu backend (strict)\n[2026-11-25][13:54:14][transcribe_cpp][INFO] silero_vad: weights memory-mapped: 1.2 MiB in CPU_Mapped\n[2026-11-25][13:54:15][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 1 (40.0s of audio) in 0.57s (70x real time)\n[2026-11-25][13:54:17][transcribe_worker][WARN] [transcribe_cpp] qwen3_asr run: output began repeating a 2-token block; decode stopped with the repeats dropped (6 tokens kept). The transcript may be incomplete.\n[2026-11-25][13:54:17][handy_app_lib::managers::transcription::chunked][INFO] Chunk decoding stopped: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\nerror: transcribe failed: transcribe-cpp transcription failed: output began repeating before end-of-stream: run: output repetition: decode stopped when the output began repeating itself (status 19)\n"
+    }
+  ]
+}

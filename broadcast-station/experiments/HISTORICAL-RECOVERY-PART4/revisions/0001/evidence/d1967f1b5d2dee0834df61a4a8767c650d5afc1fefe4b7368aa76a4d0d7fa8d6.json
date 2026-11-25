@@ -1,0 +1,16 @@
+{
+  "required_native_modules": [
+    "_cffi_backend",
+    "cryptography",
+    "gnb_player.broadcast_profile",
+    "jaraco.context",
+    "jaraco.functools",
+    "jeepney",
+    "keyring",
+    "keyring.backend",
+    "keyring.backends.SecretService",
+    "secretstorage"
+  ],
+  "alternate_backends": "absent from packaged PYZ",
+  "native_keyring_probe": "none; archive inspection only"
+}

@@ -1,0 +1,43 @@
+{
+  "started_utc": "2026-10-24T07:47:09.138673+00:00",
+  "interval_seconds": [
+    240,
+    270
+  ],
+  "model": "/var/lib/gnb-lyrics/models/whisper-vulkan/ggml-large-v3-q5_0.bin",
+  "binary": "/opt/gnb-whisper-vulkan-src/build/bin/whisper-cli",
+  "cpu_only_flag": "--no-gpu",
+  "timeout_seconds": 120,
+  "temporary_limit_bytes": 10000000,
+  "model_or_app_changes": false,
+  "active_work": [
+    {
+      "pid": 30437,
+      "kind": "Broadcast encoder"
+    }
+  ],
+  "outcome": "deferred",
+  "reason": "Existing user extraction/output is active; control not started.",
+  "completed_utc": "2026-10-24T07:47:09.177415+00:00",
+  "source_and_saved_lyrics_unchanged": true,
+  "active_work_confirmation": {
+    "pid": 30437,
+    "parent_executable": "PlaguesBroadcastStation",
+    "output_kind": "network",
+    "age_seconds_at_confirmation": 424.7,
+    "endpoint_or_credentials_recorded": false
+  },
+  "reference_check": {
+    "matched_local_records": [
+      "user-data",
+      "user-data-plague-radio"
+    ],
+    "human_review_approval_present": false,
+    "audio_reviewed_reference_found": false,
+    "imported_provenance_claims_are_unverified": true,
+    "scope": "Matched current-recording JSON and preserved review evidence only; no global absence claim."
+  },
+  "next_gate": "Run this identical-model CPU control when user output is idle, without stopping or modifying the stream. Then compare CPU/GPU text against an audio-reviewed reference before attributing failure to backend or changing review-window anchors.",
+  "inference_started": false,
+  "temporary_audio_created": false
+}

@@ -1,0 +1,21 @@
+0.00.028.890 I srv  llama_server: initializing ...
+0.00.028.899 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.029.017 W srv  llama_server: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.030.535 I srv    load_model: loading model '/srv/ai/models/text/Gemma-The-Writer-Mighty-Sword-9B-D_AU-Q4_k_m.gguf'
+0.00.462.685 W load: control-looking token:    213 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.02.081.550 I cmn          init: llama threadpool init, n_threads = 6
+0.02.178.949 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 8192, kv_unified = 'false'
+0.02.181.360 I srv  llama_server: model loaded
+0.02.181.365 I srv  llama_server: listening on http://127.0.0.1:50625
+0.02.275.392 I slot get_availabl: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.02.275.436 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.07.273.403 I slot print_timing: id  0 | task 0 | n_gen =    115, tg =  37.73 t/s, tg_3s =  38.06 t/s
+0.10.279.019 I slot print_timing: id  0 | task 0 | n_gen =    228, tg =  37.66 t/s, tg_3s =  37.60 t/s
+0.13.296.351 I slot print_timing: id  0 | task 0 | n_gen =    341, tg =  37.59 t/s, tg_3s =  37.45 t/s
+0.13.538.219 I slot print_timing: id  0 | task 0 | prompt eval time =    1976.60 ms /  1077 tokens (    1.84 ms per token,   544.87 tokens per second)
+0.13.538.223 I slot print_timing: id  0 | task 0 |        eval time =    9286.15 ms /   350 tokens (   26.61 ms per token,    37.58 tokens per second)
+0.13.538.223 I slot print_timing: id  0 | task 0 |       total time =   11262.76 ms /  1427 tokens
+0.13.538.228 I slot print_timing: id  0 | task 0 |    graphs reused =        348
+0.13.538.229 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.13.538.311 I slot      release: id  0 | task 0 | stop processing: n_tokens = 1426, truncated = 0
+0.13.539.045 I srv    operator(): operator(): cleaning up before exit...
