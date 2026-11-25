@@ -1,0 +1,21 @@
+{
+  "runtime": [
+    "/opt/gnb-reading-voice/bin/python",
+    "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/overlay",
+    "/usr/lib/plagues-voice-studio/_internal/chatterbox_rocm_runner.py",
+    "/usr/lib/plagues-voice-studio/_internal/rocm_source"
+  ],
+  "model_path": "/home/kaotickj/.local/share/PlaguedAI/models/chatterbox/english",
+  "effective_settings": {
+    "max_chars": 220,
+    "pause_ms": 180,
+    "exaggeration": 0.5,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "conditioning_exaggeration": 0.5
+  },
+  "voice": "/home/kaotickj/.local/share/PlaguedAI/voices/467454e0692e48ffbe874cef2e86d0ad.wav",
+  "sample_duration_ms": 24020,
+  "media_error": "",
+  "gpu_generation": "not run"
+}

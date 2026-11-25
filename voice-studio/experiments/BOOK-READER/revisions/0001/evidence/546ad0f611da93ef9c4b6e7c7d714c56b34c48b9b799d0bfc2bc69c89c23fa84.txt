@@ -1,0 +1,413 @@
+test_complex_markup_fails_bounded (test_aria.AriaExtractionTests.test_complex_markup_fails_bounded) ... ok
+test_container_label_keeps_prose (test_aria.AriaExtractionTests.test_container_label_keeps_prose) ... ok
+test_empty_boolean_attributes_safe (test_aria.AriaExtractionTests.test_empty_boolean_attributes_safe) ... ok
+test_form_values_not_extracted (test_aria.AriaExtractionTests.test_form_values_not_extracted) ... ok
+test_forward_labelledby_order_and_precedence (test_aria.AriaExtractionTests.test_forward_labelledby_order_and_precedence) ... ok
+test_hidden_main_does_not_leak (test_aria.AriaExtractionTests.test_hidden_main_does_not_leak) ... ok
+test_hidden_reference_subtree_is_named (test_aria.AriaExtractionTests.test_hidden_reference_subtree_is_named) ... ok
+test_image_name_precedence_and_decorative_images (test_aria.AriaExtractionTests.test_image_name_precedence_and_decorative_images) ... ok
+test_inherited_hidden_cannot_be_overridden (test_aria.AriaExtractionTests.test_inherited_hidden_cannot_be_overridden) ... ok
+test_label_replaces_link_text_without_duplicate (test_aria.AriaExtractionTests.test_label_replaces_link_text_without_duplicate) ... ok
+test_missing_and_empty_reference_falls_back (test_aria.AriaExtractionTests.test_missing_and_empty_reference_falls_back) ... ok
+test_nested_articles_not_duplicated (test_aria.AriaExtractionTests.test_nested_articles_not_duplicated) ... ok
+test_no_chained_references (test_aria.AriaExtractionTests.test_no_chained_references) ... ok
+test_no_global_deduplication_of_real_prose (test_aria.AriaExtractionTests.test_no_global_deduplication_of_real_prose) ... ok
+test_page_title_without_explicit_head (test_aria.AriaExtractionTests.test_page_title_without_explicit_head) ... ok
+test_presentation_role_keeps_text (test_aria.AriaExtractionTests.test_presentation_role_keeps_text) ... ok
+test_prohibited_generic_names_do_not_erase_prose (test_aria.AriaExtractionTests.test_prohibited_generic_names_do_not_erase_prose) ... ok
+test_reading_order_not_aria_flowto_or_tabindex (test_aria.AriaExtractionTests.test_reading_order_not_aria_flowto_or_tabindex) ... ok
+test_region_preserves_body_without_duplicate_heading (test_aria.AriaExtractionTests.test_region_preserves_body_without_duplicate_heading) ... ok
+test_role_main_and_navigation (test_aria.AriaExtractionTests.test_role_main_and_navigation) ... ok
+test_self_and_cyclic_references_terminate (test_aria.AriaExtractionTests.test_self_and_cyclic_references_terminate) ... ok
+test_svg_names (test_aria.AriaExtractionTests.test_svg_names) ... ok
+test_visible_reference_excludes_hidden_descendants (test_aria.AriaExtractionTests.test_visible_reference_excludes_hidden_descendants) ... ok
+test_approved_compact_storage_is_default (test_autoplay.AutoplayTests.test_approved_compact_storage_is_default) ... qt.multimedia.ffmpeg: Using Qt multimedia with FFmpeg version 7.1.5 LGPL version 2.1 or later
+ok
+test_consolidation_busy_guard (test_autoplay.AutoplayTests.test_consolidation_busy_guard) ... ok
+test_consolidation_cancel_keeps_originals (test_autoplay.AutoplayTests.test_consolidation_cancel_keeps_originals) ... ok
+test_five_chapter_buffer_while_six_prepares (test_autoplay.AutoplayTests.test_five_chapter_buffer_while_six_prepares) ... Input #0, wav, from '/tmp/tmpxdcht0b2/audio/testbook/0001-0001-1ba9607f8c9f15ae3ce5.wav':
+  Duration: 00:00:00.30, bitrate: 385 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+Input #0, wav, from '/tmp/tmpxdcht0b2/audio/testbook/0002-0001-1ba9607f8c9f15ae3ce5.wav':
+  Duration: 00:00:00.30, bitrate: 385 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+Input #0, wav, from '/tmp/tmpxdcht0b2/audio/testbook/0003-0001-1ba9607f8c9f15ae3ce5.wav':
+  Duration: 00:00:00.30, bitrate: 385 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+Input #0, wav, from '/tmp/tmpxdcht0b2/audio/testbook/0004-0001-1ba9607f8c9f15ae3ce5.wav':
+  Duration: 00:00:00.30, bitrate: 385 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+Input #0, wav, from '/tmp/tmpxdcht0b2/audio/testbook/0005-0001-1ba9607f8c9f15ae3ce5.wav':
+  Duration: 00:00:00.30, bitrate: 385 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+Input #0, ogg, from '/tmp/reader-playback-b1egxd0f/a87fbde3b18c-2ca6e140c87811d0ce20d377ebefc162cd3a8228fbc518c88de7e87ed7882535.opus':
+  Duration: 00:00:00.31, start: 0.000000, bitrate: 5 kb/s
+  Stream #0:0: Audio: opus, 48000 Hz, mono, fltp
+      Metadata:
+        encoder         : Lavc61.19.101 libopus
+[opus @ 0x221371c0] Could not update timestamps for skipped samples.
+[opus @ 0x221371c0] Could not update timestamps for discarded samples.
+Input #0, ogg, from '/tmp/reader-playback-b1egxd0f/a87fbde3b18c-0b3a5fb5f57da8fa215db80c5c64cccaf702a1912824d72fc73dcb78659bf2fd.opus':
+  Duration: 00:00:00.31, start: 0.000000, bitrate: 5 kb/s
+  Stream #0:0: Audio: opus, 48000 Hz, mono, fltp
+      Metadata:
+        encoder         : Lavc61.19.101 libopus
+[opus @ 0x221371c0] Could not update timestamps for skipped samples.
+[opus @ 0x221371c0] Could not update timestamps for discarded samples.
+Input #0, ogg, from '/tmp/reader-playback-b1egxd0f/a87fbde3b18c-45431eb7863dee08b2abc463ec7fcf69afcb57d2e92f475eac5e0e1d1432adbd.opus':
+  Duration: 00:00:00.31, start: 0.000000, bitrate: 5 kb/s
+  Stream #0:0: Audio: opus, 48000 Hz, mono, fltp
+      Metadata:
+        encoder         : Lavc61.19.101 libopus
+[opus @ 0x221371c0] Could not update timestamps for skipped samples.
+[opus @ 0x221371c0] Could not update timestamps for discarded samples.
+ok
+test_gpu_mode_uses_only_gpu_factory_without_starting_model (test_autoplay.AutoplayTests.test_gpu_mode_uses_only_gpu_factory_without_starting_model) ... Input #0, ogg, from '/tmp/reader-playback-b1egxd0f/86550c272c87-7ddf149208a6f659b5f614e4a52332b53abbb75c197a78780e0dabe8e7f4da5d.opus':
+  Duration: 00:00:00.31, start: 0.000000, bitrate: 5 kb/s
+  Stream #0:0: Audio: opus, 48000 Hz, mono, fltp
+      Metadata:
+        encoder         : Lavc61.19.101 libopus
+ok
+test_incomplete_chapter_is_not_skipped (test_autoplay.AutoplayTests.test_incomplete_chapter_is_not_skipped) ... Input #0, wav, from '/tmp/tmpnyh1h01r/audio/testbook/0001-0001-75dcac94d5ba757ec8bd.wav':
+  Duration: 00:00:00.30, bitrate: 385 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+ok
+test_other_chapter_ready_does_not_start_or_append (test_autoplay.AutoplayTests.test_other_chapter_ready_does_not_start_or_append) ... ok
+test_real_qt_async_nano_playback_wait_resume (test_autoplay.AutoplayTests.test_real_qt_async_nano_playback_wait_resume) ... Input #0, ogg, from '/tmp/reader-playback-b1egxd0f/6694e3922fd2-3bbf85723002379d83bf7743dfe957edf44554d608421cc87b1f357388330dfd.opus':
+  Duration: 00:00:00.31, start: 0.000000, bitrate: 5 kb/s
+  Stream #0:0: Audio: opus, 48000 Hz, mono, fltp
+      Metadata:
+        encoder         : Lavc61.19.101 libopus
+[opus @ 0x7fb71400e000] Could not update timestamps for skipped samples.
+[opus @ 0x7fb71400e000] Could not update timestamps for discarded samples.
+Input #0, ogg, from '/tmp/reader-playback-b1egxd0f/6694e3922fd2-5b47f59a31c8cddec4e3dbd68e10427165d469d717af14e7cf65da504242390c.opus':
+  Duration: 00:00:00.31, start: 0.000000, bitrate: 5 kb/s
+  Stream #0:0: Audio: opus, 48000 Hz, mono, fltp
+      Metadata:
+        encoder         : Lavc61.19.101 libopus
+[opus @ 0x7fb71400e000] Could not update timestamps for skipped samples.
+[opus @ 0x7fb71400e000] Could not update timestamps for discarded samples.
+Input #0, ogg, from '/tmp/reader-playback-b1egxd0f/6694e3922fd2-90537556d5cd03cc7da51b38d68e43c10dbaadaa0f3d86525db707c18b75513d.opus':
+  Duration: 00:00:00.31, start: 0.000000, bitrate: 5 kb/s
+  Stream #0:0: Audio: opus, 48000 Hz, mono, fltp
+      Metadata:
+        encoder         : Lavc61.19.101 libopus
+[opus @ 0x7fb71400e000] Could not update timestamps for skipped samples.
+[opus @ 0x7fb71400e000] Could not update timestamps for discarded samples.
+Input #0, ogg, from '/tmp/reader-playback-b1egxd0f/6694e3922fd2-4bdc594a8c6fdf4c8ac04d5b9fd3e1d4aca8179fa81e5661ccef3d2155c4179b.opus':
+  Duration: 00:00:00.31, start: 0.000000, bitrate: 5 kb/s
+  Stream #0:0: Audio: opus, 48000 Hz, mono, fltp
+      Metadata:
+        encoder         : Lavc61.19.101 libopus
+[opus @ 0x7fb71400e000] Could not update timestamps for skipped samples.
+[opus @ 0x7fb71400e000] Could not update timestamps for discarded samples.
+Input #0, ogg, from '/tmp/reader-playback-b1egxd0f/6694e3922fd2-a3293500a005b364ae07cef280e06688b51f5418fc4f1052415b3ff6bccbd3c2.opus':
+  Duration: 00:00:00.31, start: 0.000000, bitrate: 5 kb/s
+  Stream #0:0: Audio: opus, 48000 Hz, mono, fltp
+      Metadata:
+        encoder         : Lavc61.19.101 libopus
+[opus @ 0x7fb71400e000] Could not update timestamps for skipped samples.
+[opus @ 0x7fb71400e000] Could not update timestamps for discarded samples.
+Input #0, ogg, from '/tmp/reader-playback-b1egxd0f/6694e3922fd2-28b32163eb07c9e25671ab8502122a623209a53b5f7f1e4cb1e66e57f4f0923d.opus':
+  Duration: 00:00:00.31, start: 0.000000, bitrate: 5 kb/s
+  Stream #0:0: Audio: opus, 48000 Hz, mono, fltp
+      Metadata:
+        encoder         : Lavc61.19.101 libopus
+[opus @ 0x7fb71400e000] Could not update timestamps for skipped samples.
+[opus @ 0x7fb71400e000] Could not update timestamps for discarded samples.
+ok
+test_three_modes_preserve_distinct_caches (test_autoplay.AutoplayTests.test_three_modes_preserve_distinct_caches) ... ok
+test_atomic_save_failure_leaves_disk_state (test_bookmarks.BookmarkTests.test_atomic_save_failure_leaves_disk_state) ... ok
+test_mode_switch_keeps_both_positions_and_restart (test_bookmarks.BookmarkTests.test_mode_switch_keeps_both_positions_and_restart) ... Input #0, wav, from '/tmp/tmp64r1l_hl/audio/testbook/0001-0001-dd49f30f9a08a8605e12.wav':
+  Duration: 00:00:10.00, bitrate: 384 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+Input #0, wav, from '/tmp/tmp64r1l_hl/audio/testbook/0001-0001-8e07e432a5ec247b44c6.wav':
+  Duration: 00:00:10.00, bitrate: 384 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+Input #0, wav, from '/tmp/tmp64r1l_hl/audio/testbook/0001-0001-dd49f30f9a08a8605e12.wav':
+  Duration: 00:00:10.00, bitrate: 384 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+Input #0, wav, from '/tmp/tmp64r1l_hl/audio/testbook/0001-0001-dd49f30f9a08a8605e12.wav':
+  Duration: 00:00:10.00, bitrate: 384 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+ok
+test_no_audio_autosave_does_not_zero_legacy_bookmark (test_bookmarks.BookmarkTests.test_no_audio_autosave_does_not_zero_legacy_bookmark) ... Input #0, wav, from '/tmp/tmp64r1l_hl/audio/testbook/0001-0001-8e07e432a5ec247b44c6.wav':
+  Duration: 00:00:10.00, bitrate: 384 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+ok
+test_per_book_independent_positions (test_bookmarks.BookmarkTests.test_per_book_independent_positions) ... Input #0, wav, from '/tmp/tmpb4iou7v_/audio/testbook/0001-0001-de0e04d4f9d54926e056.wav':
+  Duration: 00:00:10.00, bitrate: 384 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+Input #0, wav, from '/tmp/tmpb4iou7v_/audio/other/0001-0001-de0e04d4f9d54926e056.wav':
+  Duration: 00:00:10.00, bitrate: 384 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+ok
+test_cpu_no_renderer_cannot_fall_back_gpu (test_cpu.CPUTests.test_cpu_no_renderer_cannot_fall_back_gpu) ... ok
+test_factory_cpu (test_cpu.CPUTests.test_factory_cpu) ... ok
+test_gpu_hidden_environment (test_cpu.CPUTests.test_gpu_hidden_environment) ... ok
+test_gpu_proof_rejected (test_cpu.CPUTests.test_gpu_proof_rejected) ... ok
+test_missing_proof_rejected (test_cpu.CPUTests.test_missing_proof_rejected) ... ok
+test_unknown_mode_rejected (test_cpu.CPUTests.test_unknown_mode_rejected) ... ok
+test_valid_proof (test_cpu.CPUTests.test_valid_proof) ... ok
+test_real_qt_completion_with_synthetic_silence (test_gmail.ActualQtAudioTests.test_real_qt_completion_with_synthetic_silence) ... Input #0, wav, from '/tmp/tmpb4iou7v_/audio/testbook/0001-0001-de0e04d4f9d54926e056.wav':
+  Duration: 00:00:10.00, bitrate: 384 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+Input #0, wav, from '/tmp/reader-mail-q5b3e1k3/3-0.wav':
+  Duration: 00:00:00.30, bitrate: 385 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+Input #0, wav, from '/tmp/reader-mail-q5b3e1k3/4-0.wav':
+  Duration: 00:00:00.30, bitrate: 385 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+ok
+test_multichunk_stale_duplicate_stop (test_gmail.GateTests.test_multichunk_stale_duplicate_stop) ... ok
+test_lazy_close_and_cancel_do_not_warm (test_gmail.MailNarratorTests.test_lazy_close_and_cancel_do_not_warm) ... ok
+test_queued_cancel_cannot_enter_shared_protocol (test_gmail.MailNarratorTests.test_queued_cancel_cannot_enter_shared_protocol) ... ok
+test_mock_pkce_scope_and_cancelled_exchange (test_gmail.OAuthBoundaryTests.test_mock_pkce_scope_and_cancelled_exchange) ... ok
+test_cancel_readonly_expired_never_request (test_gmail.TransportTests.test_cancel_readonly_expired_never_request) ... ok
+test_exact_message_not_thread (test_gmail.TransportTests.test_exact_message_not_thread) ... ok
+test_late_network_and_api_failure (test_gmail.TransportTests.test_late_network_and_api_failure) ... ok
+test_mime_fidelity_and_no_external_content (test_gmail.TransportTests.test_mime_fidelity_and_no_external_content) ... ok
+test_header_choice_complete_exact_id_and_highlight (test_gmail.ViewTests.test_header_choice_complete_exact_id_and_highlight) ... ok
+test_late_body_response (test_gmail.ViewTests.test_late_body_response) ... ok
+test_missing_final_position (test_gmail.ViewTests.test_missing_final_position) ... ok
+test_playback_error (test_gmail.ViewTests.test_playback_error) ... ok
+test_skip_header (test_gmail.ViewTests.test_skip_header) ... ok
+test_stop_on_final_chunk_and_stale_callback (test_gmail.ViewTests.test_stop_on_final_chunk_and_stale_callback) ... ok
+test_synthesis_failure (test_gmail.ViewTests.test_synthesis_failure) ... ok
+test_cancel_active_synthesis_then_continue (test_gmail.WarmDialogTests.test_cancel_active_synthesis_then_continue) ... ok
+test_close_during_synthesis_reaps_before_cleanup (test_gmail.WarmDialogTests.test_close_during_synthesis_reaps_before_cleanup) ... ok
+test_header_choice_complete_exact_id_and_highlight (test_gmail.WarmDialogTests.test_header_choice_complete_exact_id_and_highlight) ... ok
+test_late_body_response (test_gmail.WarmDialogTests.test_late_body_response) ... ok
+test_missing_final_position (test_gmail.WarmDialogTests.test_missing_final_position) ... ok
+test_playback_error (test_gmail.WarmDialogTests.test_playback_error) ... ok
+test_skip_header (test_gmail.WarmDialogTests.test_skip_header) ... ok
+test_stop_on_final_chunk_and_stale_callback (test_gmail.WarmDialogTests.test_stop_on_final_chunk_and_stale_callback) ... ok
+test_stop_playback_keeps_warm_and_continue (test_gmail.WarmDialogTests.test_stop_playback_keeps_warm_and_continue) ... ok
+test_synthesis_failure (test_gmail.WarmDialogTests.test_synthesis_failure) ... ok
+test_two_emails_one_initialization (test_gmail.WarmDialogTests.test_two_emails_one_initialization) ... ok
+test_emphasis_code_and_table (test_markdown.MarkdownTests.test_emphasis_code_and_table) ... ok
+test_headings_bullets_inline_code (test_markdown.MarkdownTests.test_headings_bullets_inline_code) ... ok
+test_images_and_html (test_markdown.MarkdownTests.test_images_and_html) ... ok
+test_links (test_markdown.MarkdownTests.test_links) ... ok
+test_meaningful_symbols_and_escape (test_markdown.MarkdownTests.test_meaningful_symbols_and_escape) ... ok
+test_source_preserved_new_identity (test_markdown.MarkdownTests.test_source_preserved_new_identity) ... ok
+test_txt_unchanged (test_markdown.MarkdownTests.test_txt_unchanged) ... ok
+test_cancel_before_conversion_preserves_sources (test_migration.MigrationTests.test_cancel_before_conversion_preserves_sources) ... ok
+test_copy_verified_preserves_every_original (test_migration.MigrationTests.test_copy_verified_preserves_every_original) ... ok
+test_existing_new_audio_survives_legacy_copy (test_migration.MigrationTests.test_existing_new_audio_survives_legacy_copy) ... ok
+test_future_parts_one_file_and_redo_preserved (test_migration.MigrationTests.test_future_parts_one_file_and_redo_preserved) ... ok
+test_interrupted_import_retains_originals_and_verified_backup (test_migration.MigrationTests.test_interrupted_import_retains_originals_and_verified_backup) ... ok
+test_render_conversion_interruption_recovers_without_rerender (test_migration.MigrationTests.test_render_conversion_interruption_recovers_without_rerender) ... ok
+test_broken_stdin_cleanup (test_nano_gpu.NanoGPUTests.test_broken_stdin_cleanup) ... ok
+test_cancel_before_start (test_nano_gpu.NanoGPUTests.test_cancel_before_start) ... ok
+test_lazy_context (test_nano_gpu.NanoGPUTests.test_lazy_context) ... ok
+test_missing_component_rejected (test_nano_gpu.NanoGPUTests.test_missing_component_rejected) ... ok
+test_missing_hip_rejected (test_nano_gpu.NanoGPUTests.test_missing_hip_rejected) ... ok
+test_mixed_placement_rejected (test_nano_gpu.NanoGPUTests.test_mixed_placement_rejected) ... ok
+test_no_cpu_fallback (test_nano_gpu.NanoGPUTests.test_no_cpu_fallback) ... ok
+test_no_device_hiding_or_policy_overrides (test_nano_gpu.NanoGPUTests.test_no_device_hiding_or_policy_overrides) ... ok
+test_valid_proof (test_nano_gpu.NanoGPUTests.test_valid_proof) ... ok
+test_validated_mock_render_and_warm_reuse (test_nano_gpu.NanoGPUTests.test_validated_mock_render_and_warm_reuse) ... ok
+test_atomic_json (test_reader.CoreTests.test_atomic_json) ... ok
+test_bad_zip (test_reader.CoreTests.test_bad_zip) ... ok
+test_blank (test_reader.CoreTests.test_blank) ... ok
+test_cache_requires_metadata (test_reader.CoreTests.test_cache_requires_metadata) ... ok
+test_chunks_bounded_preserve_words (test_reader.CoreTests.test_chunks_bounded_preserve_words) ... ok
+test_epub_order_title_and_text (test_reader.CoreTests.test_epub_order_title_and_text) ... ok
+test_epub_unsafe_path (test_reader.CoreTests.test_epub_unsafe_path) ... ok
+test_long_token (test_reader.CoreTests.test_long_token) ... ok
+test_pdf_page_split (test_reader.CoreTests.test_pdf_page_split) ... ok
+test_real_pdf_extraction (test_reader.CoreTests.test_real_pdf_extraction) ... ok
+test_render_timing_without_gpu (test_reader.CoreTests.test_render_timing_without_gpu) ... ok
+test_scanned_pdf_message (test_reader.CoreTests.test_scanned_pdf_message) ... ok
+test_text (test_reader.CoreTests.test_text) ... ok
+test_buffer_cancellation (test_reader.GuiTests.test_buffer_cancellation) ... ok
+test_cached_playback_navigation (test_reader.GuiTests.test_cached_playback_navigation) ... ok
+test_cancel_does_not_start_render (test_reader.GuiTests.test_cancel_does_not_start_render) ... Input #0, wav, from '/tmp/tmpmdsex32c/audio/testbook/0001-0001-de0e04d4f9d54926e056.wav':
+  Duration: 00:00:00.10, bitrate: 387 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+ok
+test_cancel_prevents_late_autoplay (test_reader.GuiTests.test_cancel_prevents_late_autoplay) ... ok
+test_cancelled_parts_refresh (test_reader.GuiTests.test_cancelled_parts_refresh) ... ok
+test_chapter_uses_one_session_and_closes_it (test_reader.GuiTests.test_chapter_uses_one_session_and_closes_it) ... Input #0, ogg, from '/tmp/reader-playback-howb2_fy/06fee8104255-4d9b898c04fe5d018032872b8dbce660eab07ed9454c543e545918b834edaa1f.opus':
+  Duration: 00:00:00.02, start: 0.000000, bitrate: 80 kb/s
+  Stream #0:0: Audio: opus, 48000 Hz, mono, fltp
+      Metadata:
+        encoder         : Lavc61.19.101 libopus
+ok
+test_close_during_work (test_reader.GuiTests.test_close_during_work) ... ok
+test_default_voice (test_reader.GuiTests.test_default_voice) ... ok
+test_empty_play_is_safe (test_reader.GuiTests.test_empty_play_is_safe) ... ok
+test_hashes_computed_once_for_chapter (test_reader.GuiTests.test_hashes_computed_once_for_chapter) ... ok
+test_import_and_navigation (test_reader.GuiTests.test_import_and_navigation) ... ok
+test_nano_cache_separate_original_unchanged (test_reader.GuiTests.test_nano_cache_separate_original_unchanged) ... ok
+test_nano_recommends_prepare_first (test_reader.GuiTests.test_nano_recommends_prepare_first) ... ok
+test_nano_selection_restored_after_restart (test_reader.GuiTests.test_nano_selection_restored_after_restart) ... ok
+test_next_part_does_not_reset_current_audio (test_reader.GuiTests.test_next_part_does_not_reset_current_audio) ... ok
+test_original_stays_launch_default (test_reader.GuiTests.test_original_stays_launch_default) ... ok
+test_part_ready_immediate_play (test_reader.GuiTests.test_part_ready_immediate_play) ... ok
+test_repeated_ready_is_not_duplicated (test_reader.GuiTests.test_repeated_ready_is_not_duplicated) ... ok
+test_stop_prevents_late_autoplay (test_reader.GuiTests.test_stop_prevents_late_autoplay) ... ok
+test_two_part_buffer (test_reader.GuiTests.test_two_part_buffer) ... ok
+test_waiting_resumes_when_next_part_ready (test_reader.GuiTests.test_waiting_resumes_when_next_part_ready) ... ok
+test_worker_exposes_part_before_finishing (test_reader.GuiTests.test_worker_exposes_part_before_finishing) ... ok
+test_archive_selected_only_and_unique (test_redo.ArchiveTests.test_archive_selected_only_and_unique) ... ok
+test_empty_no_archive (test_redo.ArchiveTests.test_empty_no_archive) ... ok
+test_outside_rejected (test_redo.ArchiveTests.test_outside_rejected) ... ok
+test_rollback_on_failure (test_redo.ArchiveTests.test_rollback_on_failure) ... ok
+test_symlink_rejected (test_redo.ArchiveTests.test_symlink_rejected) ... ok
+test_busy_redo_disabled_and_guarded (test_redo.RedoGuiTests.test_busy_redo_disabled_and_guarded) ... ok
+test_redo_cancel_keeps_cache (test_redo.RedoGuiTests.test_redo_cancel_keeps_cache) ... ok
+test_redo_end_to_end_without_model (test_redo.RedoGuiTests.test_redo_end_to_end_without_model) ... Input #0, ogg, from '/tmp/reader-playback-howb2_fy/5af9d8e4d9a7-c8584f6df9137da4263bc5a1d60a5e721dbb1f52fe817b482b4d4a805ca5a14b.opus':
+  Duration: 00:00:00.02, start: 0.000000, bitrate: 108 kb/s
+  Stream #0:0: Audio: opus, 48000 Hz, mono, fltp
+      Metadata:
+        encoder         : Lavc61.19.101 libopus
+ok
+test_close_before_play_preserves_pending_seek (test_resume.ResumeTests.test_close_before_play_preserves_pending_seek) ... Input #0, wav, from '/tmp/tmpv5vj_i_w/audio/testbook/0002-0001-7322356e0ec7b4bf1600.wav':
+  Duration: 00:00:10.00, bitrate: 384 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+Input #0, wav, from '/tmp/tmpv5vj_i_w/audio/testbook/0002-0003-7322356e0ec7b4bf1600.wav':
+  Duration: 00:00:10.00, bitrate: 384 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+Input #0, wav, from '/tmp/tmpv5vj_i_w/audio/testbook/0002-0003-7322356e0ec7b4bf1600.wav':
+  Duration: 00:00:10.00, bitrate: 384 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+ok
+test_explicit_seek_replaces_saved_resume_target (test_resume.ResumeTests.test_explicit_seek_replaces_saved_resume_target) ... Input #0, wav, from '/tmp/tmpd9_3btk8/audio/testbook/0002-0001-7322356e0ec7b4bf1600.wav':
+  Duration: 00:00:10.00, bitrate: 384 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+Input #0, wav, from '/tmp/tmpd9_3btk8/audio/testbook/0002-0003-7322356e0ec7b4bf1600.wav':
+  Duration: 00:00:10.00, bitrate: 384 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+ok
+test_missing_saved_part_does_not_rewrite_bookmark (test_resume.ResumeTests.test_missing_saved_part_does_not_rewrite_bookmark) ... Input #0, wav, from '/tmp/tmpwn1appt4/audio/testbook/0002-0001-7322356e0ec7b4bf1600.wav':
+  Duration: 00:00:10.00, bitrate: 384 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+Input #0, wav, from '/tmp/tmpwn1appt4/audio/testbook/0002-0003-7322356e0ec7b4bf1600.wav':
+  Duration: 00:00:10.00, bitrate: 384 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+ok
+test_named_bookmark_independent_and_restore (test_resume.ResumeTests.test_named_bookmark_independent_and_restore) ... Input #0, wav, from '/tmp/tmp7dbmz8k9/audio/testbook/0002-0001-7322356e0ec7b4bf1600.wav':
+  Duration: 00:00:10.00, bitrate: 384 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+Input #0, wav, from '/tmp/tmp7dbmz8k9/audio/testbook/0002-0003-7322356e0ec7b4bf1600.wav':
+  Duration: 00:00:10.00, bitrate: 384 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+Input #0, wav, from '/tmp/tmp7dbmz8k9/audio/testbook/0002-0003-7322356e0ec7b4bf1600.wav':
+  Duration: 00:00:10.00, bitrate: 384 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+ok
+test_real_restart_seeks_after_playback_ready (test_resume.ResumeTests.test_real_restart_seeks_after_playback_ready) ... Input #0, wav, from '/tmp/tmpqkrxb81y/audio/testbook/0002-0001-7322356e0ec7b4bf1600.wav':
+  Duration: 00:00:10.00, bitrate: 384 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+Input #0, wav, from '/tmp/tmpqkrxb81y/audio/testbook/0002-0003-7322356e0ec7b4bf1600.wav':
+  Duration: 00:00:10.00, bitrate: 384 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+ok
+test_stop_and_restart_preserve_progress (test_resume.ResumeTests.test_stop_and_restart_preserve_progress) ... Input #0, wav, from '/tmp/tmpa2onc2aq/audio/testbook/0002-0001-7322356e0ec7b4bf1600.wav':
+  Duration: 00:00:10.00, bitrate: 384 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+Input #0, wav, from '/tmp/tmpa2onc2aq/audio/testbook/0002-0003-7322356e0ec7b4bf1600.wav':
+  Duration: 00:00:10.00, bitrate: 384 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+Input #0, wav, from '/tmp/tmpa2onc2aq/audio/testbook/0002-0003-7322356e0ec7b4bf1600.wav':
+  Duration: 00:00:10.00, bitrate: 384 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 1 channels, s16, 384 kb/s
+ok
+test_cancel_then_resume_no_completed_part_repeated (test_scope.ScopeTests.test_cancel_then_resume_no_completed_part_repeated) ... Input #0, ogg, from '/tmp/reader-playback-howb2_fy/eae290126316-a038bc34216aec15f880933b310bcf19f41993a43544db8492143b6a3a748ffa.opus':
+  Duration: 00:00:00.11, start: 0.000000, bitrate: 14 kb/s
+  Stream #0:0: Audio: opus, 48000 Hz, mono, fltp
+      Metadata:
+        encoder         : Lavc61.19.101 libopus
+ok
+test_live_playback_follows_whole_book_while_preparing (test_scope.ScopeTests.test_live_playback_follows_whole_book_while_preparing) ... Input #0, ogg, from '/tmp/reader-playback-howb2_fy/3e0b8387889b-736441b8d7dd086d25819a698b865ee1a0c93e4d372ef8201ac4c98a49091798.opus':
+  Duration: 00:00:00.31, start: 0.000000, bitrate: 5 kb/s
+  Stream #0:0: Audio: opus, 48000 Hz, mono, fltp
+      Metadata:
+        encoder         : Lavc61.19.101 libopus
+[opus @ 0x7fb714129bc0] Could not update timestamps for skipped samples.
+[opus @ 0x7fb714129bc0] Could not update timestamps for discarded samples.
+Input #0, ogg, from '/tmp/reader-playback-howb2_fy/3e0b8387889b-e07a65aca4f12e2b0bb1fdcf2af351701dc474425042fc6747d6ed6bd990c120.opus':
+  Duration: 00:00:00.31, start: 0.000000, bitrate: 5 kb/s
+  Stream #0:0: Audio: opus, 48000 Hz, mono, fltp
+      Metadata:
+        encoder         : Lavc61.19.101 libopus
+[opus @ 0x7fb714129bc0] Could not update timestamps for skipped samples.
+[opus @ 0x7fb714129bc0] Could not update timestamps for discarded samples.
+Input #0, ogg, from '/tmp/reader-playback-howb2_fy/3e0b8387889b-d72ee8b31c808809fd1d5153d905de2abc5c42de7c69e28f7e32d59bde5e19bd.opus':
+  Duration: 00:00:00.31, start: 0.000000, bitrate: 5 kb/s
+  Stream #0:0: Audio: opus, 48000 Hz, mono, fltp
+      Metadata:
+        encoder         : Lavc61.19.101 libopus
+[opus @ 0x7fb714129bc0] Could not update timestamps for skipped samples.
+[opus @ 0x7fb714129bc0] Could not update timestamps for discarded samples.
+ok
+test_single_chapter_stays_single_and_scope_saved (test_scope.ScopeTests.test_single_chapter_stays_single_and_scope_saved) ... Input #0, ogg, from '/tmp/reader-playback-howb2_fy/4bb4e9db9d28-32987aba1011099dcf5ac7a002bbcce306b654afb77eccb3e0ca2163779d0a07.opus':
+  Duration: 00:00:00.11, start: 0.000000, bitrate: 14 kb/s
+  Stream #0:0: Audio: opus, 48000 Hz, mono, fltp
+      Metadata:
+        encoder         : Lavc61.19.101 libopus
+Input #0, ogg, from '/tmp/reader-playback-howb2_fy/4bb4e9db9d28-32987aba1011099dcf5ac7a002bbcce306b654afb77eccb3e0ca2163779d0a07.opus':
+  Duration: 00:00:00.11, start: 0.000000, bitrate: 14 kb/s
+  Stream #0:0: Audio: opus, 48000 Hz, mono, fltp
+      Metadata:
+        encoder         : Lavc61.19.101 libopus
+ok
+test_whole_book_all_modes_cache_blank_last_and_queue_isolation (test_scope.ScopeTests.test_whole_book_all_modes_cache_blank_last_and_queue_isolation) ... Input #0, ogg, from '/tmp/reader-playback-howb2_fy/eb42ac0344f6-608a006ed05f12cbd2498a75d346dac4208b75cec2ea204c61ca80abd0abf19c.opus':
+  Duration: 00:00:00.11, start: 0.000000, bitrate: 14 kb/s
+  Stream #0:0: Audio: opus, 48000 Hz, mono, fltp
+      Metadata:
+        encoder         : Lavc61.19.101 libopus
+Input #0, ogg, from '/tmp/reader-playback-howb2_fy/9fed60faa636-2517048b1d106d438a0c5221084aae2e208157f29bdc5983cf020a3b66dc46e4.opus':
+  Duration: 00:00:00.11, start: 0.000000, bitrate: 14 kb/s
+  Stream #0:0: Audio: opus, 48000 Hz, mono, fltp
+      Metadata:
+        encoder         : Lavc61.19.101 libopus
+Input #0, ogg, from '/tmp/reader-playback-howb2_fy/25346354e784-cb875e5e5909f0eab463b492f4361d3674b9dcdc024babc68adc3494d407bff4.opus':
+  Duration: 00:00:00.11, start: 0.000000, bitrate: 14 kb/s
+  Stream #0:0: Audio: opus, 48000 Hz, mono, fltp
+      Metadata:
+        encoder         : Lavc61.19.101 libopus
+ok
+test_busy_disables_inputs (test_sources.SourceGuiTests.test_busy_disables_inputs) ... ok
+test_legacy_identity_preserved (test_sources.SourceGuiTests.test_legacy_identity_preserved) ... ok
+test_paste_markdown_opt_in_preserves_original (test_sources.SourceGuiTests.test_paste_markdown_opt_in_preserves_original) ... This plugin does not support propagateSizeHints()
+ok
+test_paste_review_import_and_cancel (test_sources.SourceGuiTests.test_paste_review_import_and_cancel) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_url_review_survives_closed_url_dialog (test_sources.SourceGuiTests.test_url_review_survives_closed_url_dialog) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_bad_documents (test_sources.SourceTests.test_bad_documents) ... ok
+test_blank_size_identity (test_sources.SourceTests.test_blank_size_identity) ... ok
+test_docx_odt_markdown_html (test_sources.SourceTests.test_docx_odt_markdown_html) ... ok
+test_fetch_limits_cancel_and_type (test_sources.SourceTests.test_fetch_limits_cancel_and_type) ... ok
+test_html_main_hidden_scripts_entities (test_sources.SourceTests.test_html_main_hidden_scripts_entities) ... ok
+test_url_schemes (test_sources.SourceTests.test_url_schemes) ... ok
+test_archive_restore_and_new_revision (test_storage.StorageTests.test_archive_restore_and_new_revision) ... ok
+test_archive_transaction_failure_preserves_active (test_storage.StorageTests.test_archive_transaction_failure_preserves_active) ... ok
+test_authorized_staging_cleanup_and_duplicate_idempotent (test_storage.StorageTests.test_authorized_staging_cleanup_and_duplicate_idempotent) ... ok
+test_checksum_corruption_detected (test_storage.StorageTests.test_checksum_corruption_detected) ... ok
+test_codec_failure_retains_sources (test_storage.StorageTests.test_codec_failure_retains_sources) ... ok
+test_conflict_never_overwrites_or_removes_source (test_storage.StorageTests.test_conflict_never_overwrites_or_removes_source) ... ok
+test_exact_fidelity_and_default_preservation (test_storage.StorageTests.test_exact_fidelity_and_default_preservation) ... ok
+test_insert_failure_rolls_back_preserves_sources (test_storage.StorageTests.test_insert_failure_rolls_back_preserves_sources) ... ok
+test_interrupted_after_commit_retry (test_storage.StorageTests.test_interrupted_after_commit_retry) ... ok
+test_invalid_audio_and_outside_key_rejected (test_storage.StorageTests.test_invalid_audio_and_outside_key_rejected) ... ok
+test_legacy_schema_read_and_upgrade (test_storage.StorageTests.test_legacy_schema_read_and_upgrade) ... ok
+test_materialized_files_bounded (test_storage.StorageTests.test_materialized_files_bounded) ... ok
+test_opus_actual_encoding_validation_archive_restore (test_storage.StorageTests.test_opus_actual_encoding_validation_archive_restore) ... ok
+test_broken_stdin_still_reaps (test_warm.LifecycleTests.test_broken_stdin_still_reaps) ... ok
+test_cancel_before_start (test_warm.LifecycleTests.test_cancel_before_start) ... ok
+test_close_reaps_owned_unresponsive_cpu_child (test_warm.LifecycleTests.test_close_reaps_owned_unresponsive_cpu_child) ... ok
+test_close_twice_safe (test_warm.LifecycleTests.test_close_twice_safe) ... ok
+test_exit_on_exception (test_warm.LifecycleTests.test_exit_on_exception) ... ok
+test_lazy_context_never_starts_gpu (test_warm.LifecycleTests.test_lazy_context_never_starts_gpu) ... ok
+test_render_metric_policy (test_warm.LifecycleTests.test_render_metric_policy) ... ok
+
+----------------------------------------------------------------------
+Ran 177 tests in 28.764s
+
+OK

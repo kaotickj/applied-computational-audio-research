@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools==84.0.0", "wheel==0.48.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plagues-book-reader"
+version = "0.1.0rc1"
+description = "Local read-aloud for books, documents, webpages and pasted text"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = ["PyQt6==6.11.0", "PyQt6-Qt6==6.11.2", "PyQt6-sip==13.13.0", "markdown-it-py==4.2.0", "mdurl==0.1.2"]
+
+[project.scripts]
+plagues-book-reader = "plagues_book_reader.reader:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+plagues_book_reader = ["assets/sabrina-reader/*.json", "assets/sabrina-reader/*.md", "assets/sabrina-reader/voices/*.wav"]

@@ -1,0 +1,78 @@
+{
+  "text": "At night, Elantris shone like a great silvery fire, visible even from a great distance.",
+  "model": "nano",
+  "device": "cpu",
+  "language": "en",
+  "voice_path": "/home/kaotickj/.local/share/PlaguedAI/voices/467454e0692e48ffbe874cef2e86d0ad.wav",
+  "output_path": "/home/kaotickj/.local/share/plagues-book-reader/cpu-mode-verification-20261112T075747Z/isolated-data/audio/cpu-mode-e2e/0001-0002-69f3db49ac8040769736.wav",
+  "format": "wav",
+  "max_chars": 220,
+  "pause_ms": 180,
+  "exaggeration": 0.5,
+  "cfg_weight": 0.5,
+  "temperature": 0.8,
+  "job_id": "",
+  "profile": "clear_narration",
+  "voice_id": "legacy:26d1aefa74ad47ed874fe134f835a7cf",
+  "prepared_text": "At night, Elantris shone like a great silvery fire, visible even from a great distance.",
+  "render_scope": "full_document",
+  "rocm_python": "/opt/gnb-reading-voice/bin/python",
+  "rocm_overlay": "/home/kaotickj/Documents/Codex/2026-10-25/task/voice-studio-rocm-probe/overlay",
+  "rocm_gpu_lock": "/run/lock/gnb-ai-gpu.lock",
+  "original_text": "At night, Elantris shone like a great silvery fire, visible even from a great distance.",
+  "effective_settings": {
+    "max_chars": 220,
+    "pause_ms": 180,
+    "exaggeration": null,
+    "cfg_weight": null,
+    "temperature": 0.8,
+    "conditioning_exaggeration": 0.5
+  },
+  "generation_kwargs": {
+    "temperature": 0.8
+  },
+  "render_plan": [
+    {
+      "kind": "speech",
+      "text": "At night, Elantris shone like a great silvery fire, visible even from a great distance.",
+      "pause_ms": 0,
+      "rate": 1.0,
+      "volume": 1.0,
+      "emphasis": false
+    }
+  ],
+  "engine": "chatterbox",
+  "device_used": "cpu",
+  "sample_rate": 24000,
+  "output_peak_limit": 0.891250938,
+  "created_at": "2026-11-12T07:58:28.385553+00:00",
+  "runtime": {
+    "actual_backend": "cpu",
+    "gpu_visible": false,
+    "module_parameters": {
+      "t3": {
+        "cpu_parameters": 178859171,
+        "non_cpu_parameters": 0
+      },
+      "s3gen": {
+        "cpu_parameters": 266030919,
+        "non_cpu_parameters": 0
+      },
+      "ve": {
+        "cpu_parameters": 1423618,
+        "non_cpu_parameters": 0
+      }
+    },
+    "cpu_threads": 6,
+    "parent_death_guard": {
+      "signal": "SIGTERM",
+      "parent_pid": 1262116,
+      "scope": "owned Linux ROCm child only"
+    },
+    "engine_source_sha256": "c8f8b760d731d0272c534894de82bddc817e81d87c8d280bc3626f7f195b2ac6",
+    "reference_sha256": "48813b5ba065600e198ef52d873b06cbafa0756aa066764c74dd3d256feccce9",
+    "warm_model_reused": true,
+    "diagnostics": "/home/kaotickj/.local/share/plagues-book-reader/cpu-mode-verification-20261112T075747Z/isolated-data/audio/cpu-mode-e2e/.reader-cpu-diagnostics/61d399ef67704f0985fa4fcc4d5ddd93",
+    "timeout_seconds": 300
+  }
+}

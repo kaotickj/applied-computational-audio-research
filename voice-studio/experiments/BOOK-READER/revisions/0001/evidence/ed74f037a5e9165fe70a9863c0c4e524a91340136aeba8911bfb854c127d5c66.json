@@ -1,0 +1,32 @@
+{
+  "returncode": 0,
+  "stopped": null,
+  "elapsed_seconds": 26.105186013999628,
+  "baseline": {
+    "temperatures": {
+      "amdgpu:mem": 43.0,
+      "amdgpu:edge": 41.0,
+      "amdgpu:junction": 43.0,
+      "k10temp:Tccd1": 55.25,
+      "k10temp:Tctl": 61.5
+    },
+    "vram_used": 1713070080
+  },
+  "peak_temperatures": {
+    "amdgpu:mem": 47.0,
+    "amdgpu:edge": 49.0,
+    "amdgpu:junction": 97.0,
+    "k10temp:Tccd1": 80.0,
+    "k10temp:Tctl": 77.125
+  },
+  "after": {
+    "amdgpu:mem": 45.0,
+    "amdgpu:edge": 41.0,
+    "amdgpu:junction": 43.0,
+    "k10temp:Tccd1": 47.0,
+    "k10temp:Tctl": 67.875
+  },
+  "after_vram_used": 1738747904,
+  "hotspot_cutoff": "strictly greater than 105C",
+  "full_trace": "/home/kaotickj/.local/share/plagues-book-reader/nano-device-check/gpu105-20261112T172829Z/temperature-trace.jsonl"
+}

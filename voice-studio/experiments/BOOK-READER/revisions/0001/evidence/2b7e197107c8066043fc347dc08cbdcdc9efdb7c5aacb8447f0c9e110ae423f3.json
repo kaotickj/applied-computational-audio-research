@@ -1,0 +1,62 @@
+[
+  {
+    "mode": "cpu",
+    "returncode": 0,
+    "stopped": null,
+    "baseline": {
+      "temperatures": {
+        "amdgpu:mem": 41.0,
+        "amdgpu:edge": 40.0,
+        "amdgpu:junction": 41.0,
+        "k10temp:Tccd1": 57.25,
+        "k10temp:Tctl": 55.25
+      },
+      "vram_used": 1585393664
+    },
+    "peak_temperatures": {
+      "amdgpu:mem": 44.0,
+      "amdgpu:edge": 41.0,
+      "amdgpu:junction": 43.0,
+      "k10temp:Tccd1": 79.5,
+      "k10temp:Tctl": 78.0
+    },
+    "after": {
+      "amdgpu:mem": 42.0,
+      "amdgpu:edge": 41.0,
+      "amdgpu:junction": 43.0,
+      "k10temp:Tccd1": 75.25,
+      "k10temp:Tctl": 75.875
+    },
+    "after_vram_used": 1620119552
+  },
+  {
+    "mode": "cuda",
+    "returncode": -15,
+    "stopped": "thermal threshold",
+    "baseline": {
+      "temperatures": {
+        "amdgpu:mem": 41.0,
+        "amdgpu:edge": 40.0,
+        "amdgpu:junction": 42.0,
+        "k10temp:Tccd1": 57.0,
+        "k10temp:Tctl": 70.375
+      },
+      "vram_used": 1622249472
+    },
+    "peak_temperatures": {
+      "amdgpu:mem": 46.0,
+      "amdgpu:edge": 49.0,
+      "amdgpu:junction": 95.0,
+      "k10temp:Tccd1": 81.5,
+      "k10temp:Tctl": 79.25
+    },
+    "after": {
+      "amdgpu:mem": 46.0,
+      "amdgpu:edge": 45.0,
+      "amdgpu:junction": 62.0,
+      "k10temp:Tccd1": 66.75,
+      "k10temp:Tctl": 72.875
+    },
+    "after_vram_used": 4411043840
+  }
+]

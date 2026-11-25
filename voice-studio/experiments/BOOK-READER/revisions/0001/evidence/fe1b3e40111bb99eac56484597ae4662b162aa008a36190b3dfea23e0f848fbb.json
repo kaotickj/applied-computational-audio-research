@@ -1,0 +1,50 @@
+{
+  "mode": "cpu",
+  "results": [
+    {
+      "pass": 1,
+      "warm": false,
+      "render_seconds": 27.67839833299513,
+      "audio_seconds": 20.94,
+      "rtf": 1.3217955268861092,
+      "sample_rate": 24000,
+      "finite": true,
+      "peak": 0.503326416015625,
+      "file": "/home/kaotickj/.local/share/plagues-book-reader/nano-device-check/run-20261112T165326Z/cpu/pass-1.wav"
+    },
+    {
+      "pass": 2,
+      "warm": true,
+      "render_seconds": 21.248763225012226,
+      "audio_seconds": 20.5,
+      "rtf": 1.0365250353664501,
+      "sample_rate": 24000,
+      "finite": true,
+      "peak": 0.418182373046875,
+      "file": "/home/kaotickj/.local/share/plagues-book-reader/nano-device-check/run-20261112T165326Z/cpu/pass-2.wav"
+    }
+  ],
+  "complete": true,
+  "model_load_seconds": [
+    5.842625051998766
+  ],
+  "placement": {
+    "t3": {
+      "device": "cpu",
+      "parameters": 178859171
+    },
+    "s3gen": {
+      "device": "cpu",
+      "parameters": 266030919
+    },
+    "ve": {
+      "device": "cpu",
+      "parameters": 1423618
+    }
+  },
+  "reference_unchanged": true,
+  "text": "Elantris was beautiful, once. It was called the city of the gods: a place of power, radiance, and magic. Visitors say that the very stones glowed with an inner light, and that the city contained wondrous arcane marvels. At night, Elantris shone like a great silvery fire, visible even from a great distance.",
+  "profile": "clear_narration",
+  "gpu_name": null,
+  "peak_gpu_bytes": 0
+}
