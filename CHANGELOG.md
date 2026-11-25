@@ -13,3 +13,5 @@
 - Made academic synchronization mandatory alongside application maintenance for both projects.
 - Established commit traceability, pending-sync reporting and public/private disclosure boundaries.
 - No application repository modified; no historical evidence imported and no background service installed.
+
+- 2026-11-25: Implement private Research Sync CLI, transactional queue, identity validation and 31 synthetic tests. AI-assisted implementation; scientific conclusions unchanged. Live verification pending.

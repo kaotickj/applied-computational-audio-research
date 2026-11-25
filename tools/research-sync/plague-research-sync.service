@@ -1,0 +1,15 @@
+[Unit]
+Description=Plague's Research Sync
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/research-sync run
+UMask=0077
+Nice=10
+IOSchedulingClass=idle
+NoNewPrivileges=true
+PrivateTmp=true
+TimeoutStartSec=15min
+MemoryMax=512M
+CPUQuota=50%

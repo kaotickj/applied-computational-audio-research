@@ -40,3 +40,7 @@ For every meaningful milestone, update this file and CHANGELOG.md with exact sou
 ## Standing synchronization requirement (2026-11-25)
 
 Follow [SYNCHRONIZATION.md](SYNCHRONIZATION.md). Every research milestone from both projects must be synchronized into this private academic repository while continuing to maintain the respective application repositories. Record failures, evidence, application revisions, research revisions and pending legs. No unpublished findings may be pushed to public Voice Studio. Historical imports are still pending. Application recovery branch heads were not modified when this policy was adopted, to avoid disrupting the ongoing local reconciliation.
+
+## Research Sync implementation milestone — 2026-11-25
+
+Service source and 31 synthetic acceptance tests added under `tools/research-sync/`. Initial test-environment failures and passing rerun logs retained in the task receipts. Deployment and historical imports are not yet certified by this commit. Desktop launcher and local evidence discovery are accessible; dirty Voice Studio worktrees and active Handy recovery remain untouched. Blind 32G4 labels and active holdout outputs are excluded from ingestion. No GPU experiments or cleanup performed.

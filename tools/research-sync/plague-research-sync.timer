@@ -1,0 +1,12 @@
+[Unit]
+Description=Check Plague's Research Sync queue every five minutes
+
+[Timer]
+OnBootSec=5min
+OnUnitInactiveSec=5min
+AccuracySec=15s
+Persistent=true
+Unit=plague-research-sync.service
+
+[Install]
+WantedBy=timers.target
