@@ -1,0 +1,22 @@
+{
+  "experiment": "33A1",
+  "inputs_sha256": "b922953f8b1c9506badf7fb03e0db90305e9d74a53ff980d40cdb26bb9bb0eb6",
+  "selection_sha256": "4a9a609258db5cda37ac7ae45035365c106214040b9600b15363861fc30aa039",
+  "runner_sha256": "ad9f5f0197dfda11e933d2364192308bbcc9f9b8e9bda551f8c94c45371e1ae3",
+  "ffmpeg_version": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "fingerprint_algorithm": 1,
+  "fingerprint_format": "base64",
+  "maximum_fingerprint_seconds": 120,
+  "sample_rate": 44100,
+  "channels": 2,
+  "lookup_endpoint": "https://api.acoustid.org/v2/lookup",
+  "minimum_request_interval_seconds": 1.0,
+  "private_collections_excluded_from_lookup": [
+    "Goodneigbor Blues",
+    "Mister The Plague"
+  ],
+  "automatic_identity_acceptance": false,
+  "fingerprint_submission_permitted": false,
+  "raw_audio_upload_permitted": false,
+  "classifier_predictions_consulted": false
+}
