@@ -1,0 +1,20 @@
+[2026-11-25][14:51:43][handy_app_lib][INFO] GTK backend: GDK_BACKEND=None, HANDY_GDK_BACKEND=None (applied: false)
+[2026-11-25][14:51:43][handy_app_lib][INFO] Gamescope WSI layer policy: DISABLE_GAMESCOPE_WSI=Some("1") (set by Handy: true)
+[2026-11-25][14:51:43][handy_app_lib::system_languages][INFO] System languages: ["en-US"]
+[2026-11-25][14:51:43][handy_app_lib::managers::model][INFO] Seeded 73 catalog model(s) into the registry
+[2026-11-25][14:51:43][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded Vulkan backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-vulkan.so
+[2026-11-25][14:51:43][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so
+[2026-11-25][14:51:43][transcribe_worker][INFO] [transcribe_cpp] transcribe_init_backends: 2 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU
+[2026-11-25][14:51:43][handy_app_lib::managers::transcription][INFO] transcribe-cpp initialized with 2 compute device(s): [Vulkan0 (vulkan), CPU (cpu)]
+[2026-11-25][14:51:44][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded Vulkan backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-vulkan.so
+[2026-11-25][14:51:44][transcribe_worker][INFO] [transcribe_cpp] load_backend: loaded CPU backend from /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy/libggml-cpu-haswell.so
+[2026-11-25][14:51:44][transcribe_worker][INFO] [transcribe_cpp] transcribe_init_backends: 2 compute device(s) registered after scanning /home/kaotickj/.local/opt/handy-0.10.1/extracted/usr/lib/Handy: Vulkan0, CPU
+[2026-11-25][14:51:44][transcribe_worker][INFO] [transcribe_cpp] canary_qwen: using vulkan backend: Vulkan0
+[2026-11-25][14:51:44][transcribe_worker][INFO] [transcribe_cpp] canary_qwen: weights copied: 0.0 MiB in Vulkan0 (device keeps weights in its own memory)
+[2026-11-25][14:51:44][transcribe_worker][INFO] [transcribe_cpp] canary_qwen: promoted 64 F16 conv weights to F32
+[2026-11-25][14:51:44][transcribe_worker][INFO] [transcribe_cpp] canary_qwen: gate+up aliased for 28/28 blocks (714.0 MiB not duplicated)
+[2026-11-25][14:51:45][handy_app_lib::managers::transcription][INFO] Loaded transcribe-cpp model 'handy-computer/canary-qwen-2.5b-gguf/canary-qwen-2.5b-Q8_0.gguf' (requested Auto, requested device Auto, bound backend 'Vulkan0', bound device 'AMD Radeon RX 7600 XT (RADV NAVI33)', supports_streaming=false, supports_translate=false, supports_language_detect=false)
+[2026-11-25][14:51:45][handy_app_lib::managers::transcription][INFO] Transcription language: en (Model)
+[2026-11-25][14:51:45][handy_app_lib::managers::transcription::chunked][INFO] Decoded long-form chunk 1 (5.1s of audio) in 0.25s (21x real time)
+[2026-11-25][14:51:45][handy_app_lib::managers::transcription][INFO] Transcription completed in 0.25s for 5.14s of audio (20.51x real-time)
+[2026-11-25][14:51:45][handy_app_lib::managers::transcription][INFO] Transcription result: [REDACTED]
