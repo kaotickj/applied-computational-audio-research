@@ -1,0 +1,99 @@
+{
+  "experiment": "34B-BENCHMARK",
+  "revision": 1,
+  "recorded_at": "2026-11-26T01:14:01.315079+00:00",
+  "configuration_sha256": "0ccec6ae11c219e3250819ea2a95ee9bf34b3d6dd470b185ed7136a31890b407",
+  "model_specs": {
+    "musicnn": {
+      "name": "voice_instrumental-musicnn-msd-2",
+      "sha256": "b734bca3fc99257cf0088211b44bd36e8a26fbb1f9ce67e1e97d39f188094b0a",
+      "metadata_sha256": "5d30ae8919c47c1097f8b5e782657aec1afa472bd419ef050c57d2ab3b163a65",
+      "algorithm": "TensorflowPredictMusiCNN"
+    },
+    "vggish": {
+      "name": "voice_instrumental-vggish-audioset-1",
+      "sha256": "ce62ba7ef760f472188794ee6eef129e8dcb4dc915f0ce49a9c2353a43e0d794",
+      "metadata_sha256": "7816754bdf1ad88cd7ced4cf39e10b1f76a182277185a0edf4cc97d98e861206",
+      "algorithm": "TensorflowPredictVGGish"
+    }
+  },
+  "preflight_complete": true,
+  "expected_evaluations": 992,
+  "completed_evaluations": 992,
+  "failed_evaluations_this_run": 0,
+  "completion_counts": {
+    "musicnn:historical:original": 200,
+    "musicnn:historical:vocal_stem": 200,
+    "musicnn:modern:original": 48,
+    "musicnn:modern:vocal_stem": 48,
+    "vggish:historical:original": 200,
+    "vggish:historical:vocal_stem": 200,
+    "vggish:modern:original": 48,
+    "vggish:modern:vocal_stem": 48
+  },
+  "inference_duration_summary": {
+    "musicnn:historical:original": {
+      "count": 200,
+      "median_seconds": 2.127564895999967,
+      "maximum_seconds": 3.3279564099993877,
+      "total_inference_seconds": 432.3865464890023
+    },
+    "musicnn:historical:vocal_stem": {
+      "count": 200,
+      "median_seconds": 2.1039245639985893,
+      "maximum_seconds": 3.457841248000477,
+      "total_inference_seconds": 431.7145627389873
+    },
+    "musicnn:modern:original": {
+      "count": 48,
+      "median_seconds": 3.6719644064987733,
+      "maximum_seconds": 6.569808383999771,
+      "total_inference_seconds": 178.898611143999
+    },
+    "musicnn:modern:vocal_stem": {
+      "count": 48,
+      "median_seconds": 3.7881968839992624,
+      "maximum_seconds": 6.7463773419985955,
+      "total_inference_seconds": 180.27863187899857
+    },
+    "vggish:historical:original": {
+      "count": 200,
+      "median_seconds": 1.615869355000541,
+      "maximum_seconds": 2.349438518998795,
+      "total_inference_seconds": 329.164870370003
+    },
+    "vggish:historical:vocal_stem": {
+      "count": 200,
+      "median_seconds": 1.6109814120009105,
+      "maximum_seconds": 2.4860265190000064,
+      "total_inference_seconds": 329.1607060110018
+    },
+    "vggish:modern:original": {
+      "count": 48,
+      "median_seconds": 2.4142841934999524,
+      "maximum_seconds": 3.9051993430002767,
+      "total_inference_seconds": 115.68447145399477
+    },
+    "vggish:modern:vocal_stem": {
+      "count": 48,
+      "median_seconds": 2.4188606450006773,
+      "maximum_seconds": 3.994879846000913,
+      "total_inference_seconds": 115.67220235301102
+    }
+  },
+  "run_wall_seconds": 2121.8584905400003,
+  "local_result_index_sha256": "28fd1592cbb2bc3237c0c5c1c2f54f342f888fe68e7e4043e577a899cfffac60",
+  "local_error_index_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "fatal_error": null,
+  "interrupted": false,
+  "benchmark_completed": true,
+  "reference_labels_consulted": false,
+  "individual_scores_exported": false,
+  "thresholds_selected": false,
+  "gpu_requested": false,
+  "protected_reserve_gib": 300,
+  "available_gib_after": 472.49,
+  "models_deleted": 0,
+  "external_drives_modified": false,
+  "production_certified": false
+}

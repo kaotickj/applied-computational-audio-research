@@ -1,0 +1,32 @@
+{
+  "experiment": "34B-BENCHMARK",
+  "models": {
+    "musicnn": {
+      "name": "voice_instrumental-musicnn-msd-2",
+      "sha256": "b734bca3fc99257cf0088211b44bd36e8a26fbb1f9ce67e1e97d39f188094b0a",
+      "metadata_sha256": "5d30ae8919c47c1097f8b5e782657aec1afa472bd419ef050c57d2ab3b163a65",
+      "algorithm": "TensorflowPredictMusiCNN"
+    },
+    "vggish": {
+      "name": "voice_instrumental-vggish-audioset-1",
+      "sha256": "ce62ba7ef760f472188794ee6eef129e8dcb4dc915f0ce49a9c2353a43e0d794",
+      "metadata_sha256": "7816754bdf1ad88cd7ced4cf39e10b1f76a182277185a0edf4cc97d98e861206",
+      "algorithm": "TensorflowPredictVGGish"
+    }
+  },
+  "python": "3.13.5",
+  "essentia": "2.1b6.dev1389",
+  "numpy": "2.2.6",
+  "device": "cpu",
+  "sample_rate": 16000,
+  "input_tensor": "model/Placeholder",
+  "output_tensor": "model/Sigmoid",
+  "classes": [
+    "instrumental",
+    "voice"
+  ],
+  "model_patch_parameters": "publisher algorithm defaults",
+  "runner_sha256": "76917b3f1557e1218e47d0828da0f54a4707de263a0c12e287a227cfc7c7658a",
+  "expected_evaluations": 992,
+  "reference_labels_consulted": false
+}
