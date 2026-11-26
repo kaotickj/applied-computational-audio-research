@@ -1,0 +1,534 @@
+# Scientific Research Reciprocity License (SRRL)
+## Version 1.0
+
+### Preamble
+
+Scientific progress depends upon the exchange of knowledge, the reproducibility of findings, the examination of competing hypotheses and the honest reporting of both successful and unsuccessful investigations.
+
+This License establishes a reciprocal relationship between those who make research materials available and those who benefit from their use.
+
+Its purpose is to encourage independent investigation, protect intellectual contributions, facilitate scientific collaboration and ensure that substantive research conducted using Licensed Materials contributes to the scientific record.
+
+No person or organization shall be required to agree with the conclusions of the original research as a condition of exercising the permissions granted under this License.
+
+## 1. Definitions
+
+**Licensor:** An individual or organization possessing the legal authority to license the Licensed Materials.
+
+**Licensee:** An individual or organization exercising permissions granted under this License.
+
+**Licensed Materials:** Software, documentation, experimental protocols, research manuscripts, datasets, annotations, reproduction tools and other materials expressly released under this License by an authorized rights holder.
+
+**Authorized Release:** An explicit designation by the Licensor identifying materials, versions and applicable licensing terms approved for distribution under this License.
+
+**Covered Modification:** An alteration, adaptation or derivative of Licensed Materials requiring authorization under applicable intellectual property law.
+
+**Covered Research:** A substantive investigation conducted through the exercise of permissions granted under this License, involving Licensed Materials or Covered Modifications, that evaluates, reproduces, extends, challenges or materially applies the associated research.
+
+**Research Findings:** Documented observations, measurements, experimental results, conclusions, failures, limitations, discrepancies and other material outcomes arising from Covered Research.
+
+**Research Report:** A reasonably complete account of Covered Research prepared in accordance with this License.
+
+**Research Record:** The repository, archive or designated reporting system maintained by the Licensor for preserving scientific evidence and contributions.
+
+**Contributor:** An individual or organization submitting original materials, Research Findings, corrections or other contributions to the Research Record.
+
+**Authorized Research Participant:** An individual or organization that has expressly accepted additional participation obligations governing collaborative research, internal research activities or access to restricted resources.
+
+**Restricted Materials:** Materials subject to separate legal, contractual, ethical, privacy, confidentiality, publication or redistribution restrictions.
+
+**Protected Validation Materials:** Datasets, reference labels, predictions, annotations, scoring records and other materials subject to a documented blinding or independent-validation protocol.
+
+**Research Milestone:** A meaningful experimental, methodological, analytical, validation or engineering event affecting the scientific record, including successful, unsuccessful, exploratory or blocked investigations.
+
+## 2. Scope and activation of licensing permissions
+
+This License applies only to materials expressly designated through an Authorized Release.
+
+The presence of this License within a repository does not, by itself, authorize redistribution of every file, historical revision, private branch, unpublished manuscript or associated resource.
+
+Repository access, including authorized access to private repositories, does not constitute publication authorization.
+
+Unless expressly released under this License, private working materials, unpublished findings, restricted datasets, protected validation materials and associated application source code remain subject to their existing permissions and restrictions.
+
+An Authorized Release may designate specific files, directories, versions, revisions or complete release packages.
+
+The Licensor shall clearly identify the applicable scope of each Authorized Release.
+
+Once materials have been validly released under this License, permissions granted for those materials shall not be withdrawn at the Licensor's discretion while the Licensee remains compliant.
+
+## 3. Grant of permissions
+
+Subject to compliance with this License, the Licensor grants the Licensee a worldwide, non-exclusive, royalty-free license, for the applicable duration of intellectual property protection, to:
+
+1. Access, inspect and study Licensed Materials.
+2. Download, reproduce and retain copies.
+3. Conduct personal, educational, academic, governmental, nonprofit and commercial research.
+4. Modify and adapt Licensed Materials.
+5. Develop and evaluate Covered Modifications.
+6. Conduct independent replication and validation.
+7. Collaborate with other researchers.
+8. Publish original Research Findings.
+9. Redistribute Licensed Materials and Covered Modifications in accordance with this License.
+10. Use Licensed Materials in commercial products, services and research activities, subject to applicable conditions.
+
+The Licensor shall not condition these permissions on academic affiliation, institutional status, professional credentials, commercial status or agreement with existing research conclusions.
+
+This grant does not extend to Restricted Materials or resources outside an Authorized Release.
+
+## 4. Rights not affected by this License
+
+Nothing in this License shall:
+
+1. Restrict rights granted independently by applicable law.
+2. Restrict fair use, fair dealing or applicable statutory exceptions.
+3. Establish exclusive ownership over scientific facts, ideas, discoveries, abstract methodologies or independently developed knowledge.
+4. Restrict independently conducted research that does not require permissions granted under this License or involve a separately accepted agreement.
+5. Require agreement with the Licensor's conclusions.
+6. Prohibit legitimate criticism.
+7. Require academic co-authorship as a condition of research use.
+8. Transfer ownership of a Licensee's original intellectual property.
+9. Require separate publication approval for independently generated Research Findings derived from publicly released Licensed Materials, provided applicable reporting and legal obligations are satisfied.
+
+No provision shall be interpreted as granting the Licensor ownership of independently discovered scientific facts.
+
+## 5. Mandatory scientific reciprocity
+
+A Licensee conducting Covered Research shall prepare and submit a Research Report.
+
+This obligation applies equally to research that:
+
+- Confirms, contradicts or extends existing findings.
+- Identifies limitations or methodological weaknesses.
+- Demonstrates improved or reduced performance.
+- Produces negative or inconclusive results.
+- Fails to reproduce existing findings.
+- Identifies errors in methodologies, implementations or conclusions.
+- Evaluates substantive modifications to Licensed Materials.
+- Produces materially relevant exploratory findings.
+- Is discontinued or blocked after producing material evidence.
+
+Research Findings shall not be withheld solely because they are unfavorable, commercially inconvenient, inconsistent with expectations or unsuitable for academic publication.
+
+Submission does not require the Licensor's approval of the findings.
+
+### 5.1 Activities exempt from reporting
+
+A Research Report is not required solely because a person:
+
+- Downloads or reads Licensed Materials.
+- Inspects source code.
+- Cites existing research.
+- Uses Licensed Materials for ordinary operation without conducting substantive research.
+- Performs routine installation or configuration.
+- Conducts educational demonstrations without developing material new findings.
+- Makes minor cosmetic or administrative modifications unrelated to research outcomes.
+
+The reporting obligation arises from Covered Research, not mere possession or ordinary use.
+
+### 5.2 Commercial research
+
+Commercial organizations are subject to the same reporting obligations as academic, governmental, nonprofit and independent researchers.
+
+Commercial use does not automatically require disclosure of unrelated proprietary systems, customer information, trade secrets or independently developed intellectual property.
+
+Commercial status alone does not exempt Covered Research from reporting.
+
+## 6. Research reporting and provenance
+
+A Research Report shall include the following information wherever applicable to the investigation:
+
+### Identification and provenance
+
+1. Unique experiment or investigation identifier.
+2. Experiment revision.
+3. Contributor identification and attribution.
+4. Execution dates.
+5. Research status.
+6. Source repository and implementation revision.
+7. Applicable license and release identifiers.
+
+### Experimental methodology
+
+8. Research objectives and hypotheses.
+9. Experimental procedures and controls.
+10. Predefined acceptance and exclusion criteria.
+11. Frozen protocol identifier and checksum, where applicable.
+12. Dataset identity, acquisition sources and provenance.
+13. Reference-data and ground-truth verification status.
+14. Model identities, versions and configurations.
+15. Software, runtime and hardware environments.
+16. Exact metric definitions and normalization procedures.
+
+### Reproduction and evidence
+
+17. Execution commands, scripts or reproducible procedures.
+18. Input, protocol and output checksums, using SHA-256 or an appropriately documented equivalent where applicable.
+19. Primary observations and measured results.
+20. Machine-readable evidence where reasonably available.
+21. Failed execution attempts and material errors.
+22. Negative, inconclusive and contradictory findings.
+23. Regressions and deterioration in previously established capabilities.
+24. Statistical methods, uncertainty and paired comparisons where scientifically appropriate.
+
+### Interpretation and continuation
+
+25. Material modifications and protocol deviations.
+26. Known limitations, exclusions and potential biases.
+27. Conclusions supported by available evidence.
+28. Outstanding blockers and unresolved questions.
+29. Recommended continuation or validation steps.
+30. Relevant conflicts of interest.
+31. Material artificial intelligence assistance.
+
+Required information shall not be omitted merely because it is inconvenient to obtain or unfavorable to the research.
+
+Where an applicable item cannot reasonably or lawfully be provided, the report shall identify the omission, explain its cause and describe available alternatives.
+
+A Research Report need not take the form of a scholarly manuscript.
+
+## 7. Scientific status and integrity
+
+Research Reports shall distinguish among:
+
+- Proposed investigations.
+- Executed experiments.
+- Reproduced results.
+- Independently validated findings.
+- Formally peer-reviewed research.
+
+These classifications shall reflect the evidence actually available.
+
+Licensees shall not knowingly:
+
+1. Fabricate or falsify data.
+2. Invent experimental measurements, citations or supporting evidence.
+3. Present proposed experiments as completed.
+4. Present unverified observations as independently established facts.
+5. Selectively suppress material results to create misleading conclusions.
+6. Conceal material protocol deviations.
+7. Misrepresent research provenance or authorship.
+8. Represent contaminated validation as independent evidence.
+9. Conceal material regressions while claiming overall improvement.
+10. Represent synthetic tests or software regression tests as equivalent to real-world scientific validation.
+11. Retrospectively redefine hypotheses or acceptance criteria without documenting the change.
+
+Honest mistakes, reasonable scientific disagreements and conclusions subsequently found to be incorrect shall not, by themselves, constitute violations.
+
+Material errors discovered in submitted reports shall be corrected within a reasonable period, with the correction history preserved.
+
+## 8. Reporting deadlines and submission
+
+### 8.1 Independent research
+
+Unless a separately accepted agreement establishes additional requirements, a Research Report shall be submitted:
+
+1. Within 90 calendar days after completion or abandonment of Covered Research.
+2. No later than public release of the associated Research Findings when publication occurs sooner.
+3. Through an annual interim report for continuing investigations lasting more than 12 months.
+
+A substantially complete public paper, preprint or technical report may satisfy the requirement when the Licensee supplies its permanent reference and supplements missing required information.
+
+### 8.2 Authorized research participation
+
+Authorized Research Participants shall additionally comply with milestone-reporting requirements established in their accepted participation agreements.
+
+The general reporting deadlines in this License do not replace more immediate reporting obligations expressly accepted by such participants.
+
+### 8.3 Submission channels
+
+Reports may be submitted through:
+
+- A designated Research Record.
+- An authorized repository submission mechanism.
+- An approved research synchronization system.
+- A designated institutional or confidential reporting channel.
+- Another mechanism agreed upon by the parties.
+
+A properly documented submission satisfies the general reporting obligation regardless of whether the Licensor accepts its conclusions.
+
+Licensees should retain evidence of submission.
+
+Where a reporting channel is unavailable, the Licensee shall document attempted submission and seek an appropriate alternative.
+
+Publicly releasable reports based exclusively on Authorized Releases may be deposited in a lawful research archive if the designated reporting channel remains unavailable.
+
+Private, confidential or restricted materials shall not be publicly deposited as a substitute for unavailable private reporting channels.
+
+Reasonable written extensions may be granted for publication embargoes, institutional review, patent considerations, research ethics obligations or other legitimate restrictions.
+
+## 9. Independent validation and protected research
+
+Where a Licensee has accepted access conditions governing Protected Validation Materials, the Licensee shall:
+
+1. Preserve the separation of development and held-out evaluation datasets.
+2. Respect frozen experimental protocols and acceptance criteria.
+3. Refrain from unauthorized disclosure of sealed predictions or protected labels.
+4. Refrain from unauthorized tuning against designated holdout datasets.
+5. Preserve output integrity before authorized scoring.
+6. Protect independent annotators from premature exposure to predictions.
+7. Promptly report suspected or confirmed contamination.
+8. Document the effects of contamination on scientific validity.
+9. Refrain from representing contaminated results as independent validation.
+
+Permissions under this License do not authorize access to protected materials that have not been released.
+
+These obligations do not prohibit legitimate independent evaluation of publicly released materials using independently obtained datasets.
+
+## 10. Evidence preservation and retention
+
+Licensees conducting Covered Research shall preserve evidence reasonably necessary to substantiate their reported findings.
+
+Such evidence may include:
+
+- Primary compact results.
+- Experimental protocols and revisions.
+- Source and data identifiers.
+- Checksums and provenance records.
+- Ground-truth annotations where authorized.
+- Model and runtime information.
+- Reproduction scripts.
+- Statistical analysis records.
+- Irreplaceable experimental evidence.
+- Corrections and documented failures.
+
+Supporting evidence shall ordinarily be retained for at least three years following submission of the associated Research Report, subject to applicable legal, privacy, contractual and research ethics requirements.
+
+Where applicable obligations require earlier deletion, the Licensee shall preserve lawful alternative records and document the resulting limitations.
+
+This License does not require indefinite retention of regenerable bulk data, downloaded corpora, temporary audio, model weights, caches or other reproducible intermediates.
+
+Evidence required by an active investigation shall not knowingly be destroyed in a manner that materially undermines the integrity of its research record.
+
+Authorized Research Participants shall comply with any additional evidence retention and cleanup approval obligations expressly accepted under their participation agreements.
+
+## 11. Research independence and criticism
+
+The Licensor shall not condition continued licensing permissions on agreement with scientific conclusions.
+
+Licensees may publish findings that challenge, criticize or contradict the original research, subject to applicable confidentiality and reporting obligations.
+
+The Licensor may request clarification, identify methodological concerns or publish competing evidence.
+
+Disagreement alone shall not constitute grounds for termination of licensing permissions.
+
+The Licensor is not required to endorse, adopt or integrate submitted research.
+
+## 12. Redistribution and Covered Modifications
+
+Licensees may redistribute Licensed Materials and Covered Modifications in original or modified form, provided that:
+
+1. Applicable copyright and attribution notices are preserved.
+2. A copy of this License accompanies the materials.
+3. Material modifications are clearly identified.
+4. Modified materials are not misrepresented as the original work.
+5. Applicable rights and conditions remain available to downstream recipients.
+6. Recipients are informed of mandatory reporting obligations.
+7. Restricted Materials are not redistributed without separate authorization.
+8. Redistribution does not falsely imply endorsement.
+
+Covered Modifications distributed under this License shall remain available under its terms unless separate authorization permits alternative licensing.
+
+When Covered Modifications are distributed in compiled or non-editable form, the corresponding covered source materials and material modification records shall be made available to recipients through reasonably accessible means.
+
+Independent works that merely interoperate with Licensed Materials or are distributed alongside them are not automatically subject to this License.
+
+Research Findings and independently created works do not automatically become subject to this License merely because they were produced using Licensed Materials.
+
+## 13. Attribution and contributor recognition
+
+Licensees shall preserve reasonable attribution when reproducing, modifying, redistributing or publishing research substantially dependent upon Licensed Materials.
+
+Attribution shall include, where applicable:
+
+- Research project or work title.
+- Original authors and relevant Contributors.
+- Source references.
+- Version or revision information.
+- Applicable license notice.
+- Identification of material modifications.
+
+Licensees may claim authorship of their own original contributions.
+
+Licensees shall not claim authorship of contributions created by others or falsely represent derivative materials as entirely original.
+
+Attribution does not imply endorsement, affiliation or academic collaboration.
+
+Academic co-authorship shall be determined according to actual intellectual contributions and applicable scholarly authorship standards.
+
+## 14. Ownership of contributed research
+
+Contributors retain ownership of their original intellectual property unless otherwise expressly agreed.
+
+By affirmatively submitting a Research Report and accepting applicable submission terms, the Contributor grants the receiving Licensor a non-exclusive, worldwide, royalty-free license to:
+
+1. Preserve and archive the report.
+2. Reproduce it for research administration and verification.
+3. Analyze and cite its findings.
+4. Incorporate authorized portions into the scientific record.
+5. Make the report publicly accessible when public disclosure has been authorized.
+
+These permissions remain subject to confidentiality restrictions, approved embargoes and third-party rights.
+
+Submission does not constitute an assignment of copyright.
+
+The Licensor may not claim authorship of another Contributor's original work.
+
+Relicensing Contributor materials under materially different terms requires appropriate authorization unless such rights have already been expressly granted.
+
+## 15. Privacy, consent and restricted information
+
+This License does not authorize violations of applicable privacy, confidentiality, intellectual property, data protection, research ethics or other legal obligations.
+
+Licensees are not required to disclose:
+
+- Legally protected personal information.
+- Credentials or security secrets.
+- Identifiable voice recordings without appropriate consent.
+- Restricted third-party materials.
+- Confidential institutional information.
+- Unrelated proprietary source code.
+- Legally protected trade secrets.
+- Information whose disclosure would violate applicable research ethics requirements.
+
+Where reporting involves restricted information, the Licensee shall provide a lawful alternative where possible, including:
+
+1. Redacted findings.
+2. Aggregated measurements.
+3. Anonymized reports.
+4. Confidential submissions.
+5. Independently verifiable summaries.
+6. Documentation of the restriction and its effect on reproducibility.
+
+Restrictions shall not be invoked merely to conceal unfavorable findings.
+
+Where no lawful disclosure is possible, the limitation shall be documented to the extent legally permissible.
+
+## 16. Artificial intelligence assistance
+
+Artificial intelligence systems may be used in Covered Research.
+
+Research Reports shall disclose material AI assistance affecting experimental design, software generation, data analysis, interpretation, annotation, literature discovery or preparation of findings.
+
+Human Licensees and Contributors remain responsible for the accuracy and integrity of their submissions.
+
+AI-generated data, citations, measurements and assertions shall not be presented as verified evidence without appropriate verification.
+
+AI systems shall not be represented as human academic authors.
+
+## 17. Repository governance and project-specific policies
+
+This License does not confer repository write permissions, administrative privileges, access to restricted branches or authorization to deploy experimental systems.
+
+A Licensor may establish documented procedures governing:
+
+- Research submission formats.
+- Evidence validation and integration.
+- Repository maintenance and branch protection.
+- Contribution review.
+- Production acceptance criteria.
+- Research infrastructure and execution safeguards.
+- Application-repository synchronization.
+- Confidential and protected research access.
+
+Authorized Research Participants shall comply with applicable procedures they have expressly accepted.
+
+Project-specific scientific acceptance criteria may govern integration or production approval without restricting legitimate independent investigation or publication under this License.
+
+Failure to satisfy a production acceptance criterion is not, by itself, a violation of this License.
+
+A Licensor may not use subsequent project-policy changes to unilaterally impose additional obligations upon previously granted public licensing permissions.
+
+## 18. Patents, trademarks and third-party materials
+
+To the extent the Licensor has authority to grant such rights, the Licensor grants a non-exclusive, worldwide, royalty-free patent license for patent claims necessarily infringed by exercising permissions granted in relation to Licensed Materials as provided.
+
+No patent license is granted for claims infringed solely through unrelated works or subsequent modifications not supplied by the applicable Licensor.
+
+This License grants no general right to use names, trademarks, service marks or logos except as reasonably necessary for truthful attribution.
+
+Third-party materials retain their applicable licenses and restrictions.
+
+Nothing in this License overrides permissions already granted under another valid license.
+
+Licensees shall not impose this License upon third-party materials without appropriate authorization.
+
+## 19. Acceptance and legal effect
+
+No person is required to accept this License merely to read its terms or engage in activities independently permitted by law.
+
+By exercising permissions requiring authorization under this License, the Licensee agrees to comply with the applicable conditions.
+
+The parties intend attribution, redistribution and scientific reciprocity provisions to operate as conditions of granted permissions to the extent permitted by applicable law.
+
+Where affirmative contractual acceptance is required to establish enforceable reporting obligations, the Licensor may require a separate acceptance procedure.
+
+A separately accepted research participation agreement may establish additional contractual obligations concerning research access, reporting, confidentiality and collaboration.
+
+Nothing in this License shall be interpreted as claiming copyright remedies for conduct that does not infringe an exclusive right recognized by applicable law.
+
+## 20. Compliance, remediation and termination
+
+Failure to comply with a material condition of this License constitutes a violation.
+
+Except where immediate action is reasonably necessary to prevent serious unlawful disclosure or substantial harm, the Licensor shall provide written notice identifying the alleged violation and allow 30 calendar days for remediation.
+
+Where a violation is remedied within that period, licensing permissions shall remain in effect or be reinstated as appropriate.
+
+Where a material violation remains unresolved, the Licensor may terminate the affected Licensee's permissions under this License.
+
+Termination shall not:
+
+1. Revoke independent rights granted by law.
+2. Automatically terminate the permissions of compliant downstream recipients.
+3. Transfer ownership of independent intellectual property.
+4. Require withdrawal of legitimate scientific criticism.
+5. Relieve accrued contractual reporting obligations to the extent enforceable.
+
+The Licensor may reinstate terminated permissions upon satisfactory remediation.
+
+Good-faith errors, unfavorable findings and scientific disagreement shall not independently constitute violations.
+
+## 21. Disclaimer of warranty
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSED MATERIALS ARE PROVIDED "AS IS" AND "AS AVAILABLE," WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+
+THE LICENSOR AND CONTRIBUTORS DISCLAIM WARRANTIES INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, NON-INFRINGEMENT AND SCIENTIFIC VALIDITY.
+
+THE LICENSEE IS RESPONSIBLE FOR INDEPENDENTLY EVALUATING THE LICENSED MATERIALS AND DETERMINING THEIR SUITABILITY FOR ANY PARTICULAR PURPOSE.
+
+NO EXPERIMENTAL RESULT SHALL BE INTERPRETED AS A GUARANTEE OF PERFORMANCE, SAFETY OR PRODUCTION READINESS.
+
+## 22. Limitation of liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, NO LICENSOR OR CONTRIBUTOR SHALL BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES ARISING FROM THE USE OF, INABILITY TO USE, OR RELIANCE UPON THE LICENSED MATERIALS.
+
+NOTHING IN THIS LICENSE EXCLUDES LIABILITY THAT CANNOT LAWFULLY BE EXCLUDED OR LIMITED.
+
+## 23. Severability
+
+If a provision is determined to be invalid or unenforceable, the remaining provisions shall continue in effect to the extent legally permissible.
+
+An invalid provision shall, where possible, be interpreted to preserve its lawful purpose without expanding its obligations beyond their original intent.
+
+## 24. License versions and amendments
+
+This License shall be identified by its version number.
+
+Subsequent versions may clarify, revise or extend its provisions.
+
+A later version shall not automatically replace previously applicable terms unless the Licensee expressly agrees or the original grant expressly permits adoption of that version.
+
+The Licensor may designate future releases under revised license versions.
+
+Previously granted permissions remain governed by their applicable terms.
+
+---
+
+**End of Scientific Research Reciprocity License, Version 1.0**
+
+### Foundational declaration
+
+Knowledge is strengthened through examination, not protected through agreement.
+
+The purpose of scientific reciprocity is not to compel favorable conclusions, but to ensure that discoveries, failures, contradictions and improvements contribute to an honest and reproducible scientific record.
