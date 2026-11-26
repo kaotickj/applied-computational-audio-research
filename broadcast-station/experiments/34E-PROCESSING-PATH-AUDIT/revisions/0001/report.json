@@ -1,0 +1,454 @@
+{
+  "experiment": "34E-PROCESSING-PATH-AUDIT",
+  "revision": 1,
+  "recorded_at": "2026-11-26T01:39:33.411657+00:00",
+  "development_data_only": true,
+  "new_inference_performed": false,
+  "models_deleted": 0,
+  "external_drives_modified": false,
+  "individual_predictions_exported": false,
+  "production_certified": false,
+  "completed": true,
+  "provenance_verified": {
+    "historical": 200,
+    "modern": 48
+  },
+  "verified_cached_audio_statistics": 496,
+  "separation_configuration_comparison": {
+    "equal_keys": [
+      "demucs_checkpoint",
+      "demucs_device",
+      "demucs_overlap",
+      "demucs_seed",
+      "demucs_sha256",
+      "demucs_shifts",
+      "labels_sha256",
+      "minimum_positive_run",
+      "stride_samples",
+      "threshold",
+      "window_samples",
+      "yamnet_sha256"
+    ],
+    "different_keys": [
+      "inputs_sha256",
+      "worker_sha256"
+    ],
+    "historical_only": [],
+    "modern_only": []
+  },
+  "protocol_comparison": {
+    "equal_keys": [
+      "classifier",
+      "frozen_protocol_sha256",
+      "numpy_version",
+      "original_gpu_runner_sha256",
+      "signal_runner_sha256",
+      "thermal_cutoff_c",
+      "thermal_pause_c",
+      "thermal_resume_c",
+      "thresholds_adjusted"
+    ],
+    "different_keys": [
+      "adapted_gpu_runner_sha256",
+      "expected_recordings",
+      "experiment",
+      "inputs_sha256",
+      "validation_runner_sha256"
+    ],
+    "historical_only": [],
+    "modern_only": []
+  },
+  "local_normalized_runner_diff_sha256": "5ac2a9b99508024102e80661120189e386afcd564fec0bdcfda9f69eb696ba7c",
+  "normalized_runner_sources_identical": false,
+  "feature_distributions": {
+    "historical:instrumental": {
+      "recordings": 100,
+      "energy_db": {
+        "total": 100,
+        "valid": 100,
+        "missing_or_invalid": 0,
+        "minimum": -56.31554966270293,
+        "median": -23.031163314280406,
+        "maximum": -1.1711687944499203
+      },
+      "activity_fraction": {
+        "total": 100,
+        "valid": 100,
+        "missing_or_invalid": 0,
+        "minimum": 0.0,
+        "median": 0.11885106952338292,
+        "maximum": 0.9939278278972935
+      },
+      "pitch_change": {
+        "total": 100,
+        "valid": 93,
+        "missing_or_invalid": 7,
+        "minimum": 0.0,
+        "median": 0.0,
+        "maximum": 0.32977068424224854
+      },
+      "yamnet_coverage": {
+        "total": 100,
+        "valid": 100,
+        "missing_or_invalid": 0,
+        "minimum": 0.0,
+        "median": 0.0029898639589552908,
+        "maximum": 0.1111111111111111
+      },
+      "original_rms": {
+        "total": 100,
+        "valid": 100,
+        "missing_or_invalid": 0,
+        "minimum": 0.02824955346893087,
+        "median": 0.09109087551086556,
+        "maximum": 0.19970582210565982
+      },
+      "stem_rms": {
+        "total": 100,
+        "valid": 100,
+        "missing_or_invalid": 0,
+        "minimum": 0.00013715114332303144,
+        "median": 0.005768863943958587,
+        "maximum": 0.07509139112580182
+      },
+      "independent_rms_ratio_db": {
+        "total": 100,
+        "valid": 100,
+        "missing_or_invalid": 0,
+        "minimum": -56.315602817067315,
+        "median": -23.031163646308794,
+        "maximum": -1.1711687947253648
+      },
+      "duration_ratio": {
+        "total": 100,
+        "valid": 100,
+        "missing_or_invalid": 0,
+        "minimum": 1.0,
+        "median": 1.0,
+        "maximum": 1.0
+      },
+      "musicnn_original_margin": {
+        "total": 100,
+        "valid": 100,
+        "missing_or_invalid": 0,
+        "minimum": -0.33275027573108673,
+        "median": 0.25756992399692535,
+        "maximum": 0.607777439057827
+      },
+      "yamnet_positive_count": 17,
+      "baseline_candidates": 88,
+      "musicnn_candidates": 98
+    },
+    "historical:vocal": {
+      "recordings": 100,
+      "energy_db": {
+        "total": 100,
+        "valid": 100,
+        "missing_or_invalid": 0,
+        "minimum": -7.489659352651859,
+        "median": -1.2653508522022077,
+        "maximum": -0.06859330483351356
+      },
+      "activity_fraction": {
+        "total": 100,
+        "valid": 100,
+        "missing_or_invalid": 0,
+        "minimum": 0.7727857727857728,
+        "median": 0.9534260275680673,
+        "maximum": 1.0
+      },
+      "pitch_change": {
+        "total": 100,
+        "valid": 100,
+        "missing_or_invalid": 0,
+        "minimum": 0.09184439480304718,
+        "median": 0.2546118497848511,
+        "maximum": 0.3805052638053894
+      },
+      "yamnet_coverage": {
+        "total": 100,
+        "valid": 100,
+        "missing_or_invalid": 0,
+        "minimum": 0.0027624309392265192,
+        "median": 0.14992161449260938,
+        "maximum": 0.7639902676399026
+      },
+      "original_rms": {
+        "total": 100,
+        "valid": 100,
+        "missing_or_invalid": 0,
+        "minimum": 0.021127276671804973,
+        "median": 0.080239669840243,
+        "maximum": 0.15856810684202285
+      },
+      "stem_rms": {
+        "total": 100,
+        "valid": 100,
+        "missing_or_invalid": 0,
+        "minimum": 0.014198928551602324,
+        "median": 0.063307568410357,
+        "maximum": 0.13573433703695167
+      },
+      "independent_rms_ratio_db": {
+        "total": 100,
+        "valid": 100,
+        "missing_or_invalid": 0,
+        "minimum": -7.489659354953984,
+        "median": -1.265350852392369,
+        "maximum": -0.06859330483992618
+      },
+      "duration_ratio": {
+        "total": 100,
+        "valid": 100,
+        "missing_or_invalid": 0,
+        "minimum": 1.0,
+        "median": 1.0,
+        "maximum": 1.0
+      },
+      "musicnn_original_margin": {
+        "total": 100,
+        "valid": 100,
+        "missing_or_invalid": 0,
+        "minimum": -0.8725317204371095,
+        "median": -0.7185362130403519,
+        "maximum": -0.43994635343551636
+      },
+      "yamnet_positive_count": 81,
+      "baseline_candidates": 1,
+      "musicnn_candidates": 0
+    },
+    "modern:instrumental": {
+      "recordings": 1,
+      "energy_db": {
+        "total": 1,
+        "valid": 1,
+        "missing_or_invalid": 0,
+        "minimum": -56.250669423697715,
+        "median": -56.250669423697715,
+        "maximum": -56.250669423697715
+      },
+      "activity_fraction": {
+        "total": 1,
+        "valid": 1,
+        "missing_or_invalid": 0,
+        "minimum": 0.0004188774085450991,
+        "median": 0.0004188774085450991,
+        "maximum": 0.0004188774085450991
+      },
+      "pitch_change": {
+        "total": 1,
+        "valid": 0,
+        "missing_or_invalid": 1
+      },
+      "yamnet_coverage": {
+        "total": 1,
+        "valid": 1,
+        "missing_or_invalid": 0,
+        "minimum": 0.0,
+        "median": 0.0,
+        "maximum": 0.0
+      },
+      "original_rms": {
+        "total": 1,
+        "valid": 1,
+        "missing_or_invalid": 0,
+        "minimum": 0.09674255971008243,
+        "median": 0.09674255971008243,
+        "maximum": 0.09674255971008243
+      },
+      "stem_rms": {
+        "total": 1,
+        "valid": 1,
+        "missing_or_invalid": 0,
+        "minimum": 0.00014896159616361923,
+        "median": 0.00014896159616361923,
+        "maximum": 0.00014896159616361923
+      },
+      "independent_rms_ratio_db": {
+        "total": 1,
+        "valid": 1,
+        "missing_or_invalid": 0,
+        "minimum": -56.25086513903532,
+        "median": -56.25086513903532,
+        "maximum": -56.25086513903532
+      },
+      "duration_ratio": {
+        "total": 1,
+        "valid": 1,
+        "missing_or_invalid": 0,
+        "minimum": 1.0,
+        "median": 1.0,
+        "maximum": 1.0
+      },
+      "musicnn_original_margin": {
+        "total": 1,
+        "valid": 1,
+        "missing_or_invalid": 0,
+        "minimum": 0.45035769045352936,
+        "median": 0.45035769045352936,
+        "maximum": 0.45035769045352936
+      },
+      "yamnet_positive_count": 0,
+      "baseline_candidates": 0,
+      "musicnn_candidates": 1
+    },
+    "modern:unresolved": {
+      "recordings": 36,
+      "energy_db": {
+        "total": 36,
+        "valid": 36,
+        "missing_or_invalid": 0,
+        "minimum": -51.12692974508242,
+        "median": -9.632463706856662,
+        "maximum": -2.9963333241006493
+      },
+      "activity_fraction": {
+        "total": 36,
+        "valid": 36,
+        "missing_or_invalid": 0,
+        "minimum": 0.0010100409957815935,
+        "median": 0.5292197934340497,
+        "maximum": 1.0
+      },
+      "pitch_change": {
+        "total": 36,
+        "valid": 36,
+        "missing_or_invalid": 0,
+        "minimum": 0.0,
+        "median": 0.17692507058382034,
+        "maximum": 0.37232163548469543
+      },
+      "yamnet_coverage": {
+        "total": 36,
+        "valid": 36,
+        "missing_or_invalid": 0,
+        "minimum": 0.0,
+        "median": 0.1295871411502567,
+        "maximum": 1.0
+      },
+      "original_rms": {
+        "total": 36,
+        "valid": 36,
+        "missing_or_invalid": 0,
+        "minimum": 0.08232972792586138,
+        "median": 0.13613469692160352,
+        "maximum": 0.2462514005066729
+      },
+      "stem_rms": {
+        "total": 36,
+        "valid": 36,
+        "missing_or_invalid": 0,
+        "minimum": 0.0005614462091429725,
+        "median": 0.04924239425684731,
+        "maximum": 0.17440624949249456
+      },
+      "independent_rms_ratio_db": {
+        "total": 36,
+        "valid": 36,
+        "missing_or_invalid": 0,
+        "minimum": -51.12694352237764,
+        "median": -9.6324637087028,
+        "maximum": -2.9963333241718093
+      },
+      "duration_ratio": {
+        "total": 36,
+        "valid": 36,
+        "missing_or_invalid": 0,
+        "minimum": 1.0,
+        "median": 1.0,
+        "maximum": 1.0
+      },
+      "musicnn_original_margin": {
+        "total": 36,
+        "valid": 36,
+        "missing_or_invalid": 0,
+        "minimum": -0.9513488216325641,
+        "median": -0.4419703409075737,
+        "maximum": 0.27008236944675446
+      },
+      "yamnet_positive_count": 21,
+      "baseline_candidates": 27,
+      "musicnn_candidates": 15
+    },
+    "modern:vocal": {
+      "recordings": 11,
+      "energy_db": {
+        "total": 11,
+        "valid": 11,
+        "missing_or_invalid": 0,
+        "minimum": -32.55236064356455,
+        "median": -9.204576755289517,
+        "maximum": -4.396896978521837
+      },
+      "activity_fraction": {
+        "total": 11,
+        "valid": 11,
+        "missing_or_invalid": 0,
+        "minimum": 0.017482517482517484,
+        "median": 0.6481990831696136,
+        "maximum": 0.8494355666324586
+      },
+      "pitch_change": {
+        "total": 11,
+        "valid": 11,
+        "missing_or_invalid": 0,
+        "minimum": 0.0,
+        "median": 0.23238474130630493,
+        "maximum": 0.4171845316886902
+      },
+      "yamnet_coverage": {
+        "total": 11,
+        "valid": 11,
+        "missing_or_invalid": 0,
+        "minimum": 0.003067484662576687,
+        "median": 0.27766990291262134,
+        "maximum": 0.5331452750352609
+      },
+      "original_rms": {
+        "total": 11,
+        "valid": 11,
+        "missing_or_invalid": 0,
+        "minimum": 0.07508521300025738,
+        "median": 0.15737880773666182,
+        "maximum": 0.33660138786183597
+      },
+      "stem_rms": {
+        "total": 11,
+        "valid": 11,
+        "missing_or_invalid": 0,
+        "minimum": 0.001769849410937113,
+        "median": 0.060079772563434705,
+        "maximum": 0.12204629120038629
+      },
+      "independent_rms_ratio_db": {
+        "total": 11,
+        "valid": 11,
+        "missing_or_invalid": 0,
+        "minimum": -32.55236202926784,
+        "median": -9.204576756574161,
+        "maximum": -4.396896978707464
+      },
+      "duration_ratio": {
+        "total": 11,
+        "valid": 11,
+        "missing_or_invalid": 0,
+        "minimum": 1.0,
+        "median": 1.0,
+        "maximum": 1.0
+      },
+      "musicnn_original_margin": {
+        "total": 11,
+        "valid": 11,
+        "missing_or_invalid": 0,
+        "minimum": -0.686201848089695,
+        "median": -0.3932103216648102,
+        "maximum": -0.20099884271621704
+      },
+      "yamnet_positive_count": 10,
+      "baseline_candidates": 10,
+      "musicnn_candidates": 0
+    }
+  },
+  "independent_rms_comparison_is_diagnostic_only": true,
+  "causal_explanation_established": false
+}
