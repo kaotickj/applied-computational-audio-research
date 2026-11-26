@@ -1,0 +1,57 @@
+{
+  "experiment": "34B-MODEL-ACQUISITION",
+  "revision": 1,
+  "recorded_at": "2026-11-26T00:28:14.187275+00:00",
+  "previous_attempt_failure": "TLS handshake timeout on MusicNN download",
+  "assets_expected": 6,
+  "assets_verified": 1,
+  "assets": [
+    {
+      "filename": "voice_instrumental-musicnn-msd-2.pb",
+      "source_url": "https://essentia.upf.edu/models/classifiers/voice_instrumental/voice_instrumental-musicnn-msd-2.pb",
+      "bytes": 3239548,
+      "sha256": "b734bca3fc99257cf0088211b44bd36e8a26fbb1f9ce67e1e97d39f188094b0a",
+      "status": "downloaded"
+    }
+  ],
+  "connection_attempts": [
+    {
+      "asset": "voice_instrumental-musicnn-msd-2.pb",
+      "connection_mode": "default",
+      "exit_status": 28,
+      "received_bytes": 0,
+      "error": "curl: (28) Connection timed out after 20001 milliseconds"
+    },
+    {
+      "asset": "voice_instrumental-musicnn-msd-2.pb",
+      "connection_mode": "ipv4",
+      "exit_status": 0,
+      "received_bytes": 3239548,
+      "error": ""
+    },
+    {
+      "asset": "voice_instrumental-musicnn-msd-2.json",
+      "connection_mode": "default",
+      "exit_status": 28,
+      "received_bytes": 0,
+      "error": "curl: (28) Connection timed out after 20001 milliseconds"
+    },
+    {
+      "asset": "voice_instrumental-musicnn-msd-2.json",
+      "connection_mode": "ipv4",
+      "exit_status": 35,
+      "received_bytes": 0,
+      "error": "curl: (35) Recv failure: Connection reset by peer"
+    }
+  ],
+  "acquisition_complete": false,
+  "available_gib_after": 473.74,
+  "protected_reserve_gib": 300,
+  "permanent_model_retention": true,
+  "partial_downloads_preserved": true,
+  "tls_verification_disabled": false,
+  "models_deleted": 0,
+  "external_drives_modified": false,
+  "runtime_installed": false,
+  "benchmark_completed": false
+}
