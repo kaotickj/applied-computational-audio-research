@@ -17,3 +17,8 @@ The existing publish.py entrypoint trusts GitHub-generated workflow identity; do
 ## Exact-content preparation
 
 The credential-free preflight helper validates exact committed fixture/manifest and pending authorization binding without claiming a successful owner-dispatched dry run. It emits a preflight report, never a schema-2 receipt. The owner must separately approve the reviewed record and dispatch the formal dry run. After isolation is qualified and the live workflow is separately reviewed, the owner may approve/dispatch the private synthetic transfer. Real publication and visibility changes remain disabled.
+
+
+## Deployment choice
+
+See ISOLATED_RUNNER.md for the owner-controlled separate-host decision and exact negative qualification/installation steps. The current desktop and GitHub environment configuration are not qualified; no credential value was inspected or installed.
