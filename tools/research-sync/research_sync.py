@@ -245,6 +245,8 @@ class Sync:
      self.log(state,key=key,error=error)
     results.append(dict(key=key,state=state,error=error))
   return results
+ def accounting(self):
+  return [dict(key=r['key'],academic_leg=r['state'],application_leg=r['application_update']) for r in self.report()]
  def report(self):
   return [dict(zip(('key','state','attempts','next_retry','error','application_update'),r[:-1]+(json.loads(r[-1])['application_update'],))) for r in self.db.execute('SELECT key,state,attempts,next_retry,error,manifest FROM jobs ORDER BY key')]
 
@@ -254,10 +256,9 @@ def main():
   print('Refuse root execution',file=sys.stderr);return 1
  ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--config',default=str(Path(os.environ.get('XDG_CONFIG_HOME',str(Path.home()/'.config')))/'plague-research-sync/config.toml'))
  sub=ap.add_subparsers(dest='cmd',required=True)
- for name in ('status','submit','validate','run','verify','retry','doctor','report','quarantine','poll','remote-status','publication-intake','accounting'):
+ for name in ('status','submit','validate','run','verify','retry','doctor','report','quarantine','poll','remote-status','accounting'):
   p=sub.add_parser(name)
   if name=='submit':p.add_argument('package')
-  if name=='publication-intake':p.add_argument('receipt')
   if name=='run':
    p.add_argument('--dry-run',action='store_true')
    p.add_argument('--remote',action='store_true')
@@ -267,12 +268,7 @@ def main():
   ap.error('--remote changes the intake queue; incompatible with --dry-run')
  try:
   s=Sync(args.config)
-  if args.cmd=='publication-intake':
-   import publication_receipts as pr
-   result=pr.ingest(s,args.receipt)
-  elif args.cmd=='accounting':
-   import publication_receipts as pr
-   result=pr.accounting(s)
+  if args.cmd=='accounting':result=s.accounting()
   elif args.cmd=='submit':result=s.submit(args.package)
   elif args.cmd=='run':
    if args.remote:

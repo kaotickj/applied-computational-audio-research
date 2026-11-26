@@ -1,3 +1,5 @@
+> Superseded 2026-11-26: separate publication infrastructure is suspended. Historical design only; do not execute or install credentials.
+
 # Owner-only credential boundary — qualification blocked
 
 The Debian coordinator runs as the same Unix user as desktop workers. A mode-0600 file, user keyring, environment variable, user systemd credential or repository secret is **not isolation from that user**. Do not install a publication credential there. Inspection on 2026-11-26 found no repository Actions secrets or environments. No token value was requested or read.

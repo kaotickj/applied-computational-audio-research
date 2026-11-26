@@ -1,3 +1,5 @@
+> Superseded 2026-11-26: separate publication infrastructure is suspended. Historical design only; do not execute or install credentials.
+
 # Controlled publication
 
 Canonical source: private kaotickj/applied-computational-audio-research (1472274998), main.

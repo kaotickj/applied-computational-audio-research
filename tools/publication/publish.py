@@ -329,6 +329,7 @@ def publish(m, files, expected, token):
     return commit, len(changes)
 
 def main():
+    raise Rejected("separate publication architecture suspended")
     parser = argparse.ArgumentParser()
     parser.add_argument("--source", required=True)
     parser.add_argument("--release", required=True)

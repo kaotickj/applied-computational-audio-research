@@ -1,3 +1,5 @@
+> Superseded 2026-11-26: separate publication infrastructure is suspended. Historical design only; do not execute or install credentials.
+
 # Isolated owner publication host
 
 Decision (2026-11-26): use a dedicated owner-administered host, not a private-repository Actions environment or this shared desktop. GitHub documents that required reviewers for environment secrets are unavailable for private repositories on Free, Pro and Team. The account plan was not exposed by the API; zero environments were configured. Workers share the desktop Unix identity and may have sudo outside the Codex session. File modes on that desktop cannot prove isolation.

@@ -123,3 +123,7 @@ Governance changes are separate reviewed maintenance branches, not research-subm
 ## Receipt intake qualification — 2026-11-26
 
 The explicit `publication-intake` command and `accounting` report add schema-2 publication-artifact archival and three-leg reporting without changing legacy submission requirements. This supersedes the earlier pending importer note for GitHub artifact intake only. Synthetic and dry-run receipts remain withheld for public-release accounting. No live receipt has yet been supplied; owner approval/dispatch and credential isolation remain pending. See README.md and the current root handoff for test/deployment receipts.
+
+## Architecture decision — 2026-11-26
+
+The owner directed a single public canonical academic repository after a disclosure audit and policy reconciliation. Separate publication transfer/receipt processes are suspended. Existing private coordinator intake and verified immutable research submissions remain operational. Earlier separate-destination instructions above are historical and must not be used as current release authority.

@@ -32,3 +32,7 @@ Automated workers are accountable through their human or organizational operator
 Every meaningful milestone records application, academic and publication dispositions. Default withholding is compliant. Only owner-approved exact materials may cross the publication boundary. The current publisher is merged and offline-tested, not live-qualified; its merged authorization gate binds the transfer manifest to a separate later owner approval record, but cannot establish the truth of attestations. No automatic mirror, no public findings, no visibility change or license activation from policy adoption alone. Distinguish private staging, publication, independent validation and production approval.
 
 No new experiment, resource purchase, worker enrollment, external transfer or publication is authorized by this reconciliation.
+
+## Architecture decision — 2026-11-26
+
+Owner direction now targets one canonical academic repository, with public launch only after a comprehensive disclosure audit and policy reconciliation. Separate-destination publication procedures are suspended. Earlier sections describing the separate destination are historical pending a reviewed policy replacement. No visibility change or public release is authorized. Research Sync evidence preservation and private coordinator controls continue.
