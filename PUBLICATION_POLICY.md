@@ -1,18 +1,170 @@
-# Publication and disclosure policy
+# Publication and Disclosure Policy
 
-**Private until explicit authorization from the owner.** No public repository conversion, external archive deposit, DOI registration, preprint submission, journal submission, conference submission or public manuscript distribution without approval.
+## 1. Current publication status
 
-Proposed publication outputs: comprehensive academic monograph; Voice Studio speech synthesis/voice transformation paper; Broadcast Station music recognition/instrumental discrimination/alignment paper. Publication venues are candidates only, not submissions or acceptances.
+**Private until explicit authorization from the repository owner.**
+
+The Applied Computational Audio Research repository contains working scientific records, experimental evidence, reproduction tools and proposed publication materials.
+
+Its presence on GitHub does not constitute academic publication, peer review, public licensing authorization or production certification.
+
+No public repository conversion, external archive deposit, DOI registration, preprint submission, journal submission, conference submission or public manuscript distribution shall occur without appropriate owner authorization.
+
+## 2. Proposed publication outputs
+
+The research program's intended outputs include:
+
+- A comprehensive academic monograph.
+- A focused Voice Studio speech synthesis and voice transformation manuscript.
+- A focused Broadcast Station music recognition, instrumental discrimination and temporal alignment manuscript.
+- Machine-readable supplementary evidence.
+- Reproduction scripts and experimental protocols.
+- Additional authorized cross-project research findings, including relevant Local Chat investigations.
+
+Publication venues remain candidates until expressly approved. No proposed publication shall be represented as submitted, accepted or peer-reviewed without evidence.
+
+## 3. Licensing framework
+
+The designated general research license is the Scientific Research Reciprocity License, Version 1.0 (SRRL), subject to formal owner approval and release authorization.
+
+The previously proposed CC BY 4.0 and Apache 2.0 licensing strategy is superseded upon approval of SRRL as the applicable research licensing framework.
+
+This change does not revoke or alter rights previously granted under valid third-party or existing project licenses.
+
+SRRL applies only to materials expressly designated in an Authorized Release.
+
+The presence of LICENSE within the private repository does not authorize redistribution of its entire contents.
+
+Private application repositories and their contents shall not automatically become subject to SRRL.
+
+Third-party components retain their applicable licensing terms.
+
+Separately accepted Research Participation Agreements govern authorized internal research and restricted-access collaboration.
+
+## 4. Authorized releases
+
+Every public release shall identify:
+
+- Approved files and directories.
+- Applicable source revisions.
+- License version.
+- Relevant copyright holders.
+- Contributor distribution permissions.
+- Third-party licensing obligations.
+- Data availability and restrictions.
+- Approved release destination.
+- Authorization record.
+
+A release manifest should provide an auditable record of the materials covered by the release.
+
+Materials outside the authorized scope shall remain subject to their existing access and disclosure restrictions.
+
+## 5. Prepublication audit
 
 Before release:
-1. Audit primary records, provenance, calculations and code; reconcile missing evidence.
-2. Complete prespecified validation and report uncertainty, limitations and negative results.
-3. Conduct literature review and identify contributions without unsupported novelty claims.
-4. Review data rights, voice consent, human-listening protocol and any applicable research ethics obligations.
-5. Remove secrets, unnecessary personal details, private application code and restricted third-party material from the publication package.
-6. Verify journal policies on preprints, software availability, author identity and AI disclosure.
-7. Obtain the author's approval of manuscript, release contents, licensing and intended destination.
 
-Proposed public licenses (not yet granted): CC BY 4.0 for original manuscripts/documentation/results where appropriate; Apache-2.0 for original reproduction code. Third-party terms remain applicable. No public LICENSE is applied at initialization.
+1. Audit primary research records, provenance, calculations and code.
+2. Reconcile missing evidence and document unresolved limitations.
+3. Complete applicable prespecified validation.
+4. Report uncertainty, negative findings and material regressions.
+5. Conduct an appropriate literature review.
+6. Avoid unsupported novelty, performance and validation claims.
+7. Review data rights, voice consent, research ethics and human-listening procedures.
+8. Verify contributor attribution and publication permissions.
+9. Remove secrets, unnecessary personal details and restricted materials.
+10. Review relevant journal policies, including preprint, software availability and AI disclosure requirements.
+11. Verify the applicable licensing terms.
+12. Obtain the owner's approval of the manuscript, release contents, licensing and intended destination.
 
-Human author is accountable for scientific accuracy. Maintain an AI-assistance record describing research planning, code generation, analysis and drafting where material; do not assign AI authorship.
+## 6. Repository publication safeguards
+
+Before converting a repository from private to public, audit the complete history and all resources that would become publicly accessible.
+
+The audit shall consider:
+
+- Git history and historical file contents.
+- Branches and tags.
+- Research submission branches.
+- Issues, discussions and pull requests.
+- Release assets.
+- Workflow logs and artifacts.
+- Supplementary evidence.
+- Protected predictions and reference labels.
+- Third-party and private application source material.
+- Credentials and confidential information.
+
+Removing restricted content from the current working tree alone is insufficient if that content remains accessible through Git history or other exposed repository resources.
+
+Where the complete working repository cannot safely be released, prepare a separately audited public release repository or export.
+
+## 7. Protected research and independent validation
+
+Sealed predictions, independent reference labels and other Protected Validation Materials shall remain restricted until authorized release under the applicable frozen protocol.
+
+No publication shall compromise an active independent evaluation.
+
+Development-corpus results shall not be presented as independent holdout validation.
+
+Catalog labels, written lyrics and other unverified references shall not be represented as acoustically verified ground truth.
+
+## 8. Independent public research
+
+Independent researchers using materials validly released under SRRL may publish their original findings without obtaining additional permission from this research program, subject to applicable license conditions.
+
+Mandatory scientific reporting applies equally to positive, negative, contradictory and inconclusive findings.
+
+The project's private publication approval requirements do not grant authority to suppress independent criticism or require agreement with its conclusions.
+
+## 9. Intellectual property and contributor rights
+
+Publication shall respect contributor ownership, attribution, agreed licensing terms and third-party rights.
+
+Academic co-authorship shall reflect substantive intellectual contributions and applicable scholarly standards.
+
+Submission of research does not constitute automatic copyright assignment.
+
+No contributor's materials shall be relicensed or publicly distributed beyond the permissions they have granted.
+
+## 10. Artificial intelligence disclosure
+
+The human author remains accountable for scientific accuracy.
+
+Maintain an AI-assistance record describing material contributions to:
+
+- Research planning.
+- Software generation.
+- Experimental design.
+- Data analysis.
+- Interpretation.
+- Literature discovery.
+- Manuscript preparation.
+
+AI-generated findings, citations and calculations must be verified before publication.
+
+AI systems shall not be assigned academic authorship.
+
+## 11. Release authorization record
+
+Each authorized publication or public release shall preserve:
+
+- Release identifier.
+- Approval date.
+- Authorizing individual.
+- Applicable license and version.
+- Source and evidence revisions.
+- Release manifest and checksums.
+- Destination.
+- Known limitations.
+- Outstanding restrictions.
+
+Publication approval, production approval, research integration and independent validation remain separate statuses.
+
+## 12. Policy maintenance
+
+This policy shall be maintained alongside CONTRIBUTING.md, DATA_AVAILABILITY.md, SYNCHRONIZATION.md and the authoritative research handoff.
+
+Material changes shall be documented in CHANGELOG.md through the authorized repository governance process.
+
+No policy revision shall retroactively restrict permissions already validly granted under an earlier public license.
+
+Until explicit release authorization is recorded, the research program remains private.
