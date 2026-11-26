@@ -1,0 +1,89 @@
+{
+  "experiment": "33C",
+  "recorded_at": "2026-11-26T00:08:16.639183+00:00",
+  "reference_ledger_sha256": "d2fe88442453b3edc4de38bdc42f93bc29cb62f479fee75e63fd0817fa22dbb4",
+  "prediction_sha256": "54f97a6b92e5003e16cac877bd559718114fb0264584e56648dbfd1fd965a2bd",
+  "local_asr_audit_index_sha256": "72a82f2a0bb0f65a50c84c093d390bfd328902de857b26b5bdce58f3854a1bdb",
+  "asr_receipts_checked": 96,
+  "asr_aggregate_counts_match_committed_report": true,
+  "primary_reference_results": {
+    "baseline32f": {
+      "recordings": 9,
+      "instrumentals_detected": 0,
+      "instrumentals_retained": 1,
+      "vocals_preserved": 1,
+      "vocals_suppressed": 7,
+      "abstentions": 1,
+      "accuracy": 0.1111111111111111,
+      "instrumental_recall": 0.0,
+      "vocal_suppression_rate": 0.875,
+      "instrumental_precision": 0.0
+    },
+    "candidate32g3": {
+      "recordings": 9,
+      "instrumentals_detected": 0,
+      "instrumentals_retained": 1,
+      "vocals_preserved": 1,
+      "vocals_suppressed": 7,
+      "abstentions": 1,
+      "accuracy": 0.1111111111111111,
+      "instrumental_recall": 0.0,
+      "vocal_suppression_rate": 0.875,
+      "instrumental_precision": 0.0
+    }
+  },
+  "extended_reference_results": {
+    "baseline32f": {
+      "recordings": 12,
+      "instrumentals_detected": 0,
+      "instrumentals_retained": 1,
+      "vocals_preserved": 1,
+      "vocals_suppressed": 10,
+      "abstentions": 1,
+      "accuracy": 0.08333333333333333,
+      "instrumental_recall": 0.0,
+      "vocal_suppression_rate": 0.9090909090909091,
+      "instrumental_precision": 0.0
+    },
+    "candidate32g3": {
+      "recordings": 12,
+      "instrumentals_detected": 0,
+      "instrumentals_retained": 1,
+      "vocals_preserved": 1,
+      "vocals_suppressed": 10,
+      "abstentions": 1,
+      "accuracy": 0.08333333333333333,
+      "instrumental_recall": 0.0,
+      "vocal_suppression_rate": 0.9090909090909091,
+      "instrumental_precision": 0.0
+    }
+  },
+  "asr_availability_by_reference": {
+    "primary": {
+      "vocal:qwen:nonempty": 5,
+      "vocal:cohere:nonempty": 1,
+      "vocal:cohere:repetition_failure": 7,
+      "vocal:qwen:repetition_failure": 2,
+      "instrumental:qwen:repetition_failure": 1,
+      "instrumental:cohere:repetition_failure": 1,
+      "vocal:qwen:empty": 1
+    },
+    "extended": {
+      "vocal:qwen:repetition_failure": 5,
+      "vocal:cohere:repetition_failure": 10,
+      "vocal:qwen:nonempty": 5,
+      "vocal:cohere:nonempty": 1,
+      "instrumental:qwen:repetition_failure": 1,
+      "instrumental:cohere:repetition_failure": 1,
+      "vocal:qwen:empty": 1
+    }
+  },
+  "unresolved_commercial_recordings": 8,
+  "private_recordings_without_references": 28,
+  "asr_lexical_accuracy_measured": false,
+  "individual_predictions_exported": false,
+  "lyrics_exported": false,
+  "thresholds_changed": false,
+  "gpu_used": false,
+  "production_certified": false
+}
