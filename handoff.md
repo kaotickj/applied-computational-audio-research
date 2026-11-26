@@ -10,7 +10,7 @@ Broadcast Station source: https://github.com/kaotickj/plagues-broadcast-station-
 
 ## Scope
 
-Two research tracks: speech synthesis and performance-preserving voice transformation (Voice Studio); music recognition, instrumental classification, hallucination mitigation and temporal alignment (Broadcast Station). Proposed outputs: academic monograph, two focused manuscripts, machine-readable supplemental evidence and reproduction tools. Publication requires explicit approval and verified evidence.
+Two established research tracks: speech synthesis and performance-preserving voice transformation (Voice Studio); music recognition, instrumental classification, hallucination mitigation and temporal alignment (Broadcast Station). Local Chat is an additional related private research workstream to be inventoried, as documented below. Proposed outputs: academic monograph, two focused manuscripts, machine-readable supplemental evidence and reproduction tools. Publication requires explicit approval and verified evidence.
 
 ## Current research state
 
@@ -100,3 +100,11 @@ Routine agents must use immutable research-submit/
 branches. Server-enforced write permissions and branch
 retention remain outstanding. The earlier historical
 research recovery backlog is a separate assignment.
+
+## Local Chat: related private research workstream (2026-11-25)
+
+By owner direction, include Plague's Local Chat in the research scope for relevant speech-to-text and text-to-speech work. Source repository: https://github.com/kaotickj/local-chat (GitHub ID 1466936854, private, default main; inspected source checkpoint cf337127ec24de7c6232a2f8f3fedaa155de83aa). Keep the application and its source private; do not publish or mirror private implementation details, conversations, recordings, credentials, settings, logs or model assets.
+
+Potential cross-project research: conversational ASR, TTS voice quality and prosody, Piper/Kokoro routing, sentence buffering and streaming synthesis latency, interruption/cancellation, hands-free turn-taking and acoustic feedback, separate runtime environments, and shared GPU contention. The inspected repository is a sanitized source-only checkpoint; its README explicitly excludes experimental Parakeet/transcription and newer hands-free feedback changes. Do not assume the checkpoint matches the currently installed application or claim acoustic results from source inspection or synthetic tests.
+
+Next: inventory relevant Local Chat evidence and source revisions when authorized; distinguish measured experiments from engineering and subjective observations. Preserve only authorized sanitized findings in this private academic repository. The existing Research Sync project registry supports Broadcast Station and Voice Studio only; a separately qualified registry extension is needed before accepting native Local Chat experiment submissions. No Local Chat code, settings, runtime or installed application changes were requested or made. This is an owner-requested scope note, not an experimental result or publication authorization.
