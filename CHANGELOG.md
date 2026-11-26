@@ -34,3 +34,9 @@
   automatic polling configured through the existing
   systemd timer. Deployment receipt preserved.
   No acoustic findings changed.
+
+## 2026-11-26 — approved governance and controlled publication
+
+- Contributor policy merged in PR #1; SRRL v1.0, Research Participation Agreement and Publication Policy merged in PR #4 (ae051ab63a2232d4dbf02569663555ae90bc546b); original approved copies verified at destination private main 75c64de2d915dbe9fd2878a8172fbf392acf8a09.
+- Controlled publication merged in PR #2 (ef66c2160f333329af936cb62551a907debb7704); Actions qualification run 45795383906 passed, release skipped. Live qualification and credential setup pending.
+- Owner-authorized policy reconciliation implemented in branch commit 95879b9461a0ca6f0ff9cf0b7887354b9b5ccd76: authority, worker boundaries, three-destination accounting, retention, regression acceptance, Local Chat policy registration and release authorization template. License and agreement unchanged. Coordinator integration and public-facing revised policy staging pending; no schema changes or technical enforcement claimed. Roadmap issue #3. AI-assisted; no scientific findings changed or disclosed.

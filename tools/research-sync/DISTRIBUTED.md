@@ -62,8 +62,7 @@ Remote polling makes lightweight network requests.
 A submission is not complete until its queue job has
 a verified academic commit and receipt.
 
-Application synchronization remains a separate
-mandatory completion criterion.
+Application synchronization remains a separate mandatory completion criterion. Record the publication disposition under SYNCHRONIZATION.md in narrative evidence or the coordinator ledger until the schema extension is qualified. A withheld disposition is compliant; an immutable submission never triggers disclosure.
 
 ## Shared files
 
@@ -102,8 +101,7 @@ is required. Submission scripts are never executed.
 31 original tests and 12 distributed tests passed.
 See supplementary-material/distributed-research-sync-20261125.
 
-Live integration and production activation remain
-pending until their own verification receipts exist.
+The qualification above was followed by verified live deployment below; new extensions require their own qualification and deployment receipts.
 
 
 ## Deployment record
@@ -115,3 +113,9 @@ enabled and active.
 
 See supplementary-material/distributed-research-sync-20261125/
 deployment-receipt.json.
+
+## Reconciliation and future worker extensions
+
+The deployed schema and intake limits remain unchanged. Record assignment ID, responsible human/operator, approved scope, source/protocol revision and expected evidence in the existing narrative where applicable; do not introduce mandatory schema fields until migration and regression tests pass. Local Chat registry support, automated claims/leases, worker submission helpers, receipt ingestion, server-enforced write isolation and branch retention remain pending. Do not represent them as available. Trusted producers only may create submission branches; read-only workers use owner/coordinator-approved sanitized packages and trusted intake. Never grant publication credentials to workers, upload sealed evidence or execute submission scripts. The coordinator retains integration authority and records all three dispositions; the owner alone authorizes publication. Preserve existing receipts and ensure any schema migration reads legacy manifests without loss or duplication.
+
+Governance changes are separate reviewed maintenance branches, not research-submit branches. Coordinator integration of shared handoff and changelog must use current main, process lock and a clean checkout; record exact verified merge receipts. See GOVERNANCE.md and tools/publication/README.md for publication boundaries.

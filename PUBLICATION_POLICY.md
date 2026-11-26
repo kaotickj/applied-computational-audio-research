@@ -25,9 +25,9 @@ Publication venues remain candidates until expressly approved. No proposed publi
 
 ## 3. Licensing framework
 
-The designated general research license is the Scientific Research Reciprocity License, Version 1.0 (SRRL), subject to formal owner approval and release authorization.
+The designated general research license is the Scientific Research Reciprocity License, Version 1.0 (SRRL), approved by the owner on 2026-11-26; application to materials remains subject to separate release authorization.
 
-The previously proposed CC BY 4.0 and Apache 2.0 licensing strategy is superseded upon approval of SRRL as the applicable research licensing framework.
+The previously proposed CC BY 4.0 and Apache 2.0 licensing strategy has been superseded by owner approval of SRRL as the applicable research licensing framework.
 
 This change does not revoke or alter rights previously granted under valid third-party or existing project licenses.
 
@@ -95,7 +95,7 @@ The audit shall consider:
 
 Removing restricted content from the current working tree alone is insufficient if that content remains accessible through Git history or other exposed repository resources.
 
-Where the complete working repository cannot safely be released, prepare a separately audited public release repository or export.
+The canonical academic research repository remains private. The designated controlled publication destination is the separate applied-computational-audio repository, currently private pending a separate disclosure audit and owner visibility authorization. Use an audited selective export of explicitly authorized materials, never a mirror of private history. The publication workflow is a transfer mechanism, not independent authority to disclose.
 
 ## 7. Protected research and independent validation
 

@@ -12,11 +12,9 @@ Contributions are evaluated on their scientific merit, integrity, reproducibilit
 
 ## 2. Repository access and publication status
 
-While this repository remains private, participation is by invitation or explicit authorization. Contributors must respect the confidentiality of unpublished research and restricted materials.
+Participation in the canonical private research repository is by invitation or explicit authorization and affirmative acceptance of the applicable Research Participation Agreement. Contributors must respect the confidentiality of unpublished research and restricted materials.
 
-Following public release, contributions from the wider research community will be welcomed.
-
-Public access to this repository does not automatically authorize access to private datasets, unpublished manuscripts, associated application repositories or restricted experimental materials.
+The separate public-facing repository will welcome wider contributions following authorized launch. Public access to that repository does not authorize access to the canonical research repository, private datasets, unpublished manuscripts, associated application repositories or restricted experimental materials. Independent public research under valid SRRL permissions does not require internal participation.
 
 All publication and disclosure activities must comply with [PUBLICATION_POLICY.md](PUBLICATION_POLICY.md).
 
@@ -188,9 +186,7 @@ Third-party code, datasets, recordings, publications, models and other materials
 
 Contributors retain ownership of their original work, subject to any expressly agreed licensing or contribution terms.
 
-Until the repository's public licensing terms are established, contributors must not assume that submission grants unrestricted redistribution or publication rights.
-
-Any future contribution licensing agreement must be communicated explicitly.
+SRRL v1.0 has been adopted as the general research licensing framework and applies only to expressly authorized releases. Submission does not grant unrestricted redistribution or publication rights. Contributor permissions are governed by the applicable accepted submission terms and Research Participation Agreement; material changes require appropriate notice and acceptance.
 
 No contribution may knowingly introduce materials that infringe the intellectual property rights of others.
 
@@ -219,7 +215,7 @@ Refer to [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md) for evidence retention and
 
 ### General contributions
 
-Following public release, contributors should ordinarily:
+Following authorized public-facing repository launch, contributors to released materials should ordinarily:
 
 1. Open an issue or discussion for substantial proposed changes.
 2. Create an appropriately scoped branch or fork.
@@ -246,7 +242,7 @@ Where the distributed protocol applies:
 - Contributors must not directly modify shared research handoffs or indexes.
 - Successful submission is not equivalent to verified integration.
 
-Application-repository synchronization must be recorded separately where applicable.
+Application-repository synchronization must be recorded separately where applicable, together with academic integration and publication disposition. Withholding unapproved materials is compliant. Public contributions and independent reports do not require private repository access; use authorized public reporting channels without restricted data. See SYNCHRONIZATION.md for internal operations.
 
 ## 14. Automated workflows and computational resources
 
@@ -263,7 +259,7 @@ Automated workflows must not circumvent publication restrictions, research blind
 
 Contributors must not introduce unauthorized paid services, excessive resource consumption or unapproved external data transfers.
 
-Hardware-intensive experiments must comply with documented safety requirements appropriate to the execution environment.
+Hardware-intensive experiments must comply with documented safety requirements appropriate to the execution environment. Authorized automated workers operate within assigned scope under an accountable human or organization; follow applicable accepted operational policies, shared resource locking and restricted-access controls. New technical enforcement is not presumed deployed.
 
 ## 15. Contribution review and acceptance
 

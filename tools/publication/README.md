@@ -1,6 +1,6 @@
-# Controlled publication (proposed operational extension)
+# Controlled publication
 
-Status: implementation submitted for maintainer review; not deployed or qualified.
+Status: merged into canonical main (PR #2, merge ef66c2160f333329af936cb62551a907debb7704). Offline qualification succeeded on tested head 4616b4b209f149ffab0fd4b1021bb7bd7e7a9e7e, Actions run 45795383906; release job skipped. Live transfer qualification, scoped credential verification and receipt ingestion remain pending. No public release authorized.
 Canonical source: private kaotickj/applied-computational-audio-research (1472274998).
 Destination: kaotickj/applied-computational-audio (1472956382), main.
 The owner must separately authorize each release. Neither creating this workflow nor
@@ -56,9 +56,7 @@ Each milestone must account for a public-leg disposition: withheld_pending_autho
 approved_pending_publication, published_verified, or blocked (with reason).
 Only explicitly approved release content moves through this publication mechanism.
 Withholding findings is valid compliance; private sync does not trigger publication.
-The coordinator retains ownership of handoff.md and CHANGELOG.md. This proposal
-does not edit shared files or implement automatic receipt import. Policy reconciliation,
-coordinator integration and owner-only branch protection remain separate pending tasks.
+The coordinator retains ownership of handoff.md and CHANGELOG.md. Automatic receipt import and server-side protection remain pending. A dry run or private-to-private staging is not public release; record it separately and preserve withheld_pending_authorization until public disclosure is approved.
 
 ## Qualification and security boundaries
 
@@ -71,3 +69,7 @@ not a mutable approval boolean in the manifest. This relies on trusted main work
 owner account security, repository Actions permissions and destination credential scope.
 GitHub repository administrators can change those controls. Restrict workflow edits and
 secret access; do not run untrusted workflows with the publication secret.
+
+## Policy-complete release authorization (required before any real release)
+
+The current schema-1 transfer manifest validates exact bytes and destination; it does not encode every field required by PUBLICATION_POLICY.md sections 4 and 11. Preserve an additional private authorization record linked by release ID, exact source commit and manifest SHA-256. Use tools/publication/authorization-record-template.md; record owner approval of scope, license version, rights holders, contributor permissions, third-party obligations, data restrictions, destination, limitations, audit and evidence revisions. Do not add fields to schema 1 until a qualified migration. The owner must verify the authorization record and exact manifest before dispatch; the current workflow does not enforce the companion record automatically. Automated binding, audit and negative tests are required before real public release. No scientific or public release may bypass the policy gate simply because a technical dry run succeeds.
