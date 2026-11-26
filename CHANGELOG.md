@@ -58,3 +58,5 @@
 - Audited this session's commits. Retained local coordinator reconciliation, verified legacy receipts/index, private evidence archive, queue state and read-only academic/application accounting. No reset, force push, database replacement or job rerun.
 - Removed separate transfer workflow from the active tree and disabled publisher CLI; removed synthetic fixture, manifest, pending authorization, preflight and separate-destination receipt importer from current tree by ordinary commit. Historical records remain. Marked credential runner plan superseded; no token value accessed or installed.
 - Recorded retained/reverted/superseded inventory and launch prerequisites in supplementary-material/publication-qualification-20261126/ARCHITECTURE_INVENTORY.md. Scientific and application testing remain suspended; no visibility change or new findings.
+
+- Added explicit temporary architecture notices to AGENTS.md, SYNCHRONIZATION.md and PUBLICATION_POLICY.md; full policy rewrite remains pending owner review.

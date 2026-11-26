@@ -1,3 +1,5 @@
+> Architecture notice (2026-11-26): The owner suspended the separate-destination publication mechanism and intends one canonical research repository after disclosure audit and policy reconciliation. References below to separate transfer or publication legs are historical pending reviewed replacement. No visibility change or release is authorized.
+
 # Agent instructions
 
 ## Identity and authorization
