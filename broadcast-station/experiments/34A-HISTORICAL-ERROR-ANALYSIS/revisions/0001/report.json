@@ -1,0 +1,150 @@
+{
+  "experiment": "34A",
+  "recorded_at": "2026-11-26T00:08:16.639183+00:00",
+  "reference_sha256": "9c1353d47f59b754f0af52236df1a30a392a069dc50c330cea18d4a1e3155b96",
+  "prediction_sha256": "8d52f2c957f00a58fe4ae62d929147ae904cd3fadff56bb08facf0dbc2999a9f",
+  "local_error_details_sha256": "512182f3958c13d7a30b25020412b58b5198a6e4e0d8ed755169b317e94b70a2",
+  "classification_groups": {
+    "instrumental_detected": 88,
+    "vocal_preserved": 99,
+    "instrumental_missed": 12,
+    "vocal_suppressed": 1
+  },
+  "abstentions_by_outcome": {
+    "instrumental_missed": 7
+  },
+  "error_feature_flags": {
+    "instrumental_missed:missing_or_invalid_pitch": 7,
+    "instrumental_missed:energy_below_minus6": 7,
+    "instrumental_missed:activity_below_075": 8,
+    "instrumental_missed:coverage_below_002": 10,
+    "instrumental_missed:energy_below_minus2": 11,
+    "instrumental_missed:abstained": 7,
+    "instrumental_missed:yamnet_vocal_positive": 1,
+    "instrumental_missed:pitch_change_below_010": 3,
+    "vocal_suppressed:energy_below_minus6": 1,
+    "vocal_suppressed:yamnet_vocal_positive": 1,
+    "vocal_suppressed:pitch_change_below_010": 1,
+    "vocal_suppressed:energy_below_minus2": 1,
+    "vocal_suppressed:baseline_triggered": 1
+  },
+  "feature_distributions": {
+    "instrumental_detected": {
+      "energy_db": {
+        "valid_values": 88,
+        "minimum": -56.31554966270293,
+        "median": -22.666445325631692,
+        "maximum": -2.751879211673115
+      },
+      "activity_fraction": {
+        "valid_values": 88,
+        "minimum": 0.005051486302700602,
+        "median": 0.12442637015980865,
+        "maximum": 0.9660297239915074
+      },
+      "pitch_change_median_semitones": {
+        "valid_values": 88,
+        "minimum": 0.0,
+        "median": 0.0,
+        "maximum": 0.32977068424224854
+      },
+      "yamnet_positive_fraction": {
+        "valid_values": 88,
+        "minimum": 0.0,
+        "median": 0.0036163890843693798,
+        "maximum": 0.1111111111111111
+      },
+      "yamnet_positive_count": 16
+    },
+    "vocal_preserved": {
+      "energy_db": {
+        "valid_values": 99,
+        "minimum": -5.286643255026405,
+        "median": -1.2431939076295053,
+        "maximum": -0.06859330483351356
+      },
+      "activity_fraction": {
+        "valid_values": 99,
+        "minimum": 0.7727857727857728,
+        "median": 0.9549121974371144,
+        "maximum": 1.0
+      },
+      "pitch_change_median_semitones": {
+        "valid_values": 99,
+        "minimum": 0.10786581039428711,
+        "median": 0.2564840614795685,
+        "maximum": 0.3805052638053894
+      },
+      "yamnet_positive_fraction": {
+        "valid_values": 99,
+        "minimum": 0.0027624309392265192,
+        "median": 0.1443661971830986,
+        "maximum": 0.7639902676399026
+      },
+      "yamnet_positive_count": 80
+    },
+    "instrumental_missed": {
+      "energy_db": {
+        "valid_values": 12,
+        "minimum": -55.95517465255799,
+        "median": -52.26394328114344,
+        "maximum": -1.1711687944499203
+      },
+      "activity_fraction": {
+        "valid_values": 12,
+        "minimum": 0.0,
+        "median": 0.00033206312958119653,
+        "maximum": 0.9939278278972935
+      },
+      "pitch_change_median_semitones": {
+        "valid_values": 5,
+        "minimum": 0.0,
+        "median": 0.0,
+        "maximum": 0.15320877730846405
+      },
+      "yamnet_positive_fraction": {
+        "valid_values": 12,
+        "minimum": 0.0,
+        "median": 0.0,
+        "maximum": 0.045845272206303724
+      },
+      "yamnet_positive_count": 1
+    },
+    "vocal_suppressed": {
+      "energy_db": {
+        "valid_values": 1,
+        "minimum": -7.489659352651859,
+        "median": -7.489659352651859,
+        "maximum": -7.489659352651859
+      },
+      "activity_fraction": {
+        "valid_values": 1,
+        "minimum": 0.9373194043120694,
+        "median": 0.9373194043120694,
+        "maximum": 0.9373194043120694
+      },
+      "pitch_change_median_semitones": {
+        "valid_values": 1,
+        "minimum": 0.09184439480304718,
+        "median": 0.09184439480304718,
+        "maximum": 0.09184439480304718
+      },
+      "yamnet_positive_fraction": {
+        "valid_values": 1,
+        "minimum": 0.27906976744186046,
+        "median": 0.27906976744186046,
+        "maximum": 0.27906976744186046
+      },
+      "yamnet_positive_count": 1
+    }
+  },
+  "error_flags_may_overlap": true,
+  "error_flags_prove_causation": false,
+  "historical_holdout_used_for_error_analysis": true,
+  "fresh_holdout_required_for_revised_classifier": true,
+  "thresholds_changed": false,
+  "individual_errors_exported": false,
+  "human_labels_modified": false,
+  "gpu_used": false,
+  "production_certified": false
+}
