@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Explicitly approved, text-only publication. Never copy private Git history."""
 import argparse
-import base64
+import datetime
 import hashlib
 import json
 import os
@@ -72,7 +72,7 @@ def strict_json(data):
             out[k] = v
         return out
     try:
-        return json.loads(data, object_pairs_hook=pairs)
+        return json.loads(data, object_pairs_hook=pairs, parse_constant=lambda _: (_ for _ in ()).throw(Rejected("invalid JSON constant")))
     except (ValueError, UnicodeError):
         raise Rejected("invalid manifest JSON") from None
 
@@ -127,6 +127,124 @@ def validate_manifest(raw, digest, release_id, read):
         total += len(data)
         require(total <= MAX_TOTAL, "release exceeds total size limit")
     return m, out
+
+# Authorization records live at a later canonical commit so they can name
+# the exact earlier source commit without a self-referential Git hash.
+AUTH_FIELDS = {
+    "schema", "release_id", "source_commit", "manifest_sha256", "destination",
+    "purpose", "approval", "license", "file_rights", "evidence_revisions",
+    "data_availability", "limitations", "outstanding_restrictions", "audit",
+    "visibility_change_authorized"
+}
+AUDIT_FIELDS = {
+    "primary_evidence", "limitations_and_negative_results", "validation_status",
+    "literature_and_claims", "rights_consent_ethics", "attribution_permissions",
+    "disclosure_review", "journal_and_ai_disclosure", "license_review",
+    "destination_history_review"
+}
+PLACEHOLDER = re.compile(r"(?i)^(?:tbd|todo|pending|unknown|placeholder|example|n/?a|none|not reviewed|not approved|not applicable)[.! ]*$")
+
+def exact_keys(obj, keys, message):
+    require(isinstance(obj, dict) and set(obj) == keys, message)
+
+def recorded_text(value, message):
+    require(isinstance(value, str) and 3 <= len(value.strip()) <= 8192
+            and not PLACEHOLDER.fullmatch(value.strip()), message)
+    require(not any(ord(c) < 32 and c not in "\n\r\t" for c in value), message)
+
+def recorded_list(value, message):
+    require(isinstance(value, list) and 0 < len(value) <= MAX_FILES, message)
+    for item in value:
+        recorded_text(item, message)
+
+def validate_authorization(raw, digest, source, manifest_digest, m, expected):
+    require(isinstance(digest, str) and HEX64.fullmatch(digest)
+            and sha256(raw) == digest, "authorization digest mismatch")
+    require(len(raw) <= MAX_FILE, "authorization record too large")
+    a = strict_json(raw)
+    exact_keys(a, AUTH_FIELDS, "missing or unexpected authorization fields")
+    require(type(a["schema"]) is int and a["schema"] == 1, "unsupported authorization schema")
+    require(a["release_id"] == m["release_id"] and a["source_commit"] == source
+            and a["manifest_sha256"] == manifest_digest, "authorization source/manifest mismatch")
+    require(HEX40.fullmatch(source) and HEX64.fullmatch(manifest_digest)
+            and HEX40.fullmatch(expected), "invalid authorization binding")
+    d = a["destination"]
+    exact_keys(d, {"repository", "id", "visibility", "expected_head", "branch"},
+               "incomplete destination authorization")
+    require(d == {"repository": DEST, "id": DEST_ID, "visibility": m["destination_visibility"],
+                  "expected_head": expected, "branch": "main"}
+            and type(d["id"]) is int, "authorization destination mismatch")
+    purpose = a["purpose"]
+    require(purpose in ("synthetic_test", "private_staging", "public_release"),
+            "invalid release purpose")
+    require((purpose == "public_release") == (d["visibility"] == "public"),
+            "release purpose/visibility mismatch")
+    require(a["visibility_change_authorized"] is False,
+            "publisher cannot change visibility")
+    ap = a["approval"]
+    exact_keys(ap, {"owner", "owner_id", "date", "decision", "evidence_ref"},
+               "incomplete owner approval record")
+    require(ap["owner"] == OWNER and ap["owner_id"] == OWNER_ID
+            and ap["decision"] == "approved", "owner approval record missing")
+    require(isinstance(ap["date"], str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", ap["date"]),
+            "invalid approval date")
+    try:
+        approved_date = datetime.date.fromisoformat(ap["date"])
+    except ValueError:
+        raise Rejected("invalid approval date") from None
+    require(approved_date <= datetime.datetime.now(datetime.timezone.utc).date(),
+            "approval date is in the future")
+    recorded_text(ap["evidence_ref"], "missing owner approval evidence")
+    lic = a["license"]
+    exact_keys(lic, {"framework", "version", "scope", "terms_ref"}, "incomplete license record")
+    require(lic["framework"] == "SRRL" and lic["version"] == "1.0",
+            "unexpected license framework/version")
+    require(lic["scope"] == ("expressly_authorized_release" if purpose == "public_release"
+                            else "private_transfer_no_public_grant"), "license scope mismatch")
+    recorded_text(lic["terms_ref"], "missing license terms reference")
+    rights = a["file_rights"]
+    require(isinstance(rights, list) and len(rights) == len(m["files"]),
+            "file rights coverage mismatch")
+    listed = {item["path"]: item["sha256"] for item in m["files"]}
+    seen = set()
+    for item in rights:
+        exact_keys(item, {"path", "sha256", "copyright_holders", "distribution_permission_ref",
+                          "third_party_terms", "data_restrictions"}, "incomplete file rights record")
+        path = item["path"]
+        require(isinstance(path, str) and path in listed and path not in seen
+                and item["sha256"] == listed[path], "file rights hash/path mismatch")
+        seen.add(path)
+        recorded_list(item["copyright_holders"], "missing rights holders")
+        for field in ("distribution_permission_ref", "third_party_terms", "data_restrictions"):
+            recorded_text(item[field], "incomplete per-file rights or restriction record")
+    recorded_list(a["evidence_revisions"], "missing evidence revision record")
+    for field in ("data_availability", "limitations", "outstanding_restrictions"):
+        recorded_text(a[field], "missing release limitations or data record")
+    exact_keys(a["audit"], AUDIT_FIELDS, "incomplete disclosure audit")
+    for field, item in a["audit"].items():
+        exact_keys(item, {"status", "evidence_ref"}, "incomplete audit item")
+        require(item["status"] in ("reviewed", "not_applicable_documented"),
+                "audit item not resolved")
+        if field in {"rights_consent_ethics", "attribution_permissions",
+                     "disclosure_review", "license_review", "destination_history_review"}:
+            require(item["status"] == "reviewed", "mandatory audit item not reviewed")
+        recorded_text(item["evidence_ref"], "missing audit evidence or rationale")
+    return a
+
+def verify_private_source_event():
+    # The trusted GitHub event identifies the repository as private at dispatch.
+    # This is not a live repository visibility check; owner must recheck settings.
+    event = strict_json(Path(os.environ.get("GITHUB_EVENT_PATH", "")).read_bytes())
+    require(isinstance(event, dict) and isinstance(event.get("repository"), dict),
+            "source event repository unavailable")
+    info = event["repository"]
+    require(info.get("id") == SOURCE_ID and info.get("full_name") == SOURCE
+            and info.get("private") is True, "private canonical event required")
+
+def check_ancestor(older, newer, reason):
+    require(subprocess.run(["git", "merge-base", "--is-ancestor", older, newer],
+                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode == 0,
+            reason)
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, *args, **kwargs):
@@ -210,6 +328,8 @@ def main():
     parser.add_argument("--source", required=True)
     parser.add_argument("--release", required=True)
     parser.add_argument("--manifest-sha256", required=True)
+    parser.add_argument("--authorization-commit", required=True)
+    parser.add_argument("--authorization-sha256", required=True)
     parser.add_argument("--expected-destination", required=True)
     parser.add_argument("--publish", action="store_true")
     parser.add_argument("--receipt", required=True)
@@ -222,17 +342,24 @@ def main():
             and os.environ.get("GITHUB_ACTOR") == OWNER
             and os.environ.get("GITHUB_TRIGGERING_ACTOR") == OWNER,
             "owner dispatch from private canonical main required")
-    require(HEX40.fullmatch(args.source) and HEX40.fullmatch(args.expected_destination),
-            "exact commit SHAs required")
+    verify_private_source_event()
+    require(HEX40.fullmatch(args.source) and HEX40.fullmatch(args.authorization_commit)
+            and HEX40.fullmatch(args.expected_destination), "exact commit SHAs required")
+    require(args.source != args.authorization_commit, "separate authorization commit required")
     require(SLUG.fullmatch(args.release), "invalid release identifier")
-    require(subprocess.run(["git", "merge-base", "--is-ancestor", args.source, "HEAD"],
-                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode == 0,
-            "source revision is not in checked-out main history")
+    check_ancestor(args.source, args.authorization_commit, "source not in authorization history")
+    check_ancestor(args.authorization_commit, "HEAD", "authorization not in checked-out main history")
     m, files = validate_manifest(
         object_bytes(args.source, "publication-manifests/" + args.release + ".json"),
         args.manifest_sha256, args.release, lambda path: object_bytes(args.source, path))
+    auth = validate_authorization(
+        object_bytes(args.authorization_commit, "publication-authorizations/" + args.release + ".json"),
+        args.authorization_sha256, args.source, args.manifest_sha256, m, args.expected_destination)
     receipt = {
-        "schema": 1, "release_id": args.release, "source_commit": args.source,
+        "schema": 2, "release_id": args.release, "source_commit": args.source,
+        "authorization_commit": args.authorization_commit,
+        "authorization_sha256": args.authorization_sha256, "purpose": auth["purpose"],
+        "owner_id": OWNER_ID,
         "manifest_sha256": args.manifest_sha256, "destination_id": DEST_ID,
         "destination_visibility": m["destination_visibility"],
         "expected_destination_commit": args.expected_destination,
@@ -241,10 +368,13 @@ def main():
         "destination_commit": None, "changed_files": 0,
     }
     if args.publish:
+        # Qualification phase: a valid record cannot yet enable real publication.
+        require(auth["purpose"] == "synthetic_test" and m["destination_visibility"] == "private",
+                "live transfers restricted to private synthetic qualification")
         token = os.environ.get("PUBLICATION_TOKEN", "")
         require(bool(token), "publication credential unavailable")
         commit, changed = publish(m, files, args.expected_destination, token)
-        receipt.update(status="published_verified", destination_commit=commit, changed_files=changed)
+        receipt.update(status="synthetic_transfer_verified", destination_commit=commit, changed_files=changed)
     Path(args.receipt).write_text(json.dumps(receipt, indent=2) + "\n", encoding="utf-8")
     print("Release status: " + receipt["status"] + "; files validated: " + str(len(files)))
 
