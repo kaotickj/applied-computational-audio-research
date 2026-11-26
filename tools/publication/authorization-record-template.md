@@ -6,7 +6,7 @@ Required fields:
 
 - schema, release_id, source_commit, manifest_sha256
 - destination: repository, numeric id, visibility, expected_head, branch
-- purpose: synthetic_test, private_staging or public_release; only synthetic_test to private destination is currently transferable
+- purpose: synthetic_test, private_staging or public_release; only synthetic_test to private destination with the fixed reserved harmless fixture is currently transferable
 - approval: owner, owner_id, date (ISO YYYY-MM-DD), decision (approved), evidence_ref
 - license: framework SRRL, version 1.0, scope (private_transfer_no_public_grant or expressly_authorized_release), terms_ref
 - file_rights: one entry per manifest path and SHA-256, copyright_holders list, distribution_permission_ref, third_party_terms, data_restrictions

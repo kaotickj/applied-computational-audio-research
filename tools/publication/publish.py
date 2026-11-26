@@ -21,6 +21,8 @@ OWNER = "kaotickj"
 MAX_FILE = 262144
 MAX_TOTAL = 1048576
 MAX_FILES = 100
+SYNTHETIC_PATH = "methodology/publication-qualification.md"
+SYNTHETIC_TEXT = "# Publication qualification fixture\n\nSynthetic transfer test only. No research findings or licensing grant.\n"
 ROOT_NAMES = {"README.md", "LICENSE", "CONTRIBUTING.md", "RESEARCH_AGREEMENT.md",
               "PUBLICATION_POLICY.md", "ROADMAP.md", "CITATION.cff", "NOTICE"}
 HEX40 = re.compile(r"[0-9a-f]{40}\Z")
@@ -296,6 +298,9 @@ def publish(m, files, expected, token):
     changes = []
     for path, value in files.items():
         old = existing.get(path)
+        if path == SYNTHETIC_PATH:
+            require(old is None or (old.get("mode") == "100644" and old.get("sha") == blob_sha(SYNTHETIC_TEXT)),
+                    "qualification fixture would replace existing content")
         require(old is None or old["mode"] == "100644", "unsafe destination entry")
         for parent in Path(path).parents:
             if str(parent) != ".":
@@ -371,6 +376,8 @@ def main():
         # Qualification phase: a valid record cannot yet enable real publication.
         require(auth["purpose"] == "synthetic_test" and m["destination_visibility"] == "private",
                 "live transfers restricted to private synthetic qualification")
+        require(files == {SYNTHETIC_PATH: SYNTHETIC_TEXT},
+                "synthetic transfer must contain only the fixed harmless fixture")
         token = os.environ.get("PUBLICATION_TOKEN", "")
         require(bool(token), "publication credential unavailable")
         commit, changed = publish(m, files, args.expected_destination, token)

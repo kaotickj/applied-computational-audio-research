@@ -12,10 +12,10 @@ class AuthorizationTests(unittest.TestCase):
         self.source = "a" * 40
         self.auth_commit = "b" * 40
         self.destination = "c" * 40
-        self.data = b"# Synthetic qualification fixture\n"
+        self.data = publish.SYNTHETIC_TEXT.encode("utf-8")
         self.m = {"schema": 1, "release_id": "synthetic-test", "destination_repository": publish.DEST,
                   "destination_id": publish.DEST_ID, "destination_visibility": "private",
-                  "files": [{"path": "README.md", "sha256": publish.sha256(self.data)}]}
+                  "files": [{"path": publish.SYNTHETIC_PATH, "sha256": publish.sha256(self.data)}]}
         self.raw_manifest = json.dumps(self.m).encode()
         self.digest = publish.sha256(self.raw_manifest)
         self.a = {
@@ -29,7 +29,7 @@ class AuthorizationTests(unittest.TestCase):
                          "evidence_ref": "Synthetic test fixture only; no real authorization"},
             "license": {"framework": "SRRL", "version": "1.0", "scope": "private_transfer_no_public_grant",
                         "terms_ref": "Synthetic fixture terms"},
-            "file_rights": [{"path": "README.md", "sha256": self.m["files"][0]["sha256"],
+            "file_rights": [{"path": publish.SYNTHETIC_PATH, "sha256": self.m["files"][0]["sha256"],
                              "copyright_holders": ["Fixture author"],
                              "distribution_permission_ref": "Synthetic test fixture rights",
                              "third_party_terms": "No third-party content in fixture",
@@ -205,6 +205,46 @@ class AuthorizationTests(unittest.TestCase):
                       {"nonowner": True}):
             with self.subTest(flags=flags), tempfile.TemporaryDirectory() as tmp:
                 with self.assertRaises(publish.Rejected): self.invoke(tmp, transfer=True, **flags)
+
+    def test_mislabeled_synthetic_content_blocked(self):
+        self.data = b"Not the fixed harmless fixture"
+        digest = publish.sha256(self.data)
+        self.m["files"][0]["sha256"] = digest
+        self.a["file_rights"][0]["sha256"] = digest
+        self.raw_manifest = json.dumps(self.m).encode()
+        self.digest = publish.sha256(self.raw_manifest)
+        self.a["manifest_sha256"] = self.digest
+        with tempfile.TemporaryDirectory() as tmp:
+            with self.assertRaises(publish.Rejected): self.invoke(tmp, transfer=True)
+
+    def test_synthetic_wrong_path_blocked(self):
+        self.m["files"][0]["path"] = "README.md"
+        self.a["file_rights"][0]["path"] = "README.md"
+        self.raw_manifest = json.dumps(self.m).encode()
+        self.digest = publish.sha256(self.raw_manifest)
+        self.a["manifest_sha256"] = self.digest
+        with tempfile.TemporaryDirectory() as tmp:
+            with self.assertRaises(publish.Rejected): self.invoke(tmp, transfer=True)
+
+    def test_synthetic_cannot_replace_existing_content(self):
+        calls = []
+        def mock_api(token, method, path, body=None):
+            calls.append(method)
+            if path.endswith(publish.DEST):
+                return {"id": publish.DEST_ID, "full_name": publish.DEST,
+                        "default_branch": "main", "visibility": "private"}
+            if "/git/ref/" in path: return {"object": {"sha": self.destination}}
+            if "/git/commits/" in path: return {"tree": {"sha": "f"*40}}
+            if "/git/trees/" in path:
+                return {"truncated": False, "tree": [
+                    {"path": publish.SYNTHETIC_PATH, "mode": "100644",
+                     "type": "blob", "sha": publish.blob_sha("Existing content")}]}
+            self.fail("unexpected request")
+        with patch.object(publish, "api", mock_api):
+            with self.assertRaises(publish.Rejected):
+                publish.publish(self.m, {publish.SYNTHETIC_PATH: publish.SYNTHETIC_TEXT},
+                                self.destination, "fixture")
+        self.assertTrue(all(x == "GET" for x in calls))
 
     def test_real_private_transfer_blocked(self):
         self.a["purpose"] = "private_staging"
