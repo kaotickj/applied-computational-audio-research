@@ -1,0 +1,670 @@
+{
+  "experiment": "34C-COMPLEMENTARY-EVIDENCE",
+  "revision": 1,
+  "recorded_at": "2026-11-26T01:30:00.436066+00:00",
+  "benchmark_index_sha256": "28fd1592cbb2bc3237c0c5c1c2f54f342f888fe68e7e4043e577a899cfffac60",
+  "verified_cached_results": 992,
+  "historical_instrumental_overlap": {
+    "both_detected": 87,
+    "vggish_only": 7,
+    "musicnn_only": 5,
+    "neither_detected": 1
+  },
+  "fixed_rule_results": {
+    "32g3": {
+      "historical": {
+        "instrumentals_detected": 88,
+        "instrumentals_retained": 12,
+        "vocals_preserved": 99,
+        "vocals_suppressed": 1,
+        "accuracy": 0.935,
+        "instrumental_recall": 0.88,
+        "vocal_suppression_rate": 0.01
+      },
+      "modern_primary": {
+        "instrumentals_detected": 0,
+        "instrumentals_retained": 1,
+        "vocals_preserved": 1,
+        "vocals_suppressed": 7,
+        "accuracy": 0.1111111111111111,
+        "instrumental_recall": 0.0,
+        "vocal_suppression_rate": 0.875
+      },
+      "modern_extended": {
+        "instrumentals_detected": 0,
+        "instrumentals_retained": 1,
+        "vocals_preserved": 1,
+        "vocals_suppressed": 10,
+        "accuracy": 0.08333333333333333,
+        "instrumental_recall": 0.0,
+        "vocal_suppression_rate": 0.9090909090909091
+      }
+    },
+    "musicnn_original": {
+      "historical": {
+        "instrumentals_detected": 92,
+        "instrumentals_retained": 8,
+        "vocals_preserved": 100,
+        "vocals_suppressed": 0,
+        "accuracy": 0.96,
+        "instrumental_recall": 0.92,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_primary": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 8,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_extended": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 11,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      }
+    },
+    "vggish_stem": {
+      "historical": {
+        "instrumentals_detected": 94,
+        "instrumentals_retained": 6,
+        "vocals_preserved": 100,
+        "vocals_suppressed": 0,
+        "accuracy": 0.97,
+        "instrumental_recall": 0.94,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_primary": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 6,
+        "vocals_suppressed": 2,
+        "accuracy": 0.7777777777777778,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.25
+      },
+      "modern_extended": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 9,
+        "vocals_suppressed": 2,
+        "accuracy": 0.8333333333333334,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.18181818181818182
+      }
+    },
+    "detector_union": {
+      "historical": {
+        "instrumentals_detected": 99,
+        "instrumentals_retained": 1,
+        "vocals_preserved": 100,
+        "vocals_suppressed": 0,
+        "accuracy": 0.995,
+        "instrumental_recall": 0.99,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_primary": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 6,
+        "vocals_suppressed": 2,
+        "accuracy": 0.7777777777777778,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.25
+      },
+      "modern_extended": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 9,
+        "vocals_suppressed": 2,
+        "accuracy": 0.8333333333333334,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.18181818181818182
+      }
+    },
+    "detector_intersection": {
+      "historical": {
+        "instrumentals_detected": 87,
+        "instrumentals_retained": 13,
+        "vocals_preserved": 100,
+        "vocals_suppressed": 0,
+        "accuracy": 0.935,
+        "instrumental_recall": 0.87,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_primary": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 8,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_extended": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 11,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      }
+    },
+    "branch_local_pitch_validity": {
+      "historical": {
+        "instrumentals_detected": 95,
+        "instrumentals_retained": 5,
+        "vocals_preserved": 99,
+        "vocals_suppressed": 1,
+        "accuracy": 0.97,
+        "instrumental_recall": 0.95,
+        "vocal_suppression_rate": 0.01
+      },
+      "modern_primary": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 1,
+        "vocals_suppressed": 7,
+        "accuracy": 0.2222222222222222,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.875
+      },
+      "modern_extended": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 1,
+        "vocals_suppressed": 10,
+        "accuracy": 0.16666666666666666,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.9090909090909091
+      }
+    },
+    "branch_local_with_yamnet_veto": {
+      "historical": {
+        "instrumentals_detected": 79,
+        "instrumentals_retained": 21,
+        "vocals_preserved": 100,
+        "vocals_suppressed": 0,
+        "accuracy": 0.895,
+        "instrumental_recall": 0.79,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_primary": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 7,
+        "vocals_suppressed": 1,
+        "accuracy": 0.8888888888888888,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.125
+      },
+      "modern_extended": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 10,
+        "vocals_suppressed": 1,
+        "accuracy": 0.9166666666666666,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.09090909090909091
+      }
+    },
+    "musicnn_or_repaired_acoustic": {
+      "historical": {
+        "instrumentals_detected": 98,
+        "instrumentals_retained": 2,
+        "vocals_preserved": 99,
+        "vocals_suppressed": 1,
+        "accuracy": 0.985,
+        "instrumental_recall": 0.98,
+        "vocal_suppression_rate": 0.01
+      },
+      "modern_primary": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 1,
+        "vocals_suppressed": 7,
+        "accuracy": 0.2222222222222222,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.875
+      },
+      "modern_extended": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 1,
+        "vocals_suppressed": 10,
+        "accuracy": 0.16666666666666666,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.9090909090909091
+      }
+    },
+    "musicnn_or_vggish_low_voice_coverage": {
+      "historical": {
+        "instrumentals_detected": 92,
+        "instrumentals_retained": 8,
+        "vocals_preserved": 100,
+        "vocals_suppressed": 0,
+        "accuracy": 0.96,
+        "instrumental_recall": 0.92,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_primary": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 8,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_extended": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 11,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      }
+    },
+    "musicnn_or_vggish_low_voice_maximum": {
+      "historical": {
+        "instrumentals_detected": 92,
+        "instrumentals_retained": 8,
+        "vocals_preserved": 100,
+        "vocals_suppressed": 0,
+        "accuracy": 0.96,
+        "instrumental_recall": 0.92,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_primary": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 8,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_extended": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 11,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      }
+    },
+    "musicnn_or_vggish_short_voice_run": {
+      "historical": {
+        "instrumentals_detected": 92,
+        "instrumentals_retained": 8,
+        "vocals_preserved": 100,
+        "vocals_suppressed": 0,
+        "accuracy": 0.96,
+        "instrumental_recall": 0.92,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_primary": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 8,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_extended": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 11,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      }
+    }
+  },
+  "exploratory_configurations": 8405,
+  "zero_observed_suppression_configurations": 6888,
+  "development_target_configurations": 708,
+  "top_safe_exploratory_candidates": [
+    {
+      "musicnn_margin_threshold": -0.17,
+      "vggish_margin_threshold": 0.0,
+      "musicnn_voice_coverage_veto": 0.01,
+      "historical": {
+        "instrumentals_detected": 98,
+        "instrumentals_retained": 2,
+        "vocals_preserved": 100,
+        "vocals_suppressed": 0,
+        "accuracy": 0.99,
+        "instrumental_recall": 0.98,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_primary": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 8,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_extended": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 11,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      }
+    },
+    {
+      "musicnn_margin_threshold": -0.17,
+      "vggish_margin_threshold": 0.0,
+      "musicnn_voice_coverage_veto": 0.05,
+      "historical": {
+        "instrumentals_detected": 98,
+        "instrumentals_retained": 2,
+        "vocals_preserved": 100,
+        "vocals_suppressed": 0,
+        "accuracy": 0.99,
+        "instrumental_recall": 0.98,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_primary": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 8,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_extended": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 11,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      }
+    },
+    {
+      "musicnn_margin_threshold": -0.17,
+      "vggish_margin_threshold": 0.0,
+      "musicnn_voice_coverage_veto": 0.1,
+      "historical": {
+        "instrumentals_detected": 98,
+        "instrumentals_retained": 2,
+        "vocals_preserved": 100,
+        "vocals_suppressed": 0,
+        "accuracy": 0.99,
+        "instrumental_recall": 0.98,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_primary": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 8,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_extended": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 11,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      }
+    },
+    {
+      "musicnn_margin_threshold": -0.17,
+      "vggish_margin_threshold": 0.0,
+      "musicnn_voice_coverage_veto": 0.2,
+      "historical": {
+        "instrumentals_detected": 98,
+        "instrumentals_retained": 2,
+        "vocals_preserved": 100,
+        "vocals_suppressed": 0,
+        "accuracy": 0.99,
+        "instrumental_recall": 0.98,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_primary": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 8,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_extended": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 11,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      }
+    },
+    {
+      "musicnn_margin_threshold": -0.18,
+      "vggish_margin_threshold": 0.0,
+      "musicnn_voice_coverage_veto": 0.01,
+      "historical": {
+        "instrumentals_detected": 98,
+        "instrumentals_retained": 2,
+        "vocals_preserved": 100,
+        "vocals_suppressed": 0,
+        "accuracy": 0.99,
+        "instrumental_recall": 0.98,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_primary": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 8,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_extended": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 11,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      }
+    },
+    {
+      "musicnn_margin_threshold": -0.18,
+      "vggish_margin_threshold": 0.0,
+      "musicnn_voice_coverage_veto": 0.05,
+      "historical": {
+        "instrumentals_detected": 98,
+        "instrumentals_retained": 2,
+        "vocals_preserved": 100,
+        "vocals_suppressed": 0,
+        "accuracy": 0.99,
+        "instrumental_recall": 0.98,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_primary": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 8,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_extended": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 11,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      }
+    },
+    {
+      "musicnn_margin_threshold": -0.18,
+      "vggish_margin_threshold": 0.0,
+      "musicnn_voice_coverage_veto": 0.1,
+      "historical": {
+        "instrumentals_detected": 98,
+        "instrumentals_retained": 2,
+        "vocals_preserved": 100,
+        "vocals_suppressed": 0,
+        "accuracy": 0.99,
+        "instrumental_recall": 0.98,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_primary": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 8,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_extended": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 11,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      }
+    },
+    {
+      "musicnn_margin_threshold": -0.18,
+      "vggish_margin_threshold": 0.0,
+      "musicnn_voice_coverage_veto": 0.2,
+      "historical": {
+        "instrumentals_detected": 98,
+        "instrumentals_retained": 2,
+        "vocals_preserved": 100,
+        "vocals_suppressed": 0,
+        "accuracy": 0.99,
+        "instrumental_recall": 0.98,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_primary": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 8,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_extended": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 11,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      }
+    },
+    {
+      "musicnn_margin_threshold": -0.17,
+      "vggish_margin_threshold": -0.01,
+      "musicnn_voice_coverage_veto": 0.01,
+      "historical": {
+        "instrumentals_detected": 98,
+        "instrumentals_retained": 2,
+        "vocals_preserved": 100,
+        "vocals_suppressed": 0,
+        "accuracy": 0.99,
+        "instrumental_recall": 0.98,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_primary": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 8,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_extended": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 11,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      }
+    },
+    {
+      "musicnn_margin_threshold": -0.17,
+      "vggish_margin_threshold": 0.01,
+      "musicnn_voice_coverage_veto": 0.01,
+      "historical": {
+        "instrumentals_detected": 98,
+        "instrumentals_retained": 2,
+        "vocals_preserved": 100,
+        "vocals_suppressed": 0,
+        "accuracy": 0.99,
+        "instrumental_recall": 0.98,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_primary": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 8,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      },
+      "modern_extended": {
+        "instrumentals_detected": 1,
+        "instrumentals_retained": 0,
+        "vocals_preserved": 11,
+        "vocals_suppressed": 0,
+        "accuracy": 1.0,
+        "instrumental_recall": 1.0,
+        "vocal_suppression_rate": 0.0
+      }
+    }
+  ],
+  "full_local_sweep_sha256": "58e60e47c60cee71512ee8746b903ea343c9ebba1dc867b8dd1223b395a9a7cd",
+  "threshold_selection_finalized": false,
+  "development_data_only": true,
+  "fresh_holdout_required": true,
+  "modern_instrumental_reference_count": 1,
+  "window_run_measured_in_windows_not_seconds": true,
+  "new_inference_performed": false,
+  "individual_predictions_exported": false,
+  "models_deleted": 0,
+  "external_drives_modified": false,
+  "production_certified": false
+}
