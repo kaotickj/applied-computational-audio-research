@@ -3,7 +3,7 @@
 Canonical source: private kaotickj/applied-computational-audio-research (1472274998), main.
 Destination: kaotickj/applied-computational-audio (1472956382), main.
 Original publisher merged in PR #2; offline tests passed at run 45795383906.
-Authorization-gate extension: pending integration and qualification. No actual release authorized.
+Authorization-gate extension merged in PR #6 at 15b98f0d9c28b6eea679389f9c88a329f3312c0d; Actions run 45800858109 qualification passed, release skipped; merged tree matches tested tree. Credential isolation, live private synthetic qualification, receipt ingestion and real-release enablement remain pending. No actual release authorized.
 Live transfers are deliberately restricted to owner-approved private synthetic qualification until a separate reviewed change enables real transfers.
 
 ## Release procedure
