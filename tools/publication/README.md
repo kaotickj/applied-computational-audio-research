@@ -29,3 +29,9 @@ Application and private academic legs remain mandatory. Track public disposition
 ## Qualification
 
 Offline unit tests run without credentials on pull requests and manual dispatch. The new gate requires negative tests for missing or changed record, wrong owner/source/destination, incomplete rights/audit, invalid license scope and real-transfer blocking. A private synthetic live transfer and verified receipt, secure credential isolation and coordinator integration remain prerequisites to enabling real releases.
+
+## Local qualification checkpoint — 2026-11-26
+
+See CREDENTIAL_ISOLATION.md. Repository-wide secret access has been removed from the workflow; publish=true now fails closed until an isolated owner execution boundary is qualified. No destination credential is installed. The formal publisher retains its owner-dispatch and separate approved-record gates. `preflight.py` checks exact committed synthetic bytes and reports pending approval without forging a GitHub event; its report is not a schema-2 publication receipt.
+
+Research Sync now has explicit coordinator-only schema-2 artifact verification/archive intake and legacy-compatible accounting, as documented in ../research-sync/README.md. No real run receipt or live transfer is claimed by offline tests.

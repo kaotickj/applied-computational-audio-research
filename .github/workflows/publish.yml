@@ -80,18 +80,11 @@ jobs:
           EXPECTED_DESTINATION: ${{ inputs.expected_destination }}
         run: |
           python3 tools/publication/publish.py --source "$SOURCE_COMMIT" --release "$RELEASE_ID" --manifest-sha256 "$MANIFEST_SHA256" --authorization-commit "$AUTHORIZATION_COMMIT" --authorization-sha256 "$AUTHORIZATION_SHA256" --expected-destination "$EXPECTED_DESTINATION" --receipt "$RUNNER_TEMP/publication-receipt.json"
-      - name: Publish approved content only
+      - name: Block live transfer until isolated owner execution is qualified
         if: inputs.publish == true
-        env:
-          PUBLICATION_TOKEN: ${{ secrets.PUBLICATION_TOKEN }}
-          SOURCE_COMMIT: ${{ inputs.source_commit }}
-          RELEASE_ID: ${{ inputs.release_id }}
-          MANIFEST_SHA256: ${{ inputs.manifest_sha256 }}
-          AUTHORIZATION_COMMIT: ${{ inputs.authorization_commit }}
-          AUTHORIZATION_SHA256: ${{ inputs.authorization_sha256 }}
-          EXPECTED_DESTINATION: ${{ inputs.expected_destination }}
         run: |
-          python3 tools/publication/publish.py --source "$SOURCE_COMMIT" --release "$RELEASE_ID" --manifest-sha256 "$MANIFEST_SHA256" --authorization-commit "$AUTHORIZATION_COMMIT" --authorization-sha256 "$AUTHORIZATION_SHA256" --expected-destination "$EXPECTED_DESTINATION" --publish --receipt "$RUNNER_TEMP/publication-receipt.json"
+          echo 'Live transfer blocked: isolated owner credential boundary is not qualified.' >&2
+          exit 1
       - name: Preserve private receipt
         if: success()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

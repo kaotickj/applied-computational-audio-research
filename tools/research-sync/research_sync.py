@@ -254,9 +254,10 @@ def main():
   print('Refuse root execution',file=sys.stderr);return 1
  ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--config',default=str(Path(os.environ.get('XDG_CONFIG_HOME',str(Path.home()/'.config')))/'plague-research-sync/config.toml'))
  sub=ap.add_subparsers(dest='cmd',required=True)
- for name in ('status','submit','validate','run','verify','retry','doctor','report','quarantine','poll','remote-status'):
+ for name in ('status','submit','validate','run','verify','retry','doctor','report','quarantine','poll','remote-status','publication-intake','accounting'):
   p=sub.add_parser(name)
   if name=='submit':p.add_argument('package')
+  if name=='publication-intake':p.add_argument('receipt')
   if name=='run':
    p.add_argument('--dry-run',action='store_true')
    p.add_argument('--remote',action='store_true')
@@ -266,7 +267,13 @@ def main():
   ap.error('--remote changes the intake queue; incompatible with --dry-run')
  try:
   s=Sync(args.config)
-  if args.cmd=='submit':result=s.submit(args.package)
+  if args.cmd=='publication-intake':
+   import publication_receipts as pr
+   result=pr.ingest(s,args.receipt)
+  elif args.cmd=='accounting':
+   import publication_receipts as pr
+   result=pr.accounting(s)
+  elif args.cmd=='submit':result=s.submit(args.package)
   elif args.cmd=='run':
    if args.remote:
     import distributed_intake as di

@@ -29,6 +29,6 @@ Automated workers are accountable through their human or organizational operator
 
 ## Release boundary
 
-Every meaningful milestone records application, academic and publication dispositions. Default withholding is compliant. Only owner-approved exact materials may cross the publication boundary. The current publisher is merged and offline-tested, not live-qualified; its transfer manifest does not automatically enforce the full authorization record. No automatic mirror, no public findings, no visibility change or license activation from policy adoption alone. Distinguish private staging, publication, independent validation and production approval.
+Every meaningful milestone records application, academic and publication dispositions. Default withholding is compliant. Only owner-approved exact materials may cross the publication boundary. The current publisher is merged and offline-tested, not live-qualified; its merged authorization gate binds the transfer manifest to a separate later owner approval record, but cannot establish the truth of attestations. No automatic mirror, no public findings, no visibility change or license activation from policy adoption alone. Distinguish private staging, publication, independent validation and production approval.
 
 No new experiment, resource purchase, worker enrollment, external transfer or publication is authorized by this reconciliation.

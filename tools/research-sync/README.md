@@ -27,3 +27,11 @@ The service does not watch arbitrary application directories or infer scientific
 ## Validation
 
 Run `timeout -k 5 180 python3 -m unittest discover -s tools/research-sync -p 'test_*.py' -v`. Tests use temporary local bare repositories and synthetic evidence. GitHub identity responses are mocked only inside tests; production has no test destination override. Live integration requires actual private identity, auth, branch and remote verification.
+
+## Publication receipts and three-leg reporting (2026-11-26)
+
+`research-sync accounting` reads every legacy job without changing its manifest or state and shows academic/application legs plus the default withheld publication disposition. A synthetic test never makes a research job published.
+
+`research-sync publication-intake /absolute/path/publication-receipt.json` runs under the existing process lock. It accepts only exact schema-2 private synthetic dry-run/transfer receipts, verifies source ancestry and authorization, owner-dispatched successful canonical workflow provenance, exact GitHub artifact bytes, and destination identity/bytes for transfers. Untrusted local JSON alone is insufficient. Expired or missing artifacts block intake; no unverifiable receipt is certified. Archive receipts promptly.
+
+An additive SQLite publication_receipts table records run identity and content digest; legacy jobs and schema-1 submissions remain unchanged. Exact byte archives live in private publication-receipts/. Run/attempt conflicts fail closed; exact retries deduplicate. An archive written before a database interruption can be reverified on retry; a missing archive backed by an existing verified database record can be restored from the same exact receipt. Altered archives are rejected. No automatic download, release, job rerun or new publication status is inferred. Local owner-run receipts will require separately qualified authenticated provenance; they are not accepted as GitHub artifacts.
