@@ -1,0 +1,90 @@
+name: Controlled public research release
+on:
+  pull_request:
+    paths:
+      - 'tools/publication/**'
+      - '.github/workflows/publish.yml'
+  workflow_dispatch:
+    inputs:
+      source_commit:
+        description: Exact private main commit SHA
+        required: true
+        type: string
+      release_id:
+        description: Approved publication manifest identifier
+        required: true
+        type: string
+      manifest_sha256:
+        description: Owner-reviewed manifest SHA-256
+        required: true
+        type: string
+      expected_destination:
+        description: Exact destination main HEAD SHA
+        required: true
+        type: string
+      publish:
+        description: Authorize transfer of the exact reviewed files (false = dry run)
+        required: true
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: controlled-publication-${{ github.repository_id }}
+  cancel-in-progress: false
+
+jobs:
+  qualification:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Offline unit tests
+        run: python3 -m unittest discover -s tools/publication -v
+
+  release:
+    needs: qualification
+    if: >-
+      github.event_name == 'workflow_dispatch' &&
+      github.repository_id == '1472274998' &&
+      github.ref == 'refs/heads/main' &&
+      github.actor_id == '58899228' &&
+      github.actor == 'kaotickj' &&
+      github.triggering_actor == 'kaotickj'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Validate exact approved content (no destination credential)
+        env:
+          SOURCE_COMMIT: ${{ inputs.source_commit }}
+          RELEASE_ID: ${{ inputs.release_id }}
+          MANIFEST_SHA256: ${{ inputs.manifest_sha256 }}
+          EXPECTED_DESTINATION: ${{ inputs.expected_destination }}
+        run: |
+          python3 tools/publication/publish.py --source "$SOURCE_COMMIT" --release "$RELEASE_ID" --manifest-sha256 "$MANIFEST_SHA256" --expected-destination "$EXPECTED_DESTINATION" --receipt "$RUNNER_TEMP/publication-receipt.json"
+      - name: Publish approved content only
+        if: inputs.publish == true
+        env:
+          PUBLICATION_TOKEN: ${{ secrets.PUBLICATION_TOKEN }}
+          SOURCE_COMMIT: ${{ inputs.source_commit }}
+          RELEASE_ID: ${{ inputs.release_id }}
+          MANIFEST_SHA256: ${{ inputs.manifest_sha256 }}
+          EXPECTED_DESTINATION: ${{ inputs.expected_destination }}
+        run: |
+          python3 tools/publication/publish.py --source "$SOURCE_COMMIT" --release "$RELEASE_ID" --manifest-sha256 "$MANIFEST_SHA256" --expected-destination "$EXPECTED_DESTINATION" --publish --receipt "$RUNNER_TEMP/publication-receipt.json"
+      - name: Preserve private receipt
+        if: success()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: publication-receipt-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/publication-receipt.json
+          if-no-files-found: error
+          retention-days: 30
