@@ -1,75 +1,31 @@
 # Controlled publication
 
-Status: merged into canonical main (PR #2, merge ef66c2160f333329af936cb62551a907debb7704). Offline qualification succeeded on tested head 4616b4b209f149ffab0fd4b1021bb7bd7e7a9e7e, Actions run 45795383906; release job skipped. Live transfer qualification, scoped credential verification and receipt ingestion remain pending. No public release authorized.
-Canonical source: private kaotickj/applied-computational-audio-research (1472274998).
+Canonical source: private kaotickj/applied-computational-audio-research (1472274998), main.
 Destination: kaotickj/applied-computational-audio (1472956382), main.
-The owner must separately authorize each release. Neither creating this workflow nor
-adding a file to public-release/ authorizes disclosure. No automatic mirror, no
-private history, no automatic deletion, no application changes, and no license activation.
+Original publisher merged in PR #2; offline tests passed at run 45795383906.
+Authorization-gate extension: pending integration and qualification. No actual release authorized.
+Live transfers are deliberately restricted to owner-approved private synthetic qualification until a separate reviewed change enables real transfers.
 
 ## Release procedure
 
-1. Prepare only disclosure-reviewed UTF-8 text under public-release/. The initial
-   allowlist is root documentation (README.md, LICENSE, CONTRIBUTING.md,
-   RESEARCH_AGREEMENT.md, PUBLICATION_POLICY.md, ROADMAP.md, CITATION.cff, NOTICE)
-   and Markdown under methodology/ or publications/. No executable files, workflows,
-   symlinks, submodules, datasets, raw audio, private handoff, or submission directories.
-   A future broader allowlist requires separate review.
-2. Audit the exact contents, including unpublished findings, consent, third-party rights,
-   license and owner release approval. Automated scanning is limited defense in depth,
-   not a substitute for human review. Do not put confidential identifiers or hashes
-   in public-facing documents unless approved.
-3. Create publication-manifests/<release-id>.json with schema 1, release_id,
-   destination_repository, destination_id, destination_visibility and files (each
-   containing path relative to public-release/ and SHA-256 of exact bytes).
-   The example in this directory is not a release manifest. Compute actual hashes
-   with sha256sum. Commit staged material and manifest through the coordinator's
-   authorized maintenance process; do not bypass the single-writer rule.
-4. Owner reviews the exact source commit and manifest hash, checks current destination
-   main HEAD and visibility. The owner manually dispatches on canonical main using
-   the exact values. A dry run (publish=false) validates without a destination token.
-   It does not check remote destination identity or write anything there.
-5. After successful dry run, owner dispatches publish=true with identical values if
-   still approved. Owner ID and triggering actor are checked. A fine-grained PAT
-   or equivalent supported credential with Contents read/write on ONLY the
-   destination repository is required as private source Actions secret PUBLICATION_TOKEN.
-   Do not share the token in chat, commit it, or expose it in workflow output.
-   No source write permission is required. Initial destination must be private until
-   separate owner disclosure audit and visibility authorization.
-6. Publisher verifies destination identity, visibility and exact expected HEAD;
-   builds an atomic Git tree/commit with only the listed files, uses non-force ref
-   update and verifies destination bytes. Existing unrelated files are preserved.
-   A repeated release with unchanged contents is a verified no-op if the expected
-   HEAD matches. There is no deletion or rollback mechanism.
-7. Download the private Actions receipt and archive it via the authorized research
-   coordinator, recording source revision, manifest digest, destination commit,
-   status and related milestone. Receipts expire after 30 days unless preserved.
-   No direct write to private main from the workflow. Until receipt integration
-   is verified, public-leg recordkeeping is pending. On failure, inspect destination
-   before retrying: an API failure after a ref update can leave a completed transfer
-   without a successful receipt.
+1. Prepare reviewed UTF-8 text under public-release/. The current allowlist is README.md, LICENSE, CONTRIBUTING.md, RESEARCH_AGREEMENT.md, PUBLICATION_POLICY.md, ROADMAP.md, CITATION.cff, NOTICE and Markdown under methodology/ or publications/. No executable files, workflows, symlinks, submodules, datasets, raw audio, private handoff or submission directories.
+2. Prepare schema-1 publication-manifests/<release-id>.json with exact per-file SHA-256, destination identity and visibility. Commit through the coordinator; record the resulting exact source commit. Review actual staged contents and applicable rights. Automated scanning is defense in depth only.
+3. After source commit exists, prepare publication-authorizations/<release-id>.json using authorization schema 1 (see authorization-record-template.md and example-authorization.json). Include the exact source SHA, manifest SHA-256, destination HEAD/visibility, purpose, file-level rights and approved scope, audit evidence references, limitations and owner approval evidence. Do not embed the authorization commit's own hash in the record. Commit the record separately through the coordinator on main. The source commit must be an ancestor of that authorization commit; both must belong to checked-out main history. The record is private; never copy it to the destination.
+4. Owner reviews the complete record and exact bytes, verifies source privacy and destination identity, visibility and HEAD. Compute SHA-256 of the record and manifest using sha256sum. Manually dispatch on canonical main with source_commit, release_id, manifest_sha256, authorization_commit, authorization_sha256, expected_destination and publish=false. A dry run uses no destination token and performs no remote write. Dispatch owner identity and event source privacy are checked; an editable approval field alone is not authorization.
+5. After successful dry run, owner may authorize ONLY a private synthetic transfer by dispatching publish=true with the same exact values. Real private staging and public release are blocked in code pending qualification. The synthetic transfer must contain exactly one reserved path, methodology/publication-qualification.md, with the exact UTF-8 bytes of SYNTHETIC_TEXT in publish.py. A different file, extra file, or pre-existing nonidentical fixture is blocked; do not use real research or replace README.md. A scoped destination credential is required; do not configure a repository-wide secret before credential isolation is reviewed. The existing workflow reads PUBLICATION_TOKEN; isolate this credential in a trusted owner-controlled execution environment before enabling it. Never share tokens in chat, source, logs or worker environments. No source write permission is needed.
+6. Publisher verifies destination identity, visibility and expected HEAD; writes only approved regular files atomically via Git objects and a non-force ref update; verifies destination bytes. No automatic deletes or rollback. On failure inspect remote before retry. Source event privacy is checked at dispatch, not continuously; owner must ensure repository remains private.
+7. Archive schema-2 private receipt (source and authorization commits and digests, purpose, destination commit, status, files) via coordinator before 30-day artifact expiry. Synthetic transfer uses synthetic_transfer_verified, not published_verified. No receipt importer deployed yet.
+
+## Authorization boundaries
+
+Both record and manifest must pass strict validation before any destination operation. Per-file rights must cover exactly the manifest, including hashes. Audit items require documented evidence references or applicable reason; critical rights, attribution, disclosure, licensing and destination-history checks require reviewed status. Structural validation cannot establish the truth of an attestation, rights ownership, consent, scientific results or audit quality. Owner review of evidence and manual dispatch remain essential. No approval is inferred from a branch, record, dry run or private transfer.
+
+The owner must separately authorize any public release and any visibility change. This workflow cannot change visibility, copy private history, automatically mirror files, or activate blanket licensing. Do not use untrusted workflows with publication credentials. Server-side enforcement and credential isolation remain separate pending tasks.
 
 ## Synchronization
 
-Application leg and private academic leg remain mandatory per SYNCHRONIZATION.md.
-Each milestone must account for a public-leg disposition: withheld_pending_authorization,
-approved_pending_publication, published_verified, or blocked (with reason).
-Only explicitly approved release content moves through this publication mechanism.
-Withholding findings is valid compliance; private sync does not trigger publication.
-The coordinator retains ownership of handoff.md and CHANGELOG.md. Automatic receipt import and server-side protection remain pending. A dry run or private-to-private staging is not public release; record it separately and preserve withheld_pending_authorization until public disclosure is approved.
+Application and private academic legs remain mandatory. Track public disposition withheld_pending_authorization, approved_pending_publication, published_verified or blocked under SYNCHRONIZATION.md. Private staging and synthetic tests are not public release. The coordinator owns handoff.md, CHANGELOG.md and receipt archival. Automatic schema-2 receipt ingestion and real-publication qualification remain pending.
 
-## Qualification and security boundaries
+## Qualification
 
-PR qualification runs standard-library unit tests with a read-only token and no
-publication credential. Manual dispatch on main runs the tests again before validation.
-No live writes until owner approval and a scoped credential are supplied. A private
-synthetic end-to-end release and receipt archival are required before any public release.
-Owner approval is bound to the exact manifest digest and source SHA by the manual dispatch,
-not a mutable approval boolean in the manifest. This relies on trusted main workflow code,
-owner account security, repository Actions permissions and destination credential scope.
-GitHub repository administrators can change those controls. Restrict workflow edits and
-secret access; do not run untrusted workflows with the publication secret.
-
-## Policy-complete release authorization (required before any real release)
-
-The current schema-1 transfer manifest validates exact bytes and destination; it does not encode every field required by PUBLICATION_POLICY.md sections 4 and 11. Preserve an additional private authorization record linked by release ID, exact source commit and manifest SHA-256. Use tools/publication/authorization-record-template.md; record owner approval of scope, license version, rights holders, contributor permissions, third-party obligations, data restrictions, destination, limitations, audit and evidence revisions. Do not add fields to schema 1 until a qualified migration. The owner must verify the authorization record and exact manifest before dispatch; the current workflow does not enforce the companion record automatically. Automated binding, audit and negative tests are required before real public release. No scientific or public release may bypass the policy gate simply because a technical dry run succeeds.
+Offline unit tests run without credentials on pull requests and manual dispatch. The new gate requires negative tests for missing or changed record, wrong owner/source/destination, incomplete rights/audit, invalid license scope and real-transfer blocking. A private synthetic live transfer and verified receipt, secure credential isolation and coordinator integration remain prerequisites to enabling real releases.

@@ -18,12 +18,20 @@ on:
         description: Owner-reviewed manifest SHA-256
         required: true
         type: string
+      authorization_commit:
+        description: Exact later private main authorization commit SHA
+        required: true
+        type: string
+      authorization_sha256:
+        description: Owner-reviewed authorization record SHA-256
+        required: true
+        type: string
       expected_destination:
         description: Exact destination main HEAD SHA
         required: true
         type: string
       publish:
-        description: Authorize transfer of the exact reviewed files (false = dry run)
+        description: Authorize private synthetic qualification transfer (false = dry run)
         required: true
         default: false
         type: boolean
@@ -67,9 +75,11 @@ jobs:
           SOURCE_COMMIT: ${{ inputs.source_commit }}
           RELEASE_ID: ${{ inputs.release_id }}
           MANIFEST_SHA256: ${{ inputs.manifest_sha256 }}
+          AUTHORIZATION_COMMIT: ${{ inputs.authorization_commit }}
+          AUTHORIZATION_SHA256: ${{ inputs.authorization_sha256 }}
           EXPECTED_DESTINATION: ${{ inputs.expected_destination }}
         run: |
-          python3 tools/publication/publish.py --source "$SOURCE_COMMIT" --release "$RELEASE_ID" --manifest-sha256 "$MANIFEST_SHA256" --expected-destination "$EXPECTED_DESTINATION" --receipt "$RUNNER_TEMP/publication-receipt.json"
+          python3 tools/publication/publish.py --source "$SOURCE_COMMIT" --release "$RELEASE_ID" --manifest-sha256 "$MANIFEST_SHA256" --authorization-commit "$AUTHORIZATION_COMMIT" --authorization-sha256 "$AUTHORIZATION_SHA256" --expected-destination "$EXPECTED_DESTINATION" --receipt "$RUNNER_TEMP/publication-receipt.json"
       - name: Publish approved content only
         if: inputs.publish == true
         env:
@@ -77,9 +87,11 @@ jobs:
           SOURCE_COMMIT: ${{ inputs.source_commit }}
           RELEASE_ID: ${{ inputs.release_id }}
           MANIFEST_SHA256: ${{ inputs.manifest_sha256 }}
+          AUTHORIZATION_COMMIT: ${{ inputs.authorization_commit }}
+          AUTHORIZATION_SHA256: ${{ inputs.authorization_sha256 }}
           EXPECTED_DESTINATION: ${{ inputs.expected_destination }}
         run: |
-          python3 tools/publication/publish.py --source "$SOURCE_COMMIT" --release "$RELEASE_ID" --manifest-sha256 "$MANIFEST_SHA256" --expected-destination "$EXPECTED_DESTINATION" --publish --receipt "$RUNNER_TEMP/publication-receipt.json"
+          python3 tools/publication/publish.py --source "$SOURCE_COMMIT" --release "$RELEASE_ID" --manifest-sha256 "$MANIFEST_SHA256" --authorization-commit "$AUTHORIZATION_COMMIT" --authorization-sha256 "$AUTHORIZATION_SHA256" --expected-destination "$EXPECTED_DESTINATION" --publish --receipt "$RUNNER_TEMP/publication-receipt.json"
       - name: Preserve private receipt
         if: success()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
