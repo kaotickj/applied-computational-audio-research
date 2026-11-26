@@ -1,0 +1,34 @@
+# Governance and operational authority
+
+Owner-authorized reconciliation of approved policies (2026-11-26). This document describes authority and operational boundaries; it grants no repository access, publication rights or new license permissions.
+
+## Authority and applicability
+
+- LICENSE (SRRL v1.0): applies to expressly designated Authorized Releases, not the entire repository or independent activities permitted by law.
+- RESEARCH_AGREEMENT.md: additional duties for authorized participants after affirmative acceptance. Record identity, scope, version, policy revisions, date and operator accountability. Material new obligations require appropriate notice and acceptance; no retroactive impairment of public rights.
+- CONTRIBUTING.md, PUBLICATION_POLICY.md, DATA_AVAILABILITY.md: scientific integrity, disclosure, contributor rights and evidence preservation within their applicable scope.
+- AGENTS.md, SYNCHRONIZATION.md, methodology/README.md and tools/research-sync/DISTRIBUTED.md: internal operating and reporting procedures. tools/publication/README.md governs the technical transfer process within the publication policy.
+- handoff.md and CHANGELOG.md: coordinator-owned verified status/history. The roadmap (issue #3) tracks unfinished tasks, not permissions or deployment evidence.
+
+Read applicable documents together; no operational document expands licensed rights, overrides third-party restrictions, bypasses owner approval or retroactively changes accepted obligations. Resolve genuine conflicts with the owner and obtain acceptance as necessary; pause the disputed action rather than assume authority. Scientific evidence takes precedence over preferred outcomes.
+
+## Repository roles and worker boundaries
+
+The canonical academic repository remains private. Application repositories are distinct. The separate publication destination is private until audited and explicitly authorized for launch. See SYNCHRONIZATION.md for verified identities. Legacy Broadcast Station is not a Handy development target.
+
+| Role | Authorized scope |
+|---|---|
+| Owner | Authorizes access, assignments/delegation, releases and visibility changes. |
+| Coordinator | Serialized integration, receipts, handoff/changelog and authorized assignment coordination; no independent publication authority. |
+| Trusted worker | Assigned investigations, scoped access, immutable research submissions; no main writes, publication credentials or unrestricted holdout access. |
+| Restricted/read-only worker | Sanitized task package and controlled return through trusted intake; no canonical write. |
+| Independent annotator | Blinded inputs and labeling instructions only; no predictions before labels freeze. |
+| Independent public researcher | Valid public SRRL permissions and reporting obligations, not internal participant duties absent separate acceptance. |
+
+Automated workers are accountable through their human or organizational operators. Assign unique task identifiers, defined scope, baseline/protocol, expected evidence, resource permissions and ownership; coordinate claims to avoid duplication. Pending implementation: provider onboarding, claim/lease queue, scoped credential provisioning, trusted intake helper, Local Chat registry, server-side enforcement, branch retention and acceptance tests. Until qualified, use existing authorized manual coordination and immutable submission path. Repository read access is not path-scoped.
+
+## Release boundary
+
+Every meaningful milestone records application, academic and publication dispositions. Default withholding is compliant. Only owner-approved exact materials may cross the publication boundary. The current publisher is merged and offline-tested, not live-qualified; its transfer manifest does not automatically enforce the full authorization record. No automatic mirror, no public findings, no visibility change or license activation from policy adoption alone. Distinguish private staging, publication, independent validation and production approval.
+
+No new experiment, resource purchase, worker enrollment, external transfer or publication is authorized by this reconciliation.
