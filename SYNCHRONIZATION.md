@@ -41,6 +41,8 @@ The integration coordinator is the designated writer
 to main. Agents submit evidence independently; the
 coordinator validates, queues, integrates and verifies it.
 
+The owner's ordinary development branch integration order does not apply to immutable `research-submit/` branches or override repository-specific reviewed/protected integration and release boundaries. The designated Research Sync coordinator validates and integrates their evidence without merging the submission branches. Never force-push, rewrite immutable records, or bypass the coordinator.
+
 The operational policy does not yet constitute
 server-enforced branch permissions.
 

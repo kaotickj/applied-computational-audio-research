@@ -151,6 +151,8 @@ The general minimum retention period in SRRL does not authorize deletion contrar
 
 Participants shall comply with documented hardware, software, resource and execution safeguards.
 
+**Owner-authorized revised local operating protocol (2026-11-27):** For the owner's local GPU, use the existing shared `/run/lock/gnb-ai-gpu.lock` to serialize competing GPU workloads. Temperature and utilization monitoring are optional informational telemetry only. Do not impose agent/application-level thermal cutoffs, pause/resume, throttling, missing-sensor gates, artificial GPU layer/offload or VRAM caps, or other artificial GPU performance restrictions. Leave native hardware, firmware and driver protections intact. Respect actual model/runtime compatibility and available resources. This is the owner-authorized revised operating protocol under RESEARCH_AGREEMENT.md section 10, effective 2026-11-27. The following original default is retained as historical agreement text and does not apply to this owner's local environment under the revised protocol. This notice exercises the existing revised-protocol exception; it does not change the license or other participation obligations.
+
 For the established local AMD research environment, unless an authorized revised protocol applies:
 
 - Independently poll thermal sensors every 250 milliseconds.

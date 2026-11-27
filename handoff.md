@@ -1,6 +1,6 @@
 # Research program handoff
 
-Updated 2026-11-27 (owner-directed lyrics research priority; prior governance and publication checkpoint retained below). This file is the authoritative research-program continuation record, not a substitute for the separate application handoffs.
+Updated 2026-11-27 (owner-directed lyrics sequence, GPU resource coordination and branch integration clarification; prior checkpoints retained below). This file is the authoritative research-program continuation record, not a substitute for the separate application handoffs.
 
 ## Identity and ownership
 
@@ -10,7 +10,7 @@ Broadcast Station source: https://github.com/kaotickj/plagues-broadcast-station-
 
 ## Scope
 
-Two established research tracks: speech synthesis and performance-preserving voice transformation (Voice Studio); music recognition, instrumental classification, hallucination mitigation and temporal alignment (Broadcast Station). Local Chat is an additional related private research workstream to be inventoried, as documented below. Proposed outputs: academic monograph, two focused manuscripts, machine-readable supplemental evidence and reproduction tools. Publication requires explicit approval and verified evidence.
+Two established research tracks: speech synthesis and performance-preserving voice transformation (Voice Studio); music recognition, instrumental classification, hallucination mitigation and temporal alignment (Broadcast Station). Local Chat is supporting infrastructure, not a separate scientific research track; earlier scope descriptions are historical. Proposed outputs: academic monograph, two focused manuscripts, machine-readable supplemental evidence and reproduction tools. Publication requires explicit approval and verified evidence.
 
 ## Research priority and acceptance target (owner direction, 2026-11-27)
 
@@ -22,14 +22,14 @@ Existing ordinary-English majority review (95.58% normalized accuracy, four unsu
 
 ### Goodneighbor Blues development checkpoint (2026-11-27)
 
-Owner sequence: use Goodneighbor Blues recordings to develop audio-only lyric inference and alignment first. Only after the Goodneighbor Blues work reaches the at-least-95% recognition target with zero acoustically unsupported insertions or hallucinations should the lyrics evaluation expand to public-domain recordings and locally stored modern music. Return to the deferred instrumental milestones afterward. Written lyrics may serve as provisional, isolated scoring references but must not be passed into recognition or treated as verified performed words without independent audio review.
+Owner sequence: Goodneighbor Blues audio-only lyrics recognition and word-level alignment first, achieving at least 95% normalized recognition accuracy (1 - WER) with zero hallucinations and zero inserted words; then previously downloaded public-domain recordings from the Library of Congress and other sources; then locally stored modern recordings in the owner's personal music collection. Defer remaining instrumental milestones until after the lyrics work. Keep written references isolated from inference and verify performed words independently; evaluate timing separately. Written lyrics may serve as provisional, isolated scoring references but must not be passed into recognition or treated as verified performed words without independent audio review.
 
 - Read-only local inventory found 339 MP3/WAV files in the Goodneighbor Blues music tree (199 MP3, 140 WAV), including alternate encodings and duplicates. Source MP3s in a selected title audit commonly carried lyric tags; no complete corpus-level tag or identity audit was claimed. The existing ordinary-English Experiment 26 source hashes matched nine local Payday Blues MP3s exactly. The checked local variants of several Fallout titles did not byte-match Experiment 26 input hashes; resolve source/input provenance before reusing those comparisons as a paired baseline.
 - Existing historical development results, not new inference: nine ordinary-English majority-review recordings scored 95.58% normalized accuracy with four reference-relative insertions; the one-song written-reference comparison scored 96.43% with one insertion. Experiment 27 flagged 232 of 1,722 saved word timings, including 192 nonpositive durations, without independent word-boundary truth. Experiment 28 withheld independent end-to-end accuracy and hallucination claims. These results do not satisfy the new target.
-- Current Handy development source read on the remote dev branch uses a 110°C junction stop and 0.5-second monitoring interval. The Broadcast Station research safety requirement is stop at 105°C or sensor failure with independent 0.25-second polling, pause at 95°C, resume at 85°C. Do not run a new GPU recognition job through that review worker until the guard is reconciled and tested. Local application checkout was 20 commits behind its remote dev branch at this inspection; it was not edited.
+- Historical source inspection: Handy dev used a 110°C junction stop and 0.5-second monitoring interval; local checkout was 20 commits behind remote dev and was not edited. The earlier proposal to add stricter thermal guards is superseded by the owner. For the owner's local GPU, use the existing shared `/run/lock/gnb-ai-gpu.lock` to serialize competing GPU workloads. Temperature and utilization monitoring are optional informational telemetry only. Do not impose agent/application-level thermal cutoffs, pause/resume, throttling, missing-sensor gates, artificial GPU layer/offload or VRAM caps, or other artificial GPU performance restrictions. Leave native hardware, firmware and driver protections intact. Respect actual model/runtime compatibility and available resources. This is the owner-authorized revised operating protocol under RESEARCH_AGREEMENT.md section 10, effective 2026-11-27. Existing restrictive code is not claimed removed or tested by this documentation update; coordinate with the local worker before changing application source.
 - This checkpoint performed no new model inference, protected-holdout access, reference adjudication, code change, application installation or production activation. Academic leg: owner-authorized handoff maintenance; application leg: no application change; publication: withheld pending authorization. Local master AGENTS.md was updated and its correction verified at SHA-256 `1b95412bfa3de38cf440b28811e98b1c0f9ffaf45e1a865aa920202bda2ce6a0`.
 
-**Next small step:** on the current Handy dev revision, reconcile the GPU safety guard and add focused tests for the 105°C stop, 0.25-second independent monitoring, 95°C pause, 85°C resume and sensor failure. Then take one Goodneighbor Blues audio-only recording through a provenance-checked inference and alignment comparison without reference leakage. Keep the subsequent steps separate and report each result before scaling up.
+**Next small step:** reconcile the current Handy development checkout and existing shared GPU lock; verify any existing application-imposed restrictions are removed or disabled under owner direction, without adding new thermal qualification gates. Then take one Goodneighbor Blues audio-only recording through a provenance-checked inference and alignment comparison without reference leakage. Keep steps small and report each before scaling up. The previously assigned thermal-guard qualification is superseded.
 
 ## Current research state
 
@@ -50,7 +50,13 @@ Voice Studio: earlier engine comparisons, Speak As listening evaluations, long-f
 
 ## Research environment (reported, verify before use)
 
-Debian 13; AMD Radeon RX 7600 XT; ROCm 7.1. Independent GPU safety thresholds: pause >=95 C, resume <=85 C, stop >=105 C or sensor failure; poll 250 ms. Respect the shared GPU lock; verify hardware and safeguards before inference. No new inference initiated by repository initialization.
+Debian 13; AMD Radeon RX 7600 XT; ROCm 7.1. For the owner's local GPU, use the existing shared `/run/lock/gnb-ai-gpu.lock` to serialize competing GPU workloads. Temperature and utilization monitoring are optional informational telemetry only. Do not impose agent/application-level thermal cutoffs, pause/resume, throttling, missing-sensor gates, artificial GPU layer/offload or VRAM caps, or other artificial GPU performance restrictions. Leave native hardware, firmware and driver protections intact. Respect actual model/runtime compatibility and available resources. This is the owner-authorized revised operating protocol under RESEARCH_AGREEMENT.md section 10, effective 2026-11-27. No new inference initiated by repository initialization.
+
+## Owner-directed continuity clarification (2026-11-27)
+
+The owner's ordinary development branch integration order does not apply to immutable `research-submit/` branches or override repository-specific reviewed/protected integration and release boundaries. The designated Research Sync coordinator validates and integrates their evidence without merging the submission branches. Never force-push, rewrite immutable records, or bypass the coordinator.
+
+The local central agent instructions file has been relocated; actual location is not verified remotely. Do not assume the old home-directory path is current or create a second master. The prior verified lyrics checkpoint was `2d631815dea01035ab68ecc61a0d843693dd3ac2`. This maintenance updates policy only; no local file edit, inference, application code change, production activation or publication is claimed. Application leg pending local worker reconciliation; publication withheld_pending_authorization.
 
 ## Maintenance
 
@@ -120,7 +126,9 @@ branches. Server-enforced write permissions and branch
 retention remain outstanding. The earlier historical
 research recovery backlog is a separate assignment.
 
-## Local Chat: related private research workstream (2026-11-25)
+## Local Chat: historical related-workstream scope (2026-11-25; superseded 2026-11-27)
+
+Current owner direction: Local Chat is supporting infrastructure, not a separate scientific research track. Preserve the following historical scope record; do not use it to authorize new work.
 
 By owner direction, include Plague's Local Chat in the research scope for relevant speech-to-text and text-to-speech work. Source repository: https://github.com/kaotickj/local-chat (GitHub ID 1466936854, private, default main; inspected source checkpoint cf337127ec24de7c6232a2f8f3fedaa155de83aa). Keep the application and its source private; do not publish or mirror private implementation details, conversations, recordings, credentials, settings, logs or model assets.
 

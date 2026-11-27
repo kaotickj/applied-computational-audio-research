@@ -60,3 +60,10 @@
 - Recorded retained/reverted/superseded inventory and launch prerequisites in supplementary-material/publication-qualification-20261126/ARCHITECTURE_INVENTORY.md. Scientific and application testing remain suspended; no visibility change or new findings.
 
 - Added explicit temporary architecture notices to AGENTS.md, SYNCHRONIZATION.md and PUBLICATION_POLICY.md; full policy rewrite remains pending owner review.
+
+## 2026-11-27 — owner-directed research operating policy clarification
+
+- Clarify lyrics sequence: Goodneighbor Blues first (>=95% normalized accuracy, zero hallucinations and insertions), downloaded public-domain recordings next, then local modern recordings; instrumental milestones deferred.
+- Replace agent-imposed local GPU restrictions with shared GPU admission lock and optional informational telemetry; native protections unchanged. Supersede thermal-guard qualification assignment. No application code or inference performed.
+- Clarify immutable Research Sync submission exception to ordinary branch integration; coordinator controls integration. Preserve existing license and agreement, using section 10's authorized revised-protocol exception.
+- Local Chat is supporting infrastructure. Local central agent instructions relocated; path and local edits not verified remotely. Academic maintenance awaits coordinator lock/integration; publication withheld_pending_authorization.
