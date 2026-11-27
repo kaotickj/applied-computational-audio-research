@@ -1,0 +1,174 @@
+{
+  "experiment": "35E-HISTORICAL-CATALOG-PREFLIGHT",
+  "revision": 1,
+  "scientific_status": "executed",
+  "application_source_commit": "55a8b75aff3df9676a16f5e4c2f5582e5dc47002",
+  "operator": "Owner-authorized ChatGPT worker, human review pending",
+  "ai_assistance": "AI-assisted design, implementation, analysis and reporting",
+  "publication_disposition": "withheld_pending_authorization",
+  "input_pool_sha256": "db363fc5ae5171aa9dcac7c416aa828be9e8861c62061b4c6a8d44a7dcca4d32",
+  "method": {
+    "deterministic_seed": "35E-catalog-v1",
+    "decades": [
+      1900,
+      1910,
+      1920
+    ],
+    "target_per_decade_per_class": 50,
+    "performer_cap": 2,
+    "genre_cap": 18,
+    "selection_uses_classifier_outputs": false
+  },
+  "catalog_eligibility": {
+    "instrumental": {
+      "considered": 1326,
+      "eligible_by_decade": {
+        "1900": 364,
+        "1910": 672,
+        "1920": 288
+      },
+      "excluded_by_reason": {
+        "incomplete_catalog_or_preview": 2
+      }
+    },
+    "vocal": {
+      "considered": 2809,
+      "eligible_by_decade": {
+        "1900": 750,
+        "1910": 1416,
+        "1920": 208
+      },
+      "excluded_by_reason": {
+        "incomplete_catalog_or_preview": 423,
+        "vocal_role_missing": 12
+      }
+    }
+  },
+  "catalog_shortlist": {
+    "instrumental": {
+      "1900": {
+        "selected": 50,
+        "cap_relaxation_possible": false,
+        "genres": {
+          "Opera": 6,
+          "Popular music": 18,
+          "Classical music": 15,
+          "Humorous songs": 1,
+          "Classical": 4,
+          "Ethnic music": 2,
+          "Musical theater": 1,
+          "Spanish (Mexico)": 1,
+          "Traditional/Country": 1,
+          "Religious": 1
+        },
+        "unique_primary_performers": 33
+      },
+      "1910": {
+        "selected": 50,
+        "cap_relaxation_possible": false,
+        "genres": {
+          "Popular music": 14,
+          "Ethnic characterizations": 1,
+          "Musical theater": 5,
+          "Opera": 4,
+          "Ethnic music": 5,
+          "Ragtime, jazz, and more": 6,
+          "Classical music": 6,
+          "Traditional/Country": 1,
+          "Classical": 6,
+          "Educational": 1,
+          "Religious": 1
+        },
+        "unique_primary_performers": 36
+      },
+      "1920": {
+        "selected": 50,
+        "cap_relaxation_possible": false,
+        "genres": {
+          "Ragtime, jazz, and more": 12,
+          "Popular music": 17,
+          "Musical theater": 6,
+          "Blues": 2,
+          "Polish": 1,
+          "Ethnic characterizations": 1,
+          "Ethnic music": 4,
+          "Traditional/Country": 1,
+          "Classical music": 4,
+          "Opera": 1,
+          "Educational": 1
+        },
+        "unique_primary_performers": 32
+      }
+    },
+    "vocal": {
+      "1900": {
+        "selected": 50,
+        "cap_relaxation_possible": false,
+        "genres": {
+          "Humorous songs": 9,
+          "Ethnic characterizations": 6,
+          "Popular music": 13,
+          "Religious": 5,
+          "Musical theater": 2,
+          "Opera": 5,
+          "Classical": 1,
+          "Classical music": 7,
+          "Spanish": 1,
+          "Ethnic music": 1
+        },
+        "unique_primary_performers": 38
+      },
+      "1910": {
+        "selected": 50,
+        "cap_relaxation_possible": false,
+        "genres": {
+          "Humorous songs": 10,
+          "Popular music": 15,
+          "Musical theater": 4,
+          "Opera": 5,
+          "Ethnic characterizations": 4,
+          "Classical music": 6,
+          "Religious": 3,
+          "Ethnic music": 1,
+          "Norwegian": 1,
+          "Polish": 1
+        },
+        "unique_primary_performers": 39
+      },
+      "1920": {
+        "selected": 50,
+        "cap_relaxation_possible": false,
+        "genres": {
+          "Humorous songs": 6,
+          "Blues": 2,
+          "Popular music": 18,
+          "Musical theater": 4,
+          "Religious": 7,
+          "Ethnic characterizations": 3,
+          "Ethnic music": 1,
+          "Educational": 1,
+          "Ragtime, jazz, and more": 1,
+          "Classical music": 5,
+          "Opera": 2
+        },
+        "unique_primary_performers": 34
+      }
+    }
+  },
+  "private_shortlist_rows": 300,
+  "private_shortlist_sha256": "2572fa480ecf52ecc7b3d48210f8e7e988437ce6eef8d6265f994fb1731ae6b0",
+  "audio_acquired": false,
+  "network_requests": 0,
+  "inference_performed": false,
+  "reference_ledger_frozen": false,
+  "limitations": [
+    "A National Jukebox Audio_type plus contributor role is one catalog's documentary evidence; another recording-specific source or adjudication is still required.",
+    "An archive checksum and catalog take ID have not been matched to a newly acquired local audio file.",
+    "The rights text credits catalog inclusion; it is not redistribution permission for audio.",
+    "Composition or recording groups across alternate catalog titles and model training overlap remain unresolved.",
+    "The 300 selected entries are a candidate shortlist, not the frozen historical half of a holdout."
+  ],
+  "next": "Corroborate the selected catalog records independently, verify acquisition rights and exact audio identities, resolve group overlap and freeze references before any classification.",
+  "wall_seconds": 0.1269676329975482,
+  "recorded_at": "2026-11-27T14:19:44.791437+00:00"
+}
