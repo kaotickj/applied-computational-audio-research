@@ -1,0 +1,168 @@
+{
+  "experiment": "GNB-EXPERIMENT-1D",
+  "execution_id": "experiment-1d-consensus-trf5aoua",
+  "method": "qwen-anchored grouped sequence alignment",
+  "normalization": "lowercase, punctuation removed, apostrophes retained",
+  "input_sha256": {
+    "qwen": "3fc51b93ed101dcd0a6850ae7d30e50fbaee0c2f6cab08a38f7044c34eb4a63a",
+    "cohere": "b5c327b7bbd68569744313ce5669ad523bcea09ea86bbf5dd610fd5f43566022",
+    "canary": "eba283aeed2de4db0882569765d9efec1355ef2b1ea6e014aea376f07dcb934d"
+  },
+  "word_counts": {
+    "qwen": 219,
+    "cohere": 218,
+    "canary": 211
+  },
+  "pairwise_comparisons": [
+    {
+      "models": [
+        "qwen",
+        "cohere"
+      ],
+      "word_counts": [
+        219,
+        218
+      ],
+      "edit_distance": 4,
+      "symmetric_similarity": 0.9817351598173516
+    },
+    {
+      "models": [
+        "qwen",
+        "canary"
+      ],
+      "word_counts": [
+        219,
+        211
+      ],
+      "edit_distance": 13,
+      "symmetric_similarity": 0.9406392694063928
+    },
+    {
+      "models": [
+        "cohere",
+        "canary"
+      ],
+      "word_counts": [
+        218,
+        211
+      ],
+      "edit_distance": 9,
+      "symmetric_similarity": 0.9587155963302753
+    }
+  ],
+  "consensus_word_count": 218,
+  "consensus_sha256": "d0ca78f000d3c3bf8863ecf1468e6c056e93610165f4bc7a44a2d3be1a8bf51f",
+  "disagreements_sha256": "2281052e16aeabb57565ba3554121a41929421a215d04d4718337cb49b10c9c2",
+  "disagreement_regions": 6,
+  "majority_resolved": 6,
+  "unresolved_regions": 0,
+  "regions_changed_from_primary": 3,
+  "primary_to_consensus_edit_distance": 4,
+  "region_summary": [
+    {
+      "start": 19,
+      "end": 20,
+      "candidate_lengths": {
+        "qwen": 1,
+        "cohere": 1,
+        "canary": 1
+      },
+      "votes": 2,
+      "decision": "majority",
+      "supporting_models": [
+        "qwen",
+        "cohere"
+      ]
+    },
+    {
+      "start": 63,
+      "end": 65,
+      "candidate_lengths": {
+        "qwen": 2,
+        "cohere": 1,
+        "canary": 1
+      },
+      "votes": 2,
+      "decision": "majority",
+      "supporting_models": [
+        "cohere",
+        "canary"
+      ]
+    },
+    {
+      "start": 73,
+      "end": 74,
+      "candidate_lengths": {
+        "qwen": 1,
+        "cohere": 1,
+        "canary": 1
+      },
+      "votes": 2,
+      "decision": "majority",
+      "supporting_models": [
+        "cohere",
+        "canary"
+      ]
+    },
+    {
+      "start": 83,
+      "end": 84,
+      "candidate_lengths": {
+        "qwen": 1,
+        "cohere": 1,
+        "canary": 1
+      },
+      "votes": 2,
+      "decision": "majority",
+      "supporting_models": [
+        "cohere",
+        "canary"
+      ]
+    },
+    {
+      "start": 97,
+      "end": 98,
+      "candidate_lengths": {
+        "qwen": 1,
+        "cohere": 1,
+        "canary": 1
+      },
+      "votes": 2,
+      "decision": "majority",
+      "supporting_models": [
+        "qwen",
+        "cohere"
+      ]
+    },
+    {
+      "start": 131,
+      "end": 138,
+      "candidate_lengths": {
+        "qwen": 7,
+        "cohere": 7,
+        "canary": 0
+      },
+      "votes": 2,
+      "decision": "majority",
+      "supporting_models": [
+        "qwen",
+        "cohere"
+      ]
+    }
+  ],
+  "reference_accessed": false,
+  "accuracy_status": "unscored",
+  "gpu_inference": false,
+  "publication": "withheld_pending_authorization",
+  "limitations": [
+    "Inter-model agreement is not recognition accuracy",
+    "Shared recognition errors remain possible",
+    "Heuristic alignment can be ambiguous in repeated lyrics",
+    "Compound-word tokenization differences are retained",
+    "Unresolved regions provisionally retain Qwen",
+    "No reference-based candidate selection",
+    "Full consensus and disagreement text retained locally",
+    "AI-assisted protocol and script"
+  ]
+}
