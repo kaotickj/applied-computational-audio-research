@@ -6,6 +6,8 @@
 
 Follow [RESEARCH_WORKFLOW.md](RESEARCH_WORKFLOW.md) for assignment registration, incremental evidence capture, coordinator verification and undocumented-work recovery.
 
+Every experimental runner must attach the durable report and print its exact verified academic integration commit and job key at the end of execution. Use the existing local Research Sync submit/run/receipt workflow where available; follow the mandatory end-of-run report attachment section in RESEARCH_WORKFLOW.md.
+
 Reporting is part of execution, not a separate assignment or end-of-session task. Never wait for an owner reminder. This applies to local, remote, delegated and owner-executed-script workflows.
 
 Before substantive work identify assignment, baseline, reporting destinations, synchronization route and outstanding reporting obligations. For every meaningful increment: establish scope; plan; execute; verify; preserve evidence; update applicable continuity records; submit and account for synchronization; establish the next actionable checkpoint. Do not advance dependent work with undocumented results.
