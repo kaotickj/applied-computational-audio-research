@@ -1,6 +1,6 @@
 # Research program handoff
 
-Updated 2026-11-26 (verified remote governance and publication infrastructure checkpoint). This file is the authoritative research-program continuation record, not a substitute for the separate application handoffs.
+Updated 2026-11-27 (owner-directed lyrics research priority; prior governance and publication checkpoint retained below). This file is the authoritative research-program continuation record, not a substitute for the separate application handoffs.
 
 ## Identity and ownership
 
@@ -11,6 +11,14 @@ Broadcast Station source: https://github.com/kaotickj/plagues-broadcast-station-
 ## Scope
 
 Two established research tracks: speech synthesis and performance-preserving voice transformation (Voice Studio); music recognition, instrumental classification, hallucination mitigation and temporal alignment (Broadcast Station). Local Chat is an additional related private research workstream to be inventoried, as documented below. Proposed outputs: academic monograph, two focused manuscripts, machine-readable supplemental evidence and reproduction tools. Publication requires explicit approval and verified evidence.
+
+## Research priority and acceptance target (owner direction, 2026-11-27)
+
+The owner rescinded the scientific-work pause. The Broadcast Station instrumental-versus-vocal detection result is satisfactory for the current direction; preserve its frozen protocols, results and outstanding validation tasks. Defer further instrumental milestone work, including independent holdout scoring and modern-music validation, and return to it after the lyrics objective below. This change of priority does not certify the instrumental feature for production or authorize publication.
+
+Prioritize direct inference of sung lyrics and word-level alignment when a recording has no embedded lyric metadata and no lyrics can be supplied to the recognizer. The research goal is at least **95% lyric recognition accuracy with zero hallucinations and zero inserted words** on independently evaluated audio. For comparable recognition reporting, use normalized `1 - WER >= 0.95` and report substitutions, deletions and insertions separately; `I = 0` is necessary but does not by itself rule out fabricated or acoustically unsupported substitutions or phrases. Judge unsupported content against independently verified *performed* words, not only a written lyric sheet. Evaluate timing against independent word-level references with a prespecified tolerance. Keep evaluation references and protected holdout labels out of recognition prompts, candidate selection and tuning; report failures as well as successes. Freeze the evaluation protocol before claiming the target is met.
+
+Existing ordinary-English majority review (95.58% normalized accuracy, four unsupported insertions) and the one-song written-reference comparison (96.43%, one insertion) are development evidence, **not** satisfaction of the zero-insertion goal. Continue the research, application and private synchronization requirements in this handoff. Production and publication gates remain separate and closed.
 
 ## Current research state
 
@@ -170,7 +178,7 @@ The temporary architecture notice in AGENTS.md, SYNCHRONIZATION.md and PUBLICATI
 
 ## Disclosure audit and isolated sanitization checkpoint - 2026-11-26
 
-**Current gate:** research and application tests remain suspended. No public release, visibility change, production migration, history replacement or new inference is authorized. Single canonical research repository remains the intended architecture; the former separate destination remains private and unchanged. This checkpoint supersedes earlier publication qualification directions. Academic leg: maintenance branch pending coordinator integration; application leg: not applicable (no application changes); publication disposition: withheld_pending_authorization.
+**Gate at the 2026-11-26 checkpoint (superseded for scientific work on 2026-11-27):** research and application tests remained suspended. No public release, visibility change, production migration, history replacement or new inference was authorized at that checkpoint. Single canonical research repository remains the intended architecture; the former separate destination remains private and unchanged. This checkpoint supersedes earlier publication qualification directions. Academic leg: maintenance branch pending coordinator integration; application leg: not applicable (no application changes); publication disposition: withheld_pending_authorization.
 
 ### Verified audit baseline and reproducible local evidence
 
