@@ -39,6 +39,8 @@ protected blind predictions, unapproved labels,
 bulk audio, model weights or generated caches.
 
 Do not modify, force-push or reuse submission branches.
+
+The owner's ordinary development branch integration order does not apply to immutable `research-submit/` branches or override repository-specific reviewed/protected integration and release boundaries. The designated Research Sync coordinator validates and integrates their evidence without merging the submission branches. Never force-push, rewrite immutable records, or bypass the coordinator.
 Corrections require a new submission and, where
 applicable, a new immutable experiment revision.
 

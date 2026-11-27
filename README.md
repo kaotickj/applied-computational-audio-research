@@ -11,7 +11,7 @@ This private repository is the canonical academic record of research undertaken 
 - [Voice Studio](voice-studio/README.md): local speech synthesis, voice transformation, prosody, long-form generation and inference infrastructure.
 - [Broadcast Station](broadcast-station/README.md): music lyric recognition, multi-model review, hallucination mitigation, instrumental discrimination and temporal alignment.
 
-- Local Chat: related private conversational ASR, TTS and interaction research; evidence inventory and Research Sync registry extension pending.
+- Local Chat: private supporting infrastructure for research, development and usage conservation, not a separate scientific research track. Preserve earlier records; no new work is authorized by this scope clarification.
 
 The intended outputs are a comprehensive academic monograph and two focused research papers, subject to evidence audit, independent validation, literature review and author approval. No claim of novelty or peer review is made.
 

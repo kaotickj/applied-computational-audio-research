@@ -10,6 +10,12 @@ Broadcast Station application development belongs to `kaotickj/plagues-broadcast
 
 The canonical research repository remains private. The controlled publication destination is `kaotickj/applied-computational-audio` (ID 1472956382, main; private at verification). Local Chat is `kaotickj/local-chat` (ID 1466936854, private); its Research Sync registry support is pending. Do not expose Local Chat source, conversations, recordings, logs or settings. Verify identity, visibility, remote URL, branch and HEAD before every authorized write. Never make the canonical repository public, change visibility of the publication destination, publish material, deposit externally, submit manuscripts or disclose private application code without separate explicit owner authorization. SRRL v1.0 is adopted, but applies only to an Authorized Release under LICENSE and PUBLICATION_POLICY.md.
 
+## Current owner direction (2026-11-27)
+
+Goodneighbor Blues audio-only lyrics recognition and word-level alignment first, achieving at least 95% normalized recognition accuracy (1 - WER) with zero hallucinations and zero inserted words; then previously downloaded public-domain recordings from the Library of Congress and other sources; then locally stored modern recordings in the owner's personal music collection. Defer remaining instrumental milestones until after the lyrics work. Keep written references isolated from inference and verify performed words independently; evaluate timing separately.
+
+Local Chat is supporting infrastructure for research and development, not a separate scientific research track. Its earlier related-workstream references are historical; preserve existing evidence. The local master agent instructions have been relocated; consult the owner's verified current local path rather than assuming `~/AGENTS.md` is authoritative. No new master copy is authorized.
+
 ## Research integrity
 
 - Read root handoff.md and the applicable accepted policy revisions before work. Submit milestone summaries for the coordinator to update handoff.md and CHANGELOG.md; do not edit these shared files directly as a routine producer.
@@ -22,7 +28,7 @@ The canonical research repository remains private. The controlled publication de
 - Preserve scientific records, not regenerable bulk audio. Never delete inputs needed by active experiments or irreplaceable evidence without review and owner approval.
 - No secrets, private paths, voice samples without appropriate consent, or third-party restricted materials in publication packages.
 - Disclose material AI assistance; human author remains responsible for verification.
-- For the existing local AMD research environment, use independent thermal monitoring at 250 ms, pause at >=95 C, resume at <=85 C, terminate at >=105 C or sensor failure. Respect the shared GPU lock and verify hardware and safeguards before inference.
+- For the owner's local GPU, use the existing shared `/run/lock/gnb-ai-gpu.lock` to serialize competing GPU workloads. Temperature and utilization monitoring are optional informational telemetry only. Do not impose agent/application-level thermal cutoffs, pause/resume, throttling, missing-sensor gates, artificial GPU layer/offload or VRAM caps, or other artificial GPU performance restrictions. Leave native hardware, firmware and driver protections intact. Respect actual model/runtime compatibility and available resources. This is the owner-authorized revised operating protocol under RESEARCH_AGREEMENT.md section 10, effective 2026-11-27.
 
 ## Mandatory cross-repository synchronization
 
@@ -37,6 +43,8 @@ packages through unique research-submit/ branches.
 Do not write directly to main or overwrite shared
 handoff files. The local coordinator integrates evidence
 serially. A branch submission alone is not a verified sync.
+
+The owner's ordinary development branch integration order does not apply to immutable `research-submit/` branches or override repository-specific reviewed/protected integration and release boundaries. The designated Research Sync coordinator validates and integrates their evidence without merging the submission branches. Never force-push, rewrite immutable records, or bypass the coordinator.
 
 Never bypass scientific blinding or publication controls.
 Record academic, application and publication disposition, including explicit blockers. Use the currently deployed manifest schema until a new schema is qualified; record additional disposition in the milestone narrative or coordinator ledger in the interim.
