@@ -327,3 +327,7 @@ This policy may be revised as the research program develops. Material changes sh
 The objective of this research program is not to prove that a particular model, methodology or application is superior.
 
 Its objective is to discover what is demonstrably true, understand why it is true, establish where it ceases to be true, and preserve sufficient evidence for others to independently examine those conclusions.
+
+## Internal research reporting cadence (2026-11-27)
+
+Authorized internal research producers must report each meaningful increment as it occurs, including failed, interrupted, inconclusive and blocked work, methodological changes, technical discoveries and owner decisions. Preserve primary evidence and update applicable handoffs before advancing dependent work. Follow AGENTS.md and SYNCHRONIZATION.md for the completion gate, immutable submissions and verified receipt accounting. A conversation, proposed update or unverified submission is not completion. This clarification applies to internal authorized work, not independent public research absent applicable agreement.
