@@ -67,3 +67,11 @@
 - Replace agent-imposed local GPU restrictions with shared GPU admission lock and optional informational telemetry; native protections unchanged. Supersede thermal-guard qualification assignment. No application code or inference performed.
 - Clarify immutable Research Sync submission exception to ordinary branch integration; coordinator controls integration. Preserve existing license and agreement, using section 10's authorized revised-protocol exception.
 - Local Chat is supporting infrastructure. Local central agent instructions relocated; path and local edits not verified remotely. Academic maintenance awaits coordinator lock/integration; publication withheld_pending_authorization.
+
+## 2026-11-27 — onboarding reconciliation
+
+- Reconciled owner-authorized governance proposals #16 and #17 while preserving their commit ancestry and current 1A–1D evidence.
+- Established authoritative evaluation-only Good Neighbor Blues lyrics, reference isolation, production use and separate alignment evaluation in methodology; replaced conflicting active handoff instructions.
+- Centralized shared GPU policy routing, retained shared locking and native protections, and preserved historical protocols as history.
+- Added RESEARCH_WORKFLOW.md reporting/recovery procedure through reviewed coordinator maintenance; no runtime enforcement deployment is claimed.
+- No inference, Experiment 1E, production activation, publication or visibility change. Local central replacement requires owner installation. Coordinator integration receipt is recorded outside this commit after remote verification.

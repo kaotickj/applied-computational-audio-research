@@ -52,3 +52,7 @@ Verified at: <receipt timestamp>
 Publication: withheld_pending_authorization
 Outstanding: <none or precise pending obligations>
 ```
+
+## Policy source ownership and execution boundaries
+
+The central local master owns shared GPU operations and cross-project continuity. Academic methodology/README.md owns research reference/isolation rules; application AGENTS.md owns engineering and production behavior; handoffs own verified state and next steps. Current scoped owner directions supersede conflicting standing operational text. Historical reports, original manifests, frozen outputs and Git history remain unchanged. Academic governance changes require reviewed dedicated branches and coordinator-controlled serialized integration under the existing process lock, a clean verified checkout and a non-force push. Ordinary branch integration orders never authorize merging immutable submissions or bypassing review/release boundaries.

@@ -16,20 +16,23 @@ Two established research tracks: speech synthesis and performance-preserving voi
 
 The owner rescinded the scientific-work pause. The Broadcast Station instrumental-versus-vocal detection result is satisfactory for the current direction; preserve its frozen protocols, results and outstanding validation tasks. Defer further instrumental milestone work, including independent holdout scoring and modern-music validation, and return to it after the lyrics objective below. This change of priority does not certify the instrumental feature for production or authorize publication.
 
-Prioritize direct inference of sung lyrics and word-level alignment when a recording has no embedded lyric metadata and no lyrics can be supplied to the recognizer. The research goal is at least **95% lyric recognition accuracy with zero hallucinations and zero inserted words** on independently evaluated audio. For comparable recognition reporting, use normalized `1 - WER >= 0.95` and report substitutions, deletions and insertions separately; `I = 0` is necessary but does not by itself rule out fabricated or acoustically unsupported substitutions or phrases. Judge unsupported content against independently verified *performed* words, not only a written lyric sheet. Evaluate timing against independent word-level references with a prespecified tolerance. Keep evaluation references and protected holdout labels out of recognition prompts, candidate selection and tuning; report failures as well as successes. Freeze the evaluation protocol before claiming the target is met.
+The current recognition and reference policy is [methodology/README.md](methodology/README.md). Verified embedded Good Neighbor Blues lyrics are authoritative, evaluation-only ground truth after all candidates freeze. Recognition acceptance is normalized 1-WER >=0.95, zero insertions and zero unsupported hallucinations; report S/D/I separately. Temporal alignment is evaluated separately. No independent human transcription or acoustic verification of the authoritative lyrics is required.
 
 Existing ordinary-English majority review (95.58% normalized accuracy, four unsupported insertions) and the one-song written-reference comparison (96.43%, one insertion) are development evidence, **not** satisfaction of the zero-insertion goal. Continue the research, application and private synchronization requirements in this handoff. Production and publication gates remain separate and closed.
 
 ### Goodneighbor Blues development checkpoint (2026-11-27)
 
-Owner sequence: Goodneighbor Blues audio-only lyrics recognition and word-level alignment first, achieving at least 95% normalized recognition accuracy (1 - WER) with zero hallucinations and zero inserted words; then previously downloaded public-domain recordings from the Library of Congress and other sources; then locally stored modern recordings in the owner's personal music collection. Defer remaining instrumental milestones until after the lyrics work. Keep written references isolated from inference and verify performed words independently; evaluate timing separately. Written lyrics may serve as provisional, isolated scoring references but must not be passed into recognition or treated as verified performed words without independent audio review.
+Corpus order and evaluation isolation are maintained in methodology/README.md. Earlier provisional-reference and independent-performed-word requirements are superseded for the authoritative Good Neighbor Blues benchmark; preserved historical results are unchanged.
 
 - Read-only local inventory found 339 MP3/WAV files in the Goodneighbor Blues music tree (199 MP3, 140 WAV), including alternate encodings and duplicates. Source MP3s in a selected title audit commonly carried lyric tags; no complete corpus-level tag or identity audit was claimed. The existing ordinary-English Experiment 26 source hashes matched nine local Payday Blues MP3s exactly. The checked local variants of several Fallout titles did not byte-match Experiment 26 input hashes; resolve source/input provenance before reusing those comparisons as a paired baseline.
 - Existing historical development results, not new inference: nine ordinary-English majority-review recordings scored 95.58% normalized accuracy with four reference-relative insertions; the one-song written-reference comparison scored 96.43% with one insertion. Experiment 27 flagged 232 of 1,722 saved word timings, including 192 nonpositive durations, without independent word-boundary truth. Experiment 28 withheld independent end-to-end accuracy and hallucination claims. These results do not satisfy the new target.
 - Historical source inspection: Handy dev used a 110°C junction stop and 0.5-second monitoring interval; local checkout was 20 commits behind remote dev and was not edited. The earlier proposal to add stricter thermal guards is superseded by the owner. For the owner's local GPU, use the existing shared `/run/lock/gnb-ai-gpu.lock` to serialize competing GPU workloads. Temperature and utilization monitoring are optional informational telemetry only. Do not impose agent/application-level thermal cutoffs, pause/resume, throttling, missing-sensor gates, artificial GPU layer/offload or VRAM caps, or other artificial GPU performance restrictions. Leave native hardware, firmware and driver protections intact. Respect actual model/runtime compatibility and available resources. This is the owner-authorized revised operating protocol under RESEARCH_AGREEMENT.md section 10, effective 2026-11-27. Existing restrictive code is not claimed removed or tested by this documentation update; coordinate with the local worker before changing application source.
 - This checkpoint performed no new model inference, protected-holdout access, reference adjudication, code change, application installation or production activation. Academic leg: owner-authorized handoff maintenance; application leg: no application change; publication: withheld pending authorization. Local master AGENTS.md was updated and its correction verified at SHA-256 `1b95412bfa3de38cf440b28811e98b1c0f9ffaf45e1a865aa920202bda2ce6a0`.
 
-**Next small step:** reconcile the current Handy development checkout and existing shared GPU lock; verify any existing application-imposed restrictions are removed or disabled under owner direction, without adding new thermal qualification gates. Then take one Goodneighbor Blues audio-only recording through a provenance-checked inference and alignment comparison without reference leakage. Keep steps small and report each before scaling up. The previously assigned thermal-guard qualification is superseded.
+**Current next step:** Experiment 1E remains unexecuted. The separate experiment worker stopped before reference access and scoring. Preserve 1A–1D frozen candidates; future authorized scoring must follow methodology/README.md, verify source/candidate identities, and retrieve the exact experiment receipt. This policy task runs no inference or Experiment 1E.
+
+Latest verified scientific integration: `1f1ae95174ae07e78ff4190c281fa0e1729de8f0`, job `broadcast-station--GNB-EXPERIMENT-1D--1`, receipt timestamp `2026-11-27T17:59:40.995208+00:00`. Application handoff through 1D: `d8a3fc2a98afceaf1e7a03b52304ddf5f671b69b`. All six disagreement regions resolved by majority; accuracy remains unscored. Scientific source baseline and later handoff revisions remain distinct. The coordinator's immutable 1C/1D manifests retain their original pending application leg; later application handoffs provide subsequent accounting without rewriting manifests.
+
 
 ## Current research state
 
@@ -39,7 +42,7 @@ Broadcast Station: local research dossier covers experiments 01–32; obtain the
 
 Voice Studio: earlier engine comparisons, Speak As listening evaluations, long-form reader and local acceleration engineering exist; primary records not yet audited. Do not turn anecdotal preferences into statistical results.
 
-## Next actions
+## Deferred program backlog (not the immediate execution queue)
 
 1. Import the latest verified Broadcast Station dossier, experiment protocols, scripts and compact result reports; record provenance and hashes.
 2. Recover Voice Studio research records, verify repository identity and catalogue experiments by evidence quality.
@@ -56,7 +59,7 @@ Debian 13; AMD Radeon RX 7600 XT; ROCm 7.1. For the owner's local GPU, use the e
 
 The owner's ordinary development branch integration order does not apply to immutable `research-submit/` branches or override repository-specific reviewed/protected integration and release boundaries. The designated Research Sync coordinator validates and integrates their evidence without merging the submission branches. Never force-push, rewrite immutable records, or bypass the coordinator.
 
-The local central agent instructions file has been relocated; actual location is not verified remotely. Do not assume the old home-directory path is current or create a second master. The prior verified lyrics checkpoint was `2d631815dea01035ab68ecc61a0d843693dd3ac2`. This maintenance updates policy only; no local file edit, inference, application code change, production activation or publication is claimed. Application leg pending local worker reconciliation; publication withheld_pending_authorization.
+The sole local master path is `/home/kaotickj/AgentShared/AGENTS.md`. The home entry point must route there. A complete replacement is delivered separately for owner installation; do not claim it installed until verified. The prior verified lyrics checkpoint was `2d631815dea01035ab68ecc61a0d843693dd3ac2`. This maintenance updates policy only; no local file edit, inference, application code change, production activation or publication is claimed. Application leg pending local worker reconciliation; publication withheld_pending_authorization.
 
 ## Maintenance
 
@@ -125,6 +128,10 @@ Routine agents must use immutable research-submit/
 branches. Server-enforced write permissions and branch
 retention remain outstanding. The earlier historical
 research recovery backlog is a separate assignment.
+
+## Historical checkpoint archive
+
+The dated entries below are preserved provenance, not current operating instructions. Their old next steps, provisional-reference requirements and thermal limits are superseded by the current sections above and AGENTS.md. Do not rerun completed work from an archived next-step sentence.
 
 ## Local Chat: historical related-workstream scope (2026-11-25; superseded 2026-11-27)
 

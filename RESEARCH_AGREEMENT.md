@@ -123,7 +123,7 @@ Participants shall define applicable acceptance criteria before designated valid
 
 Research improvements shall be evaluated against both intended benefits and possible regressions.
 
-For automatic transcription correction:
+For automatic correction of inferred transcripts when authoritative lyrics are unavailable (not replacement or correction of authoritative lyrics):
 
 **Aggregate accuracy improvements shall not justify newly introduced transcription errors.**
 
