@@ -1,0 +1,94 @@
+{
+  "experiment": "34F-CANDIDATE-PREFLIGHT",
+  "revision": 1,
+  "date": "2026-11-27",
+  "scientific_status": "incomplete",
+  "evidence_class": "protocol",
+  "assignment": "Owner-directed resumption of Broadcast Station acoustic validation; documentary-reference approach, no mandatory listening",
+  "operator": "Principal researcher Kaotick Jay; AI-assisted ChatGPT analysis and recording",
+  "academic_baseline": "a7b6b063a403af344371c91d2b90b7d4ad4db67c",
+  "application_source": "b2c909b5c4addc43a4e5a19cfd5bd460591073c0",
+  "application_handoff_commit": "b3c0d76b14960c0b00c1d8abffeb4d073613af69",
+  "objective": "Reuse existing MusicNN candidate and establish readiness for new group-disjoint documentary-reference validation; do not repeat completed inference.",
+  "observations": {
+    "graph_sha256": "b734bca3fc99257cf0088211b44bd36e8a26fbb1f9ce67e1e97d39f188094b0a",
+    "metadata_sha256": "5d30ae8919c47c1097f8b5e782657aec1afa472bd419ef050c57d2ab3b163a65",
+    "both_hash_checks_passed": true,
+    "existing_scripts": [
+      "run-exp32g4.py",
+      "prepare-exp32g4.py",
+      "resolve.py",
+      "prepare-fingerprints.py",
+      "acoustid-lookup.py"
+    ],
+    "runtime_search": "No pyvenv.cfg under experiment-34 directory; interpreter location and current runtime versions unverified",
+    "available_storage_reported": "452G",
+    "protected_reserve_gib": 300,
+    "source": "Owner-supplied terminal output; not independently executed by chat agent"
+  },
+  "candidate": {
+    "model": "voice_instrumental-musicnn-msd-2",
+    "input": "original mono full recording, 16000 Hz",
+    "device": "CPU",
+    "cores": 4,
+    "graph_input": "model/Placeholder",
+    "graph_output": "model/Sigmoid",
+    "class_order": [
+      "instrumental",
+      "voice"
+    ],
+    "patch_parameters": "publisher defaults",
+    "reference_runtime": {
+      "python": "3.13.5",
+      "essentia_tensorflow": "2.1b6.dev1389",
+      "numpy": "2.2.6"
+    },
+    "benchmark_aggregation": "float32 scores.mean(axis=0)",
+    "prototype_aggregation": "statistics.fmean of Python floats converted from float32 windows; exact numeric parity not yet established",
+    "margin_threshold": -0.18,
+    "decision": "strictly greater than threshold; missing or invalid evidence retain for further processing",
+    "freeze_status": "proposed pending runtime and parity confirmation; no new holdout inference"
+  },
+  "prior_evidence": {
+    "historical_instrumentals": "98/100",
+    "historical_vocals_retained": "100/100",
+    "modern_documentary_agreement": "12/12 (1 instrumental, 11 vocals)",
+    "classification": "exposed development data only",
+    "processing_path_audit": "34E completed; unresolved worker/runner differences retained as confounder, not a prerequisite to mixture-only inference"
+  },
+  "validation_plan": {
+    "proposed_total": 600,
+    "strata": [
+      "historical instrumental",
+      "historical vocal",
+      "modern instrumental",
+      "modern vocal"
+    ],
+    "per_stratum": 150,
+    "reference_method": "independently resolved public recording identity, corroborated catalog classification and independently sourced recording-appropriate lyrics; no mandatory listening; unresolved identities/classes remain unresolved. Missing lyrics is not instrumental evidence. Freeze reference ledger separately from blind inputs and predictions. Deduplicate recording groups against all development and previously evaluated material. Record source/date/rights, exact identity, evidence tier and coverage. No protected labels or predictions in submissions.",
+    "gate": "at least 147/150 instrumental candidates per era; zero vocal candidates among 300 vocals. Abstentions retain; count missed instrumentals; report coverage and exclusions, per-era confidence intervals and all errors. No threshold changes after freeze.",
+    "lyrics": "Separate transcription accuracy evaluation with version-appropriate reference lyrics; document normalization, WER and insertion/deletion/substitution counts, provenance and rights; no new ASR inference in this milestone.",
+    "limitations": "Public information is independent of candidate predictions but not necessarily acoustically verified; catalog/lyrics mismatch, recording versions, unresolved metadata and training overlap remain possible. Zero observed errors is not zero population risk. Independent human listening not mandatory."
+  },
+  "execution": {
+    "new_inference": false,
+    "models_downloaded": false,
+    "installation": false,
+    "cleanup": false,
+    "production_certified": false,
+    "application_code_changed": false,
+    "commands": [
+      "sha256sum -c - (expected graph and metadata SHA-256 above)",
+      "find experiment-34 workspace -name pyvenv.cfg -print",
+      "find local historical and identity workspaces for existing Python acquisition and lookup scripts",
+      "df -h $HOME"
+    ],
+    "next": "Locate existing Essentia interpreter; confirm exact versions and benchmark/prototype score parity using already exposed inputs only. Prepare lawful group-disjoint fresh cohort and independently freeze reference ledger and candidate configuration before classification. No rerun of 34B or 32G4."
+  },
+  "synchronization": {
+    "application_leg": "verified documentation-only on private prototype/dev17-musicnn; main and active branches unchanged",
+    "academic_leg": "immutable submission pending coordinator integration and verified receipt",
+    "publication_disposition": "withheld_pending_authorization"
+  },
+  "disclosure": "AI-assisted analysis and report preparation; owner supplied local preflight output. No new empirical accuracy result. No Authorized Release. No protected validation material, raw audio, private paths or lyrics included. Generated evidence source has no filesystem mtime; manifest source_mtime_ns=0 is an explicit not-applicable sentinel, not a measured timestamp."
+}
