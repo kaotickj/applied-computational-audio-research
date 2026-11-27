@@ -1,0 +1,65 @@
+{
+  "experiment": "35A-CANDIDATE-POOLS",
+  "revision": 1,
+  "recorded_at": "2026-11-27T06:48:43.214826+00:00",
+  "source_commit": "e0ad490f08aeec6a4c94f03312ec42e677f18a11",
+  "academic_baseline": "8c43b876e22a58bc3d8cef2ce2697cca7b6a271b",
+  "objective": "Construct fresh documentary-reference candidate pools",
+  "selection_seed": 350101,
+  "proposed_target_per_class_per_era": 150,
+  "new_inference_performed": false,
+  "audio_downloaded": false,
+  "threshold_changed": false,
+  "production_certified": false,
+  "reference_labels_frozen": false,
+  "publication_disposition": "withheld_pending_authorization",
+  "input_hashes": {
+    "instrumental-validation-exp32g4/provenance/selection-lock.json": "437c4fe6c80171e32ae468c3cb73faaa5943228d9b52870a5c498dd4854d6f17",
+    "instrumental-validation-exp32/provenance/acquisition-report.json": "cf51115908a3fb723bddc45ec5ba2636bb7b613264965ba8ac87ddfa186da983",
+    "instrumental-validation-exp32e/provenance/acquisition-report.json": "2a285425cdf556d8ad44543f19a09f29153210828726b7ff460c85076d737067",
+    "instrumental-validation-exp32g4/provenance/acquisition-report.json": "2649a665588a61d954a8dc25cd14fb6d4063cf3c76e3d80b2901d95174a1b196",
+    "instrumental-validation-exp32/provenance/loc-metadata.json": "ea6b74f30eeac6be74f4ab947f41001a070719bdb5831bcdac12e243b9cbb93a",
+    "instrumental-validation-exp32/provenance/loc-manifest.json": "5475b332b3208e2447b65ce672a8fedecde30366185457645e03123c68d4a813",
+    "instrumental-validation-exp32h/stage-32h2/local-representatives.json": "1e06e201c513f3a4cd903191e52bbc90e1a07fa660559add7856f394b070ca29",
+    "instrumental-validation-exp32h/stage-32h2b/local-pair-results.json": "c8e9f422bd2a62daa9e9ac172c808fba9d7403445f2dccab36fc5c27e2dd71d4",
+    "instrumental-validation-exp32h/stage-32h3/selection.json": "4a9a609258db5cda37ac7ae45035365c106214040b9600b15363861fc30aa039"
+  },
+  "completed": true,
+  "ai_assistance": "AI-assisted protocol and script; owner execution",
+  "historical": {
+    "previous_acquisition_rows": 380,
+    "metadata_records": 5882,
+    "eligible_before_group_filtering": {
+      "instrumental": 1508,
+      "vocal": 3415
+    },
+    "candidate_counts": {
+      "instrumental": 1326,
+      "vocal": 2809
+    },
+    "exclusions": {
+      "unsupported_catalog_class": 249,
+      "previous_recording_or_group": 653,
+      "ambiguous_content": 57
+    },
+    "private_candidate_file_sha256": "db363fc5ae5171aa9dcac7c416aa828be9e8861c62061b4c6a8d44a7dcca4d32",
+    "documentary_validation_pending": true
+  },
+  "modern": {
+    "previous_inventory": 600,
+    "excluded_pilot_recordings": 48,
+    "remaining_candidate_groups": 159,
+    "private_candidate_file_sha256": "7ee26c180ad67f31971661c62d503346d2b397c9f35e3c196352545bcb2c7bfb",
+    "public_recording_identity_verified": false,
+    "vocal_instrumental_references_established": false
+  },
+  "scientific_status": "executed",
+  "wall_seconds": 0.5908872349973535,
+  "limitations": [
+    "Candidate pools only, not a frozen holdout.",
+    "Further recording and composition deduplication required.",
+    "Catalog labels require documentary corroboration.",
+    "Modern candidate identities and classes remain unresolved."
+  ],
+  "next": "Resolve documentary identities and reference classes; expand deficient pools; freeze eligible cohort."
+}
