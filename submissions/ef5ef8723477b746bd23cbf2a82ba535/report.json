@@ -1,0 +1,116 @@
+{
+  "experiment": "34F-REAL-AUDIO-PARITY",
+  "revision": 1,
+  "scientific_status": "reproduced",
+  "recorded_date": "2026-11-27",
+  "investigator": "Owner-executed local test; ChatGPT assisted protocol, interpretation and reporting",
+  "academic_baseline": "b984844636d1764e5665e85b7546cc006fd6b2d0",
+  "preflight_receipt": "broadcast-station--34F-CANDIDATE-PREFLIGHT--1",
+  "application_source_commit": "b3c0d76b14960c0b00c1d8abffeb4d073613af69",
+  "application_handoff_commit": "ff23cb0d34e883f7d234c4a21007f36705dcac97",
+  "objective": "Reproduce MusicNN cached classification decisions and near-boundary actual inference using the standalone CPU prototype.",
+  "predeclared_gates": {
+    "cached_decisions": "248/248",
+    "live_decisions": "4/4",
+    "live_window_scores": "4/4, numpy.allclose atol 1e-5 rtol 1e-4"
+  },
+  "provenance": {
+    "worker_blob_git_sha1": "a152c7a9adfab0e4c814c26c7362a8c2eb7080b3",
+    "worker_path": "src/gnb_player/instrumental_screen.py",
+    "benchmark_index_sha256": "28fd1592cbb2bc3237c0c5c1c2f54f342f888fe68e7e4043e577a899cfffac60",
+    "historical_inputs_sha256": "6bcf918eab170c639ae1295a9ae4a5592427f197125485f6b488fe0b16ef0de0",
+    "modern_inputs_sha256": "b922953f8b1c9506badf7fb03e0db90305e9d74a53ff980d40cdb26bb9bb0eb6",
+    "local_evidence_relative_home": "audio-research-exp34/34F-parity.uP50l6",
+    "local_files": [
+      "instrumental_screen.py",
+      "report.json",
+      "live-1.json",
+      "live-2.json",
+      "live-3.json",
+      "live-4.json"
+    ],
+    "raw_receipt_hashes": "not supplied; owner pasted final aggregate report rather than raw file bytes",
+    "runtime": {
+      "python": "3.13.5",
+      "essentia_tensorflow": "2.1b6.dev1389",
+      "numpy": "2.2.6",
+      "PyYAML": "6.0.2",
+      "six": "1.17.0",
+      "device": "CPU",
+      "affinity_limit": 4
+    }
+  },
+  "procedure": [
+    "Fetch exact worker bytes via GitHub raw contents endpoint at source commit; git hash-object must equal recorded blob SHA1.",
+    "Use existing Essentia venv launcher; disable CUDA/HIP/ROCR; four OMP and OpenBLAS threads; verify Python and package versions.",
+    "Locate 992-entry benchmark index and both original input manifests by exact SHA256; select MusicNN original route only; verify each cached result SHA256 against index.",
+    "Compute numpy float32 score array and means(axis=0); margin=float(means[0])-float(means[1]); compare strict > -0.18 to worker summarize(window_scores).",
+    "Select nearest cached margin on each side of threshold in each era; four recordings total. Invoke screen(audio, mono_sha256, work, python=existing_venv, models=verified_model_dir, prepared=True); compare expected decision and window score shape and numpy.allclose with tolerances above. Save four receipts and aggregate report."
+  ],
+  "results": {
+    "cached_recordings": 248,
+    "aggregation_decision_agreement": 248,
+    "maximum_margin_difference": 4.518354519422729e-7,
+    "live_checks": [
+      {
+        "cohort": "historical",
+        "expected_candidate": false,
+        "status": "candidate_ready",
+        "decision_agreement": true,
+        "window_score_agreement": true,
+        "wall_seconds": 3.044983662010054
+      },
+      {
+        "cohort": "historical",
+        "expected_candidate": true,
+        "status": "candidate_ready",
+        "decision_agreement": true,
+        "window_score_agreement": true,
+        "wall_seconds": 4.870709405004163
+      },
+      {
+        "cohort": "modern",
+        "expected_candidate": false,
+        "status": "candidate_ready",
+        "decision_agreement": true,
+        "window_score_agreement": true,
+        "wall_seconds": 2.4884397220012033
+      },
+      {
+        "cohort": "modern",
+        "expected_candidate": true,
+        "status": "candidate_ready",
+        "decision_agreement": true,
+        "window_score_agreement": true,
+        "wall_seconds": 4.413752245003707
+      }
+    ],
+    "parity_gate": "passed",
+    "reported_failures": 0
+  },
+  "candidate_freeze": {
+    "graph": "voice_instrumental-musicnn-msd-2",
+    "graph_sha256": "b734bca3fc99257cf0088211b44bd36e8a26fbb1f9ce67e1e97d39f188094b0a",
+    "metadata_sha256": "5d30ae8919c47c1097f8b5e782657aec1afa472bd419ef050c57d2ab3b163a65",
+    "input": "original 16 kHz mono PCM16 WAV",
+    "input_tensor": "model/Placeholder",
+    "output_tensor": "model/Sigmoid",
+    "patch_parameters": "publisher defaults",
+    "class_order": [
+      "instrumental",
+      "voice"
+    ],
+    "aggregation": "float32 window scores, statistics.fmean per class",
+    "decision": "mean instrumental minus mean voice strictly greater than -0.18; unavailable/invalid results retain",
+    "threshold": -0.18,
+    "policy": "No threshold tuning on new cohort. No production suppression."
+  },
+  "limitations": "Exposed development corpus; not independent efficacy or application end-to-end certification. Four actual runs do not establish universal parity. No independent acoustic truth or fresh reference labels were examined. Raw local file hashes outstanding; preserve originals. No changes to models, application behavior, or active branches. No GPU inference or new downloads.",
+  "next": "Prepare new group-disjoint 600-recording documentary-reference cohort, 150 per era/class. Finalize eligibility, era boundaries, recording/composition grouping, rights and reference sources; freeze independent ledger and blind input manifest before inference. No mandatory listening. Report unresolved coverage, per-era recall and vocal errors, confidence intervals. Proposed gate >=147/150 instrumentals per era, zero observed vocal suppressions among 300 vocals. No rerun of exposed benchmarks.",
+  "synchronization": {
+    "application_leg": "verified documentation-only",
+    "academic_leg": "immutable submission pending coordinator integration and verified receipt",
+    "publication_disposition": "withheld_pending_authorization"
+  },
+  "ai_disclosure": "AI-assisted protocol and aggregate record based on owner terminal output; no fabricated raw receipts. Generated evidence has no original filesystem mtime; source_mtime_ns=0 is not-applicable sentinel."
+}
