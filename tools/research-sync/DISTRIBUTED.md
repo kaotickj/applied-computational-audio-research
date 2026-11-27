@@ -127,3 +127,7 @@ The explicit `publication-intake` command and `accounting` report add schema-2 p
 ## Architecture decision — 2026-11-26
 
 The owner directed a single public canonical academic repository after a disclosure audit and policy reconciliation. Separate publication transfer/receipt processes are suspended. Existing private coordinator intake and verified immutable research submissions remain operational. Earlier separate-destination instructions above are historical and must not be used as current release authority.
+
+## Producer reporting gate (2026-11-27)
+
+Producers initiate evidence preservation and reporting after each meaningful increment, including failures and blocked work, without owner reminders. Record assignment identity, source revision, reproduction commands, results, limitations, evidence hashes and application/publication disposition using the deployed schema and narrative. Remote producers use immutable submission branches; authorized local intake uses the existing coordinator submit route. Verify the coordinator receipt before claiming academic integration. If integration or local access is unavailable, preserve evidence, record pending status, exact blocker and next action. The directing agent retains responsibility for owner-executed scripts. Do not advance dependent work with undocumented results. No new schema, enforcement, or direct main-write authority is introduced.
