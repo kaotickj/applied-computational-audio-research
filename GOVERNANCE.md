@@ -36,3 +36,7 @@ No new experiment, resource purchase, worker enrollment, external transfer or pu
 ## Architecture decision — 2026-11-26
 
 Owner direction now targets one canonical academic repository, with public launch only after a comprehensive disclosure audit and policy reconciliation. Separate-destination publication procedures are suspended. Earlier sections describing the separate destination are historical pending a reviewed policy replacement. No visibility change or public release is authorized. Research Sync evidence preservation and private coordinator controls continue.
+
+## Worker onboarding and reporting accountability (2026-11-27)
+
+Before execution, the assigning agent and worker must identify scope, baseline, applicable reporting destinations, synchronization route and outstanding reporting obligations. The executing or directing agent owns reporting even when execution is delegated to the owner or another worker. A milestone is not complete until evidence and documentation are preserved and all applicable synchronization legs are verified or explicitly accounted for as pending/not applicable. Never require an owner reminder. Follow the mandatory reporting gate in AGENTS.md; preserve coordinator ownership of academic integration. This clarifies existing internal procedures, not new public participation terms or technical enforcement.
