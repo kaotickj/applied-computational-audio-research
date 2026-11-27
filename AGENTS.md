@@ -2,6 +2,20 @@
 
 # Agent instructions
 
+## Mandatory reporting and continuity gate (2026-11-27)
+
+Reporting is part of execution, not a separate assignment or end-of-session task. Never wait for an owner reminder. This applies to local, remote, delegated and owner-executed-script workflows.
+
+Before substantive work identify assignment, baseline, reporting destinations, synchronization route and outstanding reporting obligations. For every meaningful increment: establish scope; plan; execute; verify; preserve evidence; update applicable continuity records; submit and account for synchronization; establish the next actionable checkpoint. Do not advance dependent work with undocumented results.
+
+Triggers include assignment start/resumption/transfer, protocol decisions, tests and experiments (including failures or interruption), discoveries, changes, owner decisions, blockers and milestones. Record exact commands, revisions, model/runtime configuration, input/output hashes, results, limitations, deviations, evidence locations and AI assistance as applicable. Scripts should generate durable receipts and concise terminal summaries even on failure where practical.
+
+Maintain the owner's central continuity record through the authorized local route, application root handoff and durable technical instructions, full research dossier and primary evidence as applicable. Remote agents lacking local access must supply a precise update or executable reconciliation and record it as pending until verified. Conversation text is not durable reporting. The directing agent retains responsibility when the owner executes commands.
+
+Account for application commit or explicit reason, academic immutable submission and verified coordinator receipt or explicit pending reason, and publication disposition. Never overwrite coordinator-owned academic records or expose restricted evidence. If blocked, preserve evidence immediately, record blocker, responsible party and next corrective action; do not mark fully synchronized. Independent authorized work may continue only if the blocker does not compromise continuity or integrity.
+
+Execute. Verify. Preserve. Document. Synchronize. Continue.
+
 ## Identity and authorization
 
 Write canonical academic research records only to `kaotickj/applied-computational-audio-research` (GitHub repository ID 1472274998, private, default branch main). Before a write verify repository identity, visibility, remote push URL, branch and current HEAD. Use a non-destructive commit and a checked ref update. Do not assume a local checkout path.
