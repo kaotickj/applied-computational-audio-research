@@ -1,0 +1,518 @@
+{
+  "experiment": "GNB-EXPERIMENT-1E",
+  "execution_id": "experiment-1e-scoring-3j5tce6i",
+  "previous_academic_commit": "1f1ae95174ae07e78ff4190c281fa0e1729de8f0",
+  "source_commit": "b93e55a29b1080f7f8e7330acea306eafdf6a299",
+  "script_sha256": "52fa0ec4febed71ea4bb08399c03d2aa0c778532e5e2f0cb8494c91b071d7825",
+  "recovery_from_execution": "experiment-1e-scoring-ddy4fegf",
+  "recovery_from_job": "broadcast-station--GNB-EXPERIMENT-1E--1",
+  "research_revision": 2,
+  "method": "Frozen candidate evaluation against authoritative lyrics",
+  "normalization": "Lowercase; normalize curly apostrophes; tokenize ASCII letters, digits and apostrophes; discard punctuation-only tokens; remove bracketed directions from reference only.",
+  "alignment": "Unit-cost word Levenshtein; diagonal, deletion, insertion tie precedence; zero-based error indices.",
+  "reference_policy": "Verified embedded lyrics are authoritative",
+  "reference_accessed": true,
+  "gpu_inference": false,
+  "publication": "withheld_pending_authorization",
+  "instrumental_evaluation": "not evaluated",
+  "temporal_alignment_evaluation": "not evaluated",
+  "candidate_results": {
+    "qwen": {
+      "reference_words": 219,
+      "hypothesis_words": 219,
+      "matches": 201,
+      "substitutions": 17,
+      "deletions": 1,
+      "insertions": 1,
+      "unsupported_inferred_words": 18,
+      "word_error_rate": 0.0867579908675799,
+      "normalized_accuracy": 0.91324200913242,
+      "normalized_accuracy_percent": 91.32420091324201,
+      "accuracy_target_met": false,
+      "zero_insertions": false,
+      "zero_unsupported_content": false,
+      "lyric_acceptance_met": false,
+      "error_positions": [
+        {
+          "operation": "deletion",
+          "reference_index": 53,
+          "hypothesis_index": 53
+        },
+        {
+          "operation": "insertion",
+          "reference_index": 64,
+          "hypothesis_index": 63
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 64,
+          "hypothesis_index": 64
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 66,
+          "hypothesis_index": 66
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 73,
+          "hypothesis_index": 73
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 83,
+          "hypothesis_index": 83
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 140,
+          "hypothesis_index": 140
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 144,
+          "hypothesis_index": 144
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 151,
+          "hypothesis_index": 151
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 154,
+          "hypothesis_index": 154
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 166,
+          "hypothesis_index": 166
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 178,
+          "hypothesis_index": 178
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 182,
+          "hypothesis_index": 182
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 194,
+          "hypothesis_index": 194
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 198,
+          "hypothesis_index": 198
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 205,
+          "hypothesis_index": 205
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 208,
+          "hypothesis_index": 208
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 212,
+          "hypothesis_index": 212
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 218,
+          "hypothesis_index": 218
+        }
+      ],
+      "local_alignment_sha256": "3f964936c0a9c87a4d20302488fc3de71b3817d92c5ca87d7a75900bdf396d85"
+    },
+    "cohere": {
+      "reference_words": 219,
+      "hypothesis_words": 218,
+      "matches": 204,
+      "substitutions": 14,
+      "deletions": 1,
+      "insertions": 0,
+      "unsupported_inferred_words": 14,
+      "word_error_rate": 0.0684931506849315,
+      "normalized_accuracy": 0.9315068493150684,
+      "normalized_accuracy_percent": 93.15068493150685,
+      "accuracy_target_met": false,
+      "zero_insertions": true,
+      "zero_unsupported_content": false,
+      "lyric_acceptance_met": false,
+      "error_positions": [
+        {
+          "operation": "deletion",
+          "reference_index": 53,
+          "hypothesis_index": 53
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 66,
+          "hypothesis_index": 65
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 140,
+          "hypothesis_index": 139
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 144,
+          "hypothesis_index": 143
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 151,
+          "hypothesis_index": 150
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 154,
+          "hypothesis_index": 153
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 166,
+          "hypothesis_index": 165
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 178,
+          "hypothesis_index": 177
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 182,
+          "hypothesis_index": 181
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 194,
+          "hypothesis_index": 193
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 198,
+          "hypothesis_index": 197
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 205,
+          "hypothesis_index": 204
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 208,
+          "hypothesis_index": 207
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 212,
+          "hypothesis_index": 211
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 218,
+          "hypothesis_index": 217
+        }
+      ],
+      "local_alignment_sha256": "bf342cd8130c280d2f9d74280838202f86c569811fed3d80be902df7e9ef35ac"
+    },
+    "canary": {
+      "reference_words": 219,
+      "hypothesis_words": 211,
+      "matches": 195,
+      "substitutions": 16,
+      "deletions": 8,
+      "insertions": 0,
+      "unsupported_inferred_words": 16,
+      "word_error_rate": 0.1095890410958904,
+      "normalized_accuracy": 0.8904109589041096,
+      "normalized_accuracy_percent": 89.04109589041096,
+      "accuracy_target_met": false,
+      "zero_insertions": true,
+      "zero_unsupported_content": false,
+      "lyric_acceptance_met": false,
+      "error_positions": [
+        {
+          "operation": "substitution",
+          "reference_index": 19,
+          "hypothesis_index": 19
+        },
+        {
+          "operation": "deletion",
+          "reference_index": 53,
+          "hypothesis_index": 53
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 66,
+          "hypothesis_index": 65
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 97,
+          "hypothesis_index": 96
+        },
+        {
+          "operation": "deletion",
+          "reference_index": 131,
+          "hypothesis_index": 130
+        },
+        {
+          "operation": "deletion",
+          "reference_index": 132,
+          "hypothesis_index": 130
+        },
+        {
+          "operation": "deletion",
+          "reference_index": 133,
+          "hypothesis_index": 130
+        },
+        {
+          "operation": "deletion",
+          "reference_index": 134,
+          "hypothesis_index": 130
+        },
+        {
+          "operation": "deletion",
+          "reference_index": 135,
+          "hypothesis_index": 130
+        },
+        {
+          "operation": "deletion",
+          "reference_index": 136,
+          "hypothesis_index": 130
+        },
+        {
+          "operation": "deletion",
+          "reference_index": 137,
+          "hypothesis_index": 130
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 140,
+          "hypothesis_index": 132
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 144,
+          "hypothesis_index": 136
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 151,
+          "hypothesis_index": 143
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 154,
+          "hypothesis_index": 146
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 166,
+          "hypothesis_index": 158
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 178,
+          "hypothesis_index": 170
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 182,
+          "hypothesis_index": 174
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 194,
+          "hypothesis_index": 186
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 198,
+          "hypothesis_index": 190
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 205,
+          "hypothesis_index": 197
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 208,
+          "hypothesis_index": 200
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 212,
+          "hypothesis_index": 204
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 218,
+          "hypothesis_index": 210
+        }
+      ],
+      "local_alignment_sha256": "78d9ea09abd67f2b0f619ea9e6249d70e3d7c7027066518470b42db11271de2d"
+    },
+    "consensus": {
+      "reference_words": 219,
+      "hypothesis_words": 218,
+      "matches": 204,
+      "substitutions": 14,
+      "deletions": 1,
+      "insertions": 0,
+      "unsupported_inferred_words": 14,
+      "word_error_rate": 0.0684931506849315,
+      "normalized_accuracy": 0.9315068493150684,
+      "normalized_accuracy_percent": 93.15068493150685,
+      "accuracy_target_met": false,
+      "zero_insertions": true,
+      "zero_unsupported_content": false,
+      "lyric_acceptance_met": false,
+      "error_positions": [
+        {
+          "operation": "deletion",
+          "reference_index": 53,
+          "hypothesis_index": 53
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 66,
+          "hypothesis_index": 65
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 140,
+          "hypothesis_index": 139
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 144,
+          "hypothesis_index": 143
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 151,
+          "hypothesis_index": 150
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 154,
+          "hypothesis_index": 153
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 166,
+          "hypothesis_index": 165
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 178,
+          "hypothesis_index": 177
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 182,
+          "hypothesis_index": 181
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 194,
+          "hypothesis_index": 193
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 198,
+          "hypothesis_index": 197
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 205,
+          "hypothesis_index": 204
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 208,
+          "hypothesis_index": 207
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 212,
+          "hypothesis_index": 211
+        },
+        {
+          "operation": "substitution",
+          "reference_index": 218,
+          "hypothesis_index": 217
+        }
+      ],
+      "local_alignment_sha256": "bf342cd8130c280d2f9d74280838202f86c569811fed3d80be902df7e9ef35ac"
+    }
+  },
+  "repository_heads": {
+    "academic_main": "f27a6076131fb16f7b2bd3e4a9d061d2e432e8ea",
+    "application_dev": "f15b0814138423e0b01cbc793e6aaab8f11f773e",
+    "application_local": "f15b0814138423e0b01cbc793e6aaab8f11f773e"
+  },
+  "recording": {
+    "title": "Ain't No Mo' Whiskey",
+    "source_sha256": "f4c57eac2b97b4cda320d75b10cceb54744ba7efc72c8e2873d70c05e4aaec75",
+    "derivative_sha256": "242c528eb60d124889daed51d9489b33c9745e71749e14997cb4293a5e21c74c",
+    "pcm16_sha256": "0e5972bc511be8be1aba188c07b7ffae06987fa3df412f26e27df7ae1f50bb9b",
+    "original_decoded_pcm_sha256": "SHA256=48e83be5665bbf490838d0d9a2c8b2b855f1192b03686c732106fc8047217f97",
+    "metadata_free_derivative_verified": true
+  },
+  "candidate_integrity": {
+    "qwen": {
+      "sha256": "3fc51b93ed101dcd0a6850ae7d30e50fbaee0c2f6cab08a38f7044c34eb4a63a",
+      "normalized_word_count": 219,
+      "verified_before_reference_access": true
+    },
+    "cohere": {
+      "sha256": "b5c327b7bbd68569744313ce5669ad523bcea09ea86bbf5dd610fd5f43566022",
+      "normalized_word_count": 218,
+      "verified_before_reference_access": true
+    },
+    "canary": {
+      "sha256": "eba283aeed2de4db0882569765d9efec1355ef2b1ea6e014aea376f07dcb934d",
+      "normalized_word_count": 211,
+      "verified_before_reference_access": true
+    },
+    "consensus": {
+      "sha256": "d0ca78f000d3c3bf8863ecf1468e6c056e93610165f4bc7a44a2d3be1a8bf51f",
+      "normalized_word_count": 218,
+      "verified_before_reference_access": true
+    }
+  },
+  "reference": {
+    "source": "authoritative embedded ID3 USLT",
+    "original_sha256": "a34d8908927bfe3c47c20d94fffa36044f97af9ae4bb544cf4371bc460b4bdf2",
+    "normalized_sha256": "2519ef939aeaaa7cc11aacc4e8a8605272f204ea550a25ce117f6000393e09cc",
+    "metadata_sha256": "774040c7b80ef7c372bf45e86b354ef3d009f1290d03e08b1bec8144d877da17",
+    "word_count": 219,
+    "removed_bracketed_regions": 11,
+    "frozen_at": "2026-11-28T02:05:27.999604+00:00"
+  },
+  "source_unchanged": true,
+  "candidates_unchanged": true,
+  "limitations": [
+    "Single-track development-set evaluation.",
+    "No independent instrumental or timing evaluation.",
+    "Substitutions and insertions conservatively count as unsupported inferred words.",
+    "Alternative optimal edit alignments may distribute errors differently.",
+    "Bracketed directions removed; no chorus expansion or reference repair.",
+    "Full lyric text and word-level error content retained locally.",
+    "Matching frozen candidate word counts checks tokenization compatibility but does not prove equivalence to every historical scorer."
+  ],
+  "status": "scored"
+}
