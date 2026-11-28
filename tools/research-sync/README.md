@@ -22,7 +22,7 @@ Only explicit manifest paths are staged. Manual handoff content is preserved aro
 
 Conservative secret pattern screening is an additional gate, not a guarantee that arbitrary text is safe. Human-curated explicit submissions remain required. Symlinks, traversal, unlisted files, binaries, bulk media/weights/NPZ/caches and nonallowlisted extensions are rejected. Maximum 20 MiB per file, 100 MiB per package, 5000 files. Do not submit blind holdout labels, active inference outputs or material without rights review. Protect locally private artifacts and source consent.
 
-The service does not watch arbitrary application directories or infer scientific completion. Future agents submit compact records deliberately. It never runs reproduction code. No inference or thermal-policy changes are part of deployment. Existing 250 ms monitor, pause >=95 C, resume <=85 C, terminate >=105 C or sensor failure remain required for separate GPU research.
+The service does not watch arbitrary application directories or infer scientific completion. Future agents submit compact records deliberately. It never runs reproduction code. No inference or thermal-policy changes are part of deployment. GPU workloads are governed by the current owner-authorized protocol in RESEARCH_AGREEMENT.md section 10 and the central master; the coordinator itself does not run inference.
 
 ## Validation
 
