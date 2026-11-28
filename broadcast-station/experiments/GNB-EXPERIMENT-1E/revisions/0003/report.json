@@ -1,0 +1,33 @@
+{
+  "experiment": "GNB-EXPERIMENT-1E",
+  "report_type": "post-integration application and continuity accounting",
+  "scientific_result_revision": 2,
+  "scientific_execution_id": "experiment-1e-scoring-3j5tce6i",
+  "scientific_integration_commit": "5641afc215ea33a5a7f2bb14672d16e259eb8c91",
+  "scientific_verified_at": "2026-11-28T02:05:33.945914+00:00",
+  "blocked_execution_revision": 1,
+  "blocked_execution_id": "experiment-1e-scoring-ddy4fegf",
+  "blocked_integration_commit": "f27a6076131fb16f7b2bd3e4a9d061d2e432e8ea",
+  "application_repository": "kaotickj/plagues-broadcast-station-handy",
+  "application_branch": "dev/handy-edition",
+  "application_commit": "6bcdee300be323a3e77307fad0d36510df178dac",
+  "application_status": "verified",
+  "central_continuity_status": "verified installed",
+  "central_sha256": "ea186172860cb5a2a2f51fb8152e8684134add217052214ca60c0a1f85188480",
+  "publication": "withheld_pending_authorization",
+  "inference_executed": false,
+  "rescoring_executed": false,
+  "frozen_candidates_modified": false,
+  "authoritative_reference_modified": false,
+  "result_summary": {
+    "qwen": {"substitutions": 17, "deletions": 1, "insertions": 1, "normalized_accuracy": 0.91324200913242, "accepted": false},
+    "cohere": {"substitutions": 14, "deletions": 1, "insertions": 0, "normalized_accuracy": 0.9315068493150684, "accepted": false},
+    "canary": {"substitutions": 16, "deletions": 8, "insertions": 0, "normalized_accuracy": 0.8904109589041096, "accepted": false},
+    "consensus": {"substitutions": 14, "deletions": 1, "insertions": 0, "normalized_accuracy": 0.9315068493150684, "accepted": false}
+  },
+  "limitations": [
+    "Documentation-only accounting revision; no new scientific execution.",
+    "Single-track development result, not independent validation.",
+    "Temporal alignment and instrumental identification were not evaluated."
+  ]
+}
