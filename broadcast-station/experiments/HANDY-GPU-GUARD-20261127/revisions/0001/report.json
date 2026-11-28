@@ -1,0 +1,44 @@
+{
+  "assignment_id": "HANDY-GPU-GUARD-20261127",
+  "execution_id": "handy-guard-cpu-01",
+  "result": "FAILED requested guard qualification; existing baseline tests pass",
+  "source_revision": "eb223c809aff2ff5d8bce3dd9c72c1f521a2ab2a",
+  "academic_baseline": "fcbe9ee21b1e32e3c76bf83ca59522c0504e1a39",
+  "owner": "Kaotick Jay; Codex local execution and AI-assisted analysis/reporting",
+  "scope": "One bounded synthetic CPU qualification milestone; no runtime change, inference, recording/reference access, model load, deployment, Local Chat change, or public changes.",
+  "policy_resolution": "Current explicit owner assignment authorizes shared lock and 250 ms independent monitor, pause >=95 C, resume <=85 C, stop >=105 C or sensor failure, for this Handy assignment only. Central and academic telemetry-only language conflicts; scoped owner precedence and RESEARCH_AGREEMENT section 10 revised-protocol exception apply. This report documents the exception via coordinator intake, without changing global policy or academic governance.",
+  "tests": {
+    "existing": "20 passed in 0.39s; tests/test_handy_thermal.py and tests/test_gpu_phase.py, isolated temporary sensors/locks and mocked model workers",
+    "contract": "5 sensor probes: 3 pass, 2 fail; 105000 and 109999 millidegrees allowed, expected stop. Invalid sensor and 110 C stop correctly."
+  },
+  "inspection": {
+    "stop_c": 110,
+    "poll_seconds": 0.5,
+    "pause_resume": "Absent from existing review_worker direct_call loop",
+    "independence": "Controller polls separately from child model process; requested 250 ms cadence not implemented or measured",
+    "shared_lock": "Existing /run/lock/gnb-ai-gpu.lock observed; stage-scoped flock paths inspected. Synthetic acquisition/contention/release/error tests passed; real lock was not acquired or changed. Full cancellation and all-path integration not qualified."
+  },
+  "limitations": [
+    "No live GPU safety qualification or acoustic accuracy claim",
+    "Existing test pass does not satisfy newly requested contract",
+    "Guard repair remains incomplete; tiny milestone stopped after reproducible negative qualification",
+    "No broad audit of prior outstanding reporting; prior 1F verified receipts not resubmitted",
+    "Full historical dossier reconciliation remains separate"
+  ],
+  "publication": "withheld_pending_authorization",
+  "evidence_location": "/home/kaotickj/Documents/Codex/2026-11-27/resume-applied-computational-audio-research-locally/work/handy-guard-20261127",
+  "next_action": "Repair existing review_worker controller for 250 ms independent monitoring, 95/85 hysteresis and 105 C fail-closed stop; add synthetic child-group pause/cancellation/release tests before any inference.",
+  "next_command": "sed -n '65,125p' /home/kaotickj/Documents/Codex/builds/plagues-broadcast-station-handy/src/gnb_player/review_worker.py",
+  "files": {
+    "src/gnb_player/handy_thermal.py": "c9ecfa1847c149758200baa05967170b657a98a1ec88501545fff61297b93031",
+    "src/gnb_player/review_worker.py": "e3b07cffaf257ba6ff687ba9e60c037d594927c08f4ea427559b48f147285f07",
+    "tests/test_handy_thermal.py": "09cbffcc6541a711abe6047ea2e4f2653369db2a89c215958c81600e62861da3",
+    "tests/test_gpu_phase.py": "9c1a60ea0af7624dc5012472e1a9803c0bc5f27cca759d46cddf59b9cd24e891"
+  },
+  "application_update": {
+    "commit": "5720f80ea2549df59cb63bf86a5360f6f653a19e",
+    "status": "verified"
+  },
+  "continuity": "Central assignment and private historical dossier appended; historical dossier audit deferred.",
+  "environment_failures": "Initial sandbox network lookup failed DNS for GitHub; approved network retry verified both private repository IDs and Handy remote revision. No tests were rerun."
+}

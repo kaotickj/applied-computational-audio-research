@@ -1,0 +1,35 @@
+{
+  "no_inference": true,
+  "boundary_probes": [
+    {
+      "raw": "104999",
+      "expected": "allow",
+      "actual": "allow",
+      "passed": true
+    },
+    {
+      "raw": "105000",
+      "expected": "stop",
+      "actual": "allow",
+      "passed": false
+    },
+    {
+      "raw": "109999",
+      "expected": "stop",
+      "actual": "allow",
+      "passed": false
+    },
+    {
+      "raw": "110000",
+      "expected": "stop",
+      "actual": "stop",
+      "passed": true
+    },
+    {
+      "raw": "bad",
+      "expected": "stop",
+      "actual": "stop",
+      "passed": true
+    }
+  ]
+}
