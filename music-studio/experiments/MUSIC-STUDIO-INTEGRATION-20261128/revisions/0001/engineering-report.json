@@ -1,0 +1,64 @@
+{
+  "assignment": "MUSIC-STUDIO-INTEGRATION-20261128",
+  "responsible_directing_agent": "ChatGPT",
+  "execution": "Owner-operated local workstation",
+  "recorded_at": "2026-11-28T23:24:08.660554+00:00",
+  "evidence_class": "engineering",
+  "source_recovery": {
+    "installed_version": "0.3.8",
+    "private_integration_commit": "366fe2d108e2f56a4cf9c4185401b19021f94d68",
+    "regression_tests_passed": 39,
+    "test_log_sha256": "618fb4327209d27d519ed8bcc80927ac4e5afed3557eb43da1e0482585ad94df",
+    "private_history_published": false
+  },
+  "minimax_offline_qualification": {
+    "tests_passed": 6,
+    "returncode": 0,
+    "test_log_sha256": "b66ad853189b3ad5743a1aa0ac2af0e1169d5359f38e2c5758821c0df6e5cf90",
+    "gpu_execution": false
+  },
+  "public_source": {
+    "repository_id": 1427842480,
+    "branch": "feature/minimax-local-audio-20261122",
+    "commit": "9eb86fe780853c1822fcdad60589876a38949a3b",
+    "previous_commit": "bc45eac834cd5f1b3d697d6a668c288a27317d81",
+    "tests_passed": 45,
+    "test_log_sha256": "13431dacc29ce055abdbf4879142c0d84de1fae41d82ab7c323a88116fac01e0",
+    "smoke_test": "passed",
+    "installer_build": "not_executed",
+    "release_published": false,
+    "scope": "Sanitized development source only"
+  },
+  "registry_qualification": {
+    "candidate": "0ba0737d29a368a8bee4a79a804c00cceadf434e",
+    "tests_passed": 53,
+    "test_log_sha256": "b536a76655aab819b251b5f7e556787944904a62083c539b3df3e3eb00444156",
+    "academic_pull_request": 23,
+    "academic_merge_commit": "601b4bb5eb32de75f8c4bc2b4c49accf200bfb35"
+  },
+  "production_deployment": {
+    "initial_attempt": "Stopped before replacement due to incorrect assumption about installed launcher layout",
+    "corrected_attempt": "passed",
+    "installed_code_sha256": "5da24a0bb3be5e49560696717456441bcc101c18c0fe733da9ce67418e782b27",
+    "previous_code_sha256": "1620718351c6dca300f3aec6bdd3a4cacf44fe705f799ec49d0945b7e4cbca1e",
+    "database_rows_unchanged": true,
+    "receipt_hashes_unchanged": true,
+    "database_migration": false,
+    "timer_configuration_unchanged": true,
+    "existing_jobs": 117,
+    "remote_receipts_reverified": 115,
+    "existing_quarantined_jobs": 2,
+    "verification_sha256": "77ce802c5dc7266c657ba90e1e3a86c5eb9b534bcea3bf751587f35f8777f317"
+  },
+  "limitations": [
+    "Engineering qualification does not establish music quality.",
+    "Owner reports unacceptable generated music quality.",
+    "No formal controlled perceptual comparison was completed.",
+    "Private writing integrations remain locally preserved.",
+    "Installer builds remain unqualified.",
+    "Historical acoustic evidence requires separate intake."
+  ],
+  "application_leg": "Verified for sanitized development source",
+  "academic_leg": "Pending coordinator receipt",
+  "publication": "withheld_pending_authorization"
+}
