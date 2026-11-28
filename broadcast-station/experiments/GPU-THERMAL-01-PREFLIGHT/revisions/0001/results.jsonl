@@ -1,0 +1,16 @@
+{"test": "normal_polling", "status": "PASS", "details": {"temperatures": {"edge": 60, "junction": 65, "mem": 65}, "action": "monitor", "interval_seconds": 0.25, "breached_sensors": []}}
+{"test": "junction_100", "status": "PASS", "details": {"temperatures": {"edge": 60, "junction": 100, "mem": 65}, "action": "monitor", "interval_seconds": 0.1, "breached_sensors": []}}
+{"test": "junction_107", "status": "PASS", "details": {"temperatures": {"edge": 60, "junction": 107, "mem": 65}, "action": "monitor", "interval_seconds": 0.1, "breached_sensors": []}}
+{"test": "junction_108", "status": "PASS", "details": {"temperatures": {"edge": 60, "junction": 108, "mem": 65}, "action": "monitor", "interval_seconds": 0.05, "breached_sensors": []}}
+{"test": "junction_109.9", "status": "PASS", "details": {"temperatures": {"edge": 60, "junction": 109.9, "mem": 65}, "action": "monitor", "interval_seconds": 0.05, "breached_sensors": []}}
+{"test": "junction_110", "status": "PASS", "details": {"temperatures": {"edge": 60, "junction": 110, "mem": 65}, "action": "kill", "interval_seconds": 0.0, "breached_sensors": ["junction"]}}
+{"test": "edge_110", "status": "PASS", "details": {"temperatures": {"edge": 110, "junction": 65, "mem": 65}, "action": "kill", "interval_seconds": 0.0, "breached_sensors": ["edge"]}}
+{"test": "memory_98", "status": "PASS", "details": {"temperatures": {"edge": 60, "junction": 65, "mem": 98}, "action": "monitor", "interval_seconds": 0.1, "breached_sensors": []}}
+{"test": "memory_106", "status": "PASS", "details": {"temperatures": {"edge": 60, "junction": 65, "mem": 106}, "action": "monitor", "interval_seconds": 0.05, "breached_sensors": []}}
+{"test": "memory_107.9", "status": "PASS", "details": {"temperatures": {"edge": 60, "junction": 65, "mem": 107.9}, "action": "monitor", "interval_seconds": 0.05, "breached_sensors": []}}
+{"test": "memory_108", "status": "PASS", "details": {"temperatures": {"edge": 60, "junction": 65, "mem": 108}, "action": "kill", "interval_seconds": 0.0, "breached_sensors": ["mem"]}}
+{"test": "normal_completion", "status": "PASS", "details": {"termination": "normal", "returncode": 0, "paused_before_termination": false, "lock_contention_verified": true, "lock_release_verified": true, "telemetry_samples": 2}}
+{"test": "junction_emergency", "status": "PASS", "details": {"termination": "thermal_hard_kill", "returncode": -9, "breached_sensors": ["junction"], "paused_before_termination": false, "lock_contention_verified": true, "lock_release_verified": true, "telemetry_samples": 2}}
+{"test": "edge_emergency", "status": "PASS", "details": {"termination": "thermal_hard_kill", "returncode": -9, "breached_sensors": ["edge"], "paused_before_termination": false, "lock_contention_verified": true, "lock_release_verified": true, "telemetry_samples": 2}}
+{"test": "memory_emergency", "status": "PASS", "details": {"termination": "thermal_hard_kill", "returncode": -9, "breached_sensors": ["mem"], "paused_before_termination": false, "lock_contention_verified": true, "lock_release_verified": true, "telemetry_samples": 2}}
+{"test": "paused_process_emergency", "status": "PASS", "details": {"termination": "thermal_hard_kill", "returncode": -9, "breached_sensors": ["junction"], "paused_before_termination": true, "lock_contention_verified": true, "lock_release_verified": true, "telemetry_samples": 2}}
