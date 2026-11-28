@@ -2,7 +2,8 @@
 """Plague's Research Sync. Private, one-way, immutable research submissions."""
 import argparse, contextlib, datetime, fcntl, hashlib, json, os, re, shutil, sqlite3, stat, subprocess, sys, tempfile, time, tomllib
 from pathlib import Path, PurePosixPath
-REGISTRY={'voice-studio':(1421759542,'kaotickj/plagues-voice-studio'), 'broadcast-station':(1471026644,'kaotickj/plagues-broadcast-station-handy')}
+REGISTRY={'voice-studio':(1421759542,'kaotickj/plagues-voice-studio'), 'broadcast-station':(1471026644,'kaotickj/plagues-broadcast-station-handy'), 'music-studio':(1427842480,'kaotickj/plagues-blues-singer-genie')}
+SOURCE_PRIVATE={'voice-studio':False,'broadcast-station':True,'music-studio':False}
 DEST='kaotickj/applied-computational-audio-research'
 DEST_ID=1472274998
 EXT={'.md','.txt','.json','.jsonl','.csv','.tsv','.py','.sh','.toml','.yaml','.yml','.srt','.vtt'}
@@ -132,7 +133,7 @@ class Sync:
   return d
  def source_identity(self,m):
   name=REGISTRY[m['project']][1];d=json.loads(command(['gh','api','repos/'+name]))
-  if d.get('id')!=m['source']['repository_id'] or d.get('full_name')!=name or d.get('private')!=(m['project']=='broadcast-station'):raise Reject('source remote identity')
+  if d.get('id')!=m['source']['repository_id'] or d.get('full_name')!=name or d.get('private') is not SOURCE_PRIVATE[m['project']]:raise Reject('source remote identity')
   c=json.loads(command(['gh','api','repos/'+name+'/commits/'+m['source']['commit']]))
   if c.get('sha')!=m['source']['commit']:raise Reject('source commit unavailable')
   app=m['application_update']
