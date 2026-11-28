@@ -1,0 +1,20 @@
+{
+  "experiment": "GNB-EXPERIMENT-1E",
+  "execution_id": "experiment-1e-scoring-ddy4fegf",
+  "previous_academic_commit": "1f1ae95174ae07e78ff4190c281fa0e1729de8f0",
+  "source_commit": "b93e55a29b1080f7f8e7330acea306eafdf6a299",
+  "script_sha256": "3e1a8cf69add841604a3c7e0b0f3e3877ab54da2e1d62c950c8c46f056bb2d24",
+  "method": "Frozen candidate evaluation against authoritative lyrics",
+  "normalization": "Lowercase; normalize curly apostrophes; tokenize ASCII letters, digits and apostrophes; discard punctuation-only tokens; remove bracketed directions from reference only.",
+  "alignment": "Unit-cost word Levenshtein; diagonal, deletion, insertion tie precedence; zero-based error indices.",
+  "reference_policy": "Verified embedded lyrics are authoritative",
+  "reference_accessed": false,
+  "gpu_inference": false,
+  "publication": "withheld_pending_authorization",
+  "instrumental_evaluation": "not evaluated",
+  "temporal_alignment_evaluation": "not evaluated",
+  "candidate_results": {},
+  "status": "blocked",
+  "failed_stage": "existing job verification",
+  "error_type": "RuntimeError"
+}
