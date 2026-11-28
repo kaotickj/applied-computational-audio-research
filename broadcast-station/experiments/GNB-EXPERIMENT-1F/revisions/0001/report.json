@@ -1,0 +1,26 @@
+{
+  "experiment": "GNB-EXPERIMENT-1F",
+  "execution_id": "experiment-1f-error-analysis-20261127",
+  "scientific_status": "executed",
+  "analysis": "CPU-only deterministic analysis of frozen Experiment 1E alignments",
+  "inference_executed": false,
+  "model_loaded": false,
+  "gpu_used": false,
+  "inputs_unchanged": true,
+  "primary_results": {
+    "qwen": {"reference_words": 219, "candidate_words": 219, "correct": 201, "substitutions": 17, "deletions": 1, "insertions": 1, "unsupported": 18, "wer_percent": 8.68, "accuracy_percent": 91.32, "accepted": false},
+    "cohere": {"reference_words": 219, "candidate_words": 218, "correct": 204, "substitutions": 14, "deletions": 1, "insertions": 0, "unsupported": 14, "wer_percent": 6.85, "accuracy_percent": 93.15, "accepted": false},
+    "canary": {"reference_words": 219, "candidate_words": 211, "correct": 195, "substitutions": 16, "deletions": 8, "insertions": 0, "unsupported": 16, "wer_percent": 10.96, "accuracy_percent": 89.04, "accepted": false},
+    "consensus": {"reference_words": 219, "candidate_words": 218, "correct": 204, "substitutions": 14, "deletions": 1, "insertions": 0, "unsupported": 14, "wer_percent": 6.85, "accuracy_percent": 93.15, "accepted": false}
+  },
+  "cross_model_errors": {"distinct_events": 28, "shared_all_three": 15, "shared_exactly_two": 0, "unique_qwen": 4, "unique_cohere": 0, "unique_canary": 9},
+  "shared_error_classification": {"dialect_and_vernacular_substitutions": 14, "deletions": 1},
+  "consensus": {"identical_to_cohere": true, "qwen_events_corrected": 4, "canary_events_corrected": 9, "cohere_events_changed": 0, "regressions": 0, "conclusion": "No gain beyond selecting Cohere on this development track."},
+  "oracle": {"label": "reference-informed diagnostic upper bound, not deployable audio-only accuracy", "correct_words": 204, "unrecoverable_positions": 15, "accuracy_percent": 93.15, "acceptance_met": false},
+  "normalization_sensitivity": {"label": "diagnostic only; Experiment 1E scores unchanged", "vernacular_equivalence_recoveries_per_candidate": 14, "qwen_accuracy_percent": 97.72, "cohere_accuracy_percent": 99.54, "canary_accuracy_percent": 95.43, "consensus_accuracy_percent": 99.54},
+  "recommendation": "Experiment 1G should test a separately authorized reference-isolated dialect-faithful candidate-generation method with a target-independent frozen policy, unchanged primary gate, and subsequent independent validation. Voting or candidate selection alone cannot satisfy the gate.",
+  "experiment_1g_executed": false,
+  "local_evidence": "Private execution directory contains complete positional inventory, scripts, findings, report and manual continuation package.",
+  "limitations": ["Single contaminated development recording.", "Orthographic error evidence does not identify acoustic or language-model cause.", "Reference-informed oracle and diagnostic normalization are not achieved audio-only results.", "No production or independent-validation claim."],
+  "publication": "withheld_pending_authorization"
+}
