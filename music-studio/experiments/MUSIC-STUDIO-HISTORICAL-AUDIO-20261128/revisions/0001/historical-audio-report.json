@@ -1,0 +1,335 @@
+{
+  "assignment": "MUSIC-STUDIO-HISTORICAL-AUDIO-20261128",
+  "responsible_directing_agent": "ChatGPT",
+  "recorded_at": "2026-11-28T23:26:04.000047+00:00",
+  "evidence_class": "mixed",
+  "historical_directory_date": "2026-11-22",
+  "original_execution_dates": "Not independently established",
+  "import_baseline": "bc45eac834cd5f1b3d697d6a668c288a27317d81",
+  "original_application_revision": "Not established",
+  "experiments": [
+    {
+      "historical_experiment": "minimax-ace-ab",
+      "title": "Memphis Bus Ticket",
+      "original_report": {
+        "historical_relative_path": "minimax-ace-ab/results.json",
+        "sha256": "d5983590273cf109c72f0a0dbe6317ba888b3c3375038a0f660df9a36383a659",
+        "source_mtime_ns": 1795337438188811328
+      },
+      "requested_duration_seconds": 84,
+      "comparison_duration_range_seconds": [
+        80,
+        90
+      ],
+      "ace": {
+        "audio": {
+          "provenance": {
+            "historical_relative_path": "minimax-ace-ab/ace/request00.wav",
+            "sha256": "cbb81cd35784ff5340002e54ed5593ce45d952e518e94a9f593ce33ee857ae81",
+            "source_mtime_ns": 1795335992171391845
+          },
+          "format": [
+            {
+              "codec_name": "pcm_f32le",
+              "sample_rate": "48000",
+              "channels": 2
+            }
+          ],
+          "duration_seconds": 83.2,
+          "decoded_frames": 3993600,
+          "finite": true,
+          "peak": 1.080808162689209,
+          "rms": 0.14636105298995972,
+          "samples_at_or_above_full_scale": 6,
+          "rms_by_10_seconds": [
+            0.0952572226524353,
+            0.12036257982254028,
+            0.14182481169700623,
+            0.19371432065963745,
+            0.1796671748161316,
+            0.16894136369228363,
+            0.131361186504364,
+            0.13758708536624908,
+            0.007770278491079807
+          ]
+        },
+        "timing": {
+          "total_seconds": 72.30962102400372
+        }
+      },
+      "minimax": {
+        "audio": {
+          "provenance": {
+            "historical_relative_path": "minimax-ace-ab/minimax/memphis-bus-ticket.wav",
+            "sha256": "32e657176f21723ed6cb852c83172b7bff5cb15fc1f27046242f4dd35d73f5d9",
+            "source_mtime_ns": 1795337365589347086
+          },
+          "format": [
+            {
+              "codec_name": "pcm_f32le",
+              "sample_rate": "44100",
+              "channels": 2
+            }
+          ],
+          "duration_seconds": 66.188481,
+          "decoded_frames": 2918912,
+          "finite": true,
+          "peak": 0.9998217821121216,
+          "rms": 0.12606005370616913,
+          "samples_at_or_above_full_scale": 0,
+          "rms_by_10_seconds": [
+            0.14343324303627014,
+            0.158156156539917,
+            0.14492015540599823,
+            0.12774038314819336,
+            0.09754390269517899,
+            0.0901055708527565,
+            0.0866018757224083
+          ]
+        },
+        "timing": {
+          "clip_loaded": 1.778519215004053,
+          "gpu_peak_allocated_bytes": 11992320512,
+          "gpu_peak_reserved_bytes": 16204693504,
+          "autoregression_complete": 214.44080239196774,
+          "generated_conditioning_seconds": 66.2,
+          "dit_loaded": 214.9067803969956,
+          "diffusion_complete": 399.3080861970084,
+          "decode_complete": 416.3748598519596,
+          "wav_saved": 416.47717890900094
+        }
+      },
+      "limitations": [
+        "One generated recording per engine.",
+        "No formal controlled listening comparison.",
+        "Finite decoded samples do not establish musical quality.",
+        "Native engine settings differ."
+      ]
+    },
+    {
+      "historical_experiment": "sax-minimax-ace-ab",
+      "title": "Leave the Radio On",
+      "original_report": {
+        "historical_relative_path": "sax-minimax-ace-ab/results.json",
+        "sha256": "2b02b4983a2b73d113cd845f265f1ad9617af5cae708f78d06a7da3caa2a45a9",
+        "source_mtime_ns": 1795338369190929009
+      },
+      "requested_duration_seconds": 78,
+      "comparison_duration_range_seconds": [
+        70,
+        85
+      ],
+      "ace": {
+        "audio": {
+          "provenance": {
+            "historical_relative_path": "sax-minimax-ace-ab/ace/request00.wav",
+            "sha256": "52885ff29e7dc2f79ebefb3f9b0b8a763b2d99b4aaa6415f65931aa8d228bc5f",
+            "source_mtime_ns": 1795338134788306751
+          },
+          "format": [
+            {
+              "codec_name": "pcm_f32le",
+              "sample_rate": "48000",
+              "channels": 2
+            }
+          ],
+          "duration_seconds": 77.44,
+          "decoded_frames": 3717120,
+          "finite": true,
+          "peak": 1.0044879913330078,
+          "rms": 0.12256358563899994,
+          "samples_at_or_above_full_scale": 3,
+          "rms_by_10_seconds": [
+            0.10420195758342743,
+            0.12465717643499374,
+            0.13420508801937103,
+            0.1332606077194214,
+            0.13160093128681183,
+            0.14321836829185486,
+            0.12703926861286163,
+            0.01610315777361393
+          ]
+        },
+        "timing": {
+          "total_seconds": 68.2791074970155
+        }
+      },
+      "minimax": {
+        "audio": {
+          "provenance": {
+            "historical_relative_path": "sax-minimax-ace-ab/minimax/leave-the-radio-on.wav",
+            "sha256": "387a37040df7f3c94ab31fb118bb7835b4f36726eb8efe1863221696b7a1ff2d",
+            "source_mtime_ns": 1795338313883250800
+          },
+          "format": [
+            {
+              "codec_name": "pcm_f32le",
+              "sample_rate": "44100",
+              "channels": 2
+            }
+          ],
+          "duration_seconds": 19.795011,
+          "decoded_frames": 872960,
+          "finite": true,
+          "peak": 0.9998913407325745,
+          "rms": 0.14457648992538452,
+          "samples_at_or_above_full_scale": 0,
+          "rms_by_10_seconds": [
+            0.12286479026079178,
+            0.16380013525485992
+          ]
+        },
+        "timing": {
+          "clip_loaded": 0.6028844680404291,
+          "gpu_peak_allocated_bytes": 11988392448,
+          "gpu_peak_reserved_bytes": 16204693504,
+          "autoregression_complete": 70.25962561101187,
+          "generated_conditioning_seconds": 19.8,
+          "dit_loaded": 70.31851744902087,
+          "diffusion_complete": 117.23028980300296,
+          "decode_complete": 127.32559381402098,
+          "wav_saved": 127.36137166299159
+        }
+      },
+      "limitations": [
+        "One generated recording per engine.",
+        "No formal controlled listening comparison.",
+        "Finite decoded samples do not establish musical quality.",
+        "Native engine settings differ.",
+        "ACE automatic meter resolved to 2 despite the 12/8 caption."
+      ],
+      "matched_inputs": {
+        "lyrics": {
+          "identical": true,
+          "sha256": "be287e0406f2067c2846dafb0f5a44ddceb9d7d29191506ba4cff3fdaf7789db"
+        },
+        "caption": {
+          "identical": true,
+          "sha256": "64716748c396283d76787f5e55134efef79d122c5b7aaa0f5c5d3496db4ef627"
+        },
+        "ace_resolved_meter": "2",
+        "ace_keyscale": "Bb major",
+        "ace_duration_request": 78,
+        "minimax_max_duration": 78
+      }
+    },
+    {
+      "historical_experiment": "sax-minimax-retry",
+      "original_report": {
+        "historical_relative_path": "sax-minimax-retry/results.json",
+        "sha256": "58c7de9e01647ec9df8c206afaf867ee08890a24dae7c7e495eb41d9c94f4e70",
+        "source_mtime_ns": 1795338878844024126
+      },
+      "status": "retry_completed_but_comparability_failed",
+      "request_changes": {
+        "seed": {
+          "before": 20261123,
+          "after": 20261124
+        }
+      },
+      "audio": {
+        "provenance": {
+          "historical_relative_path": "sax-minimax-retry/minimax/leave-the-radio-on.wav",
+          "sha256": "44ef3f06753284b0e6f1e42bd83b4bc6519f1ed60817402a470dc975ad494743",
+          "source_mtime_ns": 1795338837616256245
+        },
+        "format": [
+          {
+            "codec_name": "pcm_f32le",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "duration_seconds": 25.66966,
+        "decoded_frames": 1132032,
+        "finite": true,
+        "peak": 0.9999909996986389,
+        "rms": 0.18077097833156586,
+        "samples_at_or_above_full_scale": 0,
+        "rms_by_10_seconds": [
+          0.21045467257499695,
+          0.1817425936460495,
+          0.10758320242166519
+        ]
+      },
+      "timing": {
+        "clip_loaded": 0.6164854289963841,
+        "gpu_peak_allocated_bytes": 12020979200,
+        "gpu_peak_reserved_bytes": 16204693504,
+        "autoregression_complete": 84.01776552101364,
+        "generated_conditioning_seconds": 25.68,
+        "dit_loaded": 84.07338929601246,
+        "diffusion_complete": 147.70790814899374,
+        "decode_complete": 157.82258325401926,
+        "wav_saved": 157.8563800380216
+      },
+      "fair_comparison": false,
+      "reason": "Decoded duration is far below 70\u201385 seconds. Two-section adherence has not been established.",
+      "minimum_duration_eos_gating": "Proposed, not implemented or tested"
+    },
+    {
+      "historical_experiment": "minimax-warm-hardware-pair",
+      "records": [
+        {
+          "original_report": {
+            "historical_relative_path": "music-minimax-warm.CtnyXmJw/hardware-pair.76p6l7lx/music-job-22xwsxgs/timing.json",
+            "sha256": "992fb2c27a17982aa45370c0028d8b00eeafbe9642a6ef314004e0ef669c4332",
+            "source_mtime_ns": 1795388501732031819
+          },
+          "timing": {
+            "clip_loaded": 0.57615075702779,
+            "memory_measurement_scope": "warm process lifetime",
+            "gpu_peak_allocated_bytes": 12788542976,
+            "gpu_peak_reserved_bytes": 16271802368,
+            "autoregression_complete": 75.8374291289947,
+            "generated_conditioning_seconds": 23.36,
+            "dit_loaded": 75.89154275704641,
+            "diffusion_complete": 131.55919062602334,
+            "decode_complete": 139.09555950504728,
+            "wav_saved": 139.1449644570239
+          }
+        },
+        {
+          "original_report": {
+            "historical_relative_path": "music-minimax-warm.CtnyXmJw/hardware-pair.76p6l7lx/music-job-sphy3u3e/timing.json",
+            "sha256": "0cbe4f4a7aa1f861c0c16d16804138a38826604fd37e2105b2b397ae594287ee",
+            "source_mtime_ns": 1795388631903453113
+          },
+          "timing": {
+            "clip_loaded": 0.00029670901130884886,
+            "memory_measurement_scope": "warm process lifetime",
+            "gpu_peak_allocated_bytes": 12788542976,
+            "gpu_peak_reserved_bytes": 16275996672,
+            "autoregression_complete": 69.07746595703065,
+            "generated_conditioning_seconds": 23.36,
+            "dit_loaded": 69.08200950099854,
+            "diffusion_complete": 121.89155753602972,
+            "decode_complete": 129.41084677702747,
+            "wav_saved": 129.46286707901163
+          }
+        }
+      ],
+      "limitations": [
+        "Two recorded takes only.",
+        "Execution order not independently established.",
+        "GPU peak measurements cover warm process lifetime.",
+        "No causal performance improvement established.",
+        "No perceptual music-quality assessment."
+      ]
+    }
+  ],
+  "owner_subjective_assessment": {
+    "generated_music_quality": "Unacceptable",
+    "description": "Uncomfortable to listen to",
+    "formal_numeric_score": null,
+    "cause_established": false
+  },
+  "conclusions": [
+    "MiniMax duration shortfalls were observed in both comparisons.",
+    "The seed retry did not establish a fair duration-matched comparison.",
+    "Successful decoding does not establish acceptable musical quality.",
+    "No general model superiority is established."
+  ],
+  "publication": "withheld_pending_authorization",
+  "new_inference_performed": false
+}
