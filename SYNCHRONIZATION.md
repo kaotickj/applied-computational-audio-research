@@ -4,7 +4,7 @@
 
 Established 2026-11-25; reconciliation authorized 2026-11-26. See GOVERNANCE.md for authority and implementation boundaries.
 
-Every meaningful milestone from authorized research workstreams, including Plague's Voice Studio, Plague's Broadcast Station: Handy Edition and relevant Local Chat work, must be recorded in this canonical private academic repository. Maintain the corresponding application repository where applicable and record a separate publication disposition. This is a standing completion criterion, not an optional end-of-project export. Public disclosure is never required merely to complete private research synchronization.
+Every meaningful milestone from authorized research workstreams, including Plague's Voice Studio, Plague's Broadcast Station: Handy Edition, Plague's Music Studio and relevant Local Chat work, must be recorded in this canonical private academic repository. Maintain the corresponding application repository where applicable and record a separate publication disposition. This is a standing completion criterion, not an optional end-of-project export. Public disclosure is never required merely to complete private research synchronization.
 
 ## Repository registry
 
@@ -14,6 +14,7 @@ Every meaningful milestone from authorized research workstreams, including Plagu
 | Controlled publication destination | kaotickj/applied-computational-audio | 1472956382 | Private (future public-facing) |
 | Local Chat application (registry extension pending) | kaotickj/local-chat | 1466936854 | Private |
 | Voice Studio application | kaotickj/plagues-voice-studio | 1421759542 | Public |
+| Music Studio application (registry extension pending) | kaotickj/plagues-blues-singer-genie | 1427842480 | Public |
 | Broadcast Station Handy application | kaotickj/plagues-broadcast-station-handy | 1471026644 | Private |
 | Legacy Broadcast Station (not a Handy development target) | kaotickj/plagues-broadcast-station | 1429312720 | Public |
 
@@ -23,9 +24,9 @@ Verify identity, visibility, active branch and HEAD before each write. Voice Stu
 
 1. Preserve the protocol, exact experiment identity, source revision, commands, model/runtime versions, compact primary results, failures, analysis, limitations and provenance. Record SHA-256 hashes where applicable.
 2. Maintain the applicable application repository and its handoff with the relevant engineering changes, tests and research status. Record the application commit or explicitly state why no application change is needed.
-3. Submit academic records for coordinator integration under voice-studio/ or broadcast-station/ in this private repository; the coordinator updates handoff.md and CHANGELOG.md. Local Chat records require authorized sanitized intake until its registry extension is qualified; never mislabel them as another project. Record shared methodologies and cross-project findings in methodology/ or supplementary-material/.
+3. Submit academic records for coordinator integration under voice-studio/ or broadcast-station/ in this private repository; the coordinator updates handoff.md and CHANGELOG.md. Music Studio and relevant Local Chat records require authorized sanitized intake until their respective registry extensions are qualified; never mislabel them as another project. Music Studio inclusion is an owner scope clarification, not deployment of native intake support. Record shared methodologies and cross-project findings in methodology/ or supplementary-material/.
 4. Cross-reference exact application commit identifiers and research record paths/commits as appropriate. Verify the remote commits and record any pending synchronization. If one repository cannot be updated, mark that leg pending and resume it at the next opportunity; never claim full sync prematurely.
-5. Keep unpublished scientific findings, restricted data, private code and research drafts private. Because Voice Studio is public, only publication-safe engineering changes and documentation may be pushed there; retain unpublished findings in this private repository until authorized. Do not mirror private research into public Git history.
+5. Keep unpublished scientific findings, restricted data, private code and research drafts private. Because Voice Studio and Music Studio are public, only publication-safe engineering changes and documentation may be pushed there; retain unpublished findings in this private repository until authorized. Do not mirror private research into public Git history.
 6. Do not commit regenerable bulk audio, weights, caches or large intermediates; preserve reproducibility and irreplaceable evidence per DATA_AVAILABILITY.md.
 
 Sync applies to successful, failed, blocked and exploratory experiments, as well as confirmed findings. It does not require copying the entire application codebase into this research repository or committing unrelated application changes. Existing historical evidence remains an import backlog until verified and committed.
