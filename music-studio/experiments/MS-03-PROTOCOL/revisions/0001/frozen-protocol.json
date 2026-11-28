@@ -1,0 +1,164 @@
+{
+  "assignment": "MS-03-PROTOCOL",
+  "recorded_at": "2026-11-28T23:51:34.060523+00:00",
+  "scientific_status": "proposed",
+  "original_protocol_sha256": "02d6e8d7a4de7714ac5b8783cf48b22a55fc95b73fe052431c83e18508d3af48",
+  "protocol": {
+    "assignment": "MS-03",
+    "scientific_status": "proposed",
+    "recorded_at": "2026-11-28T23:49:11.864950+00:00",
+    "academic_baseline": "78ce2163a18d84a25bd42a3087e9caf16ee493a5",
+    "application_comparison_baseline": "9eb86fe780853c1822fcdad60589876a38949a3b",
+    "central_sha256": "985d6bf51b98344682bfdb4676c8d9fda023d8f002079f95b82a59b01e630c8c",
+    "verified_model_weights": [
+      {
+        "file": "text_encoders/minimax_music3_text_encoder_pruned_int8_convrot.safetensors",
+        "sha256": "010b7416d2336a08c711bc22ee65849c9623069ddb7d89bec011a75699e52014",
+        "bytes": 9196611886
+      },
+      {
+        "file": "diffusion_models/minimax_music3_dit_int8_convrot.safetensors",
+        "sha256": "d6b959633e69899f99f3a92d6741c0fe79f26958a30811e50e372ef978b24d5f",
+        "bytes": 2502161682
+      },
+      {
+        "file": "vae/minimax_music3_dav.safetensors",
+        "sha256": "2a32155b769be01445fcc2a8663b910fc9e1751e18dc1c3ec528064512d9ef0c",
+        "bytes": 216696128
+      }
+    ],
+    "verified_upstream_blobs": {
+      "comfy/sd.py": "07f6b004822ed8b440d91f5d122cc9c62bd61c39",
+      "comfy/utils.py": "9d428226c6d1e69af4fe9c7cc75ba3798f7798ce",
+      "comfy_extras/nodes_minimax_music.py": "e22103b0821b6926871c5e34878a3f560e762314"
+    },
+    "historical_latents_found": 0,
+    "request_candidates": [
+      {
+        "relative_path": "sax-minimax-ace-ab/minimax/request.json",
+        "request_sha256": "9a34e0f4debd2c3d470de07d3069231a98fc0831965daadca723b25bfd3ca670",
+        "lyrics_sha256": "be287e0406f2067c2846dafb0f5a44ddceb9d7d29191506ba4cff3fdaf7789db",
+        "caption_sha256": "64716748c396283d76787f5e55134efef79d122c5b7aaa0f5c5d3496db4ef627",
+        "historical_input_hashes_match": true,
+        "parameters": {
+          "cfg": 1.7,
+          "cfg_scale": 1.7,
+          "max_duration": 78,
+          "sampler": "euler",
+          "scheduler": "simple",
+          "seed": 20261123,
+          "steps": 30,
+          "top_k": 50
+        }
+      },
+      {
+        "relative_path": "sax-minimax-retry/minimax/request.json",
+        "request_sha256": "ef0f957c64782bebc3c97465705ff000ae370d4f9be2a5e729a9863098a68237",
+        "lyrics_sha256": "be287e0406f2067c2846dafb0f5a44ddceb9d7d29191506ba4cff3fdaf7789db",
+        "caption_sha256": "64716748c396283d76787f5e55134efef79d122c5b7aaa0f5c5d3496db4ef627",
+        "historical_input_hashes_match": true,
+        "parameters": {
+          "cfg": 1.7,
+          "cfg_scale": 1.7,
+          "max_duration": 78,
+          "sampler": "euler",
+          "scheduler": "simple",
+          "seed": 20261124,
+          "steps": 30,
+          "top_k": 50
+        }
+      }
+    ],
+    "new_generation_budget": 1,
+    "conditions": [
+      {
+        "name": "A",
+        "tile": 1536,
+        "overlap": 64
+      },
+      {
+        "name": "A2",
+        "tile": 1536,
+        "overlap": 64
+      },
+      {
+        "name": "B",
+        "tile": "full latent",
+        "overlap": 0
+      },
+      {
+        "name": "C",
+        "tile": 1536,
+        "overlap": 256
+      }
+    ],
+    "controls": [
+      "Identical frozen diffusion latent for every condition",
+      "Preserve latent shape, dtype and checksum",
+      "Record actual decoder execution dtype",
+      "Verify actual number of decoder calls",
+      "No silent tiled fallback in single-tile condition",
+      "Preserve all raw float WAVs",
+      "Measure baseline repeatability",
+      "Compare waveform residuals near and away from tile joins",
+      "Separate objective waveform and perceptual comparisons",
+      "Randomized level-matched listening copies",
+      "Preserve failures and incomplete conditions"
+    ],
+    "gpu_policy_changes": false,
+    "gpu_execution_performed": false,
+    "production_changes": false,
+    "publication": "withheld_pending_authorization"
+  },
+  "latent_discovery": {
+    "directories_searched": [
+      "minimax-ace-ab",
+      "sax-minimax-ace-ab",
+      "sax-minimax-retry",
+      "studio-minimax-integration",
+      "music-minimax-warm.CtnyXmJw"
+    ],
+    "candidate_count": 0,
+    "decoder_integrity_verified": true
+  },
+  "selected_request": {
+    "historical_relative_path": "sax-minimax-ace-ab/minimax/request.json",
+    "sha256": "9a34e0f4debd2c3d470de07d3069231a98fc0831965daadca723b25bfd3ca670",
+    "parameters": {
+      "seed": 20261123,
+      "max_duration": 78,
+      "cfg_scale": 1.7,
+      "top_k": 50,
+      "steps": 30,
+      "cfg": 1.7,
+      "sampler": "euler",
+      "scheduler": "simple"
+    }
+  },
+  "capture_worker": {
+    "original_source_sha256": "771f41be81bb856cbe96a922d4a59f74746183447e509ee309ec8cc2062a42a2",
+    "candidate_sha256": "8e33c2d1e1dbf12e91c71dcf7226a9e4b8a146b4a974fa730b322e83b6fe9283",
+    "generation_prefix_preserved": true,
+    "static_compilation_passed": true,
+    "runtime_qualification": "pending",
+    "latent_format": "safetensors",
+    "decoder_execution_removed": true
+  },
+  "additional_controls": [
+    "Single-tile condition must record one decoder invocation.",
+    "If latent fits inside baseline tile, tiling hypothesis is untested.",
+    "Do not retry generation automatically after early EOS.",
+    "Record failed conditions without replacing their evidence.",
+    "Compare baseline repeatability before interpreting residuals.",
+    "Do not force unsupported decoder arithmetic precision."
+  ],
+  "limitations": [
+    "No historical latent found in searched directories only.",
+    "One new generation may not reproduce the historical waveform.",
+    "Static compilation is not runtime qualification.",
+    "No perceptual or causal findings claimed."
+  ],
+  "gpu_execution_performed": false,
+  "production_changes": false,
+  "publication": "withheld_pending_authorization"
+}
