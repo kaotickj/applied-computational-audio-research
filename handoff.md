@@ -10,7 +10,7 @@ Broadcast Station source: https://github.com/kaotickj/plagues-broadcast-station-
 
 ## Scope
 
-Two established research tracks: speech synthesis and performance-preserving voice transformation (Voice Studio); music recognition, instrumental classification, hallucination mitigation and temporal alignment (Broadcast Station). Local Chat is supporting infrastructure, not a separate scientific research track; earlier scope descriptions are historical. Proposed outputs: academic monograph, two focused manuscripts, machine-readable supplemental evidence and reproduction tools. Publication requires explicit approval and verified evidence.
+Three established research tracks: speech synthesis and performance-preserving voice transformation (Voice Studio); music recognition, instrumental classification, hallucination mitigation and temporal alignment (Broadcast Station). The third track covers music generation, musical coherence and perceptual quality (Music Studio). Local Chat is supporting infrastructure, not a separate scientific research track; earlier scope descriptions are historical. Proposed outputs: academic monograph, two focused manuscripts, machine-readable supplemental evidence and reproduction tools. Publication requires explicit approval and verified evidence.
 
 ## Research priority and acceptance target (owner direction, 2026-11-27)
 
@@ -258,3 +258,67 @@ This checkpoint is AI-assisted documentation based on prior GitHub inspection an
 Owner scope clarification (2026-11-28): Voice Studio remains active research and development within the audio research program, including voice generation, runtime and performance improvements. Only the proposed change to its GPU usage policy and shared controller retrofit is canceled. Preserve its existing GPU usage policy; future changes to that policy require explicit owner direction. This is not a development freeze, a defect-only maintenance rule, or a general restriction on application improvement. Broadcast Station Handy is the current research and development priority because it is not functioning as expected. Local Chat remains monitoring-only supporting infrastructure. This clarification narrows the owner's local GPU protocol scope, not research participation obligations, accepted terms, scientific controls, publication rights or coordinator boundaries.
 
 Handy targeted offline integration and application regression are complete; engineering evidence/accounting and live lifecycle/engine qualification remain separate outstanding legs. Activation remains disabled. This documentation increment does not certify academic receipt integration of engineering tests or authorize a release. The overbroad stability-first proposal in the earlier governance branch revision is superseded. Coordinator review and serialized integration required.
+
+## Music Studio verified continuation (2026-11-28)
+
+Plague's Music Studio is a distinct research workstream
+within Applied Computational Audio Research.
+
+Application repository: kaotickj/plagues-blues-singer-genie,
+ID 1427842480, public.
+Verified development branch: feature/minimax-local-audio-20261122.
+Verified development commit: 9eb86fe780853c1822fcdad60589876a38949a3b.
+Main remains 02853c5389d412967a45882e3c821e40cbce67ba.
+
+The application development source passed 45 regression
+tests and the source GUI smoke test. Installer builds
+remain unqualified. No release authorized.
+
+Private full integration source: 366fe2d108e2f56a4cf9c4185401b19021f94d68.
+Private writing-runtime components remain excluded from
+the public source integration.
+
+Research Sync registry PR #23 merged:
+601b4bb5eb32de75f8c4bc2b4c49accf200bfb35.
+All 53 qualification tests passed. Production registry
+deployed, installed module SHA-256:
+5da24a0bb3be5e49560696717456441bcc101c18c0fe733da9ce67418e782b27.
+115 existing remote receipts reverified. Database and
+existing receipts preserved; two historical quarantines
+remain undisturbed.
+
+Engineering academic receipt:
+55734bbe5c6b592d2ce7465edf749b0438a0ed3e.
+Application and academic legs verified for sanitized
+development source.
+
+Historical audio academic receipt:
+afbd08ae01c7b12fb8fe4f1967168e977e8a47a4.
+Academic leg verified. Original experimental application
+revision unestablished; historical application leg pending.
+Do not substitute the import baseline for original
+experimental provenance.
+
+Primary objective: acceptable perceptual music quality.
+Owner listening has rejected the generated sound quality.
+Formal numeric perceptual scores and causal diagnosis
+remain unavailable. Runtime, duration and residency are
+secondary objectives.
+
+Next proposed Music Studio assignment:
+MS-01, CPU-only acoustic diagnostics of existing verified
+recordings. Preserve original audio. Examine waveform,
+spectral, loudness, distortion, stereo and continuity
+indicators without claiming that these establish musical
+quality or a cause. No new music generation required.
+
+Handy remains the owner-designated immediate R&D priority.
+Voice Studio remains active R&D with unchanged GPU policy.
+No Music Studio GPU policy changes, deployment expansion,
+publication or application release authorized here.
+
+This checkpoint supersedes older pending Music Studio
+registry, source synchronization and historical-intake
+status statements. Historical records remain preserved.
+
+Publication: withheld_pending_authorization.
