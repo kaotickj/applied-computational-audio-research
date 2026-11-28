@@ -34,6 +34,10 @@ Goodneighbor Blues audio-only lyrics recognition and word-level alignment first,
 
 Local Chat is supporting infrastructure for research and development, not a separate scientific research track. Its earlier related-workstream references are historical; preserve existing evidence. The sole local master is `/home/kaotickj/AgentShared/AGENTS.md`; `/home/kaotickj/AGENTS.md` must route there rather than maintain an independent copy. Read the global entry point, central master, application AGENTS/handoff, then academic AGENTS/handoff and linked governance. Current explicit owner instructions resolve conflicting standing operational instructions within their scope; they do not silently expand public license rights, accepted participation terms or release authority. Handoffs record verified state; historical records preserve evidence rather than set current policy.
 
+## Owner scope clarification (2026-11-28): Music Studio
+
+Plague's Music Studio is included as a distinct audio research and development workstream for music synthesis and generation, including audio quality, musical coherence, prompt/lyrics adherence and local model/runtime integration. Verified application repository: `kaotickj/plagues-blues-singer-genie` (ID 1427842480, public, default main; verified source checkpoint `02853c5389d412967a45882e3c821e40cbce67ba`). The repository retains its historical name. Verify actual development branch and local checkout before modifying. Research Sync native project registration and historical evidence inventory are pending; do not mislabel submissions as Voice Studio or Broadcast Station. Apply private evidence and publication boundaries. This scope clarification does not authorize experiments, a GPU-policy change, retrofit, deployment, release or access expansion. Handy remains the immediate priority; other existing directions remain unchanged.
+
 ## Research integrity
 
 - Read root handoff.md and the applicable accepted policy revisions before work. Submit milestone summaries for the coordinator to update handoff.md and CHANGELOG.md; do not edit these shared files directly as a routine producer.
