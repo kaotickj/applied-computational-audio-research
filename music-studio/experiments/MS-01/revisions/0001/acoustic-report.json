@@ -1,0 +1,567 @@
+{
+  "assignment": "MS-01",
+  "completed_at": "2026-11-28T23:38:03.465043+00:00",
+  "status": "executed",
+  "recordings_analyzed": 5,
+  "original_audio_hashes_verified": true,
+  "gpu_requested": false,
+  "new_inference": false,
+  "records": [
+    {
+      "recording": "memphis-ace",
+      "relative_source": "minimax-ace-ab/ace/request00.wav",
+      "source_sha256": "cbb81cd35784ff5340002e54ed5593ce45d952e518e94a9f593ce33ee857ae81",
+      "source_mtime_ns": 1795335992171391845,
+      "sample_rate": 48000,
+      "channels": 2,
+      "full_recording": {
+        "duration_seconds": 83.2,
+        "peak_dbfs": 0.6749723197889999,
+        "rms_dbfs": -16.69148943664532,
+        "crest_factor_db": 17.36646175643432,
+        "samples_at_or_above_full_scale": 6,
+        "samples_at_or_above_0_999": 7,
+        "dc_offset": [
+          0.0007117353804535061,
+          0.0011682469912101367
+        ],
+        "sample_difference_p99_9": 0.20092776126787193,
+        "sample_difference_p99_9_relative_to_rms": 1.3728225908234508,
+        "rms_50ms_percentiles_dbfs": {
+          "5": -36.472667063700335,
+          "10": -30.085018358542868,
+          "25": -24.421609177652144,
+          "50": -21.04261221994477,
+          "75": -16.371371906625154,
+          "90": -11.750087153540264,
+          "95": -10.446217368168336
+        },
+        "percent_windows_below_minus_60_dbfs": 1.0817307692307692,
+        "stereo_correlation": 0.9048627811427015,
+        "left_right_balance_db": -0.13902564882474167,
+        "side_to_mid_energy_db": -13.009560575125649,
+        "first_100ms_rms_dbfs": -20.436782549511364,
+        "last_100ms_rms_dbfs": -60.703835805734634,
+        "last_500ms_rms_dbfs": -60.780152170866415,
+        "last_sample_absolute_max": 0.001124996691942215,
+        "spectrum": {
+          "fft_size": 4096,
+          "hop_samples": 2048,
+          "frames": 1949,
+          "centroid_hz": 704.5408512910561,
+          "energy_percent": {
+            "20-80Hz": 20.56303345914024,
+            "80-250Hz": 28.669680400751208,
+            "250-500Hz": 6.1051632304583405,
+            "500-2000Hz": 38.78144480573266,
+            "2000-4000Hz": 2.2725678060154815,
+            "4000-8000Hz": 3.114420137932797,
+            "8000-12000Hz": 0.40071383722962,
+            "12000-16000Hz": 0.08393488131484889,
+            "16000-20000Hz": 0.009041441424808172
+          }
+        }
+      },
+      "matched_prefix": {
+        "duration_seconds": 66.0,
+        "peak_dbfs": 0.6749723197889999,
+        "rms_dbfs": -16.36328746103394,
+        "crest_factor_db": 17.03825978082294,
+        "samples_at_or_above_full_scale": 6,
+        "samples_at_or_above_0_999": 7,
+        "dc_offset": [
+          0.000616465071815353,
+          0.0010611611074784763
+        ],
+        "sample_difference_p99_9": 0.20840334824845427,
+        "sample_difference_p99_9_relative_to_rms": 1.3710997927534672,
+        "rms_50ms_percentiles_dbfs": {
+          "5": -31.36821006315542,
+          "10": -27.500039619301248,
+          "25": -24.127296485017986,
+          "50": -20.64396037374712,
+          "75": -15.846842287800424,
+          "90": -11.47892487848691,
+          "95": -10.277378746607319
+        },
+        "percent_windows_below_minus_60_dbfs": 0.0,
+        "stereo_correlation": 0.9126261420719471,
+        "left_right_balance_db": -0.1983930701322194,
+        "side_to_mid_energy_db": -13.39007387800364,
+        "first_100ms_rms_dbfs": -20.436782549511364,
+        "last_100ms_rms_dbfs": -22.170807547799548,
+        "last_500ms_rms_dbfs": -19.207913402004383,
+        "last_sample_absolute_max": 0.08279047906398773,
+        "spectrum": {
+          "fft_size": 4096,
+          "hop_samples": 2048,
+          "frames": 1545,
+          "centroid_hz": 780.2232212496754,
+          "energy_percent": {
+            "20-80Hz": 15.857356980881907,
+            "80-250Hz": 27.46488332251389,
+            "250-500Hz": 6.063805461032684,
+            "500-2000Hz": 44.05581267740239,
+            "2000-4000Hz": 2.5052721837559067,
+            "4000-8000Hz": 3.513122448197264,
+            "8000-12000Hz": 0.43977937277267265,
+            "12000-16000Hz": 0.09017145437352718,
+            "16000-20000Hz": 0.009796099069753504
+          }
+        }
+      },
+      "full_recording_loudness": {
+        "integrated_lufs": -14.0,
+        "loudness_range_lu": 7.9,
+        "true_peak_dbtp": 0.7
+      }
+    },
+    {
+      "recording": "memphis-minimax",
+      "relative_source": "minimax-ace-ab/minimax/memphis-bus-ticket.wav",
+      "source_sha256": "32e657176f21723ed6cb852c83172b7bff5cb15fc1f27046242f4dd35d73f5d9",
+      "source_mtime_ns": 1795337365589347086,
+      "sample_rate": 44100,
+      "channels": 2,
+      "full_recording": {
+        "duration_seconds": 66.18848072562358,
+        "peak_dbfs": -0.0015481188609757092,
+        "rms_dbfs": -17.98844958327663,
+        "crest_factor_db": 17.986901464415656,
+        "samples_at_or_above_full_scale": 0,
+        "samples_at_or_above_0_999": 5,
+        "dc_offset": [
+          0.001078479056621608,
+          0.0009817916584732359
+        ],
+        "sample_difference_p99_9": 0.15578879446536364,
+        "sample_difference_p99_9_relative_to_rms": 1.2358298924986564,
+        "rms_50ms_percentiles_dbfs": {
+          "5": -44.3601598367342,
+          "10": -38.74151309277315,
+          "25": -30.762588368904254,
+          "50": -24.07520528190038,
+          "75": -17.241743384621774,
+          "90": -12.731963639214765,
+          "95": -11.315502993354977
+        },
+        "percent_windows_below_minus_60_dbfs": 0.0,
+        "stereo_correlation": 0.8055258776202028,
+        "left_right_balance_db": -0.4823451362243034,
+        "side_to_mid_energy_db": -9.64712476630694,
+        "first_100ms_rms_dbfs": -41.79962502608792,
+        "last_100ms_rms_dbfs": -52.100115512161636,
+        "last_500ms_rms_dbfs": -52.816740794877376,
+        "last_sample_absolute_max": 0.004507802426815033,
+        "spectrum": {
+          "fft_size": 4096,
+          "hop_samples": 2048,
+          "frames": 1424,
+          "centroid_hz": 620.3019388328559,
+          "energy_percent": {
+            "20-80Hz": 13.353999736488602,
+            "80-250Hz": 30.283843139143716,
+            "250-500Hz": 13.47599928059028,
+            "500-2000Hz": 37.965826651971405,
+            "2000-4000Hz": 3.0335164966682697,
+            "4000-8000Hz": 1.4515514971814307,
+            "8000-12000Hz": 0.37150578985820604,
+            "12000-16000Hz": 0.049981742513666626,
+            "16000-20000Hz": 0.01377566558440766
+          }
+        }
+      },
+      "matched_prefix": {
+        "duration_seconds": 66.0,
+        "peak_dbfs": -0.0015481188609757092,
+        "rms_dbfs": -17.97606931271439,
+        "crest_factor_db": 17.974521193853416,
+        "samples_at_or_above_full_scale": 0,
+        "samples_at_or_above_0_999": 5,
+        "dc_offset": [
+          0.001074843336885254,
+          0.0009777022093359876
+        ],
+        "sample_difference_p99_9": 0.15586837053298955,
+        "sample_difference_p99_9_relative_to_rms": 1.2347000362554663,
+        "rms_50ms_percentiles_dbfs": {
+          "5": -44.054892713158665,
+          "10": -38.50813889614242,
+          "25": -30.63635463574228,
+          "50": -24.04531307823003,
+          "75": -17.220731438827677,
+          "90": -12.723838572067411,
+          "95": -11.313362849771664
+        },
+        "percent_windows_below_minus_60_dbfs": 0.0,
+        "stereo_correlation": 0.8055258248379256,
+        "left_right_balance_db": -0.4823453804212541,
+        "side_to_mid_energy_db": -9.647120137093477,
+        "first_100ms_rms_dbfs": -41.79962502608792,
+        "last_100ms_rms_dbfs": -53.061388587159534,
+        "last_500ms_rms_dbfs": -52.771149124680406,
+        "last_sample_absolute_max": 0.0026509668678045273,
+        "spectrum": {
+          "fft_size": 4096,
+          "hop_samples": 2048,
+          "frames": 1420,
+          "centroid_hz": 620.3019031166668,
+          "energy_percent": {
+            "20-80Hz": 13.353999813621485,
+            "80-250Hz": 30.2838428114666,
+            "250-500Hz": 13.47599939037284,
+            "500-2000Hz": 37.96582696512338,
+            "2000-4000Hz": 3.0335165211847075,
+            "4000-8000Hz": 1.45155150818623,
+            "8000-12000Hz": 0.3715057905319951,
+            "12000-16000Hz": 0.04998174041597942,
+            "16000-20000Hz": 0.013775459096800821
+          }
+        }
+      },
+      "full_recording_loudness": {
+        "integrated_lufs": -15.1,
+        "loudness_range_lu": 6.8,
+        "true_peak_dbtp": 0.0
+      }
+    },
+    {
+      "recording": "radio-ace",
+      "relative_source": "sax-minimax-ace-ab/ace/request00.wav",
+      "source_sha256": "52885ff29e7dc2f79ebefb3f9b0b8a763b2d99b4aaa6415f65931aa8d228bc5f",
+      "source_mtime_ns": 1795338134788306751,
+      "sample_rate": 48000,
+      "channels": 2,
+      "full_recording": {
+        "duration_seconds": 77.44,
+        "peak_dbfs": 0.03889498238254044,
+        "rms_dbfs": -18.23277123797383,
+        "crest_factor_db": 18.27166622035637,
+        "samples_at_or_above_full_scale": 3,
+        "samples_at_or_above_0_999": 5,
+        "dc_offset": [
+          0.0006831133120470418,
+          0.000845344958272481
+        ],
+        "sample_difference_p99_9": 0.09963815011084536,
+        "sample_difference_p99_9_relative_to_rms": 0.812950715622607,
+        "rms_50ms_percentiles_dbfs": {
+          "5": -41.67460509686423,
+          "10": -32.264159584707635,
+          "25": -24.460830936149186,
+          "50": -20.234615941716488,
+          "75": -17.49752695290193,
+          "90": -15.46892768246669,
+          "95": -13.339119716490318
+        },
+        "percent_windows_below_minus_60_dbfs": 3.359173126614987,
+        "stereo_correlation": 0.9289813415038897,
+        "left_right_balance_db": 0.6568256211156758,
+        "side_to_mid_energy_db": -14.174569210195509,
+        "first_100ms_rms_dbfs": -39.18255978194797,
+        "last_100ms_rms_dbfs": -60.95714136555295,
+        "last_500ms_rms_dbfs": -60.83397898399429,
+        "last_sample_absolute_max": 0.0011668317019939423,
+        "spectrum": {
+          "fft_size": 4096,
+          "hop_samples": 2048,
+          "frames": 1814,
+          "centroid_hz": 543.0390600496778,
+          "energy_percent": {
+            "20-80Hz": 21.866942809084946,
+            "80-250Hz": 33.181170940428565,
+            "250-500Hz": 9.695088146595193,
+            "500-2000Hz": 31.2420809946242,
+            "2000-4000Hz": 2.9244295686277666,
+            "4000-8000Hz": 0.8280179991339104,
+            "8000-12000Hz": 0.24477939506334512,
+            "12000-16000Hz": 0.016193853389901997,
+            "16000-20000Hz": 0.0012962930521700096
+          }
+        }
+      },
+      "matched_prefix": {
+        "duration_seconds": 19.0,
+        "peak_dbfs": -0.4053810532033937,
+        "rms_dbfs": -18.73996702146769,
+        "crest_factor_db": 18.3345859682643,
+        "samples_at_or_above_full_scale": 0,
+        "samples_at_or_above_0_999": 0,
+        "dc_offset": [
+          0.0005363126644285666,
+          0.0009122473633829749
+        ],
+        "sample_difference_p99_9": 0.10083661730401439,
+        "sample_difference_p99_9_relative_to_rms": 0.8722010784843717,
+        "rms_50ms_percentiles_dbfs": {
+          "5": -29.598756521531698,
+          "10": -27.07654756886142,
+          "25": -23.637671766240608,
+          "50": -21.0730460110718,
+          "75": -18.870115130108015,
+          "90": -16.36790352926937,
+          "95": -14.439570051140326
+        },
+        "percent_windows_below_minus_60_dbfs": 0.0,
+        "stereo_correlation": 0.9439725299177888,
+        "left_right_balance_db": 0.7200959298539935,
+        "side_to_mid_energy_db": -15.15153733624664,
+        "first_100ms_rms_dbfs": -39.18255978194797,
+        "last_100ms_rms_dbfs": -24.94623981255163,
+        "last_500ms_rms_dbfs": -19.417398661138865,
+        "last_sample_absolute_max": 0.03702027350664139,
+        "spectrum": {
+          "fft_size": 4096,
+          "hop_samples": 2048,
+          "frames": 444,
+          "centroid_hz": 485.5933870290894,
+          "energy_percent": {
+            "20-80Hz": 25.84529228744009,
+            "80-250Hz": 36.68265604824311,
+            "250-500Hz": 14.0960669587131,
+            "500-2000Hz": 17.240151828412927,
+            "2000-4000Hz": 5.420079306335248,
+            "4000-8000Hz": 0.5471965481745391,
+            "8000-12000Hz": 0.1441272467713162,
+            "12000-16000Hz": 0.021614969217498958,
+            "16000-20000Hz": 0.0028148066921703974
+          }
+        }
+      },
+      "full_recording_loudness": {
+        "integrated_lufs": -15.6,
+        "loudness_range_lu": 5.3,
+        "true_peak_dbtp": 0.0
+      }
+    },
+    {
+      "recording": "radio-minimax",
+      "relative_source": "sax-minimax-ace-ab/minimax/leave-the-radio-on.wav",
+      "source_sha256": "387a37040df7f3c94ab31fb118bb7835b4f36726eb8efe1863221696b7a1ff2d",
+      "source_mtime_ns": 1795338313883250800,
+      "sample_rate": 44100,
+      "channels": 2,
+      "full_recording": {
+        "duration_seconds": 19.79501133786848,
+        "peak_dbfs": -0.000943853685164915,
+        "rms_dbfs": -16.79804691913968,
+        "crest_factor_db": 16.797103065454515,
+        "samples_at_or_above_full_scale": 0,
+        "samples_at_or_above_0_999": 206,
+        "dc_offset": [
+          0.0005601300997278249,
+          0.0009017301111113353
+        ],
+        "sample_difference_p99_9": 0.12405461944453872,
+        "sample_difference_p99_9_relative_to_rms": 0.85805531695494,
+        "rms_50ms_percentiles_dbfs": {
+          "5": -31.73593202831825,
+          "10": -29.341137882761842,
+          "25": -24.188532103196287,
+          "50": -18.865032270405997,
+          "75": -15.671272485270055,
+          "90": -12.652106079047284,
+          "95": -11.547012050549293
+        },
+        "percent_windows_below_minus_60_dbfs": 0.0,
+        "stereo_correlation": 0.812245750890546,
+        "left_right_balance_db": -0.5914550259953941,
+        "side_to_mid_energy_db": -9.79858191410591,
+        "first_100ms_rms_dbfs": -25.191105389795595,
+        "last_100ms_rms_dbfs": -24.928700819646494,
+        "last_500ms_rms_dbfs": -23.90969912547839,
+        "last_sample_absolute_max": 0.010944792069494724,
+        "spectrum": {
+          "fft_size": 4096,
+          "hop_samples": 2048,
+          "frames": 425,
+          "centroid_hz": 621.4925346666118,
+          "energy_percent": {
+            "20-80Hz": 6.731725324856496,
+            "80-250Hz": 20.23436832981222,
+            "250-500Hz": 27.91483110474176,
+            "500-2000Hz": 42.234302424740655,
+            "2000-4000Hz": 1.8799573341089528,
+            "4000-8000Hz": 0.8262346747881472,
+            "8000-12000Hz": 0.1633103929882601,
+            "12000-16000Hz": 0.01291702188744529,
+            "16000-20000Hz": 0.00235339207605519
+          }
+        }
+      },
+      "matched_prefix": {
+        "duration_seconds": 19.0,
+        "peak_dbfs": -0.000943853685164915,
+        "rms_dbfs": -16.6680370342654,
+        "crest_factor_db": 16.667093180580235,
+        "samples_at_or_above_full_scale": 0,
+        "samples_at_or_above_0_999": 206,
+        "dc_offset": [
+          0.0006263192271153448,
+          0.001022933456385662
+        ],
+        "sample_difference_p99_9": 0.12526432643831076,
+        "sample_difference_p99_9_relative_to_rms": 0.8535505749229813,
+        "rms_50ms_percentiles_dbfs": {
+          "5": -31.800229791938367,
+          "10": -29.690799588457956,
+          "25": -24.168814376363223,
+          "50": -18.71719264320236,
+          "75": -15.608446820606243,
+          "90": -12.626793851351273,
+          "95": -11.452167911337188
+        },
+        "percent_windows_below_minus_60_dbfs": 0.0,
+        "stereo_correlation": 0.8155696358079572,
+        "left_right_balance_db": -0.5890404319368372,
+        "side_to_mid_energy_db": -9.88355461855583,
+        "first_100ms_rms_dbfs": -25.191105389795595,
+        "last_100ms_rms_dbfs": -18.81527488435495,
+        "last_500ms_rms_dbfs": -13.482349214190632,
+        "last_sample_absolute_max": 0.0747569352388382,
+        "spectrum": {
+          "fft_size": 4096,
+          "hop_samples": 2048,
+          "frames": 408,
+          "centroid_hz": 627.0694332170924,
+          "energy_percent": {
+            "20-80Hz": 6.808426800760496,
+            "80-250Hz": 19.35727915005803,
+            "250-500Hz": 28.190205137060936,
+            "500-2000Hz": 42.72608742846578,
+            "2000-4000Hz": 1.9015962563176638,
+            "4000-8000Hz": 0.8357635462168276,
+            "8000-12000Hz": 0.16519738825736885,
+            "12000-16000Hz": 0.013063759323061922,
+            "16000-20000Hz": 0.0023805335398364774
+          }
+        }
+      },
+      "full_recording_loudness": {
+        "integrated_lufs": -14.1,
+        "loudness_range_lu": 6.5,
+        "true_peak_dbtp": -0.0
+      }
+    },
+    {
+      "recording": "radio-minimax-retry",
+      "relative_source": "sax-minimax-retry/minimax/leave-the-radio-on.wav",
+      "source_sha256": "44ef3f06753284b0e6f1e42bd83b4bc6519f1ed60817402a470dc975ad494743",
+      "source_mtime_ns": 1795338837616256245,
+      "sample_rate": 44100,
+      "channels": 2,
+      "full_recording": {
+        "duration_seconds": 25.66965986394558,
+        "peak_dbfs": -7.817597613590196e-05,
+        "rms_dbfs": -14.857425819704758,
+        "crest_factor_db": 14.857347643728623,
+        "samples_at_or_above_full_scale": 0,
+        "samples_at_or_above_0_999": 392,
+        "dc_offset": [
+          0.0007801659148979937,
+          0.000926063935258242
+        ],
+        "sample_difference_p99_9": 0.19252799222432804,
+        "sample_difference_p99_9_relative_to_rms": 1.0650381700719636,
+        "rms_50ms_percentiles_dbfs": {
+          "5": -51.28509840850429,
+          "10": -41.87931481542957,
+          "25": -30.903417161032337,
+          "50": -20.7999298800293,
+          "75": -13.848170276972244,
+          "90": -9.644453130708342,
+          "95": -7.906345634566967
+        },
+        "percent_windows_below_minus_60_dbfs": 0.0,
+        "stereo_correlation": 0.876363686539864,
+        "left_right_balance_db": -0.8144863405443594,
+        "side_to_mid_energy_db": -11.670116194957387,
+        "first_100ms_rms_dbfs": -26.626771300673123,
+        "last_100ms_rms_dbfs": -51.58418838558303,
+        "last_500ms_rms_dbfs": -51.38448112689062,
+        "last_sample_absolute_max": 0.004576703067868948,
+        "spectrum": {
+          "fft_size": 4096,
+          "hop_samples": 2048,
+          "frames": 551,
+          "centroid_hz": 597.8198882556297,
+          "energy_percent": {
+            "20-80Hz": 21.193841408052865,
+            "80-250Hz": 24.84804606300105,
+            "250-500Hz": 14.478949563493128,
+            "500-2000Hz": 35.68090772445006,
+            "2000-4000Hz": 2.8561339252725264,
+            "4000-8000Hz": 0.6983190272970392,
+            "8000-12000Hz": 0.1353575653345069,
+            "12000-16000Hz": 0.08114942757048124,
+            "16000-20000Hz": 0.027295295528329058
+          }
+        }
+      },
+      "matched_prefix": {
+        "duration_seconds": 19.0,
+        "peak_dbfs": -7.817597613590196e-05,
+        "rms_dbfs": -13.908302275320262,
+        "crest_factor_db": 13.908224099344126,
+        "samples_at_or_above_full_scale": 0,
+        "samples_at_or_above_0_999": 386,
+        "dc_offset": [
+          0.0005855763629813695,
+          0.000677751253733421
+        ],
+        "sample_difference_p99_9": 0.20272361417860169,
+        "sample_difference_p99_9_relative_to_rms": 1.0053550274351872,
+        "rms_50ms_percentiles_dbfs": {
+          "5": -43.2700060234603,
+          "10": -36.19230278541313,
+          "25": -27.88614759923228,
+          "50": -18.58278789474025,
+          "75": -12.531287566839845,
+          "90": -9.081507508076252,
+          "95": -7.436806765056431
+        },
+        "percent_windows_below_minus_60_dbfs": 0.0,
+        "stereo_correlation": 0.8787808235522457,
+        "left_right_balance_db": -0.7185810536666697,
+        "side_to_mid_energy_db": -11.790025445826418,
+        "first_100ms_rms_dbfs": -26.626771300673123,
+        "last_100ms_rms_dbfs": -32.20574068838576,
+        "last_500ms_rms_dbfs": -28.504964342015434,
+        "last_sample_absolute_max": 0.01371007226407528,
+        "spectrum": {
+          "fft_size": 4096,
+          "hop_samples": 2048,
+          "frames": 408,
+          "centroid_hz": 558.4828868997325,
+          "energy_percent": {
+            "20-80Hz": 21.71842265387576,
+            "80-250Hz": 25.559973594639683,
+            "250-500Hz": 14.575702808706804,
+            "500-2000Hz": 35.75409881330896,
+            "2000-4000Hz": 1.4104779794110867,
+            "4000-8000Hz": 0.7273596128073968,
+            "8000-12000Hz": 0.14166824285614563,
+            "12000-16000Hz": 0.08434732956166643,
+            "16000-20000Hz": 0.027948964832486836
+          }
+        }
+      },
+      "full_recording_loudness": {
+        "integrated_lufs": -11.5,
+        "loudness_range_lu": 15.0,
+        "true_peak_dbtp": 0.4
+      }
+    }
+  ],
+  "limitations": [
+    "Exploratory retrospective sample of five recordings.",
+    "Matched prefixes control duration, not musical content.",
+    "Native sample rates differ between engines.",
+    "Sample differences are not a distortion measurement.",
+    "Spectral balance is not a perceptual quality score.",
+    "No causal diagnosis or musical winner established.",
+    "No new listening assessment performed."
+  ],
+  "academic_sync": "pending review",
+  "publication": "withheld_pending_authorization"
+}

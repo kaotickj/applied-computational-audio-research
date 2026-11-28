@@ -75,7 +75,7 @@ Service source and 31 synthetic acceptance tests added under `tools/research-syn
 
 <!-- research-sync:begin -->
 ## Plague’s Research Sync
-Latest immutable submission: `music-studio--MUSIC-STUDIO-HISTORICAL-AUDIO-20261128--1`.
+Latest immutable submission: `music-studio--MS-01--1`.
 Machine-readable records: `research-sync-index/`. Remote receipts are maintained in the private local service state. Application-leg status is recorded separately in each manifest.
 <!-- research-sync:end -->
 

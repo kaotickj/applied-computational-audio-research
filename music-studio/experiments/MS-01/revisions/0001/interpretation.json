@@ -1,0 +1,34 @@
+{
+  "assignment": "MS-01",
+  "reviewed_at": "2026-11-28T23:40:02.978207+00:00",
+  "scientific_status": "executed",
+  "reviewer": "ChatGPT",
+  "evidence_class": "exploratory",
+  "findings": [
+    "MiniMax has increased lower-midrange energy in both primary comparisons.",
+    "Excessive aggregate high-frequency energy is not supported as a consistent explanation.",
+    "Radio MiniMax recordings show substantially more near-full-scale samples.",
+    "The Radio retry is louder and has a lower crest factor.",
+    "The original Radio MiniMax recording retains considerably more energy at its ending.",
+    "MiniMax has greater side-to-mid energy in both comparisons."
+  ],
+  "limitations": [
+    "Five historical recordings only.",
+    "Musical arrangements and generated content are not controlled.",
+    "Different native sample rates.",
+    "Near-full-scale samples do not establish clipping.",
+    "Sample differences do not directly measure distortion.",
+    "No causal diagnosis established.",
+    "No formal perceptual comparison or new listening assessment."
+  ],
+  "execution_history": {
+    "first_attempt": "Blocked by missing NumPy dependency",
+    "first_attempt_failure_sha256": "565abcf08cee0602b765e5e8f2e577d2d11d5e1f28dec631be230008e35a305e",
+    "dependency_resolution": "Debian packaged NumPy 2.2.4",
+    "analysis_script_unchanged": true,
+    "second_attempt": "Completed all five recordings"
+  },
+  "next_proposed_investigation": "Inspect the generation and decoding pipeline; distinguish native waveform characteristics from export processing and test candidate saturation and quantization hypotheses.",
+  "new_gpu_execution": false,
+  "publication": "withheld_pending_authorization"
+}
