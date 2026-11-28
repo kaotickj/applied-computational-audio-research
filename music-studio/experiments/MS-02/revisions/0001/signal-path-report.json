@@ -1,0 +1,232 @@
+{
+  "assignment": "MS-02",
+  "recorded_at": "2026-11-28T23:45:18.312957+00:00",
+  "scientific_status": "executed",
+  "evidence_class": "mixed",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "upstream_source_blobs_verified": {
+    "comfy/ldm/minimax_music/dav.py": "d442559f4d48ecd39b9f3bd081114bd0d966c728",
+    "comfy_extras/nodes_audio.py": "5cce09c65e5c388c5b6b177e3d67d4a5ec8f4826",
+    "comfy/ldm/minimax_music/ar.py": "2a702c5272b48891b4e331e405a98705922252d0"
+  },
+  "installed_source_inventory": [
+    {
+      "file": "MusicStudio/minimax_worker.py",
+      "sha256": "771f41be81bb856cbe96a922d4a59f74746183447e509ee309ec8cc2062a42a2",
+      "size": 3395,
+      "source_mtime_ns": 1795339700747442924
+    },
+    {
+      "file": "MusicStudio/minimax_warm_worker.py",
+      "sha256": "ba71b35137fa74089db2d934ef4fd61ec5edcdf6171c708afd48845273b8f526",
+      "size": 4095,
+      "source_mtime_ns": 1795388938210169311
+    },
+    {
+      "file": "MusicStudio/music_engine.py",
+      "sha256": "6efd9b98af52598857183c250429d2638c25c9194826226bec66183282c9a64f",
+      "size": 29160,
+      "source_mtime_ns": 1795388678047253520
+    },
+    {
+      "file": "ComfyUI/comfy_extras/nodes_minimax_music.py",
+      "sha256": "ff0c9d6dfcd63b76fea0bf52026ee408272dc7a1ffc43fa6ced2097608e25af5",
+      "size": 3695,
+      "source_mtime_ns": 1795335748036320630
+    },
+    {
+      "file": "ComfyUI/comfy_extras/nodes_audio.py",
+      "sha256": "483466af050a43bf96f9fcdfa56ab2759dbf8611dd6a14a9543f6d136ecbdf43",
+      "size": 35175,
+      "source_mtime_ns": 1795335748032320644
+    },
+    {
+      "file": "ComfyUI/comfy/sd.py",
+      "sha256": "f65169cf94271d665a1323a786892bef3905583131f2d8f5ff13c0a399dbfcf1",
+      "size": 158919,
+      "source_mtime_ns": 1795335747924321055
+    },
+    {
+      "file": "ComfyUI/comfy/ldm/minimax/audio_vae.py",
+      "sha256": "470f7f07be8c38634b85e719bbf5d0f04ce12d2a2c9253791db61930d15e8121",
+      "size": 15950,
+      "source_mtime_ns": 1795335747916321087
+    },
+    {
+      "file": "ComfyUI/comfy/ldm/minimax/controlnet.py",
+      "sha256": "4dadf8b34d1b3e7274b7b1b88573ba8debceeb83bc0cfce010f1a6bffbc928eb",
+      "size": 4974,
+      "source_mtime_ns": 1795335747916321087
+    },
+    {
+      "file": "ComfyUI/comfy/ldm/minimax/latent_upscaler.py",
+      "sha256": "2577e352949ac65cb80e9a5ef43fc431750e913020845cdd7f822e18da494e2d",
+      "size": 8078,
+      "source_mtime_ns": 1795335747916321087
+    },
+    {
+      "file": "ComfyUI/comfy/ldm/minimax/model.py",
+      "sha256": "68900fb081fa87bec62a7eb26631f9e154db2e2ac55073c4944dd289cf1317f8",
+      "size": 46164,
+      "source_mtime_ns": 1795335747916321087
+    },
+    {
+      "file": "ComfyUI/comfy/ldm/minimax/sampling.py",
+      "sha256": "230c1de65e8ad649172123953472e19844f81e062339bf0d800809d4207e7096",
+      "size": 1295,
+      "source_mtime_ns": 1795335747916321087
+    },
+    {
+      "file": "ComfyUI/comfy/ldm/minimax/vae.py",
+      "sha256": "fd32db0e1fd277fac561c6232323afc53957ed6eb48cc50eca18730a0a6bb0d1",
+      "size": 49450,
+      "source_mtime_ns": 1795335747916321087
+    },
+    {
+      "file": "ComfyUI/comfy/ldm/minimax_music/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "source_mtime_ns": 1795335747916321087
+    },
+    {
+      "file": "ComfyUI/comfy/ldm/minimax_music/ar.py",
+      "sha256": "fe0b74593ca0c742e28a57cced1887829a2f62b8322cbfdcd606e260016b0edc",
+      "size": 18039,
+      "source_mtime_ns": 1795335747916321087
+    },
+    {
+      "file": "ComfyUI/comfy/ldm/minimax_music/dav.py",
+      "sha256": "8ba939f8f76a864584923cdc3a1b4995a6f936c3eaf0a395099be95f5fc896a8",
+      "size": 4249,
+      "source_mtime_ns": 1795335747916321087
+    },
+    {
+      "file": "ComfyUI/comfy/ldm/minimax_music/dit.py",
+      "sha256": "80bb508d8a215ed7dcc6d47ca6e94c7f8d6bda50a56c3189197bb5dbef4e8648",
+      "size": 9599,
+      "source_mtime_ns": 1795335747916321087
+    },
+    {
+      "file": "ComfyUI/comfy/ldm/minimax_music/prompt.py",
+      "sha256": "4d3d6607d6efb24117c7efc09124b344c5d7b949b7e8f2d5a86eb7efa7dd77a3",
+      "size": 2200,
+      "source_mtime_ns": 1795335747916321087
+    },
+    {
+      "file": "ComfyUI/comfy/text_encoders/minimax.py",
+      "sha256": "4ff6ea7778f8796434700ba1fcc326ff0daa71e77441ea7070eee758758f0d85",
+      "size": 13181,
+      "source_mtime_ns": 1795335747960320920
+    },
+    {
+      "file": "ComfyUI/comfy/text_encoders/minimax_music.py",
+      "sha256": "2ae0f72bc064e65aa6cde9fdd8cdbf5179397b167667ff930a720b5d85d285d5",
+      "size": 5385,
+      "source_mtime_ns": 1795335747960320920
+    }
+  ],
+  "model_headers": [
+    {
+      "file": "diffusion_models/minimax_music3_dit_int8_convrot.safetensors",
+      "file_bytes": 2502161682,
+      "header_bytes": 88920,
+      "tensor_count_by_dtype": {
+        "F32": 144,
+        "F16": 230,
+        "I8": 144,
+        "U8": 144
+      },
+      "tensor_bytes_by_dtype": {
+        "F32": 3833856,
+        "F16": 82309426,
+        "I8": 2415919104,
+        "U8": 10368
+      }
+    },
+    {
+      "file": "text_encoders/minimax_music3_text_encoder_pruned_int8_convrot.safetensors",
+      "file_bytes": 9196611886,
+      "header_bytes": 74728,
+      "tensor_count_by_dtype": {
+        "F32": 160,
+        "BF16": 167,
+        "I8": 160,
+        "U8": 161
+      },
+      "tensor_bytes_by_dtype": {
+        "F32": 6127616,
+        "BF16": 1662781440,
+        "I8": 7516192768,
+        "U8": 11435326
+      }
+    },
+    {
+      "file": "vae/minimax_music3_dav.safetensors",
+      "file_bytes": 216696128,
+      "header_bytes": 13232,
+      "tensor_count_by_dtype": {
+        "F32": 121
+      },
+      "tensor_bytes_by_dtype": {
+        "F32": 216682888
+      }
+    }
+  ],
+  "source_audit_sha256": "ce09f278239c7c4bd2e39823b291e67fae6cbb606423f2465fe3cf18297d6b46",
+  "gain_verification": [
+    {
+      "recording": "memphis-minimax",
+      "source_sha256": "32e657176f21723ed6cb852c83172b7bff5cb15fc1f27046242f4dd35d73f5d9",
+      "pooled_sample_std": 0.12605586499647495,
+      "standard_node_gain": 1.0,
+      "standard_node_gain_db": 0.0,
+      "sample_peak_before": 0.9998217821121216,
+      "sample_peak_after": 0.9998217821121216,
+      "near_full_scale_samples": 5,
+      "original_audio_unchanged": true
+    },
+    {
+      "recording": "radio-minimax",
+      "source_sha256": "387a37040df7f3c94ab31fb118bb7835b4f36726eb8efe1863221696b7a1ff2d",
+      "pooled_sample_std": 0.14457467614028688,
+      "standard_node_gain": 1.0,
+      "standard_node_gain_db": 0.0,
+      "sample_peak_before": 0.9998913407325745,
+      "sample_peak_after": 0.9998913407325745,
+      "near_full_scale_samples": 206,
+      "original_audio_unchanged": true
+    },
+    {
+      "recording": "radio-minimax-retry",
+      "source_sha256": "44ef3f06753284b0e6f1e42bd83b4bc6519f1ed60817402a470dc975ad494743",
+      "pooled_sample_std": 0.18076900542739582,
+      "standard_node_gain": 1.0,
+      "standard_node_gain_db": 0.0,
+      "sample_peak_before": 0.9999909996986389,
+      "sample_peak_after": 0.9999909996986389,
+      "near_full_scale_samples": 392,
+      "original_audio_unchanged": true
+    }
+  ],
+  "standard_node_gain_unity_for_all": true,
+  "findings": [
+    "DAV stored tensor precision is entirely FP32.",
+    "AR and DiT stored weights include extensive INT8 data.",
+    "The Music 3 DAV decoder ends with a tanh activation.",
+    "The standard audio node uses pooled standard deviation attenuation after decoding.",
+    "The installed workers directly decode tiled latents and write floating-point WAV files."
+  ],
+  "limitations": [
+    "Runtime arithmetic precision is not established.",
+    "Weight headers do not prove complete weight integrity.",
+    "Tanh is part of the trained architecture, not a proven defect.",
+    "The gain calculation is a NumPy reconstruction, not execution of the PyTorch audio node.",
+    "No identical-latent decoding comparison has been performed.",
+    "Quantization-related quality degradation remains a hypothesis.",
+    "Current installed source is not necessarily identical to the original experimental revision."
+  ],
+  "gpu_requested": false,
+  "new_inference": false,
+  "production_source_changes": false,
+  "publication": "withheld_pending_authorization"
+}
