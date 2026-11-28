@@ -1,0 +1,140 @@
+{
+  "assignment": "MS-03-LAUNCH-QUALIFICATION",
+  "recorded_at": "2026-11-28T23:58:27.795911+00:00",
+  "capture_worker_sha256": "8e33c2d1e1dbf12e91c71dcf7226a9e4b8a146b4a974fa730b322e83b6fe9283",
+  "capture_qualification": {
+    "assignment": "MS-03-CAPTURE-QUALIFICATION",
+    "completed_at": "2026-11-28T23:55:27.185316+00:00",
+    "worker_sha256": "8e33c2d1e1dbf12e91c71dcf7226a9e4b8a146b4a974fa730b322e83b6fe9283",
+    "tests_passed": 5,
+    "tests_total": 5,
+    "results": [
+      {
+        "case": "valid",
+        "passed": true,
+        "returncode": 0,
+        "calls": [
+          "encoder_loaded",
+          "conditioning",
+          "dit_loaded",
+          "diffusion",
+          "serialize",
+          "unload"
+        ],
+        "stdout_sha256": "29fe87c151d8fdea5410c1ee8d845a9ed4708a7ef90cc95ffbb6e7721bf56db9",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "case": "collision",
+        "passed": true,
+        "returncode": 1,
+        "calls": [],
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "f66a6d9b6fe12affe8d84f8003e11fe28a30f9b0ac94632cd739f18d8a4b6ace"
+      },
+      {
+        "case": "nonfinite",
+        "passed": true,
+        "returncode": 1,
+        "calls": [
+          "encoder_loaded",
+          "conditioning",
+          "dit_loaded",
+          "diffusion"
+        ],
+        "stdout_sha256": "95e8bc5c0e1a54c616786eaa2e22fe970b5b5babf6b97c6d15d4d01943d5ce14",
+        "stderr_sha256": "3fd283d1968578023a1b24b161f2ea81d3e7812d9dc7aa90e58b544727508eee"
+      },
+      {
+        "case": "wrong-shape",
+        "passed": true,
+        "returncode": 1,
+        "calls": [
+          "encoder_loaded",
+          "conditioning",
+          "dit_loaded",
+          "diffusion"
+        ],
+        "stdout_sha256": "ed1b0fecb8db03f84e8eed746daff050843325f55e10a65d27aa34de85c61194",
+        "stderr_sha256": "29f305f6e214fc2a6d1cf4138128afa95ff85913a1f70f2caf3899d1060d963a"
+      },
+      {
+        "case": "diffusion-failure",
+        "passed": true,
+        "returncode": 1,
+        "calls": [
+          "encoder_loaded",
+          "conditioning",
+          "dit_loaded",
+          "diffusion"
+        ],
+        "stdout_sha256": "222c86aa474136c32fe5d78f043954d4e865ee29a9e8416c62e3695e2ae84c28",
+        "stderr_sha256": "81c25d937737b29042ec1462e0bc370a00b13216eee378ccdbed6f3863f13bf7"
+      }
+    ],
+    "synthetic_dependencies": true,
+    "real_safetensors_serialization": true,
+    "real_gpu_execution": false,
+    "generation_budget_consumed": 0,
+    "production_source_changes": false,
+    "academic_sync": "pending review",
+    "publication": "withheld_pending_authorization"
+  },
+  "supervisor_sha256": "4a5dd68662b29da0b6fe9e5d8f933a826c37bf6fd12b516692b71557fac19646",
+  "supervisor_tests": [
+    {
+      "case": "successful_exit",
+      "status": "completed",
+      "launched": true,
+      "returncode": 0,
+      "group_cleanup_verified": true,
+      "timed_out": false,
+      "lease_reacquired_after_cleanup": true
+    },
+    {
+      "case": "failed_exit",
+      "status": "failed",
+      "launched": true,
+      "returncode": 7,
+      "group_cleanup_verified": true,
+      "timed_out": false,
+      "lease_reacquired_after_cleanup": true
+    },
+    {
+      "case": "timeout_cleanup",
+      "status": "timeout",
+      "launched": true,
+      "returncode": -15,
+      "group_cleanup_verified": true,
+      "timed_out": true,
+      "lease_reacquired_after_cleanup": true
+    },
+    {
+      "case": "descendant_cleanup",
+      "status": "completed",
+      "launched": true,
+      "returncode": 0,
+      "group_cleanup_verified": true,
+      "timed_out": false,
+      "lease_reacquired_after_cleanup": true
+    },
+    {
+      "case": "busy_lock",
+      "status": "busy",
+      "launched": false
+    }
+  ],
+  "supervisor_tests_passed": 5,
+  "shared_lock_preflight": "available_at_preflight",
+  "real_gpu_execution": false,
+  "generation_budget_consumed": 0,
+  "limitations": [
+    "Synthetic process lifecycle tests only.",
+    "Process group cleanup does not cover descendants that deliberately escape the process group.",
+    "Abrupt supervisor loss is not fully qualified.",
+    "Real ROCm execution and resource release remain untested.",
+    "Admission availability may change before execution."
+  ],
+  "production_changes": false,
+  "publication": "withheld_pending_authorization"
+}
