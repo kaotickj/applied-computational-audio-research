@@ -1,3 +1,5 @@
+> **2026-11-29 public research transition:** The owner authorized a public canonical repository. The implementation described below is the historical private-only baseline, not qualified for public intake. See [PUBLIC_RESEARCH_TRANSITION.md](../../PUBLIC_RESEARCH_TRANSITION.md). Do not bypass private-destination checks or upload private-research packages. Preserve local evidence and receipts until the public-safe coordinator is qualified and deployed.
+
 # Plague's Research Sync
 
 Private, one-way research preservation. Python 3.11+ standard library, Git and authenticated `gh`; no AI, GPU, paid service or submitted-script execution. Never run as root. Only the hardcoded private academic repository ID 1472274998/main is accepted. Source IDs are checked independently. The legacy Broadcast Station repository is not a destination.
