@@ -1,0 +1,60 @@
+{
+  "assignment": "MS-03-LATENT-CAPTURE",
+  "result": "frozen_diffusion_latent_captured",
+  "completed_at": "2026-11-29T00:02:44.088648+00:00",
+  "execution": {
+    "status": "completed",
+    "launched": true,
+    "returncode": 0,
+    "group_cleanup_verified": true,
+    "timed_out": false
+  },
+  "latent": {
+    "latent_shape": [
+      1,
+      128,
+      1705
+    ],
+    "latent_dtype": "torch.float32",
+    "latent_sha256": "2797cb4d7e147e9b76df67796d27b24bcf71626bd60a92d5e745a2bf32ee3041",
+    "request_sha256": "9a34e0f4debd2c3d470de07d3069231a98fc0831965daadca723b25bfd3ca670",
+    "conditioning_seconds": 19.8,
+    "torch_version": "2.10.0+rocm7.1",
+    "hip_version": "7.1.25424",
+    "expected_decoded_samples": 872960,
+    "gpu_peak_allocated_bytes": 11988392448,
+    "gpu_peak_reserved_bytes": 12033458176
+  },
+  "stored_tensor_header": {
+    "dtype": "F32",
+    "shape": [
+      1,
+      128,
+      1705
+    ],
+    "data_offsets": [
+      0,
+      872960
+    ]
+  },
+  "latent_file_bytes": 873048,
+  "baseline_tiling_test_applicable": true,
+  "shared_lock_status": "reacquired_after_cleanup",
+  "generation_budget_consumed": 1,
+  "decoder_executed": false,
+  "production_source_changes": false,
+  "publication": "withheld_pending_authorization",
+  "academic_baseline": "80dd6a968cde86f4ac83af6484fca7a698af4e67",
+  "capture_worker_sha256": "8e33c2d1e1dbf12e91c71dcf7226a9e4b8a146b4a974fa730b322e83b6fe9283",
+  "execution_log_hashes": {
+    "stdout.log": "df3622733d9b259bf6df5f6b7d9936531b79f836a802fecd446a5ebfc2766a60",
+    "stderr.log": "028a65a3b40a2d70f5788b7e3face4f59fe54ee2f12e158e3ecebc217f1e5bb2"
+  },
+  "limitations": [
+    "One newly captured latent.",
+    "Historical request reproduced the conditioning duration.",
+    "Identical historical waveform is not established.",
+    "Process cleanup verified; hardware-wide idle not established.",
+    "Latent binary and original creative request retained locally."
+  ]
+}
