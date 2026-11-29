@@ -1,0 +1,7 @@
+# RS-FINALIZE-01 qualification
+
+Owner-executed qualification, 2026-11-29. Baseline `668d4e70f69625a91fb6ca24171339ad359af929`. Tested candidate `ccfd826f2b9fdb6e22302403d55f15fe3b4bf25f`.
+
+Command: `timeout -k 5s 180s python3 -m unittest discover -s tools/research-sync -p 'test_*.py' -v`. Owner supplied terminal status OK, exit code 0, no production changes. Qualification log SHA-256 `d594c3d08243e31726c914c768656426ed24776ab9d3eda4bd71e89960658660`. The full log was not supplied to the remote agent; exact executed test count and individual outcomes were not independently inspected. Expected suite: 63 existing tests plus 11 finalization tests. No new executable changes in this receipt commit.
+
+Scope: local execution journal, normalized schema-1 reports, existing coordinator invocation, explicit public evidence selection, exact receipt verification, failure/interruption/abandoned-execution recovery. This qualification does not establish live runner integration or scheduled recovery. No scientific experiment or application code change. Onboarding edits deferred by owner. Application leg: not applicable for shared infrastructure source. Academic leg: governance/engineering PR integration pending; no live coordinator job claimed for this qualification. Public disposition: eligible engineering source and qualification report. Local deployment, live finalization verification, runner adoption, local policy reconciliation and outstanding application handoff remain pending. AI assistance: ChatGPT authored candidate and tests; owner executed qualification.
