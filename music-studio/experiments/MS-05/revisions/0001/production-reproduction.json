@@ -1,0 +1,61 @@
+{
+  "assignment": "MS-05",
+  "completed_at": "2026-11-29T01:00:14.734345+00:00",
+  "result": "production_path_reproduction_completed",
+  "production_request_matches": true,
+  "raw_comparison": {
+    "file_sha256": "dbbb6bf5b9e589dc05c6260cac93fa123e8320b43a48cb8056dbf2490a1134f3",
+    "pcm_sha256": "a2b084ee78b56b0e8361056a4d107493b92bce59ffc85fcb8ae25ce5f63c279d",
+    "channel_samples": 1745920,
+    "sample_peak": 0.9998913407325745,
+    "rms": 0.14457648241698773,
+    "same_length_as_reference": true,
+    "exact_pcm_match": true,
+    "maximum_absolute_difference": 0.0,
+    "residual_rms": 0.0
+  },
+  "export_comparison": {
+    "file_sha256": "e54010c28ac7069aae7a05db3e32c140da73b0809210cab974b341f63c6cba43",
+    "pcm_sha256": "bb2d82e89eae4a8729c3b642884141a413dc9eadf2faa347cf5bfe0dd7029cde",
+    "channel_samples": 1745920,
+    "sample_peak": 0.9998914003372192,
+    "rms": 0.1445764821505538,
+    "same_length_as_reference": true,
+    "exact_pcm_match": false,
+    "maximum_absolute_difference": 1.1894735507667065e-07,
+    "residual_rms": 6.529017302805892e-08
+  },
+  "generation_budget_consumed": 1,
+  "headroom": {
+    "measurement": "decoded sample peak; true peak not measured",
+    "policy": "constant attenuation only when decoded samples reach full scale",
+    "target_sample_peak_dbfs_when_attenuated": -1.0,
+    "gain_db": 0.0,
+    "source": {
+      "sample_peak_linear": 0.9998913407325745,
+      "sample_peak_dbfs": -0.000943853685164915,
+      "channel_samples": 1745920,
+      "silent": false
+    },
+    "export": {
+      "sample_peak_linear": 0.9998914003372192,
+      "sample_peak_dbfs": -0.000943335909552792,
+      "channel_samples": 1745920,
+      "silent": false
+    },
+    "encode_passes": 1
+  },
+  "timing": {
+    "clip_loaded": 0.5240400870097801,
+    "gpu_peak_allocated_bytes": 11988392448,
+    "gpu_peak_reserved_bytes": 16229859328,
+    "autoregression_complete": 65.23036261700327,
+    "generated_conditioning_seconds": 19.8,
+    "dit_loaded": 65.27697277400875,
+    "diffusion_complete": 110.75637802301208,
+    "decode_complete": 122.69589150999673,
+    "wav_saved": 122.7336795279989
+  },
+  "installed_engine_unchanged": true,
+  "installed_worker_unchanged": true
+}
