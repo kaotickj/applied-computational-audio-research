@@ -1,0 +1,670 @@
+{
+  "experiment": "GNB-SING-11B-PREP-02",
+  "audio_processed": false,
+  "model_loaded": false,
+  "model_inference": false,
+  "source_separation": false,
+  "tests": [
+    {
+      "name": "three_distinct_phones",
+      "sequence": [
+        "SP",
+        "b",
+        "ae",
+        "t",
+        "SP"
+      ],
+      "expected_occupancy": [
+        5,
+        7,
+        11,
+        7,
+        5
+      ],
+      "word_mapping": [
+        -1,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "status": "returned",
+      "lexical_occurrences_complete": true,
+      "expected_lexical_occurrences": [
+        1,
+        2,
+        3
+      ],
+      "observed_lexical_occurrences": [
+        1,
+        2,
+        3
+      ],
+      "exact_frame_path_parity": false,
+      "frame_state_agreement": 0.8857142857142857,
+      "skipped_states": [],
+      "expected_silence_frames": 10,
+      "actual_silence_frames": 10,
+      "intervals": [
+        {
+          "occurrence_index": 0,
+          "phone": "SP",
+          "word_occurrence": -1,
+          "start_frame": 0,
+          "end_frame": 4,
+          "start_delta_frames": 0,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 1,
+          "phone": "b",
+          "word_occurrence": 0,
+          "start_frame": 4,
+          "end_frame": 11,
+          "start_delta_frames": -1,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 2,
+          "phone": "ae",
+          "word_occurrence": 0,
+          "start_frame": 11,
+          "end_frame": 22,
+          "start_delta_frames": -1,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 3,
+          "phone": "t",
+          "word_occurrence": 0,
+          "start_frame": 22,
+          "end_frame": 29,
+          "start_delta_frames": -1,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 4,
+          "phone": "SP",
+          "word_occurrence": -1,
+          "start_frame": 29,
+          "end_frame": 35,
+          "start_delta_frames": -1,
+          "end_delta_frames": 0
+        }
+      ]
+    },
+    {
+      "name": "two_words_with_silence",
+      "sequence": [
+        "SP",
+        "g",
+        "ow",
+        "SP",
+        "n",
+        "aw",
+        "SP"
+      ],
+      "expected_occupancy": [
+        5,
+        6,
+        10,
+        8,
+        6,
+        10,
+        5
+      ],
+      "word_mapping": [
+        -1,
+        0,
+        0,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "status": "returned",
+      "lexical_occurrences_complete": true,
+      "expected_lexical_occurrences": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "observed_lexical_occurrences": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "exact_frame_path_parity": false,
+      "frame_state_agreement": 0.88,
+      "skipped_states": [],
+      "expected_silence_frames": 18,
+      "actual_silence_frames": 18,
+      "intervals": [
+        {
+          "occurrence_index": 0,
+          "phone": "SP",
+          "word_occurrence": -1,
+          "start_frame": 0,
+          "end_frame": 4,
+          "start_delta_frames": 0,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 1,
+          "phone": "g",
+          "word_occurrence": 0,
+          "start_frame": 4,
+          "end_frame": 10,
+          "start_delta_frames": -1,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 2,
+          "phone": "ow",
+          "word_occurrence": 0,
+          "start_frame": 10,
+          "end_frame": 20,
+          "start_delta_frames": -1,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 3,
+          "phone": "SP",
+          "word_occurrence": -1,
+          "start_frame": 20,
+          "end_frame": 28,
+          "start_delta_frames": -1,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 4,
+          "phone": "n",
+          "word_occurrence": 1,
+          "start_frame": 28,
+          "end_frame": 34,
+          "start_delta_frames": -1,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 5,
+          "phone": "aw",
+          "word_occurrence": 1,
+          "start_frame": 34,
+          "end_frame": 44,
+          "start_delta_frames": -1,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 6,
+          "phone": "SP",
+          "word_occurrence": -1,
+          "start_frame": 44,
+          "end_frame": 50,
+          "start_delta_frames": -1,
+          "end_delta_frames": 0
+        }
+      ]
+    },
+    {
+      "name": "repeated_word",
+      "sequence": [
+        "SP",
+        "g",
+        "ow",
+        "SP",
+        "g",
+        "ow",
+        "SP"
+      ],
+      "expected_occupancy": [
+        5,
+        6,
+        10,
+        8,
+        6,
+        10,
+        5
+      ],
+      "word_mapping": [
+        -1,
+        0,
+        0,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "status": "returned",
+      "lexical_occurrences_complete": true,
+      "expected_lexical_occurrences": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "observed_lexical_occurrences": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "exact_frame_path_parity": false,
+      "frame_state_agreement": 0.88,
+      "skipped_states": [],
+      "expected_silence_frames": 18,
+      "actual_silence_frames": 18,
+      "intervals": [
+        {
+          "occurrence_index": 0,
+          "phone": "SP",
+          "word_occurrence": -1,
+          "start_frame": 0,
+          "end_frame": 4,
+          "start_delta_frames": 0,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 1,
+          "phone": "g",
+          "word_occurrence": 0,
+          "start_frame": 4,
+          "end_frame": 10,
+          "start_delta_frames": -1,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 2,
+          "phone": "ow",
+          "word_occurrence": 0,
+          "start_frame": 10,
+          "end_frame": 20,
+          "start_delta_frames": -1,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 3,
+          "phone": "SP",
+          "word_occurrence": -1,
+          "start_frame": 20,
+          "end_frame": 28,
+          "start_delta_frames": -1,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 4,
+          "phone": "g",
+          "word_occurrence": 1,
+          "start_frame": 28,
+          "end_frame": 34,
+          "start_delta_frames": -1,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 5,
+          "phone": "ow",
+          "word_occurrence": 1,
+          "start_frame": 34,
+          "end_frame": 44,
+          "start_delta_frames": -1,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 6,
+          "phone": "SP",
+          "word_occurrence": -1,
+          "start_frame": 44,
+          "end_frame": 50,
+          "start_delta_frames": -1,
+          "end_delta_frames": 0
+        }
+      ]
+    },
+    {
+      "name": "consecutive_identical_phones",
+      "sequence": [
+        "SP",
+        "s",
+        "s",
+        "ae",
+        "SP"
+      ],
+      "expected_occupancy": [
+        5,
+        8,
+        8,
+        12,
+        5
+      ],
+      "word_mapping": [
+        -1,
+        0,
+        1,
+        1,
+        -1
+      ],
+      "status": "returned",
+      "lexical_occurrences_complete": true,
+      "expected_lexical_occurrences": [
+        1,
+        2,
+        3
+      ],
+      "observed_lexical_occurrences": [
+        1,
+        2,
+        3
+      ],
+      "exact_frame_path_parity": false,
+      "frame_state_agreement": 0.9210526315789473,
+      "skipped_states": [],
+      "expected_silence_frames": 10,
+      "actual_silence_frames": 10,
+      "intervals": [
+        {
+          "occurrence_index": 0,
+          "phone": "SP",
+          "word_occurrence": -1,
+          "start_frame": 0,
+          "end_frame": 4,
+          "start_delta_frames": 0,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 1,
+          "phone": "s",
+          "word_occurrence": 0,
+          "start_frame": 4,
+          "end_frame": 13,
+          "start_delta_frames": -1,
+          "end_delta_frames": 0
+        },
+        {
+          "occurrence_index": 2,
+          "phone": "s",
+          "word_occurrence": 1,
+          "start_frame": 13,
+          "end_frame": 20,
+          "start_delta_frames": 0,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 3,
+          "phone": "ae",
+          "word_occurrence": 1,
+          "start_frame": 20,
+          "end_frame": 32,
+          "start_delta_frames": -1,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 4,
+          "phone": "SP",
+          "word_occurrence": -1,
+          "start_frame": 32,
+          "end_frame": 38,
+          "start_delta_frames": -1,
+          "end_delta_frames": 0
+        }
+      ]
+    },
+    {
+      "name": "optional_internal_silence",
+      "sequence": [
+        "SP",
+        "b",
+        "ae",
+        "t",
+        "SP",
+        "n",
+        "aw",
+        "SP"
+      ],
+      "expected_occupancy": [
+        5,
+        6,
+        9,
+        6,
+        0,
+        6,
+        9,
+        5
+      ],
+      "word_mapping": [
+        -1,
+        0,
+        0,
+        0,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "status": "returned",
+      "lexical_occurrences_complete": true,
+      "expected_lexical_occurrences": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "observed_lexical_occurrences": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "exact_frame_path_parity": false,
+      "frame_state_agreement": 0.8695652173913043,
+      "skipped_states": [
+        4
+      ],
+      "expected_silence_frames": 10,
+      "actual_silence_frames": 10,
+      "intervals": [
+        {
+          "occurrence_index": 0,
+          "phone": "SP",
+          "word_occurrence": -1,
+          "start_frame": 0,
+          "end_frame": 4,
+          "start_delta_frames": 0,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 1,
+          "phone": "b",
+          "word_occurrence": 0,
+          "start_frame": 4,
+          "end_frame": 10,
+          "start_delta_frames": -1,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 2,
+          "phone": "ae",
+          "word_occurrence": 0,
+          "start_frame": 10,
+          "end_frame": 19,
+          "start_delta_frames": -1,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 3,
+          "phone": "t",
+          "word_occurrence": 0,
+          "start_frame": 19,
+          "end_frame": 25,
+          "start_delta_frames": -1,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 5,
+          "phone": "n",
+          "word_occurrence": 1,
+          "start_frame": 25,
+          "end_frame": 31,
+          "start_delta_frames": -1,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 6,
+          "phone": "aw",
+          "word_occurrence": 1,
+          "start_frame": 31,
+          "end_frame": 40,
+          "start_delta_frames": -1,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 7,
+          "phone": "SP",
+          "word_occurrence": -1,
+          "start_frame": 40,
+          "end_frame": 46,
+          "start_delta_frames": -1,
+          "end_delta_frames": 0
+        }
+      ]
+    },
+    {
+      "name": "unvoiced_consonants",
+      "sequence": [
+        "SP",
+        "s",
+        "t",
+        "r",
+        "iy",
+        "t",
+        "SP"
+      ],
+      "expected_occupancy": [
+        5,
+        8,
+        5,
+        6,
+        12,
+        6,
+        5
+      ],
+      "word_mapping": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "status": "returned",
+      "lexical_occurrences_complete": true,
+      "expected_lexical_occurrences": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "observed_lexical_occurrences": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "exact_frame_path_parity": false,
+      "frame_state_agreement": 0.8723404255319149,
+      "skipped_states": [],
+      "expected_silence_frames": 10,
+      "actual_silence_frames": 10,
+      "intervals": [
+        {
+          "occurrence_index": 0,
+          "phone": "SP",
+          "word_occurrence": -1,
+          "start_frame": 0,
+          "end_frame": 4,
+          "start_delta_frames": 0,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 1,
+          "phone": "s",
+          "word_occurrence": 0,
+          "start_frame": 4,
+          "end_frame": 12,
+          "start_delta_frames": -1,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 2,
+          "phone": "t",
+          "word_occurrence": 0,
+          "start_frame": 12,
+          "end_frame": 17,
+          "start_delta_frames": -1,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 3,
+          "phone": "r",
+          "word_occurrence": 0,
+          "start_frame": 17,
+          "end_frame": 23,
+          "start_delta_frames": -1,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 4,
+          "phone": "iy",
+          "word_occurrence": 0,
+          "start_frame": 23,
+          "end_frame": 35,
+          "start_delta_frames": -1,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 5,
+          "phone": "t",
+          "word_occurrence": 0,
+          "start_frame": 35,
+          "end_frame": 41,
+          "start_delta_frames": -1,
+          "end_delta_frames": -1
+        },
+        {
+          "occurrence_index": 6,
+          "phone": "SP",
+          "word_occurrence": -1,
+          "start_frame": 41,
+          "end_frame": 47,
+          "start_delta_frames": -1,
+          "end_delta_frames": 0
+        }
+      ]
+    }
+  ],
+  "ai_assistance": "ChatGPT",
+  "fixture_sha256": "86fb3be17db485a1195e779291193d1324355ff435109d8a162a9af74c9c24be",
+  "source_sha256": "70be01ec99aa99cc080efd4aa3c134be0ccff85b743705e531db03006f433644",
+  "vocabulary_sha256": "f2f255a1d945c51b4c798041f145f75b4554b30507b29fd0cb68954789ee3164",
+  "runtime": {
+    "numpy": "2.5.4",
+    "numba": "0.68.0"
+  },
+  "returned_cases": 6,
+  "lexically_complete_cases": 6,
+  "exact_path_parity_cases": 0,
+  "fixture_count": 6,
+  "limitations": [
+    "Controlled emissions, not natural singing.",
+    "Only six frozen fixtures.",
+    "No actual acoustic model qualification.",
+    "English pronunciation dictionary unresolved.",
+    "Natural word mapping remains unqualified."
+  ],
+  "scientific_status": "executed"
+}
