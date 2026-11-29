@@ -1,0 +1,247 @@
+{
+  "experiment": "GNB-TIMING-05",
+  "source_commit": "49869e4f3777a72e1d8962f576ade70ed1561433",
+  "backend": "AMD ROCm",
+  "absolute_ground_truth": false,
+  "threshold_ms": 250,
+  "new_asr": false,
+  "qwen_inference": false,
+  "production_changes": false,
+  "planned_recordings": 3,
+  "recordings": [
+    {
+      "recording_id": 1,
+      "source_sha256": "a2f52fdbc9bb8f4e6b9516165473c7967f90c29e6a9f50787b609212901e5c9c",
+      "reference_words": 242,
+      "reference_sha256": "5f54c3467c93cd10cfec880839199a02b703c3490d562f68103291d3393d8d95",
+      "duration_seconds": 247.0,
+      "mix_sha256": "0a504c2544da9f0dcc5e31e6b6633ca2d0c30aac336fbef0daf9bc67df2178f0",
+      "separation_seconds": 21.096317443007138,
+      "stem_sha256": "986c8aef34926e1cd6210d681d9aa60df7930ef9fb0ff335934fe1e8a7e9e975",
+      "alignment_seconds": {
+        "mix": 5.324518486042507,
+        "stem": 5.423339918954298,
+        "mix-delayed": 8.330242777999956,
+        "stem-delayed": 5.32476210599998
+      },
+      "status": "completed",
+      "original_coverage": 242,
+      "repaired_coverage": 242,
+      "flagged": 10,
+      "repairs": 8,
+      "delayed_flagged": 10,
+      "delayed_repairs": 8,
+      "original_mix_stem_end": {
+        "count": 242,
+        "median_absolute_ms": 19.989013671875,
+        "mean_absolute_ms": 195.61972893959233,
+        "p95_absolute_ms": 138.99946212768532,
+        "max_absolute_ms": 20160.003662109375,
+        "over_250ms": 10
+      },
+      "repaired_mix_stem_end": {
+        "count": 242,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 22.72710327274543,
+        "p95_absolute_ms": 59.99755859375,
+        "max_absolute_ms": 1020.0042724609375,
+        "over_250ms": 2
+      },
+      "stem_shift_end": {
+        "count": 242,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 6.033054068068945,
+        "p95_absolute_ms": 20.0042724609375,
+        "max_absolute_ms": 260.00213623046875,
+        "over_250ms": 1
+      },
+      "original_shift_end": {
+        "count": 242,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 87.19005269452553,
+        "p95_absolute_ms": 60.00480651855469,
+        "max_absolute_ms": 6000.0,
+        "over_250ms": 6
+      },
+      "repaired_shift_end": {
+        "count": 242,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 98.67768248250655,
+        "p95_absolute_ms": 58.99810791015602,
+        "max_absolute_ms": 20179.99267578125,
+        "over_250ms": 3
+      },
+      "improved_occurrences": 6,
+      "worsened_occurrences": 4,
+      "worsened_over_80ms": 3,
+      "new_over_250ms_outliers": 1,
+      "maximum_regression_ms": 20160.003662109375,
+      "structural_regressions": 0,
+      "changed_word_starts": 0
+    },
+    {
+      "recording_id": 2,
+      "source_sha256": "8a28b6cacfc8d0e1f6aaaeda1e554b9d0631c28373119b41fbfedf1ad2a837c5",
+      "reference_words": 190,
+      "reference_sha256": "62e3ddbb07e2a3d30666b00d7db6e94dafc4d6f32f97594062ed47c6f4637510",
+      "duration_seconds": 232.4,
+      "mix_sha256": "da3ffc2757751b99998df46a46da0c2797d9bdf41d17cd5fc6bc891c391c2823",
+      "separation_seconds": 19.69711676699808,
+      "stem_sha256": "8de3c2259ba9a3b85b948b6cf049e537595e506b828073d887ec26bb52c0f44d",
+      "alignment_seconds": {
+        "mix": 11.936051791009959,
+        "stem": 5.1736616780399345,
+        "mix-delayed": 13.034291304997168,
+        "stem-delayed": 5.27481390198227
+      },
+      "status": "completed",
+      "original_coverage": 190,
+      "repaired_coverage": 190,
+      "flagged": 7,
+      "repairs": 5,
+      "delayed_flagged": 7,
+      "delayed_repairs": 5,
+      "original_mix_stem_end": {
+        "count": 190,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 147.89473884984068,
+        "p95_absolute_ms": 79.99496459960938,
+        "max_absolute_ms": 13080.001831054688,
+        "over_250ms": 7
+      },
+      "repaired_mix_stem_end": {
+        "count": 190,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 88.52622383519223,
+        "p95_absolute_ms": 59.99755859375,
+        "max_absolute_ms": 13080.001831054688,
+        "over_250ms": 2
+      },
+      "stem_shift_end": {
+        "count": 190,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 105.15795255962159,
+        "p95_absolute_ms": 20.003414154051136,
+        "max_absolute_ms": 18420.005798339844,
+        "over_250ms": 2
+      },
+      "original_shift_end": {
+        "count": 190,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 144.10575063605086,
+        "p95_absolute_ms": 40.00091552734766,
+        "max_absolute_ms": 15860.000610351562,
+        "over_250ms": 5
+      },
+      "repaired_shift_end": {
+        "count": 190,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 12.526783190275756,
+        "p95_absolute_ms": 20.004272460945316,
+        "max_absolute_ms": 860.0006103515625,
+        "over_250ms": 2
+      },
+      "improved_occurrences": 6,
+      "worsened_occurrences": 0,
+      "worsened_over_80ms": 0,
+      "new_over_250ms_outliers": 0,
+      "maximum_regression_ms": 0,
+      "structural_regressions": 0,
+      "changed_word_starts": 0
+    },
+    {
+      "recording_id": 3,
+      "source_sha256": "5ad593fef472a9b64a10ca0b38cdc0b0bd071077e9733f9443b58d0b932f2849",
+      "reference_words": 189,
+      "reference_sha256": "4a6cfd2bf3888251931b87c0c0524a650eb549ff1ae760f1532f9f7d4b2de9cd",
+      "duration_seconds": 274.92,
+      "mix_sha256": "401568e1cd2ed9340e3447c7d41ebbc4ba56b7d0067e695d740d6fec5e449c12",
+      "separation_seconds": 22.402257226989605,
+      "stem_sha256": "a40f66406ef5614d08af971d6e70dd53c00692d61e3fdfe32700c68ff0fde98d",
+      "alignment_seconds": {
+        "mix": 13.84225227299612,
+        "stem": 5.773018465959467,
+        "mix-delayed": 14.843779715010896,
+        "stem-delayed": 5.773676238022745
+      },
+      "status": "completed",
+      "original_coverage": 189,
+      "repaired_coverage": 189,
+      "flagged": 19,
+      "repairs": 14,
+      "delayed_flagged": 21,
+      "delayed_repairs": 15,
+      "original_mix_stem_end": {
+        "count": 189,
+        "median_absolute_ms": 19.99664306640625,
+        "mean_absolute_ms": 559.3655197708695,
+        "p95_absolute_ms": 3275.99639892578,
+        "max_absolute_ms": 16099.990844726562,
+        "over_250ms": 19
+      },
+      "repaired_mix_stem_end": {
+        "count": 189,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 366.24355417080017,
+        "p95_absolute_ms": 139.9993896484375,
+        "max_absolute_ms": 16099.990844726562,
+        "over_250ms": 5
+      },
+      "stem_shift_end": {
+        "count": 189,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 9.41824534582717,
+        "p95_absolute_ms": 20.0042724609375,
+        "max_absolute_ms": 719.9859619140625,
+        "over_250ms": 1
+      },
+      "original_shift_end": {
+        "count": 189,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 320.2119756627966,
+        "p95_absolute_ms": 2559.997558593742,
+        "max_absolute_ms": 12759.994506835938,
+        "over_250ms": 12
+      },
+      "repaired_shift_end": {
+        "count": 189,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 170.15893118722101,
+        "p95_absolute_ms": 39.99786376953125,
+        "max_absolute_ms": 13259.994506835938,
+        "over_250ms": 5
+      },
+      "improved_occurrences": 12,
+      "worsened_occurrences": 4,
+      "worsened_over_80ms": 2,
+      "new_over_250ms_outliers": 0,
+      "maximum_regression_ms": 500.0,
+      "structural_regressions": 0,
+      "changed_word_starts": 0
+    }
+  ],
+  "model_hashes": {
+    "ctc_sha256": "488fd4f16de84438ffc945334278c1b9fb9b7159a806c1080b16111a958c945d",
+    "separator_weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+    "separator_spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+  },
+  "runtime_versions": "2.10.0+rocm7.1 2.10.0+rocm7.1 7.1.25424 AMD Radeon Graphics",
+  "completed_recordings": 3,
+  "aggregate": {
+    "reference_words": 621,
+    "repairs": 27,
+    "delayed_repairs": 28,
+    "improved_occurrences": 24,
+    "worsened_occurrences": 8,
+    "worsened_over_80ms": 5,
+    "new_over_250ms_outliers": 1
+  },
+  "result": "completed",
+  "limitations": [
+    "Previously exposed development recordings.",
+    "No absolute timing ground truth.",
+    "Stem agreement is conditioned by repair selection.",
+    "Delayed stems are separately aligned but not separately separated.",
+    "No production acceptance established."
+  ]
+}

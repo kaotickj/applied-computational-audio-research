@@ -1,0 +1,41 @@
+{
+  "experiment": "GNB-TIMING-05",
+  "source_commit": "49869e4f3777a72e1d8962f576ade70ed1561433",
+  "backend": "AMD ROCm",
+  "absolute_ground_truth": false,
+  "threshold_ms": 250,
+  "new_asr": false,
+  "qwen_inference": false,
+  "production_changes": false,
+  "planned_recordings": 3,
+  "recordings": [],
+  "model_hashes": {
+    "ctc_sha256": "488fd4f16de84438ffc945334278c1b9fb9b7159a806c1080b16111a958c945d",
+    "separator_weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+    "separator_spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+  },
+  "runtime_versions": "2.10.0+rocm7.1 2.10.0+rocm7.1 7.1.25424 AMD Radeon Graphics",
+  "cohort": [
+    {
+      "recording_id": 1,
+      "source_sha256": "a2f52fdbc9bb8f4e6b9516165473c7967f90c29e6a9f50787b609212901e5c9c"
+    },
+    {
+      "recording_id": 2,
+      "source_sha256": "8a28b6cacfc8d0e1f6aaaeda1e554b9d0631c28373119b41fbfedf1ad2a837c5"
+    },
+    {
+      "recording_id": 3,
+      "source_sha256": "5ad593fef472a9b64a10ca0b38cdc0b0bd071077e9733f9443b58d0b932f2849"
+    }
+  ],
+  "conditions": [
+    "full-mix",
+    "isolated-vocals",
+    "full-mix-delayed-2s",
+    "isolated-vocals-delayed-2s"
+  ],
+  "reference_policy": "Fixed authoritative embedded lyrics for timing only",
+  "independent_delayed_stem_alignment": true,
+  "independent_delayed_separation": false
+}
