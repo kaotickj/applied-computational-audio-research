@@ -1,0 +1,169 @@
+{
+  "experiment": "GNB-SING-10C",
+  "revision": 1,
+  "protocol": "Frozen path and score decomposition",
+  "new_inference": false,
+  "gpu_used": false,
+  "parameter_tuning": false,
+  "decoder_modified": false,
+  "production_changes": false,
+  "independent_validation": false,
+  "numpy_version": "2.5.4",
+  "reference_free_diagnostics_sha256": "cddb25be0dcb6e2019ae2dfb5957938dddd2a12aa0490fab0a25111b80717212",
+  "diagnostic_freeze_completed": true,
+  "result": "diagnostics_completed",
+  "fixtures": 94,
+  "conditions": 24,
+  "all_frozen_predictions_reproduced": true,
+  "all": {
+    "fixtures": 94,
+    "baseline": {
+      "complete_collapse_count": 0,
+      "internal_gap_collapse_count": 30,
+      "zero_leading_sp_count": 7,
+      "zero_trailing_sp_count": 10,
+      "mean_total_sp_frames": 237.86170212765958
+    },
+    "activity": {
+      "complete_collapse_count": 20,
+      "internal_gap_collapse_count": 27,
+      "zero_leading_sp_count": 20,
+      "zero_trailing_sp_count": 20,
+      "mean_total_sp_frames": 315.1276595744681
+    },
+    "mean_upper_clipped_fraction": 0.6672553494189012,
+    "mean_lower_clipped_fraction": 0.20922306788438602,
+    "score_delta_quantiles": {
+      "frame_score": {
+        "0": -103.88752257078886,
+        "5": -82.11256185648962,
+        "10": -66.7918416022323,
+        "25": -39.49952758848667,
+        "50": -17.60098639689386,
+        "75": -9.839569961652074,
+        "90": -4.510508592985568,
+        "95": -3.1457375541329387,
+        "100": -1.0843741595745087
+      },
+      "activity_score": {
+        "0": 8.511010874384851,
+        "5": 51.281533049032205,
+        "10": 98.91925953337176,
+        "25": 211.6840040422031,
+        "50": 485.15108808057306,
+        "75": 1003.588927839454,
+        "90": 1259.6903010251256,
+        "95": 1404.8345535217795,
+        "100": 1537.605608157375
+      },
+      "combined_score": {
+        "0": 7.426636714810456,
+        "5": 47.11969901218964,
+        "10": 90.29554236875101,
+        "25": 202.49323806754194,
+        "50": 430.1699668822989,
+        "75": 979.5609231493809,
+        "90": 1224.403393729243,
+        "95": 1302.1826156626466,
+        "100": 1488.6439940254475
+      }
+    },
+    "floor_ratio_quantiles": {
+      "0": 0.0,
+      "5": 0.0,
+      "10": 0.0,
+      "25": 0.0,
+      "50": 0.0,
+      "75": 0.018504756633696884,
+      "90": 0.241045236165566,
+      "95": 0.41708123768444283,
+      "100": 0.603586429016865
+    },
+    "absorbed_silence_frames": 3561
+  },
+  "failure_stratum": {
+    "fixtures": 20,
+    "baseline": {
+      "complete_collapse_count": 0,
+      "internal_gap_collapse_count": 3,
+      "zero_leading_sp_count": 7,
+      "zero_trailing_sp_count": 6,
+      "mean_total_sp_frames": 171.4
+    },
+    "activity": {
+      "complete_collapse_count": 20,
+      "internal_gap_collapse_count": 20,
+      "zero_leading_sp_count": 20,
+      "zero_trailing_sp_count": 20,
+      "mean_total_sp_frames": 0.0
+    },
+    "mean_upper_clipped_fraction": 0.7482013955529454,
+    "mean_lower_clipped_fraction": 0.0,
+    "score_delta_quantiles": {
+      "frame_score": {
+        "0": -92.65611262992002,
+        "5": -86.55184622341766,
+        "10": -73.58598992815281,
+        "25": -59.09591424744582,
+        "50": -39.46491268277168,
+        "75": -3.6103033013641834,
+        "90": -1.3464302919805047,
+        "95": -1.1018959682434797,
+        "100": -1.0843741595745087
+      },
+      "activity_score": {
+        "0": 8.511010874384851,
+        "5": 8.629966224091588,
+        "10": 40.66273394414946,
+        "25": 192.22635631176735,
+        "50": 545.860969023414,
+        "75": 737.0380434360542,
+        "90": 849.9424639501914,
+        "95": 1221.0129006752707,
+        "100": 1225.9168726197306
+      },
+      "combined_score": {
+        "0": 7.426636714810456,
+        "5": 7.528070255848195,
+        "10": 39.2939376566724,
+        "25": 136.8633909561402,
+        "50": 524.3175704680458,
+        "75": 663.0071473037717,
+        "90": 817.3633499961651,
+        "95": 1149.381009084774,
+        "100": 1164.7187379776358
+      }
+    },
+    "floor_ratio_quantiles": {
+      "0": 0.07503644549514,
+      "5": 0.07593464566250901,
+      "10": 0.07982232193884124,
+      "25": 0.13416062814358792,
+      "50": 0.23909388119318908,
+      "75": 0.4169487261654282,
+      "90": 0.6001849350485459,
+      "95": 0.6023654123901984,
+      "100": 0.603586429016865
+    },
+    "absorbed_silence_frames": 3428
+  },
+  "issue_46_reaggregation": {
+    "expected_collapsed_fixtures": 20,
+    "observed_collapsed_fixtures": 20,
+    "expected_positive_duration_errors": 40,
+    "observed_positive_duration_errors": 40,
+    "minimum_duration_error_ms": 489.36507936507917,
+    "geometry_identity_verified_count": 20
+  },
+  "condition_diagnostics_sha256": "918df73655a6ccbcb2954b50ff3bfc5015d3b1ad62d4fbf987bb9c15d3c20005",
+  "geometry_identity_sha256": "8c17a2fbeddf195b89c72f9f57126bf59a59479ac99a21bbe7b717642908ca30",
+  "limitations": [
+    "Previously exposed synthetic cohort",
+    "No fresh inference or decoder optimization",
+    "Path comparison is not constrained-path optimization",
+    "Score decomposition explains objective ranking",
+    "Acoustic floor proxies are not vocal classifiers",
+    "No reference-derived production gating",
+    "No independent natural singing validation"
+  ]
+}
