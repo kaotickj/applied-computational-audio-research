@@ -1,0 +1,26 @@
+{
+  "assignment": "MS-04A",
+  "findings": [
+    "Three exports matched their complete generation requests.",
+    "WAV and FLAC residuals are consistent with integer PCM conversion.",
+    "MP3 introduced measurable lossy encoding differences.",
+    "Three of four raw application recordings exceeded 0 dBTP.",
+    "Existing sample-peak policy did not attenuate these exports.",
+    "One incomplete generation ended after DiT loading."
+  ],
+  "limitations": [
+    "Positive true peaks do not establish actual playback clipping.",
+    "No causal explanation of perceived quality established.",
+    "Different musical requests prevent controlled cross-song comparisons.",
+    "Cause of incomplete generation remains unknown."
+  ],
+  "MS03_independent_listening_pcm_verification": {
+    "sample-01.wav": "aff7a5505ed3cdbb86b0600b811b90606eba77fb9893c5c3d77ce8edac69b745",
+    "sample-02.wav": "0dbf36efdd52e9d20aa4a13185617b55b15ed538e2f2d06c3fcc92e373acd939",
+    "sample-03.wav": "aff7a5505ed3cdbb86b0600b811b90606eba77fb9893c5c3d77ce8edac69b745",
+    "sample-04.wav": "b3c5ac733ac8a85469306e404f5d6aaf43c8976af636cccad1a46fcab9ab6dde"
+  },
+  "MS03_duplicate_pcm_identical": true,
+  "next_experiment": "MS-04B constant-gain listening comparison",
+  "production_changes": false
+}
