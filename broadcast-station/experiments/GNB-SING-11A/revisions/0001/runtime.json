@@ -1,0 +1,80 @@
+{
+  "packages": {
+    "torch": {
+      "distribution_present": true,
+      "version": "2.10.0+rocm7.1"
+    },
+    "torchaudio": {
+      "distribution_present": true,
+      "version": "2.10.0+rocm7.1"
+    },
+    "numpy": {
+      "distribution_present": true,
+      "version": "2.5.4"
+    },
+    "soundfile": {
+      "distribution_present": true,
+      "version": "0.14.0"
+    },
+    "safetensors": {
+      "distribution_present": true,
+      "version": "0.8.0"
+    },
+    "demucs": {
+      "distribution_present": false,
+      "version": null
+    },
+    "audio-separator": {
+      "distribution_present": false,
+      "version": null
+    },
+    "onnxruntime": {
+      "distribution_present": true,
+      "version": "1.31.0"
+    },
+    "librosa": {
+      "distribution_present": true,
+      "version": "1.0.0"
+    },
+    "numba": {
+      "distribution_present": true,
+      "version": "0.68.0"
+    },
+    "tensorflow": {
+      "distribution_present": false,
+      "version": null
+    },
+    "tflite-runtime": {
+      "distribution_present": false,
+      "version": null
+    },
+    "ai-edge-litert": {
+      "distribution_present": false,
+      "version": null
+    },
+    "speechbrain": {
+      "distribution_present": false,
+      "version": null
+    },
+    "pyannote.audio": {
+      "distribution_present": false,
+      "version": null
+    },
+    "silero-vad": {
+      "distribution_present": false,
+      "version": null
+    },
+    "transformers": {
+      "distribution_present": true,
+      "version": "4.57.6"
+    }
+  },
+  "executables": {
+    "ffmpeg": true,
+    "ffprobe": true,
+    "research-experiment": true
+  },
+  "python_version": "3.13.5",
+  "runtime_imports_tested": false,
+  "gpu_execution_tested": false
+}
