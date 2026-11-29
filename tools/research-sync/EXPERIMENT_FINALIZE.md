@@ -34,6 +34,24 @@ The helper journals before launching, preserves stdout/stderr, records actual ex
 
 Use `research-experiment --spec SPEC.json --evidence EVIDENCE_DIR --cwd WORKING_DIR -- python3 RUNNER.py` when the convenience launcher is installed. Otherwise use the installed helper directly with `--journals "$HOME/AgentShared/research/experiment-journals"`. The shared directory is the recovery timer's registered scope. The launcher is optional; verify availability rather than assume installation.
 
+## Central continuity adapter
+
+The owner has installed a local adapter at `$HOME/AgentShared/research/reconcile-central-agents.py` (2026-11-29). For subsequent authorized owner-local research runs, use it as the entry point; it invokes the existing qualified `research-experiment` launcher:
+
+```sh
+python3 "$HOME/AgentShared/research/reconcile-central-agents.py" run \
+    --spec "$SPEC" --evidence "$EVIDENCE" --cwd "$WORKING_DIR" \
+    -- python3 "$RUNNER"
+```
+
+Verify the adapter and central master/routing before use. It reconciles the exact journal and coordinator receipt against frozen package hashes after finalization, including failed executions with verified receipts; it serializes a guarded append, preserves prior bytes and backups, updates the expected checksum and re-verifies routing. Duplicate job markers prevent repeated append. A nonzero result may mean either the experiment failed or continuity reconciliation is pending; consult the exact registered journal's outcome and finalization record rather than rerunning. For pending or interrupted executions, use the existing recovery interface first, then reconcile the exact job:
+
+```sh
+python3 "$HOME/AgentShared/research/reconcile-central-agents.py" job "$JOB_KEY"
+```
+
+Initial local backlog reconciliation (ten revisions) and idempotence passed per the [owner-executed qualification record](https://github.com/kaotickj/applied-computational-audio-research/issues/46#issuecomment-7264379290). Live wrapper execution, power-loss recovery of the two-file continuity transaction, and automatic timer integration are not qualified. Inspect and reconcile pending transactions through the authorized local route; no blind replacement or rerun. The adapter is locally installed, not shipped by this academic guide, and the existing finalizer source and recovery timer are unchanged. No independent public contributor installation requirement; application handoff, dossier, issue reporting and coordinator accounting remain mandatory for applicable internal work.
+
 ## Qualification
 
 Run the full existing unittest discovery suite; the new tests exercise local subprocess success/failure, signal exit, interruption recovery, active-run exclusion, duplicate handling, frozen evidence, script inclusion, public screening, unknown outcomes and exact receipt matching. Mock coordinator calls only in these new unit tests; existing tests exercise the real coordinator against local Git fixtures. No PR before test results are reviewed. The exact candidate passed the owner-executed regression suite; see supplementary-material/rs-finalize-01-20261129/qualification.md. Live engineering reports: success `398bfbee71976808379345f627f45ecb7b24008c`, failure `08706788f1c58c7f3369eba780125ca33234d5eb`, interruption `541459eea5cfd6a9443eda4d75553ef439b5fecf`, abandoned recovery `57f1bc823350d2a5b650a392633bee8aff72b041`. Application leg not applicable for these infrastructure tests; no scientific experiments or GPU workloads. AI assistance: ChatGPT implementation and tests.
