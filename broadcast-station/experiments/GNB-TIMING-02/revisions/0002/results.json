@@ -1,0 +1,153 @@
+{
+  "experiment": "GNB-TIMING-02",
+  "source_commit": "49869e4f3777a72e1d8962f576ade70ed1561433",
+  "absolute_ground_truth": false,
+  "window_source": "frozen CTC processing boundaries",
+  "backend": "CPU FP32",
+  "conditions": {
+    "full-mix": {
+      "elapsed_seconds": 49.97355955000967,
+      "timed_words": 196,
+      "unresolved_words": 23,
+      "native_repaired_words": 23,
+      "qwen_vs_ctc": {
+        "start": {
+          "count": 196,
+          "median_absolute_ms": 69.99664306643183,
+          "p95_absolute_ms": 2568.0028991698973,
+          "over_250ms": 25,
+          "mean_signed_ms": -177.07898665448238
+        },
+        "end": {
+          "count": 196,
+          "median_absolute_ms": 49.99450683594375,
+          "p95_absolute_ms": 2651.5010681152303,
+          "over_250ms": 34,
+          "mean_signed_ms": 25.430732415646126
+        }
+      }
+    },
+    "isolated-vocals": {
+      "elapsed_seconds": 57.08891460701125,
+      "timed_words": 209,
+      "unresolved_words": 10,
+      "native_repaired_words": 24,
+      "qwen_vs_ctc": {
+        "start": {
+          "count": 209,
+          "median_absolute_ms": 90.00000000003183,
+          "p95_absolute_ms": 318.30317382813814,
+          "over_250ms": 13,
+          "mean_signed_ms": -156.78918238006298
+        },
+        "end": {
+          "count": 209,
+          "median_absolute_ms": 50.000610351560226,
+          "p95_absolute_ms": 493.40598144530634,
+          "over_250ms": 22,
+          "mean_signed_ms": 27.05710671164668
+        }
+      }
+    },
+    "full-mix-delayed-2s": {
+      "elapsed_seconds": 55.43447286798619,
+      "timed_words": 190,
+      "unresolved_words": 29,
+      "native_repaired_words": 28,
+      "qwen_vs_ctc": {
+        "start": {
+          "count": 190,
+          "median_absolute_ms": 82.49664306639914,
+          "p95_absolute_ms": 2735.699816894518,
+          "over_250ms": 32,
+          "mean_signed_ms": -74.0815669009627
+        },
+        "end": {
+          "count": 190,
+          "median_absolute_ms": 50.00244140624943,
+          "p95_absolute_ms": 2851.3493896484347,
+          "over_250ms": 40,
+          "mean_signed_ms": -40.22916179456281
+        }
+      }
+    }
+  },
+  "ctc_evidence_sha256": {
+    "full-mix": "dcce3c5a9f6c660d854b13ca6d5e2a62bedbbc40c6d5345cc4f3a2e75e79b86d",
+    "isolated-vocals": "a41ba1dec931cde677e04f0e6feb03a2a02af8b184e0efb4e306693227b2398a",
+    "full-mix-delayed-2s": "99458dc4ce0b93074b06916a9d2a27d1b9b06d45314498869de54d8d49a4b278"
+  },
+  "split_word_index": 138,
+  "split_seconds": 151.07249450683594,
+  "split_gap_seconds": 4.700001220703143,
+  "torch_version": "2.8.0+cpu",
+  "qwen_asr_version": "0.0.6",
+  "model_sha256": "47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7",
+  "mix_vs_stem": {
+    "start": {
+      "count": 192,
+      "median_absolute_ms": 0.0,
+      "p95_absolute_ms": 2281.14999999998,
+      "over_250ms": 22,
+      "mean_signed_ms": 147.49999999999935
+    },
+    "end": {
+      "count": 192,
+      "median_absolute_ms": 0.0,
+      "p95_absolute_ms": 2439.1500000000046,
+      "over_250ms": 31,
+      "mean_signed_ms": 8.124999999999718
+    }
+  },
+  "known_shift_recovery": {
+    "start": {
+      "count": 187,
+      "median_absolute_ms": 0.0,
+      "p95_absolute_ms": 375.99999999999534,
+      "over_250ms": 11,
+      "mean_signed_ms": -88.35828877005359
+    },
+    "end": {
+      "count": 187,
+      "median_absolute_ms": 0.0,
+      "p95_absolute_ms": 1206.799999999998,
+      "over_250ms": 13,
+      "mean_signed_ms": -64.18716577540104
+    }
+  },
+  "shift_recovery_by_window": {
+    "leading_silence_window": {
+      "start": {
+        "count": 118,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 1276.9000000000076,
+        "over_250ms": 11,
+        "mean_signed_ms": -140.02542372881373
+      },
+      "end": {
+        "count": 118,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 2211.0999999999917,
+        "over_250ms": 13,
+        "mean_signed_ms": -101.7203389830508
+      }
+    },
+    "translated_window": {
+      "start": {
+        "count": 69,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 0.0,
+        "over_250ms": 0,
+        "mean_signed_ms": 0.0
+      },
+      "end": {
+        "count": 69,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 0.0,
+        "over_250ms": 0,
+        "mean_signed_ms": 0.0
+      }
+    }
+  },
+  "result": "completed"
+}
