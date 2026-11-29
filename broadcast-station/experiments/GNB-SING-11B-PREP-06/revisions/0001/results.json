@@ -1,0 +1,5034 @@
+{
+  "ai_assistance": "ChatGPT",
+  "audio_inference": false,
+  "calibrated_confidence_established": false,
+  "complete": true,
+  "controlled_decoder_qualification_passed": true,
+  "elapsed_seconds": 0.08656759699806571,
+  "experiment": "GNB-SING-11B-PREP-06",
+  "failures": [],
+  "fixtures": [
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 3,
+      "graph_states": 4,
+      "linear_objective_match": true,
+      "name": "linear_single_pronunciation",
+      "oracle_feasible_paths": 2,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -9,
+      "score": 0,
+      "score_margin": 9,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 1,
+          "start_frame": 2,
+          "state": 2
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 3,
+      "graph_states": 6,
+      "linear_objective_match": null,
+      "name": "alternative_second_selected",
+      "oracle_feasible_paths": 8,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -9,
+      "score": 0,
+      "score_margin": 9,
+      "segments": [
+        {
+          "alternative": 1,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "dh",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 3
+        },
+        {
+          "alternative": 1,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 1,
+          "start_frame": 1,
+          "state": 4
+        }
+      ],
+      "selected_alternatives": [
+        1
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 3,
+      "graph_states": 6,
+      "linear_objective_match": null,
+      "name": "alternative_first_selected",
+      "oracle_feasible_paths": 8,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -9,
+      "score": 0,
+      "score_margin": 9,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "dh",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "ah",
+          "phone_index": 1,
+          "start_frame": 1,
+          "state": 2
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 4,
+      "graph_states": 7,
+      "linear_objective_match": null,
+      "name": "unequal_length_alternatives",
+      "oracle_feasible_paths": 15,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -9,
+      "score": 0,
+      "score_margin": 9,
+      "segments": [
+        {
+          "alternative": 1,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "k",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 3
+        },
+        {
+          "alternative": 1,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "ah",
+          "phone_index": 1,
+          "start_frame": 1,
+          "state": 4
+        },
+        {
+          "alternative": 1,
+          "end_frame": 4,
+          "occurrence": 0,
+          "phone": "l",
+          "phone_index": 2,
+          "start_frame": 3,
+          "state": 5
+        }
+      ],
+      "selected_alternatives": [
+        1
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 8,
+      "graph_states": 4,
+      "linear_objective_match": null,
+      "name": "sustained_vowel",
+      "oracle_feasible_paths": 84,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -9,
+      "score": 0,
+      "score_margin": 9,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 7,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 8,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 1,
+          "start_frame": 7,
+          "state": 2
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 4,
+      "graph_states": 4,
+      "linear_objective_match": null,
+      "name": "leading_silence",
+      "oracle_feasible_paths": 10,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -9,
+      "score": 0,
+      "score_margin": 9,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 2,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 1,
+          "start_frame": 3,
+          "state": 2
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 2
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 4,
+      "graph_states": 5,
+      "linear_objective_match": null,
+      "name": "internal_silence",
+      "oracle_feasible_paths": 15,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -9,
+      "score": 0,
+      "score_margin": 9,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": null,
+          "end_frame": 3,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 1,
+          "state": 2
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 1,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 3,
+          "state": 3
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 2
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 4,
+      "graph_states": 4,
+      "linear_objective_match": null,
+      "name": "trailing_silence",
+      "oracle_feasible_paths": 10,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -9,
+      "score": 0,
+      "score_margin": 9,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 1,
+          "start_frame": 1,
+          "state": 2
+        },
+        {
+          "alternative": null,
+          "end_frame": 4,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 2,
+          "state": 3
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 2
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 2,
+      "graph_states": 5,
+      "linear_objective_match": null,
+      "name": "no_silence_required",
+      "oracle_feasible_paths": 1,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": null,
+      "score": 0,
+      "score_margin": null,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 1,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 3
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 2,
+      "graph_states": 4,
+      "linear_objective_match": true,
+      "name": "repeated_phones",
+      "oracle_feasible_paths": 1,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": null,
+      "score": 0,
+      "score_margin": null,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 1,
+          "state": 2
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 4,
+      "graph_states": 7,
+      "linear_objective_match": null,
+      "name": "repeated_words",
+      "oracle_feasible_paths": 1,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": null,
+      "score": 0,
+      "score_margin": null,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "g",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "ow",
+          "phone_index": 1,
+          "start_frame": 1,
+          "state": 2
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 1,
+          "phone": "g",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 4
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 1,
+          "phone": "ow",
+          "phone_index": 1,
+          "start_frame": 3,
+          "state": 5
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "explicit_impossible_alignment": true,
+      "frames": 2,
+      "graph_states": 5,
+      "name": "insufficient_frames",
+      "passed": true
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 1,
+      "graph_states": 4,
+      "linear_objective_match": null,
+      "name": "exact_pronunciation_tie",
+      "oracle_feasible_paths": 2,
+      "oracle_optimal_path_count": 2,
+      "passed": true,
+      "runner_up_score": 0,
+      "score": 0,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "ah",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "explicit_impossible_alignment": true,
+      "frames": 2,
+      "graph_states": 4,
+      "name": "no_finite_emission_path",
+      "passed": true
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 7,
+      "graph_states": 6,
+      "linear_objective_match": null,
+      "name": "seeded_random_000",
+      "oracle_feasible_paths": 112,
+      "oracle_optimal_path_count": 2,
+      "passed": true,
+      "runner_up_score": -10,
+      "score": -10,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": 1,
+          "end_frame": 5,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 3
+        },
+        {
+          "alternative": 1,
+          "end_frame": 6,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 1,
+          "start_frame": 5,
+          "state": 4
+        },
+        {
+          "alternative": null,
+          "end_frame": 7,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 6,
+          "state": 5
+        }
+      ],
+      "selected_alternatives": [
+        1
+      ],
+      "silence_frames": 1
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 5,
+      "graph_states": 7,
+      "linear_objective_match": null,
+      "name": "seeded_random_001",
+      "oracle_feasible_paths": 56,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -7,
+      "score": -6,
+      "score_margin": 1,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 1,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 1,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 3
+        },
+        {
+          "alternative": null,
+          "end_frame": 5,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 3,
+          "state": 6
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 3
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 5,
+      "graph_states": 8,
+      "linear_objective_match": null,
+      "name": "seeded_random_002",
+      "oracle_feasible_paths": 28,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -10,
+      "score": -7,
+      "score_margin": 3,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 1,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 1,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 3
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 1,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 5
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 1,
+          "phone": "b",
+          "phone_index": 1,
+          "start_frame": 3,
+          "state": 6
+        },
+        {
+          "alternative": null,
+          "end_frame": 5,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 4,
+          "state": 7
+        }
+      ],
+      "selected_alternatives": [
+        1,
+        0
+      ],
+      "silence_frames": 2
+    },
+    {
+      "explicit_impossible_alignment": true,
+      "frames": 1,
+      "graph_states": 5,
+      "name": "seeded_random_003",
+      "passed": true
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 3,
+      "graph_states": 11,
+      "linear_objective_match": null,
+      "name": "seeded_random_004",
+      "oracle_feasible_paths": 1,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": null,
+      "score": -6,
+      "score_margin": null,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 1,
+          "end_frame": 2,
+          "occurrence": 1,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 5
+        },
+        {
+          "alternative": 1,
+          "end_frame": 3,
+          "occurrence": 2,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 9
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        1,
+        1
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 6,
+      "graph_states": 14,
+      "linear_objective_match": null,
+      "name": "seeded_random_005",
+      "oracle_feasible_paths": 4,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -16,
+      "score": -15,
+      "score_margin": 1,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 1,
+          "start_frame": 1,
+          "state": 2
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 1,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 6
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 1,
+          "phone": "iy",
+          "phone_index": 1,
+          "start_frame": 3,
+          "state": 7
+        },
+        {
+          "alternative": 0,
+          "end_frame": 5,
+          "occurrence": 2,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 4,
+          "state": 9
+        },
+        {
+          "alternative": 0,
+          "end_frame": 6,
+          "occurrence": 2,
+          "phone": "iy",
+          "phone_index": 1,
+          "start_frame": 5,
+          "state": 10
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0,
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 1,
+      "graph_states": 3,
+      "linear_objective_match": null,
+      "name": "seeded_random_006",
+      "oracle_feasible_paths": 1,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": null,
+      "score": -4,
+      "score_margin": null,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 3,
+      "graph_states": 8,
+      "linear_objective_match": null,
+      "name": "seeded_random_007",
+      "oracle_feasible_paths": 1,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": null,
+      "score": -7,
+      "score_margin": null,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 1,
+          "state": 2
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 1,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 4
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 5,
+      "graph_states": 5,
+      "linear_objective_match": null,
+      "name": "seeded_random_008",
+      "oracle_feasible_paths": 35,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -8,
+      "score": -4,
+      "score_margin": 4,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 2,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 1,
+          "end_frame": 4,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 3
+        },
+        {
+          "alternative": null,
+          "end_frame": 5,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 4,
+          "state": 4
+        }
+      ],
+      "selected_alternatives": [
+        1
+      ],
+      "silence_frames": 3
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 3,
+      "graph_states": 3,
+      "linear_objective_match": null,
+      "name": "seeded_random_009",
+      "oracle_feasible_paths": 6,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -5,
+      "score": -4,
+      "score_margin": 1,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "explicit_impossible_alignment": true,
+      "frames": 2,
+      "graph_states": 9,
+      "name": "seeded_random_010",
+      "passed": true
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 6,
+      "graph_states": 4,
+      "linear_objective_match": null,
+      "name": "seeded_random_011",
+      "oracle_feasible_paths": 35,
+      "oracle_optimal_path_count": 2,
+      "passed": true,
+      "runner_up_score": -15,
+      "score": -15,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 4,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 5,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 4,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 6,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 1,
+          "start_frame": 5,
+          "state": 2
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 4
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 4,
+      "graph_states": 6,
+      "linear_objective_match": null,
+      "name": "seeded_random_012",
+      "oracle_feasible_paths": 6,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -12,
+      "score": -10,
+      "score_margin": 2,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 1,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 1,
+          "start_frame": 2,
+          "state": 2
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 1,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 3,
+          "state": 4
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 1
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 7,
+      "graph_states": 8,
+      "linear_objective_match": null,
+      "name": "seeded_random_013",
+      "oracle_feasible_paths": 252,
+      "oracle_optimal_path_count": 2,
+      "passed": true,
+      "runner_up_score": -11,
+      "score": -11,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": null,
+          "end_frame": 4,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 3,
+          "state": 2
+        },
+        {
+          "alternative": 0,
+          "end_frame": 5,
+          "occurrence": 1,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 4,
+          "state": 3
+        },
+        {
+          "alternative": 0,
+          "end_frame": 7,
+          "occurrence": 1,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 5,
+          "state": 4
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 1
+    },
+    {
+      "explicit_impossible_alignment": true,
+      "frames": 1,
+      "graph_states": 4,
+      "name": "seeded_random_014",
+      "passed": true
+    },
+    {
+      "explicit_impossible_alignment": true,
+      "frames": 2,
+      "graph_states": 13,
+      "name": "seeded_random_015",
+      "passed": true
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 5,
+      "graph_states": 6,
+      "linear_objective_match": null,
+      "name": "seeded_random_016",
+      "oracle_feasible_paths": 21,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -10,
+      "score": -9,
+      "score_margin": 1,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": null,
+          "end_frame": 2,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 1,
+          "state": 2
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 1,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 3
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 1,
+          "phone": "iy",
+          "phone_index": 1,
+          "start_frame": 3,
+          "state": 4
+        },
+        {
+          "alternative": null,
+          "end_frame": 5,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 4,
+          "state": 5
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 2
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 6,
+      "graph_states": 11,
+      "linear_objective_match": null,
+      "name": "seeded_random_017",
+      "oracle_feasible_paths": 10,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -13,
+      "score": -11,
+      "score_margin": 2,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 1,
+          "start_frame": 1,
+          "state": 2
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 1,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 4
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 1,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 3,
+          "state": 5
+        },
+        {
+          "alternative": null,
+          "end_frame": 5,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 4,
+          "state": 6
+        },
+        {
+          "alternative": 0,
+          "end_frame": 6,
+          "occurrence": 2,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 5,
+          "state": 7
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0,
+        0
+      ],
+      "silence_frames": 1
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 6,
+      "graph_states": 7,
+      "linear_objective_match": null,
+      "name": "seeded_random_018",
+      "oracle_feasible_paths": 126,
+      "oracle_optimal_path_count": 3,
+      "passed": true,
+      "runner_up_score": -8,
+      "score": -8,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 5,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 6,
+          "occurrence": 1,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 5,
+          "state": 5
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "explicit_impossible_alignment": true,
+      "frames": 1,
+      "graph_states": 8,
+      "name": "seeded_random_019",
+      "passed": true
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 4,
+      "graph_states": 7,
+      "linear_objective_match": null,
+      "name": "seeded_random_020",
+      "oracle_feasible_paths": 12,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -10,
+      "score": -9,
+      "score_margin": 1,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 1,
+          "start_frame": 1,
+          "state": 2
+        },
+        {
+          "alternative": 1,
+          "end_frame": 4,
+          "occurrence": 1,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 5
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        1
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 3,
+      "graph_states": 5,
+      "linear_objective_match": null,
+      "name": "seeded_random_021",
+      "oracle_feasible_paths": 10,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -6,
+      "score": -4,
+      "score_margin": 2,
+      "segments": [
+        {
+          "alternative": 1,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 3
+        }
+      ],
+      "selected_alternatives": [
+        1
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 2,
+      "graph_states": 6,
+      "linear_objective_match": null,
+      "name": "seeded_random_022",
+      "oracle_feasible_paths": 2,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -10,
+      "score": -8,
+      "score_margin": 2,
+      "segments": [
+        {
+          "alternative": 1,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 3
+        },
+        {
+          "alternative": 1,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 1,
+          "state": 4
+        }
+      ],
+      "selected_alternatives": [
+        1
+      ],
+      "silence_frames": 0
+    },
+    {
+      "explicit_impossible_alignment": true,
+      "frames": 1,
+      "graph_states": 11,
+      "name": "seeded_random_023",
+      "passed": true
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 6,
+      "graph_states": 4,
+      "linear_objective_match": null,
+      "name": "seeded_random_024",
+      "oracle_feasible_paths": 42,
+      "oracle_optimal_path_count": 2,
+      "passed": true,
+      "runner_up_score": -6,
+      "score": -6,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 2,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 1,
+          "end_frame": 6,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 2
+        }
+      ],
+      "selected_alternatives": [
+        1
+      ],
+      "silence_frames": 2
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 6,
+      "graph_states": 8,
+      "linear_objective_match": null,
+      "name": "seeded_random_025",
+      "oracle_feasible_paths": 84,
+      "oracle_optimal_path_count": 2,
+      "passed": true,
+      "runner_up_score": -7,
+      "score": -7,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 2,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 1,
+          "start_frame": 3,
+          "state": 2
+        },
+        {
+          "alternative": 0,
+          "end_frame": 5,
+          "occurrence": 1,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 4,
+          "state": 4
+        },
+        {
+          "alternative": 0,
+          "end_frame": 6,
+          "occurrence": 1,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 5,
+          "state": 5
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 2
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 5,
+      "graph_states": 13,
+      "linear_objective_match": null,
+      "name": "seeded_random_026",
+      "oracle_feasible_paths": 36,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -8,
+      "score": -7,
+      "score_margin": 1,
+      "segments": [
+        {
+          "alternative": 1,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 3
+        },
+        {
+          "alternative": 1,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 1,
+          "start_frame": 1,
+          "state": 4
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 1,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 6
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 1,
+          "phone": "iy",
+          "phone_index": 1,
+          "start_frame": 3,
+          "state": 7
+        },
+        {
+          "alternative": 1,
+          "end_frame": 5,
+          "occurrence": 2,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 4,
+          "state": 11
+        }
+      ],
+      "selected_alternatives": [
+        1,
+        0,
+        1
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 5,
+      "graph_states": 5,
+      "linear_objective_match": null,
+      "name": "seeded_random_027",
+      "oracle_feasible_paths": 35,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -8,
+      "score": -5,
+      "score_margin": 3,
+      "segments": [
+        {
+          "alternative": 1,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 3
+        },
+        {
+          "alternative": null,
+          "end_frame": 5,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 1,
+          "state": 4
+        }
+      ],
+      "selected_alternatives": [
+        1
+      ],
+      "silence_frames": 4
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 7,
+      "graph_states": 6,
+      "linear_objective_match": null,
+      "name": "seeded_random_028",
+      "oracle_feasible_paths": 126,
+      "oracle_optimal_path_count": 2,
+      "passed": true,
+      "runner_up_score": -10,
+      "score": -10,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 1,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 1,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 3,
+          "state": 3
+        },
+        {
+          "alternative": 0,
+          "end_frame": 5,
+          "occurrence": 1,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 4,
+          "state": 4
+        },
+        {
+          "alternative": null,
+          "end_frame": 7,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 5,
+          "state": 5
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 3
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 4,
+      "graph_states": 9,
+      "linear_objective_match": null,
+      "name": "seeded_random_029",
+      "oracle_feasible_paths": 2,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -9,
+      "score": -8,
+      "score_margin": 1,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 1,
+          "start_frame": 1,
+          "state": 2
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 1,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 6
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 1,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 3,
+          "state": 7
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 3,
+      "graph_states": 4,
+      "linear_objective_match": null,
+      "name": "seeded_random_030",
+      "oracle_feasible_paths": 12,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -6,
+      "score": -4,
+      "score_margin": 2,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": null,
+          "end_frame": 3,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 2,
+          "state": 3
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 1
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 2,
+      "graph_states": 6,
+      "linear_objective_match": null,
+      "name": "seeded_random_031",
+      "oracle_feasible_paths": 2,
+      "oracle_optimal_path_count": 2,
+      "passed": true,
+      "runner_up_score": -5,
+      "score": -5,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 1,
+          "start_frame": 1,
+          "state": 2
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 5,
+      "graph_states": 7,
+      "linear_objective_match": null,
+      "name": "seeded_random_032",
+      "oracle_feasible_paths": 7,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -14,
+      "score": -13,
+      "score_margin": 1,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 1,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 2,
+          "state": 2
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 1,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 3,
+          "state": 4
+        },
+        {
+          "alternative": 0,
+          "end_frame": 5,
+          "occurrence": 1,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 4,
+          "state": 5
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 1
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 4,
+      "graph_states": 8,
+      "linear_objective_match": null,
+      "name": "seeded_random_033",
+      "oracle_feasible_paths": 12,
+      "oracle_optimal_path_count": 2,
+      "passed": true,
+      "runner_up_score": -5,
+      "score": -5,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 1,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 3
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 1,
+          "phone": "b",
+          "phone_index": 1,
+          "start_frame": 2,
+          "state": 4
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 3,
+      "graph_states": 4,
+      "linear_objective_match": null,
+      "name": "seeded_random_034",
+      "oracle_feasible_paths": 4,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -5,
+      "score": -4,
+      "score_margin": 1,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 1,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 1,
+          "start_frame": 2,
+          "state": 2
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 1
+    },
+    {
+      "explicit_impossible_alignment": true,
+      "frames": 2,
+      "graph_states": 8,
+      "name": "seeded_random_035",
+      "passed": true
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 7,
+      "graph_states": 3,
+      "linear_objective_match": null,
+      "name": "seeded_random_036",
+      "oracle_feasible_paths": 28,
+      "oracle_optimal_path_count": 3,
+      "passed": true,
+      "runner_up_score": -18,
+      "score": -18,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 7,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 4,
+      "graph_states": 13,
+      "linear_objective_match": null,
+      "name": "seeded_random_037",
+      "oracle_feasible_paths": 4,
+      "oracle_optimal_path_count": 2,
+      "passed": true,
+      "runner_up_score": -8,
+      "score": -8,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": 1,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 3
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 1,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 5
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 2,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 8
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 2,
+          "phone": "b",
+          "phone_index": 1,
+          "start_frame": 3,
+          "state": 9
+        }
+      ],
+      "selected_alternatives": [
+        1,
+        0,
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 7,
+      "graph_states": 10,
+      "linear_objective_match": null,
+      "name": "seeded_random_038",
+      "oracle_feasible_paths": 420,
+      "oracle_optimal_path_count": 3,
+      "passed": true,
+      "runner_up_score": -6,
+      "score": -6,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 2,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 1,
+          "start_frame": 3,
+          "state": 2
+        },
+        {
+          "alternative": null,
+          "end_frame": 5,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 4,
+          "state": 5
+        },
+        {
+          "alternative": 0,
+          "end_frame": 7,
+          "occurrence": 1,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 5,
+          "state": 6
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 3
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 6,
+      "graph_states": 7,
+      "linear_objective_match": null,
+      "name": "seeded_random_039",
+      "oracle_feasible_paths": 126,
+      "oracle_optimal_path_count": 5,
+      "passed": true,
+      "runner_up_score": -7,
+      "score": -7,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 2,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 1,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 3,
+          "state": 5
+        },
+        {
+          "alternative": null,
+          "end_frame": 6,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 4,
+          "state": 6
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 4
+    },
+    {
+      "explicit_impossible_alignment": true,
+      "frames": 1,
+      "graph_states": 8,
+      "name": "seeded_random_040",
+      "passed": true
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 4,
+      "graph_states": 7,
+      "linear_objective_match": null,
+      "name": "seeded_random_041",
+      "oracle_feasible_paths": 12,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -7,
+      "score": -5,
+      "score_margin": 2,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 1,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 1,
+          "start_frame": 2,
+          "state": 2
+        },
+        {
+          "alternative": 1,
+          "end_frame": 4,
+          "occurrence": 1,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 3,
+          "state": 5
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        1
+      ],
+      "silence_frames": 1
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 3,
+      "graph_states": 3,
+      "linear_objective_match": null,
+      "name": "seeded_random_042",
+      "oracle_feasible_paths": 6,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -2,
+      "score": -1,
+      "score_margin": 1,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 2,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 1
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 2
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 4,
+      "graph_states": 5,
+      "linear_objective_match": null,
+      "name": "seeded_random_043",
+      "oracle_feasible_paths": 20,
+      "oracle_optimal_path_count": 5,
+      "passed": true,
+      "runner_up_score": -12,
+      "score": -12,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 3,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 3,
+          "state": 1
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 3
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 5,
+      "graph_states": 10,
+      "linear_objective_match": null,
+      "name": "seeded_random_044",
+      "oracle_feasible_paths": 2,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -16,
+      "score": -12,
+      "score_margin": 4,
+      "segments": [
+        {
+          "alternative": 1,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 2
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 1,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 4
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 1,
+          "phone": "b",
+          "phone_index": 1,
+          "start_frame": 2,
+          "state": 5
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 2,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 3,
+          "state": 7
+        },
+        {
+          "alternative": 0,
+          "end_frame": 5,
+          "occurrence": 2,
+          "phone": "iy",
+          "phone_index": 1,
+          "start_frame": 4,
+          "state": 8
+        }
+      ],
+      "selected_alternatives": [
+        1,
+        0,
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 7,
+      "graph_states": 6,
+      "linear_objective_match": null,
+      "name": "seeded_random_045",
+      "oracle_feasible_paths": 126,
+      "oracle_optimal_path_count": 10,
+      "passed": true,
+      "runner_up_score": -13,
+      "score": -13,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 1,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 1,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 3
+        },
+        {
+          "alternative": 0,
+          "end_frame": 7,
+          "occurrence": 1,
+          "phone": "iy",
+          "phone_index": 1,
+          "start_frame": 3,
+          "state": 4
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 1
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 7,
+      "graph_states": 11,
+      "linear_objective_match": null,
+      "name": "seeded_random_046",
+      "oracle_feasible_paths": 55,
+      "oracle_optimal_path_count": 3,
+      "passed": true,
+      "runner_up_score": -9,
+      "score": -9,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 1,
+          "state": 2
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 1,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 4
+        },
+        {
+          "alternative": 0,
+          "end_frame": 6,
+          "occurrence": 2,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 3,
+          "state": 8
+        },
+        {
+          "alternative": 0,
+          "end_frame": 7,
+          "occurrence": 2,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 6,
+          "state": 9
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0,
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 5,
+      "graph_states": 10,
+      "linear_objective_match": null,
+      "name": "seeded_random_047",
+      "oracle_feasible_paths": 9,
+      "oracle_optimal_path_count": 2,
+      "passed": true,
+      "runner_up_score": -14,
+      "score": -14,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 1,
+          "state": 2
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 1,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 4
+        },
+        {
+          "alternative": null,
+          "end_frame": 4,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 3,
+          "state": 5
+        },
+        {
+          "alternative": 1,
+          "end_frame": 5,
+          "occurrence": 2,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 4,
+          "state": 8
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0,
+        1
+      ],
+      "silence_frames": 1
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 7,
+      "graph_states": 13,
+      "linear_objective_match": null,
+      "name": "seeded_random_048",
+      "oracle_feasible_paths": 180,
+      "oracle_optimal_path_count": 2,
+      "passed": true,
+      "runner_up_score": -13,
+      "score": -13,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 1,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 1,
+          "start_frame": 2,
+          "state": 2
+        },
+        {
+          "alternative": 1,
+          "end_frame": 4,
+          "occurrence": 1,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 3,
+          "state": 8
+        },
+        {
+          "alternative": 1,
+          "end_frame": 5,
+          "occurrence": 1,
+          "phone": "b",
+          "phone_index": 1,
+          "start_frame": 4,
+          "state": 9
+        },
+        {
+          "alternative": 0,
+          "end_frame": 6,
+          "occurrence": 2,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 5,
+          "state": 11
+        },
+        {
+          "alternative": null,
+          "end_frame": 7,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 6,
+          "state": 12
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        1,
+        0
+      ],
+      "silence_frames": 2
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 4,
+      "graph_states": 3,
+      "linear_objective_match": null,
+      "name": "seeded_random_049",
+      "oracle_feasible_paths": 10,
+      "oracle_optimal_path_count": 3,
+      "passed": true,
+      "runner_up_score": -7,
+      "score": -7,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 3,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 3,
+          "state": 1
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 3
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 6,
+      "graph_states": 7,
+      "linear_objective_match": null,
+      "name": "seeded_random_050",
+      "oracle_feasible_paths": 126,
+      "oracle_optimal_path_count": 2,
+      "passed": true,
+      "runner_up_score": -8,
+      "score": -8,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 1,
+          "end_frame": 3,
+          "occurrence": 1,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 5
+        },
+        {
+          "alternative": null,
+          "end_frame": 6,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 3,
+          "state": 6
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        1
+      ],
+      "silence_frames": 3
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 7,
+      "graph_states": 12,
+      "linear_objective_match": null,
+      "name": "seeded_random_051",
+      "oracle_feasible_paths": 20,
+      "oracle_optimal_path_count": 6,
+      "passed": true,
+      "runner_up_score": -19,
+      "score": -19,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 1,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 2,
+          "state": 2
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 1,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 3,
+          "state": 4
+        },
+        {
+          "alternative": 0,
+          "end_frame": 5,
+          "occurrence": 1,
+          "phone": "iy",
+          "phone_index": 1,
+          "start_frame": 4,
+          "state": 5
+        },
+        {
+          "alternative": 0,
+          "end_frame": 6,
+          "occurrence": 2,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 5,
+          "state": 9
+        },
+        {
+          "alternative": 0,
+          "end_frame": 7,
+          "occurrence": 2,
+          "phone": "b",
+          "phone_index": 1,
+          "start_frame": 6,
+          "state": 10
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0,
+        0
+      ],
+      "silence_frames": 1
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 6,
+      "graph_states": 4,
+      "linear_objective_match": null,
+      "name": "seeded_random_052",
+      "oracle_feasible_paths": 35,
+      "oracle_optimal_path_count": 2,
+      "passed": true,
+      "runner_up_score": -7,
+      "score": -7,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 1,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 5,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 3,
+          "state": 2
+        },
+        {
+          "alternative": null,
+          "end_frame": 6,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 5,
+          "state": 3
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 2
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 5,
+      "graph_states": 9,
+      "linear_objective_match": null,
+      "name": "seeded_random_053",
+      "oracle_feasible_paths": 1,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": null,
+      "score": -11,
+      "score_margin": null,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 1,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 3
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 1,
+          "phone": "iy",
+          "phone_index": 1,
+          "start_frame": 2,
+          "state": 4
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 2,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 3,
+          "state": 6
+        },
+        {
+          "alternative": 0,
+          "end_frame": 5,
+          "occurrence": 2,
+          "phone": "iy",
+          "phone_index": 1,
+          "start_frame": 4,
+          "state": 7
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0,
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 7,
+      "graph_states": 6,
+      "linear_objective_match": null,
+      "name": "seeded_random_054",
+      "oracle_feasible_paths": 252,
+      "oracle_optimal_path_count": 2,
+      "passed": true,
+      "runner_up_score": -8,
+      "score": -8,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 5,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 6,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 5,
+          "state": 1
+        },
+        {
+          "alternative": 1,
+          "end_frame": 7,
+          "occurrence": 1,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 6,
+          "state": 4
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        1
+      ],
+      "silence_frames": 5
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 4,
+      "graph_states": 3,
+      "linear_objective_match": null,
+      "name": "seeded_random_055",
+      "oracle_feasible_paths": 10,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -3,
+      "score": -2,
+      "score_margin": 1,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 2,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 1
+        },
+        {
+          "alternative": null,
+          "end_frame": 4,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 3,
+          "state": 2
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 3
+    },
+    {
+      "explicit_impossible_alignment": true,
+      "frames": 2,
+      "graph_states": 8,
+      "name": "seeded_random_056",
+      "passed": true
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 3,
+      "graph_states": 5,
+      "linear_objective_match": null,
+      "name": "seeded_random_057",
+      "oracle_feasible_paths": 5,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -6,
+      "score": -5,
+      "score_margin": 1,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 1,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 3
+        },
+        {
+          "alternative": null,
+          "end_frame": 3,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 2,
+          "state": 4
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 1
+    },
+    {
+      "explicit_impossible_alignment": true,
+      "frames": 4,
+      "graph_states": 11,
+      "name": "seeded_random_058",
+      "passed": true
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 4,
+      "graph_states": 9,
+      "linear_objective_match": null,
+      "name": "seeded_random_059",
+      "oracle_feasible_paths": 2,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -5,
+      "score": -3,
+      "score_margin": 2,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 1,
+          "start_frame": 1,
+          "state": 2
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 1,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 6
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 1,
+          "phone": "b",
+          "phone_index": 1,
+          "start_frame": 3,
+          "state": 7
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "explicit_impossible_alignment": true,
+      "frames": 2,
+      "graph_states": 12,
+      "name": "seeded_random_060",
+      "passed": true
+    },
+    {
+      "explicit_impossible_alignment": true,
+      "frames": 1,
+      "graph_states": 11,
+      "name": "seeded_random_061",
+      "passed": true
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 6,
+      "graph_states": 6,
+      "linear_objective_match": null,
+      "name": "seeded_random_062",
+      "oracle_feasible_paths": 56,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -13,
+      "score": -12,
+      "score_margin": 1,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 1,
+          "start_frame": 1,
+          "state": 2
+        },
+        {
+          "alternative": null,
+          "end_frame": 4,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 2,
+          "state": 3
+        },
+        {
+          "alternative": 0,
+          "end_frame": 5,
+          "occurrence": 1,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 4,
+          "state": 4
+        },
+        {
+          "alternative": null,
+          "end_frame": 6,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 5,
+          "state": 5
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 3
+    },
+    {
+      "explicit_impossible_alignment": true,
+      "frames": 5,
+      "graph_states": 12,
+      "name": "seeded_random_063",
+      "passed": true
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 5,
+      "graph_states": 3,
+      "linear_objective_match": null,
+      "name": "seeded_random_064",
+      "oracle_feasible_paths": 15,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -8,
+      "score": -7,
+      "score_margin": 1,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 4,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 5,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 4,
+          "state": 1
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 4
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 6,
+      "graph_states": 4,
+      "linear_objective_match": null,
+      "name": "seeded_random_065",
+      "oracle_feasible_paths": 35,
+      "oracle_optimal_path_count": 3,
+      "passed": true,
+      "runner_up_score": -11,
+      "score": -11,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 1,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 5,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 1,
+          "start_frame": 4,
+          "state": 2
+        },
+        {
+          "alternative": null,
+          "end_frame": 6,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 5,
+          "state": 3
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 2
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 1,
+      "graph_states": 3,
+      "linear_objective_match": null,
+      "name": "seeded_random_066",
+      "oracle_feasible_paths": 1,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": null,
+      "score": -2,
+      "score_margin": null,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 6,
+      "graph_states": 7,
+      "linear_objective_match": null,
+      "name": "seeded_random_067",
+      "oracle_feasible_paths": 112,
+      "oracle_optimal_path_count": 4,
+      "passed": true,
+      "runner_up_score": -11,
+      "score": -11,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 3,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 3,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 5,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 4,
+          "state": 2
+        },
+        {
+          "alternative": 0,
+          "end_frame": 6,
+          "occurrence": 1,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 5,
+          "state": 4
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 3
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 3,
+      "graph_states": 3,
+      "linear_objective_match": null,
+      "name": "seeded_random_068",
+      "oracle_feasible_paths": 6,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -5,
+      "score": -4,
+      "score_margin": 1,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 1,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 1
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 1
+    },
+    {
+      "explicit_impossible_alignment": true,
+      "frames": 1,
+      "graph_states": 13,
+      "name": "seeded_random_069",
+      "passed": true
+    },
+    {
+      "explicit_impossible_alignment": true,
+      "frames": 1,
+      "graph_states": 11,
+      "name": "seeded_random_070",
+      "passed": true
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 7,
+      "graph_states": 7,
+      "linear_objective_match": null,
+      "name": "seeded_random_071",
+      "oracle_feasible_paths": 252,
+      "oracle_optimal_path_count": 4,
+      "passed": true,
+      "runner_up_score": -5,
+      "score": -5,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 1,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 5,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 4,
+          "state": 2
+        },
+        {
+          "alternative": null,
+          "end_frame": 6,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 5,
+          "state": 3
+        },
+        {
+          "alternative": 1,
+          "end_frame": 7,
+          "occurrence": 1,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 6,
+          "state": 5
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        1
+      ],
+      "silence_frames": 2
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 3,
+      "graph_states": 4,
+      "linear_objective_match": null,
+      "name": "seeded_random_072",
+      "oracle_feasible_paths": 4,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -5,
+      "score": -4,
+      "score_margin": 1,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 1,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 2,
+          "state": 2
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 1
+    },
+    {
+      "explicit_impossible_alignment": true,
+      "frames": 2,
+      "graph_states": 6,
+      "name": "seeded_random_073",
+      "passed": true
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 4,
+      "graph_states": 10,
+      "linear_objective_match": null,
+      "name": "seeded_random_074",
+      "oracle_feasible_paths": 1,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": null,
+      "score": -12,
+      "score_margin": null,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 1,
+          "end_frame": 2,
+          "occurrence": 1,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 5
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 2,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 7
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 2,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 3,
+          "state": 8
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        1,
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 6,
+      "graph_states": 14,
+      "linear_objective_match": null,
+      "name": "seeded_random_075",
+      "oracle_feasible_paths": 110,
+      "oracle_optimal_path_count": 3,
+      "passed": true,
+      "runner_up_score": -6,
+      "score": -6,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": 1,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 3
+        },
+        {
+          "alternative": 1,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 1,
+          "start_frame": 2,
+          "state": 4
+        },
+        {
+          "alternative": 1,
+          "end_frame": 4,
+          "occurrence": 1,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 3,
+          "state": 8
+        },
+        {
+          "alternative": null,
+          "end_frame": 5,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 4,
+          "state": 9
+        },
+        {
+          "alternative": 0,
+          "end_frame": 6,
+          "occurrence": 2,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 5,
+          "state": 10
+        }
+      ],
+      "selected_alternatives": [
+        1,
+        1,
+        0
+      ],
+      "silence_frames": 1
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 3,
+      "graph_states": 4,
+      "linear_objective_match": null,
+      "name": "seeded_random_076",
+      "oracle_feasible_paths": 4,
+      "oracle_optimal_path_count": 2,
+      "passed": true,
+      "runner_up_score": -7,
+      "score": -7,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 1,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 2,
+          "state": 2
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 1
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 6,
+      "graph_states": 12,
+      "linear_objective_match": null,
+      "name": "seeded_random_077",
+      "oracle_feasible_paths": 90,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -15,
+      "score": -14,
+      "score_margin": 1,
+      "segments": [
+        {
+          "alternative": 1,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 3
+        },
+        {
+          "alternative": null,
+          "end_frame": 2,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 1,
+          "state": 4
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 1,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 5
+        },
+        {
+          "alternative": 1,
+          "end_frame": 4,
+          "occurrence": 2,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 3,
+          "state": 9
+        },
+        {
+          "alternative": 1,
+          "end_frame": 5,
+          "occurrence": 2,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 4,
+          "state": 10
+        },
+        {
+          "alternative": null,
+          "end_frame": 6,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 5,
+          "state": 11
+        }
+      ],
+      "selected_alternatives": [
+        1,
+        0,
+        1
+      ],
+      "silence_frames": 2
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 4,
+      "graph_states": 11,
+      "linear_objective_match": null,
+      "name": "seeded_random_078",
+      "oracle_feasible_paths": 9,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -10,
+      "score": -9,
+      "score_margin": 1,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 1,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 1,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 5
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 2,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 3,
+          "state": 7
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0,
+        0
+      ],
+      "silence_frames": 1
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 1,
+      "graph_states": 5,
+      "linear_objective_match": null,
+      "name": "seeded_random_079",
+      "oracle_feasible_paths": 1,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": null,
+      "score": -1,
+      "score_margin": null,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 7,
+      "graph_states": 8,
+      "linear_objective_match": null,
+      "name": "seeded_random_080",
+      "oracle_feasible_paths": 252,
+      "oracle_optimal_path_count": 3,
+      "passed": true,
+      "runner_up_score": -13,
+      "score": -13,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 1,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 1,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 3
+        },
+        {
+          "alternative": 1,
+          "end_frame": 5,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 2,
+          "state": 4
+        },
+        {
+          "alternative": null,
+          "end_frame": 6,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 5,
+          "state": 5
+        },
+        {
+          "alternative": 0,
+          "end_frame": 7,
+          "occurrence": 1,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 6,
+          "state": 6
+        }
+      ],
+      "selected_alternatives": [
+        1,
+        0
+      ],
+      "silence_frames": 2
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 7,
+      "graph_states": 5,
+      "linear_objective_match": null,
+      "name": "seeded_random_081",
+      "oracle_feasible_paths": 84,
+      "oracle_optimal_path_count": 4,
+      "passed": true,
+      "runner_up_score": -14,
+      "score": -14,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 2,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 1,
+          "end_frame": 6,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 2
+        },
+        {
+          "alternative": 1,
+          "end_frame": 7,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 1,
+          "start_frame": 6,
+          "state": 3
+        }
+      ],
+      "selected_alternatives": [
+        1
+      ],
+      "silence_frames": 2
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 3,
+      "graph_states": 5,
+      "linear_objective_match": null,
+      "name": "seeded_random_082",
+      "oracle_feasible_paths": 10,
+      "oracle_optimal_path_count": 2,
+      "passed": true,
+      "runner_up_score": -6,
+      "score": -6,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 1,
+          "start_frame": 1,
+          "state": 2
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 3,
+      "graph_states": 7,
+      "linear_objective_match": null,
+      "name": "seeded_random_083",
+      "oracle_feasible_paths": 6,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -8,
+      "score": -6,
+      "score_margin": 2,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 1,
+          "end_frame": 2,
+          "occurrence": 1,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 5
+        },
+        {
+          "alternative": null,
+          "end_frame": 3,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 2,
+          "state": 6
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        1
+      ],
+      "silence_frames": 1
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 5,
+      "graph_states": 3,
+      "linear_objective_match": null,
+      "name": "seeded_random_084",
+      "oracle_feasible_paths": 15,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -6,
+      "score": -3,
+      "score_margin": 3,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": null,
+          "end_frame": 5,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 2,
+          "state": 2
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 3
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 5,
+      "graph_states": 9,
+      "linear_objective_match": null,
+      "name": "seeded_random_085",
+      "oracle_feasible_paths": 84,
+      "oracle_optimal_path_count": 2,
+      "passed": true,
+      "runner_up_score": -6,
+      "score": -6,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": null,
+          "end_frame": 2,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 1,
+          "state": 4
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 1,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 5
+        },
+        {
+          "alternative": null,
+          "end_frame": 5,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 4,
+          "state": 8
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 2
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 6,
+      "graph_states": 3,
+      "linear_objective_match": null,
+      "name": "seeded_random_086",
+      "oracle_feasible_paths": 21,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -14,
+      "score": -11,
+      "score_margin": 3,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": null,
+          "end_frame": 6,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 1,
+          "state": 2
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 5
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 4,
+      "graph_states": 10,
+      "linear_objective_match": null,
+      "name": "seeded_random_087",
+      "oracle_feasible_paths": 1,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": null,
+      "score": -10,
+      "score_margin": null,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 1,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 3
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 2,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 7
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 2,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 3,
+          "state": 8
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0,
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 7,
+      "graph_states": 11,
+      "linear_objective_match": null,
+      "name": "seeded_random_088",
+      "oracle_feasible_paths": 55,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -12,
+      "score": -10,
+      "score_margin": 2,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 1,
+          "state": 2
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 1,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 4
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 1,
+          "phone": "b",
+          "phone_index": 1,
+          "start_frame": 3,
+          "state": 5
+        },
+        {
+          "alternative": null,
+          "end_frame": 6,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 4,
+          "state": 6
+        },
+        {
+          "alternative": 1,
+          "end_frame": 7,
+          "occurrence": 2,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 6,
+          "state": 9
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0,
+        1
+      ],
+      "silence_frames": 2
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 4,
+      "graph_states": 6,
+      "linear_objective_match": null,
+      "name": "seeded_random_089",
+      "oracle_feasible_paths": 6,
+      "oracle_optimal_path_count": 2,
+      "passed": true,
+      "runner_up_score": -5,
+      "score": -5,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 1,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 3
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 1,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 2,
+          "state": 4
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 5,
+      "graph_states": 7,
+      "linear_objective_match": null,
+      "name": "seeded_random_090",
+      "oracle_feasible_paths": 56,
+      "oracle_optimal_path_count": 3,
+      "passed": true,
+      "runner_up_score": -5,
+      "score": -5,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": null,
+          "end_frame": 2,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 1,
+          "state": 2
+        },
+        {
+          "alternative": 0,
+          "end_frame": 5,
+          "occurrence": 1,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 3
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 1
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 5,
+      "graph_states": 5,
+      "linear_objective_match": null,
+      "name": "seeded_random_091",
+      "oracle_feasible_paths": 35,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -6,
+      "score": -5,
+      "score_margin": 1,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 2,
+          "state": 2
+        },
+        {
+          "alternative": null,
+          "end_frame": 5,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 4,
+          "state": 4
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 1
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 6,
+      "graph_states": 7,
+      "linear_objective_match": null,
+      "name": "seeded_random_092",
+      "oracle_feasible_paths": 126,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -13,
+      "score": -12,
+      "score_margin": 1,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 5,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 1,
+          "start_frame": 3,
+          "state": 2
+        },
+        {
+          "alternative": 0,
+          "end_frame": 6,
+          "occurrence": 1,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 5,
+          "state": 5
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 4,
+      "graph_states": 6,
+      "linear_objective_match": null,
+      "name": "seeded_random_093",
+      "oracle_feasible_paths": 6,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -9,
+      "score": -8,
+      "score_margin": 1,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 1,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 3
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 1,
+          "phone": "aa",
+          "phone_index": 1,
+          "start_frame": 3,
+          "state": 4
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 0
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 5,
+      "graph_states": 8,
+      "linear_objective_match": null,
+      "name": "seeded_random_094",
+      "oracle_feasible_paths": 42,
+      "oracle_optimal_path_count": 2,
+      "passed": true,
+      "runner_up_score": -6,
+      "score": -6,
+      "score_margin": 0,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 1,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 1
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 1,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 3
+        },
+        {
+          "alternative": 0,
+          "end_frame": 5,
+          "occurrence": 1,
+          "phone": "iy",
+          "phone_index": 1,
+          "start_frame": 3,
+          "state": 4
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0
+      ],
+      "silence_frames": 1
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 5,
+      "graph_states": 6,
+      "linear_objective_match": null,
+      "name": "seeded_random_095",
+      "oracle_feasible_paths": 40,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -8,
+      "score": -7,
+      "score_margin": 1,
+      "segments": [
+        {
+          "alternative": 1,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 3
+        },
+        {
+          "alternative": 1,
+          "end_frame": 3,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 1,
+          "start_frame": 2,
+          "state": 4
+        },
+        {
+          "alternative": null,
+          "end_frame": 5,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 3,
+          "state": 5
+        }
+      ],
+      "selected_alternatives": [
+        1
+      ],
+      "silence_frames": 2
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 7,
+      "graph_states": 8,
+      "linear_objective_match": null,
+      "name": "seeded_random_096",
+      "oracle_feasible_paths": 420,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -12,
+      "score": -11,
+      "score_margin": 1,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 1,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 1,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "iy",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 2
+        },
+        {
+          "alternative": 0,
+          "end_frame": 5,
+          "occurrence": 1,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 4
+        },
+        {
+          "alternative": null,
+          "end_frame": 6,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 5,
+          "state": 5
+        },
+        {
+          "alternative": 0,
+          "end_frame": 7,
+          "occurrence": 2,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 6,
+          "state": 6
+        }
+      ],
+      "selected_alternatives": [
+        1,
+        0,
+        0
+      ],
+      "silence_frames": 2
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 5,
+      "graph_states": 10,
+      "linear_objective_match": null,
+      "name": "seeded_random_097",
+      "oracle_feasible_paths": 9,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -12,
+      "score": -11,
+      "score_margin": 1,
+      "segments": [
+        {
+          "alternative": 0,
+          "end_frame": 1,
+          "occurrence": 0,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 0,
+          "state": 1
+        },
+        {
+          "alternative": null,
+          "end_frame": 2,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 1,
+          "state": 4
+        },
+        {
+          "alternative": 0,
+          "end_frame": 3,
+          "occurrence": 1,
+          "phone": "b",
+          "phone_index": 0,
+          "start_frame": 2,
+          "state": 5
+        },
+        {
+          "alternative": 0,
+          "end_frame": 4,
+          "occurrence": 1,
+          "phone": "b",
+          "phone_index": 1,
+          "start_frame": 3,
+          "state": 6
+        },
+        {
+          "alternative": 0,
+          "end_frame": 5,
+          "occurrence": 2,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 4,
+          "state": 8
+        }
+      ],
+      "selected_alternatives": [
+        0,
+        0,
+        0
+      ],
+      "silence_frames": 1
+    },
+    {
+      "explicit_impossible_alignment": true,
+      "frames": 3,
+      "graph_states": 9,
+      "name": "seeded_random_098",
+      "passed": true
+    },
+    {
+      "complete_frame_accounting": true,
+      "deterministic": true,
+      "frames": 2,
+      "graph_states": 3,
+      "linear_objective_match": null,
+      "name": "seeded_random_099",
+      "oracle_feasible_paths": 3,
+      "oracle_optimal_path_count": 1,
+      "passed": true,
+      "runner_up_score": -7,
+      "score": -6,
+      "score_margin": 1,
+      "segments": [
+        {
+          "alternative": null,
+          "end_frame": 1,
+          "occurrence": null,
+          "phone": "sp",
+          "phone_index": null,
+          "start_frame": 0,
+          "state": 0
+        },
+        {
+          "alternative": 0,
+          "end_frame": 2,
+          "occurrence": 0,
+          "phone": "aa",
+          "phone_index": 0,
+          "start_frame": 1,
+          "state": 1
+        }
+      ],
+      "selected_alternatives": [
+        0
+      ],
+      "silence_frames": 1
+    }
+  ],
+  "fixtures_failed": 0,
+  "fixtures_passed": 114,
+  "fixtures_total": 114,
+  "gpu_used": false,
+  "impossible_alignment_matches": 19,
+  "linear_objective_matches": 2,
+  "named_fixtures": 14,
+  "natural_audio_accuracy_established": false,
+  "objective": "Additive synthetic frame score; mandatory lexical occupancy; optional explicit silence; self and forward transitions",
+  "oracle": "Independent lexical alternatives, silence placements and positive duration compositions",
+  "production_changes": false,
+  "production_scalability_established": false,
+  "protected_holdouts_accessed": false,
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "random_seed": 20261129,
+  "randomized_fixtures": 100,
+  "revision": 1,
+  "upstream_sofa_parity_established": false
+}
