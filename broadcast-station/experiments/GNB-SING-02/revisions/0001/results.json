@@ -1,0 +1,520 @@
+{
+  "experiment": "GNB-SING-02",
+  "fixture_count": 20,
+  "segment_count": 40,
+  "generator_sha256": "708acb6819f8efeea3430bfbc5fb43e7de402f6625c65e6f1f2ee9fb4882c7e5",
+  "numpy_version": "2.5.4",
+  "sample_rate": 44100,
+  "new_inference": false,
+  "gpu_used": false,
+  "natural_singing": false,
+  "reference_type": "construction-defined sample intervals",
+  "fixtures": [
+    {
+      "fixture": "sustain-01",
+      "sample_rate": 44100,
+      "duration_samples": 99225,
+      "synthetic": true,
+      "pitch_condition": "constant",
+      "sustain_seconds": 0.5,
+      "gap_seconds": 0.0,
+      "audio_sha256": "0a457d91013a76a3da3024a096798da9e6b0f7a1406f29394c1854a1dbcde9cc",
+      "segments": [
+        {
+          "text": "ah",
+          "phoneme": "aa",
+          "start_sample": 22050,
+          "end_sample": 44100
+        },
+        {
+          "text": "ee",
+          "phoneme": "iy",
+          "start_sample": 44100,
+          "end_sample": 77175
+        }
+      ],
+      "reference_sha256": "96b188decebbd395b4bc80a368223db77671bcc641008b7bf7a97e24bb2a91b3"
+    },
+    {
+      "fixture": "sustain-02",
+      "sample_rate": 44100,
+      "duration_samples": 110250,
+      "synthetic": true,
+      "pitch_condition": "constant",
+      "sustain_seconds": 0.5,
+      "gap_seconds": 0.25,
+      "audio_sha256": "fda5c1e702d867bab296f32c3be9f18afdc03c549526a6c9858be86d81476860",
+      "segments": [
+        {
+          "text": "ah",
+          "phoneme": "aa",
+          "start_sample": 22050,
+          "end_sample": 44100
+        },
+        {
+          "text": "ee",
+          "phoneme": "iy",
+          "start_sample": 55125,
+          "end_sample": 88200
+        }
+      ],
+      "reference_sha256": "6ea9a4e36e2ed95fdf47a15db8222f274b0ef2dd0eef568d32c42bb9c147bb8e"
+    },
+    {
+      "fixture": "sustain-03",
+      "sample_rate": 44100,
+      "duration_samples": 99225,
+      "synthetic": true,
+      "pitch_condition": "stepped",
+      "sustain_seconds": 0.5,
+      "gap_seconds": 0.0,
+      "audio_sha256": "c0b011630081d578c384d33f04b4406b20e98411ad842069949eeaf353b8445e",
+      "segments": [
+        {
+          "text": "ah",
+          "phoneme": "aa",
+          "start_sample": 22050,
+          "end_sample": 44100
+        },
+        {
+          "text": "ee",
+          "phoneme": "iy",
+          "start_sample": 44100,
+          "end_sample": 77175
+        }
+      ],
+      "reference_sha256": "90770a8382e226ceb179ae79a62297258dcaf70c11aeaecaacac7c2c673d77f6"
+    },
+    {
+      "fixture": "sustain-04",
+      "sample_rate": 44100,
+      "duration_samples": 110250,
+      "synthetic": true,
+      "pitch_condition": "stepped",
+      "sustain_seconds": 0.5,
+      "gap_seconds": 0.25,
+      "audio_sha256": "bd758af8b1ddc466ffefb7e6faddf811b79f117856c1e5ed0c7d64600c54d16f",
+      "segments": [
+        {
+          "text": "ah",
+          "phoneme": "aa",
+          "start_sample": 22050,
+          "end_sample": 44100
+        },
+        {
+          "text": "ee",
+          "phoneme": "iy",
+          "start_sample": 55125,
+          "end_sample": 88200
+        }
+      ],
+      "reference_sha256": "c4f3c8804fc9d13534509d5a865ca8396a84373681d65353bf35e3982f639c80"
+    },
+    {
+      "fixture": "sustain-05",
+      "sample_rate": 44100,
+      "duration_samples": 121275,
+      "synthetic": true,
+      "pitch_condition": "constant",
+      "sustain_seconds": 1.0,
+      "gap_seconds": 0.0,
+      "audio_sha256": "4c17466b71a0af88b56fa040139b3bd41d3cc870f4e2bb78b15c764f86dfd9c3",
+      "segments": [
+        {
+          "text": "ah",
+          "phoneme": "aa",
+          "start_sample": 22050,
+          "end_sample": 66150
+        },
+        {
+          "text": "ee",
+          "phoneme": "iy",
+          "start_sample": 66150,
+          "end_sample": 99225
+        }
+      ],
+      "reference_sha256": "c2997ce51747974692b8a5f6d6004a03bbab85b6d73821fe10073c3cd030205b"
+    },
+    {
+      "fixture": "sustain-06",
+      "sample_rate": 44100,
+      "duration_samples": 132300,
+      "synthetic": true,
+      "pitch_condition": "constant",
+      "sustain_seconds": 1.0,
+      "gap_seconds": 0.25,
+      "audio_sha256": "be927d248d8dbdfffc346717263948b02d0954fe28414898750b41ff495cf0ab",
+      "segments": [
+        {
+          "text": "ah",
+          "phoneme": "aa",
+          "start_sample": 22050,
+          "end_sample": 66150
+        },
+        {
+          "text": "ee",
+          "phoneme": "iy",
+          "start_sample": 77175,
+          "end_sample": 110250
+        }
+      ],
+      "reference_sha256": "d5a8e7488dc384c47bb7b5cd7b2a039663666e728d32a92f6a29711fbc4d0abc"
+    },
+    {
+      "fixture": "sustain-07",
+      "sample_rate": 44100,
+      "duration_samples": 121275,
+      "synthetic": true,
+      "pitch_condition": "stepped",
+      "sustain_seconds": 1.0,
+      "gap_seconds": 0.0,
+      "audio_sha256": "df5a6c3d206c6f2ba2101402ae1fc6a342041607baa59be82c239806e82f16ef",
+      "segments": [
+        {
+          "text": "ah",
+          "phoneme": "aa",
+          "start_sample": 22050,
+          "end_sample": 66150
+        },
+        {
+          "text": "ee",
+          "phoneme": "iy",
+          "start_sample": 66150,
+          "end_sample": 99225
+        }
+      ],
+      "reference_sha256": "b6e6a35a2571b8899f1b4069c5341f31d66617a0d49748682194be4f883bd0c4"
+    },
+    {
+      "fixture": "sustain-08",
+      "sample_rate": 44100,
+      "duration_samples": 132300,
+      "synthetic": true,
+      "pitch_condition": "stepped",
+      "sustain_seconds": 1.0,
+      "gap_seconds": 0.25,
+      "audio_sha256": "6c9087177744fa32c425b71b2daff5d97081569fc8e0f212f24e62b9b82551a1",
+      "segments": [
+        {
+          "text": "ah",
+          "phoneme": "aa",
+          "start_sample": 22050,
+          "end_sample": 66150
+        },
+        {
+          "text": "ee",
+          "phoneme": "iy",
+          "start_sample": 77175,
+          "end_sample": 110250
+        }
+      ],
+      "reference_sha256": "1be82b1eb91c65687ac2509765cf8072ee4b7f13ce7ba18dce36451606be3287"
+    },
+    {
+      "fixture": "sustain-09",
+      "sample_rate": 44100,
+      "duration_samples": 165375,
+      "synthetic": true,
+      "pitch_condition": "constant",
+      "sustain_seconds": 2.0,
+      "gap_seconds": 0.0,
+      "audio_sha256": "011c8f3304b2cfa75820a8bb698ea5b87b8eb9e596015b5e58fcf2d778c530a7",
+      "segments": [
+        {
+          "text": "ah",
+          "phoneme": "aa",
+          "start_sample": 22050,
+          "end_sample": 110250
+        },
+        {
+          "text": "ee",
+          "phoneme": "iy",
+          "start_sample": 110250,
+          "end_sample": 143325
+        }
+      ],
+      "reference_sha256": "856c438f1f1856b84c38f159b015fa5daebb16c35be437de9ce1e19de42264ac"
+    },
+    {
+      "fixture": "sustain-10",
+      "sample_rate": 44100,
+      "duration_samples": 176400,
+      "synthetic": true,
+      "pitch_condition": "constant",
+      "sustain_seconds": 2.0,
+      "gap_seconds": 0.25,
+      "audio_sha256": "870d9c8c7c483228c7afbbf6b19160e51544ff74a43f76f92a3e9838896b00eb",
+      "segments": [
+        {
+          "text": "ah",
+          "phoneme": "aa",
+          "start_sample": 22050,
+          "end_sample": 110250
+        },
+        {
+          "text": "ee",
+          "phoneme": "iy",
+          "start_sample": 121275,
+          "end_sample": 154350
+        }
+      ],
+      "reference_sha256": "fa755bd8434418c5c4dcacb95f360b1937ea200b79a6a786208f2f3afcfb4284"
+    },
+    {
+      "fixture": "sustain-11",
+      "sample_rate": 44100,
+      "duration_samples": 165375,
+      "synthetic": true,
+      "pitch_condition": "stepped",
+      "sustain_seconds": 2.0,
+      "gap_seconds": 0.0,
+      "audio_sha256": "e4f211343d7e46dc60d72cf41dee071146eec8a3ede65d30296c3bd97026ad1a",
+      "segments": [
+        {
+          "text": "ah",
+          "phoneme": "aa",
+          "start_sample": 22050,
+          "end_sample": 110250
+        },
+        {
+          "text": "ee",
+          "phoneme": "iy",
+          "start_sample": 110250,
+          "end_sample": 143325
+        }
+      ],
+      "reference_sha256": "6c6e7b4b40a76bd41062ec8c34cdff684dde95ea9e8004c4328fba754d05b8fc"
+    },
+    {
+      "fixture": "sustain-12",
+      "sample_rate": 44100,
+      "duration_samples": 176400,
+      "synthetic": true,
+      "pitch_condition": "stepped",
+      "sustain_seconds": 2.0,
+      "gap_seconds": 0.25,
+      "audio_sha256": "eb31bea4d0af8185cc79f4b5f22ddf1499e5413d68c8696875112ae2f66e3ec7",
+      "segments": [
+        {
+          "text": "ah",
+          "phoneme": "aa",
+          "start_sample": 22050,
+          "end_sample": 110250
+        },
+        {
+          "text": "ee",
+          "phoneme": "iy",
+          "start_sample": 121275,
+          "end_sample": 154350
+        }
+      ],
+      "reference_sha256": "efabb6aae081273c2166c38fc52f634adfd87b331c68acbadd63edced4d54cc7"
+    },
+    {
+      "fixture": "sustain-13",
+      "sample_rate": 44100,
+      "duration_samples": 253575,
+      "synthetic": true,
+      "pitch_condition": "constant",
+      "sustain_seconds": 4.0,
+      "gap_seconds": 0.0,
+      "audio_sha256": "07ab72822f046b7bd4c0f81e7e76afc5bc725ba9b438df739f8ef1ab5f4f89d4",
+      "segments": [
+        {
+          "text": "ah",
+          "phoneme": "aa",
+          "start_sample": 22050,
+          "end_sample": 198450
+        },
+        {
+          "text": "ee",
+          "phoneme": "iy",
+          "start_sample": 198450,
+          "end_sample": 231525
+        }
+      ],
+      "reference_sha256": "289f39943d486d29e6f630151f131d7c9940dcad80aae25d6d0fe681d4cc97f5"
+    },
+    {
+      "fixture": "sustain-14",
+      "sample_rate": 44100,
+      "duration_samples": 264600,
+      "synthetic": true,
+      "pitch_condition": "constant",
+      "sustain_seconds": 4.0,
+      "gap_seconds": 0.25,
+      "audio_sha256": "9e52cc31f1606f6472327a6c31e55e80fd9e42cc24826286e7331d911c24894a",
+      "segments": [
+        {
+          "text": "ah",
+          "phoneme": "aa",
+          "start_sample": 22050,
+          "end_sample": 198450
+        },
+        {
+          "text": "ee",
+          "phoneme": "iy",
+          "start_sample": 209475,
+          "end_sample": 242550
+        }
+      ],
+      "reference_sha256": "9d7ce0d2b127d4eb982f756a21e61c91d65eec98b9d766563d2e0ef4e356dd23"
+    },
+    {
+      "fixture": "sustain-15",
+      "sample_rate": 44100,
+      "duration_samples": 253575,
+      "synthetic": true,
+      "pitch_condition": "stepped",
+      "sustain_seconds": 4.0,
+      "gap_seconds": 0.0,
+      "audio_sha256": "5e7204e7ae74cfc660be43675e48207f71603a4b8c87c148ebad0868c014b9dc",
+      "segments": [
+        {
+          "text": "ah",
+          "phoneme": "aa",
+          "start_sample": 22050,
+          "end_sample": 198450
+        },
+        {
+          "text": "ee",
+          "phoneme": "iy",
+          "start_sample": 198450,
+          "end_sample": 231525
+        }
+      ],
+      "reference_sha256": "77a191970289dfd92541dc6e96911102e014b5bf3b579af837a7ae506bc213c6"
+    },
+    {
+      "fixture": "sustain-16",
+      "sample_rate": 44100,
+      "duration_samples": 264600,
+      "synthetic": true,
+      "pitch_condition": "stepped",
+      "sustain_seconds": 4.0,
+      "gap_seconds": 0.25,
+      "audio_sha256": "772b3d32756bf9f9ec960a5f215cde02ef0433d3fb4c8e4dd153ff1874be71e8",
+      "segments": [
+        {
+          "text": "ah",
+          "phoneme": "aa",
+          "start_sample": 22050,
+          "end_sample": 198450
+        },
+        {
+          "text": "ee",
+          "phoneme": "iy",
+          "start_sample": 209475,
+          "end_sample": 242550
+        }
+      ],
+      "reference_sha256": "943a91c79d3556583e8eee3bffdd6857f16a478b3ede551c33e1417b631be161"
+    },
+    {
+      "fixture": "sustain-17",
+      "sample_rate": 44100,
+      "duration_samples": 429975,
+      "synthetic": true,
+      "pitch_condition": "constant",
+      "sustain_seconds": 8.0,
+      "gap_seconds": 0.0,
+      "audio_sha256": "7931cbd6c17956872d82c0a4e01e2711a792e6ca19a5249813eee21acd9d5ab2",
+      "segments": [
+        {
+          "text": "ah",
+          "phoneme": "aa",
+          "start_sample": 22050,
+          "end_sample": 374850
+        },
+        {
+          "text": "ee",
+          "phoneme": "iy",
+          "start_sample": 374850,
+          "end_sample": 407925
+        }
+      ],
+      "reference_sha256": "1b5941f6013e5851ebefc2dafc987f935235ea006a680af2413bfad1ac950ff4"
+    },
+    {
+      "fixture": "sustain-18",
+      "sample_rate": 44100,
+      "duration_samples": 441000,
+      "synthetic": true,
+      "pitch_condition": "constant",
+      "sustain_seconds": 8.0,
+      "gap_seconds": 0.25,
+      "audio_sha256": "aaeecc859fc3e5f530479da783b21282e91f9abb28affacb6225e41bb46b5e4f",
+      "segments": [
+        {
+          "text": "ah",
+          "phoneme": "aa",
+          "start_sample": 22050,
+          "end_sample": 374850
+        },
+        {
+          "text": "ee",
+          "phoneme": "iy",
+          "start_sample": 385875,
+          "end_sample": 418950
+        }
+      ],
+      "reference_sha256": "23b40c6be2200b2e53f93b9e3d8bc5893ad252a547ed929852af1f5267134b7e"
+    },
+    {
+      "fixture": "sustain-19",
+      "sample_rate": 44100,
+      "duration_samples": 429975,
+      "synthetic": true,
+      "pitch_condition": "stepped",
+      "sustain_seconds": 8.0,
+      "gap_seconds": 0.0,
+      "audio_sha256": "66e6d9b129a898fd11efef539c584358b893725c168a35b812d94a1e982851ec",
+      "segments": [
+        {
+          "text": "ah",
+          "phoneme": "aa",
+          "start_sample": 22050,
+          "end_sample": 374850
+        },
+        {
+          "text": "ee",
+          "phoneme": "iy",
+          "start_sample": 374850,
+          "end_sample": 407925
+        }
+      ],
+      "reference_sha256": "8ba11705af029437bfe48b35da3bcc7d9ec66881336b6e0756890b840ba667ed"
+    },
+    {
+      "fixture": "sustain-20",
+      "sample_rate": 44100,
+      "duration_samples": 441000,
+      "synthetic": true,
+      "pitch_condition": "stepped",
+      "sustain_seconds": 8.0,
+      "gap_seconds": 0.25,
+      "audio_sha256": "a1c50d4ce9eac19523d0ebd479a5b7f61f8a6036c1f74ad703422ee406ba43b9",
+      "segments": [
+        {
+          "text": "ah",
+          "phoneme": "aa",
+          "start_sample": 22050,
+          "end_sample": 374850
+        },
+        {
+          "text": "ee",
+          "phoneme": "iy",
+          "start_sample": 385875,
+          "end_sample": 418950
+        }
+      ],
+      "reference_sha256": "0ced187ecb151ad31d95e8edf3471814956db15daaacf75076394e6c43865527"
+    }
+  ],
+  "limitations": [
+    "Artificial harmonic formant signals.",
+    "Segment placement is exact by construction.",
+    "Not independent natural singing boundary evidence.",
+    "Not a lexical recognition benchmark."
+  ]
+}
