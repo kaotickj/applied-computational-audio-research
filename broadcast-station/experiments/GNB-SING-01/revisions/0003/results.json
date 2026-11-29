@@ -1,0 +1,81 @@
+{
+  "experiment": "GNB-SING-01",
+  "revision": 3,
+  "gpu_used": false,
+  "new_inference": false,
+  "packages_installed": false,
+  "models_downloaded": 0,
+  "unrestricted_deserialization": false,
+  "sofa": {
+    "restricted_load_passed": true,
+    "checkpoint_keys": [
+      "callbacks",
+      "epoch",
+      "global_step",
+      "hparams_name",
+      "hyper_parameters",
+      "loops",
+      "lr_schedulers",
+      "optimizer_states",
+      "pytorch-lightning_version",
+      "state_dict"
+    ],
+    "hyperparameter_keys": [
+      "data_augmentation_enabled",
+      "loss_config",
+      "melspec_config",
+      "model_config",
+      "optimizer_config",
+      "vocab_text"
+    ],
+    "model_config": {
+      "hidden_dims": 128,
+      "down_sampling_factor": 3,
+      "down_sampling_times": 7,
+      "channels_scaleup_factor": 1.5
+    },
+    "melspec_config": {
+      "clamp": 1e-05,
+      "fmax": 16000,
+      "fmin": 40,
+      "hop_length": 512,
+      "n_fft": 2048,
+      "n_mels": 128,
+      "sample_rate": 44100,
+      "scale_factor": 4,
+      "win_length": 1024
+    },
+    "state_tensor_count": 129,
+    "state_tensor_elements": 101504514,
+    "lightning_version": "2.3.3",
+    "head_tensors": {
+      "head.weight": {
+        "shape": [
+          42,
+          128
+        ],
+        "dtype": "torch.float32",
+        "elements": 5376
+      },
+      "head.bias": {
+        "shape": [
+          42
+        ],
+        "dtype": "torch.float32",
+        "elements": 42
+      }
+    }
+  },
+  "hearttranscriptor": {
+    "checksum_verified": true,
+    "tensor_count": 947,
+    "header_bytes": 112616,
+    "format": "safetensors",
+    "dtypes": [
+      "F32"
+    ],
+    "weights_loaded": false
+  },
+  "result": "checkpoint_preflight_passed",
+  "runtime_qualified": false
+}
