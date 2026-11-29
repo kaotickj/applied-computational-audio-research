@@ -1,18 +1,16 @@
-> **Owner decision, 2026-11-29: public canonical research.** The canonical repository is public by explicit owner authorization. The owner directs routine publication of disclosure-reviewed, rights-cleared scientific reports and welcomes independent public contributions via issues and pull requests. This decision supersedes conflicting private-destination and separate-publication architecture instructions below; those passages are historical, not operational authority. Every public branch, PR, issue and commit is a disclosure surface. Keep credentials, restricted recordings, personal paths, private application code, sealed validation evidence and materials without distribution rights outside public Git. Ordinary public contributors need not accept internal participation terms merely to contribute or criticize; scoped internal access and duties still require affirmative acceptance. Public visibility does not itself designate an SRRL Authorized Release, relicense historical materials, authorize external deposits or certify results. Preserve mandatory reporting, immutable evidence, coordinator-controlled integration and verified receipts. Until public-safe intake is qualified and deployed, retain reports locally and explicitly account for pending synchronization; do not bypass existing checks. See PUBLIC_RESEARCH_TRANSITION.md.
-
-> Architecture notice (2026-11-26): The owner suspended the separate-destination publication mechanism and intends one canonical research repository after disclosure audit and policy reconciliation. References below to separate transfer or publication legs are historical pending reviewed replacement. No visibility change or release is authorized.
-
 # Publication and Disclosure Policy
 
 ## 1. Current publication status
 
-**Private until explicit authorization from the repository owner.**
+**Public canonical research repository, explicitly authorized by the owner on 2026-11-29.**
+
+Routine rights-cleared research reports, protocols and reproduction scripts may be published through Research Sync without separate per-report approval. Preserve academic naming, sanitized paths, classifications, evidence hashes and provenance. Public visibility does not itself activate SRRL licensing or establish scientific validation. Restricted material remains outside public Git.
 
 The Applied Computational Audio Research repository contains working scientific records, experimental evidence, reproduction tools and proposed publication materials.
 
 Its presence on GitHub does not constitute academic publication, peer review, public licensing authorization or production certification.
 
-No public repository conversion, external archive deposit, DOI registration, preprint submission, journal submission, conference submission or public manuscript distribution shall occur without appropriate owner authorization.
+Future visibility changes, external archive deposit, DOI registration, preprint submission, journal submission, conference submission or public manuscript distribution shall occur without appropriate owner authorization.
 
 ## 2. Proposed publication outputs
 
@@ -37,7 +35,7 @@ This change does not revoke or alter rights previously granted under valid third
 
 SRRL applies only to materials expressly designated in an Authorized Release.
 
-The presence of LICENSE within the private repository does not authorize redistribution of its entire contents.
+The presence of LICENSE within the public repository does not authorize redistribution of its entire contents.
 
 Private application repositories and their contents shall not automatically become subject to SRRL.
 
@@ -47,7 +45,7 @@ Separately accepted Research Participation Agreements govern authorized internal
 
 ## 4. Authorized releases
 
-Every public release shall identify:
+Every formal Authorized Release under SRRL shall identify:
 
 - Approved files and directories.
 - Applicable source revisions.
@@ -65,7 +63,7 @@ Materials outside the authorized scope shall remain subject to their existing ac
 
 ## 5. Prepublication audit
 
-Before release:
+Before formal manuscript publication, external deposit or an Authorized Release (not each routine research report):
 
 1. Audit primary research records, provenance, calculations and code.
 2. Reconcile missing evidence and document unresolved limitations.
@@ -99,7 +97,7 @@ The audit shall consider:
 
 Removing restricted content from the current working tree alone is insufficient if that content remains accessible through Git history or other exposed repository resources.
 
-The canonical academic research repository remains private. The designated controlled publication destination is the separate applied-computational-audio repository, currently private pending a separate disclosure audit and owner visibility authorization. Use an audited selective export of explicitly authorized materials, never a mirror of private history. The publication workflow is a transfer mechanism, not independent authority to disclose.
+The canonical academic repository is public. The former separate publication destination and transfer workflow are suspended. Review current and historical disclosure surfaces; do not mirror restricted evidence. Routine report producers curate rights-cleared evidence before submitting, including reproduction scripts and negative results. Automated screening supplements, but does not establish, rights or consent.
 
 ## 7. Protected research and independent validation
 
@@ -117,7 +115,7 @@ Independent researchers using materials validly released under SRRL may publish 
 
 Mandatory scientific reporting applies equally to positive, negative, contradictory and inconclusive findings.
 
-The project's private publication approval requirements do not grant authority to suppress independent criticism or require agreement with its conclusions.
+The project's formal-release approval requirements do not grant authority to suppress independent criticism or require agreement with its conclusions.
 
 ## 9. Intellectual property and contributor rights
 
@@ -171,4 +169,4 @@ Material changes shall be documented in CHANGELOG.md through the authorized repo
 
 No policy revision shall retroactively restrict permissions already validly granted under an earlier public license.
 
-Until explicit release authorization is recorded, the research program remains private.
+The research program is public; only materials within an explicit Authorized Release receive the corresponding SRRL permissions.
