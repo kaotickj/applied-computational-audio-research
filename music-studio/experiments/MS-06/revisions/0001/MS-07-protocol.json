@@ -1,0 +1,40 @@
+{
+  "assignment": "MS-07",
+  "owner_authorized": true,
+  "generation_budget": 1,
+  "changed_request_fields": [
+    "caption"
+  ],
+  "baseline_request_sha256": "20edb62c96cd10cc8ca2e1073e678be4682b7df6738460ff10d1701af3c1fa01",
+  "baseline_wav_sha256": "40c2509f4eac380b43c8c1a1af0070675ce7cca8448f8996d149a5d32800585e",
+  "original_caption_sha256": "a8efa28f119072b042857b92d10a1aa49fec2ce483bcab8a9efdddcb6fba55da",
+  "revised_caption_sha256": "6c62e9712905d4928e44c5f1338695e56cd1bda4263c107cc2ab7f1865a2e93b",
+  "revised_caption_characters": 1127,
+  "lyrics_sha256": "c53c6ca90952ac2bfb9f9e1704945055fc3f2d7f446437b7c2f71c7b95819ebe",
+  "seed": 1235545732,
+  "max_duration": 360,
+  "installed_engine_sha256": "6efd9b98af52598857183c250429d2638c25c9194826226bec66183282c9a64f",
+  "installed_worker_sha256": "771f41be81bb856cbe96a922d4a59f74746183447e509ee309ec8cc2062a42a2",
+  "verified_model_weights": {
+    "text_encoders/minimax_music3_text_encoder_pruned_int8_convrot.safetensors": "010b7416d2336a08c711bc22ee65849c9623069ddb7d89bec011a75699e52014",
+    "diffusion_models/minimax_music3_dit_int8_convrot.safetensors": "d6b959633e69899f99f3a92d6741c0fe79f26958a30811e50e372ef978b24d5f",
+    "vae/minimax_music3_dav.safetensors": "2a32155b769be01445fcc2a8663b910fc9e1751e18dc1c3ec528064512d9ef0c"
+  },
+  "planned_assessment": [
+    "Vocal realism",
+    "Instrumentation",
+    "Arrangement",
+    "Musical coherence",
+    "Overall quality"
+  ],
+  "listening_method": "Randomized full-recording comparison at common pooled RMS",
+  "limitations": [
+    "One song and one seed.",
+    "Several musical directions changed within the caption.",
+    "Historical baseline reused rather than regenerated.",
+    "Original baseline runtime identity is not fully established.",
+    "Different generated durations may reveal treatment identity."
+  ],
+  "automatic_retry_permitted": false,
+  "production_changes": false
+}
