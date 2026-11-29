@@ -1,0 +1,448 @@
+{
+  "ai_assistance": "ChatGPT",
+  "audio_inference": false,
+  "coverage": {
+    "all": {
+      "compound_candidate_occurrences": 1598,
+      "compound_candidate_types": 273,
+      "dictionary_occurrences": 32209,
+      "dictionary_types": 4261,
+      "occurrences": 35982,
+      "remaining_without_candidate_occurrences": 2175,
+      "remaining_without_candidate_types": 569,
+      "rows": 13112,
+      "types": 5103,
+      "validated_domain_pronunciations": 0
+    },
+    "exploratory_filtered": {
+      "compound_candidate_occurrences": 1369,
+      "compound_candidate_types": 228,
+      "dictionary_occurrences": 25427,
+      "dictionary_types": 3496,
+      "occurrences": 28330,
+      "remaining_without_candidate_occurrences": 1534,
+      "remaining_without_candidate_types": 405,
+      "rows": 10655,
+      "types": 4129,
+      "validated_domain_pronunciations": 0
+    }
+  },
+  "dictionary_entries": 126052,
+  "dictionary_files": {
+    "LICENSE": {
+      "bytes": 1754,
+      "git_blob": "81a0ae8ec00962d2ccce9f93c1dcb17d3cb57abb",
+      "origin": "revision_2_verified_stage",
+      "sha256": "bd4ce8e44170a5f9f481310ca85c51de3c4f851a65e679b40e603b143bd3542a"
+    },
+    "cmudict.dict": {
+      "bytes": 3618488,
+      "git_blob": "2c0411740cce3e2026a80b90b650d5f6a7258164",
+      "origin": "revision_2_verified_stage",
+      "sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+    },
+    "cmudict.phones": {
+      "bytes": 382,
+      "git_blob": "f02d34711061230f862dfc2c2bee8a15ebbc9622",
+      "origin": "revision_2_verified_stage",
+      "sha256": "ffb588a5e55684723582c7256e1d2f9fadb130011392d9e59237c76e34c2cfd6"
+    },
+    "cmudict.symbols": {
+      "bytes": 281,
+      "git_blob": "e08dc94488b13186d6823fd65ae7f6708505670b",
+      "origin": "revision_2_verified_stage",
+      "sha256": "408ccaae803641c6d7b626b6299949320c2dbca96b2220fd3fb17887b023b027"
+    }
+  },
+  "experiment": "GNB-SING-11B-PREP-03",
+  "fixtures": {
+    "ambiguity": {
+      "alignment_permitted": true,
+      "occurrences": [
+        {
+          "alternatives": [
+            [
+              "r",
+              "eh",
+              "d"
+            ],
+            [
+              "r",
+              "iy",
+              "d"
+            ]
+          ],
+          "index": 0,
+          "word": "read"
+        },
+        {
+          "alternatives": [
+            [
+              "l",
+              "eh",
+              "d"
+            ],
+            [
+              "l",
+              "iy",
+              "d"
+            ]
+          ],
+          "index": 1,
+          "word": "lead"
+        },
+        {
+          "alternatives": [
+            [
+              "w",
+              "ay",
+              "n",
+              "d"
+            ],
+            [
+              "w",
+              "ih",
+              "n",
+              "d"
+            ]
+          ],
+          "index": 2,
+          "word": "wind"
+        }
+      ]
+    },
+    "annotation": {
+      "alignment_permitted": false,
+      "blocked": "unparsed annotation",
+      "occurrences": []
+    },
+    "contractions": {
+      "alignment_permitted": true,
+      "occurrences": [
+        {
+          "alternatives": [
+            [
+              "d",
+              "ow",
+              "n",
+              "t"
+            ],
+            [
+              "d",
+              "ow",
+              "n"
+            ]
+          ],
+          "index": 0,
+          "word": "don't"
+        },
+        {
+          "alternatives": [
+            [
+              "k",
+              "ae",
+              "n",
+              "t"
+            ]
+          ],
+          "index": 1,
+          "word": "can't"
+        },
+        {
+          "alternatives": [
+            [
+              "w",
+              "ow",
+              "n",
+              "t"
+            ]
+          ],
+          "index": 2,
+          "word": "won't"
+        },
+        {
+          "alternatives": [
+            [
+              "ay",
+              "m"
+            ],
+            [
+              "ah",
+              "m"
+            ]
+          ],
+          "index": 3,
+          "word": "i'm"
+        }
+      ]
+    },
+    "curly": {
+      "alignment_permitted": true,
+      "occurrences": [
+        {
+          "alternatives": [
+            [
+              "d",
+              "ow",
+              "n",
+              "t"
+            ],
+            [
+              "d",
+              "ow",
+              "n"
+            ]
+          ],
+          "index": 0,
+          "word": "don't"
+        },
+        {
+          "alternatives": [
+            [
+              "ay",
+              "m"
+            ],
+            [
+              "ah",
+              "m"
+            ]
+          ],
+          "index": 1,
+          "word": "i'm"
+        }
+      ]
+    },
+    "dialect": {
+      "alignment_permitted": true,
+      "occurrences": [
+        {
+          "alternatives": [
+            [
+              "ey",
+              "n",
+              "t"
+            ]
+          ],
+          "index": 0,
+          "word": "ain't"
+        },
+        {
+          "alternatives": [
+            [
+              "g",
+              "aa",
+              "n",
+              "ah"
+            ]
+          ],
+          "index": 1,
+          "word": "gonna"
+        },
+        {
+          "alternatives": [
+            [
+              "w",
+              "aa",
+              "n",
+              "ah"
+            ]
+          ],
+          "index": 2,
+          "word": "wanna"
+        }
+      ]
+    },
+    "elision": {
+      "alignment_permitted": true,
+      "occurrences": [
+        {
+          "alternatives": [
+            [
+              "s",
+              "ih",
+              "ng",
+              "ih",
+              "n"
+            ]
+          ],
+          "index": 0,
+          "word": "singin'"
+        },
+        {
+          "alternatives": [
+            [
+              "w",
+              "ao",
+              "k",
+              "ih",
+              "n"
+            ]
+          ],
+          "index": 1,
+          "word": "walkin'"
+        }
+      ]
+    },
+    "mixed": {
+      "alignment_permitted": false,
+      "occurrences": [
+        {
+          "alternatives": [
+            [
+              "g",
+              "ow"
+            ]
+          ],
+          "index": 0,
+          "word": "go"
+        },
+        {
+          "alternatives": [],
+          "index": 1,
+          "word": "zqxvplmtestword"
+        },
+        {
+          "alternatives": [
+            [
+              "g",
+              "ow"
+            ]
+          ],
+          "index": 2,
+          "word": "go"
+        }
+      ]
+    },
+    "number": {
+      "alignment_permitted": false,
+      "occurrences": [
+        {
+          "alternatives": [
+            [
+              "w",
+              "ah",
+              "n"
+            ]
+          ],
+          "index": 0,
+          "word": "one"
+        },
+        {
+          "alternatives": [],
+          "index": 1,
+          "word": "42"
+        },
+        {
+          "alternatives": [
+            [
+              "t",
+              "uw"
+            ]
+          ],
+          "index": 2,
+          "word": "two"
+        }
+      ]
+    },
+    "ordinary": {
+      "alignment_permitted": true,
+      "occurrences": [
+        {
+          "alternatives": [
+            [
+              "dh",
+              "ah"
+            ],
+            [
+              "dh",
+              "iy"
+            ]
+          ],
+          "index": 0,
+          "word": "the"
+        },
+        {
+          "alternatives": [
+            [
+              "k",
+              "w",
+              "ay",
+              "ah",
+              "t"
+            ]
+          ],
+          "index": 1,
+          "word": "quiet"
+        },
+        {
+          "alternatives": [
+            [
+              "s",
+              "t",
+              "r",
+              "iy",
+              "t"
+            ]
+          ],
+          "index": 2,
+          "word": "street"
+        }
+      ]
+    },
+    "repeat": {
+      "alignment_permitted": true,
+      "occurrences": [
+        {
+          "alternatives": [
+            [
+              "g",
+              "ow"
+            ]
+          ],
+          "index": 0,
+          "word": "go"
+        },
+        {
+          "alternatives": [
+            [
+              "g",
+              "ow"
+            ]
+          ],
+          "index": 1,
+          "word": "go"
+        },
+        {
+          "alternatives": [
+            [
+              "g",
+              "ow"
+            ]
+          ],
+          "index": 2,
+          "word": "go"
+        }
+      ]
+    },
+    "unknown": {
+      "alignment_permitted": false,
+      "occurrences": [
+        {
+          "alternatives": [],
+          "index": 0,
+          "word": "zqxvplmtestword"
+        }
+      ]
+    }
+  },
+  "lexical_phones": 39,
+  "limitations": "Game record names are not lyric frequency; internal labels remain; no acoustic or pronunciation correctness evaluation; bracketed text blocked, not parsed; no neural G2P; no holdouts",
+  "method": "NFKC casefold; alphabetic coverage tokens, hyphen split, digits omitted; unique two-component dictionary decomposition, min 3 letters per component; no acceptance as validated pronunciation",
+  "model_load": false,
+  "production_changes": false,
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "readme_status": "deferred_not_scientific_input",
+  "rejected_dictionary_rows": 0,
+  "upstream_commit": "74790861f652b15e4ac49015a90074ad62a27690",
+  "vocab_sha256": "f2f255a1d945c51b4c798041f145f75b4554b30507b29fd0cb68954789ee3164"
+}
