@@ -1,0 +1,26 @@
+{
+  "assignment": "MS-07",
+  "scientific_status": "failed",
+  "failure": "Audio stage timed out",
+  "generation_budget_consumed": 1,
+  "automatic_retry_permitted": false,
+  "changed_request_fields": [
+    "caption"
+  ],
+  "revised_caption_sha256": "6c62e9712905d4928e44c5f1338695e56cd1bda4263c107cc2ab7f1865a2e93b",
+  "baseline_request_sha256": "20edb62c96cd10cc8ca2e1073e678be4682b7df6738460ff10d1701af3c1fa01",
+  "timing_evidence": [
+    {
+      "clip_loaded": 0.5383850750513375,
+      "gpu_peak_allocated_bytes": 12642072576,
+      "gpu_peak_reserved_bytes": 12847153152,
+      "autoregression_complete": 502.4270468260511,
+      "generated_conditioning_seconds": 166.68,
+      "dit_loaded": 502.51044666103553
+    }
+  ],
+  "completed_listening_comparison": false,
+  "musical_quality_conclusion": null,
+  "production_changes": false,
+  "recommendation": "Defer MiniMax tuning; qualify ACE reference conditioning."
+}
