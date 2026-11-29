@@ -10,15 +10,17 @@ class Tests(unittest.TestCase):
   self.cfg=self.p/'config.toml';self.cfg.write_text('state_dir = '+json.dumps(str(self.state))+'\nrepository = '+json.dumps(str(self.repo)))
   self.s=rs.Sync(self.cfg);self.addCleanup(self.s.db.close);self.addCleanup(self.s.lock.close)
   self.pkg=self.p/'package';self.pkg.mkdir();(self.pkg/'result.json').write_text('{"result":"synthetic only"}')
-  self.m=dict(schema_version=1,project='voice-studio',experiment_id='TEST',revision=1,scientific_status='failed',evidence_class='engineering',source=dict(repository_id=1421759542,commit='a'*40),privacy='private-research',application_update=dict(status='pending',reason='synthetic fixture'),sync_status='pending',original_date='unknown (synthetic fixture)',files=[dict(path='result.json',sha256=rs.sha((self.pkg/'result.json').read_bytes()),source_path='/synthetic/result.json',source_mtime_ns=1)])
+  self.m=dict(schema_version=1,project='voice-studio',experiment_id='TEST',revision=1,scientific_status='failed',evidence_class='engineering',source=dict(repository_id=1421759542,commit='a'*40),privacy='public-research',application_update=dict(status='pending',reason='synthetic fixture'),sync_status='pending',original_date='unknown (synthetic fixture)',files=[dict(path='result.json',sha256=rs.sha((self.pkg/'result.json').read_bytes()),source_path='evidence:synthetic-result',source_mtime_ns=1)])
   self.save();self.real=rs.command
  def git(self,*args):return subprocess.check_output(['git',*args],stderr=subprocess.DEVNULL).decode().strip()
- def save(self): (self.pkg/'manifest.json').write_bytes(rs.canonical(self.m))
+ def save(self):
+  b=rs.canonical(self.m);(self.pkg/'manifest.json').write_bytes(b)
+  digest=rs.sha(b);rs.atomic(self.state/'public-approvals'/(digest+'.json'),rs.canonical(dict(manifest_sha256=digest,rights_reviewed=True,disclosure_reviewed=True,reviewer='Synthetic reviewer')))
  def fake(self,args,cwd=None):
   if args[0]=='gh':
    route=args[-1]
    if '/commits/' in route:return rs.canonical(dict(sha=route.rsplit('/',1)[1]))
-   name=route.removeprefix('repos/');return rs.canonical(dict(id=rs.DEST_ID if name==rs.DEST else 1421759542,full_name=name,private=name==rs.DEST,default_branch='main'))
+   name=route.removeprefix('repos/');return rs.canonical(dict(id=rs.DEST_ID if name==rs.DEST else 1421759542,full_name=name,private=False,default_branch='main'))
   if args[0]=='git' and 'get-url' in args:return ('https://github.com/'+rs.DEST+'.git\n').encode()
   return self.real(args,cwd)
  def runok(self):
@@ -53,9 +55,9 @@ class Tests(unittest.TestCase):
  def test_unlisted(self):
   (self.pkg/'extra.txt').write_text('extra')
   with self.assertRaises(rs.Reject):self.s.submit(self.pkg)
- def test_public_destination(self):
+ def test_private_destination(self):
   def fake(args,cwd=None):
-   if args[0]=='gh':return rs.canonical(dict(id=rs.DEST_ID,full_name=rs.DEST,private=False,default_branch='main'))
+   if args[0]=='gh':return rs.canonical(dict(id=rs.DEST_ID,full_name=rs.DEST,private=True,default_branch='main'))
    return self.fake(args,cwd)
   with patch.object(rs,'command',side_effect=fake),self.assertRaises(rs.Reject):self.s.identity()
  def test_wrong_identity(self):
@@ -129,4 +131,23 @@ class Tests(unittest.TestCase):
  def test_source_id_rejected(self):
   self.m['source']['repository_id']=1429312720;self.save()
   with self.assertRaises(rs.Reject):self.s.submit(self.pkg)
+ def test_missing_public_review(self):
+  (self.state/'public-approvals'/(rs.sha(rs.canonical(self.m))+'.json')).unlink()
+  with self.assertRaises(rs.Blocked):self.s.submit(self.pkg)
+  self.assertEqual(self.s.report(),[])
+ def test_legacy_private_not_queued(self):
+  self.m['privacy']='private-research';self.save()
+  with self.assertRaises(rs.Blocked):self.s.submit(self.pkg)
+  self.assertEqual(self.s.report(),[])
+ def test_private_path_in_report(self):
+  b=b'{"path":"/home/example/private.wav"}';(self.pkg/'result.json').write_bytes(b);self.m['files'][0]['sha256']=rs.sha(b);self.save()
+  with self.assertRaises(rs.Reject):self.s.submit(self.pkg)
+ def test_private_provenance(self):
+  self.m['files'][0]['source_path']='/home/example/result.json';self.save()
+  with self.assertRaises(rs.Reject):self.s.submit(self.pkg)
+ def test_approval_removed_after_queue(self):
+  self.s.submit(self.pkg);(self.state/'public-approvals'/(rs.sha(rs.canonical(self.m))+'.json')).unlink()
+  before=self.git('--git-dir',str(self.remote),'rev-parse','main')
+  self.assertEqual(self.runok()[0]['state'],'blocked')
+  self.assertEqual(before,self.git('--git-dir',str(self.remote),'rev-parse','main'))
 if __name__=='__main__':unittest.main(verbosity=2)
