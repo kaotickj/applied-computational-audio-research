@@ -10,7 +10,7 @@ Owner-authorized reconciliation of approved policies (2026-11-26). This document
 - AGENTS.md, SYNCHRONIZATION.md, methodology/README.md and tools/research-sync/DISTRIBUTED.md: internal operating and reporting procedures. tools/publication/README.md is historical, suspended infrastructure.
 - handoff.md and CHANGELOG.md: coordinator-owned verified status/history. The roadmap (issue #3) tracks unfinished tasks, not permissions or deployment evidence.
 
-Read applicable documents together; no operational document expands licensed rights, overrides third-party restrictions, bypasses owner approval or retroactively changes accepted obligations. Resolve genuine conflicts with the owner and obtain acceptance as necessary; pause the disputed action rather than assume authority. Scientific evidence takes precedence over preferred outcomes.
+Read applicable documents together; no operational document expands licensed rights, overrides third-party restrictions, bypasses applicable owner approval or retroactively changes accepted obligations. Resolve genuine conflicts with the owner and obtain acceptance as necessary; pause the disputed action rather than assume authority. Scientific evidence takes precedence over preferred outcomes.
 
 ## Repository roles and worker boundaries
 
@@ -19,8 +19,8 @@ The canonical academic repository is public; application repositories and restri
 | Role | Authorized scope |
 |---|---|
 | Owner | Authorizes access, assignments/delegation, releases and visibility changes. |
-| Coordinator | Serialized integration, receipts, handoff/changelog and authorized assignment coordination; no independent publication authority. |
-| Trusted worker | Assigned investigations, scoped access, immutable research submissions; no main writes, publication credentials or unrestricted holdout access. |
+| Coordinator | Serialized integration, receipts, handoff/changelog and authorized assignment coordination; no independent formal-release authority. |
+| Trusted worker | Assigned investigations, scoped access, immutable research submissions; no direct main writes, publication credentials or unrestricted holdout access; authorized engineering/governance PR merges follow AGENTS.md. |
 | Restricted/read-only worker | Sanitized task package and controlled return through trusted intake; no canonical write. |
 | Independent annotator | Blinded inputs and labeling instructions only; no predictions before labels freeze. |
 | Independent public researcher | Valid public SRRL permissions and reporting obligations, not internal participant duties absent separate acceptance. |
