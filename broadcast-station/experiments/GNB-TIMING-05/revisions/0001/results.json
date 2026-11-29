@@ -1,0 +1,159 @@
+{
+  "experiment": "GNB-TIMING-05",
+  "source_commit": "49869e4f3777a72e1d8962f576ade70ed1561433",
+  "backend": "CPU",
+  "absolute_ground_truth": false,
+  "threshold_ms": 250,
+  "new_asr": false,
+  "qwen_inference": false,
+  "production_changes": false,
+  "planned_recordings": 3,
+  "recordings": [
+    {
+      "recording_id": 1,
+      "source_sha256": "a2f52fdbc9bb8f4e6b9516165473c7967f90c29e6a9f50787b609212901e5c9c",
+      "reference_words": 242,
+      "reference_sha256": "5f54c3467c93cd10cfec880839199a02b703c3490d562f68103291d3393d8d95",
+      "duration_seconds": 247.0,
+      "mix_sha256": "0a504c2544da9f0dcc5e31e6b6633ca2d0c30aac336fbef0daf9bc67df2178f0",
+      "separation_seconds": 121.65598278900143,
+      "stem_sha256": "0651cab5989f015be418fcecd8e8346668b491350a961b0ec3c0adcead089eb7",
+      "alignment_seconds": {
+        "mix": 16.369743659044616,
+        "stem": 17.220546333002858,
+        "mix-delayed": 17.933731001976412,
+        "stem-delayed": 23.98420972301392
+      },
+      "status": "completed",
+      "original_coverage": 242,
+      "repaired_coverage": 242,
+      "flagged": 10,
+      "repairs": 8,
+      "delayed_flagged": 10,
+      "delayed_repairs": 8,
+      "original_mix_stem_end": {
+        "count": 242,
+        "median_absolute_ms": 19.989013671875,
+        "mean_absolute_ms": 195.61972893959233,
+        "p95_absolute_ms": 138.99946212768532,
+        "max_absolute_ms": 20160.003662109375,
+        "over_250ms": 10
+      },
+      "repaired_mix_stem_end": {
+        "count": 242,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 22.72710327274543,
+        "p95_absolute_ms": 59.99755859375,
+        "max_absolute_ms": 1020.0042724609375,
+        "over_250ms": 2
+      },
+      "stem_shift_end": {
+        "count": 242,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 6.033054068068945,
+        "p95_absolute_ms": 20.0042724609375,
+        "max_absolute_ms": 260.00213623046875,
+        "over_250ms": 1
+      },
+      "original_shift_end": {
+        "count": 242,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 87.19005269452553,
+        "p95_absolute_ms": 60.00480651855469,
+        "max_absolute_ms": 6000.0,
+        "over_250ms": 6
+      },
+      "repaired_shift_end": {
+        "count": 242,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 98.67768248250655,
+        "p95_absolute_ms": 58.99810791015602,
+        "max_absolute_ms": 20179.99267578125,
+        "over_250ms": 3
+      },
+      "improved_occurrences": 6,
+      "worsened_occurrences": 4,
+      "worsened_over_80ms": 3,
+      "new_over_250ms_outliers": 1,
+      "maximum_regression_ms": 20160.003662109375,
+      "structural_regressions": 0,
+      "changed_word_starts": 0
+    },
+    {
+      "recording_id": 2,
+      "source_sha256": "8a28b6cacfc8d0e1f6aaaeda1e554b9d0631c28373119b41fbfedf1ad2a837c5",
+      "reference_words": 190,
+      "reference_sha256": "62e3ddbb07e2a3d30666b00d7db6e94dafc4d6f32f97594062ed47c6f4637510",
+      "duration_seconds": 232.4,
+      "mix_sha256": "da3ffc2757751b99998df46a46da0c2797d9bdf41d17cd5fc6bc891c391c2823",
+      "separation_seconds": 113.90884175500832,
+      "stem_sha256": "fdd048b5abfa4c5d59a1f514888ad8a8f90fa1adf5102ca454cba0c03c26ccae",
+      "alignment_seconds": {
+        "mix": 14.591561537992675,
+        "stem": 15.026662547024898,
+        "mix-delayed": 14.574804102012422,
+        "stem-delayed": 15.537964054034092
+      },
+      "status": "completed",
+      "original_coverage": 190,
+      "repaired_coverage": 190,
+      "flagged": 7,
+      "repairs": 5,
+      "delayed_flagged": 7,
+      "delayed_repairs": 5,
+      "original_mix_stem_end": {
+        "count": 190,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 147.89473884984068,
+        "p95_absolute_ms": 79.99496459960938,
+        "max_absolute_ms": 13080.001831054688,
+        "over_250ms": 7
+      },
+      "repaired_mix_stem_end": {
+        "count": 190,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 88.52622383519223,
+        "p95_absolute_ms": 59.99755859375,
+        "max_absolute_ms": 13080.001831054688,
+        "over_250ms": 2
+      },
+      "stem_shift_end": {
+        "count": 190,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 105.15795255962159,
+        "p95_absolute_ms": 20.003414154051136,
+        "max_absolute_ms": 18420.005798339844,
+        "over_250ms": 2
+      },
+      "original_shift_end": {
+        "count": 190,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 144.10575063605086,
+        "p95_absolute_ms": 40.00091552734766,
+        "max_absolute_ms": 15860.000610351562,
+        "over_250ms": 5
+      },
+      "repaired_shift_end": {
+        "count": 190,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 12.526783190275756,
+        "p95_absolute_ms": 20.004272460945316,
+        "max_absolute_ms": 860.0006103515625,
+        "over_250ms": 2
+      },
+      "improved_occurrences": 6,
+      "worsened_occurrences": 0,
+      "worsened_over_80ms": 0,
+      "new_over_250ms_outliers": 0,
+      "maximum_regression_ms": 0,
+      "structural_regressions": 0,
+      "changed_word_starts": 0
+    }
+  ],
+  "model_hashes": {
+    "ctc_sha256": "488fd4f16de84438ffc945334278c1b9fb9b7159a806c1080b16111a958c945d",
+    "separator_weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+    "separator_spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a"
+  },
+  "runtime_versions": "2.8.0+cpu 2.8.0+cpu"
+}
