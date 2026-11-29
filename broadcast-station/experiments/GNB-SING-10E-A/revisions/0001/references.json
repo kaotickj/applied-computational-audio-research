@@ -1,0 +1,1064 @@
+[
+  {
+    "fixture": "fresh-01-01",
+    "reference_sha256": "8b646239ea243c7ba62bc395b295b3f6466a3bbdef1e6ec7523b663e81aec0b6",
+    "condition": "clean",
+    "base_configuration": 1,
+    "vocal_duty_cycle": 0.46153846153846156,
+    "parameters": {}
+  },
+  {
+    "fixture": "fresh-01-02",
+    "reference_sha256": "8e01ddedb25ba9de0e087bfeb94715c490cac90249ddab02d4064b7f1ccf15a8",
+    "condition": "clean_gain_minus_18",
+    "base_configuration": 1,
+    "vocal_duty_cycle": 0.46153846153846156,
+    "parameters": {
+      "gain_db": -18
+    }
+  },
+  {
+    "fixture": "fresh-01-03",
+    "reference_sha256": "8cc1e873d370992122dad36279aba8cc2233ac97947e400a200a24afac927ee4",
+    "condition": "stationary_noise_12db",
+    "base_configuration": 1,
+    "vocal_duty_cycle": 0.46153846153846156,
+    "parameters": {
+      "background": "white",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-01-04",
+    "reference_sha256": "7e24969f8c4e211af6d2afc2e4f63f5f06a69ef25361807da2bd8afba7ca7fe6",
+    "condition": "stationary_noise_3db",
+    "base_configuration": 1,
+    "vocal_duty_cycle": 0.46153846153846156,
+    "parameters": {
+      "background": "white",
+      "snr_db": 3
+    }
+  },
+  {
+    "fixture": "fresh-01-05",
+    "reference_sha256": "1705d00c3b16ae1a4dc3007f0862f1ac3b5c156c89104e02e2af041d03c19b76",
+    "condition": "changing_noise_12db",
+    "base_configuration": 1,
+    "vocal_duty_cycle": 0.46153846153846156,
+    "parameters": {
+      "background": "changing_noise",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-01-06",
+    "reference_sha256": "2d976d1aa9c0ac6925bccf2b42128acfa19e1a1561d26128a168fafde017b07f",
+    "condition": "changing_noise_3db",
+    "base_configuration": 1,
+    "vocal_duty_cycle": 0.46153846153846156,
+    "parameters": {
+      "background": "changing_noise",
+      "snr_db": 3
+    }
+  },
+  {
+    "fixture": "fresh-01-07",
+    "reference_sha256": "c6c5b786f506002d57fcb50a93849779f1fb2407cea7ac619b814697baee983e",
+    "condition": "correlated_harmonics_12db",
+    "base_configuration": 1,
+    "vocal_duty_cycle": 0.46153846153846156,
+    "parameters": {
+      "background": "harmonic",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-01-08",
+    "reference_sha256": "6d143a832fbd7e1af45ae6fb58d2598463fdabc0ea6750be5b689676526f800e",
+    "condition": "correlated_harmonics_0db",
+    "base_configuration": 1,
+    "vocal_duty_cycle": 0.46153846153846156,
+    "parameters": {
+      "background": "harmonic",
+      "snr_db": 0
+    }
+  },
+  {
+    "fixture": "fresh-01-09",
+    "reference_sha256": "021a8d7155c7be9b9c68a4a4ebc759ed8b11559946d248be25ea9691176028dd",
+    "condition": "changing_harmonics_6db",
+    "base_configuration": 1,
+    "vocal_duty_cycle": 0.46153846153846156,
+    "parameters": {
+      "background": "changing_harmonic",
+      "snr_db": 6
+    }
+  },
+  {
+    "fixture": "fresh-01-10",
+    "reference_sha256": "cdf7eff06e903205fd63178f28fe1e2ce18c843da4ddd7991a9e39ffa29827c4",
+    "condition": "quiet_first_with_noise",
+    "base_configuration": 1,
+    "vocal_duty_cycle": 0.46153846153846156,
+    "parameters": {
+      "first_gain_db": -18,
+      "background": "white",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-01-11",
+    "reference_sha256": "b566495c33bb2a3ae6c86ddf567e01775062c503d27b63976c8efc063cf05df4",
+    "condition": "quiet_second_with_harmonics",
+    "base_configuration": 1,
+    "vocal_duty_cycle": 0.46153846153846156,
+    "parameters": {
+      "second_gain_db": -18,
+      "background": "harmonic",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-01-12",
+    "reference_sha256": "1bde162d18ec8f53a27b136e7b014b95038e65ee1ed2e66886daa8c703f555be",
+    "condition": "transient_mix",
+    "base_configuration": 1,
+    "vocal_duty_cycle": 0.46153846153846156,
+    "parameters": {
+      "background": "transients",
+      "snr_db": 6
+    }
+  },
+  {
+    "fixture": "fresh-01-13",
+    "reference_sha256": "b97e486397556eef16397817cc96f1fce50f5fa61098c5ccf65f3967d73bea63",
+    "condition": "slow_tail_with_noise",
+    "base_configuration": 1,
+    "vocal_duty_cycle": 0.46153846153846156,
+    "parameters": {
+      "slow_decay": true,
+      "background": "white",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-01-14",
+    "reference_sha256": "17221a5c56e5c3e9de94f81e5d8ac6ab3b19aad2383c216ae3405a79a6c20d36",
+    "condition": "reverb_with_harmonics",
+    "base_configuration": 1,
+    "vocal_duty_cycle": 0.46153846153846156,
+    "parameters": {
+      "reverb": true,
+      "background": "harmonic",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-01-15",
+    "reference_sha256": "e627bb4a361b9b5cf44b59ba77c39bf4ed1149056a43dab5b94c468fc60b43e4",
+    "condition": "noise_and_harmonics",
+    "base_configuration": 1,
+    "vocal_duty_cycle": 0.46153846153846156,
+    "parameters": {
+      "background": "combined",
+      "snr_db": 6
+    }
+  },
+  {
+    "fixture": "fresh-01-16",
+    "reference_sha256": "faa35a334554c90c6f791dce7b1d966b6ab888bb23518f2b5734c9e7d9098f4d",
+    "condition": "noise_and_harmonics_gain_minus_18",
+    "base_configuration": 1,
+    "vocal_duty_cycle": 0.46153846153846156,
+    "parameters": {
+      "background": "combined",
+      "snr_db": 6,
+      "gain_db": -18
+    }
+  },
+  {
+    "fixture": "fresh-02-01",
+    "reference_sha256": "13c21da490a93def1fae1f898b22a42241017125c242b1fe66acfa95a75c78cd",
+    "condition": "clean",
+    "base_configuration": 2,
+    "vocal_duty_cycle": 0.6824925816023739,
+    "parameters": {}
+  },
+  {
+    "fixture": "fresh-02-02",
+    "reference_sha256": "135e998f642d5e9e45ba93758838b470abc872e2d3547aee4400e67cd4a1ffcc",
+    "condition": "clean_gain_minus_18",
+    "base_configuration": 2,
+    "vocal_duty_cycle": 0.6824925816023739,
+    "parameters": {
+      "gain_db": -18
+    }
+  },
+  {
+    "fixture": "fresh-02-03",
+    "reference_sha256": "9487ffb6d5fc4571d6115335908f9eef7fdbbf83831120c84186e6f0e1964c01",
+    "condition": "stationary_noise_12db",
+    "base_configuration": 2,
+    "vocal_duty_cycle": 0.6824925816023739,
+    "parameters": {
+      "background": "white",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-02-04",
+    "reference_sha256": "81c5b78df67c66c76962d96e70e559a9d79f7710212fef016116b1bfe66a5ff4",
+    "condition": "stationary_noise_3db",
+    "base_configuration": 2,
+    "vocal_duty_cycle": 0.6824925816023739,
+    "parameters": {
+      "background": "white",
+      "snr_db": 3
+    }
+  },
+  {
+    "fixture": "fresh-02-05",
+    "reference_sha256": "e8cc30b3db70726a48ca76fa21e85bd62ef7c701f5862f761a0013436a66b3ce",
+    "condition": "changing_noise_12db",
+    "base_configuration": 2,
+    "vocal_duty_cycle": 0.6824925816023739,
+    "parameters": {
+      "background": "changing_noise",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-02-06",
+    "reference_sha256": "6c4beb139d4672523741c64b3cd91e9a2aa77b981b498b95641395ee7b307efd",
+    "condition": "changing_noise_3db",
+    "base_configuration": 2,
+    "vocal_duty_cycle": 0.6824925816023739,
+    "parameters": {
+      "background": "changing_noise",
+      "snr_db": 3
+    }
+  },
+  {
+    "fixture": "fresh-02-07",
+    "reference_sha256": "f60588696bdf4d760dae92e4ce82a5d124618ba43a44d1f79dbb802df48f2d40",
+    "condition": "correlated_harmonics_12db",
+    "base_configuration": 2,
+    "vocal_duty_cycle": 0.6824925816023739,
+    "parameters": {
+      "background": "harmonic",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-02-08",
+    "reference_sha256": "49eb770dfd6ef8d4276e769e059cb76b0ca51c3dcd328cffa42c457d2b7dc125",
+    "condition": "correlated_harmonics_0db",
+    "base_configuration": 2,
+    "vocal_duty_cycle": 0.6824925816023739,
+    "parameters": {
+      "background": "harmonic",
+      "snr_db": 0
+    }
+  },
+  {
+    "fixture": "fresh-02-09",
+    "reference_sha256": "5ac9289c2b8d65eec8229e3431ffbfff03801b1ebe8babad0943894fcc5d8fb7",
+    "condition": "changing_harmonics_6db",
+    "base_configuration": 2,
+    "vocal_duty_cycle": 0.6824925816023739,
+    "parameters": {
+      "background": "changing_harmonic",
+      "snr_db": 6
+    }
+  },
+  {
+    "fixture": "fresh-02-10",
+    "reference_sha256": "0b157a6ea7b39aeebba77e914b8a7937019b62be0e5a542a1e414dcab0cdff8a",
+    "condition": "quiet_first_with_noise",
+    "base_configuration": 2,
+    "vocal_duty_cycle": 0.6824925816023739,
+    "parameters": {
+      "first_gain_db": -18,
+      "background": "white",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-02-11",
+    "reference_sha256": "cc8c07fb89c580cb243d4066ae95d5cab7aa2486f7a4402f87c6dba83b747e69",
+    "condition": "quiet_second_with_harmonics",
+    "base_configuration": 2,
+    "vocal_duty_cycle": 0.6824925816023739,
+    "parameters": {
+      "second_gain_db": -18,
+      "background": "harmonic",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-02-12",
+    "reference_sha256": "90377b9762112e6f77f5921ccf6fc472631055c4b853679b7666123978ceef9a",
+    "condition": "transient_mix",
+    "base_configuration": 2,
+    "vocal_duty_cycle": 0.6824925816023739,
+    "parameters": {
+      "background": "transients",
+      "snr_db": 6
+    }
+  },
+  {
+    "fixture": "fresh-02-13",
+    "reference_sha256": "04fe1daacb99b6977a7982e3ce4db6c313a61485b9d28be36578c510048d4d14",
+    "condition": "slow_tail_with_noise",
+    "base_configuration": 2,
+    "vocal_duty_cycle": 0.6824925816023739,
+    "parameters": {
+      "slow_decay": true,
+      "background": "white",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-02-14",
+    "reference_sha256": "bd48f63e461ce7c455036e41d915f58080c8bab8cfba506811e4c55cf5fd5f3b",
+    "condition": "reverb_with_harmonics",
+    "base_configuration": 2,
+    "vocal_duty_cycle": 0.6824925816023739,
+    "parameters": {
+      "reverb": true,
+      "background": "harmonic",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-02-15",
+    "reference_sha256": "de3cd1eb28ff823e6a51715aef3dcfa50a3fd6f495cd900b1dea4a14dbab15cb",
+    "condition": "noise_and_harmonics",
+    "base_configuration": 2,
+    "vocal_duty_cycle": 0.6824925816023739,
+    "parameters": {
+      "background": "combined",
+      "snr_db": 6
+    }
+  },
+  {
+    "fixture": "fresh-02-16",
+    "reference_sha256": "5bcb6dc2e3ff1acc5f040f50f4e79970b04ee7c394fc8097a1c3b6d915ecd0b3",
+    "condition": "noise_and_harmonics_gain_minus_18",
+    "base_configuration": 2,
+    "vocal_duty_cycle": 0.6824925816023739,
+    "parameters": {
+      "background": "combined",
+      "snr_db": 6,
+      "gain_db": -18
+    }
+  },
+  {
+    "fixture": "fresh-03-01",
+    "reference_sha256": "a05e811df28fa68ca60d61a35bb8fe1e10fa48296835e299152801d7c70d84d1",
+    "condition": "clean",
+    "base_configuration": 3,
+    "vocal_duty_cycle": 0.8830022075055187,
+    "parameters": {}
+  },
+  {
+    "fixture": "fresh-03-02",
+    "reference_sha256": "b907d1e9e3d3b2f047cfddab0e5986547976c94bd2d49d1cabf82d40240db71b",
+    "condition": "clean_gain_minus_18",
+    "base_configuration": 3,
+    "vocal_duty_cycle": 0.8830022075055187,
+    "parameters": {
+      "gain_db": -18
+    }
+  },
+  {
+    "fixture": "fresh-03-03",
+    "reference_sha256": "411bc428101599b4480c080a7dd97094824c4022dbf0bd94b62dfccf85199e72",
+    "condition": "stationary_noise_12db",
+    "base_configuration": 3,
+    "vocal_duty_cycle": 0.8830022075055187,
+    "parameters": {
+      "background": "white",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-03-04",
+    "reference_sha256": "734c43fe7661103c08ee27dd2ea86ebb6583929885e8a162ec6179a46c21ff19",
+    "condition": "stationary_noise_3db",
+    "base_configuration": 3,
+    "vocal_duty_cycle": 0.8830022075055187,
+    "parameters": {
+      "background": "white",
+      "snr_db": 3
+    }
+  },
+  {
+    "fixture": "fresh-03-05",
+    "reference_sha256": "e7149faff9ca3024f8fafd7bee9ec25ef8702057962f727449862c74abdb5fd3",
+    "condition": "changing_noise_12db",
+    "base_configuration": 3,
+    "vocal_duty_cycle": 0.8830022075055187,
+    "parameters": {
+      "background": "changing_noise",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-03-06",
+    "reference_sha256": "f3f2912cbf1daaf620973817c103e61c33a2b1a53c339c102680059ac7febe13",
+    "condition": "changing_noise_3db",
+    "base_configuration": 3,
+    "vocal_duty_cycle": 0.8830022075055187,
+    "parameters": {
+      "background": "changing_noise",
+      "snr_db": 3
+    }
+  },
+  {
+    "fixture": "fresh-03-07",
+    "reference_sha256": "da8497675078774942d04108d45176ec4b9ac977e58df1fc7f5147416e377208",
+    "condition": "correlated_harmonics_12db",
+    "base_configuration": 3,
+    "vocal_duty_cycle": 0.8830022075055187,
+    "parameters": {
+      "background": "harmonic",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-03-08",
+    "reference_sha256": "674c43ffe0bc74e61093600ab32908989da49a47b23a3cd160ac3ff6350a9428",
+    "condition": "correlated_harmonics_0db",
+    "base_configuration": 3,
+    "vocal_duty_cycle": 0.8830022075055187,
+    "parameters": {
+      "background": "harmonic",
+      "snr_db": 0
+    }
+  },
+  {
+    "fixture": "fresh-03-09",
+    "reference_sha256": "daae6c195820e703bee4c92b60f02ab28f1261c1272cc28425176f16f3853081",
+    "condition": "changing_harmonics_6db",
+    "base_configuration": 3,
+    "vocal_duty_cycle": 0.8830022075055187,
+    "parameters": {
+      "background": "changing_harmonic",
+      "snr_db": 6
+    }
+  },
+  {
+    "fixture": "fresh-03-10",
+    "reference_sha256": "c44c4db12e9e693972f68f9e0a028f51ed069b80824099590079371832d4ed48",
+    "condition": "quiet_first_with_noise",
+    "base_configuration": 3,
+    "vocal_duty_cycle": 0.8830022075055187,
+    "parameters": {
+      "first_gain_db": -18,
+      "background": "white",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-03-11",
+    "reference_sha256": "3abda15db1c349dd26afda68d94caefd5b4407b93c7e617fffbd6fe99b346e9a",
+    "condition": "quiet_second_with_harmonics",
+    "base_configuration": 3,
+    "vocal_duty_cycle": 0.8830022075055187,
+    "parameters": {
+      "second_gain_db": -18,
+      "background": "harmonic",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-03-12",
+    "reference_sha256": "893e79c9473163ff21934e932ecc8b880c5d4ffad2195e710c703736684b54e3",
+    "condition": "transient_mix",
+    "base_configuration": 3,
+    "vocal_duty_cycle": 0.8830022075055187,
+    "parameters": {
+      "background": "transients",
+      "snr_db": 6
+    }
+  },
+  {
+    "fixture": "fresh-03-13",
+    "reference_sha256": "cbd3b4baa348b322c82c82638120a90c1065d6197e5e0e7fb8cf67f11903da4e",
+    "condition": "slow_tail_with_noise",
+    "base_configuration": 3,
+    "vocal_duty_cycle": 0.8830022075055187,
+    "parameters": {
+      "slow_decay": true,
+      "background": "white",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-03-14",
+    "reference_sha256": "75e611435dd8875035fdbaa531ba93998f6a06afe7634e707103224fcfb9d7dd",
+    "condition": "reverb_with_harmonics",
+    "base_configuration": 3,
+    "vocal_duty_cycle": 0.8830022075055187,
+    "parameters": {
+      "reverb": true,
+      "background": "harmonic",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-03-15",
+    "reference_sha256": "934b0ef75fa255e722a61dfdce25080e875d0619e5559fd2793345555943b71d",
+    "condition": "noise_and_harmonics",
+    "base_configuration": 3,
+    "vocal_duty_cycle": 0.8830022075055187,
+    "parameters": {
+      "background": "combined",
+      "snr_db": 6
+    }
+  },
+  {
+    "fixture": "fresh-03-16",
+    "reference_sha256": "66cbab39609de29f7bf2a56d478d02aaa2f32196f7f5a3b2496bb8cc7eb0aecb",
+    "condition": "noise_and_harmonics_gain_minus_18",
+    "base_configuration": 3,
+    "vocal_duty_cycle": 0.8830022075055187,
+    "parameters": {
+      "background": "combined",
+      "snr_db": 6,
+      "gain_db": -18
+    }
+  },
+  {
+    "fixture": "fresh-04-01",
+    "reference_sha256": "c30e936bce034980b04980a435223c0a89276a34abedafc83410cf1e2f52c6aa",
+    "condition": "clean",
+    "base_configuration": 4,
+    "vocal_duty_cycle": 0.9823696285436856,
+    "parameters": {}
+  },
+  {
+    "fixture": "fresh-04-02",
+    "reference_sha256": "fb11f7f709c1a2f6213db9c46a4f5cf050b6620b51f523ae3b3b4c57afb24223",
+    "condition": "clean_gain_minus_18",
+    "base_configuration": 4,
+    "vocal_duty_cycle": 0.9823696285436856,
+    "parameters": {
+      "gain_db": -18
+    }
+  },
+  {
+    "fixture": "fresh-04-03",
+    "reference_sha256": "52fbb78ae5f53a4bcf26ebe138aa4f6716c735633cb3ca0b4255d137049dd486",
+    "condition": "stationary_noise_12db",
+    "base_configuration": 4,
+    "vocal_duty_cycle": 0.9823696285436856,
+    "parameters": {
+      "background": "white",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-04-04",
+    "reference_sha256": "3fc473a4b9647edba97a17f0a1ad714a80f1b30c3b559bc5b601ec2e429909fa",
+    "condition": "stationary_noise_3db",
+    "base_configuration": 4,
+    "vocal_duty_cycle": 0.9823696285436856,
+    "parameters": {
+      "background": "white",
+      "snr_db": 3
+    }
+  },
+  {
+    "fixture": "fresh-04-05",
+    "reference_sha256": "2f126d546feb4b7aaf1f11abdea99f85d236fecb897a897848e7ba2dd637e05e",
+    "condition": "changing_noise_12db",
+    "base_configuration": 4,
+    "vocal_duty_cycle": 0.9823696285436856,
+    "parameters": {
+      "background": "changing_noise",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-04-06",
+    "reference_sha256": "7aba14d2bc4ff3d3f90b5f48e2f15ee1aff85ef662e8207a9fe478620478476c",
+    "condition": "changing_noise_3db",
+    "base_configuration": 4,
+    "vocal_duty_cycle": 0.9823696285436856,
+    "parameters": {
+      "background": "changing_noise",
+      "snr_db": 3
+    }
+  },
+  {
+    "fixture": "fresh-04-07",
+    "reference_sha256": "e2624e03ccc2ac0dc2544fa5c5baf4c61617a0ac02117d64dc7fb874c96f8307",
+    "condition": "correlated_harmonics_12db",
+    "base_configuration": 4,
+    "vocal_duty_cycle": 0.9823696285436856,
+    "parameters": {
+      "background": "harmonic",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-04-08",
+    "reference_sha256": "c30ed1ab62895f10a09cb7860374a47696b9033e8ab80f36abf045b2860c6069",
+    "condition": "correlated_harmonics_0db",
+    "base_configuration": 4,
+    "vocal_duty_cycle": 0.9823696285436856,
+    "parameters": {
+      "background": "harmonic",
+      "snr_db": 0
+    }
+  },
+  {
+    "fixture": "fresh-04-09",
+    "reference_sha256": "85a36c8c767b90291eece2232dc3c7da8dd7a8f3e1df46773d7707cc84e965c7",
+    "condition": "changing_harmonics_6db",
+    "base_configuration": 4,
+    "vocal_duty_cycle": 0.9823696285436856,
+    "parameters": {
+      "background": "changing_harmonic",
+      "snr_db": 6
+    }
+  },
+  {
+    "fixture": "fresh-04-10",
+    "reference_sha256": "373c7c2910201b2e769e6ac7639f3519bb4aa2239a46f00dd55c83d0bc09c451",
+    "condition": "quiet_first_with_noise",
+    "base_configuration": 4,
+    "vocal_duty_cycle": 0.9823696285436856,
+    "parameters": {
+      "first_gain_db": -18,
+      "background": "white",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-04-11",
+    "reference_sha256": "58e53ae9fabcdf31bc106a0239445fb9cc231067fcafb1eea48a68edff5ace6f",
+    "condition": "quiet_second_with_harmonics",
+    "base_configuration": 4,
+    "vocal_duty_cycle": 0.9823696285436856,
+    "parameters": {
+      "second_gain_db": -18,
+      "background": "harmonic",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-04-12",
+    "reference_sha256": "e3ed37d675d3a0c37fe2afe5b7bf933f2586dbdd273b7932b28e8bc302124cca",
+    "condition": "transient_mix",
+    "base_configuration": 4,
+    "vocal_duty_cycle": 0.9823696285436856,
+    "parameters": {
+      "background": "transients",
+      "snr_db": 6
+    }
+  },
+  {
+    "fixture": "fresh-04-13",
+    "reference_sha256": "a2a55c11a26d6e8f3ccba74ccb9121b15c1a21ac400fdd3b6fef9e8f94271c45",
+    "condition": "slow_tail_with_noise",
+    "base_configuration": 4,
+    "vocal_duty_cycle": 0.9823696285436856,
+    "parameters": {
+      "slow_decay": true,
+      "background": "white",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-04-14",
+    "reference_sha256": "376dadf7e1be32cf290a6d7d741d6ffcec08702aa40d7be5031252028832f829",
+    "condition": "reverb_with_harmonics",
+    "base_configuration": 4,
+    "vocal_duty_cycle": 0.9823696285436856,
+    "parameters": {
+      "reverb": true,
+      "background": "harmonic",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-04-15",
+    "reference_sha256": "638330ba64c4760a639360a2b157055f8a1e0cf4f2c8e5bad8e13ce6f8569361",
+    "condition": "noise_and_harmonics",
+    "base_configuration": 4,
+    "vocal_duty_cycle": 0.9823696285436856,
+    "parameters": {
+      "background": "combined",
+      "snr_db": 6
+    }
+  },
+  {
+    "fixture": "fresh-04-16",
+    "reference_sha256": "bda5e23bd97e0de48e7e00201b8553e450f8efa63b773741bce182e23ebf324a",
+    "condition": "noise_and_harmonics_gain_minus_18",
+    "base_configuration": 4,
+    "vocal_duty_cycle": 0.9823696285436856,
+    "parameters": {
+      "background": "combined",
+      "snr_db": 6,
+      "gain_db": -18
+    }
+  },
+  {
+    "fixture": "fresh-05-01",
+    "reference_sha256": "845ba65311b94db98d3e9223529d70117e3164b6c8e0340432b523eeab844326",
+    "condition": "clean",
+    "base_configuration": 5,
+    "vocal_duty_cycle": 1.0,
+    "parameters": {}
+  },
+  {
+    "fixture": "fresh-05-02",
+    "reference_sha256": "0bfd5bf043a5482749f944e7c0cfe1ed612be233e580199e288e103f6a69b804",
+    "condition": "clean_gain_minus_18",
+    "base_configuration": 5,
+    "vocal_duty_cycle": 1.0,
+    "parameters": {
+      "gain_db": -18
+    }
+  },
+  {
+    "fixture": "fresh-05-03",
+    "reference_sha256": "48924c011fd613fb713d27a054e89f8a96e6c0aa68ff77540eba4ed8651be6c2",
+    "condition": "stationary_noise_12db",
+    "base_configuration": 5,
+    "vocal_duty_cycle": 1.0,
+    "parameters": {
+      "background": "white",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-05-04",
+    "reference_sha256": "bd3f39249ec773796e0eba52086134ac145e4e515f90d00337110094fb51e00b",
+    "condition": "stationary_noise_3db",
+    "base_configuration": 5,
+    "vocal_duty_cycle": 1.0,
+    "parameters": {
+      "background": "white",
+      "snr_db": 3
+    }
+  },
+  {
+    "fixture": "fresh-05-05",
+    "reference_sha256": "7cf6e5ea73019615fe69cde992f4f274d1a48ed6ea30c3aa4244e402f058d420",
+    "condition": "changing_noise_12db",
+    "base_configuration": 5,
+    "vocal_duty_cycle": 1.0,
+    "parameters": {
+      "background": "changing_noise",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-05-06",
+    "reference_sha256": "a45f4c8549d7cf30ca3e732e44906d4dc05d238b52c1e1a45161abe415067392",
+    "condition": "changing_noise_3db",
+    "base_configuration": 5,
+    "vocal_duty_cycle": 1.0,
+    "parameters": {
+      "background": "changing_noise",
+      "snr_db": 3
+    }
+  },
+  {
+    "fixture": "fresh-05-07",
+    "reference_sha256": "4c02a5e8f91684dee40b4ce0de2136667d52928da7fb1055c5b9304501a08d93",
+    "condition": "correlated_harmonics_12db",
+    "base_configuration": 5,
+    "vocal_duty_cycle": 1.0,
+    "parameters": {
+      "background": "harmonic",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-05-08",
+    "reference_sha256": "1d73c4bb369fbde8fe33dec4369aed07e50805ecb8acba13cd5b0c3b1c49a74a",
+    "condition": "correlated_harmonics_0db",
+    "base_configuration": 5,
+    "vocal_duty_cycle": 1.0,
+    "parameters": {
+      "background": "harmonic",
+      "snr_db": 0
+    }
+  },
+  {
+    "fixture": "fresh-05-09",
+    "reference_sha256": "21023377a0e059cf7eb3a8ca019076824fb054378783a80e3a8e2f0dd59bd3a6",
+    "condition": "changing_harmonics_6db",
+    "base_configuration": 5,
+    "vocal_duty_cycle": 1.0,
+    "parameters": {
+      "background": "changing_harmonic",
+      "snr_db": 6
+    }
+  },
+  {
+    "fixture": "fresh-05-10",
+    "reference_sha256": "b46ada8db93078d7af2009dfafed7689f4892c65d34eeee08270c6d77508dfed",
+    "condition": "quiet_first_with_noise",
+    "base_configuration": 5,
+    "vocal_duty_cycle": 1.0,
+    "parameters": {
+      "first_gain_db": -18,
+      "background": "white",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-05-11",
+    "reference_sha256": "52945142cc7d42f192ed469ae52087437af2baf786e8b10f89e72b8bd2ab0863",
+    "condition": "quiet_second_with_harmonics",
+    "base_configuration": 5,
+    "vocal_duty_cycle": 1.0,
+    "parameters": {
+      "second_gain_db": -18,
+      "background": "harmonic",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-05-12",
+    "reference_sha256": "afb43732759829c05d5d5068d0fc5700c37feca63e9b584c7b019e46c4d62131",
+    "condition": "transient_mix",
+    "base_configuration": 5,
+    "vocal_duty_cycle": 1.0,
+    "parameters": {
+      "background": "transients",
+      "snr_db": 6
+    }
+  },
+  {
+    "fixture": "fresh-05-13",
+    "reference_sha256": "19cfa0c34efaf07c90d77e05ab5d7c9e6ff920bf0bb89f9e7472e72ca8ce8bff",
+    "condition": "slow_tail_with_noise",
+    "base_configuration": 5,
+    "vocal_duty_cycle": 1.0,
+    "parameters": {
+      "slow_decay": true,
+      "background": "white",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-05-14",
+    "reference_sha256": "0733b7896199706ee62d1e85b40227d4c7d84dcb59a8abcc17c747c2e3d756a4",
+    "condition": "reverb_with_harmonics",
+    "base_configuration": 5,
+    "vocal_duty_cycle": 1.0,
+    "parameters": {
+      "reverb": true,
+      "background": "harmonic",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-05-15",
+    "reference_sha256": "1a58be4db4f30bd81d27a393c354e337e38e11b93614f541d629cd52276bbebf",
+    "condition": "noise_and_harmonics",
+    "base_configuration": 5,
+    "vocal_duty_cycle": 1.0,
+    "parameters": {
+      "background": "combined",
+      "snr_db": 6
+    }
+  },
+  {
+    "fixture": "fresh-05-16",
+    "reference_sha256": "2e4b4bff893103ba36c75128f2177df2f7f4ef878e506e60f481299c535f482f",
+    "condition": "noise_and_harmonics_gain_minus_18",
+    "base_configuration": 5,
+    "vocal_duty_cycle": 1.0,
+    "parameters": {
+      "background": "combined",
+      "snr_db": 6,
+      "gain_db": -18
+    }
+  },
+  {
+    "fixture": "fresh-06-01",
+    "reference_sha256": "5fe3f0ffe35da85a92bd620d80122df326eddf5f9da656c6064b2d127a2554f8",
+    "condition": "clean",
+    "base_configuration": 6,
+    "vocal_duty_cycle": 0.9935156525486816,
+    "parameters": {}
+  },
+  {
+    "fixture": "fresh-06-02",
+    "reference_sha256": "4777c4de805f06c3fc9ee5b77d684c2f0e750c45a824bb36485feb3b24fbc7ee",
+    "condition": "clean_gain_minus_18",
+    "base_configuration": 6,
+    "vocal_duty_cycle": 0.9935156525486816,
+    "parameters": {
+      "gain_db": -18
+    }
+  },
+  {
+    "fixture": "fresh-06-03",
+    "reference_sha256": "7bc0fd9a6f37d47550858679cc2d64ba19209ccc6ef7607def82c3ffcc81d33e",
+    "condition": "stationary_noise_12db",
+    "base_configuration": 6,
+    "vocal_duty_cycle": 0.9935156525486816,
+    "parameters": {
+      "background": "white",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-06-04",
+    "reference_sha256": "f3d01472df70b756d6428307b5221f595c5c8e75e53073f1afbed1d8646c3973",
+    "condition": "stationary_noise_3db",
+    "base_configuration": 6,
+    "vocal_duty_cycle": 0.9935156525486816,
+    "parameters": {
+      "background": "white",
+      "snr_db": 3
+    }
+  },
+  {
+    "fixture": "fresh-06-05",
+    "reference_sha256": "64277675bf7ce950c6c4baaabaad5f90d689595f80e45862256fbf5da3814cb2",
+    "condition": "changing_noise_12db",
+    "base_configuration": 6,
+    "vocal_duty_cycle": 0.9935156525486816,
+    "parameters": {
+      "background": "changing_noise",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-06-06",
+    "reference_sha256": "4ed9309bf5ee4411a87ec7c26e4cde927d39ba08e1d821b48477e4ace8ba2297",
+    "condition": "changing_noise_3db",
+    "base_configuration": 6,
+    "vocal_duty_cycle": 0.9935156525486816,
+    "parameters": {
+      "background": "changing_noise",
+      "snr_db": 3
+    }
+  },
+  {
+    "fixture": "fresh-06-07",
+    "reference_sha256": "b6dc9c897ad37933d13061973b1d5e9d12c41969ed83363980a99dbe9d64dc45",
+    "condition": "correlated_harmonics_12db",
+    "base_configuration": 6,
+    "vocal_duty_cycle": 0.9935156525486816,
+    "parameters": {
+      "background": "harmonic",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-06-08",
+    "reference_sha256": "3b90d102cc0ddd28d694da1999b9be81b0e5e07d50ee52304ee61a89bb8c15e7",
+    "condition": "correlated_harmonics_0db",
+    "base_configuration": 6,
+    "vocal_duty_cycle": 0.9935156525486816,
+    "parameters": {
+      "background": "harmonic",
+      "snr_db": 0
+    }
+  },
+  {
+    "fixture": "fresh-06-09",
+    "reference_sha256": "f53b65c464a433910d65c9dd8beda0ccd4458ecccf17264aa0e2a009a92b810f",
+    "condition": "changing_harmonics_6db",
+    "base_configuration": 6,
+    "vocal_duty_cycle": 0.9935156525486816,
+    "parameters": {
+      "background": "changing_harmonic",
+      "snr_db": 6
+    }
+  },
+  {
+    "fixture": "fresh-06-10",
+    "reference_sha256": "8baed6ab5a2f4a2bd2cd9d2a9c61a350f37d53333863828850de4953b1b9da11",
+    "condition": "quiet_first_with_noise",
+    "base_configuration": 6,
+    "vocal_duty_cycle": 0.9935156525486816,
+    "parameters": {
+      "first_gain_db": -18,
+      "background": "white",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-06-11",
+    "reference_sha256": "51cf41b613999a19278e5c2e6f53a61bd9f62cf9c22e439f5d04fe710aabcb35",
+    "condition": "quiet_second_with_harmonics",
+    "base_configuration": 6,
+    "vocal_duty_cycle": 0.9935156525486816,
+    "parameters": {
+      "second_gain_db": -18,
+      "background": "harmonic",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-06-12",
+    "reference_sha256": "fcf5b1a106176f441333f3b00e24071d6e6fb151ddb0613df68f1888ac8f0e45",
+    "condition": "transient_mix",
+    "base_configuration": 6,
+    "vocal_duty_cycle": 0.9935156525486816,
+    "parameters": {
+      "background": "transients",
+      "snr_db": 6
+    }
+  },
+  {
+    "fixture": "fresh-06-13",
+    "reference_sha256": "1343aeeff3ef9f7df8a7a8e24773d8446acffa8072186a78ceafad7cdfcb3085",
+    "condition": "slow_tail_with_noise",
+    "base_configuration": 6,
+    "vocal_duty_cycle": 0.9935156525486816,
+    "parameters": {
+      "slow_decay": true,
+      "background": "white",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-06-14",
+    "reference_sha256": "4f62051a6de7fd09437f0d141c3c765d6fb77a0eceb5fe4360124fd83818c6c1",
+    "condition": "reverb_with_harmonics",
+    "base_configuration": 6,
+    "vocal_duty_cycle": 0.9935156525486816,
+    "parameters": {
+      "reverb": true,
+      "background": "harmonic",
+      "snr_db": 12
+    }
+  },
+  {
+    "fixture": "fresh-06-15",
+    "reference_sha256": "74b3c449decbfdce74e9e23c52a703fc9aaec33267ab9ba645e96bad8fa10283",
+    "condition": "noise_and_harmonics",
+    "base_configuration": 6,
+    "vocal_duty_cycle": 0.9935156525486816,
+    "parameters": {
+      "background": "combined",
+      "snr_db": 6
+    }
+  },
+  {
+    "fixture": "fresh-06-16",
+    "reference_sha256": "68f2f4155d66eec0d8e5ef062af56d0698302676c5257ca96bd10ad2da561e89",
+    "condition": "noise_and_harmonics_gain_minus_18",
+    "base_configuration": 6,
+    "vocal_duty_cycle": 0.9935156525486816,
+    "parameters": {
+      "background": "combined",
+      "snr_db": 6,
+      "gain_db": -18
+    }
+  }
+]

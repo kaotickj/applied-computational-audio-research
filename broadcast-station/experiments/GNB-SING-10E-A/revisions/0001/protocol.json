@@ -1,0 +1,184 @@
+{
+  "experiment": "GNB-SING-10E-A",
+  "seed": 20261130,
+  "sample_rate": 44100,
+  "reference_convention": "Construction-defined dry lexical intervals",
+  "fresh_synthetic_development_cohort": true,
+  "independent_natural_validation": false,
+  "candidate_protocol_parent": "ea49f1539305340c957c6228df9cfd6eeacf8119",
+  "frozen_candidate_protocol_sha256": "7ab9c26e8dbf75b52b6e54c9e2feed9f0999facf80b1a046e5159d459fa7b65b",
+  "candidate_parameters_changed": false,
+  "mix_ratio_definition": "Dry vocal RMS / interference RMS over lexical samples",
+  "shared_mix_gain": "Attenuate entire mix only when needed for headroom",
+  "bases": [
+    {
+      "first_seconds": 0.65,
+      "second_seconds": 0.85,
+      "leading_seconds": 0.75,
+      "gap_seconds": 0.35,
+      "trailing_seconds": 0.65,
+      "f0": 145,
+      "modulation": 0.025
+    },
+    {
+      "first_seconds": 1.35,
+      "second_seconds": 0.95,
+      "leading_seconds": 0.5,
+      "gap_seconds": 0.12,
+      "trailing_seconds": 0.45,
+      "f0": 175,
+      "modulation": 0.045
+    },
+    {
+      "first_seconds": 3.2,
+      "second_seconds": 0.8,
+      "leading_seconds": 0.25,
+      "gap_seconds": 0.08,
+      "trailing_seconds": 0.2,
+      "f0": 205,
+      "modulation": 0.035
+    },
+    {
+      "first_seconds": 4.6,
+      "second_seconds": 1.25,
+      "leading_seconds": 0.04,
+      "gap_seconds": 0.025,
+      "trailing_seconds": 0.04,
+      "f0": 235,
+      "modulation": 0.055
+    },
+    {
+      "first_seconds": 2.7,
+      "second_seconds": 1.4,
+      "leading_seconds": 0.0,
+      "gap_seconds": 0.0,
+      "trailing_seconds": 0.0,
+      "f0": 265,
+      "modulation": 0.04
+    },
+    {
+      "first_seconds": 5.1,
+      "second_seconds": 1.8,
+      "leading_seconds": 0.015,
+      "gap_seconds": 0.015,
+      "trailing_seconds": 0.015,
+      "f0": 190,
+      "modulation": 0.065
+    }
+  ],
+  "conditions": [
+    {
+      "name": "clean",
+      "parameters": {}
+    },
+    {
+      "name": "clean_gain_minus_18",
+      "parameters": {
+        "gain_db": -18
+      }
+    },
+    {
+      "name": "stationary_noise_12db",
+      "parameters": {
+        "background": "white",
+        "snr_db": 12
+      }
+    },
+    {
+      "name": "stationary_noise_3db",
+      "parameters": {
+        "background": "white",
+        "snr_db": 3
+      }
+    },
+    {
+      "name": "changing_noise_12db",
+      "parameters": {
+        "background": "changing_noise",
+        "snr_db": 12
+      }
+    },
+    {
+      "name": "changing_noise_3db",
+      "parameters": {
+        "background": "changing_noise",
+        "snr_db": 3
+      }
+    },
+    {
+      "name": "correlated_harmonics_12db",
+      "parameters": {
+        "background": "harmonic",
+        "snr_db": 12
+      }
+    },
+    {
+      "name": "correlated_harmonics_0db",
+      "parameters": {
+        "background": "harmonic",
+        "snr_db": 0
+      }
+    },
+    {
+      "name": "changing_harmonics_6db",
+      "parameters": {
+        "background": "changing_harmonic",
+        "snr_db": 6
+      }
+    },
+    {
+      "name": "quiet_first_with_noise",
+      "parameters": {
+        "first_gain_db": -18,
+        "background": "white",
+        "snr_db": 12
+      }
+    },
+    {
+      "name": "quiet_second_with_harmonics",
+      "parameters": {
+        "second_gain_db": -18,
+        "background": "harmonic",
+        "snr_db": 12
+      }
+    },
+    {
+      "name": "transient_mix",
+      "parameters": {
+        "background": "transients",
+        "snr_db": 6
+      }
+    },
+    {
+      "name": "slow_tail_with_noise",
+      "parameters": {
+        "slow_decay": true,
+        "background": "white",
+        "snr_db": 12
+      }
+    },
+    {
+      "name": "reverb_with_harmonics",
+      "parameters": {
+        "reverb": true,
+        "background": "harmonic",
+        "snr_db": 12
+      }
+    },
+    {
+      "name": "noise_and_harmonics",
+      "parameters": {
+        "background": "combined",
+        "snr_db": 6
+      }
+    },
+    {
+      "name": "noise_and_harmonics_gain_minus_18",
+      "parameters": {
+        "background": "combined",
+        "snr_db": 6,
+        "gain_db": -18
+      }
+    }
+  ]
+}
