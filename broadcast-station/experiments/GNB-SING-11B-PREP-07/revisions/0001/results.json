@@ -1,0 +1,564 @@
+{
+  "ai_assistance": "ChatGPT",
+  "audio_inference": false,
+  "baseline_sha256": "6459f004b4e95398171c971dd67977449519d9984e3c82dcabfc1eb17a0a0290",
+  "compact_decoder_qualification_passed": true,
+  "complete": true,
+  "downloads": false,
+  "elapsed_seconds": 42.907192189013585,
+  "experiment": "GNB-SING-11B-PREP-07",
+  "gpu_used": false,
+  "limitations": [
+    "Exact equivalence tested under synthetic objective.",
+    "Peak RSS is a cumulative process high-water mark.",
+    "No acoustic model or real SOFA emissions used.",
+    "No direct production implementation benchmark.",
+    "Dense backpointer memory remains O(frames * states).",
+    "No absolute natural singing timing validation."
+  ],
+  "natural_accuracy_established": false,
+  "process_peak_rss_kib": 177752,
+  "production_changes": false,
+  "protected_holdouts_accessed": false,
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "regression_exact_matches": 114,
+  "regression_fixtures": 114,
+  "regression_results": [
+    {
+      "exact_match": true,
+      "name": "linear_single_pronunciation"
+    },
+    {
+      "exact_match": true,
+      "name": "alternative_second_selected"
+    },
+    {
+      "exact_match": true,
+      "name": "alternative_first_selected"
+    },
+    {
+      "exact_match": true,
+      "name": "unequal_length_alternatives"
+    },
+    {
+      "exact_match": true,
+      "name": "sustained_vowel"
+    },
+    {
+      "exact_match": true,
+      "name": "leading_silence"
+    },
+    {
+      "exact_match": true,
+      "name": "internal_silence"
+    },
+    {
+      "exact_match": true,
+      "name": "trailing_silence"
+    },
+    {
+      "exact_match": true,
+      "name": "no_silence_required"
+    },
+    {
+      "exact_match": true,
+      "name": "repeated_phones"
+    },
+    {
+      "exact_match": true,
+      "name": "repeated_words"
+    },
+    {
+      "exact_match": true,
+      "name": "insufficient_frames"
+    },
+    {
+      "exact_match": true,
+      "name": "exact_pronunciation_tie"
+    },
+    {
+      "exact_match": true,
+      "name": "no_finite_emission_path"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_000"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_001"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_002"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_003"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_004"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_005"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_006"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_007"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_008"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_009"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_010"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_011"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_012"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_013"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_014"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_015"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_016"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_017"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_018"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_019"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_020"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_021"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_022"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_023"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_024"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_025"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_026"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_027"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_028"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_029"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_030"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_031"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_032"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_033"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_034"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_035"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_036"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_037"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_038"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_039"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_040"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_041"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_042"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_043"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_044"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_045"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_046"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_047"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_048"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_049"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_050"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_051"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_052"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_053"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_054"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_055"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_056"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_057"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_058"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_059"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_060"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_061"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_062"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_063"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_064"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_065"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_066"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_067"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_068"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_069"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_070"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_071"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_072"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_073"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_074"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_075"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_076"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_077"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_078"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_079"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_080"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_081"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_082"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_083"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_084"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_085"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_086"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_087"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_088"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_089"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_090"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_091"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_092"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_093"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_094"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_095"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_096"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_097"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_098"
+    },
+    {
+      "exact_match": true,
+      "name": "seeded_random_099"
+    }
+  ],
+  "revision": 1,
+  "stress_tests": [
+    {
+      "all_pronunciation_choices_correct": true,
+      "complete_frame_accounting": true,
+      "elapsed_seconds": 0.3603500099852681,
+      "expected_silence_frames": 53,
+      "frames": 1000,
+      "frames_per_second": 2775.079706646552,
+      "metrics": {
+        "backpointer_bytes": 1528000,
+        "frames": 1000,
+        "maximum_active_slots": 381,
+        "slots_per_frame": 382,
+        "states": 191,
+        "transition_candidates": 1008589
+      },
+      "name": "small",
+      "observed_silence_frames": 53,
+      "passed": true,
+      "process_peak_rss_after_kib": 21108,
+      "process_peak_rss_before_kib": 21108,
+      "runner_up_score": -10,
+      "score": 0,
+      "score_margin": 10,
+      "word_occurrences": 40
+    },
+    {
+      "all_pronunciation_choices_correct": true,
+      "complete_frame_accounting": true,
+      "elapsed_seconds": 5.7664371359860525,
+      "expected_silence_frames": 264,
+      "frames": 5000,
+      "frames_per_second": 867.08653577388,
+      "metrics": {
+        "backpointer_bytes": 22840000,
+        "frames": 5000,
+        "maximum_active_slots": 1141,
+        "slots_per_frame": 1142,
+        "states": 571,
+        "transition_candidates": 15473389
+      },
+      "name": "medium",
+      "observed_silence_frames": 264,
+      "passed": true,
+      "process_peak_rss_after_kib": 46500,
+      "process_peak_rss_before_kib": 22180,
+      "runner_up_score": -10,
+      "score": 0,
+      "score_margin": 10,
+      "word_occurrences": 120
+    },
+    {
+      "all_pronunciation_choices_correct": true,
+      "complete_frame_accounting": true,
+      "elapsed_seconds": 36.6999826929532,
+      "expected_silence_frames": 807,
+      "frames": 15000,
+      "frames_per_second": 408.71953879368357,
+      "metrics": {
+        "backpointer_bytes": 142800000,
+        "frames": 15000,
+        "maximum_active_slots": 2379,
+        "slots_per_frame": 2380,
+        "states": 1190,
+        "transition_candidates": 97743241
+      },
+      "name": "song_scale",
+      "observed_silence_frames": 807,
+      "passed": true,
+      "process_peak_rss_after_kib": 177752,
+      "process_peak_rss_before_kib": 46500,
+      "runner_up_score": -10,
+      "score": 0,
+      "score_margin": 10,
+      "word_occurrences": 250
+    }
+  ],
+  "stress_tests_passed": 3,
+  "upstream_sofa_parity_established": false
+}
