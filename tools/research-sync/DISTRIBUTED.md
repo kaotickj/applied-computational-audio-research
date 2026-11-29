@@ -124,17 +124,17 @@ Governance changes are separate reviewed maintenance branches, not research-subm
 
 The separate publication-intake command and transfer workflow are suspended; historical qualification remains in Git history. The accounting command continues to report existing legs.
 
-## Architecture decision — 2026-11-26
+## Current architecture — 2026-11-29
 
-The owner authorized a single public canonical academic repository on 2026-11-29. Separate publication transfer/receipt processes are suspended. Immutable coordinator intake remains the approved route. The corrected public-safe source is integrated; deployment and live verification remain pending. Earlier separate-destination instructions above are historical and must not be used as current release authority.
+The owner authorized a single public canonical academic repository on 2026-11-29. Separate publication transfer/receipt processes are suspended. Immutable coordinator intake remains the approved route. The corrected public-safe source is integrated; deployment and live verification remain pending.
 
 ## Producer reporting gate (2026-11-27)
 
 Producers initiate evidence preservation and reporting after each meaningful increment, including failures and blocked work, without owner reminders. Record assignment identity, source revision, reproduction commands, results, limitations, evidence hashes and application/publication disposition using the deployed schema and narrative. Remote producers use immutable submission branches; authorized local intake uses the existing coordinator submit route. Verify the coordinator receipt before claiming academic integration. If integration or local access is unavailable, preserve evidence, record pending status, exact blocker and next action. The directing agent retains responsibility for owner-executed scripts. Do not advance dependent work with undocumented results. No new schema, enforcement, or direct main-write authority is introduced.
 
-## Music Studio registry candidate (2026-11-28)
+## Music Studio registry history (2026-11-28)
 
-Owner-authorized governance PR #22 merged at `3a09f137ffb981200a3f956f3b7eed0313f0166a`. The additive source registry supports `music-studio`, repository ID 1427842480, exact public repository `kaotickj/plagues-blues-singer-genie`. Shared manifest validation applies to local and immutable remote intake. Schema, destination privacy, evidence allowlist, immutable revisions and existing receipts are unchanged. Source remote revision and any claimed verified application commit remain mandatory checks. This candidate requires offline tests and separate coordinator-locked deployment/verification before native intake is available. No historical data submitted by this change.
+Owner-authorized governance PR #22 merged at `3a09f137ffb981200a3f956f3b7eed0313f0166a`. The additive source registry supports `music-studio`, repository ID 1427842480, exact public repository `kaotickj/plagues-blues-singer-genie`. Shared manifest validation applies to local and immutable remote intake. Schema, destination privacy, evidence allowlist, immutable revisions and existing receipts are unchanged. Source remote revision and any claimed verified application commit remain mandatory checks. The subsequent PR #23 and deployment verified native registration; see AGENTS.md for the receipt and status. No historical data was submitted by PR #22.
 
 ## Current producer and merge policy
 
