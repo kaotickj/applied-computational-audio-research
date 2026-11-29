@@ -1,0 +1,36 @@
+{
+  "assignment": "MS-03-PERCEPTUAL",
+  "assessment_sha256": "ac204980b757ee4e7d9083a2e3db44727e557d0cd255670c67ccf9682775c57e",
+  "results": [
+    {
+      "sample": "sample-01.wav",
+      "condition": "A",
+      "description": "Baseline tiled decoder",
+      "rating": 2,
+      "preferred": false
+    },
+    {
+      "sample": "sample-02.wav",
+      "condition": "C",
+      "description": "Increased-overlap decoder",
+      "rating": 3,
+      "preferred": false
+    },
+    {
+      "sample": "sample-03.wav",
+      "condition": "A2",
+      "description": "Identical repeated baseline",
+      "rating": 3,
+      "preferred": false
+    },
+    {
+      "sample": "sample-04.wav",
+      "condition": "B",
+      "description": "Single-tile decoder",
+      "rating": 4,
+      "preferred": true
+    }
+  ],
+  "identical_baseline_rating_difference": 1,
+  "academic_sync": "pending review"
+}
