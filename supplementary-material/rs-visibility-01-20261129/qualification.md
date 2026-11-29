@@ -1,0 +1,9 @@
+# RS-VISIBILITY-01 qualification
+
+Owner-executed, 2026-11-29. Source baseline: `8c6920a9c3b996787b81f2c5f92e973ded814b82`. Tested candidate: `5267b9618fad3bdec771821fed86cd7b05b2c3a4`.
+
+Command: `timeout -k 5s 180s python3 -m unittest discover -s tools/research-sync -p 'test_*.py' -v` in an isolated detached checkout at the tested candidate. 63 tests passed, zero failures, 5.087 seconds, exit code 0. Full log retained locally; SHA-256 `7b938ac7b48c252d5a0ea7c506874f8fe1be1f581df62731868981ea0dbcaf07`. Terminal report supplied by owner; raw log bytes not independently retrieved by remote agent. Evidence identifier: `evidence:rs-visibility-qualification-log`.
+
+Tests cover visibility-independent source and destination identity, routine public reports without approval files, public reproduction scripts, preservation of legacy private packages, resumed exhausted retries, >1000 submission branches, configurable batching, existing transaction and receipt regressions, and path/credential screening. No live production execution, GPU inference, deployment or scientific acceptance claim. The subsequent documentation-only commit records these results; executable source remains at tested revision.
+
+Application leg: not applicable (coordinator engineering). Academic leg: governance branch qualification record; integration pending reviewed PR. Research Sync live job and verified receipt pending deployment. Public disposition: sanitized engineering qualification record; no restricted evidence disclosed. Material AI assistance: ChatGPT drafted implementation and report; owner executed tests. Next: review/integrate, then qualify installed coordinator and live public report; preserve existing receipts and recover outstanding timing report without inference rerun. Local central continuity update pending.
