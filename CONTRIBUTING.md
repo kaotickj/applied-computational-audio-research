@@ -2,7 +2,7 @@
 
 ## 1. Introduction
 
-Applied Computational Audio Research is an independent research program founded by Kaotick Jay, investigating computational audio intelligence, speech synthesis, voice transformation, music recognition, hallucination mitigation, temporal alignment and related technologies.
+Applied Computational Audio Research is an independent research program founded by Kaotick Jay, investigating computational audio intelligence, speech synthesis, voice transformation, music recognition, music synthesis and generation, musical coherence and perceptual audio quality, hallucination mitigation, temporal alignment and related technologies.
 
 We welcome contributions from researchers, developers, engineers, students, independent investigators and other interested individuals, regardless of institutional affiliation, academic credentials or professional background.
 
@@ -17,6 +17,8 @@ The canonical academic repository is public. Ordinary public contributors may su
 Public access does not confer access to restricted datasets, private applications, sealed validation materials or confidential manuscripts. Independent public research under valid SRRL permissions does not require internal participation.
 
 All publication and disclosure activities must comply with [PUBLICATION_POLICY.md](PUBLICATION_POLICY.md).
+
+The three scientific workstreams are Voice Studio, Broadcast Station Handy Edition and Music Studio. Local Chat is supporting infrastructure. See [Music Studio](music-studio/README.md) and AGENTS.md for current scope and acceptance boundaries.
 
 ## 3. Welcomed contributions
 
@@ -259,7 +261,7 @@ Automated workflows must not circumvent publication restrictions, research blind
 
 Contributors must not introduce unauthorized paid services, excessive resource consumption or unapproved external data transfers.
 
-Hardware-intensive experiments must comply with documented safety requirements appropriate to the execution environment. Authorized automated workers operate within assigned scope under an accountable human or organization; follow applicable accepted operational policies, shared resource locking and restricted-access controls. New technical enforcement is not presumed deployed.
+Hardware-intensive experiments must comply with documented safety requirements appropriate to the execution environment. Authorized automated workers operate within assigned scope under an accountable human or organization; follow applicable accepted operational policies, shared resource locking and restricted-access controls. The local shared experiment finalizer and registered recovery timer are qualified; authorized internal runners must adopt the runtime reporting workflow. Independent public contributors are not required to install the owner's local tools.
 
 ## 15. Contribution review and acceptance
 
@@ -330,7 +332,7 @@ Its objective is to discover what is demonstrably true, understand why it is tru
 
 ## Internal research reporting cadence (2026-11-27)
 
-Authorized internal research producers must report each meaningful increment as it occurs, including failed, interrupted, inconclusive and blocked work, methodological changes, technical discoveries and owner decisions. Preserve primary evidence and update applicable handoffs before advancing dependent work. Follow AGENTS.md and SYNCHRONIZATION.md for the completion gate, immutable submissions and verified receipt accounting. A conversation, proposed update or unverified submission is not completion. This clarification applies to internal authorized work, not independent public research absent applicable agreement.
+Authorized internal research producers must report each meaningful increment as it occurs, including failed, interrupted, inconclusive and blocked work, methodological changes, technical discoveries and owner decisions. Preserve primary evidence and update applicable handoffs before advancing dependent work. Follow AGENTS.md and SYNCHRONIZATION.md for the completion gate, immutable submissions and verified receipt accounting. Every authorized experiment must register before execution and produce its normalized record through the coordinator during finalization, including negative, failed and interrupted runs; recover abandoned registered executions without rerunning. A conversation, proposed update or unverified submission is not completion. This clarification applies to internal authorized work, not independent public research absent applicable agreement.
 
 ## Standing orders for authorized agents
 

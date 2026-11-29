@@ -21,3 +21,7 @@ Separate development data, blinded inputs, sealed predictions, reference labels 
 Public Git contains only eligible, rights-cleared materials. Keep sensitive rights/consent records, private paths, restricted logs, credentials and protected evidence in controlled local storage. Public reports include safe evidence identifiers, checksums, exact revisions, reproduction scripts and availability limitations; no per-report manual approval is required. Preserve receipts and original evidence. No cleanup is authorized by this policy.
 
 Reproduction scripts and environment/configuration specifications are first-class evidence; share rights-cleared code as inert files. The coordinator does not execute submitted scripts. Preserve academic naming and paths; use sanitized provenance rather than disclosing personal filesystem paths.
+
+## Music generation evidence
+
+For Music Studio preserve generation prompts and configuration, seeds where available, model/decoder/runtime identities, input/output hashes, diagnostic measurements and listening records with rights and consent as applicable. Preserve irreplaceable audio privately; share rights-cleared compact evidence and reproduction scripts. Record unavailable provenance and restrictions explicitly. Do not publish private recordings, restricted conditioning inputs or unlicensed generated materials merely to meet reproducibility goals.

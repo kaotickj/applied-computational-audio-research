@@ -10,10 +10,12 @@ This public repository is the canonical academic record of research undertaken f
 
 - [Voice Studio](voice-studio/README.md): local speech synthesis, voice transformation, prosody, long-form generation and inference infrastructure.
 - [Broadcast Station](broadcast-station/README.md): music lyric recognition, multi-model review, hallucination mitigation, instrumental discrimination and temporal alignment.
-
+- [Music Studio](music-studio/README.md): local music synthesis and generation, perceptual sound quality, musical coherence, prompt and lyric adherence, and model/runtime integration.
 - Local Chat: private supporting infrastructure for research, development and usage conservation, not a separate scientific research track. Preserve earlier records; no new work is authorized by this scope clarification.
 
-The intended outputs are a comprehensive academic monograph and two focused research papers, subject to evidence audit, independent validation, literature review and author approval. No claim of novelty or peer review is made.
+The intended outputs are a comprehensive academic monograph and three proposed focused research papers (one per workstream), subject to evidence audit, independent validation, literature review and author approval. No claim of novelty or peer review is made.
+
+Music Studio's primary objective is acceptable perceptual sound quality. Owner listening has rejected the generated sound quality; successful decoding and runtime improvements do not establish acceptance. Broadcast Station Handy remains the immediate research priority.
 
 ## Start here
 

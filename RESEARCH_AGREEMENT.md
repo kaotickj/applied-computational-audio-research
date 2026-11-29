@@ -54,6 +54,9 @@ Material changes to participation obligations shall be communicated and accepted
 
 Research participation is limited to approved projects, repositories, datasets and resources.
 
+The program comprises three distinct research workstreams: Plague's Voice Studio (speech synthesis and voice transformation), Plague's Broadcast Station Handy Edition (music recognition, lyric recovery and timing), and Plague's Music Studio (music synthesis and generation, perceptual sound quality, musical coherence, prompt/lyric adherence and local model/runtime integration). Local Chat is supporting infrastructure, not a scientific workstream. Handy remains the current priority. Music Studio's primary acceptance objective is acceptable perceptual sound quality; technical execution, speed and duration are not substitutes. Scope inclusion does not authorize a new experiment, deployment, release, GPU-policy change or access expansion.
+This describes current program scope; it does not amend an individual participant's accepted assignment or grant new access.
+
 Authorization to participate in one project does not automatically authorize access to or modification of another project.
 
 Application repositories, academic records and restricted research resources shall remain distinct.

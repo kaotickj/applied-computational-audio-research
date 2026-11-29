@@ -10,7 +10,7 @@ The Applied Computational Audio Research repository contains working scientific 
 
 Its presence on GitHub does not constitute academic publication, peer review, public licensing authorization or production certification.
 
-Future visibility changes, external archive deposit, DOI registration, preprint submission, journal submission, conference submission or public manuscript distribution shall occur without appropriate owner authorization.
+Future visibility changes, external archive deposit, DOI registration, preprint submission, journal submission, conference submission or public manuscript distribution shall not occur without appropriate owner authorization.
 
 ## 2. Proposed publication outputs
 
@@ -19,9 +19,10 @@ The research program's intended outputs include:
 - A comprehensive academic monograph.
 - A focused Voice Studio speech synthesis and voice transformation manuscript.
 - A focused Broadcast Station music recognition, instrumental discrimination and temporal alignment manuscript.
+- A proposed focused Music Studio manuscript on local music generation, perceptual quality, musical coherence, conditioning and model/runtime evaluation.
 - Machine-readable supplementary evidence.
 - Reproduction scripts and experimental protocols.
-- Additional authorized cross-project research findings, including relevant Local Chat investigations.
+- Additional authorized cross-project research findings, including relevant supporting-infrastructure findings where authorized.
 
 Publication venues remain candidates until expressly approved. No proposed publication shall be represented as submitted, accepted or peer-reviewed without evidence.
 
