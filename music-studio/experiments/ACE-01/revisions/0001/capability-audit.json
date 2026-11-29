@@ -1,0 +1,43 @@
+{
+  "assignment": "ACE-01",
+  "runtime_revision": "de858d8",
+  "upstream_documentation_blob": "c3f736f84fe7755bdd7f5492fd0fd419dbb9e550",
+  "executable_evidence": {
+    "ace-lm": {
+      "sha256": "afe786ccc2944e9e72495cd0558ab446c8cba1d23e12005ddbf3cb9db76381fa",
+      "help_returncode": 1
+    },
+    "ace-synth": {
+      "sha256": "883ca138a6ceb5de8d61881d89f1c74cde5974d1095308fc5fcbdfdd8c23a386",
+      "help_returncode": 1
+    }
+  },
+  "models": [
+    {
+      "name": "Qwen3-Embedding-0.6B-Q8_0.gguf",
+      "bytes": 784144960
+    },
+    {
+      "name": "acestep-5Hz-lm-0.6B-Q8_0.gguf",
+      "bytes": 709846656
+    },
+    {
+      "name": "acestep-v15-sft-Q8_0.gguf",
+      "bytes": 2549527936
+    },
+    {
+      "name": "acestep-v15-turbo-Q8_0.gguf",
+      "bytes": 2549528000
+    },
+    {
+      "name": "vae-BF16.gguf",
+      "bytes": 337420928
+    }
+  ],
+  "reference_cli_flag": "--ref-audio",
+  "source_cli_flag": "--src-audio",
+  "lossless_output_supported_by_source": true,
+  "sft_track_operations_supported_by_source": true,
+  "runtime_inference_qualification_pending": true,
+  "production_changes": false
+}
