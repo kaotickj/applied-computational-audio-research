@@ -1,0 +1,62 @@
+{
+  "assignment": "ACE-06",
+  "result": "conditioning_comparison_completed",
+  "language_model_executions": 0,
+  "synthesis_executions": 2,
+  "metrics": {
+    "baseline": {
+      "duration_seconds": 60.0,
+      "rms": 0.11848073664610448,
+      "sample_peak": 0.9999998807907104,
+      "file_sha256": "9f9a177a43b0702e913fda1025e0a083356df427e116b5b6009013d8d381aadf",
+      "pcm_sha256": "fbb6f4966e71b7c31cffdfe15ecb47d6d2ed9a784021d82ad92b26a913d4b822"
+    },
+    "without-timbre-reference": {
+      "duration_seconds": 60.0,
+      "rms": 0.11720435732643938,
+      "sample_peak": 0.9999998807907104,
+      "file_sha256": "ddaaa26e213b05d0fc154d62ca7c2e715fa6e0a8dcc7eac6c7fb10310dc43d33",
+      "pcm_sha256": "ab8aa05003e18c1a2032ed1868a2ba86ee6c768f14ad5e9f8b71391993e7f616"
+    },
+    "reduced-source-strength": {
+      "duration_seconds": 60.0,
+      "rms": 0.11574858572811587,
+      "sample_peak": 0.9999998807907104,
+      "file_sha256": "d5ce864b2d6df1a53d5b4598bb825e44a03df78ed175c02eac5693951d56ff3b",
+      "pcm_sha256": "63f66f8dbe478fcfdea603bf495b4a1b88b2ddef2a75780a819b33204cfbff93"
+    }
+  },
+  "stages": [
+    {
+      "condition": "without-timbre-reference",
+      "status": "completed",
+      "started_at": "2026-11-29T03:04:42.813480+00:00",
+      "returncode": 0,
+      "elapsed_seconds": 24.767405941034667,
+      "conditioning_diagnostics": [
+        "[Context-Silence] audio_cover_strength=0.50 -> switch at step 25/50"
+      ]
+    },
+    {
+      "condition": "reduced-source-strength",
+      "status": "completed",
+      "started_at": "2026-11-29T03:05:07.581666+00:00",
+      "returncode": 0,
+      "elapsed_seconds": 28.216968277003616,
+      "conditioning_diagnostics": [
+        "[Encode-Timbre] ref_audio: 1500 frames (60.0s), 3164.6 ms",
+        "[Context-Silence] audio_cover_strength=0.25 -> switch at step 12/50"
+      ]
+    }
+  ],
+  "rejected_cover_excluded": true,
+  "production_changes": false,
+  "ACE05_academic_commit": "d692861543557862704d94bfe6c2d52795772a3c",
+  "private_handoff_commit": "d2bf812db75f0206ad86756fbce159c037d1df8f",
+  "central_sha256": "e95317b9d75145d44a004e4011a0b1a2b90b81f43afe7d162cf6dd00bb8bb8e5",
+  "listening": {
+    "target_rms": 0.09259887962113936,
+    "sample_count": 3,
+    "blind_key_sha256": "8cd867dc16141e5415e46e4ed6cae28ec36ede553f9149a0ff3ce9c03439c6a9"
+  }
+}
