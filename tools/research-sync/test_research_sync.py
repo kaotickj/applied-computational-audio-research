@@ -15,7 +15,6 @@ class Tests(unittest.TestCase):
  def git(self,*args):return subprocess.check_output(['git',*args],stderr=subprocess.DEVNULL).decode().strip()
  def save(self):
   b=rs.canonical(self.m);(self.pkg/'manifest.json').write_bytes(b)
-  digest=rs.sha(b);rs.atomic(self.state/'public-approvals'/(digest+'.json'),rs.canonical(dict(manifest_sha256=digest,rights_reviewed=True,disclosure_reviewed=True,reviewer='Synthetic reviewer')))
  def fake(self,args,cwd=None):
   if args[0]=='gh':
    route=args[-1]
@@ -59,7 +58,7 @@ class Tests(unittest.TestCase):
   def fake(args,cwd=None):
    if args[0]=='gh':return rs.canonical(dict(id=rs.DEST_ID,full_name=rs.DEST,private=True,default_branch='main'))
    return self.fake(args,cwd)
-  with patch.object(rs,'command',side_effect=fake),self.assertRaises(rs.Reject):self.s.identity()
+  with patch.object(rs,'command',side_effect=fake):self.assertTrue(self.s.identity()['private'])
  def test_wrong_identity(self):
   with patch.object(rs,'command',return_value=rs.canonical(dict(id=1,full_name=rs.DEST,private=True,default_branch='main'))),self.assertRaises(rs.Reject):self.s.identity()
  def test_wrong_remote(self):
@@ -99,7 +98,8 @@ class Tests(unittest.TestCase):
   for _ in range(6):
    self.s.db.execute('UPDATE jobs SET next_retry=0');self.s.db.commit()
    with patch.object(rs,'command',side_effect=rs.Blocked('offline')):self.s.run()
-  self.assertGreater(self.s.report()[0]['next_retry'],1e19)
+  self.assertLessEqual(self.s.report()[0]['next_retry'],rs.time.time()+3600)
+  self.s.db.execute('UPDATE jobs SET next_retry=0');self.s.db.commit();self.runok();self.assertEqual(self.s.report()[0]['state'],'verified')
  def test_handoff_bad_markers(self):
   (self.repo/'handoff.md').write_text(rs.BEGIN+' manual')
   with self.assertRaises(rs.Reject):self.s.handoff('test')
@@ -131,23 +131,32 @@ class Tests(unittest.TestCase):
  def test_source_id_rejected(self):
   self.m['source']['repository_id']=1429312720;self.save()
   with self.assertRaises(rs.Reject):self.s.submit(self.pkg)
- def test_missing_public_review(self):
-  (self.state/'public-approvals'/(rs.sha(rs.canonical(self.m))+'.json')).unlink()
-  with self.assertRaises(rs.Blocked):self.s.submit(self.pkg)
-  self.assertEqual(self.s.report(),[])
- def test_legacy_private_not_queued(self):
+ def test_public_report_without_approval(self):
+  self.s.submit(self.pkg);self.runok();self.assertEqual(self.s.report()[0]['state'],'verified')
+ def test_legacy_private_queued_but_not_published(self):
   self.m['privacy']='private-research';self.save()
-  with self.assertRaises(rs.Blocked):self.s.submit(self.pkg)
-  self.assertEqual(self.s.report(),[])
+  self.s.submit(self.pkg)
+  before=self.git('--git-dir',str(self.remote),'rev-parse','main')
+  self.assertEqual(self.runok()[0]['state'],'blocked')
+  self.assertEqual(before,self.git('--git-dir',str(self.remote),'rev-parse','main'))
+ def test_private_report_private_destination(self):
+  self.m['privacy']='private-research';self.save();self.s.submit(self.pkg)
+  def fake(args,cwd=None):
+   if args==['gh','api','repos/'+rs.DEST]:return rs.canonical(dict(id=rs.DEST_ID,full_name=rs.DEST,private=True,default_branch='main'))
+   return self.fake(args,cwd)
+  with patch.object(rs,'command',side_effect=fake):self.s.run()
+  self.assertEqual(self.s.report()[0]['state'],'verified')
  def test_private_path_in_report(self):
   b=b'{"path":"/home/example/private.wav"}';(self.pkg/'result.json').write_bytes(b);self.m['files'][0]['sha256']=rs.sha(b);self.save()
   with self.assertRaises(rs.Reject):self.s.submit(self.pkg)
  def test_private_provenance(self):
   self.m['files'][0]['source_path']='/home/example/result.json';self.save()
   with self.assertRaises(rs.Reject):self.s.submit(self.pkg)
- def test_approval_removed_after_queue(self):
-  self.s.submit(self.pkg);(self.state/'public-approvals'/(rs.sha(rs.canonical(self.m))+'.json')).unlink()
-  before=self.git('--git-dir',str(self.remote),'rev-parse','main')
-  self.assertEqual(self.runok()[0]['state'],'blocked')
-  self.assertEqual(before,self.git('--git-dir',str(self.remote),'rev-parse','main'))
+ def test_public_reproduction_script(self):
+  p=self.pkg/'reproduce.py';p.write_text('print("synthetic reproduction")')
+  self.m['files'].append(dict(path=p.name,sha256=rs.sha(p.read_bytes()),source_path='evidence:reproduction',source_mtime_ns=1));self.save()
+  self.s.submit(self.pkg);self.runok();self.assertEqual(self.s.report()[0]['state'],'verified')
+ def test_legacy_exhausted_retry_resumes(self):
+  self.s.submit(self.pkg);self.s.db.execute('UPDATE jobs SET next_retry=1e20,attempts=5');self.s.db.commit()
+  self.runok();self.assertEqual(self.s.report()[0]['state'],'verified')
 if __name__=='__main__':unittest.main(verbosity=2)
