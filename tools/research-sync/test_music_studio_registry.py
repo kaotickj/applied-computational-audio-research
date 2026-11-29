@@ -109,12 +109,10 @@ class MusicRegistryTests(unittest.TestCase):
         with self.assertRaises(rs.Reject):
             self.s.submit(self.pkg)
 
-    def test_remote_identity_and_visibility_rejected(self):
+    def test_remote_identity_rejected(self):
         for project, (ident, name, private) in self.sources.items():
             self.project(project)
-            for replacement in (dict(id=1), dict(full_name="wrong/repo"),
-                                dict(private=not private), dict(private=None),
-                                dict(private=int(private))):
+            for replacement in (dict(id=1), dict(full_name="wrong/repo")):
                 with self.subTest(project=project, replacement=replacement):
                     def fake(args, cwd=None):
                         if args == ["gh", "api", "repos/" + name]:
@@ -125,6 +123,17 @@ class MusicRegistryTests(unittest.TestCase):
                     with patch.object(rs, "command", side_effect=fake):
                         with self.assertRaises(rs.Reject):
                             self.s.source_identity(self.m)
+
+    def test_source_visibility_independent(self):
+        for project, (ident, name, private) in self.sources.items():
+            self.project(project)
+            for visibility in (True, False):
+                def fake(args, cwd=None):
+                    if args == ["gh", "api", "repos/" + name]:
+                        return rs.canonical(dict(id=ident, full_name=name, private=visibility))
+                    return self.fake(args, cwd)
+                with patch.object(rs, "command", side_effect=fake):
+                    self.s.source_identity(self.m)
 
     def test_unavailable_source_commit_blocked(self):
         self.project("music-studio")

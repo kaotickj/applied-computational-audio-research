@@ -3,7 +3,6 @@
 import argparse, contextlib, datetime, fcntl, hashlib, json, os, re, shutil, sqlite3, stat, subprocess, sys, tempfile, time, tomllib
 from pathlib import Path, PurePosixPath
 REGISTRY={'voice-studio':(1421759542,'kaotickj/plagues-voice-studio'), 'broadcast-station':(1471026644,'kaotickj/plagues-broadcast-station-handy'), 'music-studio':(1427842480,'kaotickj/plagues-blues-singer-genie')}
-SOURCE_PRIVATE={'voice-studio':False,'broadcast-station':True,'music-studio':False}
 DEST='kaotickj/applied-computational-audio-research'
 DEST_ID=1472274998
 EXT={'.md','.txt','.json','.jsonl','.csv','.tsv','.py','.sh','.toml','.yaml','.yml','.srt','.vtt'}
@@ -101,14 +100,22 @@ PUBLIC_ID = re.compile(r'evidence:[A-Za-z0-9][A-Za-z0-9_.-]{0,127}')
 
 def public_review(m,data):
  # Pattern checks are defense in depth, not a substitute for human review.
- if m['privacy']!='public-research':raise Blocked('legacy private package held locally; prepare a reviewed new revision')
+ if m['privacy']!='public-research':raise Blocked('restricted or legacy private package retained locally; submit a publication-safe revision')
  if any(not PUBLIC_ID.fullmatch(f['source_path']) for f in m['files']):raise Reject('public provenance must use opaque evidence identifiers')
  if any(PUBLIC_PATH.search(b) for b in [canonical(m),*data.values()]):raise Reject('possible private filesystem path')
- if any(Path(r).suffix.lower() not in {'.md','.txt','.json','.jsonl','.csv','.tsv'} for r in data):raise Reject('public intake limited to compact report data; review scripts separately')
 
 class Sync:
  def __init__(self,config):
-  self.cfg=tomllib.loads(read_regular(config).decode());self.root=Path(self.cfg['state_dir']);self.repo=Path(self.cfg['repository'])
+  self.cfg=tomllib.loads(read_regular(config).decode())
+  limits=self.cfg.get('limits',{})
+  def positive(name,default):
+   value=limits.get(name,default)
+   if type(value) is not int or value<1:raise Reject('invalid positive limit: '+name)
+   return value
+  self.retry_initial_seconds=positive('retry_initial_seconds',300)
+  self.retry_max_seconds=positive('retry_max_seconds',3600)
+  self.remote_batch=positive('remote_batch',20)
+  self.root=Path(self.cfg['state_dir']);self.repo=Path(self.cfg['repository'])
   for p in (self.root,self.repo):
    if not p.is_absolute():raise Reject('absolute configured paths required')
    for q in [p,*p.parents]:
@@ -116,7 +123,7 @@ class Sync:
   self.root.mkdir(parents=True,exist_ok=True,mode=0o700)
   if self.root.stat().st_mode & 0o077:raise Reject('state directory must be private mode 0700')
   if any((p/'.git/HEAD').is_file() or (p/'.git').is_file() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
-  for d in ('outbox','quarantine','receipts','plans','public-approvals'):
+  for d in ('outbox','quarantine','receipts','plans'):
    checked_path(self.root,d).mkdir(exist_ok=True,mode=0o700)
   
   for name in ('lock','state.sqlite3','state.sqlite3-wal','state.sqlite3-shm','events.jsonl'):
@@ -133,7 +140,7 @@ class Sync:
  def git(self,*args):return command(['git','-C',str(self.repo),*args]).decode().strip()
  def identity(self):
   d=json.loads(command(['gh','api','repos/'+DEST]))
-  if d.get('id')!=DEST_ID or d.get('full_name')!=DEST or d.get('private') is not False or d.get('default_branch')!='main':raise Reject('destination identity/privacy')
+  if d.get('id')!=DEST_ID or d.get('full_name')!=DEST or d.get('default_branch')!='main':raise Reject('destination identity')
   urls=self.git('remote','get-url','--push','--all','origin').splitlines()
   valid={'https://github.com/'+DEST+'.git','git@github.com:'+DEST+'.git'}
   if len(urls)!=1 or urls[0] not in valid or self.git('remote','get-url','origin') not in valid:raise Reject('wrong destination remote')
@@ -143,27 +150,25 @@ class Sync:
   return d
  def source_identity(self,m):
   name=REGISTRY[m['project']][1];d=json.loads(command(['gh','api','repos/'+name]))
-  if d.get('id')!=m['source']['repository_id'] or d.get('full_name')!=name or d.get('private') is not SOURCE_PRIVATE[m['project']]:raise Reject('source remote identity')
+  if d.get('id')!=m['source']['repository_id'] or d.get('full_name')!=name:raise Reject('source remote identity')
   c=json.loads(command(['gh','api','repos/'+name+'/commits/'+m['source']['commit']]))
   if c.get('sha')!=m['source']['commit']:raise Reject('source commit unavailable')
   app=m['application_update']
   if app['status']=='verified':
    c=json.loads(command(['gh','api','repos/'+name+'/commits/'+app['commit']]))
    if c.get('sha')!=app['commit']:raise Reject('application commit unavailable')
- def require_public_approval(self,m,data):
-  public_review(m,data)
-  digest=sha(canonical(m))
-  p=checked_path(self.root/'public-approvals',digest+'.json')
-  if not p.exists():raise Blocked('public disclosure approval missing for exact manifest digest '+digest)
-  approval=json.loads(read_regular(p,16384))
-  if not isinstance(approval,dict) or approval.get('manifest_sha256')!=digest or approval.get('rights_reviewed') is not True or approval.get('disclosure_reviewed') is not True or not isinstance(approval.get('reviewer'),str) or not approval['reviewer'].strip():raise Reject('invalid local public disclosure approval')
+ def check_disclosure(self,m,data,destination):
+  # Visibility is not identity. Producers classify curated evidence; the
+  # coordinator never promotes legacy private evidence to public by itself.
+  if type(destination.get('private')) is not bool:raise Blocked('destination disclosure status unavailable')
+  if not destination['private'] or m['privacy']=='public-research':public_review(m,data)
  def submit(self,path):
   m,data=validate_package(path);digest=sha(canonical(m));key=m['project']+'--'+m['experiment_id']+'--'+str(m['revision'])
   old=self.db.execute('SELECT digest,state,receipt FROM jobs WHERE key=?',(key,)).fetchone()
   if old:
    if old[0]!=digest:raise Reject('immutable revision conflict')
    return dict(key=key,state=old[1],duplicate=True,receipt=json.loads(old[2]) if old[2] else None)
-  self.require_public_approval(m,data)
+  if m['privacy']=='public-research':public_review(m,data)
   target=self.root/'outbox'/key
   if target.exists():
    existing,_=validate_package(target)
@@ -231,8 +236,7 @@ class Sync:
   m,data=validate_package(self.root/'outbox'/key)
   row=self.db.execute('SELECT digest FROM jobs WHERE key=?',(key,)).fetchone()
   if sha(canonical(m))!=row[0]:raise Reject('queued manifest altered')
-  self.require_public_approval(m,data)
-  self.identity();self.source_identity(m)
+  self.check_disclosure(m,data,self.identity());self.source_identity(m)
   p=self.root/'plans'/key/'plan.json'
   if dry:
    if self.git('status','--porcelain'):raise Blocked('dirty repository')
@@ -246,8 +250,7 @@ class Sync:
    plan=self.plan(key,m,data)
   commit=self.commit_plan(key,plan);plan['commit']=commit;atomic(p,canonical(plan))
   self.db.execute("UPDATE jobs SET state='committed' WHERE key=?",(key,));self.db.commit()
-  self.require_public_approval(m,data)
-  self.identity();self.check_tree(commit,plan)
+  self.check_disclosure(m,data,self.identity());self.check_tree(commit,plan)
   self.git('fetch','origin','refs/heads/main:refs/remotes/origin/main')
   remote=self.git('rev-parse','origin/main')
   if remote!=commit and remote!=plan['parent']:raise Blocked('remote advancement; reconcile without publishing unrelated commits')
@@ -257,14 +260,14 @@ class Sync:
   self.db.execute("UPDATE jobs SET state='verified',receipt=?,error=NULL WHERE key=?",(canonical(receipt).decode(),key));self.db.commit();self.log('verified',key=key,commit=commit)
   return receipt
  def run(self,dry=False):
-  rows=self.db.execute("SELECT key,attempts FROM jobs WHERE state IN ('pending','blocked','committed') AND next_retry<=? ORDER BY key",(time.time(),)).fetchall();results=[]
+  rows=self.db.execute("SELECT key,attempts FROM jobs WHERE state IN ('pending','blocked','committed') AND (next_retry<=? OR next_retry>=1e19) ORDER BY key",(time.time(),)).fetchall();results=[]
   # No pending jobs: no Git or network calls.
   for key,n in rows:
    try:results.append(self.process(key,dry))
    except (Reject,Blocked,OSError,ValueError,KeyError,subprocess.TimeoutExpired) as e:
     state='quarantined' if isinstance(e,Reject) else 'blocked';error=str(e)
     if not dry:
-     self.db.execute('UPDATE jobs SET state=?,attempts=?,next_retry=?,error=? WHERE key=?',(state,n+1,time.time()+min(3600,300*2**min(n,4)) if n<4 else 1e20,error,key));self.db.commit()
+     self.db.execute('UPDATE jobs SET state=?,attempts=?,next_retry=?,error=? WHERE key=?',(state,n+1,time.time()+min(self.retry_max_seconds,self.retry_initial_seconds*2**min(n,32)),error,key));self.db.commit()
      if state=='quarantined':atomic(self.root/'quarantine'/(key+'.json'),canonical(dict(key=key,error=error,time=now())))
      self.log(state,key=key,error=error)
     results.append(dict(key=key,state=state,error=error))

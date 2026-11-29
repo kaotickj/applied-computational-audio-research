@@ -15,8 +15,6 @@ PREFIX = "refs/heads/research-submit/"
 BRANCH = re.compile(r"[0-9a-f]{32}")
 SHA = re.compile(r"[0-9a-f]{40}")
 
-MAX_BRANCHES = 1000
-MAX_BATCH = 20
 MAX_FILES = 5001
 MAX_FILE = 20 * 1024 * 1024
 MAX_TOTAL = 101 * 1024 * 1024
@@ -78,9 +76,6 @@ def remote_refs(s):
             raise rs.Reject("unexpected remote reference")
 
         refs.append((ref, tip))
-
-    if len(refs) > MAX_BRANCHES:
-        raise rs.Blocked("remote submission limit exceeded")
 
     return sorted(refs)
 
@@ -257,7 +252,7 @@ def poll(s):
                     ))
             continue
 
-        if count >= MAX_BATCH:
+        if count >= s.remote_batch:
             break
 
         count += 1

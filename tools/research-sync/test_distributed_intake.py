@@ -143,6 +143,24 @@ class DistributedTests(unittest.TestCase):
         self.assertEqual(result["state"], "rejected")
         self.assertEqual(len(self.s.report()), 1)
 
+    def test_large_submission_history_does_not_block(self):
+        refs = "".join(
+            f"{'a'*40}\t{di.PREFIX}{i:032x}\n"
+            for i in range(1001)
+        ).encode()
+        with patch.object(di, "git_bytes", return_value=refs):
+            self.assertEqual(len(di.remote_refs(self.s)), 1001)
+
+    def test_configurable_batch(self):
+        self.s.remote_batch = 1
+        self.producer("1" * 32)
+        self.m["experiment_id"] = "SECOND"
+        self.save()
+        self.producer("2" * 32)
+        self.assertEqual(len(self.intake()), 1)
+        self.assertEqual(len(self.intake()), 1)
+        self.assertEqual(len(self.s.report()), 2)
+
     def test_destination_identity_failure(self):
         with patch.object(
             rs, "command",
