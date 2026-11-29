@@ -1,0 +1,76 @@
+{
+  "assignment": "GNB-EXPERIMENT-1H",
+  "result": "captured_pending_scoring",
+  "completed_at": "2026-11-29T03:49:27.157127+00:00",
+  "protocol": {
+    "assignment": "GNB-EXPERIMENT-1H",
+    "source_commit": "bd82b0daa060e1100c619bd2cb0eb5b2669bd68f",
+    "source_sha256": "242c528eb60d124889daed51d9489b33c9745e71749e14997cb4293a5e21c74c",
+    "control_sha256": "0e5972bc511be8be1aba188c07b7ffae06987fa3df412f26e27df7ae1f50bb9b",
+    "duration_seconds": 272.8,
+    "separation_model": "htdemucs",
+    "weights_sha256": "35c75b75f04e59d382e338566948f4336fa07962cdeeb7e9314f016910478038",
+    "spec_sha256": "e95fad31332354a35f2f5aa5f60516739d5c94a1d4c66f0475b1a001dedae44a",
+    "separator_sha256": "5c6439f4376fe7282c98fc6764af2c77368b4d4982f4ace2492f25eba81fe572",
+    "cohere_weights_sha256": "931916663432fd895423a4291a8400221802b288967ca2d435fc5e3141c9e71e",
+    "handy_sha256": "a0fe167979725f0d00ffc0fe2effa613086b6d6d9d9b15f231774647503d7d5a",
+    "recognition_backend": "CPU",
+    "recognition_device_index": 1,
+    "recognition_budget": 2,
+    "separation_budget": 1,
+    "reference_access_before_freeze": false,
+    "prior_preflight_failure": "timestamp misparsed as device index; model cache omitted; no inference authorized",
+    "physical_model_open_verified": false,
+    "production_changes": false
+  },
+  "authorized": true,
+  "cache_reused": false,
+  "stages": [
+    {
+      "condition": "HTDemucs separation",
+      "started_at": "2026-11-29T03:45:01.429309+00:00",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 143.77697799599264
+    },
+    {
+      "condition": "full-mix",
+      "started_at": "2026-11-29T03:47:25.223997+00:00",
+      "input_sha256": "0e5972bc511be8be1aba188c07b7ffae06987fa3df412f26e27df7ae1f50bb9b",
+      "status": "verified_capture",
+      "returncode": 0,
+      "elapsed_seconds": 60.49158804601757
+    },
+    {
+      "condition": "isolated-vocals",
+      "started_at": "2026-11-29T03:48:26.382503+00:00",
+      "input_sha256": "8f25a6efab79179ce433b7dae24d0781f4811038f3289a6a2eca13d3415b4e75",
+      "status": "verified_capture",
+      "returncode": 0,
+      "elapsed_seconds": 59.24054027500097
+    }
+  ],
+  "captures": {
+    "full-mix": {
+      "candidate_sha256": "86a17e3dc29fdd928a98509221360dedb9e308e2338aac91111ebdeccc881676",
+      "stdout_sha256": "e5ef902aedf24a2f896d5fd5a12dff72599b349325305af6fa43691827325067",
+      "input_sha256": "0e5972bc511be8be1aba188c07b7ffae06987fa3df412f26e27df7ae1f50bb9b",
+      "backend": "CPU",
+      "load_ms": 576,
+      "inference_ms": 59551,
+      "elapsed_seconds": 60.49158804601757
+    },
+    "isolated-vocals": {
+      "candidate_sha256": "a94c71e64c1f52514161c73ac013d4a3adbe7f58588e333d22bb1dd535757c8c",
+      "stdout_sha256": "85c0e750fee928596b507c10120b09e83e527a902a5a2250403b06eae5b29f67",
+      "input_sha256": "8f25a6efab79179ce433b7dae24d0781f4811038f3289a6a2eca13d3415b4e75",
+      "backend": "CPU",
+      "load_ms": 563,
+      "inference_ms": 58316,
+      "elapsed_seconds": 59.24054027500097
+    }
+  },
+  "candidates_frozen": true,
+  "reference_accessed": false,
+  "production_changes": false
+}
