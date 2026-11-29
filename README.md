@@ -4,7 +4,7 @@
 **Principal researcher:** Kaotick Jay, independent researcher  
 **Status:** Public research in progress. Not formally published or peer-reviewed.
 
-This public repository is the canonical academic record of research undertaken for Plague's Voice Studio, Plague's Broadcast Station: Handy Edition and authorized related Local Chat investigations. It separates scientific evidence, experimental methods and reproducibility tools from application development.
+This public repository is the canonical academic record of research undertaken for Plague's Voice Studio, Plague's Broadcast Station: Handy Edition and Plague's Music Studio; Local Chat is supporting infrastructure. It separates scientific evidence, experimental methods and reproducibility tools from application development.
 
 ## Research tracks
 
@@ -35,3 +35,5 @@ This public repository is not the production application repository. Research do
 ## Cross-project synchronization
 
 All meaningful authorized milestones must be accounted for here, with applicable application records and restricted evidence retained locally. Routine rights-cleared reports and reproduction scripts are authorized for public synchronization; the separate publication mechanism is suspended. See [SYNCHRONIZATION.md](SYNCHRONIZATION.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Authorized agents follow [AGENTS.md](AGENTS.md): open pull requests only when ready to merge and merge their own authorized ready PRs. Immutable research evidence is integrated through Research Sync, not PR merges.
