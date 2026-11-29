@@ -1,0 +1,64 @@
+{
+  "assignment": "ACE-02",
+  "result": "reference_comparison_completed",
+  "completed_at": "2026-11-29T01:50:15.064704+00:00",
+  "runtime_revision": "de858d8",
+  "language_model_executions": 1,
+  "synthesis_executions": 2,
+  "frozen_request_sha256": "a37d3f5d90886db75da2c3040f8ef9947e126ff997cc6bb0e0438a6302c57a35",
+  "fixed_synthesis_seed": 20261123,
+  "shared_composition_codes": true,
+  "direct_wav24_output": true,
+  "control": {
+    "file_sha256": "fd34259dc2e340e79ee526cdabc6c50dfbbe2c4cddc0bc0cc040d92b48b36f6c",
+    "pcm_sha256": "37a34e28038c77f25782ebfcc69f2aa4738ff450c6c3740554d7b56318e64a83",
+    "duration_seconds": 77.2,
+    "sample_rate": 48000,
+    "channels": 2,
+    "rms": 0.14458088079320663,
+    "sample_peak": 0.9999998807907104,
+    "near_full_scale_samples": 76
+  },
+  "reference": {
+    "file_sha256": "701c758be8b712b5510aabab1e2f651bd78a94b4751a69615abd3ac615d15fe7",
+    "pcm_sha256": "0e7bdacbb0ea66f29bbb0178b88e0456c650f2b4c09a8c602e076f54f2a717dd",
+    "duration_seconds": 77.2,
+    "sample_rate": 48000,
+    "channels": 2,
+    "rms": 0.14308554312082225,
+    "sample_peak": 0.9999998807907104,
+    "near_full_scale_samples": 76
+  },
+  "identical_pcm": false,
+  "stages": [
+    {
+      "stage": "language-model",
+      "started_at": "2026-11-29T01:49:37.089554+00:00",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 5.01559847604949
+    },
+    {
+      "stage": "synthesis-control",
+      "started_at": "2026-11-29T01:49:42.106041+00:00",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 13.62109051499283
+    },
+    {
+      "stage": "synthesis-reference",
+      "started_at": "2026-11-29T01:49:55.728221+00:00",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 16.06647151603829
+    }
+  ],
+  "production_changes": false,
+  "private_handoff_commit": "3fe07234ebbda08c66b88d3fae85d3864fddb13a",
+  "central_sha256": "eca6e49f524c58603055eab0b77bead9d2ff227f3dff881d36cbb26e1ba04e20",
+  "listening": {
+    "target_rms": 0.1,
+    "sample_count": 2,
+    "blind_key_sha256": "4a4cebb82871a0396e565a8c809f421c339af2efe32397068b4ceb45b433e171"
+  }
+}
