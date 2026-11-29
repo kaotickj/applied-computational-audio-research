@@ -1,0 +1,2409 @@
+{
+  "absolute_timing_validation": false,
+  "accuracy_objective_percent": 98,
+  "ai_assistance": "ChatGPT",
+  "complete": true,
+  "completed_alignments": 24,
+  "condition_totals": {
+    "A": {
+      "complete_silence_collapses": 0,
+      "elapsed_seconds": 765.2870021660929,
+      "invalid_intervals": 0,
+      "recordings": 6,
+      "silence_frames": 13256,
+      "total_frames": 455688,
+      "word_occurrences": 1125
+    },
+    "B": {
+      "complete_silence_collapses": 0,
+      "elapsed_seconds": 768.4104572670185,
+      "invalid_intervals": 0,
+      "recordings": 6,
+      "silence_frames": 121658,
+      "total_frames": 455688,
+      "word_occurrences": 1125
+    },
+    "C": {
+      "complete_silence_collapses": 0,
+      "elapsed_seconds": 762.3721425349358,
+      "invalid_intervals": 0,
+      "recordings": 6,
+      "silence_frames": 282873,
+      "total_frames": 455688,
+      "word_occurrences": 1125
+    },
+    "D": {
+      "complete_silence_collapses": 0,
+      "elapsed_seconds": 767.6278852090472,
+      "invalid_intervals": 0,
+      "recordings": 6,
+      "silence_frames": 279935,
+      "total_frames": 455688,
+      "word_occurrences": 1125
+    }
+  },
+  "elapsed_seconds": 3081.681764025998,
+  "experiment": "GNB-SING-11B",
+  "gpu_used": false,
+  "limitations": [
+    "Known-text alignment, not audio-only recognition.",
+    "Exposed development recordings.",
+    "Mandatory occurrence traversal does not prove acoustic correctness.",
+    "Cross-condition boundary agreement is not absolute timing accuracy.",
+    "Phone comparisons exclude differing pronunciation alternatives.",
+    "Activity assistance remains experimental.",
+    "No independent natural timing references scored.",
+    "98 percent accuracy target not established by this evaluation."
+  ],
+  "matched_natural_evaluation_completed": true,
+  "maximum_peak_rss_kib": 1127940,
+  "new_inference": false,
+  "new_separation": false,
+  "planned_alignments": 24,
+  "production_changes": false,
+  "protected_holdouts_accessed": false,
+  "recordings": [
+    {
+      "activity_rms_scale": 0.12929113643779114,
+      "comparisons": {
+        "A-B": {
+          "end_frame": {
+            "maximum_absolute_difference_ms": 34411.97278911564,
+            "mean_absolute_difference_ms": 7015.460729746443,
+            "mean_signed_difference_ms": -1771.9727891156463,
+            "median_absolute_difference_ms": 4108.480725623583,
+            "over_250ms": 224,
+            "p95_absolute_difference_ms": 25692.87981859409,
+            "within_100ms": 10,
+            "within_50ms": 5
+          },
+          "matched_phone_boundaries": 1416,
+          "matched_words": 242,
+          "phone_boundary_consistency": {
+            "mean_absolute_difference_ms": 7110.500275439743,
+            "p95_absolute_difference_ms": 26601.36054421769,
+            "within_50ms": 54
+          },
+          "pronunciation_agreement": 218,
+          "start_frame": {
+            "maximum_absolute_difference_ms": 34411.97278911564,
+            "mean_absolute_difference_ms": 7051.9218155581775,
+            "mean_signed_difference_ms": -1647.717246678285,
+            "median_absolute_difference_ms": 4202.811791383219,
+            "over_250ms": 223,
+            "p95_absolute_difference_ms": 25654.276643990906,
+            "within_100ms": 9,
+            "within_50ms": 5
+          }
+        },
+        "A-C": {
+          "end_frame": {
+            "maximum_absolute_difference_ms": 45781.04308390023,
+            "mean_absolute_difference_ms": 18302.68548190626,
+            "mean_signed_difference_ms": 8481.196379378198,
+            "median_absolute_difference_ms": 16404.897959183672,
+            "over_250ms": 241,
+            "p95_absolute_difference_ms": 38757.00680272109,
+            "within_100ms": 0,
+            "within_50ms": 0
+          },
+          "matched_phone_boundaries": 1420,
+          "matched_words": 242,
+          "phone_boundary_consistency": {
+            "mean_absolute_difference_ms": 18309.96033342915,
+            "p95_absolute_difference_ms": 39418.77551020408,
+            "within_50ms": 6
+          },
+          "pronunciation_agreement": 219,
+          "start_frame": {
+            "maximum_absolute_difference_ms": 46544.399092970525,
+            "mean_absolute_difference_ms": 18498.31599857574,
+            "mean_signed_difference_ms": 8962.494705871331,
+            "median_absolute_difference_ms": 16576.145124716553,
+            "over_250ms": 240,
+            "p95_absolute_difference_ms": 40552.05442176869,
+            "within_100ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "B-D": {
+          "end_frame": {
+            "maximum_absolute_difference_ms": 42521.54195011338,
+            "mean_absolute_difference_ms": 6337.848241224864,
+            "mean_signed_difference_ms": 3845.397200202395,
+            "median_absolute_difference_ms": 2192.8344671201817,
+            "over_250ms": 168,
+            "p95_absolute_difference_ms": 21635.773242630385,
+            "within_100ms": 58,
+            "within_50ms": 52
+          },
+          "matched_phone_boundaries": 1464,
+          "matched_words": 242,
+          "phone_boundary_consistency": {
+            "mean_absolute_difference_ms": 6116.5349491344805,
+            "p95_absolute_difference_ms": 23000.671201814035,
+            "within_50ms": 399
+          },
+          "pronunciation_agreement": 229,
+          "start_frame": {
+            "maximum_absolute_difference_ms": 42733.424036281176,
+            "mean_absolute_difference_ms": 6464.778396206968,
+            "mean_signed_difference_ms": 4193.108824797137,
+            "median_absolute_difference_ms": 2275.5555555555557,
+            "over_250ms": 163,
+            "p95_absolute_difference_ms": 21635.773242630385,
+            "within_100ms": 64,
+            "within_50ms": 57
+          }
+        },
+        "C-D": {
+          "end_frame": {
+            "maximum_absolute_difference_ms": 24981.768707482992,
+            "mean_absolute_difference_ms": 6727.74198384588,
+            "mean_signed_difference_ms": -6407.771968291449,
+            "median_absolute_difference_ms": 3622.312925170068,
+            "over_250ms": 203,
+            "p95_absolute_difference_ms": 21974.639455782315,
+            "within_100ms": 31,
+            "within_50ms": 29
+          },
+          "matched_phone_boundaries": 1352,
+          "matched_words": 242,
+          "phone_boundary_consistency": {
+            "mean_absolute_difference_ms": 6531.103865609361,
+            "p95_absolute_difference_ms": 21968.979591836734,
+            "within_50ms": 168
+          },
+          "pronunciation_agreement": 211,
+          "start_frame": {
+            "maximum_absolute_difference_ms": 26383.673469387755,
+            "mean_absolute_difference_ms": 6735.681865032514,
+            "mean_signed_difference_ms": -6417.103127752479,
+            "median_absolute_difference_ms": 3554.104308390023,
+            "over_250ms": 202,
+            "p95_absolute_difference_ms": 22407.836734693872,
+            "within_100ms": 33,
+            "within_50ms": 29
+          }
+        }
+      },
+      "conditions": {
+        "A": {
+          "complete_frame_accounting": true,
+          "complete_occurrence_coverage": true,
+          "complete_silence_collapse": false,
+          "decoder_metrics": {
+            "backpointer_bytes": 824439112,
+            "frames": 85099,
+            "maximum_active_slots": 2421,
+            "slots_per_frame": 2422,
+            "states": 1211,
+            "transition_candidates": 491498249
+          },
+          "elapsed_seconds": 189.17307807004545,
+          "frames": 85099,
+          "internal_sp_frames": 1374,
+          "invalid_intervals": 0,
+          "leading_sp_frames": 54,
+          "lexical_phone_segments": 776,
+          "numerical_verification": {
+            "best": {
+              "builtin_absolute_error": 1.4842953532934189e-09,
+              "builtin_sum_score": -258490.16560518302,
+              "decoder_score": -258490.16560518154,
+              "frames": 85099,
+              "high_precision_absolute_error": 1.4842953532934189e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -258490.16560518302,
+              "numerical_error_bound": 2.4422153633716014e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -258490.16560518154
+            },
+            "identity": "recording-01-A",
+            "raw_path_sha256": "7bd155a2f91c9f5178362a197596f6476db98140ad7b4cd9da2ba6b7514c27e2",
+            "runner_up": {
+              "builtin_absolute_error": 1.4842953532934189e-09,
+              "builtin_sum_score": -258490.16565525092,
+              "decoder_score": -258490.16565524944,
+              "frames": 85099,
+              "high_precision_absolute_error": 1.4842953532934189e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -258490.16565525092,
+              "numerical_error_bound": 2.4422153638446316e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -258490.16565524944
+            }
+          },
+          "objective_score": -258490.16560518154,
+          "peak_rss_kib": 1127268,
+          "private_alignment_sha256": "b6088c854b73d6d5771f6b1286a606a4b26e867c766a8996aac8de1e3704fb03",
+          "runner_up_score": -258490.16565524944,
+          "score_margin": 5.0067901611328125e-05,
+          "silence_fraction": 0.016921467937343563,
+          "total_sp_frames": 1440,
+          "trailing_sp_frames": 12,
+          "word_duration_ms": {
+            "maximum": 35744.21768707483,
+            "median": 161.08843537414964,
+            "minimum": 2.9024943310657596,
+            "over_2000ms": 25,
+            "under_50ms": 99
+          },
+          "word_occurrences": 242
+        },
+        "B": {
+          "complete_frame_accounting": true,
+          "complete_occurrence_coverage": true,
+          "complete_silence_collapse": false,
+          "decoder_metrics": {
+            "backpointer_bytes": 824439112,
+            "frames": 85099,
+            "maximum_active_slots": 2421,
+            "slots_per_frame": 2422,
+            "states": 1211,
+            "transition_candidates": 491498249
+          },
+          "elapsed_seconds": 189.3330725900014,
+          "frames": 85099,
+          "internal_sp_frames": 11800,
+          "invalid_intervals": 0,
+          "leading_sp_frames": 0,
+          "lexical_phone_segments": 774,
+          "numerical_verification": {
+            "best": {
+              "builtin_absolute_error": 2.8812792152166367e-09,
+              "builtin_sum_score": -249477.38666526668,
+              "decoder_score": -249477.38666526956,
+              "frames": 85099,
+              "high_precision_absolute_error": 2.8812792152166367e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -249477.38666526668,
+              "numerical_error_bound": 2.3570646477556957e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -249477.38666526956
+            },
+            "identity": "recording-01-B",
+            "raw_path_sha256": "ceb2db965440f5cb37d832c32543ce4f8b8f364690489a76018dbd886bfadf0c",
+            "runner_up": {
+              "builtin_absolute_error": 2.8812792152166367e-09,
+              "builtin_sum_score": -249477.38666777007,
+              "decoder_score": -249477.38666777295,
+              "frames": 85099,
+              "high_precision_absolute_error": 2.8812792152166367e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -249477.38666777007,
+              "numerical_error_bound": 2.3570646477793474e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -249477.38666777295
+            }
+          },
+          "objective_score": -249477.38666526956,
+          "peak_rss_kib": 1127940,
+          "private_alignment_sha256": "9a1b1146842d76aa984a5b79f5087d05407397d35505d1e54f5dfe59f1c120df",
+          "runner_up_score": -249477.38666777295,
+          "score_margin": 2.5033950805664062e-06,
+          "silence_fraction": 0.13866202893100976,
+          "total_sp_frames": 11800,
+          "trailing_sp_frames": 0,
+          "word_duration_ms": {
+            "maximum": 19940.136054421768,
+            "median": 203.17460317460316,
+            "minimum": 2.9024943310657596,
+            "over_2000ms": 28,
+            "under_50ms": 87
+          },
+          "word_occurrences": 242
+        },
+        "C": {
+          "complete_frame_accounting": true,
+          "complete_occurrence_coverage": true,
+          "complete_silence_collapse": false,
+          "decoder_metrics": {
+            "backpointer_bytes": 824439112,
+            "frames": 85099,
+            "maximum_active_slots": 2421,
+            "slots_per_frame": 2422,
+            "states": 1211,
+            "transition_candidates": 491498249
+          },
+          "elapsed_seconds": 186.47117964096833,
+          "frames": 85099,
+          "internal_sp_frames": 36243,
+          "invalid_intervals": 0,
+          "leading_sp_frames": 4623,
+          "lexical_phone_segments": 776,
+          "numerical_verification": {
+            "best": {
+              "builtin_absolute_error": 8.149072527885437e-10,
+              "builtin_sum_score": -305911.7315759173,
+              "decoder_score": -305911.73157591646,
+              "frames": 85099,
+              "high_precision_absolute_error": 8.149072527885437e-10,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -305911.7315759173,
+              "numerical_error_bound": 2.8903018989160767e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -305911.73157591646
+            },
+            "identity": "recording-01-C",
+            "raw_path_sha256": "61d5c0878fe2aba6651abe794aaebf0b86ec059f4d39a6fb79fc13f0dd3f6655",
+            "runner_up": {
+              "builtin_absolute_error": 8.149072527885437e-10,
+              "builtin_sum_score": -305911.73160118965,
+              "decoder_score": -305911.73160118883,
+              "frames": 85099,
+              "high_precision_absolute_error": 8.149072527885437e-10,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -305911.73160118965,
+              "numerical_error_bound": 2.8903018991548443e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -305911.73160118883
+            }
+          },
+          "objective_score": -305911.73157591646,
+          "peak_rss_kib": 1127940,
+          "private_alignment_sha256": "f0404e7b5be59e250547c9d2c1bbdef955fec3119126cac7aeb9c2ff36b8021c",
+          "runner_up_score": -305911.73160118883,
+          "score_margin": 2.5272369384765625e-05,
+          "silence_fraction": 0.48847812547738517,
+          "total_sp_frames": 41569,
+          "trailing_sp_frames": 703,
+          "word_duration_ms": {
+            "maximum": 7685.804988662132,
+            "median": 262.67573696145126,
+            "minimum": 2.9024943310657596,
+            "over_2000ms": 12,
+            "under_50ms": 66
+          },
+          "word_occurrences": 242
+        },
+        "D": {
+          "complete_frame_accounting": true,
+          "complete_occurrence_coverage": true,
+          "complete_silence_collapse": false,
+          "decoder_metrics": {
+            "backpointer_bytes": 824439112,
+            "frames": 85099,
+            "maximum_active_slots": 2421,
+            "slots_per_frame": 2422,
+            "states": 1211,
+            "transition_candidates": 491498249
+          },
+          "elapsed_seconds": 190.09081050299574,
+          "frames": 85099,
+          "internal_sp_frames": 35475,
+          "invalid_intervals": 0,
+          "leading_sp_frames": 4620,
+          "lexical_phone_segments": 773,
+          "numerical_verification": {
+            "best": {
+              "builtin_absolute_error": 7.566995918750763e-10,
+              "builtin_sum_score": -276457.94817709626,
+              "decoder_score": -276457.9481770955,
+              "frames": 85099,
+              "high_precision_absolute_error": 7.566995918750763e-10,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -276457.94817709626,
+              "numerical_error_bound": 2.612029154102836e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -276457.9481770955
+            },
+            "identity": "recording-01-D",
+            "raw_path_sha256": "ba2b9799bfa7989ad5142a7c6d60ee9dd2bc0245b8159d5cd297d02801fb8199",
+            "runner_up": {
+              "builtin_absolute_error": 7.566995918750763e-10,
+              "builtin_sum_score": -276457.94817709626,
+              "decoder_score": -276457.9481770955,
+              "frames": 85099,
+              "high_precision_absolute_error": 7.566995918750763e-10,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -276457.94817709626,
+              "numerical_error_bound": 2.612029154102836e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -276457.9481770955
+            }
+          },
+          "objective_score": -276457.9481770955,
+          "peak_rss_kib": 1127940,
+          "private_alignment_sha256": "95ec3fbb1d4f6dbbbe8526f53434591aea2295659b05bd69005d2439f94840bb",
+          "runner_up_score": -276457.9481770955,
+          "score_margin": 0.0,
+          "silence_fraction": 0.4793358323834593,
+          "total_sp_frames": 40791,
+          "trailing_sp_frames": 696,
+          "word_duration_ms": {
+            "maximum": 10956.916099773243,
+            "median": 179.95464852607708,
+            "minimum": 2.9024943310657596,
+            "over_2000ms": 10,
+            "under_50ms": 90
+          },
+          "word_occurrences": 242
+        }
+      },
+      "graph_states": 1211,
+      "recording_id": "recording-01",
+      "word_occurrences": 242
+    },
+    {
+      "activity_rms_scale": 0.14959593965305829,
+      "comparisons": {
+        "A-B": {
+          "end_frame": {
+            "maximum_absolute_difference_ms": 46242.53968253969,
+            "mean_absolute_difference_ms": 19409.65174841867,
+            "mean_signed_difference_ms": -12738.283804749972,
+            "median_absolute_difference_ms": 17587.664399092973,
+            "over_250ms": 187,
+            "p95_absolute_difference_ms": 36390.02267573695,
+            "within_100ms": 3,
+            "within_50ms": 0
+          },
+          "matched_phone_boundaries": 1000,
+          "matched_words": 190,
+          "phone_boundary_consistency": {
+            "mean_absolute_difference_ms": 20015.06684807256,
+            "p95_absolute_difference_ms": 37850.848072562345,
+            "within_50ms": 3
+          },
+          "pronunciation_agreement": 176,
+          "start_frame": {
+            "maximum_absolute_difference_ms": 46242.53968253969,
+            "mean_absolute_difference_ms": 19239.214226041295,
+            "mean_signed_difference_ms": -12397.026852846402,
+            "median_absolute_difference_ms": 17446.893424036283,
+            "over_250ms": 187,
+            "p95_absolute_difference_ms": 36150.71201814055,
+            "within_100ms": 2,
+            "within_50ms": 1
+          }
+        },
+        "A-C": {
+          "end_frame": {
+            "maximum_absolute_difference_ms": 32621.13378684807,
+            "mean_absolute_difference_ms": 12194.43274853801,
+            "mean_signed_difference_ms": -4409.545769184868,
+            "median_absolute_difference_ms": 13769.433106575965,
+            "over_250ms": 162,
+            "p95_absolute_difference_ms": 29060.49886621315,
+            "within_100ms": 23,
+            "within_50ms": 22
+          },
+          "matched_phone_boundaries": 988,
+          "matched_words": 190,
+          "phone_boundary_consistency": {
+            "mean_absolute_difference_ms": 11353.550175805816,
+            "p95_absolute_difference_ms": 29213.60544217687,
+            "within_50ms": 142
+          },
+          "pronunciation_agreement": 173,
+          "start_frame": {
+            "maximum_absolute_difference_ms": 32621.13378684807,
+            "mean_absolute_difference_ms": 12124.665950590765,
+            "mean_signed_difference_ms": -3599.4290488125084,
+            "median_absolute_difference_ms": 13440.0,
+            "over_250ms": 164,
+            "p95_absolute_difference_ms": 29060.49886621315,
+            "within_100ms": 20,
+            "within_50ms": 18
+          }
+        },
+        "B-D": {
+          "end_frame": {
+            "maximum_absolute_difference_ms": 45392.10884353741,
+            "mean_absolute_difference_ms": 10568.990094283326,
+            "mean_signed_difference_ms": 8725.111827187015,
+            "median_absolute_difference_ms": 4404.53514739229,
+            "over_250ms": 159,
+            "p95_absolute_difference_ms": 34618.63038548753,
+            "within_100ms": 25,
+            "within_50ms": 22
+          },
+          "matched_phone_boundaries": 1030,
+          "matched_words": 190,
+          "phone_boundary_consistency": {
+            "mean_absolute_difference_ms": 11057.666468529162,
+            "p95_absolute_difference_ms": 34985.505668934224,
+            "within_50ms": 144
+          },
+          "pronunciation_agreement": 180,
+          "start_frame": {
+            "maximum_absolute_difference_ms": 45392.10884353741,
+            "mean_absolute_difference_ms": 10754.031746031746,
+            "mean_signed_difference_ms": 9178.435612841628,
+            "median_absolute_difference_ms": 4064.943310657596,
+            "over_250ms": 156,
+            "p95_absolute_difference_ms": 34618.63038548753,
+            "within_100ms": 25,
+            "within_50ms": 24
+          }
+        },
+        "C-D": {
+          "end_frame": {
+            "maximum_absolute_difference_ms": 27057.05215419501,
+            "mean_absolute_difference_ms": 942.7454350161119,
+            "mean_signed_difference_ms": 396.37379162191195,
+            "median_absolute_difference_ms": 238.0045351473923,
+            "over_250ms": 92,
+            "p95_absolute_difference_ms": 3536.8344671201808,
+            "within_100ms": 66,
+            "within_50ms": 49
+          },
+          "matched_phone_boundaries": 1032,
+          "matched_words": 190,
+          "phone_boundary_consistency": {
+            "mean_absolute_difference_ms": 900.5101161911793,
+            "p95_absolute_difference_ms": 3533.931972789112,
+            "within_50ms": 290
+          },
+          "pronunciation_agreement": 180,
+          "start_frame": {
+            "maximum_absolute_difference_ms": 27785.57823129252,
+            "mean_absolute_difference_ms": 938.1472729442653,
+            "mean_signed_difference_ms": 380.83780880773367,
+            "median_absolute_difference_ms": 197.36961451247166,
+            "over_250ms": 84,
+            "p95_absolute_difference_ms": 3593.578231292517,
+            "within_100ms": 81,
+            "within_50ms": 63
+          }
+        }
+      },
+      "conditions": {
+        "A": {
+          "complete_frame_accounting": true,
+          "complete_occurrence_coverage": true,
+          "complete_silence_collapse": false,
+          "decoder_metrics": {
+            "backpointer_bytes": 578418456,
+            "frames": 80069,
+            "maximum_active_slots": 1805,
+            "slots_per_frame": 1806,
+            "states": 903,
+            "transition_candidates": 340383990
+          },
+          "elapsed_seconds": 130.13894857699051,
+          "frames": 80069,
+          "internal_sp_frames": 4072,
+          "invalid_intervals": 0,
+          "leading_sp_frames": 0,
+          "lexical_phone_segments": 550,
+          "numerical_verification": {
+            "best": {
+              "builtin_absolute_error": 1.9208528101444244e-09,
+              "builtin_sum_score": -237788.97800662156,
+              "decoder_score": -237788.97800662348,
+              "frames": 80069,
+              "high_precision_absolute_error": 1.9208528101444244e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -237788.97800662156,
+              "numerical_error_bound": 2.1138437865890117e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -237788.97800662348
+            },
+            "identity": "recording-02-A",
+            "raw_path_sha256": "b6bb2f79f43552aaf29d86dc16b176e5b467dbf2c9c15aa733f32370d65defaa",
+            "runner_up": {
+              "builtin_absolute_error": 1.9208528101444244e-09,
+              "builtin_sum_score": -237788.97800662156,
+              "decoder_score": -237788.97800662348,
+              "frames": 80069,
+              "high_precision_absolute_error": 1.9208528101444244e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -237788.97800662156,
+              "numerical_error_bound": 2.1138437865890117e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -237788.97800662348
+            }
+          },
+          "objective_score": -237788.97800662348,
+          "peak_rss_kib": 1127940,
+          "private_alignment_sha256": "d43232208df9d556cc6a8be58892f43b51a977505eba4eb507b896c56224b126",
+          "runner_up_score": -237788.97800662348,
+          "score_margin": 0.0,
+          "silence_fraction": 0.050856136582197856,
+          "total_sp_frames": 4072,
+          "trailing_sp_frames": 0,
+          "word_duration_ms": {
+            "maximum": 21466.84807256236,
+            "median": 146.57596371882087,
+            "minimum": 2.9024943310657596,
+            "over_2000ms": 29,
+            "under_50ms": 81
+          },
+          "word_occurrences": 190
+        },
+        "B": {
+          "complete_frame_accounting": true,
+          "complete_occurrence_coverage": true,
+          "complete_silence_collapse": false,
+          "decoder_metrics": {
+            "backpointer_bytes": 578418456,
+            "frames": 80069,
+            "maximum_active_slots": 1805,
+            "slots_per_frame": 1806,
+            "states": 903,
+            "transition_candidates": 340383990
+          },
+          "elapsed_seconds": 129.9573598499992,
+          "frames": 80069,
+          "internal_sp_frames": 26382,
+          "invalid_intervals": 0,
+          "leading_sp_frames": 0,
+          "lexical_phone_segments": 549,
+          "numerical_verification": {
+            "best": {
+              "builtin_absolute_error": 2.648448571562767e-09,
+              "builtin_sum_score": -226052.4529155461,
+              "decoder_score": -226052.45291554346,
+              "frames": 80069,
+              "high_precision_absolute_error": 2.648448571562767e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -226052.4529155461,
+              "numerical_error_bound": 2.009513898415842e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -226052.45291554346
+            },
+            "identity": "recording-02-B",
+            "raw_path_sha256": "6ea1033d43b8791501bdc97855b137faed62fd4f2d659260b010a2332512f467",
+            "runner_up": {
+              "builtin_absolute_error": 2.648448571562767e-09,
+              "builtin_sum_score": -226052.4529155461,
+              "decoder_score": -226052.45291554346,
+              "frames": 80069,
+              "high_precision_absolute_error": 2.648448571562767e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -226052.4529155461,
+              "numerical_error_bound": 2.009513898415842e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -226052.45291554346
+            }
+          },
+          "objective_score": -226052.45291554346,
+          "peak_rss_kib": 1127940,
+          "private_alignment_sha256": "9c8eb644626443c4fce13d83b0fc5f7ae34b106bc14de53687f530fc1194d200",
+          "runner_up_score": -226052.45291554346,
+          "score_margin": 0.0,
+          "silence_fraction": 0.3298530017859596,
+          "total_sp_frames": 26411,
+          "trailing_sp_frames": 29,
+          "word_duration_ms": {
+            "maximum": 14013.242630385488,
+            "median": 230.7482993197279,
+            "minimum": 2.9024943310657596,
+            "over_2000ms": 22,
+            "under_50ms": 71
+          },
+          "word_occurrences": 190
+        },
+        "C": {
+          "complete_frame_accounting": true,
+          "complete_occurrence_coverage": true,
+          "complete_silence_collapse": false,
+          "decoder_metrics": {
+            "backpointer_bytes": 578418456,
+            "frames": 80069,
+            "maximum_active_slots": 1805,
+            "slots_per_frame": 1806,
+            "states": 903,
+            "transition_candidates": 340383990
+          },
+          "elapsed_seconds": 128.7279644299997,
+          "frames": 80069,
+          "internal_sp_frames": 43849,
+          "invalid_intervals": 0,
+          "leading_sp_frames": 6382,
+          "lexical_phone_segments": 553,
+          "numerical_verification": {
+            "best": {
+              "builtin_absolute_error": 6.402842700481415e-10,
+              "builtin_sum_score": -295742.7902809852,
+              "decoder_score": -295742.7902809858,
+              "frames": 80069,
+              "high_precision_absolute_error": 6.402842700481415e-10,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -295742.7902809852,
+              "numerical_error_bound": 2.629072771534837e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -295742.7902809858
+            },
+            "identity": "recording-02-C",
+            "raw_path_sha256": "6f937f9a3e5d17cd60dbd3c137dd905c037a68d357fd476d1eed31d962f9ba17",
+            "runner_up": {
+              "builtin_absolute_error": 6.402842700481415e-10,
+              "builtin_sum_score": -295742.7902809852,
+              "decoder_score": -295742.7902809858,
+              "frames": 80069,
+              "high_precision_absolute_error": 6.402842700481415e-10,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -295742.7902809852,
+              "numerical_error_bound": 2.629072771534837e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -295742.7902809858
+            }
+          },
+          "objective_score": -295742.7902809858,
+          "peak_rss_kib": 1127940,
+          "private_alignment_sha256": "d7494c3adc30301a9aa8174d776fcee3a1b24558dff7eadb38f9d10f3a062243",
+          "runner_up_score": -295742.7902809858,
+          "score_margin": 0.0,
+          "silence_fraction": 0.7131723888146474,
+          "total_sp_frames": 57103,
+          "trailing_sp_frames": 6872,
+          "word_duration_ms": {
+            "maximum": 1964.9886621315193,
+            "median": 272.83446712018144,
+            "minimum": 2.9024943310657596,
+            "over_2000ms": 0,
+            "under_50ms": 50
+          },
+          "word_occurrences": 190
+        },
+        "D": {
+          "complete_frame_accounting": true,
+          "complete_occurrence_coverage": true,
+          "complete_silence_collapse": false,
+          "decoder_metrics": {
+            "backpointer_bytes": 578418456,
+            "frames": 80069,
+            "maximum_active_slots": 1805,
+            "slots_per_frame": 1806,
+            "states": 903,
+            "transition_candidates": 340383990
+          },
+          "elapsed_seconds": 128.3187646319857,
+          "frames": 80069,
+          "internal_sp_frames": 42870,
+          "invalid_intervals": 0,
+          "leading_sp_frames": 6383,
+          "lexical_phone_segments": 552,
+          "numerical_verification": {
+            "best": {
+              "builtin_absolute_error": 1.367880031466484e-09,
+              "builtin_sum_score": -253774.50461599507,
+              "decoder_score": -253774.50461599644,
+              "frames": 80069,
+              "high_precision_absolute_error": 1.367880031466484e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -253774.50461599507,
+              "numerical_error_bound": 2.255944467208128e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -253774.50461599644
+            },
+            "identity": "recording-02-D",
+            "raw_path_sha256": "8868a907867dcaac8019266b46238bb02ef8e478f6c5e2427840c1ed14bbf1fe",
+            "runner_up": {
+              "builtin_absolute_error": 1.367880031466484e-09,
+              "builtin_sum_score": -253774.50461599507,
+              "decoder_score": -253774.50461599644,
+              "frames": 80069,
+              "high_precision_absolute_error": 1.367880031466484e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -253774.50461599507,
+              "numerical_error_bound": 2.255944467208128e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -253774.50461599644
+            }
+          },
+          "objective_score": -253774.50461599644,
+          "peak_rss_kib": 1127940,
+          "private_alignment_sha256": "2ffaaf867e2563515e55e8f99253cfcc584c154f170996cd13c8e1cebc9a8265",
+          "runner_up_score": -253774.50461599644,
+          "score_margin": 0.0,
+          "silence_fraction": 0.7004708438971388,
+          "total_sp_frames": 56086,
+          "trailing_sp_frames": 6833,
+          "word_duration_ms": {
+            "maximum": 3062.1315192743764,
+            "median": 168.34467120181407,
+            "minimum": 2.9024943310657596,
+            "over_2000ms": 2,
+            "under_50ms": 54
+          },
+          "word_occurrences": 190
+        }
+      },
+      "graph_states": 903,
+      "recording_id": "recording-02",
+      "word_occurrences": 190
+    },
+    {
+      "activity_rms_scale": 0.16812296242166896,
+      "comparisons": {
+        "A-B": {
+          "end_frame": {
+            "maximum_absolute_difference_ms": 69645.3514739229,
+            "mean_absolute_difference_ms": 27467.37885277568,
+            "mean_signed_difference_ms": 25581.1875367431,
+            "median_absolute_difference_ms": 27869.750566893425,
+            "over_250ms": 187,
+            "p95_absolute_difference_ms": 66719.63718820862,
+            "within_100ms": 2,
+            "within_50ms": 1
+          },
+          "matched_phone_boundaries": 1038,
+          "matched_words": 189,
+          "phone_boundary_consistency": {
+            "mean_absolute_difference_ms": 27670.71719117962,
+            "p95_absolute_difference_ms": 66748.66213151928,
+            "within_50ms": 6
+          },
+          "pronunciation_agreement": 177,
+          "start_frame": {
+            "maximum_absolute_difference_ms": 69645.3514739229,
+            "mean_absolute_difference_ms": 27700.19268377545,
+            "mean_signed_difference_ms": 25914.682599671265,
+            "median_absolute_difference_ms": 27945.215419501135,
+            "over_250ms": 185,
+            "p95_absolute_difference_ms": 66719.63718820862,
+            "within_100ms": 3,
+            "within_50ms": 2
+          }
+        },
+        "A-C": {
+          "end_frame": {
+            "maximum_absolute_difference_ms": 81853.24263038549,
+            "mean_absolute_difference_ms": 31210.690470191606,
+            "mean_signed_difference_ms": 30571.466004391175,
+            "median_absolute_difference_ms": 24793.10657596372,
+            "over_250ms": 189,
+            "p95_absolute_difference_ms": 67159.07482993195,
+            "within_100ms": 0,
+            "within_50ms": 0
+          },
+          "matched_phone_boundaries": 1026,
+          "matched_words": 189,
+          "phone_boundary_consistency": {
+            "mean_absolute_difference_ms": 31551.672125640376,
+            "p95_absolute_difference_ms": 69608.34467120182,
+            "within_50ms": 0
+          },
+          "pronunciation_agreement": 174,
+          "start_frame": {
+            "maximum_absolute_difference_ms": 82401.81405895692,
+            "mean_absolute_difference_ms": 32021.822457378017,
+            "mean_signed_difference_ms": 31515.314160937738,
+            "median_absolute_difference_ms": 25983.12925170068,
+            "over_250ms": 189,
+            "p95_absolute_difference_ms": 69417.21541950112,
+            "within_100ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "B-D": {
+          "end_frame": {
+            "maximum_absolute_difference_ms": 36580.136054421775,
+            "mean_absolute_difference_ms": 7533.969213787809,
+            "mean_signed_difference_ms": 3229.0019076413637,
+            "median_absolute_difference_ms": 4588.843537414966,
+            "over_250ms": 138,
+            "p95_absolute_difference_ms": 29894.5306122449,
+            "within_100ms": 42,
+            "within_50ms": 38
+          },
+          "matched_phone_boundaries": 1076,
+          "matched_words": 189,
+          "phone_boundary_consistency": {
+            "mean_absolute_difference_ms": 6976.261116590378,
+            "p95_absolute_difference_ms": 29486.439909297056,
+            "within_50ms": 259
+          },
+          "pronunciation_agreement": 182,
+          "start_frame": {
+            "maximum_absolute_difference_ms": 36884.897959183676,
+            "mean_absolute_difference_ms": 7592.756241826538,
+            "mean_signed_difference_ms": 3830.2635904449967,
+            "median_absolute_difference_ms": 4609.160997732427,
+            "over_250ms": 136,
+            "p95_absolute_difference_ms": 30213.224489795917,
+            "within_100ms": 47,
+            "within_50ms": 44
+          }
+        },
+        "C-D": {
+          "end_frame": {
+            "maximum_absolute_difference_ms": 15539.954648526076,
+            "mean_absolute_difference_ms": 3088.7761100913035,
+            "mean_signed_difference_ms": -1761.2765600067187,
+            "median_absolute_difference_ms": 322.17687074829934,
+            "over_250ms": 97,
+            "p95_absolute_difference_ms": 14708.09977324263,
+            "within_100ms": 72,
+            "within_50ms": 52
+          },
+          "matched_phone_boundaries": 1044,
+          "matched_words": 189,
+          "phone_boundary_consistency": {
+            "mean_absolute_difference_ms": 3009.630845952685,
+            "p95_absolute_difference_ms": 14653.823129251701,
+            "within_50ms": 333
+          },
+          "pronunciation_agreement": 177,
+          "start_frame": {
+            "maximum_absolute_difference_ms": 15418.049886621315,
+            "mean_absolute_difference_ms": 3081.9882662059536,
+            "mean_signed_difference_ms": -1770.3679708214859,
+            "median_absolute_difference_ms": 322.17687074829934,
+            "over_250ms": 98,
+            "p95_absolute_difference_ms": 14533.950113378683,
+            "within_100ms": 78,
+            "within_50ms": 64
+          }
+        }
+      },
+      "conditions": {
+        "A": {
+          "complete_frame_accounting": true,
+          "complete_occurrence_coverage": true,
+          "complete_silence_collapse": false,
+          "decoder_metrics": {
+            "backpointer_bytes": 653933072,
+            "frames": 94718,
+            "maximum_active_slots": 1725,
+            "slots_per_frame": 1726,
+            "states": 863,
+            "transition_candidates": 388150327
+          },
+          "elapsed_seconds": 146.41007720702328,
+          "frames": 94718,
+          "internal_sp_frames": 1206,
+          "invalid_intervals": 0,
+          "leading_sp_frames": 0,
+          "lexical_phone_segments": 555,
+          "numerical_verification": {
+            "best": {
+              "builtin_absolute_error": 2.9685907065868378e-09,
+              "builtin_sum_score": -292319.05853319005,
+              "decoder_score": -292319.058533193,
+              "frames": 94718,
+              "high_precision_absolute_error": 2.9685907065868378e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -292319.05853319005,
+              "numerical_error_bound": 3.0740557703112035e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -292319.058533193
+            },
+            "identity": "recording-03-A",
+            "raw_path_sha256": "d3c68257a9b426e3555a163c1ab7bb6ccf3e6b7d46678d1eb5a8bff8de494a0e",
+            "runner_up": {
+              "builtin_absolute_error": 2.9685907065868378e-09,
+              "builtin_sum_score": -292319.05853319005,
+              "decoder_score": -292319.058533193,
+              "frames": 94718,
+              "high_precision_absolute_error": 2.9685907065868378e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -292319.05853319005,
+              "numerical_error_bound": 3.0740557703112035e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -292319.058533193
+            }
+          },
+          "objective_score": -292319.058533193,
+          "peak_rss_kib": 1127940,
+          "private_alignment_sha256": "6cdf21c4414c012b556de2fe97f822815bcd69283a9fe7c3eb9640b66258391e",
+          "runner_up_score": -292319.058533193,
+          "score_margin": 0.0,
+          "silence_fraction": 0.020365717181528326,
+          "total_sp_frames": 1929,
+          "trailing_sp_frames": 723,
+          "word_duration_ms": {
+            "maximum": 35979.31972789116,
+            "median": 287.3469387755102,
+            "minimum": 2.9024943310657596,
+            "over_2000ms": 33,
+            "under_50ms": 62
+          },
+          "word_occurrences": 189
+        },
+        "B": {
+          "complete_frame_accounting": true,
+          "complete_occurrence_coverage": true,
+          "complete_silence_collapse": false,
+          "decoder_metrics": {
+            "backpointer_bytes": 653933072,
+            "frames": 94718,
+            "maximum_active_slots": 1725,
+            "slots_per_frame": 1726,
+            "states": 863,
+            "transition_candidates": 388150327
+          },
+          "elapsed_seconds": 146.58379923703615,
+          "frames": 94718,
+          "internal_sp_frames": 20307,
+          "invalid_intervals": 0,
+          "leading_sp_frames": 0,
+          "lexical_phone_segments": 555,
+          "numerical_verification": {
+            "best": {
+              "builtin_absolute_error": 1.5133991837501526e-09,
+              "builtin_sum_score": -284518.8457793214,
+              "decoder_score": -284518.8457793199,
+              "frames": 94718,
+              "high_precision_absolute_error": 1.5133991837501526e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -284518.8457793214,
+              "numerical_error_bound": 2.992031077560339e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -284518.8457793199
+            },
+            "identity": "recording-03-B",
+            "raw_path_sha256": "dead34b4c7d6caea41efc29a8068bac0b01939ff0d366e73f6dbd315cdcfac60",
+            "runner_up": {
+              "builtin_absolute_error": 1.5133991837501526e-09,
+              "builtin_sum_score": -284518.8458476991,
+              "decoder_score": -284518.8458476976,
+              "frames": 94718,
+              "high_precision_absolute_error": 1.5133991837501526e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -284518.8458476991,
+              "numerical_error_bound": 2.9920310782793783e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -284518.8458476976
+            }
+          },
+          "objective_score": -284518.8457793199,
+          "peak_rss_kib": 1127940,
+          "private_alignment_sha256": "d6f2daaedf568ad5584b60aa0189edef3527060076518b4b826ea21c5d473b66",
+          "runner_up_score": -284518.8458476976,
+          "score_margin": 6.837770342826843e-05,
+          "silence_fraction": 0.2496357608902215,
+          "total_sp_frames": 23645,
+          "trailing_sp_frames": 3338,
+          "word_duration_ms": {
+            "maximum": 13717.18820861678,
+            "median": 391.8367346938776,
+            "minimum": 2.9024943310657596,
+            "over_2000ms": 33,
+            "under_50ms": 42
+          },
+          "word_occurrences": 189
+        },
+        "C": {
+          "complete_frame_accounting": true,
+          "complete_occurrence_coverage": true,
+          "complete_silence_collapse": false,
+          "decoder_metrics": {
+            "backpointer_bytes": 653933072,
+            "frames": 94718,
+            "maximum_active_slots": 1725,
+            "slots_per_frame": 1726,
+            "states": 863,
+            "transition_candidates": 388150327
+          },
+          "elapsed_seconds": 145.99730727699352,
+          "frames": 94718,
+          "internal_sp_frames": 49312,
+          "invalid_intervals": 0,
+          "leading_sp_frames": 10512,
+          "lexical_phone_segments": 557,
+          "numerical_verification": {
+            "best": {
+              "builtin_absolute_error": 2.9103830456733704e-09,
+              "builtin_sum_score": -345994.40233527933,
+              "decoder_score": -345994.40233528224,
+              "frames": 94718,
+              "high_precision_absolute_error": 2.9103830456733704e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -345994.40233527933,
+              "numerical_error_bound": 3.6384895521307825e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -345994.40233528224
+            },
+            "identity": "recording-03-C",
+            "raw_path_sha256": "8632a448fba56b70b20de365f419a8ca22a6a3e0e17bcff67c29a1d516ff8763",
+            "runner_up": {
+              "builtin_absolute_error": 2.9103830456733704e-09,
+              "builtin_sum_score": -345994.40233527933,
+              "decoder_score": -345994.40233528224,
+              "frames": 94718,
+              "high_precision_absolute_error": 2.9103830456733704e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -345994.40233527933,
+              "numerical_error_bound": 3.6384895521307825e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -345994.40233528224
+            }
+          },
+          "objective_score": -345994.40233528224,
+          "peak_rss_kib": 1127940,
+          "private_alignment_sha256": "c5c47d77de5813bb2556dadd5c33dab0e3dff3532e4d4346871ae20207544040",
+          "runner_up_score": -345994.40233528224,
+          "score_margin": 0.0,
+          "silence_fraction": 0.6692392153550539,
+          "total_sp_frames": 63389,
+          "trailing_sp_frames": 3565,
+          "word_duration_ms": {
+            "maximum": 5021.315192743765,
+            "median": 333.78684807256235,
+            "minimum": 2.9024943310657596,
+            "over_2000ms": 7,
+            "under_50ms": 33
+          },
+          "word_occurrences": 189
+        },
+        "D": {
+          "complete_frame_accounting": true,
+          "complete_occurrence_coverage": true,
+          "complete_silence_collapse": false,
+          "decoder_metrics": {
+            "backpointer_bytes": 653933072,
+            "frames": 94718,
+            "maximum_active_slots": 1725,
+            "slots_per_frame": 1726,
+            "states": 863,
+            "transition_candidates": 388150327
+          },
+          "elapsed_seconds": 146.24339736800175,
+          "frames": 94718,
+          "internal_sp_frames": 48720,
+          "invalid_intervals": 0,
+          "leading_sp_frames": 10512,
+          "lexical_phone_segments": 555,
+          "numerical_verification": {
+            "best": {
+              "builtin_absolute_error": 5.529727786779404e-09,
+              "builtin_sum_score": -309319.09517587227,
+              "decoder_score": -309319.09517586674,
+              "frames": 94718,
+              "high_precision_absolute_error": 5.529727786779404e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -309319.09517587227,
+              "numerical_error_bound": 3.252823045816331e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -309319.09517586674
+            },
+            "identity": "recording-03-D",
+            "raw_path_sha256": "80c670703181d877bc3920086798c013d109a94c388bc53060859869aacc48ec",
+            "runner_up": {
+              "builtin_absolute_error": 5.529727786779404e-09,
+              "builtin_sum_score": -309319.09591646,
+              "decoder_score": -309319.09591645445,
+              "frames": 94718,
+              "high_precision_absolute_error": 5.529727786779404e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -309319.09591646,
+              "numerical_error_bound": 3.252823053604129e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -309319.09591645445
+            }
+          },
+          "objective_score": -309319.09517586674,
+          "peak_rss_kib": 1127940,
+          "private_alignment_sha256": "621337334bebcc69c5c8fdc8af7e517ff2059a6545e796ddbf0d5f6496abce80",
+          "runner_up_score": -309319.09591645445,
+          "score_margin": 0.0007405877113342285,
+          "silence_fraction": 0.662989083384362,
+          "total_sp_frames": 62797,
+          "trailing_sp_frames": 3565,
+          "word_duration_ms": {
+            "maximum": 5035.827664399093,
+            "median": 269.9319727891156,
+            "minimum": 2.9024943310657596,
+            "over_2000ms": 8,
+            "under_50ms": 42
+          },
+          "word_occurrences": 189
+        }
+      },
+      "graph_states": 863,
+      "recording_id": "recording-03",
+      "word_occurrences": 189
+    },
+    {
+      "activity_rms_scale": 0.12053754369986534,
+      "comparisons": {
+        "A-B": {
+          "end_frame": {
+            "maximum_absolute_difference_ms": 25695.78231292517,
+            "mean_absolute_difference_ms": 6615.854773939372,
+            "mean_signed_difference_ms": -2226.1482917189223,
+            "median_absolute_difference_ms": 5030.022675736961,
+            "over_250ms": 151,
+            "p95_absolute_difference_ms": 19309.714285714283,
+            "within_100ms": 20,
+            "within_50ms": 13
+          },
+          "matched_phone_boundaries": 1052,
+          "matched_words": 179,
+          "phone_boundary_consistency": {
+            "mean_absolute_difference_ms": 6595.369321366064,
+            "p95_absolute_difference_ms": 19354.12244897959,
+            "within_50ms": 90
+          },
+          "pronunciation_agreement": 166,
+          "start_frame": {
+            "maximum_absolute_difference_ms": 25695.78231292517,
+            "mean_absolute_difference_ms": 6643.5987281318485,
+            "mean_signed_difference_ms": -1716.4281280482398,
+            "median_absolute_difference_ms": 5064.852607709751,
+            "over_250ms": 152,
+            "p95_absolute_difference_ms": 18847.056689342397,
+            "within_100ms": 20,
+            "within_50ms": 15
+          }
+        },
+        "A-C": {
+          "end_frame": {
+            "maximum_absolute_difference_ms": 25332.970521541953,
+            "mean_absolute_difference_ms": 6514.364762664843,
+            "mean_signed_difference_ms": -2787.886342618984,
+            "median_absolute_difference_ms": 5334.7845804988665,
+            "over_250ms": 141,
+            "p95_absolute_difference_ms": 18745.17913832199,
+            "within_100ms": 35,
+            "within_50ms": 33
+          },
+          "matched_phone_boundaries": 1108,
+          "matched_words": 179,
+          "phone_boundary_consistency": {
+            "mean_absolute_difference_ms": 6311.798750787921,
+            "p95_absolute_difference_ms": 19151.383219954565,
+            "within_50ms": 246
+          },
+          "pronunciation_agreement": 174,
+          "start_frame": {
+            "maximum_absolute_difference_ms": 25332.970521541953,
+            "mean_absolute_difference_ms": 6383.23363609876,
+            "mean_signed_difference_ms": -2223.4565930655317,
+            "median_absolute_difference_ms": 5596.009070294785,
+            "over_250ms": 140,
+            "p95_absolute_difference_ms": 18554.775510204083,
+            "within_100ms": 37,
+            "within_50ms": 35
+          }
+        },
+        "B-D": {
+          "end_frame": {
+            "maximum_absolute_difference_ms": 10512.834467120183,
+            "mean_absolute_difference_ms": 396.8796159059527,
+            "mean_signed_difference_ms": -81.43199179112987,
+            "median_absolute_difference_ms": 0.0,
+            "over_250ms": 25,
+            "p95_absolute_difference_ms": 2415.7460317460313,
+            "within_100ms": 144,
+            "within_50ms": 132
+          },
+          "matched_phone_boundaries": 1126,
+          "matched_words": 179,
+          "phone_boundary_consistency": {
+            "mean_absolute_difference_ms": 342.45051010339,
+            "p95_absolute_difference_ms": 2105.0340136054424,
+            "within_50ms": 928
+          },
+          "pronunciation_agreement": 177,
+          "start_frame": {
+            "maximum_absolute_difference_ms": 10448.979591836736,
+            "mean_absolute_difference_ms": 385.69122993704,
+            "mean_signed_difference_ms": -28.700642268080426,
+            "median_absolute_difference_ms": 0.0,
+            "over_250ms": 24,
+            "p95_absolute_difference_ms": 2366.113378684807,
+            "within_100ms": 150,
+            "within_50ms": 146
+          }
+        },
+        "C-D": {
+          "end_frame": {
+            "maximum_absolute_difference_ms": 24743.764172335603,
+            "mean_absolute_difference_ms": 929.2684224527801,
+            "mean_signed_difference_ms": 480.3060591089323,
+            "median_absolute_difference_ms": 107.39229024943312,
+            "over_250ms": 66,
+            "p95_absolute_difference_ms": 2378.5941043083894,
+            "within_100ms": 88,
+            "within_50ms": 77
+          },
+          "matched_phone_boundaries": 1044,
+          "matched_words": 179,
+          "phone_boundary_consistency": {
+            "mean_absolute_difference_ms": 772.0301300596867,
+            "p95_absolute_difference_ms": 2286.0045351473877,
+            "within_50ms": 427
+          },
+          "pronunciation_agreement": 165,
+          "start_frame": {
+            "maximum_absolute_difference_ms": 24743.764172335603,
+            "mean_absolute_difference_ms": 930.5980567273464,
+            "mean_signed_difference_ms": 478.32782274921135,
+            "median_absolute_difference_ms": 107.39229024943312,
+            "over_250ms": 66,
+            "p95_absolute_difference_ms": 2674.648526077096,
+            "within_100ms": 85,
+            "within_50ms": 73
+          }
+        }
+      },
+      "conditions": {
+        "A": {
+          "complete_frame_accounting": true,
+          "complete_occurrence_coverage": true,
+          "complete_silence_collapse": false,
+          "decoder_metrics": {
+            "backpointer_bytes": 435495960,
+            "frames": 63669,
+            "maximum_active_slots": 1709,
+            "slots_per_frame": 1710,
+            "states": 855,
+            "transition_candidates": 254183958
+          },
+          "elapsed_seconds": 98.2698873130139,
+          "frames": 63669,
+          "internal_sp_frames": 2281,
+          "invalid_intervals": 0,
+          "leading_sp_frames": 15,
+          "lexical_phone_segments": 568,
+          "numerical_verification": {
+            "best": {
+              "builtin_absolute_error": 6.111804395914078e-10,
+              "builtin_sum_score": -198582.98414876574,
+              "decoder_score": -198582.98414876513,
+              "frames": 63669,
+              "high_precision_absolute_error": 6.111804395914078e-10,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -198582.98414876574,
+              "numerical_error_bound": 1.4037555254723375e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -198582.98414876513
+            },
+            "identity": "recording-04-A",
+            "raw_path_sha256": "8a8a01da5f7ce8e74d3c8d318a8a678bc336146888a031b952bc68687311ce66",
+            "runner_up": {
+              "builtin_absolute_error": 6.111804395914078e-10,
+              "builtin_sum_score": -198582.98414876574,
+              "decoder_score": -198582.98414876513,
+              "frames": 63669,
+              "high_precision_absolute_error": 6.111804395914078e-10,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -198582.98414876574,
+              "numerical_error_bound": 1.4037555254723375e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -198582.98414876513
+            }
+          },
+          "objective_score": -198582.98414876513,
+          "peak_rss_kib": 1127940,
+          "private_alignment_sha256": "2899233e1556bdf8a7acfef9b21ce73f509feeedbc06089f3c0469afe38c56f8",
+          "runner_up_score": -198582.98414876513,
+          "score_margin": 0.0,
+          "silence_fraction": 0.04473134492453156,
+          "total_sp_frames": 2848,
+          "trailing_sp_frames": 552,
+          "word_duration_ms": {
+            "maximum": 13432.743764172337,
+            "median": 269.9319727891156,
+            "minimum": 2.9024943310657596,
+            "over_2000ms": 22,
+            "under_50ms": 49
+          },
+          "word_occurrences": 179
+        },
+        "B": {
+          "complete_frame_accounting": true,
+          "complete_occurrence_coverage": true,
+          "complete_silence_collapse": false,
+          "decoder_metrics": {
+            "backpointer_bytes": 435495960,
+            "frames": 63669,
+            "maximum_active_slots": 1709,
+            "slots_per_frame": 1710,
+            "states": 855,
+            "transition_candidates": 254183958
+          },
+          "elapsed_seconds": 98.55728294700384,
+          "frames": 63669,
+          "internal_sp_frames": 31619,
+          "invalid_intervals": 0,
+          "leading_sp_frames": 933,
+          "lexical_phone_segments": 567,
+          "numerical_verification": {
+            "best": {
+              "builtin_absolute_error": 6.693881005048752e-10,
+              "builtin_sum_score": -156961.9949688353,
+              "decoder_score": -156961.99496883596,
+              "frames": 63669,
+              "high_precision_absolute_error": 6.693881005048752e-10,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -156961.9949688353,
+              "numerical_error_bound": 1.1095547351732065e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -156961.99496883596
+            },
+            "identity": "recording-04-B",
+            "raw_path_sha256": "0db571fe755a5c903fa72875719742a26f39e4edb7a80cf4459cc484a6de6588",
+            "runner_up": {
+              "builtin_absolute_error": 6.693881005048752e-10,
+              "builtin_sum_score": -156961.9949688353,
+              "decoder_score": -156961.99496883596,
+              "frames": 63669,
+              "high_precision_absolute_error": 6.693881005048752e-10,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -156961.9949688353,
+              "numerical_error_bound": 1.1095547351732065e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -156961.99496883596
+            }
+          },
+          "objective_score": -156961.99496883596,
+          "peak_rss_kib": 1127940,
+          "private_alignment_sha256": "1ffab0761ad08c23e8609fd4b34be115b3efe2630191598297998dcf6d1badff",
+          "runner_up_score": -156961.99496883596,
+          "score_margin": 0.0,
+          "silence_fraction": 0.538456705775181,
+          "total_sp_frames": 34283,
+          "trailing_sp_frames": 1731,
+          "word_duration_ms": {
+            "maximum": 3329.1609977324265,
+            "median": 365.7142857142857,
+            "minimum": 2.9024943310657596,
+            "over_2000ms": 3,
+            "under_50ms": 26
+          },
+          "word_occurrences": 179
+        },
+        "C": {
+          "complete_frame_accounting": true,
+          "complete_occurrence_coverage": true,
+          "complete_silence_collapse": false,
+          "decoder_metrics": {
+            "backpointer_bytes": 435495960,
+            "frames": 63669,
+            "maximum_active_slots": 1709,
+            "slots_per_frame": 1710,
+            "states": 855,
+            "transition_candidates": 254183958
+          },
+          "elapsed_seconds": 97.24137632502243,
+          "frames": 63669,
+          "internal_sp_frames": 33528,
+          "invalid_intervals": 0,
+          "leading_sp_frames": 131,
+          "lexical_phone_segments": 568,
+          "numerical_verification": {
+            "best": {
+              "builtin_absolute_error": 2.8230715543031693e-09,
+              "builtin_sum_score": -226171.98757579006,
+              "decoder_score": -226171.98757579288,
+              "frames": 63669,
+              "high_precision_absolute_error": 2.8230715543031693e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -226171.98757579006,
+              "numerical_error_bound": 1.5987702709582484e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -226171.98757579288
+            },
+            "identity": "recording-04-C",
+            "raw_path_sha256": "eb0e52324d0dcd598b0ed2adef727bd29a624ef35db2918dfa26f168a33d050d",
+            "runner_up": {
+              "builtin_absolute_error": 2.8230715543031693e-09,
+              "builtin_sum_score": -226171.98757579006,
+              "decoder_score": -226171.98757579288,
+              "frames": 63669,
+              "high_precision_absolute_error": 2.8230715543031693e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -226171.98757579006,
+              "numerical_error_bound": 1.5987702709582484e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -226171.98757579288
+            }
+          },
+          "objective_score": -226171.98757579288,
+          "peak_rss_kib": 1127940,
+          "private_alignment_sha256": "3af9c362ea927e8604e049344bda226f7dd800d8e16885ec44a7b325abcb0251",
+          "runner_up_score": -226171.98757579288,
+          "score_margin": 0.0,
+          "silence_fraction": 0.5914495280277686,
+          "total_sp_frames": 37657,
+          "trailing_sp_frames": 3998,
+          "word_duration_ms": {
+            "maximum": 2130.430839002268,
+            "median": 319.27437641723355,
+            "minimum": 2.9024943310657596,
+            "over_2000ms": 1,
+            "under_50ms": 20
+          },
+          "word_occurrences": 179
+        },
+        "D": {
+          "complete_frame_accounting": true,
+          "complete_occurrence_coverage": true,
+          "complete_silence_collapse": false,
+          "decoder_metrics": {
+            "backpointer_bytes": 435495960,
+            "frames": 63669,
+            "maximum_active_slots": 1709,
+            "slots_per_frame": 1710,
+            "states": 855,
+            "transition_candidates": 254183958
+          },
+          "elapsed_seconds": 98.6811317030224,
+          "frames": 63669,
+          "internal_sp_frames": 33404,
+          "invalid_intervals": 0,
+          "leading_sp_frames": 133,
+          "lexical_phone_segments": 567,
+          "numerical_verification": {
+            "best": {
+              "builtin_absolute_error": 2.3283064365386963e-09,
+              "builtin_sum_score": -162880.07260575882,
+              "decoder_score": -162880.0726057565,
+              "frames": 63669,
+              "high_precision_absolute_error": 2.3283064365386963e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -162880.07260575882,
+              "numerical_error_bound": 1.1513870691023115e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -162880.0726057565
+            },
+            "identity": "recording-04-D",
+            "raw_path_sha256": "703f703549c1df01ac3cd749984eade8550965678f9f3328bdb4e90a47cc1428",
+            "runner_up": {
+              "builtin_absolute_error": 2.3283064365386963e-09,
+              "builtin_sum_score": -162880.07260575882,
+              "decoder_score": -162880.0726057565,
+              "frames": 63669,
+              "high_precision_absolute_error": 2.3283064365386963e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -162880.07260575882,
+              "numerical_error_bound": 1.1513870691023115e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -162880.0726057565
+            }
+          },
+          "objective_score": -162880.0726057565,
+          "peak_rss_kib": 1127940,
+          "private_alignment_sha256": "f4cde4c439632066ef719ac98d62edbd2e0e89fd5089edd365a1d569d7cca351",
+          "runner_up_score": -162880.0726057565,
+          "score_margin": 0.0,
+          "silence_fraction": 0.5895333678870408,
+          "total_sp_frames": 37535,
+          "trailing_sp_frames": 3998,
+          "word_duration_ms": {
+            "maximum": 2824.126984126984,
+            "median": 330.8843537414966,
+            "minimum": 2.9024943310657596,
+            "over_2000ms": 1,
+            "under_50ms": 24
+          },
+          "word_occurrences": 179
+        }
+      },
+      "graph_states": 855,
+      "recording_id": "recording-04",
+      "word_occurrences": 179
+    },
+    {
+      "activity_rms_scale": 0.13564204056032875,
+      "comparisons": {
+        "A-B": {
+          "end_frame": {
+            "maximum_absolute_difference_ms": 27007.709750566893,
+            "mean_absolute_difference_ms": 5877.935688331558,
+            "mean_signed_difference_ms": -5366.991776630331,
+            "median_absolute_difference_ms": 976.6893424036282,
+            "over_250ms": 102,
+            "p95_absolute_difference_ms": 23628.480725623584,
+            "within_100ms": 51,
+            "within_50ms": 41
+          },
+          "matched_phone_boundaries": 964,
+          "matched_words": 166,
+          "phone_boundary_consistency": {
+            "mean_absolute_difference_ms": 5714.291736058186,
+            "p95_absolute_difference_ms": 23391.201814058957,
+            "within_50ms": 274
+          },
+          "pronunciation_agreement": 149,
+          "start_frame": {
+            "maximum_absolute_difference_ms": 27007.709750566893,
+            "mean_absolute_difference_ms": 5726.2016774581325,
+            "mean_signed_difference_ms": -5130.490943365298,
+            "median_absolute_difference_ms": 978.140589569161,
+            "over_250ms": 101,
+            "p95_absolute_difference_ms": 23628.480725623584,
+            "within_100ms": 50,
+            "within_50ms": 44
+          }
+        },
+        "A-C": {
+          "end_frame": {
+            "maximum_absolute_difference_ms": 28438.639455782315,
+            "mean_absolute_difference_ms": 3136.1975794333794,
+            "mean_signed_difference_ms": -2480.05901155643,
+            "median_absolute_difference_ms": 68.20861678004535,
+            "over_250ms": 75,
+            "p95_absolute_difference_ms": 24358.45804988662,
+            "within_100ms": 85,
+            "within_50ms": 81
+          },
+          "matched_phone_boundaries": 1012,
+          "matched_words": 166,
+          "phone_boundary_consistency": {
+            "mean_absolute_difference_ms": 2852.222670359316,
+            "p95_absolute_difference_ms": 24479.637188208617,
+            "within_50ms": 559
+          },
+          "pronunciation_agreement": 156,
+          "start_frame": {
+            "maximum_absolute_difference_ms": 28438.639455782315,
+            "mean_absolute_difference_ms": 2861.4048028850098,
+            "mean_signed_difference_ms": -1989.8871677184932,
+            "median_absolute_difference_ms": 74.01360544217687,
+            "over_250ms": 74,
+            "p95_absolute_difference_ms": 24273.560090702947,
+            "within_100ms": 85,
+            "within_50ms": 80
+          }
+        },
+        "B-D": {
+          "end_frame": {
+            "maximum_absolute_difference_ms": 27155.736961451246,
+            "mean_absolute_difference_ms": 6202.123323224872,
+            "mean_signed_difference_ms": 3283.4029997541197,
+            "median_absolute_difference_ms": 1470.1133786848072,
+            "over_250ms": 97,
+            "p95_absolute_difference_ms": 23931.06575963719,
+            "within_100ms": 66,
+            "within_50ms": 59
+          },
+          "matched_phone_boundaries": 998,
+          "matched_words": 166,
+          "phone_boundary_consistency": {
+            "mean_absolute_difference_ms": 5689.12446207608,
+            "p95_absolute_difference_ms": 23931.06575963719,
+            "within_50ms": 419
+          },
+          "pronunciation_agreement": 155,
+          "start_frame": {
+            "maximum_absolute_difference_ms": 27158.639455782315,
+            "mean_absolute_difference_ms": 6175.686145944322,
+            "mean_signed_difference_ms": 3536.7243122148457,
+            "median_absolute_difference_ms": 1597.8231292517007,
+            "over_250ms": 96,
+            "p95_absolute_difference_ms": 23611.791383219956,
+            "within_100ms": 65,
+            "within_50ms": 60
+          }
+        },
+        "C-D": {
+          "end_frame": {
+            "maximum_absolute_difference_ms": 25846.712018140588,
+            "mean_absolute_difference_ms": 754.4911619266179,
+            "mean_signed_difference_ms": 396.47023468021746,
+            "median_absolute_difference_ms": 108.843537414966,
+            "over_250ms": 66,
+            "p95_absolute_difference_ms": 3227.573696145125,
+            "within_100ms": 82,
+            "within_50ms": 71
+          },
+          "matched_phone_boundaries": 966,
+          "matched_words": 166,
+          "phone_boundary_consistency": {
+            "mean_absolute_difference_ms": 817.1242658554104,
+            "p95_absolute_difference_ms": 2796.5532879818593,
+            "within_50ms": 443
+          },
+          "pronunciation_agreement": 146,
+          "start_frame": {
+            "maximum_absolute_difference_ms": 27881.36054421769,
+            "mean_absolute_difference_ms": 755.1206185285358,
+            "mean_signed_difference_ms": 396.12053656804085,
+            "median_absolute_difference_ms": 94.3310657596372,
+            "over_250ms": 65,
+            "p95_absolute_difference_ms": 3189.115646258503,
+            "within_100ms": 85,
+            "within_50ms": 74
+          }
+        }
+      },
+      "conditions": {
+        "A": {
+          "complete_frame_accounting": true,
+          "complete_occurrence_coverage": true,
+          "complete_silence_collapse": false,
+          "decoder_metrics": {
+            "backpointer_bytes": 358313032,
+            "frames": 51541,
+            "maximum_active_slots": 1737,
+            "slots_per_frame": 1738,
+            "states": 869,
+            "transition_candidates": 212691579
+          },
+          "elapsed_seconds": 79.66955539002083,
+          "frames": 51541,
+          "internal_sp_frames": 1237,
+          "invalid_intervals": 0,
+          "leading_sp_frames": 41,
+          "lexical_phone_segments": 536,
+          "numerical_verification": {
+            "best": {
+              "builtin_absolute_error": 9.022187441587448e-10,
+              "builtin_sum_score": -151624.73690285705,
+              "decoder_score": -151624.73690285796,
+              "frames": 51541,
+              "high_precision_absolute_error": 9.022187441587448e-10,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -151624.73690285705,
+              "numerical_error_bound": 8.676685179251874e-07,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -151624.73690285796
+            },
+            "identity": "recording-05-A",
+            "raw_path_sha256": "49348667362ac15bf667d0ce57b0af6cb7ab4175e35e2f8d017ddcbbb6ce62ff",
+            "runner_up": {
+              "builtin_absolute_error": 9.022187441587448e-10,
+              "builtin_sum_score": -151624.73690285705,
+              "decoder_score": -151624.73690285796,
+              "frames": 51541,
+              "high_precision_absolute_error": 9.022187441587448e-10,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -151624.73690285705,
+              "numerical_error_bound": 8.676685179251874e-07,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -151624.73690285796
+            }
+          },
+          "objective_score": -151624.73690285796,
+          "peak_rss_kib": 1127940,
+          "private_alignment_sha256": "3d23d8f6f95e0838e98e4b6ce9ae7bb91148d83d1ab7260d7dc4ac83564922a7",
+          "runner_up_score": -151624.73690285796,
+          "score_margin": 0.0,
+          "silence_fraction": 0.024795793640014746,
+          "total_sp_frames": 1278,
+          "trailing_sp_frames": 0,
+          "word_duration_ms": {
+            "maximum": 26238.548752834467,
+            "median": 336.68934240362813,
+            "minimum": 2.9024943310657596,
+            "over_2000ms": 12,
+            "under_50ms": 41
+          },
+          "word_occurrences": 166
+        },
+        "B": {
+          "complete_frame_accounting": true,
+          "complete_occurrence_coverage": true,
+          "complete_silence_collapse": false,
+          "decoder_metrics": {
+            "backpointer_bytes": 358313032,
+            "frames": 51541,
+            "maximum_active_slots": 1737,
+            "slots_per_frame": 1738,
+            "states": 869,
+            "transition_candidates": 212691579
+          },
+          "elapsed_seconds": 81.17992389999563,
+          "frames": 51541,
+          "internal_sp_frames": 14804,
+          "invalid_intervals": 0,
+          "leading_sp_frames": 0,
+          "lexical_phone_segments": 533,
+          "numerical_verification": {
+            "best": {
+              "builtin_absolute_error": 5.820766091346741e-11,
+              "builtin_sum_score": -146125.89294532436,
+              "decoder_score": -146125.8929453243,
+              "frames": 51541,
+              "high_precision_absolute_error": 5.820766091346741e-11,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -146125.89294532436,
+              "numerical_error_bound": 8.362036408243858e-07,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -146125.8929453243
+            },
+            "identity": "recording-05-B",
+            "raw_path_sha256": "0a7c43c1f9c5a7be6af09e08b5eba9d0c8adf2cc3b190c60978aac1c39b1e96f",
+            "runner_up": {
+              "builtin_absolute_error": 5.820766091346741e-11,
+              "builtin_sum_score": -146125.89294532436,
+              "decoder_score": -146125.8929453243,
+              "frames": 51541,
+              "high_precision_absolute_error": 5.820766091346741e-11,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -146125.89294532436,
+              "numerical_error_bound": 8.362036408243858e-07,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -146125.8929453243
+            }
+          },
+          "objective_score": -146125.8929453243,
+          "peak_rss_kib": 1127940,
+          "private_alignment_sha256": "b8bced6ce99a7e6bea3f4c33677791110f2b8e4e468e2a1d6cbefea2cbcd715e",
+          "runner_up_score": -146125.8929453243,
+          "score_margin": 0.0,
+          "silence_fraction": 0.2872276440115636,
+          "total_sp_frames": 14804,
+          "trailing_sp_frames": 0,
+          "word_duration_ms": {
+            "maximum": 11665.124716553288,
+            "median": 288.79818594104313,
+            "minimum": 2.9024943310657596,
+            "over_2000ms": 8,
+            "under_50ms": 62
+          },
+          "word_occurrences": 166
+        },
+        "C": {
+          "complete_frame_accounting": true,
+          "complete_occurrence_coverage": true,
+          "complete_silence_collapse": false,
+          "decoder_metrics": {
+            "backpointer_bytes": 358313032,
+            "frames": 51541,
+            "maximum_active_slots": 1737,
+            "slots_per_frame": 1738,
+            "states": 869,
+            "transition_candidates": 212691579
+          },
+          "elapsed_seconds": 81.75875127298059,
+          "frames": 51541,
+          "internal_sp_frames": 20996,
+          "invalid_intervals": 0,
+          "leading_sp_frames": 47,
+          "lexical_phone_segments": 536,
+          "numerical_verification": {
+            "best": {
+              "builtin_absolute_error": 2.066371962428093e-09,
+              "builtin_sum_score": -183437.03257613102,
+              "decoder_score": -183437.0325761331,
+              "frames": 51541,
+              "high_precision_absolute_error": 2.066371962428093e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -183437.03257613102,
+              "numerical_error_bound": 1.0497013199803774e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -183437.0325761331
+            },
+            "identity": "recording-05-C",
+            "raw_path_sha256": "d0b84c21537c3442abcf4723fd953abc62dcae266d1e68245417b831b6d0fce6",
+            "runner_up": {
+              "builtin_absolute_error": 2.066371962428093e-09,
+              "builtin_sum_score": -183437.03257613102,
+              "decoder_score": -183437.0325761331,
+              "frames": 51541,
+              "high_precision_absolute_error": 2.066371962428093e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -183437.03257613102,
+              "numerical_error_bound": 1.0497013199803774e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -183437.0325761331
+            }
+          },
+          "objective_score": -183437.0325761331,
+          "peak_rss_kib": 1127940,
+          "private_alignment_sha256": "06945425e1fefbd9f788ef888197237fa3f69571c812f393eb034823de81759c",
+          "runner_up_score": -183437.0325761331,
+          "score_margin": 0.0,
+          "silence_fraction": 0.5687122873052521,
+          "total_sp_frames": 29312,
+          "trailing_sp_frames": 8269,
+          "word_duration_ms": {
+            "maximum": 2295.873015873016,
+            "median": 338.140589569161,
+            "minimum": 2.9024943310657596,
+            "over_2000ms": 1,
+            "under_50ms": 32
+          },
+          "word_occurrences": 166
+        },
+        "D": {
+          "complete_frame_accounting": true,
+          "complete_occurrence_coverage": true,
+          "complete_silence_collapse": false,
+          "decoder_metrics": {
+            "backpointer_bytes": 358313032,
+            "frames": 51541,
+            "maximum_active_slots": 1737,
+            "slots_per_frame": 1738,
+            "states": 869,
+            "transition_candidates": 212691579
+          },
+          "elapsed_seconds": 81.69242291001137,
+          "frames": 51541,
+          "internal_sp_frames": 20978,
+          "invalid_intervals": 0,
+          "leading_sp_frames": 47,
+          "lexical_phone_segments": 535,
+          "numerical_verification": {
+            "best": {
+              "builtin_absolute_error": 6.984919309616089e-10,
+              "builtin_sum_score": -156383.5624183973,
+              "decoder_score": -156383.5624183966,
+              "frames": 51541,
+              "high_precision_absolute_error": 6.984919309616089e-10,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -156383.5624183973,
+              "numerical_error_bound": 8.948989432922347e-07,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -156383.5624183966
+            },
+            "identity": "recording-05-D",
+            "raw_path_sha256": "f0f3b5b79bb8bf3316bc6a2ac38661f2c1c4b37c7dbff2db59bfca69574b9252",
+            "runner_up": {
+              "builtin_absolute_error": 6.984919309616089e-10,
+              "builtin_sum_score": -156383.56264010983,
+              "decoder_score": -156383.56264010913,
+              "frames": 51541,
+              "high_precision_absolute_error": 6.984919309616089e-10,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -156383.56264010983,
+              "numerical_error_bound": 8.948989445608936e-07,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -156383.56264010913
+            }
+          },
+          "objective_score": -156383.5624183966,
+          "peak_rss_kib": 1127940,
+          "private_alignment_sha256": "f8fab516f9df4e794184b15ab360e585e5ef170cb283825e4566dad0972080bd",
+          "runner_up_score": -156383.56264010913,
+          "score_margin": 0.00022171251475811005,
+          "silence_fraction": 0.5683242467162065,
+          "total_sp_frames": 29292,
+          "trailing_sp_frames": 8267,
+          "word_duration_ms": {
+            "maximum": 2092.6984126984125,
+            "median": 310.56689342403627,
+            "minimum": 2.9024943310657596,
+            "over_2000ms": 1,
+            "under_50ms": 46
+          },
+          "word_occurrences": 166
+        }
+      },
+      "graph_states": 869,
+      "recording_id": "recording-05",
+      "word_occurrences": 166
+    },
+    {
+      "activity_rms_scale": 0.16721660631901164,
+      "comparisons": {
+        "A-B": {
+          "end_frame": {
+            "maximum_absolute_difference_ms": 93463.21995464852,
+            "mean_absolute_difference_ms": 43452.329896319105,
+            "mean_signed_difference_ms": 43432.979934112,
+            "median_absolute_difference_ms": 32711.11111111111,
+            "over_250ms": 155,
+            "p95_absolute_difference_ms": 92066.53968253967,
+            "within_100ms": 4,
+            "within_50ms": 3
+          },
+          "matched_phone_boundaries": 864,
+          "matched_words": 159,
+          "phone_boundary_consistency": {
+            "mean_absolute_difference_ms": 43320.11421852692,
+            "p95_absolute_difference_ms": 92139.68253968254,
+            "within_50ms": 18
+          },
+          "pronunciation_agreement": 140,
+          "start_frame": {
+            "maximum_absolute_difference_ms": 93808.61678004535,
+            "mean_absolute_difference_ms": 43617.35221551933,
+            "mean_signed_difference_ms": 43597.74668777364,
+            "median_absolute_difference_ms": 32772.0634920635,
+            "over_250ms": 154,
+            "p95_absolute_difference_ms": 91901.67800453515,
+            "within_100ms": 5,
+            "within_50ms": 4
+          }
+        },
+        "A-C": {
+          "end_frame": {
+            "maximum_absolute_difference_ms": 63599.45578231293,
+            "mean_absolute_difference_ms": 27934.244356023337,
+            "mean_signed_difference_ms": 27744.39567021777,
+            "median_absolute_difference_ms": 24587.02947845805,
+            "over_250ms": 159,
+            "p95_absolute_difference_ms": 59236.13605442177,
+            "within_100ms": 0,
+            "within_50ms": 0
+          },
+          "matched_phone_boundaries": 876,
+          "matched_words": 159,
+          "phone_boundary_consistency": {
+            "mean_absolute_difference_ms": 28321.99629319003,
+            "p95_absolute_difference_ms": 61112.01814058957,
+            "within_50ms": 0
+          },
+          "pronunciation_agreement": 142,
+          "start_frame": {
+            "maximum_absolute_difference_ms": 63599.45578231293,
+            "mean_absolute_difference_ms": 28788.563442148352,
+            "mean_signed_difference_ms": 28696.45032017,
+            "median_absolute_difference_ms": 25724.80725623583,
+            "over_250ms": 158,
+            "p95_absolute_difference_ms": 61179.6462585034,
+            "within_100ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "B-D": {
+          "end_frame": {
+            "maximum_absolute_difference_ms": 65573.15192743765,
+            "mean_absolute_difference_ms": 17604.248777078963,
+            "mean_signed_difference_ms": -16694.14338481724,
+            "median_absolute_difference_ms": 6841.179138321996,
+            "over_250ms": 136,
+            "p95_absolute_difference_ms": 64297.21541950113,
+            "within_100ms": 19,
+            "within_50ms": 17
+          },
+          "matched_phone_boundaries": 890,
+          "matched_words": 159,
+          "phone_boundary_consistency": {
+            "mean_absolute_difference_ms": 16934.668399194885,
+            "p95_absolute_difference_ms": 64490.52154195012,
+            "within_50ms": 113
+          },
+          "pronunciation_agreement": 143,
+          "start_frame": {
+            "maximum_absolute_difference_ms": 65573.15192743765,
+            "mean_absolute_difference_ms": 17176.304282719375,
+            "mean_signed_difference_ms": -15914.321653189578,
+            "median_absolute_difference_ms": 6890.521541950114,
+            "over_250ms": 131,
+            "p95_absolute_difference_ms": 62031.8185941043,
+            "within_100ms": 21,
+            "within_50ms": 17
+          }
+        },
+        "C-D": {
+          "end_frame": {
+            "maximum_absolute_difference_ms": 14210.612244897959,
+            "mean_absolute_difference_ms": 1908.983299818879,
+            "mean_signed_difference_ms": -1005.5591209230025,
+            "median_absolute_difference_ms": 554.3764172335601,
+            "over_250ms": 98,
+            "p95_absolute_difference_ms": 7225.759637188207,
+            "within_100ms": 47,
+            "within_50ms": 37
+          },
+          "matched_phone_boundaries": 850,
+          "matched_words": 159,
+          "phone_boundary_consistency": {
+            "mean_absolute_difference_ms": 1848.5201013738829,
+            "p95_absolute_difference_ms": 7201.088435374149,
+            "within_50ms": 218
+          },
+          "pronunciation_agreement": 138,
+          "start_frame": {
+            "maximum_absolute_difference_ms": 14239.637188208617,
+            "mean_absolute_difference_ms": 1908.417404697728,
+            "mean_signed_difference_ms": -1013.0252855859326,
+            "median_absolute_difference_ms": 554.3764172335601,
+            "over_250ms": 93,
+            "p95_absolute_difference_ms": 7180.190476190476,
+            "within_100ms": 51,
+            "within_50ms": 42
+          }
+        }
+      },
+      "conditions": {
+        "A": {
+          "complete_frame_accounting": true,
+          "complete_occurrence_coverage": true,
+          "complete_silence_collapse": false,
+          "decoder_metrics": {
+            "backpointer_bytes": 540933504,
+            "frames": 80592,
+            "maximum_active_slots": 1677,
+            "slots_per_frame": 1678,
+            "states": 839,
+            "transition_candidates": 323313730
+          },
+          "elapsed_seconds": 121.62545560899889,
+          "frames": 80592,
+          "internal_sp_frames": 1335,
+          "invalid_intervals": 0,
+          "leading_sp_frames": 0,
+          "lexical_phone_segments": 499,
+          "numerical_verification": {
+            "best": {
+              "builtin_absolute_error": 2.648448571562767e-09,
+              "builtin_sum_score": -239794.2420515786,
+              "decoder_score": -239794.24205157594,
+              "frames": 80592,
+              "high_precision_absolute_error": 2.648448571562767e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -239794.2420515786,
+              "numerical_error_bound": 2.145592820007778e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -239794.24205157594
+            },
+            "identity": "recording-06-A",
+            "raw_path_sha256": "9c162402adcb57c318df2b2b9d5b7235ddf3abf1a69be820011338ae11e3b60f",
+            "runner_up": {
+              "builtin_absolute_error": 2.648448571562767e-09,
+              "builtin_sum_score": -239794.2420515786,
+              "decoder_score": -239794.24205157594,
+              "frames": 80592,
+              "high_precision_absolute_error": 2.648448571562767e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -239794.2420515786,
+              "numerical_error_bound": 2.145592820007778e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -239794.24205157594
+            }
+          },
+          "objective_score": -239794.24205157594,
+          "peak_rss_kib": 1127940,
+          "private_alignment_sha256": "e1782ddf1c88f456d8c7b53f775e33097ccf7442d35aa75adf6e1cc7862269f3",
+          "runner_up_score": -239794.24205157594,
+          "score_margin": 0.0,
+          "silence_fraction": 0.020957415128052412,
+          "total_sp_frames": 1689,
+          "trailing_sp_frames": 354,
+          "word_duration_ms": {
+            "maximum": 36510.47619047619,
+            "median": 313.46938775510205,
+            "minimum": 2.9024943310657596,
+            "over_2000ms": 23,
+            "under_50ms": 47
+          },
+          "word_occurrences": 159
+        },
+        "B": {
+          "complete_frame_accounting": true,
+          "complete_occurrence_coverage": true,
+          "complete_silence_collapse": false,
+          "decoder_metrics": {
+            "backpointer_bytes": 540933504,
+            "frames": 80592,
+            "maximum_active_slots": 1677,
+            "slots_per_frame": 1678,
+            "states": 839,
+            "transition_candidates": 323313730
+          },
+          "elapsed_seconds": 122.7990187429823,
+          "frames": 80592,
+          "internal_sp_frames": 10676,
+          "invalid_intervals": 0,
+          "leading_sp_frames": 0,
+          "lexical_phone_segments": 496,
+          "numerical_verification": {
+            "best": {
+              "builtin_absolute_error": 4.3655745685100555e-10,
+              "builtin_sum_score": -240176.67342391747,
+              "decoder_score": -240176.67342391703,
+              "frames": 80592,
+              "high_precision_absolute_error": 4.3655745685100555e-10,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -240176.67342391747,
+              "numerical_error_bound": 2.1490145858482768e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -240176.67342391703
+            },
+            "identity": "recording-06-B",
+            "raw_path_sha256": "9ac74e91d349a1b4e05adf55f4f4eb6f7094b67d8a891038d6b82c551520bfa5",
+            "runner_up": {
+              "builtin_absolute_error": 4.3655745685100555e-10,
+              "builtin_sum_score": -240176.67342391747,
+              "decoder_score": -240176.67342391703,
+              "frames": 80592,
+              "high_precision_absolute_error": 4.3655745685100555e-10,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -240176.67342391747,
+              "numerical_error_bound": 2.1490145858482768e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -240176.67342391703
+            }
+          },
+          "objective_score": -240176.67342391703,
+          "peak_rss_kib": 1127940,
+          "private_alignment_sha256": "f76aa987eac0b8e773957035c1c3e3233c4e6df5b46e9f4c0128780a281dccfb",
+          "runner_up_score": -240176.67342391703,
+          "score_margin": 0.0,
+          "silence_fraction": 0.13295364304149296,
+          "total_sp_frames": 10715,
+          "trailing_sp_frames": 39,
+          "word_duration_ms": {
+            "maximum": 35094.0589569161,
+            "median": 336.68934240362813,
+            "minimum": 2.9024943310657596,
+            "over_2000ms": 29,
+            "under_50ms": 52
+          },
+          "word_occurrences": 159
+        },
+        "C": {
+          "complete_frame_accounting": true,
+          "complete_occurrence_coverage": true,
+          "complete_silence_collapse": false,
+          "decoder_metrics": {
+            "backpointer_bytes": 540933504,
+            "frames": 80592,
+            "maximum_active_slots": 1677,
+            "slots_per_frame": 1678,
+            "states": 839,
+            "transition_candidates": 323313730
+          },
+          "elapsed_seconds": 122.17556358897127,
+          "frames": 80592,
+          "internal_sp_frames": 50922,
+          "invalid_intervals": 0,
+          "leading_sp_frames": 44,
+          "lexical_phone_segments": 498,
+          "numerical_verification": {
+            "best": {
+              "builtin_absolute_error": 3.434251993894577e-09,
+              "builtin_sum_score": -299798.0157713039,
+              "decoder_score": -299798.0157713005,
+              "frames": 80592,
+              "high_precision_absolute_error": 3.434251993894577e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -299798.0157713039,
+              "numerical_error_bound": 2.682528695312639e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -299798.0157713005
+            },
+            "identity": "recording-06-C",
+            "raw_path_sha256": "63b81375d07f967de1caaeec15cecaa7b4f9b6baf6937a14b30df59602fb3b48",
+            "runner_up": {
+              "builtin_absolute_error": 3.434251993894577e-09,
+              "builtin_sum_score": -299798.0157713039,
+              "decoder_score": -299798.0157713005,
+              "frames": 80592,
+              "high_precision_absolute_error": 3.434251993894577e-09,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -299798.0157713039,
+              "numerical_error_bound": 2.682528695312639e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -299798.0157713005
+            }
+          },
+          "objective_score": -299798.0157713005,
+          "peak_rss_kib": 1127940,
+          "private_alignment_sha256": "c88b6219cc9a6fb821735865e8d46f5c9eefb6a22b638cd68076aa0be4c6e679",
+          "runner_up_score": -299798.0157713005,
+          "score_margin": 0.0,
+          "silence_fraction": 0.668093607305936,
+          "total_sp_frames": 53843,
+          "trailing_sp_frames": 2877,
+          "word_duration_ms": {
+            "maximum": 2458.4126984126983,
+            "median": 310.56689342403627,
+            "minimum": 2.9024943310657596,
+            "over_2000ms": 5,
+            "under_50ms": 33
+          },
+          "word_occurrences": 159
+        },
+        "D": {
+          "complete_frame_accounting": true,
+          "complete_occurrence_coverage": true,
+          "complete_silence_collapse": false,
+          "decoder_metrics": {
+            "backpointer_bytes": 540933504,
+            "frames": 80592,
+            "maximum_active_slots": 1677,
+            "slots_per_frame": 1678,
+            "states": 839,
+            "transition_candidates": 323313730
+          },
+          "elapsed_seconds": 122.60135809303029,
+          "frames": 80592,
+          "internal_sp_frames": 50512,
+          "invalid_intervals": 0,
+          "leading_sp_frames": 45,
+          "lexical_phone_segments": 498,
+          "numerical_verification": {
+            "best": {
+              "builtin_absolute_error": 5.820766091346741e-10,
+              "builtin_sum_score": -268409.36271940236,
+              "decoder_score": -268409.36271940294,
+              "frames": 80592,
+              "high_precision_absolute_error": 5.820766091346741e-10,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -268409.36271940236,
+              "numerical_error_bound": 2.401681911913578e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -268409.36271940294
+            },
+            "identity": "recording-06-D",
+            "raw_path_sha256": "ce9f8ce36cb7b9d882176e1564b9a213fa486382621ca1e9a87acc8dd18d4e07",
+            "runner_up": {
+              "builtin_absolute_error": 5.820766091346741e-10,
+              "builtin_sum_score": -268409.36271940236,
+              "decoder_score": -268409.36271940294,
+              "frames": 80592,
+              "high_precision_absolute_error": 5.820766091346741e-10,
+              "high_precision_bound_pass": true,
+              "high_precision_score": -268409.36271940236,
+              "numerical_error_bound": 2.401681911913578e-06,
+              "sequential_absolute_error": 0.0,
+              "sequential_exact_match": true,
+              "sequential_score": -268409.36271940294
+            }
+          },
+          "objective_score": -268409.36271940294,
+          "peak_rss_kib": 1127940,
+          "private_alignment_sha256": "26c1edf7c21e6a92a16b11f1ab6f7a002ee34fa63c1bdae9189c90efebd02bc2",
+          "runner_up_score": -268409.36271940294,
+          "score_margin": 0.0,
+          "silence_fraction": 0.6630186619019257,
+          "total_sp_frames": 53434,
+          "trailing_sp_frames": 2877,
+          "word_duration_ms": {
+            "maximum": 3271.1111111111113,
+            "median": 168.34467120181407,
+            "minimum": 2.9024943310657596,
+            "over_2000ms": 12,
+            "under_50ms": 64
+          },
+          "word_occurrences": 159
+        }
+      },
+      "graph_states": 839,
+      "recording_id": "recording-06",
+      "word_occurrences": 159
+    }
+  ],
+  "revision": 3,
+  "stage": "natural-decoding"
+}
