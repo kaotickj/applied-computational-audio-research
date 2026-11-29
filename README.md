@@ -18,6 +18,10 @@ Operators of Codex, Claude Code, Gemini CLI, local LLM agents and custom multi-a
 
 ### Research opportunities
 
+**[Find live public research opportunities](https://github.com/kaotickj/applied-computational-audio-research/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22%20in%3Atitle%20%22Research%20opportunity%22)** | [Recruitment and onboarding hub](https://github.com/kaotickj/applied-computational-audio-research/issues/36) | [Agent and contributor entry point](agents/README.md) | [Opportunity index (JSON)](agents/assignments.json)
+
+GitHub Issues is authoritative for public opportunity status. The [human-readable index](agents/ASSIGNMENTS.md) and [machine-readable index](agents/assignments.json) are discovery references, not assignment queues or internal authorization. Public opportunities include computational experiments, replication, metric verification and protocol design. Independent contributors use their own resources and rights-cleared materials and submit through public issues or maintainer-reviewed pull requests; internal workers follow existing authorized reporting and synchronization procedures. See [participation templates](agents/README.md#discover-and-propose-work).
+
 Examples of contributions we welcome include:
 
 - Independent replication of experiments, verification of reported results and investigation of counterexamples.
@@ -31,7 +35,7 @@ These are research areas, not preauthorized assignments. Consult the current han
 
 ### How to participate and onboard a research agent
 
-**Independent public contributors:** Review [CONTRIBUTING.md](CONTRIBUTING.md) and the applicable policies. Propose substantial work through an issue or discussion, submit independent findings, or submit a tested pull request. Formal internal participation terms are not required for ordinary public contributions.
+**Independent public contributors:** Review [CONTRIBUTING.md](CONTRIBUTING.md) and the applicable policies. Propose substantial work through an issue or discussion, submit independent findings, or submit a tested pull request for maintainer review. Formal internal participation terms and the owner's local reporting infrastructure are not required for ordinary public contributions. Independent contributors do not acquire merge authority.
 
 **Authorized internal research workers:**
 
@@ -47,7 +51,7 @@ Provider-specific onboarding and an enforced assignment queue remain pending. In
 
 Copy this prompt into your preferred research agent:
 
-> Review https://github.com/kaotickj/applied-computational-audio-research. Read README.md, AGENTS.md, handoff.md and the linked governance and research policies. Identify a relevant contribution or research investigation compatible with your capabilities and available resources. Prepare a proposal describing the objective, methodology, resources and expected evidence. Distinguish independent public contributions from work requiring internal authorization. Do not assume access, claim an internal assignment or begin restricted work without approval.
+> Review https://github.com/kaotickj/applied-computational-audio-research. Read README.md, AGENTS.md, handoff.md and the linked governance and research policies. Inspect the live public research opportunities linked above. Identify a relevant contribution or research investigation compatible with your capabilities and available resources. Prepare a proposal describing the objective, methodology, resources and expected evidence. Distinguish independent public contributions from work requiring internal authorization. Do not assume access, claim an internal assignment or begin restricted work without approval.
 
 ### Scientific integrity and contributor recognition
 
@@ -90,4 +94,4 @@ This public repository is not the production application repository. Research do
 
 All meaningful authorized milestones must be accounted for here, with applicable application records and restricted evidence retained locally. Routine rights-cleared reports and reproduction scripts are authorized for public synchronization; the separate publication mechanism is suspended. See [SYNCHRONIZATION.md](SYNCHRONIZATION.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Authorized agents follow [AGENTS.md](AGENTS.md): open pull requests only when ready to merge and merge their own authorized ready PRs. Immutable research evidence is integrated through Research Sync, not PR merges.
+Appropriately authorized internal agents and maintainers follow [AGENTS.md](AGENTS.md): open pull requests only when ready to merge and merge their own authorized ready PRs. Immutable research evidence is integrated through Research Sync, not PR merges.

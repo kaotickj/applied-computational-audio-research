@@ -1,0 +1,153 @@
+{
+  "$schema": "./schema.json",
+  "schema_version": 1,
+  "repository": "kaotickj/applied-computational-audio-research",
+  "repository_id": 1472274998,
+  "status_authority": {
+    "system": "github-issues",
+    "repository_issues_api": "https://api.github.com/repos/kaotickj/applied-computational-audio-research/issues",
+    "live_opportunities_url": "https://github.com/kaotickj/applied-computational-audio-research/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22%20in%3Atitle%20%22Research%20opportunity%22",
+    "selection": {
+      "issue_title_prefix": "[Research opportunity] ",
+      "label": "help wanted",
+      "state": "open",
+      "exclude_pull_requests": true
+    },
+    "recruitment_hub": "https://github.com/kaotickj/applied-computational-audio-research/issues/36"
+  },
+  "independent_public_opportunities": [
+    {
+      "id": "BS-PUBLIC-01",
+      "scope": "independent-public",
+      "workstream": "broadcast-station",
+      "kind": "metric-verification",
+      "title": "Verify lyric-recognition scoring with synthetic test cases",
+      "resources": "CPU / Python",
+      "issue_number": 31,
+      "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/31"
+    },
+    {
+      "id": "BS-PUBLIC-02",
+      "scope": "independent-public",
+      "workstream": "broadcast-station",
+      "kind": "literature-review",
+      "title": "Literature review of singing-voice ASR and hallucination mitigation",
+      "resources": "Literature access",
+      "issue_number": 32,
+      "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/32"
+    },
+    {
+      "id": "BS-PUBLIC-03",
+      "scope": "independent-public",
+      "workstream": "broadcast-station",
+      "kind": "metric-verification",
+      "title": "Synthetic word-timing evaluation and alignment edge cases",
+      "resources": "CPU / Python",
+      "issue_number": 33,
+      "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/33"
+    },
+    {
+      "id": "MS-PUBLIC-01",
+      "scope": "independent-public",
+      "workstream": "music-studio",
+      "kind": "protocol-design",
+      "title": "Design a controlled perceptual evaluation of AI-generated music",
+      "resources": "Literature access",
+      "issue_number": 34,
+      "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/34"
+    },
+    {
+      "id": "VS-PUBLIC-01",
+      "scope": "independent-public",
+      "workstream": "voice-studio",
+      "kind": "protocol-design",
+      "title": "Evaluation framework for prosody and long-form speech synthesis",
+      "resources": "Literature access",
+      "issue_number": 35,
+      "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/35"
+    },
+    {
+      "id": "BS-PUBLIC-04",
+      "scope": "independent-public",
+      "workstream": "broadcast-station",
+      "kind": "computational-experiment",
+      "title": "Singing-voice ASR: paired audio-only model benchmark",
+      "resources": "CPU or contributor GPU",
+      "issue_number": 37,
+      "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/37"
+    },
+    {
+      "id": "BS-PUBLIC-05",
+      "scope": "independent-public",
+      "workstream": "broadcast-station",
+      "kind": "computational-experiment",
+      "title": "Hallucination mitigation: compare consensus and abstention",
+      "resources": "CPU or contributor GPU",
+      "issue_number": 38,
+      "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/38"
+    },
+    {
+      "id": "BS-PUBLIC-06",
+      "scope": "independent-public",
+      "workstream": "broadcast-station",
+      "kind": "computational-experiment",
+      "title": "Forced alignment: compare local word-boundary estimators",
+      "resources": "CPU or contributor GPU",
+      "issue_number": 39,
+      "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/39"
+    },
+    {
+      "id": "BS-PUBLIC-07",
+      "scope": "independent-public",
+      "workstream": "broadcast-station",
+      "kind": "computational-experiment",
+      "title": "Vocal separation: measure impact on lyric recognition",
+      "resources": "Contributor GPU recommended; CPU subset acceptable",
+      "issue_number": 40,
+      "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/40"
+    },
+    {
+      "id": "MS-PUBLIC-02",
+      "scope": "independent-public",
+      "workstream": "music-studio",
+      "kind": "computational-experiment",
+      "title": "Music generation: compare local generation and decoder quality",
+      "resources": "Contributor GPU or feasible CPU model",
+      "issue_number": 41,
+      "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/41"
+    },
+    {
+      "id": "VS-PUBLIC-02",
+      "scope": "independent-public",
+      "workstream": "voice-studio",
+      "kind": "computational-experiment",
+      "title": "Speech synthesis: compare prosody and long-form consistency",
+      "resources": "CPU or contributor GPU",
+      "issue_number": 42,
+      "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/42"
+    },
+    {
+      "id": "VS-PUBLIC-03",
+      "scope": "independent-public",
+      "workstream": "voice-studio",
+      "kind": "computational-experiment",
+      "title": "Quantization: measure speech model accuracy, quality and resource trade-offs",
+      "resources": "CPU or contributor GPU",
+      "issue_number": 43,
+      "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/43"
+    }
+  ],
+  "authorized_internal_assignments": {
+    "scope": "authorized-internal",
+    "listed": false,
+    "authorization_required": true,
+    "policy_paths": [
+      "AGENTS.md",
+      "GOVERNANCE.md",
+      "RESEARCH_AGREEMENT.md",
+      "RESEARCH_WORKFLOW.md",
+      "SYNCHRONIZATION.md",
+      "tools/research-sync/DISTRIBUTED.md"
+    ]
+  }
+}
