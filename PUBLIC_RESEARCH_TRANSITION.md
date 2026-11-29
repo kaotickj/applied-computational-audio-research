@@ -1,3 +1,5 @@
+> Owner clarification (2026-11-29): Repository visibility must not be an identity or availability gate. Retain academic naming, path conventions, manifest classifications, provenance, immutable evidence and receipts. Reproduction scripts are first-class evidence, subject to disclosure and rights screening; never execute submitted scripts in the coordinator. Routine publication-safe reports require no separate manual approval file. Historical restricted packages must not be silently promoted into public Git. This clarification supersedes conflicting per-package approval proposals. The corrective implementation is subject to qualification and coordinator-controlled integration.
+
 # Public research transition — 2026-11-29
 
 Owner direction: one public canonical research repository, open to public contributions. Repository ID 1472274998, main, verified baseline 54afb0304fcafb861df15fa81ec600a8e65d22c5. This is a governance candidate, not a deployment receipt.
