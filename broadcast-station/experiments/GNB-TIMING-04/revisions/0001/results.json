@@ -1,0 +1,298 @@
+{
+  "experiment": "GNB-TIMING-04",
+  "absolute_ground_truth": false,
+  "exploratory": true,
+  "new_inference": false,
+  "production_changes": false,
+  "thresholds_ms": {
+    "ctc_disagreement": 250,
+    "qwen_agreement": 160
+  },
+  "strategies": {
+    "A": {
+      "coverage": 219,
+      "full_mix_repairs": 0,
+      "delayed_mix_repairs": 0,
+      "full_mix_indices": [],
+      "delayed_mix_indices": [],
+      "mix_stem_end": {
+        "count": 219,
+        "median_absolute_ms": 19.989013671875,
+        "p95_absolute_ms": 1168.0038452148433,
+        "over_250ms": 14,
+        "mean_absolute_ms": 185.1138284761611,
+        "max_absolute_ms": 9460.006713867188
+      },
+      "shift_end": {
+        "count": 219,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 344.0231323242185,
+        "over_250ms": 12,
+        "mean_absolute_ms": 64.84042999406961,
+        "max_absolute_ms": 2480.010986328125
+      },
+      "first_window_shift_end": {
+        "count": 138,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 20.00427246093963,
+        "over_250ms": 4,
+        "mean_absolute_ms": 33.9130733324139,
+        "max_absolute_ms": 1400.0091552734375
+      },
+      "second_window_shift_end": {
+        "count": 81,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 440.00244140625,
+        "over_250ms": 8,
+        "mean_absolute_ms": 117.53148208429783,
+        "max_absolute_ms": 2480.010986328125
+      },
+      "selected_shift_before": {
+        "count": 0
+      },
+      "selected_shift_after": {
+        "count": 0
+      },
+      "improved_occurrences": 0,
+      "worsened_occurrences": 0,
+      "worsened_over_80ms": 0,
+      "new_over_250ms_outliers": 0,
+      "maximum_regression_ms": 0,
+      "structural_regressions": 0,
+      "changed_word_starts": 0
+    },
+    "B": {
+      "coverage": 219,
+      "full_mix_repairs": 11,
+      "delayed_mix_repairs": 14,
+      "full_mix_indices": [
+        89,
+        101,
+        112,
+        137,
+        155,
+        195,
+        199,
+        205,
+        210,
+        213,
+        216
+      ],
+      "delayed_mix_indices": [
+        89,
+        101,
+        106,
+        113,
+        124,
+        137,
+        155,
+        195,
+        199,
+        205,
+        209,
+        210,
+        213,
+        216
+      ],
+      "mix_stem_end": {
+        "count": 219,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 80.0018310546875,
+        "over_250ms": 3,
+        "mean_absolute_ms": 62.73935048003173,
+        "max_absolute_ms": 6000.0
+      },
+      "shift_end": {
+        "count": 219,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 20.00427246095171,
+        "over_250ms": 4,
+        "mean_absolute_ms": 28.858707375722776,
+        "max_absolute_ms": 2480.010986328125
+      },
+      "first_window_shift_end": {
+        "count": 138,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 20.0042724609375,
+        "over_250ms": 0,
+        "mean_absolute_ms": 5.072469296663321,
+        "max_absolute_ms": 60.001373291015625
+      },
+      "second_window_shift_end": {
+        "count": 81,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 100.006103515625,
+        "over_250ms": 4,
+        "mean_absolute_ms": 69.38340928819444,
+        "max_absolute_ms": 2480.010986328125
+      },
+      "selected_shift_before": {
+        "count": 15,
+        "median_absolute_ms": 379.9896240234375,
+        "p95_absolute_ms": 1688.006591796874,
+        "over_250ms": 8,
+        "mean_absolute_ms": 538.6662801106771,
+        "max_absolute_ms": 2360.0006103515625
+      },
+      "selected_shift_after": {
+        "count": 15,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 72.00012207031246,
+        "over_250ms": 0,
+        "mean_absolute_ms": 13.333129882813447,
+        "max_absolute_ms": 100.006103515625
+      },
+      "improved_occurrences": 12,
+      "worsened_occurrences": 0,
+      "worsened_over_80ms": 0,
+      "new_over_250ms_outliers": 0,
+      "maximum_regression_ms": 0,
+      "structural_regressions": 0,
+      "changed_word_starts": 0
+    },
+    "C": {
+      "coverage": 219,
+      "full_mix_repairs": 1,
+      "delayed_mix_repairs": 3,
+      "full_mix_indices": [
+        205
+      ],
+      "delayed_mix_indices": [
+        106,
+        205,
+        209
+      ],
+      "mix_stem_end": {
+        "count": 219,
+        "median_absolute_ms": 19.989013671875,
+        "p95_absolute_ms": 584.0042114257776,
+        "over_250ms": 13,
+        "mean_absolute_ms": 176.62067500423615,
+        "max_absolute_ms": 9460.006713867188
+      },
+      "shift_end": {
+        "count": 219,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 64.00184631347634,
+        "over_250ms": 10,
+        "mean_absolute_ms": 59.81760591132488,
+        "max_absolute_ms": 2480.010986328125
+      },
+      "first_window_shift_end": {
+        "count": 138,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 20.0042724609375,
+        "over_250ms": 3,
+        "mean_absolute_ms": 31.014511550682695,
+        "max_absolute_ms": 1400.0091552734375
+      },
+      "second_window_shift_end": {
+        "count": 81,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 440.00244140625,
+        "over_250ms": 7,
+        "mean_absolute_ms": 108.88954445167825,
+        "max_absolute_ms": 2480.010986328125
+      },
+      "selected_shift_before": {
+        "count": 3,
+        "median_absolute_ms": 400.00152587890625,
+        "p95_absolute_ms": 724.0089416503906,
+        "over_250ms": 2,
+        "mean_absolute_ms": 400.00152587890625,
+        "max_absolute_ms": 760.009765625
+      },
+      "selected_shift_after": {
+        "count": 3,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 90.00549316406249,
+        "over_250ms": 0,
+        "mean_absolute_ms": 33.335367838541664,
+        "max_absolute_ms": 100.006103515625
+      },
+      "improved_occurrences": 3,
+      "worsened_occurrences": 0,
+      "worsened_over_80ms": 0,
+      "new_over_250ms_outliers": 0,
+      "maximum_regression_ms": 0,
+      "structural_regressions": 0,
+      "changed_word_starts": 0
+    },
+    "D": {
+      "coverage": 219,
+      "full_mix_repairs": 1,
+      "delayed_mix_repairs": 3,
+      "full_mix_indices": [
+        205
+      ],
+      "delayed_mix_indices": [
+        106,
+        205,
+        209
+      ],
+      "mix_stem_end": {
+        "count": 219,
+        "median_absolute_ms": 19.989013671875,
+        "p95_absolute_ms": 584.0042114257776,
+        "over_250ms": 13,
+        "mean_absolute_ms": 177.12294974827867,
+        "max_absolute_ms": 9460.006713867188
+      },
+      "shift_end": {
+        "count": 219,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 71.00184631347526,
+        "over_250ms": 10,
+        "mean_absolute_ms": 60.39979629865004,
+        "max_absolute_ms": 2480.010986328125
+      },
+      "first_window_shift_end": {
+        "count": 138,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 20.00427246093963,
+        "over_250ms": 3,
+        "mean_absolute_ms": 31.431176005930634,
+        "max_absolute_ms": 1400.0091552734375
+      },
+      "second_window_shift_end": {
+        "count": 81,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 440.00244140625,
+        "over_250ms": 7,
+        "mean_absolute_ms": 109.75374198254235,
+        "max_absolute_ms": 2480.010986328125
+      },
+      "selected_shift_before": {
+        "count": 3,
+        "median_absolute_ms": 400.00152587890625,
+        "p95_absolute_ms": 724.0089416503906,
+        "over_250ms": 2,
+        "mean_absolute_ms": 400.00152587890625,
+        "max_absolute_ms": 760.009765625
+      },
+      "selected_shift_after": {
+        "count": 3,
+        "median_absolute_ms": 57.49969482421591,
+        "p95_absolute_ms": 158.75546264647795,
+        "over_250ms": 0,
+        "mean_absolute_ms": 75.83526611327802,
+        "max_absolute_ms": 170.00610351561818
+      },
+      "improved_occurrences": 3,
+      "worsened_occurrences": 0,
+      "worsened_over_80ms": 0,
+      "new_over_250ms_outliers": 0,
+      "maximum_regression_ms": 0,
+      "structural_regressions": 0,
+      "changed_word_starts": 0
+    }
+  },
+  "result": "completed",
+  "limitations": [
+    "Previously exposed single development recording.",
+    "Stem agreement is a conditioned metric.",
+    "Translated stem reuse affects offset consistency.",
+    "No absolute acoustic boundary reference.",
+    "No new thresholds fitted or production acceptance claimed."
+  ]
+}
