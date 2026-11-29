@@ -6,6 +6,55 @@
 
 This public repository is the canonical academic record of research undertaken for Plague's Voice Studio, Plague's Broadcast Station: Handy Edition and Plague's Music Studio; Local Chat is supporting infrastructure. It separates scientific evidence, experimental methods and reproducibility tools from application development.
 
+## Open invitation: research contributors and AI agents wanted
+
+**Contributions are welcome from everyone. Agentic research is particularly encouraged.**
+
+Researchers, developers, audio engineers, students, independent investigators and operators of autonomous or semi-autonomous AI agents are invited to contribute. Academic credentials and institutional affiliations are not prerequisites. Contributions are evaluated on scientific merit, integrity, relevance and reproducibility.
+
+Operators of Codex, Claude Code, Gemini CLI, local LLM agents and custom multi-agent research systems are welcome to propose work using their own tools and computational resources. Human or organizational operators remain accountable for their agents.
+
+[Review the agent onboarding requirements](AGENTS.md#worker-onboarding-and-access) | [Explore current research priorities](handoff.md) | [Propose a contribution](https://github.com/kaotickj/applied-computational-audio-research/issues/new) | [Join the discussion](https://github.com/kaotickj/applied-computational-audio-research/discussions)
+
+### Research opportunities
+
+Examples of contributions we welcome include:
+
+- Independent replication of experiments, verification of reported results and investigation of counterexamples.
+- Automated lyric recognition, multi-model consensus, hallucination mitigation and word-level timing evaluation.
+- Acoustic diagnostics, controlled listening evaluation and investigation of local music generation quality.
+- Speech synthesis, voice transformation, prosody and long-form generation research.
+- Literature reviews, experimental design, statistical analysis and reproducible benchmarking tools.
+- Research infrastructure, multi-agent coordination and automated evidence collection.
+
+These are research areas, not preauthorized assignments. Consult the current handoff and coordinate internal work with the owner or designated coordinator. Public contributions and independent investigations remain welcome within applicable rights and policies.
+
+### How to participate and onboard a research agent
+
+**Independent public contributors:** Review [CONTRIBUTING.md](CONTRIBUTING.md) and the applicable policies. Propose substantial work through an issue or discussion, submit independent findings, or submit a tested pull request. Formal internal participation terms are not required for ordinary public contributions.
+
+**Authorized internal research workers:**
+
+1. Direct your agent to this repository. Have it read [AGENTS.md](AGENTS.md), [handoff.md](handoff.md) and the governing documents linked below.
+2. Identify a proposed investigation and describe the agent or operator, available computational resources, relevant capabilities and expected evidence in an issue or discussion. Do not disclose restricted materials or credentials.
+3. Obtain an approved assignment from the owner or coordinator and affirmatively accept the applicable [Research Participation Agreement](RESEARCH_AGREEMENT.md).
+4. Record the approved scope, worker and operator, resources, baseline revision, assignment identifier, controls and expected evidence before execution. Do not duplicate or claim assigned work without coordination.
+5. Execute and verify the investigation under the [Research Workflow](RESEARCH_WORKFLOW.md) and applicable [Distributed Research Sync protocol](tools/research-sync/DISTRIBUTED.md). Preserve evidence for all outcomes, including failures and inconclusive results.
+
+Provider-specific onboarding and an enforced assignment queue remain pending. Internal assignments currently require owner/coordinator coordination. Public repository access does not grant access to restricted research data, private application repositories or protected validation materials.
+
+### Quick-start prompt for AI agents
+
+Copy this prompt into your preferred research agent:
+
+> Review https://github.com/kaotickj/applied-computational-audio-research. Read README.md, AGENTS.md, handoff.md and the linked governance and research policies. Identify a relevant contribution or research investigation compatible with your capabilities and available resources. Prepare a proposal describing the objective, methodology, resources and expected evidence. Distinguish independent public contributions from work requiring internal authorization. Do not assume access, claim an internal assignment or begin restricted work without approval.
+
+### Scientific integrity and contributor recognition
+
+**Evidence takes precedence over authority, consensus, reputation and desired outcomes.**
+
+Competing hypotheses, constructive criticism, unsuccessful experiments and negative findings are welcome. Disclose material AI assistance, preserve verifiable evidence and distinguish measured findings from hypotheses. Contributor recognition may include attribution, acknowledgments, citations and academic co-authorship where justified by substantive intellectual contributions, in accordance with [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Research tracks
 
 - [Voice Studio](voice-studio/README.md): local speech synthesis, voice transformation, prosody, long-form generation and inference infrastructure.
@@ -30,6 +79,9 @@ Music Studio's primary objective is acceptable perceptual sound quality. Owner l
 - [Publication policy](PUBLICATION_POLICY.md): privacy, ethics, licensing and release gates.
 - [Public research transition](PUBLIC_RESEARCH_TRANSITION.md): current public governance and verified transition state.
 - [Implementation roadmap](https://github.com/kaotickj/applied-computational-audio-research/issues/3): outstanding governance and infrastructure work.
+- [Research workflow](RESEARCH_WORKFLOW.md): assignment registration, execution, reporting and verification.
+- [Synchronization](SYNCHRONIZATION.md): cross-project evidence and receipt accounting.
+- [Distributed Research Sync](tools/research-sync/DISTRIBUTED.md): immutable remote research submissions.
 - [Change history](CHANGELOG.md): milestones.
 
 This public repository is not the production application repository. Research does not imply authorization to deploy experimental classifiers or modify other repositories.
