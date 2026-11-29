@@ -1,0 +1,53 @@
+{
+  "accuracy_ground_truth": false,
+  "audio_sha256": {},
+  "conditions": {
+    "full-mix": {
+      "elapsed_seconds": 64.08307956898352,
+      "median_ctc_score": 0.8372557461261749,
+      "words": 219
+    },
+    "full-mix-delayed-2s": {
+      "elapsed_seconds": 87.61501231399598,
+      "median_ctc_score": 0.8211484657866615,
+      "words": 219
+    },
+    "isolated-vocals": {
+      "elapsed_seconds": 78.43409938795958,
+      "median_ctc_score": 0.8140915334224701,
+      "words": 219
+    }
+  },
+  "known_shift_recovery_error": {
+    "end": {
+      "mean_signed_ms": 10.410831399159694,
+      "median_absolute_ms": 0.0,
+      "over_250ms": 12,
+      "p95_absolute_ms": 344.0231323242185
+    },
+    "start": {
+      "mean_signed_ms": -2.1002782534244306,
+      "median_absolute_ms": 0.0,
+      "over_250ms": 3,
+      "p95_absolute_ms": 20.0042724609375
+    }
+  },
+  "known_shift_seconds": 2.0,
+  "limitations": [],
+  "manual_annotation_required": false,
+  "mix_vs_stem_boundary_disagreement": {
+    "end": {
+      "mean_signed_ms": -110.95900513810105,
+      "median_absolute_ms": 19.989013671875,
+      "over_250ms": 14,
+      "p95_absolute_ms": 1168.0038452148433
+    },
+    "start": {
+      "mean_signed_ms": 33.51586050094535,
+      "median_absolute_ms": 0.0,
+      "over_250ms": 5,
+      "p95_absolute_ms": 42.007446289062386
+    }
+  },
+  "production_changes": false
+}
