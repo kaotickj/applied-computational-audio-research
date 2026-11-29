@@ -1,0 +1,60 @@
+{
+  "assignment": "ACE-04",
+  "result": "source_comparison_completed",
+  "completed_at": "2026-11-29T02:45:19.297028+00:00",
+  "language_model_executions": 0,
+  "synthesis_executions": 2,
+  "metrics": {
+    "original-anchor": {
+      "duration_seconds": 60.0,
+      "rms": 0.09591153276827119,
+      "sample_peak": 0.8771708011627197,
+      "file_sha256": "a301530c7b7b61b8d0d0fc49c53805b9b75fd0832f039cb045be77a29e5c357a",
+      "pcm_sha256": "684b44ae8cd4529b5f5fc9a0c1a766f9474933178b3974564c5ce9a44119c558"
+    },
+    "cover": {
+      "duration_seconds": 60.0,
+      "rms": 0.13751525512343124,
+      "sample_peak": 0.9999998807907104,
+      "file_sha256": "345750b6fba596958c16442e16d4b1632f9236cbcba7cffd6f4c5e8035072d9e",
+      "pcm_sha256": "078a0653a38ea78c749c06dda2b2b221bfef5c2bc4bab8256db707ff7b0d48bb"
+    },
+    "cover-nofsq": {
+      "duration_seconds": 60.0,
+      "rms": 0.11839805176785279,
+      "sample_peak": 0.9999998807907104,
+      "file_sha256": "efe49871fb7c9f8da67f3a06fd999c825d88af195134bc236b9620d20a20829a",
+      "pcm_sha256": "0ec15a3575a8f97d62fca9fa12781980f3bb5ecceee9de4edb894191b4cad88d"
+    }
+  },
+  "stages": [
+    {
+      "condition": "cover",
+      "started_at": "2026-11-29T02:44:18.100072+00:00",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 31.568373365968
+    },
+    {
+      "condition": "cover-nofsq",
+      "started_at": "2026-11-29T02:44:49.680344+00:00",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 28.266907964018174
+    }
+  ],
+  "source_unchanged": true,
+  "production_changes": false,
+  "private_handoff_commit": "eb836735c5a030d663dc84ceeb38c0f2687766fa",
+  "central_sha256": "0da21c0cf3636e98fab0dd4aaaaa220d977c3b19572208fcbf0e33b0f0916ff8",
+  "listening": {
+    "target_rms": 0.0874735297993387,
+    "blind_key_sha256": "dd79f810706f7831e2279cdedf2d580d918fa800dd28e3e9830485b129e35160",
+    "original_anchor": {
+      "file": "original-anchor.wav",
+      "condition": "original-anchor",
+      "rms": 0.0874735298019092,
+      "sha256": "2b7e811c9aff44b4386b6ec7fc844a27ef7df7d1d348f1c70276a80800f0741b"
+    }
+  }
+}
