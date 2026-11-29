@@ -1,0 +1,19 @@
+{
+  "torch": "2.10.0+rocm7.1",
+  "hip": "7.1.25424",
+  "hiprtc_version": "9.0",
+  "architecture": "gfx1102",
+  "compile_options": [
+    "--gpu-architecture=gfx1102",
+    "-O3",
+    "-fno-fast-math",
+    "-ffp-contract=off"
+  ],
+  "source_sha256": "b89be97fd5b55630db9781738ff3103881ecb86fe5fc05355e24378a5a51544f",
+  "code_object_sha256": "054de793c6c8c99951b2c381dc6f1cac4763b9ba85d2200332e981ef45dbc2fb",
+  "code_object_bytes": 8472,
+  "elapsed_seconds": 0.5216003329842351,
+  "compiled": true,
+  "gpu_kernel_executed": false,
+  "new_acoustic_inference": false
+}
