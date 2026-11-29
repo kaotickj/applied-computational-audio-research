@@ -1,5 +1,3 @@
-> **Owner decision, 2026-11-29: public canonical research.** The canonical repository is public by explicit owner authorization. The owner directs routine publication of disclosure-reviewed, rights-cleared scientific reports and welcomes independent public contributions via issues and pull requests. This decision supersedes conflicting private-destination and separate-publication architecture instructions below; those passages are historical, not operational authority. Every public branch, PR, issue and commit is a disclosure surface. Keep credentials, restricted recordings, personal paths, private application code, sealed validation evidence and materials without distribution rights outside public Git. Ordinary public contributors need not accept internal participation terms merely to contribute or criticize; scoped internal access and duties still require affirmative acceptance. Public visibility does not itself designate an SRRL Authorized Release, relicense historical materials, authorize external deposits or certify results. Preserve mandatory reporting, immutable evidence, coordinator-controlled integration and verified receipts. Until public-safe intake is qualified and deployed, retain reports locally and explicitly account for pending synchronization; do not bypass existing checks. See PUBLIC_RESEARCH_TRANSITION.md.
-
 # Contributing to Applied Computational Audio Research
 
 ## 1. Introduction
@@ -14,9 +12,9 @@ Contributions are evaluated on their scientific merit, integrity, reproducibilit
 
 ## 2. Repository access and publication status
 
-Participation in the canonical private research repository is by invitation or explicit authorization and affirmative acceptance of the applicable Research Participation Agreement. Contributors must respect the confidentiality of unpublished research and restricted materials.
+The canonical academic repository is public. Ordinary public contributors may submit issues, independent reports and pull requests without accepting internal participation terms. Scoped internal access requires explicit authorization and affirmative acceptance of the applicable agreement.
 
-The separate public-facing repository will welcome wider contributions following authorized launch. Public access to that repository does not authorize access to the canonical research repository, private datasets, unpublished manuscripts, associated application repositories or restricted experimental materials. Independent public research under valid SRRL permissions does not require internal participation.
+Public access does not confer access to restricted datasets, private applications, sealed validation materials or confidential manuscripts. Independent public research under valid SRRL permissions does not require internal participation.
 
 All publication and disclosure activities must comply with [PUBLICATION_POLICY.md](PUBLICATION_POLICY.md).
 
@@ -217,19 +215,19 @@ Refer to [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md) for evidence retention and
 
 ### General contributions
 
-Following authorized public-facing repository launch, contributors to released materials should ordinarily:
+Contributors to the public canonical repository should ordinarily:
 
 1. Open an issue or discussion for substantial proposed changes.
 2. Create an appropriately scoped branch or fork.
 3. Make and test the proposed contribution.
 4. Prepare supporting documentation and evidence.
-5. Submit a pull request explaining the contribution.
+5. Submit a pull request explaining the contribution only when the candidate is tested and ready to merge.
 6. Participate constructively in the review process.
 7. Address identified concerns and document revisions.
 
 Minor documentation corrections may be submitted directly through pull requests without prior discussion.
 
-During the private research phase, contributions must follow the authorized collaborator workflow.
+Internal agents follow the authorized collaborator workflow and standing PR orders below.
 
 ### Formal research submissions
 
@@ -244,7 +242,7 @@ Where the distributed protocol applies:
 - Contributors must not directly modify shared research handoffs or indexes.
 - Successful submission is not equivalent to verified integration.
 
-Application-repository synchronization must be recorded separately where applicable, together with academic integration and publication disposition. Withholding unapproved materials is compliant. Public contributions and independent reports do not require private repository access; use authorized public reporting channels without restricted data. See SYNCHRONIZATION.md for internal operations.
+Application-repository synchronization must be recorded separately where applicable, together with academic integration and publication disposition. Withholding restricted materials is compliant; routine public-safe reports require no separate manual approval. Public contributions and independent reports do not require private repository access; use authorized public reporting channels without restricted data. See SYNCHRONIZATION.md for internal operations.
 
 ## 14. Automated workflows and computational resources
 
@@ -333,3 +331,9 @@ Its objective is to discover what is demonstrably true, understand why it is tru
 ## Internal research reporting cadence (2026-11-27)
 
 Authorized internal research producers must report each meaningful increment as it occurs, including failed, interrupted, inconclusive and blocked work, methodological changes, technical discoveries and owner decisions. Preserve primary evidence and update applicable handoffs before advancing dependent work. Follow AGENTS.md and SYNCHRONIZATION.md for the completion gate, immutable submissions and verified receipt accounting. A conversation, proposed update or unverified submission is not completion. This clarification applies to internal authorized work, not independent public research absent applicable agreement.
+
+## Standing orders for authorized agents
+
+- Do not open a pull request (including a draft) until the exact candidate is ready to merge: applicable tests and review complete, evidence preserved, scope verified, and no known unresolved merge blocker. Use a development branch for unfinished work.
+- Merge your own ready pull requests when authorized, rather than delegating routine merges to the human. Recheck repository ID, target branch, current base, expected PR head, mergeability and required checks/reviews immediately before merging; use a non-force merge with an expected-head check and independently verify the resulting commit. If the base changes, re-evaluate and requalify as needed. If permissions, required reviews, conflicts or coordinator serialization prevent a safe merge, record the blocker and resolve it through the authorized route; do not bypass branch protection or assume success.
+- These orders apply to authorized engineering and governance PRs, not immutable research-submit branches (which the coordinator ingests, never merges), independent external contributors without merge rights, or production/release approvals. Coordinate with the local writer; shared coordinator records remain coordinator-owned. Source integration and local deployment are distinct.
