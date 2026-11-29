@@ -1,0 +1,42 @@
+{
+  "assignment": "ACE-05",
+  "result": "transformation_comparison_completed",
+  "completed_at": "2026-11-29T02:58:03.323355+00:00",
+  "language_model_executions": 0,
+  "synthesis_executions": 1,
+  "changed_request_fields": [
+    "caption"
+  ],
+  "metrics": {
+    "baseline": {
+      "duration_seconds": 60.0,
+      "rms": 0.11839805176785279,
+      "sample_peak": 0.9999998807907104,
+      "file_sha256": "efe49871fb7c9f8da67f3a06fd999c825d88af195134bc236b9620d20a20829a",
+      "pcm_sha256": "0ec15a3575a8f97d62fca9fa12781980f3bb5ecceee9de4edb894191b4cad88d"
+    },
+    "transformation": {
+      "duration_seconds": 60.0,
+      "rms": 0.11848073664610448,
+      "sample_peak": 0.9999998807907104,
+      "file_sha256": "9f9a177a43b0702e913fda1025e0a083356df427e116b5b6009013d8d381aadf",
+      "pcm_sha256": "fbb6f4966e71b7c31cffdfe15ecb47d6d2ed9a784021d82ad92b26a913d4b822"
+    }
+  },
+  "identical_pcm": false,
+  "stage": {
+    "started_at": "2026-11-29T02:57:30.495522+00:00",
+    "status": "completed",
+    "synthesis_launch_attempts": 1,
+    "returncode": 0,
+    "elapsed_seconds": 28.21687475196086
+  },
+  "rejected_cover_excluded": true,
+  "production_changes": false,
+  "private_handoff_commit": "e72962d0f051d5243d190e294260bfa4886c0ca6",
+  "central_sha256": "459901320337b764c5ce72d4d1014eda99d0698e584c2effb24159ca6d3e38e5",
+  "listening": {
+    "target_rms": 0.09471845270560168,
+    "blind_key_sha256": "3a68972d5a8fba62e165ef8640bbead78b720b16a8d2adcf0310dea6b7349fb0"
+  }
+}

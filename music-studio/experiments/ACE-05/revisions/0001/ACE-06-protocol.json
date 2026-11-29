@@ -1,0 +1,24 @@
+{
+  "assignment": "ACE-06",
+  "baseline": "ACE-05 transformation",
+  "source_sha256": "a301530c7b7b61b8d0d0fc49c53805b9b75fd0832f039cb045be77a29e5c357a",
+  "baseline_request_sha256": "d6e2543d439c8840873386a59eee02d17af6bd7d94b90e665c4fe34eb9f76313",
+  "conditions": {
+    "without-timbre-reference": {
+      "audio_cover_strength": 0.5,
+      "reference_enabled": false
+    },
+    "reduced-source-strength": {
+      "audio_cover_strength": 0.25,
+      "reference_enabled": true
+    }
+  },
+  "fixed_seed": 20261123,
+  "model": "acestep-v15-sft-Q8_0.gguf",
+  "synthesis_budget": 2,
+  "lm_budget": 0,
+  "quality_threshold": 4,
+  "required_lead": "electric blues guitar",
+  "automatic_retry_permitted": false,
+  "production_changes": false
+}
