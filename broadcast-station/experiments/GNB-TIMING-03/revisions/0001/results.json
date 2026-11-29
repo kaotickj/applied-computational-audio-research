@@ -1,0 +1,178 @@
+{
+  "experiment": "GNB-TIMING-03",
+  "absolute_ground_truth": false,
+  "exploratory": true,
+  "new_inference": false,
+  "production_changes": false,
+  "thresholds_ms": {
+    "ctc_disagreement": 250,
+    "qwen_agreement": 160
+  },
+  "result": "completed",
+  "full_mix_selection": {
+    "flagged": 14,
+    "missing_qwen": 5,
+    "native_warning": 4,
+    "qwen_disagreement": 3,
+    "stem_disagreement": 1,
+    "invalid_replacement": 0,
+    "accepted": 1
+  },
+  "delayed_mix_selection": {
+    "flagged": 19,
+    "missing_qwen": 5,
+    "native_warning": 6,
+    "qwen_disagreement": 5,
+    "stem_disagreement": 0,
+    "invalid_replacement": 0,
+    "accepted": 3
+  },
+  "full_mix_repaired_indices": [
+    205
+  ],
+  "delayed_mix_repaired_indices": [
+    106,
+    205,
+    209
+  ],
+  "jointly_repaired": 1,
+  "coverage_before": 219,
+  "coverage_after": 219,
+  "comparison": {
+    "ctc_mix_stem": {
+      "start": {
+        "count": 219,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 42.007446289062386,
+        "over_250ms": 5,
+        "mean_signed_ms": 33.51586050094535
+      },
+      "end": {
+        "count": 219,
+        "median_absolute_ms": 19.989013671875,
+        "p95_absolute_ms": 1168.0038452148433,
+        "over_250ms": 14,
+        "mean_signed_ms": -110.95900513810105
+      }
+    },
+    "repaired_mix_stem": {
+      "start": {
+        "count": 219,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 42.007446289062386,
+        "over_250ms": 5,
+        "mean_signed_ms": 33.51586050094535
+      },
+      "end": {
+        "count": 219,
+        "median_absolute_ms": 19.989013671875,
+        "p95_absolute_ms": 584.0042114257776,
+        "over_250ms": 13,
+        "mean_signed_ms": -101.9635769221336
+      }
+    },
+    "ctc_shift": {
+      "start": {
+        "count": 219,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 20.0042724609375,
+        "over_250ms": 3,
+        "mean_signed_ms": -2.1002782534244306
+      },
+      "end": {
+        "count": 219,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 344.0231323242185,
+        "over_250ms": 12,
+        "mean_signed_ms": 10.410831399159694
+      }
+    },
+    "repaired_shift": {
+      "start": {
+        "count": 219,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 20.0042724609375,
+        "over_250ms": 3,
+        "mean_signed_ms": -2.1002782534244306
+      },
+      "end": {
+        "count": 219,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 71.00184631347526,
+        "over_250ms": 10,
+        "mean_signed_ms": 6.3354331935375034
+      }
+    },
+    "ctc_first_window_shift": {
+      "start": {
+        "count": 138,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 20.0042724609375,
+        "over_250ms": 2,
+        "mean_signed_ms": -15.652089879132339
+      },
+      "end": {
+        "count": 138,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 20.00427246093963,
+        "over_250ms": 4,
+        "mean_signed_ms": -9.85515981480726
+      }
+    },
+    "repaired_first_window_shift": {
+      "start": {
+        "count": 138,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 20.0042724609375,
+        "over_250ms": 2,
+        "mean_signed_ms": -15.652089879132339
+      },
+      "end": {
+        "count": 138,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 20.00427246093963,
+        "over_250ms": 3,
+        "mean_signed_ms": -12.337057141290524
+      }
+    },
+    "ctc_selected_shift": {
+      "start": {
+        "count": 1,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 0.0,
+        "over_250ms": 0,
+        "mean_signed_ms": 0.0
+      },
+      "end": {
+        "count": 1,
+        "median_absolute_ms": 39.9932861328125,
+        "p95_absolute_ms": 39.9932861328125,
+        "over_250ms": 0,
+        "mean_signed_ms": -39.9932861328125
+      }
+    },
+    "repaired_selected_shift": {
+      "start": {
+        "count": 1,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 0.0,
+        "over_250ms": 0,
+        "mean_signed_ms": 0.0
+      },
+      "end": {
+        "count": 1,
+        "median_absolute_ms": 0.0,
+        "p95_absolute_ms": 0.0,
+        "over_250ms": 0,
+        "mean_signed_ms": 0.0
+      }
+    }
+  },
+  "limitations": [
+    "Single exposed development recording.",
+    "Stem agreement is used for selection.",
+    "Delayed test reuses translated stem evidence.",
+    "Consistency does not establish absolute accuracy.",
+    "Raw Qwen input hashes captured retrospectively."
+  ]
+}
