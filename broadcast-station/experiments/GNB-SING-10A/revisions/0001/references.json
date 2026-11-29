@@ -1,0 +1,412 @@
+[
+  {
+    "fixture": "robust-01-01",
+    "reference_sha256": "f8d0b84e7ac267ac24ca6e246fb3c8f161098b69c0a68ae85125dc48bd21edf7",
+    "condition": "clean",
+    "base_configuration": 1,
+    "parameters": {}
+  },
+  {
+    "fixture": "robust-01-02",
+    "reference_sha256": "7771173b71bd38f8f85ecd85e9ead10810b73b2cbfc49aaa687e7774e673635f",
+    "condition": "gain_minus_12",
+    "base_configuration": 1,
+    "parameters": {
+      "gain_db": -12
+    }
+  },
+  {
+    "fixture": "robust-01-03",
+    "reference_sha256": "848f0763f9e6033308ad45787e20ef17a23e4daeec4c2e02aabc202712bee9c3",
+    "condition": "gain_minus_24",
+    "base_configuration": 1,
+    "parameters": {
+      "gain_db": -24
+    }
+  },
+  {
+    "fixture": "robust-01-04",
+    "reference_sha256": "bdae6f6aa5be0c37a2dc48daf586b69c95ef8feaa302b401f420f28348793747",
+    "condition": "quiet_first",
+    "base_configuration": 1,
+    "parameters": {
+      "first_gain_db": -24
+    }
+  },
+  {
+    "fixture": "robust-01-05",
+    "reference_sha256": "cd82b63b3b94b48493b1617bd89aa39bfae3b6b711ee71848845cc1d12b0ec8a",
+    "condition": "quiet_second",
+    "base_configuration": 1,
+    "parameters": {
+      "second_gain_db": -24
+    }
+  },
+  {
+    "fixture": "robust-01-06",
+    "reference_sha256": "c25355b3871c86ba95a42d86e9cf1c434a55a998ce0dd0670eb629e477562be8",
+    "condition": "slow_attack",
+    "base_configuration": 1,
+    "parameters": {
+      "attack_seconds": 0.25
+    }
+  },
+  {
+    "fixture": "robust-01-07",
+    "reference_sha256": "860091ef21c8f1083ba7152d94bd383950030f22d607a30a87323d824f66d79d",
+    "condition": "slow_decay",
+    "base_configuration": 1,
+    "parameters": {
+      "decay_seconds": 0.5
+    }
+  },
+  {
+    "fixture": "robust-01-08",
+    "reference_sha256": "7aa7a00d4d24bf079b23299a002674b9adb49df63ddc0bb27665f53368aac204",
+    "condition": "gap_0",
+    "base_configuration": 1,
+    "parameters": {
+      "gap_seconds": 0
+    }
+  },
+  {
+    "fixture": "robust-01-09",
+    "reference_sha256": "c3ec7c62565357bb29036e805fd8ad4f6a9dfe334a2b3d675608232908a90c14",
+    "condition": "gap_25",
+    "base_configuration": 1,
+    "parameters": {
+      "gap_seconds": 0.025
+    }
+  },
+  {
+    "fixture": "robust-01-10",
+    "reference_sha256": "afb6f09c0c9b9e67ba22417c60421a4148fd57cf80e07d517c1a00ff404a744c",
+    "condition": "gap_50",
+    "base_configuration": 1,
+    "parameters": {
+      "gap_seconds": 0.05
+    }
+  },
+  {
+    "fixture": "robust-01-11",
+    "reference_sha256": "db9f35ebd93d795a9b79cb514f9a79bf0bfa137afaadbb5f4d6dd2d044e0d3ab",
+    "condition": "gap_100",
+    "base_configuration": 1,
+    "parameters": {
+      "gap_seconds": 0.1
+    }
+  },
+  {
+    "fixture": "robust-01-12",
+    "reference_sha256": "fe32fd0acde88649ad4ace5d2a42f004f6321f60019bbf8d17045e734415c0fb",
+    "condition": "gap_500",
+    "base_configuration": 1,
+    "parameters": {
+      "gap_seconds": 0.5
+    }
+  },
+  {
+    "fixture": "robust-01-13",
+    "reference_sha256": "7416fcde4616bade8531a7452a8aa39fd0bc118674f1b87c23cf173e943bb37c",
+    "condition": "noise_30db",
+    "base_configuration": 1,
+    "parameters": {
+      "noise_snr_db": 30
+    }
+  },
+  {
+    "fixture": "robust-01-14",
+    "reference_sha256": "1bea985e9d9f0cc6fa62bbd81ee6a2916663a0668fb77ea107d3e98a6cd3c4c7",
+    "condition": "noise_15db",
+    "base_configuration": 1,
+    "parameters": {
+      "noise_snr_db": 15
+    }
+  },
+  {
+    "fixture": "robust-01-15",
+    "reference_sha256": "0c44840399669480bf1139e48f5681159ca95e3e327c14aa6f431707c9a95a66",
+    "condition": "noise_5db",
+    "base_configuration": 1,
+    "parameters": {
+      "noise_snr_db": 5
+    }
+  },
+  {
+    "fixture": "robust-01-16",
+    "reference_sha256": "bc9889f975e259cf25b6d6a3328c9c69450eca919572e54b2280d73bd389f3f6",
+    "condition": "tone_20db",
+    "base_configuration": 1,
+    "parameters": {
+      "tone_snr_db": 20
+    }
+  },
+  {
+    "fixture": "robust-01-17",
+    "reference_sha256": "fc6422026f0cf88c23ef7623a48245bc7c23777bf0c44289f3a5e229140931a3",
+    "condition": "tone_10db",
+    "base_configuration": 1,
+    "parameters": {
+      "tone_snr_db": 10
+    }
+  },
+  {
+    "fixture": "robust-01-18",
+    "reference_sha256": "ef008bd7e1c7f6dc3307847c1dc1c702f93ae12cece6c503f91dec57810b05d1",
+    "condition": "tone_0db",
+    "base_configuration": 1,
+    "parameters": {
+      "tone_snr_db": 0
+    }
+  },
+  {
+    "fixture": "robust-01-19",
+    "reference_sha256": "5339543df773dd5ba0b6c6932130a45ef07040518f3a6d6fa76e6ac015711d58",
+    "condition": "matched_gap_burst",
+    "base_configuration": 1,
+    "parameters": {
+      "gap_burst": true
+    }
+  },
+  {
+    "fixture": "robust-01-20",
+    "reference_sha256": "d4e3ff9d0c34bb69c2eda24116f9e615d501548d20b5942e5e20181ef421f9ea",
+    "condition": "breath_like",
+    "base_configuration": 1,
+    "parameters": {
+      "breath_like": true
+    }
+  },
+  {
+    "fixture": "robust-01-21",
+    "reference_sha256": "0bec96f389fe81774d8f604ffcd9f6bd3884fbe0b988309b702a0a4f22a6dc70",
+    "condition": "short_reverb",
+    "base_configuration": 1,
+    "parameters": {
+      "reverb_rt60": 0.2
+    }
+  },
+  {
+    "fixture": "robust-01-22",
+    "reference_sha256": "32fddcbf34652df7fd3165a14b1b4df4d69b3643c8edce4ed1ac3913364a9e9e",
+    "condition": "long_reverb",
+    "base_configuration": 1,
+    "parameters": {
+      "reverb_rt60": 0.6
+    }
+  },
+  {
+    "fixture": "robust-01-23",
+    "reference_sha256": "e4c046f5ba8f9523b3d4e4872751a058393326849dcb1abafd7bdc74ac53f386",
+    "condition": "pitch_glide",
+    "base_configuration": 1,
+    "parameters": {
+      "pitch": "glide"
+    }
+  },
+  {
+    "fixture": "robust-01-24",
+    "reference_sha256": "7ab83e36baf8f1ae9cc3d7537c73b8a7a8803f3aa7ff0bf469f990c66cd8898d",
+    "condition": "compression",
+    "base_configuration": 1,
+    "parameters": {
+      "compression": true
+    }
+  },
+  {
+    "fixture": "robust-02-01",
+    "reference_sha256": "17b6ad967641e682df9a7d9bba6fb02e903b0a606f5fa482187fdf64588dfd96",
+    "condition": "clean",
+    "base_configuration": 2,
+    "parameters": {}
+  },
+  {
+    "fixture": "robust-02-02",
+    "reference_sha256": "90da5f602c3f9e70885c48393192c6269ef72882c7d1cd2843c314fc98b41e9c",
+    "condition": "gain_minus_12",
+    "base_configuration": 2,
+    "parameters": {
+      "gain_db": -12
+    }
+  },
+  {
+    "fixture": "robust-02-03",
+    "reference_sha256": "a461cf8b2dd0ddc2620d94dbebd9cceb8267136844666ee526d8ed737361f0fa",
+    "condition": "gain_minus_24",
+    "base_configuration": 2,
+    "parameters": {
+      "gain_db": -24
+    }
+  },
+  {
+    "fixture": "robust-02-04",
+    "reference_sha256": "dc992c74a72b171c21b4d07fc1bafc66dbbb257cc8628503b371bdb3ef920745",
+    "condition": "quiet_first",
+    "base_configuration": 2,
+    "parameters": {
+      "first_gain_db": -24
+    }
+  },
+  {
+    "fixture": "robust-02-05",
+    "reference_sha256": "aefdca5a3f8e252195859dfc0b217b5612ac722e02873238fde71a3500a9621c",
+    "condition": "quiet_second",
+    "base_configuration": 2,
+    "parameters": {
+      "second_gain_db": -24
+    }
+  },
+  {
+    "fixture": "robust-02-06",
+    "reference_sha256": "6b6e2b100cc3d8854db6539b3292306a4b5ab7aa7a14456a20c9fa0530bb9ca4",
+    "condition": "slow_attack",
+    "base_configuration": 2,
+    "parameters": {
+      "attack_seconds": 0.25
+    }
+  },
+  {
+    "fixture": "robust-02-07",
+    "reference_sha256": "2900e1ec0c9046e87ae3d06272df0adffef5458227bc5b9a4ac8e48d702e03af",
+    "condition": "slow_decay",
+    "base_configuration": 2,
+    "parameters": {
+      "decay_seconds": 0.5
+    }
+  },
+  {
+    "fixture": "robust-02-08",
+    "reference_sha256": "ddb3f6cdb2d5fc2b7251300515fe28498b0be7a73ebdec0fb26273d6835a8905",
+    "condition": "gap_0",
+    "base_configuration": 2,
+    "parameters": {
+      "gap_seconds": 0
+    }
+  },
+  {
+    "fixture": "robust-02-09",
+    "reference_sha256": "93e57d22361a2df6ef8999254d403824b10eca11322f3a5d5e4909ffd84a27b4",
+    "condition": "gap_25",
+    "base_configuration": 2,
+    "parameters": {
+      "gap_seconds": 0.025
+    }
+  },
+  {
+    "fixture": "robust-02-10",
+    "reference_sha256": "7daf45feefb8ec8021e9d9d3e36c592cef676f9bac190fdd775b916281cc6215",
+    "condition": "gap_50",
+    "base_configuration": 2,
+    "parameters": {
+      "gap_seconds": 0.05
+    }
+  },
+  {
+    "fixture": "robust-02-11",
+    "reference_sha256": "50ae87cd8eb06a6c1f85e93a21104dc6a42bf30b5481080c482ffd93433fe46d",
+    "condition": "gap_100",
+    "base_configuration": 2,
+    "parameters": {
+      "gap_seconds": 0.1
+    }
+  },
+  {
+    "fixture": "robust-02-12",
+    "reference_sha256": "3403a38b2a6ade12e4161587dfc7e79f701b81a4171f3406956c438dd8a3397b",
+    "condition": "gap_500",
+    "base_configuration": 2,
+    "parameters": {
+      "gap_seconds": 0.5
+    }
+  },
+  {
+    "fixture": "robust-02-13",
+    "reference_sha256": "f70d3c2eb049b4c988937753780a32986b5c15c527f798f76767687e9bec7663",
+    "condition": "noise_30db",
+    "base_configuration": 2,
+    "parameters": {
+      "noise_snr_db": 30
+    }
+  },
+  {
+    "fixture": "robust-02-14",
+    "reference_sha256": "1576396d218b4dbb4fe2689858263a984f7b3b959bb847167f86b4a1263c1bf1",
+    "condition": "noise_15db",
+    "base_configuration": 2,
+    "parameters": {
+      "noise_snr_db": 15
+    }
+  },
+  {
+    "fixture": "robust-02-15",
+    "reference_sha256": "da5835211c778a5d0bd4332ef9b8b4099009f3f526de20de3e065900a7bda6db",
+    "condition": "noise_5db",
+    "base_configuration": 2,
+    "parameters": {
+      "noise_snr_db": 5
+    }
+  },
+  {
+    "fixture": "robust-02-16",
+    "reference_sha256": "2e8519a76bb13b49e481df58f570b6f24a87a536967d68a479df2a02fbab9fe4",
+    "condition": "tone_20db",
+    "base_configuration": 2,
+    "parameters": {
+      "tone_snr_db": 20
+    }
+  },
+  {
+    "fixture": "robust-02-17",
+    "reference_sha256": "56a1c7272dd7518d5390dc9303c9f07f920bf37d6a9482b9dcf713bb521b0394",
+    "condition": "tone_10db",
+    "base_configuration": 2,
+    "parameters": {
+      "tone_snr_db": 10
+    }
+  },
+  {
+    "fixture": "robust-02-18",
+    "reference_sha256": "4a5537dc45e92e1e6412c060d172e633dee9877c1b9f99d2f3a7d9069b54621f",
+    "condition": "tone_0db",
+    "base_configuration": 2,
+    "parameters": {
+      "tone_snr_db": 0
+    }
+  },
+  {
+    "fixture": "robust-02-19",
+    "reference_sha256": "ff95e68507e1ce994954d6cfd720c9144fb6ee8b2a8d54ada070374ab4fbcf96",
+    "condition": "matched_gap_burst",
+    "base_configuration": 2,
+    "parameters": {
+      "gap_burst": true
+    }
+  },
+  {
+    "fixture": "robust-02-20",
+    "reference_sha256": "88c103638c70b2e550fa19406a1504a94aba2b3ed2ad994874e0f60495d1a61d",
+    "condition": "breath_like",
+    "base_configuration": 2,
+    "parameters": {
+      "breath_like": true
+    }
+  },
+  {
+    "fixture": "robust-02-21",
+    "reference_sha256": "24d521239979b243a926532d0c6f0a30754ec0b0f8d544f0b9e029373053ccf9",
+    "condition": "short_reverb",
+    "base_configuration": 2,
+    "parameters": {
+      "reverb_rt60": 0.2
+    }
+  },
+  {
+    "fixture": "robust-02-22",
+    "reference_sha256": "b83a21d5bac7eab430c71e36816dc2a662f766d190e79ebf4d11c94e6d0cb129",
+    "condition": "long_reverb",
+    "base_configuration": 2,
+    "parameters": {
+      "reverb_rt60": 0.6
+    }
+  }
+]
