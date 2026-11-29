@@ -1,0 +1,44 @@
+{
+  "assignment": "ACE-03",
+  "publication_acceptable_recordings": 0,
+  "total_recordings": 4,
+  "descriptive_score_differences": {
+    "turbo_reference_minus_control": {
+      "vocal_realism": 0,
+      "instrumental_realism": 1,
+      "musical_arrangement": 0,
+      "overall_quality": 1
+    },
+    "sft_reference_minus_control": {
+      "vocal_realism": -2,
+      "instrumental_realism": 0,
+      "musical_arrangement": 0,
+      "overall_quality": -1
+    },
+    "sft_minus_turbo_without_reference": {
+      "vocal_realism": 1,
+      "instrumental_realism": 1,
+      "musical_arrangement": 0,
+      "overall_quality": 1
+    },
+    "sft_minus_turbo_with_reference": {
+      "vocal_realism": -1,
+      "instrumental_realism": 0,
+      "musical_arrangement": 0,
+      "overall_quality": -1
+    }
+  },
+  "quality_target_met": false,
+  "preferred_recording": null,
+  "next_research_direction": "Source-audio structure conditioning, followed by qualified multitrack generation.",
+  "limitations": [
+    "One song, composition, reference and synthesis seed.",
+    "Single listener.",
+    "Previously heard Turbo recordings may be recognizable.",
+    "Model and standard inference configuration changed together.",
+    "Ordinal listening scores are descriptive.",
+    "SFT advanced track support remains unqualified.",
+    "RMS matching is not perceptual loudness matching."
+  ],
+  "production_changes": false
+}

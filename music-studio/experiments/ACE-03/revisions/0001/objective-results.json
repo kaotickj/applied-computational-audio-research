@@ -1,0 +1,82 @@
+{
+  "assignment": "ACE-03",
+  "result": "sft_comparison_completed",
+  "completed_at": "2026-11-29T02:33:37.985026+00:00",
+  "language_model_executions": 0,
+  "new_synthesis_executions": 2,
+  "changed_request_fields": [
+    "guidance_scale",
+    "inference_steps",
+    "shift",
+    "synth_model"
+  ],
+  "shared_composition_codes": true,
+  "fixed_synthesis_seed": 20261123,
+  "direct_wav24_output": true,
+  "metrics": {
+    "turbo-control": {
+      "duration_seconds": 77.2,
+      "sample_rate": 48000,
+      "channels": 2,
+      "rms": 0.14458088079320663,
+      "sample_peak": 0.9999998807907104,
+      "near_full_scale_samples": 76,
+      "file_sha256": "fd34259dc2e340e79ee526cdabc6c50dfbbe2c4cddc0bc0cc040d92b48b36f6c",
+      "pcm_sha256": "37a34e28038c77f25782ebfcc69f2aa4738ff450c6c3740554d7b56318e64a83"
+    },
+    "turbo-reference": {
+      "duration_seconds": 77.2,
+      "sample_rate": 48000,
+      "channels": 2,
+      "rms": 0.14308554312082225,
+      "sample_peak": 0.9999998807907104,
+      "near_full_scale_samples": 76,
+      "file_sha256": "701c758be8b712b5510aabab1e2f651bd78a94b4751a69615abd3ac615d15fe7",
+      "pcm_sha256": "0e7bdacbb0ea66f29bbb0178b88e0456c650f2b4c09a8c602e076f54f2a717dd"
+    },
+    "sft-control": {
+      "duration_seconds": 77.2,
+      "sample_rate": 48000,
+      "channels": 2,
+      "rms": 0.1217853114989539,
+      "sample_peak": 0.9999998807907104,
+      "near_full_scale_samples": 81,
+      "file_sha256": "f7385fe89044e96c8f48ad37d0e4934ccf17ce83463e74c939a400c02e67be3e",
+      "pcm_sha256": "7f89748fdc39ddaf1209403eeaa3b71ada83fad4ae5b63a39dd864042de9ee72"
+    },
+    "sft-reference": {
+      "duration_seconds": 77.2,
+      "sample_rate": 48000,
+      "channels": 2,
+      "rms": 0.1273531177463735,
+      "sample_peak": 0.9999998807907104,
+      "near_full_scale_samples": 76,
+      "file_sha256": "254d8e82cb735e0247b691836aae6505177315e8a1ad658999b4a6c5a47835a3",
+      "pcm_sha256": "0f36906f81030c1a946b875cfdac98ea81cf891b7683587bb0a13bb8f98ea414"
+    }
+  },
+  "stages": [
+    {
+      "stage": "sft-control",
+      "started_at": "2026-11-29T02:32:34.657925+00:00",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 27.617459340021014
+    },
+    {
+      "stage": "sft-reference",
+      "started_at": "2026-11-29T02:33:02.276116+00:00",
+      "status": "completed",
+      "returncode": 0,
+      "elapsed_seconds": 29.96811770601198
+    }
+  ],
+  "production_changes": false,
+  "private_handoff_commit": "d07fed1bdfcdecef3b1cc3dcfbbf153ae001aea3",
+  "central_sha256": "01f94352fe1f48085514a6f50302381c7059ebf53e60dfb6f57a29efbb25b59c",
+  "listening": {
+    "target_rms": 0.09742826081351688,
+    "sample_count": 4,
+    "blind_key_sha256": "862644951dc569a41c5fda11848abbba63a925ee7be6ac525fc11b9f6e6350cd"
+  }
+}
