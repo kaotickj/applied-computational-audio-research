@@ -8,14 +8,16 @@
 
 ## Public research and automated reporting
 
-The owner authorizes one public canonical academic repository, routine rights-cleared research reports and reproduction scripts, and public contributions. Repository visibility is not an identity or availability gate. Verify repository ID, name, remote URL, branch and current revision; observe actual visibility only to prevent restricted disclosure. Preserve academic naming, paths, provenance, classifications, checksums, immutability and verified receipts. Routine publication-safe packages use public-research and sanitized opaque evidence identifiers without separate manual approval. Restricted private-research packages remain local when the destination is public. Never auto-promote restricted evidence. See PUBLICATION_POLICY.md and tools/research-sync/README.md for the intake and deployment state. New research is paused until the onboarding reconciliation is integrated and applicable local onboarding is reconciled. Historical handoff entries record past conditions and do not override current AGENTS.md or linked policies.
+The owner authorizes one public canonical academic repository, routine rights-cleared research reports and reproduction scripts, and public contributions. Repository visibility is not an identity or availability gate. Verify repository ID, name, remote URL, branch and current revision; observe actual visibility only to prevent restricted disclosure. Preserve academic naming, paths, provenance, classifications, checksums, immutability and verified receipts. Routine publication-safe packages use public-research and sanitized opaque evidence identifiers without separate manual approval. Restricted private-research packages remain local when the destination is public. Never auto-promote restricted evidence. See PUBLICATION_POLICY.md and tools/research-sync/README.md for the intake and deployment state. Resume scoped research only after academic, applicable application and central local onboarding reconciliation is verified and the planned runner uses the required reporting path. Historical handoff entries record past conditions and do not override current AGENTS.md or linked policies.
 
 
 ## Mandatory reporting and continuity gate (2026-11-27)
 
 Follow [RESEARCH_WORKFLOW.md](RESEARCH_WORKFLOW.md) for assignment registration, incremental evidence capture, coordinator verification and undocumented-work recovery.
 
-Every experimental runner must attach the durable report and print its exact verified academic integration commit and job key at the end of execution. Use the existing local Research Sync submit/run/receipt workflow where available; follow the mandatory end-of-run report attachment section in RESEARCH_WORKFLOW.md.
+Every authorized experimental execution, including negative, failed, interrupted, blocked and inconclusive runs, must be registered before launch and finalized at runtime through the qualified shared experiment finalizer. Use `research-experiment` where installed, or the installed `experiment_finalize.py run` interface with the shared registered journal directory. Provide a fresh evidence directory, verified source revision, unique job identity, explicit rights-cleared evidence and eligible reproduction scripts; keep restricted primary artifacts local. Finalization invokes Research Sync, saves the normalized immutable record and exact verified receipt, or durable pending status and recovery instructions. Scheduled recovery handles abandoned registered runs without rerunning the experiment. Never select runs for reporting according to outcome. Migrate legacy self-reporting runners before new experimental use to avoid duplicate submissions. Do not retrofit historical evidence, ordinary application use, third-party code or routine non-research unit tests. Remote workers without local intake use approved immutable distributed submission and preserve a normalized runtime record even when integration is pending. See `tools/research-sync/EXPERIMENT_FINALIZE.md`.
+
+The local runtime helper and scheduled recovery are qualified and deployed (RS-FINALIZE-01/02/03). Verify each runner's adoption before new experiments; this does not certify historical runs or constitute server-side enforcement.
 
 Reporting is part of execution, not a separate assignment or end-of-session task. Never wait for an owner reminder. This applies to local, remote, delegated and owner-executed-script workflows.
 
@@ -151,4 +153,4 @@ This checkpoint supersedes older pending Music Studio
 registry, source synchronization and historical-intake
 status statements. Historical records remain preserved.
 
-Publication: withheld_pending_authorization.
+Historical publication disposition at that checkpoint: withheld_pending_authorization. Current routine public-safe reporting follows the policy above.

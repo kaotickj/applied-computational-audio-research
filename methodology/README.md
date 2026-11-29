@@ -29,3 +29,5 @@ Human annotation, independent reproduction, replication on independent data, and
 ## Reproducibility and public reporting (2026-11-29)
 
 Share eligible reproduction scripts, configurations, protocols and results through canonical Research Sync, following academic naming, sanitized provenance, checksum and manifest conventions. The coordinator does not execute submitted scripts. Preserve restricted originals and blinded evidence outside public Git. No separate manual approval for routine rights-cleared reports. No change to frozen protocols, recognition criteria, timing standards or validation isolation.
+
+Authorized internal experiments must register before execution and use the runtime reporting workflow in [RESEARCH_WORKFLOW.md](../RESEARCH_WORKFLOW.md), regardless of outcome. Recovery is not experimental repetition. Preserve rights-cleared reproduction scripts and report restricted evidence limitations. Independent public contributors may use ordinary contribution channels.

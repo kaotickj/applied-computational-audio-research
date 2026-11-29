@@ -16,7 +16,7 @@ Every meaningful milestone from authorized research workstreams must be accounte
 | Broadcast Station Handy application | kaotickj/plagues-broadcast-station-handy | 1471026644 | Private |
 | Legacy Broadcast Station (not a Handy development target) | kaotickj/plagues-broadcast-station | 1429312720 | Public |
 
-Verify identity, remote URL, active branch and HEAD before each write; visibility is not an identity gate. Voice Studio active development branch and local checkout still require verification. Never modify the legacy repository for Handy research.
+Verify identity, remote URL, active branch and HEAD before each write; visibility is not an identity gate. Verify each application's active development branch and actual local checkout before editing or execution. Never modify the legacy repository for Handy research.
 
 ## Milestone workflow
 
@@ -29,7 +29,7 @@ Verify identity, remote URL, active branch and HEAD before each write; visibilit
 
 Sync applies to successful, failed, blocked and exploratory experiments, as well as confirmed findings. It does not require copying the entire application codebase into this research repository or committing unrelated application changes. Existing historical evidence remains an import backlog until verified and committed.
 
-The prior coordinator is deployed. The visibility-independent source was integrated in PR #26; its local deployment and live receipt remain pending. See tools/research-sync/README.md and handoff.md.
+The visibility-independent coordinator is deployed and live-qualified at academic integration commit `853b16fdf2ba052351777a77d8c14954c972f117`. Runtime finalization and scheduled registered-journal recovery are also locally qualified. See tools/research-sync/README.md and handoff.md.
 
 ## Distributed agent coordination
 
@@ -63,3 +63,7 @@ The owner authorizes routine public-safe reporting; separate formal releases, ex
 Initiate reporting without owner reminders at every meaningful milestone, including failures, discoveries, owner decisions and interruptions. Preserve evidence, update applicable application and local continuity records and research dossier, submit academic evidence through the approved route, and record publication disposition before advancing dependent work. Verify actual application and academic commits and coordinator receipt; distinguish staged, submitted, integrated and verified. If blocked, retain evidence, record exact incomplete leg, reason, responsible party and next action. Independent authorized work may continue only where continuity and integrity are not compromised. Never claim full synchronization with an outstanding applicable leg. Follow AGENTS.md; coordinator authority and restricted-evidence protections remain intact.
 
 Authorized agents open PRs only when the candidate is tested, reviewed and ready to merge, and merge their own ready PRs with an expected-head check and verified integration. Follow AGENTS.md standing orders, including coordinator serialization and required reviews; never merge immutable research-submit branches.
+
+## Runtime reporting
+
+Every authorized experimental execution, including negative, failed, interrupted, blocked and inconclusive runs, must be registered before launch and finalized at runtime through the qualified shared experiment finalizer. Use `research-experiment` where installed, or the installed `experiment_finalize.py run` interface with the shared registered journal directory. Provide a fresh evidence directory, verified source revision, unique job identity, explicit rights-cleared evidence and eligible reproduction scripts; keep restricted primary artifacts local. Finalization invokes Research Sync, saves the normalized immutable record and exact verified receipt, or durable pending status and recovery instructions. Scheduled recovery handles abandoned registered runs without rerunning the experiment. Never select runs for reporting according to outcome. Migrate legacy self-reporting runners before new experimental use to avoid duplicate submissions. Do not retrofit historical evidence, ordinary application use, third-party code or routine non-research unit tests. Remote workers without local intake use approved immutable distributed submission and preserve a normalized runtime record even when integration is pending. See `tools/research-sync/EXPERIMENT_FINALIZE.md`.

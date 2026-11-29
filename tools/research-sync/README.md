@@ -24,7 +24,7 @@ Only explicit manifest paths are staged. Manual handoff content is preserved aro
 
 Conservative secret pattern screening is an additional gate, not a guarantee that arbitrary text is safe. Human-curated explicit submissions remain required. Symlinks, traversal, unlisted files, binaries, bulk media/weights/NPZ/caches and nonallowlisted extensions are rejected. Maximum 20 MiB per file, 100 MiB per package, 5000 files. Do not submit blind holdout labels, active inference outputs or material without rights review. Protect locally private artifacts and source consent.
 
-The service does not watch arbitrary application directories or infer scientific completion. Future agents submit compact records deliberately. It never runs reproduction code. No inference or thermal-policy changes are part of deployment. GPU workloads are governed by the current owner-authorized protocol in RESEARCH_AGREEMENT.md section 10 and the central master; the coordinator itself does not run inference.
+The service does not watch arbitrary application directories or infer scientific completion. Authorized experimental runners use the shared finalizer to submit explicitly curated compact records at runtime; the recovery timer scans registered execution journals only. It never runs reproduction code. No inference or thermal-policy changes are part of deployment. GPU workloads are governed by the current owner-authorized protocol in RESEARCH_AGREEMENT.md section 10 and the central master; the coordinator itself does not run inference.
 
 ## Validation
 
@@ -48,6 +48,10 @@ retry_max_seconds = 3600
 
 The 1,000-branch global stop is removed; known immutable submissions are skipped and new ones are processed in batches. Per-file, package and manifest size bounds remain unchanged in this focused patch. No database migration. Existing approval files, if any, are ignored rather than deleted.
 
-Qualification must include the complete regression suite and a live sanitized receipt before reporting deployment as verified. Source qualification: 63 tests passed at 5267b9618fad3bdec771821fed86cd7b05b2c3a4; PR #26 integrated at f8d2e11564396d67c4b9540e4af2820924ce6b4d. Local installation and live verification remain pending. See ../../supplementary-material/rs-visibility-01-20261129/qualification.md.
+Qualification must include the complete regression suite and a live sanitized receipt before reporting deployment as verified. Source qualification: 63 tests passed at 5267b9618fad3bdec771821fed86cd7b05b2c3a4; PR #26 integrated at f8d2e11564396d67c4b9540e4af2820924ce6b4d. Local installation and live verification passed; academic integration commit `853b16fdf2ba052351777a77d8c14954c972f117`. See ../../supplementary-material/rs-visibility-01-20261129/qualification.md.
 
 Authorized agents open PRs only when the candidate is tested, reviewed and ready to merge, and merge their own ready PRs with an expected-head check and verified integration. Follow AGENTS.md standing orders, including coordinator serialization and required reviews; never merge immutable research-submit branches.
+
+## Experiment finalization
+
+See [EXPERIMENT_FINALIZE.md](EXPERIMENT_FINALIZE.md) for the deployed interface and qualification. Use it for every new authorized experimental execution, including unsuccessful outcomes. Preserve the verified receipt or durable pending status; recovery never repeats inference.

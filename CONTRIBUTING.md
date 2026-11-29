@@ -259,7 +259,7 @@ Automated workflows must not circumvent publication restrictions, research blind
 
 Contributors must not introduce unauthorized paid services, excessive resource consumption or unapproved external data transfers.
 
-Hardware-intensive experiments must comply with documented safety requirements appropriate to the execution environment. Authorized automated workers operate within assigned scope under an accountable human or organization; follow applicable accepted operational policies, shared resource locking and restricted-access controls. New technical enforcement is not presumed deployed.
+Hardware-intensive experiments must comply with documented safety requirements appropriate to the execution environment. Authorized automated workers operate within assigned scope under an accountable human or organization; follow applicable accepted operational policies, shared resource locking and restricted-access controls. The local shared experiment finalizer and registered recovery timer are qualified; authorized internal runners must adopt the runtime reporting workflow. Independent public contributors are not required to install the owner's local tools.
 
 ## 15. Contribution review and acceptance
 
@@ -330,7 +330,7 @@ Its objective is to discover what is demonstrably true, understand why it is tru
 
 ## Internal research reporting cadence (2026-11-27)
 
-Authorized internal research producers must report each meaningful increment as it occurs, including failed, interrupted, inconclusive and blocked work, methodological changes, technical discoveries and owner decisions. Preserve primary evidence and update applicable handoffs before advancing dependent work. Follow AGENTS.md and SYNCHRONIZATION.md for the completion gate, immutable submissions and verified receipt accounting. A conversation, proposed update or unverified submission is not completion. This clarification applies to internal authorized work, not independent public research absent applicable agreement.
+Authorized internal research producers must report each meaningful increment as it occurs, including failed, interrupted, inconclusive and blocked work, methodological changes, technical discoveries and owner decisions. Preserve primary evidence and update applicable handoffs before advancing dependent work. Follow AGENTS.md and SYNCHRONIZATION.md for the completion gate, immutable submissions and verified receipt accounting. Every authorized experiment must register before execution and produce its normalized record through the coordinator during finalization, including negative, failed and interrupted runs; recover abandoned registered executions without rerunning. A conversation, proposed update or unverified submission is not completion. This clarification applies to internal authorized work, not independent public research absent applicable agreement.
 
 ## Standing orders for authorized agents
 
