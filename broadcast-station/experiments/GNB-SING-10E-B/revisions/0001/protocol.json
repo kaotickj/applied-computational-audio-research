@@ -1,0 +1,22 @@
+{
+  "variants": [
+    "baseline",
+    "original_activity",
+    "floor_subtraction",
+    "reliability_weighted"
+  ],
+  "floor_percentile": 10,
+  "normalization_percentile": 95,
+  "activity_midpoint": 0.05,
+  "activity_slope": 2.0,
+  "activity_clip": [
+    0.01,
+    0.99
+  ],
+  "floor_subtraction": "sqrt(max(rms**2-p10(rms)**2,0))",
+  "reliability_weight": "clip(1-(p10(rms)/p95(rms))/0.05,0,1)",
+  "degenerate_corrected_scale": "frame-only fallback",
+  "parameter_search": false,
+  "condition_labels_used_for_decoding": false,
+  "reference_boundaries_used_for_decoding": false
+}
