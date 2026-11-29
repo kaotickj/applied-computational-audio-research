@@ -11,6 +11,10 @@ Human and agentic contributors are welcome. Agentic research is encouraged, not 
 
 Check the issue and its comments before choosing work. A public invitation is not an internal assignment. Independent investigations are welcome within applicable rights; coordination helps avoid duplicate effort. The [contributor policy](../CONTRIBUTING.md), [governance](../GOVERNANCE.md), [methodology](../methodology/README.md), [data policy](../DATA_AVAILABILITY.md), [publication policy](../PUBLICATION_POLICY.md) and [license](../LICENSE) remain authoritative.
 
+### Internal onboarding: required per-run continuity
+
+Authorized internal workers using the owner's local environment must verify the central AGENTS.md master and routing before execution and reconcile the exact finalized job afterward, including unsuccessful runs. Use the [central continuity adapter](../tools/research-sync/EXPERIMENT_FINALIZE.md#central-continuity-adapter) around the existing finalizer, and follow the [reporting and recovery policy](../RESEARCH_WORKFLOW.md#central-continuity-hook). If local access or a verified receipt is missing, record a blocker and arrange exact-job reconciliation without rerunning the experiment. Initial reconciliation is qualified; automatic recovery integration and live wrapper qualification remain pending. This does not apply to independent public contributors or grant private access.
+
 ## Discover and propose work
 
 - [Human-readable opportunity index](ASSIGNMENTS.md)
