@@ -1,5 +1,3 @@
-> **RS-VISIBILITY-01 corrective candidate (2026-11-29).** Owner direction: repository identity is independent of visibility; preserve academic path/naming conventions, provenance, hashes and manifests; permit reproduction scripts; remove per-report manual approval. This branch is not yet qualified or deployed. Earlier RS-PUBLIC-01 approval procedure is superseded by this candidate only after integration and deployment.
-
 # Plague's Research Sync
 
 One-way research preservation. Python 3.11+ standard library, Git and authenticated `gh`; no AI, GPU, paid service or submitted-script execution. Never run as root. Only the canonical academic repository ID 1472274998/main is accepted, whether public or private. Source IDs are checked independently. The legacy Broadcast Station repository is not a destination.
@@ -50,4 +48,6 @@ retry_max_seconds = 3600
 
 The 1,000-branch global stop is removed; known immutable submissions are skipped and new ones are processed in batches. Per-file, package and manifest size bounds remain unchanged in this focused patch. No database migration. Existing approval files, if any, are ignored rather than deleted.
 
-Qualification must include the complete regression suite and a live sanitized receipt before reporting deployment as verified. No production installation or test result is claimed by this branch.
+Qualification must include the complete regression suite and a live sanitized receipt before reporting deployment as verified. Source qualification: 63 tests passed at 5267b9618fad3bdec771821fed86cd7b05b2c3a4; PR #26 integrated at f8d2e11564396d67c4b9540e4af2820924ce6b4d. Local installation and live verification remain pending. See ../../supplementary-material/rs-visibility-01-20261129/qualification.md.
+
+Authorized agents open PRs only when the candidate is tested, reviewed and ready to merge, and merge their own ready PRs with an expected-head check and verified integration. Follow AGENTS.md standing orders, including coordinator serialization and required reviews; never merge immutable research-submit branches.

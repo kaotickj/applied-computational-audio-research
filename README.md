@@ -2,9 +2,9 @@
 
 **Research program:** Applied Computational Audio Research  
 **Principal researcher:** Kaotick Jay, independent researcher  
-**Status:** Private research in progress. Not a published or peer-reviewed work.
+**Status:** Public research in progress. Not formally published or peer-reviewed.
 
-This private repository is the canonical academic record of research undertaken for Plague's Voice Studio, Plague's Broadcast Station: Handy Edition and authorized related Local Chat investigations. It separates scientific evidence, experimental methods and reproducibility tools from application development.
+This public repository is the canonical academic record of research undertaken for Plague's Voice Studio, Plague's Broadcast Station: Handy Edition and Plague's Music Studio; Local Chat is supporting infrastructure. It separates scientific evidence, experimental methods and reproducibility tools from application development.
 
 ## Research tracks
 
@@ -26,12 +26,14 @@ The intended outputs are a comprehensive academic monograph and two focused rese
 - [Research Participation Agreement](RESEARCH_AGREEMENT.md): affirmative acceptance for authorized internal participants.
 - [Contributor policy](CONTRIBUTING.md): integrity, reporting and attribution.
 - [Publication policy](PUBLICATION_POLICY.md): privacy, ethics, licensing and release gates.
-- [Controlled publication](tools/publication/README.md): merged workflow; live transfer qualification pending.
+- [Public research transition](PUBLIC_RESEARCH_TRANSITION.md): current public governance and verified transition state.
 - [Implementation roadmap](https://github.com/kaotickj/applied-computational-audio-research/issues/3): outstanding governance and infrastructure work.
 - [Change history](CHANGELOG.md): milestones.
 
-This private repository is not the production application repository. Research does not imply authorization to deploy experimental classifiers or modify other repositories.
+This public repository is not the production application repository. Research does not imply authorization to deploy experimental classifiers or modify other repositories.
 
 ## Cross-project synchronization
 
-All meaningful authorized research milestones must be kept synchronized here, alongside applicable application records. The separate controlled publication destination, `kaotickj/applied-computational-audio`, remains private pending owner authorization. No ordinary research commit triggers public disclosure. See [SYNCHRONIZATION.md](SYNCHRONIZATION.md) for the mandatory workflow and privacy boundaries.
+All meaningful authorized milestones must be accounted for here, with applicable application records and restricted evidence retained locally. Routine rights-cleared reports and reproduction scripts are authorized for public synchronization; the separate publication mechanism is suspended. See [SYNCHRONIZATION.md](SYNCHRONIZATION.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Authorized agents follow [AGENTS.md](AGENTS.md): open pull requests only when ready to merge and merge their own authorized ready PRs. Immutable research evidence is integrated through Research Sync, not PR merges.

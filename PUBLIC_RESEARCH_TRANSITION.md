@@ -1,25 +1,19 @@
-> Owner clarification (2026-11-29): Repository visibility must not be an identity or availability gate. Retain academic naming, path conventions, manifest classifications, provenance, immutable evidence and receipts. Reproduction scripts are first-class evidence, subject to disclosure and rights screening; never execute submitted scripts in the coordinator. Routine publication-safe reports require no separate manual approval file. Historical restricted packages must not be silently promoted into public Git. This clarification supersedes conflicting per-package approval proposals. The corrective implementation is subject to qualification and coordinator-controlled integration.
+# Public research policy and transition — 2026-11-29
 
-# Public research transition — 2026-11-29
+The owner authorized one public canonical academic repository (ID 1472274998, main). Public contributions, independent replication and criticism are welcomed. Ordinary public contributors do not require internal participation acceptance; scoped internal workers retain their accepted duties. Routine rights-cleared scientific reports, protocols and reproduction scripts are authorized for public synchronization without a separate manual approval file. No blanket SRRL license is inferred; see LICENSE and PUBLICATION_POLICY.md.
 
-Owner direction: one public canonical research repository, open to public contributions. Repository ID 1472274998, main, verified baseline 54afb0304fcafb861df15fa81ec600a8e65d22c5. This is a governance candidate, not a deployment receipt.
+Repository visibility is not an identity or availability gate. Preserve academic paths and naming, manifest classifications, sanitized provenance, hashes, immutable revisions and verified receipts. Keep actual credentials, restricted material, private code, personal paths and sealed holdout evidence outside public Git; never silently promote legacy private-research packages. The coordinator never executes submitted scripts. Configurable batch and retry controls replace permanent exhaustion and the global branch ceiling. Existing file/package bounds remain in place.
 
-## Operating policy
-Public reading, independent criticism, replication and rights-cleared contributions via issues and pull requests are welcomed. No internal agreement is required for ordinary public participation. Authorized internal workers retain applicable accepted duties. Existing licenses and contributor rights are unchanged. Designate SRRL releases explicitly with exact scope, revision and rights review; do not infer a blanket license from public visibility.
+Authorized agents open PRs only when the candidate is tested, reviewed and ready to merge, and merge their own ready PRs with an expected-head check and verified integration. Follow AGENTS.md standing orders, including coordinator serialization and required reviews; never merge immutable research-submit branches.
 
-Routine disclosure-reviewed scientific reports are authorized for the canonical public repository. External deposits, manuscripts and separate releases remain separately controlled. Keep restricted data, private code, credentials, personal paths, unlicensed materials and sealed validation evidence outside public Git, including submission branches and pull requests. Use opaque evidence identifiers and hashes where safe. Never expose protected reference data or predictions to compromise a frozen experiment. Preserve negative results and disclose limitations and AI assistance.
+## Verified transition checkpoint
 
-## Coordinator transition
-Existing Research Sync is documented as private-only. Do not merely flip the visibility check. Qualify explicit public destination verification, positive public-safe classification, pre-upload rights/disclosure review, sanitized provenance, rejection of restricted packages, historical receipt compatibility, failure recovery and immutable integration. Existing private-research manifests are historical and not automatically eligible for new uploads. Preserve their local receipts, schema and evidence; do not rewrite history or replay private jobs. Public contributions are reviewed before trusted intake; public Git itself cannot enforce confidentiality after upload. Audit current reachable history, branches, tags, assets and logs for accidental exposure; report findings privately and seek owner direction for remediation.
+- PR #24: public governance integrated at 41da2d0b58979c7041cbe89dec08afdad6b6d1f4.
+- PR #25: initial implementation integrated at 8c6920a9c3b996787b81f2c5f92e973ded814b82; superseded by PR #26. Not deployed in this workflow.
+- PR #26: corrective implementation integrated at f8d2e11564396d67c4b9540e4af2820924ce6b4d. 63 regression tests passed at 5267b9618fad3bdec771821fed86cd7b05b2c3a4. See [qualification record](supplementary-material/rs-visibility-01-20261129/qualification.md).
+- Local coordinator deployment and live receipt verification remain pending. Preserve existing receipts and restricted evidence.
+- Outstanding GNB-TIMING-01-AUTO report must be recovered from existing saved evidence without repeating inference.
+- Audit existing public exposure and identify authorized SRRL releases; handle any restricted findings privately.
+- Reconcile local central and application onboarding via authorized local routes; verify actual changes.
 
-## Mandatory reporting
-Every meaningful milestone requires durable evidence, exact revisions and hashes, application disposition, verified coordinator receipt or explicit pending reason, and public disclosure disposition. Local restricted evidence remains local. No dependent work advances with undocumented results. Coordinator owns main, handoff and changelog updates. The governance branch requires review and serialized integration under the existing coordinator lock. No production deployment or test pass claimed.
-
-## Outstanding work and handoff
-- Qualify and deploy public-safe coordinator changes before new scientific uploads; responsible: coordinator/operator.
-- Audit existing public exposure and establish exact authorized release designations; responsible: owner/coordinator.
-- Reconcile central local AGENTS and application continuity through authorized local route; responsible: directing agent with local operator.
-- Recover outstanding timing benchmark report from saved evidence without rerunning inference; check exact existing receipt before submission; responsible: directing agent/coordinator.
-- Record verified integration and deployment receipts. Application leg: no application change in this governance candidate. Academic leg: governance review pending. Publication: public policy candidate only; no new scientific evidence released here.
-
-Material AI assistance: ChatGPT drafted this governance candidate; owner/coordinator review required.
+The separate publication infrastructure is suspended. Mandatory reporting continues; no new research before onboarding reconciliation is integrated. The current handoff and verified receipts govern execution state.

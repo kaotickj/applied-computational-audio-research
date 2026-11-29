@@ -1,8 +1,6 @@
-> **Owner decision, 2026-11-29: public canonical research.** The canonical repository is public by explicit owner authorization. The owner directs routine publication of disclosure-reviewed, rights-cleared scientific reports and welcomes independent public contributions via issues and pull requests. This decision supersedes conflicting private-destination and separate-publication architecture instructions below; those passages are historical, not operational authority. Every public branch, PR, issue and commit is a disclosure surface. Keep credentials, restricted recordings, personal paths, private application code, sealed validation evidence and materials without distribution rights outside public Git. Ordinary public contributors need not accept internal participation terms merely to contribute or criticize; scoped internal access and duties still require affirmative acceptance. Public visibility does not itself designate an SRRL Authorized Release, relicense historical materials, authorize external deposits or certify results. Preserve mandatory reporting, immutable evidence, coordinator-controlled integration and verified receipts. Until public-safe intake is qualified and deployed, retain reports locally and explicitly account for pending synchronization; do not bypass existing checks. See PUBLIC_RESEARCH_TRANSITION.md.
-
 # Research workflow and reporting recovery
 
-Owner-approved internal operating clarification, 2026-11-27. Read with AGENTS.md, GOVERNANCE.md, SYNCHRONIZATION.md and tools/research-sync/DISTRIBUTED.md. No new publication, deployment, spending or holdout authorization.
+Owner-approved internal operating clarification, 2026-11-27. Read with AGENTS.md, GOVERNANCE.md, SYNCHRONIZATION.md and tools/research-sync/DISTRIBUTED.md. Routine public-safe reporting is authorized; this does not authorize deployment, spending or holdout access.
 
 ## Before execution
 Register assignment in the existing authorized work queue or durable handoff: unique identity, operator, scope, baseline, protocol, expected evidence, reporting destinations and resource permissions. Check outstanding reporting obligations and avoid duplicate work. Initialize a private execution record before starting an experiment. Capture commands, inputs, configuration and provenance during execution; preserve outputs and failure records incrementally, independent of conversation history where practical.
@@ -28,7 +26,7 @@ Recover when possible. Repeat when necessary. Never fabricate.
 
 ## Mandatory end-of-run report attachment (owner decision, 2026-11-27)
 
-Every research runner must include reporting in its execution/finalization path, not as a separate owner assignment. Initialize a durable assignment and execution receipt before running; preserve commands, exact source revision, model/runtime, hashes, outputs and diagnostics even on failure. Curate the compact private report (sufficient evidence for remote analysis, subject to rights/privacy review), update handoff and dossier, and prepare an immutable schema-1 package in a private directory. For an authorized local producer, invoke the existing commands from the runner:
+Every research runner must include reporting in its execution/finalization path, not as a separate owner assignment. Initialize a durable assignment and execution receipt before running; preserve commands, exact source revision, model/runtime, hashes, outputs and diagnostics even on failure. Curate a public-safe report with reproduction scripts, sanitized provenance and academic naming conventions (retain restricted originals locally), update handoff and dossier, and prepare an immutable schema-1 package in a private staging directory, with privacy=public-research for routine eligible reports. No separate manual approval file is required by the qualified corrective source; verify installed revision before using it. For an authorized local producer, invoke the existing commands from the runner:
 
 ```sh
 research-sync submit "$PACKAGE"
@@ -51,10 +49,12 @@ Submission commit: <actual SHA or not applicable for local intake>
 Academic synchronization: VERIFIED
 Academic integration commit: <exact verified SHA>
 Verified at: <receipt timestamp>
-Publication: withheld_pending_authorization
+Publication: <actual disposition, e.g. published_verified>
 Outstanding: <none or precise pending obligations>
 ```
 
 ## Policy source ownership and execution boundaries
 
-The central local master owns shared GPU operations and cross-project continuity. Academic methodology/README.md owns research reference/isolation rules; application AGENTS.md owns engineering and production behavior; handoffs own verified state and next steps. Current scoped owner directions supersede conflicting standing operational text. Historical reports, original manifests, frozen outputs and Git history remain unchanged. Academic governance changes require reviewed dedicated branches and coordinator-controlled serialized integration under the existing process lock, a clean verified checkout and a non-force push. Ordinary branch integration orders never authorize merging immutable submissions or bypassing review/release boundaries.
+The central local master owns shared GPU operations and cross-project continuity. Academic methodology/README.md owns research reference/isolation rules; application AGENTS.md owns engineering and production behavior; handoffs own verified state and next steps. Current scoped owner directions supersede conflicting standing operational text. Historical reports, original manifests, frozen outputs and Git history remain unchanged. Academic governance changes require reviewed dedicated branches, verified base and source, serialized integration and non-force merge. Authorized agents open PRs only when the candidate is tested, reviewed and ready to merge, and merge their own ready PRs with an expected-head check and verified integration. Follow AGENTS.md standing orders, including coordinator serialization and required reviews; never merge immutable research-submit branches.
+
+Public-safe evidence includes eligible reproduction scripts; the coordinator stores but does not execute them. Visibility is not repository identity. Do not auto-promote legacy private packages or disclose restricted data. Preserve all mandatory reporting obligations even when live integration is blocked.

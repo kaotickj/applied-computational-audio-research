@@ -1,5 +1,3 @@
-> **Owner decision, 2026-11-29: public canonical research.** The canonical repository is public by explicit owner authorization. The owner directs routine publication of disclosure-reviewed, rights-cleared scientific reports and welcomes independent public contributions via issues and pull requests. This decision supersedes conflicting private-destination and separate-publication architecture instructions below; those passages are historical, not operational authority. Every public branch, PR, issue and commit is a disclosure surface. Keep credentials, restricted recordings, personal paths, private application code, sealed validation evidence and materials without distribution rights outside public Git. Ordinary public contributors need not accept internal participation terms merely to contribute or criticize; scoped internal access and duties still require affirmative acceptance. Public visibility does not itself designate an SRRL Authorized Release, relicense historical materials, authorize external deposits or certify results. Preserve mandatory reporting, immutable evidence, coordinator-controlled integration and verified receipts. Until public-safe intake is qualified and deployed, retain reports locally and explicitly account for pending synchronization; do not bypass existing checks. See PUBLIC_RESEARCH_TRANSITION.md.
-
 # Applied Computational Audio Research
 
 ## Research Participation Agreement
@@ -20,7 +18,7 @@ The research program is administered by its principal researcher, Kaotick Jay, a
 
 A Research Participant may be an individual, organization, authorized collaborator or human operator responsible for automated research agents.
 
-Participation requires affirmative acceptance of this Agreement through an approved mechanism.
+Scoped internal participation requires affirmative acceptance of this Agreement through an approved mechanism. Ordinary public contributions or independent criticism do not require acceptance of internal participation terms. This clarification does not retroactively amend accepted obligations.
 
 The acceptance record shall identify:
 
@@ -60,7 +58,7 @@ Authorization to participate in one project does not automatically authorize acc
 
 Application repositories, academic records and restricted research resources shall remain distinct.
 
-Participants shall verify repository identity, visibility, authorized branch and current revision before making changes.
+Participants shall verify repository identity, authorized branch and current revision before making changes. Visibility is not an identity requirement; observe it for restricted-data handling.
 
 ## 5. Mandatory milestone reporting
 
@@ -174,7 +172,7 @@ GitHub Actions shall not expose restricted evidence, protected validation materi
 
 ## 11. Confidentiality and publication
 
-Participation does not confer authorization to publish the project's private research.
+Routine rights-cleared reports and reproduction scripts are authorized for public academic synchronization without separate manual approval. Participation does not authorize disclosure of restricted research.
 
 Participants shall not disclose unpublished project materials, restricted application code, protected validation records or confidential evidence without appropriate authorization.
 
@@ -251,3 +249,9 @@ Signature or verified electronic acceptance:
 Authorizing maintainer:
 
 Additional restrictions or permissions:
+
+## Standing orders for authorized agents
+
+- Do not open a pull request (including a draft) until the exact candidate is ready to merge: applicable tests and review complete, evidence preserved, scope verified, and no known unresolved merge blocker. Use a development branch for unfinished work.
+- Merge your own ready pull requests when authorized, rather than delegating routine merges to the human. Recheck repository ID, target branch, current base, expected PR head, mergeability and required checks/reviews immediately before merging; use a non-force merge with an expected-head check and independently verify the resulting commit. If the base changes, re-evaluate and requalify as needed. If permissions, required reviews, conflicts or coordinator serialization prevent a safe merge, record the blocker and resolve it through the authorized route; do not bypass branch protection or assume success.
+- These orders apply to authorized engineering and governance PRs, not immutable research-submit branches (which the coordinator ingests, never merges), independent external contributors without merge rights, or production/release approvals. Coordinate with the local writer; shared coordinator records remain coordinator-owned. Source integration and local deployment are distinct.
