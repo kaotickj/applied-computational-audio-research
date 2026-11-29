@@ -1,0 +1,206 @@
+struct Candidate {
+    double score;
+    int rank;
+    int slot;
+};
+
+__device__ __forceinline__
+bool better(Candidate a, Candidate b) {
+    if (a.slot < 0) return false;
+    if (b.slot < 0) return true;
+
+    return a.score > b.score ||
+        (a.score == b.score && a.rank < b.rank);
+}
+
+extern "C" __global__
+void exact_advance(
+    const double* emissions,
+    const int* state_labels,
+    const int* incoming_offsets,
+    const int* incoming_states,
+    const int* outgoing_offsets,
+    const int* outgoing_states,
+    double* scores,
+    int* ranks,
+    int* backpointers,
+    int states,
+    int labels,
+    int begin_frame,
+    int end_frame
+) {
+    const int tid = threadIdx.x;
+    const int threads = blockDim.x;
+    const int slots = states * 2;
+
+    extern __shared__ int scratch[];
+
+    int* prefix = scratch;
+    int* totals = scratch + slots;
+
+    const int chunk =
+        (slots + threads - 1) / threads;
+
+    const int lo = tid * chunk;
+    const int hi =
+        lo + chunk < slots ? lo + chunk : slots;
+
+    for (int t = begin_frame;
+         t < end_frame;
+         ++t) {
+
+        int prev = ((t - 1) & 1) * slots;
+        int next = (t & 1) * slots;
+
+        int* bp = backpointers +
+            static_cast<long long>(t) * slots;
+
+        for (int s = tid;
+             s < states;
+             s += threads) {
+
+            Candidate first = {
+                -__builtin_inf(), -1, -1
+            };
+
+            Candidate second = {
+                -__builtin_inf(), -1, -1
+            };
+
+            double emission = emissions[
+                static_cast<long long>(t) * labels
+                + state_labels[s]
+            ];
+
+            if (__builtin_isfinite(emission)) {
+                for (int i = incoming_offsets[s];
+                     i < incoming_offsets[s + 1];
+                     ++i) {
+
+                    int p = incoming_states[i];
+
+                    for (int k = 0; k < 2; ++k) {
+                        int slot = 2*p + k;
+                        double v = scores[prev + slot];
+
+                        if (!__builtin_isfinite(v))
+                            continue;
+
+                        Candidate c = {
+                            v + emission,
+                            ranks[prev + slot],
+                            slot
+                        };
+
+                        if (better(c, first)) {
+                            second = first;
+                            first = c;
+                        } else if (better(c, second)) {
+                            second = c;
+                        }
+                    }
+                }
+            }
+
+            scores[next + 2*s] = first.score;
+            scores[next + 2*s + 1] = second.score;
+
+            bp[2*s] = first.slot;
+            bp[2*s + 1] = second.slot;
+
+            ranks[next + 2*s] = -1;
+            ranks[next + 2*s + 1] = -1;
+        }
+
+        for (int i = tid; i < slots; i += threads)
+            prefix[i] = 0;
+
+        __syncthreads();
+
+        for (int p = tid; p < slots; p += threads) {
+            int rank = ranks[prev + p];
+
+            if (rank < 0)
+                continue;
+
+            int s = p / 2;
+            int count = 0;
+
+            for (int i = outgoing_offsets[s];
+                 i < outgoing_offsets[s + 1];
+                 ++i) {
+
+                int dest = outgoing_states[i];
+
+                count += bp[2*dest] == p;
+                count += bp[2*dest + 1] == p;
+            }
+
+            prefix[rank] = count;
+        }
+
+        __syncthreads();
+
+        int running = 0;
+
+        for (int i = lo; i < hi; ++i) {
+            running += prefix[i];
+            prefix[i] = running;
+        }
+
+        totals[tid] = running;
+
+        __syncthreads();
+
+        for (int step = 1;
+             step < threads;
+             step <<= 1) {
+
+            int value = totals[tid];
+
+            if (tid >= step)
+                value += totals[tid - step];
+
+            __syncthreads();
+
+            totals[tid] = value;
+
+            __syncthreads();
+        }
+
+        int offset = tid ? totals[tid - 1] : 0;
+
+        for (int i = lo; i < hi; ++i)
+            prefix[i] += offset;
+
+        __syncthreads();
+
+        for (int p = tid; p < slots; p += threads) {
+            int rank = ranks[prev + p];
+
+            if (rank < 0)
+                continue;
+
+            int next_rank =
+                rank ? prefix[rank - 1] : 0;
+
+            int s = p / 2;
+
+            for (int i = outgoing_offsets[s];
+                 i < outgoing_offsets[s + 1];
+                 ++i) {
+
+                int dest = outgoing_states[i];
+
+                for (int k = 0; k < 2; ++k) {
+                    int slot = 2*dest + k;
+
+                    if (bp[slot] == p)
+                        ranks[next + slot] = next_rank++;
+                }
+            }
+        }
+
+        __syncthreads();
+    }
+}
