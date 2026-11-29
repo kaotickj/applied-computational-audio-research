@@ -1,0 +1,168 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Public research discovery index (not an assignment queue)",
+  "description": "Navigation snapshot. GitHub Issues is authoritative for live public opportunity status and coordination. Internal assignments are not listed.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema",
+    "schema_version",
+    "repository",
+    "repository_id",
+    "status_authority",
+    "independent_public_opportunities",
+    "authorized_internal_assignments"
+  ],
+  "properties": {
+    "$schema": {
+      "const": "./schema.json"
+    },
+    "schema_version": {
+      "const": 1
+    },
+    "repository": {
+      "const": "kaotickj/applied-computational-audio-research"
+    },
+    "repository_id": {
+      "const": 1472274998
+    },
+    "status_authority": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "system",
+        "repository_issues_api",
+        "live_opportunities_url",
+        "selection",
+        "recruitment_hub"
+      ],
+      "properties": {
+        "system": {
+          "const": "github-issues"
+        },
+        "repository_issues_api": {
+          "const": "https://api.github.com/repos/kaotickj/applied-computational-audio-research/issues"
+        },
+        "live_opportunities_url": {
+          "const": "https://github.com/kaotickj/applied-computational-audio-research/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22%20in%3Atitle%20%22Research%20opportunity%22"
+        },
+        "selection": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "issue_title_prefix",
+            "label",
+            "state",
+            "exclude_pull_requests"
+          ],
+          "properties": {
+            "issue_title_prefix": {
+              "const": "[Research opportunity] "
+            },
+            "label": {
+              "const": "help wanted"
+            },
+            "state": {
+              "const": "open"
+            },
+            "exclude_pull_requests": {
+              "const": true
+            }
+          }
+        },
+        "recruitment_hub": {
+          "const": "https://github.com/kaotickj/applied-computational-audio-research/issues/36"
+        }
+      }
+    },
+    "independent_public_opportunities": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "scope",
+          "workstream",
+          "kind",
+          "title",
+          "resources",
+          "issue_number",
+          "issue_url"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^(BS|MS|VS)-PUBLIC-[0-9]{2,}$"
+          },
+          "scope": {
+            "const": "independent-public"
+          },
+          "workstream": {
+            "enum": [
+              "broadcast-station",
+              "music-studio",
+              "voice-studio"
+            ]
+          },
+          "kind": {
+            "enum": [
+              "metric-verification",
+              "literature-review",
+              "protocol-design",
+              "computational-experiment"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "resources": {
+            "type": "string",
+            "minLength": 1
+          },
+          "issue_number": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "issue_url": {
+            "type": "string",
+            "pattern": "^https://github\\.com/kaotickj/applied-computational-audio-research/issues/[1-9][0-9]*$"
+          }
+        }
+      }
+    },
+    "authorized_internal_assignments": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope",
+        "listed",
+        "authorization_required",
+        "policy_paths"
+      ],
+      "properties": {
+        "scope": {
+          "const": "authorized-internal"
+        },
+        "listed": {
+          "const": false
+        },
+        "authorization_required": {
+          "const": true
+        },
+        "policy_paths": {
+          "const": [
+            "AGENTS.md",
+            "GOVERNANCE.md",
+            "RESEARCH_AGREEMENT.md",
+            "RESEARCH_WORKFLOW.md",
+            "SYNCHRONIZATION.md",
+            "tools/research-sync/DISTRIBUTED.md"
+          ]
+        }
+      }
+    }
+  }
+}

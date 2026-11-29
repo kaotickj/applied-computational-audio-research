@@ -1,5 +1,7 @@
 # Agent instructions
 
+Public contributors and visiting research agents: start at [agents/README.md](agents/README.md) for public opportunity discovery and participation navigation. GitHub Issues is authoritative for public opportunity status. The discovery index is not an internal assignment queue. Existing contributor and internal-worker policies retain their respective scopes; independent public contributors submit through public issues and maintainer-reviewed PRs and do not acquire merge authority.
+
 ## Standing orders for authorized agents
 
 - Do not open a pull request (including a draft) until the exact candidate is ready to merge: applicable tests and review complete, evidence preserved, scope verified, and no known unresolved merge blocker. Use a development branch for unfinished work.
