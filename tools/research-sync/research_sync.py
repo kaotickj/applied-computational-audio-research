@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Plague's Research Sync. Private, one-way, immutable research submissions."""
+"""Plague's Research Sync. Disclosure-reviewed, one-way, immutable research submissions."""
 import argparse, contextlib, datetime, fcntl, hashlib, json, os, re, shutil, sqlite3, stat, subprocess, sys, tempfile, time, tomllib
 from pathlib import Path, PurePosixPath
 REGISTRY={'voice-studio':(1421759542,'kaotickj/plagues-voice-studio'), 'broadcast-station':(1471026644,'kaotickj/plagues-broadcast-station-handy'), 'music-studio':(1427842480,'kaotickj/plagues-blues-singer-genie')}
@@ -64,7 +64,7 @@ def validate_package(root):
  if not required<=m.keys() or m['schema_version']!=1:raise Reject('manifest schema')
  if m['project'] not in REGISTRY or not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_.-]{0,79}',m['experiment_id']):raise Reject('project/experiment')
  if type(m['revision']) is not int or m['revision']<1:raise Reject('revision')
- if m['privacy']!='private-research' or m['sync_status']!='pending':raise Reject('privacy/sync status')
+ if m['privacy'] not in {'private-research','public-research'} or m['sync_status']!='pending':raise Reject('privacy/sync status')
  if m['scientific_status'] not in {'proposed','executed','failed','incomplete','superseded','blocked','unknown','reproduced','independently-validated'}:raise Reject('scientific status')
  if m['evidence_class'] not in {'controlled-experiment','exploratory','subjective','engineering','retrospective','mixed','protocol'}:raise Reject('evidence class')
  src=m['source']
@@ -96,6 +96,16 @@ def validate_package(root):
  if SECRET.search(canonical(m)):raise Reject('manifest potential secret')
  return m,data
 
+PUBLIC_PATH = re.compile(rb'(?i)(?:/(?:home|root|Users|mnt|media|run/user|tmp|var/tmp)/|[A-Z]:[\\\\/](?:Users|Documents and Settings)[\\\\/]|file://)')
+PUBLIC_ID = re.compile(r'evidence:[A-Za-z0-9][A-Za-z0-9_.-]{0,127}')
+
+def public_review(m,data):
+ # Pattern checks are defense in depth, not a substitute for human review.
+ if m['privacy']!='public-research':raise Blocked('legacy private package held locally; prepare a reviewed new revision')
+ if any(not PUBLIC_ID.fullmatch(f['source_path']) for f in m['files']):raise Reject('public provenance must use opaque evidence identifiers')
+ if any(PUBLIC_PATH.search(b) for b in [canonical(m),*data.values()]):raise Reject('possible private filesystem path')
+ if any(Path(r).suffix.lower() not in {'.md','.txt','.json','.jsonl','.csv','.tsv'} for r in data):raise Reject('public intake limited to compact report data; review scripts separately')
+
 class Sync:
  def __init__(self,config):
   self.cfg=tomllib.loads(read_regular(config).decode());self.root=Path(self.cfg['state_dir']);self.repo=Path(self.cfg['repository'])
@@ -106,7 +116,7 @@ class Sync:
   self.root.mkdir(parents=True,exist_ok=True,mode=0o700)
   if self.root.stat().st_mode & 0o077:raise Reject('state directory must be private mode 0700')
   if any((p/'.git/HEAD').is_file() or (p/'.git').is_file() for p in [self.root,*self.root.parents]):raise Reject('outbox inside repository')
-  for d in ('outbox','quarantine','receipts','plans'):
+  for d in ('outbox','quarantine','receipts','plans','public-approvals'):
    checked_path(self.root,d).mkdir(exist_ok=True,mode=0o700)
   
   for name in ('lock','state.sqlite3','state.sqlite3-wal','state.sqlite3-shm','events.jsonl'):
@@ -123,7 +133,7 @@ class Sync:
  def git(self,*args):return command(['git','-C',str(self.repo),*args]).decode().strip()
  def identity(self):
   d=json.loads(command(['gh','api','repos/'+DEST]))
-  if d.get('id')!=DEST_ID or d.get('full_name')!=DEST or d.get('private') is not True or d.get('default_branch')!='main':raise Reject('destination identity/privacy')
+  if d.get('id')!=DEST_ID or d.get('full_name')!=DEST or d.get('private') is not False or d.get('default_branch')!='main':raise Reject('destination identity/privacy')
   urls=self.git('remote','get-url','--push','--all','origin').splitlines()
   valid={'https://github.com/'+DEST+'.git','git@github.com:'+DEST+'.git'}
   if len(urls)!=1 or urls[0] not in valid or self.git('remote','get-url','origin') not in valid:raise Reject('wrong destination remote')
@@ -140,12 +150,20 @@ class Sync:
   if app['status']=='verified':
    c=json.loads(command(['gh','api','repos/'+name+'/commits/'+app['commit']]))
    if c.get('sha')!=app['commit']:raise Reject('application commit unavailable')
+ def require_public_approval(self,m,data):
+  public_review(m,data)
+  digest=sha(canonical(m))
+  p=checked_path(self.root/'public-approvals',digest+'.json')
+  if not p.exists():raise Blocked('public disclosure approval missing for exact manifest digest '+digest)
+  approval=json.loads(read_regular(p,16384))
+  if not isinstance(approval,dict) or approval.get('manifest_sha256')!=digest or approval.get('rights_reviewed') is not True or approval.get('disclosure_reviewed') is not True or not isinstance(approval.get('reviewer'),str) or not approval['reviewer'].strip():raise Reject('invalid local public disclosure approval')
  def submit(self,path):
   m,data=validate_package(path);digest=sha(canonical(m));key=m['project']+'--'+m['experiment_id']+'--'+str(m['revision'])
   old=self.db.execute('SELECT digest,state,receipt FROM jobs WHERE key=?',(key,)).fetchone()
   if old:
    if old[0]!=digest:raise Reject('immutable revision conflict')
    return dict(key=key,state=old[1],duplicate=True,receipt=json.loads(old[2]) if old[2] else None)
+  self.require_public_approval(m,data)
   target=self.root/'outbox'/key
   if target.exists():
    existing,_=validate_package(target)
@@ -213,6 +231,7 @@ class Sync:
   m,data=validate_package(self.root/'outbox'/key)
   row=self.db.execute('SELECT digest FROM jobs WHERE key=?',(key,)).fetchone()
   if sha(canonical(m))!=row[0]:raise Reject('queued manifest altered')
+  self.require_public_approval(m,data)
   self.identity();self.source_identity(m)
   p=self.root/'plans'/key/'plan.json'
   if dry:
@@ -227,7 +246,11 @@ class Sync:
    plan=self.plan(key,m,data)
   commit=self.commit_plan(key,plan);plan['commit']=commit;atomic(p,canonical(plan))
   self.db.execute("UPDATE jobs SET state='committed' WHERE key=?",(key,));self.db.commit()
+  self.require_public_approval(m,data)
   self.identity();self.check_tree(commit,plan)
+  self.git('fetch','origin','refs/heads/main:refs/remotes/origin/main')
+  remote=self.git('rev-parse','origin/main')
+  if remote!=commit and remote!=plan['parent']:raise Blocked('remote advancement; reconcile without publishing unrelated commits')
   self.git('push','origin',commit+':refs/heads/main')
   receipt=self.remote_verify(commit,plan);receipt.update(key=key,manifest_sha256=row[0],source=m['source'],application_update=m['application_update'])
   atomic(self.root/'receipts'/(key+'.json'),canonical(receipt))
