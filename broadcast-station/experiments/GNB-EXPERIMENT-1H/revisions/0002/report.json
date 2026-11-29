@@ -1,0 +1,78 @@
+{
+  "assignment": "GNB-EXPERIMENT-1H",
+  "result": "scored",
+  "completed_at": "2026-11-29T03:58:59.618813+00:00",
+  "capture_academic_commit": "88a5b74263506ccb5c439981e72715a0e87868a8",
+  "source_commit": "1e505d4b51f4ff2678fd44aa70441595ef182821",
+  "reference_sha256": "2519ef939aeaaa7cc11aacc4e8a8605272f204ea550a25ce117f6000393e09cc",
+  "candidate_sha256": {
+    "full-mix": "86a17e3dc29fdd928a98509221360dedb9e308e2338aac91111ebdeccc881676",
+    "isolated-vocals": "a94c71e64c1f52514161c73ac013d4a3adbe7f58588e333d22bb1dd535757c8c"
+  },
+  "reference_access_after_candidate_verification": true,
+  "inference_executions": 0,
+  "metrics": {
+    "full-mix": {
+      "reference_words": 219,
+      "candidate_words": 218,
+      "correct_words": 204,
+      "substitutions": 14,
+      "deletions": 1,
+      "insertions": 0,
+      "unsupported_inferred_words": 14,
+      "word_error_rate": 0.0684931506849315,
+      "normalized_accuracy": 0.9315068493150684,
+      "normalized_accuracy_percent": 93.15068493150685,
+      "acceptance_met": false
+    },
+    "isolated-vocals": {
+      "reference_words": 219,
+      "candidate_words": 219,
+      "correct_words": 204,
+      "substitutions": 15,
+      "deletions": 0,
+      "insertions": 0,
+      "unsupported_inferred_words": 15,
+      "word_error_rate": 0.0684931506849315,
+      "normalized_accuracy": 0.9315068493150684,
+      "normalized_accuracy_percent": 93.15068493150685,
+      "acceptance_met": false
+    }
+  },
+  "paired_error_comparison": {
+    "recovered_reference_positions": [
+      53
+    ],
+    "newly_wrong_reference_positions": [
+      43
+    ],
+    "persistent_wrong_reference_positions": [
+      66,
+      140,
+      144,
+      151,
+      154,
+      166,
+      178,
+      182,
+      194,
+      198,
+      205,
+      208,
+      212,
+      218
+    ],
+    "new_insertion_count": 0,
+    "accuracy_delta_percentage_points": 0.0
+  },
+  "normalization": "1E lowercase ASCII letters/digits/apostrophes; normalized curly apostrophes; discard punctuation-only tokens; use already frozen bracket-stripped reference",
+  "alignment": "Unit-cost Levenshtein, diagonal/deletion/insertion precedence",
+  "limitations": [
+    "Single previously exposed development recording; no independent validation.",
+    "Substitutions and insertions conservatively count as unsupported under primary benchmark, not independently proven hallucinations.",
+    "Alternative optimal alignments can change positional attribution.",
+    "Physical model open not independently verified; backend and model identifier verified in capture.",
+    "No temporal accuracy measured."
+  ],
+  "production_changes": false
+}
