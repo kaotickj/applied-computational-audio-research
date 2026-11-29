@@ -1,0 +1,1185 @@
+{
+  "experiment": "GNB-TIMING-09",
+  "new_inference": false,
+  "absolute_ground_truth": false,
+  "production_changes": false,
+  "exploratory": true,
+  "recordings": [
+    {
+      "recording_id": "05-1",
+      "words": 242,
+      "offset_failure_occurrences": 1,
+      "strategies": {
+        "cross_source": {
+          "words": 242,
+          "flagged": 12,
+          "unflagged": 230,
+          "flagged_fraction": 0.049586776859504134,
+          "true_positive": 1,
+          "false_positive": 11,
+          "false_negative": 0,
+          "true_negative": 230,
+          "precision": 0.08333333333333333,
+          "recall": 1.0,
+          "specificity": 0.9543568464730291,
+          "unflagged_start_errors": {
+            "count": 230,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 2.260734723962049,
+            "p95_absolute_ms": 19.99959945678711,
+            "max_absolute_ms": 60.001373291015625,
+            "over_250ms": 0
+          },
+          "unflagged_end_errors": {
+            "count": 230,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 3.8260584292205566,
+            "p95_absolute_ms": 20.0042724609375,
+            "max_absolute_ms": 100.006103515625,
+            "over_250ms": 0
+          },
+          "missed_over_1000ms": 0
+        },
+        "low_confidence": {
+          "words": 242,
+          "flagged": 0,
+          "unflagged": 242,
+          "flagged_fraction": 0.0,
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 1,
+          "true_negative": 241,
+          "precision": null,
+          "recall": 0.0,
+          "specificity": 1.0,
+          "unflagged_start_errors": {
+            "count": 242,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 2.396492918661002,
+            "p95_absolute_ms": 19.998455047607422,
+            "max_absolute_ms": 60.001373291015625,
+            "over_250ms": 0
+          },
+          "unflagged_end_errors": {
+            "count": 242,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 6.033054068068945,
+            "p95_absolute_ms": 20.0042724609375,
+            "max_absolute_ms": 260.00213623046875,
+            "over_250ms": 1
+          },
+          "missed_over_1000ms": 0
+        },
+        "long_duration": {
+          "words": 242,
+          "flagged": 1,
+          "unflagged": 241,
+          "flagged_fraction": 0.004132231404958678,
+          "true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "true_negative": 241,
+          "precision": 1.0,
+          "recall": 1.0,
+          "specificity": 1.0,
+          "unflagged_start_errors": {
+            "count": 241,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 2.406436872680342,
+            "p95_absolute_ms": 19.998550415039062,
+            "max_absolute_ms": 60.001373291015625,
+            "over_250ms": 0
+          },
+          "unflagged_end_errors": {
+            "count": 241,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 4.9792404491378255,
+            "p95_absolute_ms": 20.0042724609375,
+            "max_absolute_ms": 180.00030517578125,
+            "over_250ms": 0
+          },
+          "missed_over_1000ms": 0
+        },
+        "neighborhood": {
+          "words": 242,
+          "flagged": 23,
+          "unflagged": 219,
+          "flagged_fraction": 0.09504132231404959,
+          "true_positive": 0,
+          "false_positive": 23,
+          "false_negative": 1,
+          "true_negative": 218,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.9045643153526971,
+          "unflagged_start_errors": {
+            "count": 219,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 2.465596482089852,
+            "p95_absolute_ms": 20.000839233398438,
+            "max_absolute_ms": 60.001373291015625,
+            "over_250ms": 0
+          },
+          "unflagged_end_errors": {
+            "count": 219,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 6.210083286512022,
+            "p95_absolute_ms": 20.0042724609375,
+            "max_absolute_ms": 260.00213623046875,
+            "over_250ms": 1
+          },
+          "missed_over_1000ms": 0
+        },
+        "any_indicator": {
+          "words": 242,
+          "flagged": 31,
+          "unflagged": 211,
+          "flagged_fraction": 0.128099173553719,
+          "true_positive": 1,
+          "false_positive": 30,
+          "false_negative": 0,
+          "true_negative": 211,
+          "precision": 0.03225806451612903,
+          "recall": 1.0,
+          "specificity": 0.8755186721991701,
+          "unflagged_start_errors": {
+            "count": 211,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 2.3695733309923828,
+            "p95_absolute_ms": 20.002365112304688,
+            "max_absolute_ms": 60.001373291015625,
+            "over_250ms": 0
+          },
+          "unflagged_end_errors": {
+            "count": 211,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 3.6966947582662377,
+            "p95_absolute_ms": 20.0042724609375,
+            "max_absolute_ms": 100.006103515625,
+            "over_250ms": 0
+          },
+          "missed_over_1000ms": 0
+        }
+      },
+      "failure_details": [
+        {
+          "occurrence": 104,
+          "start_error_ms": 0.0,
+          "end_error_ms": 260.00213623046875,
+          "stem_score": 0.38655071407556535,
+          "stem_duration": 21.179996032714854,
+          "mix_stem_start_disagreement_ms": -19.99664306640625,
+          "mix_stem_end_disagreement_ms": -1139.9993896484375,
+          "indicators": {
+            "cross_source": true,
+            "low_confidence": false,
+            "long_duration": true,
+            "neighborhood": false,
+            "any_indicator": true
+          }
+        }
+      ]
+    },
+    {
+      "recording_id": "05-2",
+      "words": 190,
+      "offset_failure_occurrences": 2,
+      "strategies": {
+        "cross_source": {
+          "words": 190,
+          "flagged": 9,
+          "unflagged": 181,
+          "flagged_fraction": 0.04736842105263158,
+          "true_positive": 1,
+          "false_positive": 8,
+          "false_negative": 1,
+          "true_negative": 180,
+          "precision": 0.1111111111111111,
+          "recall": 0.5,
+          "specificity": 0.9574468085106383,
+          "unflagged_start_errors": {
+            "count": 181,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 1.5472496412075825,
+            "p95_absolute_ms": 20.000457763671875,
+            "max_absolute_ms": 20.0042724609375,
+            "over_250ms": 0
+          },
+          "unflagged_end_errors": {
+            "count": 181,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 8.287324431192692,
+            "p95_absolute_ms": 20.000457763671875,
+            "max_absolute_ms": 919.9981689453125,
+            "over_250ms": 1
+          },
+          "missed_over_1000ms": 0
+        },
+        "low_confidence": {
+          "words": 190,
+          "flagged": 13,
+          "unflagged": 177,
+          "flagged_fraction": 0.06842105263157895,
+          "true_positive": 0,
+          "false_positive": 13,
+          "false_negative": 2,
+          "true_negative": 175,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.9308510638297872,
+          "unflagged_start_errors": {
+            "count": 177,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 105.64995889609804,
+            "p95_absolute_ms": 20.001220703125,
+            "max_absolute_ms": 18379.99725341797,
+            "over_250ms": 1
+          },
+          "unflagged_end_errors": {
+            "count": 177,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 112.42948413568689,
+            "p95_absolute_ms": 20.002746582028408,
+            "max_absolute_ms": 18420.005798339844,
+            "over_250ms": 2
+          },
+          "missed_over_1000ms": 1
+        },
+        "long_duration": {
+          "words": 190,
+          "flagged": 0,
+          "unflagged": 190,
+          "flagged_fraction": 0.0,
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 2,
+          "true_negative": 188,
+          "precision": null,
+          "recall": 0.0,
+          "specificity": 1.0,
+          "unflagged_start_errors": {
+            "count": 190,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 98.52653302644417,
+            "p95_absolute_ms": 20.000457763671875,
+            "max_absolute_ms": 18379.99725341797,
+            "over_250ms": 1
+          },
+          "unflagged_end_errors": {
+            "count": 190,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 105.15795255962159,
+            "p95_absolute_ms": 20.003414154051136,
+            "max_absolute_ms": 18420.005798339844,
+            "over_250ms": 2
+          },
+          "missed_over_1000ms": 1
+        },
+        "neighborhood": {
+          "words": 190,
+          "flagged": 17,
+          "unflagged": 173,
+          "flagged_fraction": 0.08947368421052632,
+          "true_positive": 1,
+          "false_positive": 16,
+          "false_negative": 1,
+          "true_negative": 172,
+          "precision": 0.058823529411764705,
+          "recall": 0.5,
+          "specificity": 0.9148936170212766,
+          "unflagged_start_errors": {
+            "count": 173,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 1.6187877324273967,
+            "p95_absolute_ms": 20.000457763671875,
+            "max_absolute_ms": 20.0042724609375,
+            "over_250ms": 0
+          },
+          "unflagged_end_errors": {
+            "count": 173,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 8.554954749311202,
+            "p95_absolute_ms": 20.00122070312358,
+            "max_absolute_ms": 919.9981689453125,
+            "over_250ms": 1
+          },
+          "missed_over_1000ms": 0
+        },
+        "any_indicator": {
+          "words": 190,
+          "flagged": 30,
+          "unflagged": 160,
+          "flagged_fraction": 0.15789473684210525,
+          "true_positive": 1,
+          "false_positive": 29,
+          "false_negative": 1,
+          "true_negative": 159,
+          "precision": 0.03333333333333333,
+          "recall": 0.5,
+          "specificity": 0.8457446808510638,
+          "unflagged_start_errors": {
+            "count": 160,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 1.6253232955931285,
+            "p95_absolute_ms": 20.000457763671875,
+            "max_absolute_ms": 20.0042724609375,
+            "over_250ms": 0
+          },
+          "unflagged_end_errors": {
+            "count": 160,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 8.875119686126576,
+            "p95_absolute_ms": 20.002460479732953,
+            "max_absolute_ms": 919.9981689453125,
+            "over_250ms": 1
+          },
+          "missed_over_1000ms": 0
+        }
+      },
+      "failure_details": [
+        {
+          "occurrence": 71,
+          "start_error_ms": -18379.99725341797,
+          "end_error_ms": -18420.005798339844,
+          "stem_score": 0.17837796360254288,
+          "stem_duration": 0.18000366210938523,
+          "mix_stem_start_disagreement_ms": 22439.99481201172,
+          "mix_stem_end_disagreement_ms": 13080.001831054688,
+          "indicators": {
+            "cross_source": true,
+            "low_confidence": false,
+            "long_duration": false,
+            "neighborhood": true,
+            "any_indicator": true
+          }
+        },
+        {
+          "occurrence": 145,
+          "start_error_ms": 0.0,
+          "end_error_ms": 919.9981689453125,
+          "stem_score": 0.3853256975611051,
+          "stem_duration": 0.3199877929687318,
+          "mix_stem_start_disagreement_ms": 0.0,
+          "mix_stem_end_disagreement_ms": -59.99755859375,
+          "indicators": {
+            "cross_source": false,
+            "low_confidence": false,
+            "long_duration": false,
+            "neighborhood": false,
+            "any_indicator": false
+          }
+        }
+      ]
+    },
+    {
+      "recording_id": "05-3",
+      "words": 189,
+      "offset_failure_occurrences": 1,
+      "strategies": {
+        "cross_source": {
+          "words": 189,
+          "flagged": 22,
+          "unflagged": 167,
+          "flagged_fraction": 0.1164021164021164,
+          "true_positive": 1,
+          "false_positive": 21,
+          "false_negative": 0,
+          "true_negative": 167,
+          "precision": 0.045454545454545456,
+          "recall": 1.0,
+          "specificity": 0.8882978723404256,
+          "unflagged_start_errors": {
+            "count": 167,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 1.9164171047553331,
+            "p95_absolute_ms": 20.000457763671875,
+            "max_absolute_ms": 40.00091552734375,
+            "over_250ms": 0
+          },
+          "unflagged_end_errors": {
+            "count": 167,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 4.55131073911749,
+            "p95_absolute_ms": 20.0042724609375,
+            "max_absolute_ms": 80.0018310546875,
+            "over_250ms": 0
+          },
+          "missed_over_1000ms": 0
+        },
+        "low_confidence": {
+          "words": 189,
+          "flagged": 6,
+          "unflagged": 183,
+          "flagged_fraction": 0.031746031746031744,
+          "true_positive": 0,
+          "false_positive": 6,
+          "false_negative": 1,
+          "true_negative": 182,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.9680851063829787,
+          "unflagged_start_errors": {
+            "count": 183,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 5.901805690077465,
+            "p95_absolute_ms": 20.003890991210938,
+            "max_absolute_ms": 719.9859619140625,
+            "over_250ms": 1
+          },
+          "unflagged_end_errors": {
+            "count": 183,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 8.524826966999697,
+            "p95_absolute_ms": 20.0042724609375,
+            "max_absolute_ms": 719.9859619140625,
+            "over_250ms": 1
+          },
+          "missed_over_1000ms": 0
+        },
+        "long_duration": {
+          "words": 189,
+          "flagged": 1,
+          "unflagged": 188,
+          "flagged_fraction": 0.005291005291005291,
+          "true_positive": 0,
+          "false_positive": 1,
+          "false_negative": 1,
+          "true_negative": 187,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.9946808510638298,
+          "unflagged_start_errors": {
+            "count": 188,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 5.851207895481822,
+            "p95_absolute_ms": 20.00293731689453,
+            "max_absolute_ms": 719.9859619140625,
+            "over_250ms": 1
+          },
+          "unflagged_end_errors": {
+            "count": 188,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 9.468342395539016,
+            "p95_absolute_ms": 20.0042724609375,
+            "max_absolute_ms": 719.9859619140625,
+            "over_250ms": 1
+          },
+          "missed_over_1000ms": 0
+        },
+        "neighborhood": {
+          "words": 189,
+          "flagged": 38,
+          "unflagged": 151,
+          "flagged_fraction": 0.20105820105820105,
+          "true_positive": 0,
+          "false_positive": 38,
+          "false_negative": 1,
+          "true_negative": 150,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.7978723404255319,
+          "unflagged_start_errors": {
+            "count": 151,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 7.019977695894557,
+            "p95_absolute_ms": 20.002365112304688,
+            "max_absolute_ms": 719.9859619140625,
+            "over_250ms": 1
+          },
+          "unflagged_end_errors": {
+            "count": 151,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 10.993616470438036,
+            "p95_absolute_ms": 20.0042724609375,
+            "max_absolute_ms": 719.9859619140625,
+            "over_250ms": 1
+          },
+          "missed_over_1000ms": 0
+        },
+        "any_indicator": {
+          "words": 189,
+          "flagged": 54,
+          "unflagged": 135,
+          "flagged_fraction": 0.2857142857142857,
+          "true_positive": 1,
+          "false_positive": 53,
+          "false_negative": 0,
+          "true_negative": 135,
+          "precision": 0.018518518518518517,
+          "recall": 1.0,
+          "specificity": 0.7180851063829787,
+          "unflagged_start_errors": {
+            "count": 135,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 2.074361730504945,
+            "p95_absolute_ms": 20.001602172851562,
+            "max_absolute_ms": 40.00091552734375,
+            "over_250ms": 0
+          },
+          "unflagged_end_errors": {
+            "count": 135,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 4.741160074869844,
+            "p95_absolute_ms": 20.0042724609375,
+            "max_absolute_ms": 80.0018310546875,
+            "over_250ms": 0
+          },
+          "missed_over_1000ms": 0
+        }
+      },
+      "failure_details": [
+        {
+          "occurrence": 98,
+          "start_error_ms": -719.9859619140625,
+          "end_error_ms": -719.9859619140625,
+          "stem_score": 0.5945501327514648,
+          "stem_duration": 0.01999999999998181,
+          "mix_stem_start_disagreement_ms": 3439.9871826171875,
+          "mix_stem_end_disagreement_ms": 3419.9981689453125,
+          "indicators": {
+            "cross_source": true,
+            "low_confidence": false,
+            "long_duration": false,
+            "neighborhood": false,
+            "any_indicator": true
+          }
+        }
+      ]
+    },
+    {
+      "recording_id": "07-1",
+      "words": 179,
+      "offset_failure_occurrences": 0,
+      "strategies": {
+        "cross_source": {
+          "words": 179,
+          "flagged": 10,
+          "unflagged": 169,
+          "flagged_fraction": 0.055865921787709494,
+          "true_positive": 0,
+          "false_positive": 10,
+          "false_negative": 0,
+          "true_negative": 169,
+          "precision": 0.0,
+          "recall": null,
+          "specificity": 0.9441340782122905,
+          "unflagged_start_errors": {
+            "count": 169,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 1.420049272345494,
+            "p95_absolute_ms": 19.996643066414777,
+            "max_absolute_ms": 20.0042724609375,
+            "over_250ms": 0
+          },
+          "unflagged_end_errors": {
+            "count": 169,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 3.4321215025774108,
+            "p95_absolute_ms": 20.0042724609375,
+            "max_absolute_ms": 80.0018310546875,
+            "over_250ms": 0
+          },
+          "missed_over_1000ms": 0
+        },
+        "low_confidence": {
+          "words": 179,
+          "flagged": 5,
+          "unflagged": 174,
+          "flagged_fraction": 0.027932960893854747,
+          "true_positive": 0,
+          "false_positive": 5,
+          "false_negative": 0,
+          "true_negative": 174,
+          "precision": 0.0,
+          "recall": null,
+          "specificity": 0.9720670391061452,
+          "unflagged_start_errors": {
+            "count": 174,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 1.3793090294147767,
+            "p95_absolute_ms": 19.996643066411224,
+            "max_absolute_ms": 20.0042724609375,
+            "over_250ms": 0
+          },
+          "unflagged_end_errors": {
+            "count": 174,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 3.3335850156589606,
+            "p95_absolute_ms": 20.0042724609375,
+            "max_absolute_ms": 80.0018310546875,
+            "over_250ms": 0
+          },
+          "missed_over_1000ms": 0
+        },
+        "long_duration": {
+          "words": 179,
+          "flagged": 0,
+          "unflagged": 179,
+          "flagged_fraction": 0.0,
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "true_negative": 179,
+          "precision": null,
+          "recall": null,
+          "specificity": 1.0,
+          "unflagged_start_errors": {
+            "count": 179,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 1.4525152451499612,
+            "p95_absolute_ms": 19.996833801281966,
+            "max_absolute_ms": 20.0042724609375,
+            "over_250ms": 0
+          },
+          "unflagged_end_errors": {
+            "count": 179,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 3.352181205536678,
+            "p95_absolute_ms": 20.0042724609375,
+            "max_absolute_ms": 80.0018310546875,
+            "over_250ms": 0
+          },
+          "missed_over_1000ms": 0
+        },
+        "neighborhood": {
+          "words": 179,
+          "flagged": 17,
+          "unflagged": 162,
+          "flagged_fraction": 0.09497206703910614,
+          "true_positive": 0,
+          "false_positive": 17,
+          "false_negative": 0,
+          "true_negative": 162,
+          "precision": 0.0,
+          "recall": null,
+          "specificity": 0.9050279329608939,
+          "unflagged_start_errors": {
+            "count": 162,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 1.2345843844943138,
+            "p95_absolute_ms": 19.989013671875,
+            "max_absolute_ms": 20.0042724609375,
+            "over_250ms": 0
+          },
+          "unflagged_end_errors": {
+            "count": 162,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 3.0866787757404777,
+            "p95_absolute_ms": 20.0042724609375,
+            "max_absolute_ms": 80.0018310546875,
+            "over_250ms": 0
+          },
+          "missed_over_1000ms": 0
+        },
+        "any_indicator": {
+          "words": 179,
+          "flagged": 27,
+          "unflagged": 152,
+          "flagged_fraction": 0.15083798882681565,
+          "true_positive": 0,
+          "false_positive": 27,
+          "false_negative": 0,
+          "true_negative": 152,
+          "precision": 0.0,
+          "recall": null,
+          "specificity": 0.8491620111731844,
+          "unflagged_start_errors": {
+            "count": 152,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 1.1841748890124337,
+            "p95_absolute_ms": 19.989013671875,
+            "max_absolute_ms": 20.0042724609375,
+            "over_250ms": 0
+          },
+          "unflagged_end_errors": {
+            "count": 152,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 3.1581426921645113,
+            "p95_absolute_ms": 20.0042724609375,
+            "max_absolute_ms": 80.0018310546875,
+            "over_250ms": 0
+          },
+          "missed_over_1000ms": 0
+        }
+      },
+      "failure_details": []
+    },
+    {
+      "recording_id": "07-2",
+      "words": 166,
+      "offset_failure_occurrences": 0,
+      "strategies": {
+        "cross_source": {
+          "words": 166,
+          "flagged": 2,
+          "unflagged": 164,
+          "flagged_fraction": 0.012048192771084338,
+          "true_positive": 0,
+          "false_positive": 2,
+          "false_negative": 0,
+          "true_negative": 164,
+          "precision": 0.0,
+          "recall": null,
+          "specificity": 0.9879518072289156,
+          "unflagged_start_errors": {
+            "count": 164,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 2.073142586685166,
+            "p95_absolute_ms": 20.00045776367161,
+            "max_absolute_ms": 40.000915527350855,
+            "over_250ms": 0
+          },
+          "unflagged_end_errors": {
+            "count": 164,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 2.5610342258364334,
+            "p95_absolute_ms": 20.000457763671875,
+            "max_absolute_ms": 40.00091552734375,
+            "over_250ms": 0
+          },
+          "missed_over_1000ms": 0
+        },
+        "low_confidence": {
+          "words": 166,
+          "flagged": 3,
+          "unflagged": 163,
+          "flagged_fraction": 0.018072289156626505,
+          "true_positive": 0,
+          "false_positive": 3,
+          "false_negative": 0,
+          "true_negative": 163,
+          "precision": 0.0,
+          "recall": null,
+          "specificity": 0.9819277108433735,
+          "unflagged_start_errors": {
+            "count": 163,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 2.2085400446795918,
+            "p95_absolute_ms": 20.000457763671697,
+            "max_absolute_ms": 40.000915527350855,
+            "over_250ms": 0
+          },
+          "unflagged_end_errors": {
+            "count": 163,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 2.5767460922526078,
+            "p95_absolute_ms": 20.000457763671875,
+            "max_absolute_ms": 40.00091552734375,
+            "over_250ms": 0
+          },
+          "missed_over_1000ms": 0
+        },
+        "long_duration": {
+          "words": 166,
+          "flagged": 0,
+          "unflagged": 166,
+          "flagged_fraction": 0.0,
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "true_negative": 166,
+          "precision": null,
+          "recall": null,
+          "specificity": 1.0,
+          "unflagged_start_errors": {
+            "count": 166,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 2.1686266703781536,
+            "p95_absolute_ms": 20.00045776367143,
+            "max_absolute_ms": 40.000915527350855,
+            "over_250ms": 0
+          },
+          "unflagged_end_errors": {
+            "count": 166,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 2.5301783917902116,
+            "p95_absolute_ms": 20.000457763671875,
+            "max_absolute_ms": 40.00091552734375,
+            "over_250ms": 0
+          },
+          "missed_over_1000ms": 0
+        },
+        "neighborhood": {
+          "words": 166,
+          "flagged": 3,
+          "unflagged": 163,
+          "flagged_fraction": 0.018072289156626505,
+          "true_positive": 0,
+          "false_positive": 3,
+          "false_negative": 0,
+          "true_negative": 163,
+          "precision": 0.0,
+          "recall": null,
+          "specificity": 0.9819277108433735,
+          "unflagged_start_errors": {
+            "count": 163,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 2.2085400446795918,
+            "p95_absolute_ms": 20.000457763671697,
+            "max_absolute_ms": 40.000915527350855,
+            "over_250ms": 0
+          },
+          "unflagged_end_errors": {
+            "count": 163,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 2.454020494332746,
+            "p95_absolute_ms": 20.000457763671875,
+            "max_absolute_ms": 40.00091552734375,
+            "over_250ms": 0
+          },
+          "missed_over_1000ms": 0
+        },
+        "any_indicator": {
+          "words": 166,
+          "flagged": 7,
+          "unflagged": 159,
+          "flagged_fraction": 0.04216867469879518,
+          "true_positive": 0,
+          "false_positive": 7,
+          "false_negative": 0,
+          "true_negative": 159,
+          "precision": 0.0,
+          "recall": null,
+          "specificity": 0.9578313253012049,
+          "unflagged_start_errors": {
+            "count": 159,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 2.138335749788473,
+            "p95_absolute_ms": 20.000457763671875,
+            "max_absolute_ms": 40.000915527350855,
+            "over_250ms": 0
+          },
+          "unflagged_end_errors": {
+            "count": 159,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 2.5157568589700476,
+            "p95_absolute_ms": 20.000457763671875,
+            "max_absolute_ms": 40.00091552734375,
+            "over_250ms": 0
+          },
+          "missed_over_1000ms": 0
+        }
+      },
+      "failure_details": []
+    },
+    {
+      "recording_id": "07-3",
+      "words": 159,
+      "offset_failure_occurrences": 0,
+      "strategies": {
+        "cross_source": {
+          "words": 159,
+          "flagged": 10,
+          "unflagged": 149,
+          "flagged_fraction": 0.06289308176100629,
+          "true_positive": 0,
+          "false_positive": 10,
+          "false_negative": 0,
+          "true_negative": 149,
+          "precision": 0.0,
+          "recall": null,
+          "specificity": 0.9371069182389937,
+          "unflagged_start_errors": {
+            "count": 149,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 2.4162778918377965,
+            "p95_absolute_ms": 20.0042724609375,
+            "max_absolute_ms": 40.00091552734375,
+            "over_250ms": 0
+          },
+          "unflagged_end_errors": {
+            "count": 149,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 3.624436039252641,
+            "p95_absolute_ms": 20.0042724609375,
+            "max_absolute_ms": 59.99755859375,
+            "over_250ms": 0
+          },
+          "missed_over_1000ms": 0
+        },
+        "low_confidence": {
+          "words": 159,
+          "flagged": 2,
+          "unflagged": 157,
+          "flagged_fraction": 0.012578616352201259,
+          "true_positive": 0,
+          "false_positive": 2,
+          "false_negative": 0,
+          "true_negative": 157,
+          "precision": 0.0,
+          "recall": null,
+          "specificity": 0.9874213836477987,
+          "unflagged_start_errors": {
+            "count": 157,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 2.802709105668066,
+            "p95_absolute_ms": 20.0042724609375,
+            "max_absolute_ms": 59.99946594238281,
+            "over_250ms": 0
+          },
+          "unflagged_end_errors": {
+            "count": 157,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 4.076660059060329,
+            "p95_absolute_ms": 20.0042724609375,
+            "max_absolute_ms": 59.99755859375,
+            "over_250ms": 0
+          },
+          "missed_over_1000ms": 0
+        },
+        "long_duration": {
+          "words": 159,
+          "flagged": 0,
+          "unflagged": 159,
+          "flagged_fraction": 0.0,
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "true_negative": 159,
+          "precision": null,
+          "recall": null,
+          "specificity": 1.0,
+          "unflagged_start_errors": {
+            "count": 159,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 2.767454903081091,
+            "p95_absolute_ms": 20.0042724609375,
+            "max_absolute_ms": 59.99946594238281,
+            "over_250ms": 0
+          },
+          "unflagged_end_errors": {
+            "count": 159,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 4.025381316179112,
+            "p95_absolute_ms": 20.0042724609375,
+            "max_absolute_ms": 59.99755859375,
+            "over_250ms": 0
+          },
+          "missed_over_1000ms": 0
+        },
+        "neighborhood": {
+          "words": 159,
+          "flagged": 19,
+          "unflagged": 140,
+          "flagged_fraction": 0.11949685534591195,
+          "true_positive": 0,
+          "false_positive": 19,
+          "false_negative": 0,
+          "true_negative": 140,
+          "precision": 0.0,
+          "recall": null,
+          "specificity": 0.8805031446540881,
+          "unflagged_start_errors": {
+            "count": 140,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 2.8572627476286527,
+            "p95_absolute_ms": 20.0042724609375,
+            "max_absolute_ms": 59.99946594238281,
+            "over_250ms": 0
+          },
+          "unflagged_end_errors": {
+            "count": 140,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 4.285907745361506,
+            "p95_absolute_ms": 20.0042724609375,
+            "max_absolute_ms": 59.99755859375,
+            "over_250ms": 0
+          },
+          "missed_over_1000ms": 0
+        },
+        "any_indicator": {
+          "words": 159,
+          "flagged": 28,
+          "unflagged": 131,
+          "flagged_fraction": 0.1761006289308176,
+          "true_positive": 0,
+          "false_positive": 28,
+          "false_negative": 0,
+          "true_negative": 131,
+          "precision": 0.0,
+          "recall": null,
+          "specificity": 0.8238993710691824,
+          "unflagged_start_errors": {
+            "count": 131,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 2.4428768012362565,
+            "p95_absolute_ms": 20.0042724609375,
+            "max_absolute_ms": 40.00091552734375,
+            "over_250ms": 0
+          },
+          "unflagged_end_errors": {
+            "count": 131,
+            "median_absolute_ms": 0.0,
+            "mean_absolute_ms": 3.8170414116547753,
+            "p95_absolute_ms": 20.0042724609375,
+            "max_absolute_ms": 59.99755859375,
+            "over_250ms": 0
+          },
+          "missed_over_1000ms": 0
+        }
+      },
+      "failure_details": []
+    }
+  ],
+  "aggregate": {
+    "cross_source": {
+      "words": 1125,
+      "flagged": 65,
+      "unflagged": 1060,
+      "flagged_fraction": 0.057777777777777775,
+      "true_positive": 3,
+      "false_positive": 62,
+      "false_negative": 1,
+      "true_negative": 1059,
+      "precision": 0.046153846153846156,
+      "recall": 0.75,
+      "specificity": 0.944692239072257,
+      "unflagged_start_errors": {
+        "count": 1060,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 1.9434640992363885,
+        "p95_absolute_ms": 20.000457763671875,
+        "max_absolute_ms": 60.001373291015625,
+        "over_250ms": 0
+      },
+      "unflagged_end_errors": {
+        "count": 1060,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 4.415233180208139,
+        "p95_absolute_ms": 20.0042724609375,
+        "max_absolute_ms": 919.9981689453125,
+        "over_250ms": 1
+      },
+      "missed_over_1000ms": 0
+    },
+    "low_confidence": {
+      "words": 1125,
+      "flagged": 29,
+      "unflagged": 1096,
+      "flagged_fraction": 0.025777777777777778,
+      "true_positive": 0,
+      "false_positive": 29,
+      "false_negative": 4,
+      "true_negative": 1092,
+      "precision": 0.0,
+      "recall": 0.0,
+      "specificity": 0.9741302408563782,
+      "unflagged_start_errors": {
+        "count": 1096,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 19.525585383394457,
+        "p95_absolute_ms": 20.000457763671875,
+        "max_absolute_ms": 18379.99725341797,
+        "over_250ms": 2
+      },
+      "unflagged_end_errors": {
+        "count": 1096,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 22.408896119055214,
+        "p95_absolute_ms": 20.0042724609375,
+        "max_absolute_ms": 18420.005798339844,
+        "over_250ms": 4
+      },
+      "missed_over_1000ms": 1
+    },
+    "long_duration": {
+      "words": 1125,
+      "flagged": 2,
+      "unflagged": 1123,
+      "flagged_fraction": 0.0017777777777777779,
+      "true_positive": 1,
+      "false_positive": 1,
+      "false_negative": 3,
+      "true_negative": 1120,
+      "precision": 0.5,
+      "recall": 0.25,
+      "specificity": 0.9991079393398751,
+      "unflagged_start_errors": {
+        "count": 1123,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 19.109561203424263,
+        "p95_absolute_ms": 20.000457763671875,
+        "max_absolute_ms": 18379.99725341797,
+        "over_250ms": 2
+      },
+      "unflagged_end_errors": {
+        "count": 1123,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 21.923545844196237,
+        "p95_absolute_ms": 20.0042724609375,
+        "max_absolute_ms": 18420.005798339844,
+        "over_250ms": 3
+      },
+      "missed_over_1000ms": 1
+    },
+    "neighborhood": {
+      "words": 1125,
+      "flagged": 117,
+      "unflagged": 1008,
+      "flagged_fraction": 0.104,
+      "true_positive": 1,
+      "false_positive": 116,
+      "false_negative": 3,
+      "true_negative": 1005,
+      "precision": 0.008547008547008548,
+      "recall": 0.25,
+      "specificity": 0.8965209634255129,
+      "unflagged_start_errors": {
+        "count": 1008,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 2.8175039896890466,
+        "p95_absolute_ms": 20.000457763671875,
+        "max_absolute_ms": 719.9859619140625,
+        "over_250ms": 1
+      },
+      "unflagged_end_errors": {
+        "count": 1008,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 5.952505838303492,
+        "p95_absolute_ms": 20.0042724609375,
+        "max_absolute_ms": 919.9981689453125,
+        "over_250ms": 3
+      },
+      "missed_over_1000ms": 0
+    },
+    "any_indicator": {
+      "words": 1125,
+      "flagged": 177,
+      "unflagged": 948,
+      "flagged_fraction": 0.15733333333333333,
+      "true_positive": 3,
+      "false_positive": 174,
+      "false_negative": 1,
+      "true_negative": 947,
+      "precision": 0.01694915254237288,
+      "recall": 0.75,
+      "specificity": 0.8447814451382694,
+      "unflagged_start_errors": {
+        "count": 948,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 1.9832039684184257,
+        "p95_absolute_ms": 20.000457763671875,
+        "max_absolute_ms": 60.001373291015625,
+        "over_250ms": 0
+      },
+      "unflagged_end_errors": {
+        "count": 948,
+        "median_absolute_ms": 0.0,
+        "mean_absolute_ms": 4.451639038601135,
+        "p95_absolute_ms": 20.0042724609375,
+        "max_absolute_ms": 919.9981689453125,
+        "over_250ms": 1
+      },
+      "missed_over_1000ms": 0
+    }
+  },
+  "result": "completed",
+  "limitations": [
+    "Previously exposed development recordings.",
+    "Rare positive events limit statistical inference.",
+    "Offset failures are proxy risk labels, not absolute errors.",
+    "Unflagged metrics are conditional on abstention.",
+    "No timing corrections applied.",
+    "No production qualification established."
+  ]
+}
