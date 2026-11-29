@@ -1,0 +1,27 @@
+{
+  "experiment": "GNB-EXPERIMENT-1G",
+  "execution_id": "experiment-1g-dialect-20261128T023836Z-scoring",
+  "scientific_status": "executed",
+  "inference_executed_by_scoring_runner": false,
+  "metrics": {
+    "reference_words": 219,
+    "candidate_words": 218,
+    "correct_words": 204,
+    "substitutions": 14,
+    "deletions": 1,
+    "insertions": 0,
+    "unsupported_inferred_words": 14,
+    "word_error_rate": 0.0684931506849315,
+    "normalized_accuracy": 0.9315068493150684,
+    "normalized_accuracy_percent": 93.15068493150685,
+    "acceptance_met": false
+  },
+  "candidate_sha256": "86a17e3dc29fdd928a98509221360dedb9e308e2338aac91111ebdeccc881676",
+  "reference_sha256": "2519ef939aeaaa7cc11aacc4e8a8605272f204ea550a25ce117f6000393e09cc",
+  "limitations": [
+    "GNB is contaminated development evidence after 1F.",
+    "Textual restoration is not proof of acoustic dialect inference.",
+    "Independent validation is required."
+  ],
+  "application_commit": "8ecf6607dae1f7e4a7381ae2eb4a0c99d13180a7"
+}
