@@ -15,7 +15,7 @@ import tomllib
 
 import research_sync as rs
 
-OUTCOMES = {"executed", "failed", "incomplete", "blocked"}
+OUTCOMES = {"executed", "failed", "incomplete", "blocked", "unknown"}
 DEFAULT_CONFIG = Path(os.environ.get("XDG_CONFIG_HOME",
     str(Path.home() / ".config"))) / "plague-research-sync/config.toml"
 
@@ -73,6 +73,8 @@ def validate_spec(spec, root):
             raise ValueError("ineligible public evidence path")
         if rel in {"manifest.json", "execution-report.json"}:
             raise ValueError("reserved public evidence path")
+    if "result_status_file" in spec:
+        rs.checked_path(root, spec["result_status_file"])
     # Validate all public metadata before launching any work.
     with tempfile.TemporaryDirectory() as temp:
         p = Path(temp)
@@ -231,7 +233,20 @@ def execute(journal, lock, config, launcher):
         outcome = "executed" if code == 0 else "failed"
         if code < 0:
             outcome = "incomplete"
-        record = outcome_record(journal, outcome, code, "process-exited")
+        status = "process-exited"
+        if code == 0 and "result_status_file" in record["spec"]:
+            try:
+                result_path = rs.checked_path(Path(record["evidence_root"]),
+                    record["spec"]["result_status_file"])
+                declared = load(result_path)["scientific_status"]
+                if declared not in OUTCOMES:
+                    raise ValueError("unsupported declared scientific status")
+                outcome = declared
+                status = "runner-declared-scientific-status"
+            except (OSError, ValueError, KeyError, TypeError, rs.Reject):
+                outcome = "unknown"
+                status = "declared-status-unavailable-or-invalid"
+        record = outcome_record(journal, outcome, code, status)
     except (Interrupted, KeyboardInterrupt):
         # Only the dedicated child process group, never unrelated workloads.
         if child is not None and child.poll() is None:
@@ -264,6 +279,25 @@ def recover(journal, config, launcher="research-sync"):
                 "abandoned-or-interrupted; exit status unknown")
         return synchronize(journal, record, config, launcher)
 
+def recover_all(journals, config, launcher="research-sync"):
+    """Recover only explicitly registered, non-active, unverified runs."""
+    results = []
+    for journal in sorted(journals.iterdir()):
+        if journal.is_symlink() or not journal.is_dir():
+            continue
+        if not (journal / "registration.json").is_file():
+            continue
+        try:
+            final = journal / "finalization.json"
+            if final.exists() and load(final).get("academic") == "verified":
+                continue
+            results.append(recover(journal, config, launcher))
+        except BlockingIOError:
+            results.append(dict(key=journal.name, academic="active"))
+        except (OSError, ValueError, KeyError, TypeError, rs.Reject) as exc:
+            results.append(dict(key=journal.name, academic="pending", error=str(exc)))
+    return results
+
 def main():
     os.umask(0o077)
     parser = argparse.ArgumentParser(description=__doc__)
@@ -278,6 +312,8 @@ def main():
     run.add_argument("command", nargs=argparse.REMAINDER)
     retry = sub.add_parser("recover")
     retry.add_argument("journal", type=Path)
+    scan = sub.add_parser("recover-all")
+    scan.add_argument("--journals", type=Path, required=True)
     args = parser.parse_args()
     try:
         if args.action == "run":
@@ -288,8 +324,12 @@ def main():
                 args.journals.absolute(), command, args.cwd.absolute()) as (journal, lock):
                 print("Execution journal:", journal, flush=True)
                 result = execute(journal, lock, args.config, args.launcher)
-        else:
+        elif args.action == "recover":
             result = recover(args.journal.absolute(), args.config, args.launcher)
+        else:
+            results = recover_all(args.journals.absolute(), args.config, args.launcher)
+            print(json.dumps(results, indent=2))
+            return int(any(r["academic"] == "pending" for r in results))
         print(json.dumps(result, indent=2))
         return 0 if result["academic"] == "verified" and (args.action == "recover" or result["outcome"] == "executed") else 1
     except (OSError, ValueError, KeyError, TypeError, rs.Reject, rs.Blocked) as exc:
