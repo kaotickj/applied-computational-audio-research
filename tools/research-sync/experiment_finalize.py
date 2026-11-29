@@ -59,13 +59,15 @@ def report(spec, record, included, omitted):
 
 def validate_spec(spec, root):
     key = job_key(spec)
-    if not root.is_dir() or not root.is_absolute():
+    if not root.is_dir() or not root.is_absolute() or any(p.is_symlink() for p in [root,*root.parents]):
         raise ValueError("absolute existing evidence directory required")
     # Require explicit rights-cleared paths, never a recursive discovery/upload.
     names = spec.get("public_files", [])
     if not isinstance(names, list) or len(names) != len(set(names)):
         raise ValueError("public_files must list unique relative paths")
     for rel in names:
+        if rs.PUBLIC_PATH.search(rel.encode()) or rs.SECRET.search(rel.encode()):
+            raise ValueError("ineligible public evidence name")
         p = rs.checked_path(root, rel)
         if p.suffix.lower() not in rs.EXT or rs.BLOCK.search(rel):
             raise ValueError("ineligible public evidence path")
@@ -89,6 +91,7 @@ def locked(journal):
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         yield lock
 
+@contextlib.contextmanager
 def register(spec, root, journals, command, cwd):
     key = validate_spec(spec, root)
     if not command:
@@ -98,10 +101,11 @@ def register(spec, root, journals, command, cwd):
         raise ValueError("journal root must be private mode 0700")
     journal = rs.checked_path(journals, key)
     journal.mkdir(mode=0o700)  # existing execution must recover, never rerun
-    save(journal / "registration.json", dict(spec=spec,
-        evidence_root=str(root), command=command, cwd=str(cwd),
-        key=key, started_at=rs.now()))
-    return journal
+    with locked(journal) as lock:
+        save(journal / "registration.json", dict(spec=spec,
+            evidence_root=str(root), command=command, cwd=str(cwd),
+            key=key, started_at=rs.now()))
+        yield journal, lock
 
 def outcome_record(journal, outcome, code, status):
     record = load(journal / "registration.json")
@@ -115,6 +119,9 @@ def freeze(journal, record):
     if package.exists():
         m, data = rs.validate_package(package)
         rs.public_review(m, data)
+        expected = manifest(record["spec"], record["outcome"], m["files"], record["started_at"][:10])
+        if m != expected:
+            raise ValueError("frozen manifest differs from registered execution")
         return package
     spec = record["spec"]
     root = Path(record["evidence_root"])
@@ -277,15 +284,14 @@ def main():
             command = args.command
             if command[:1] == ["--"]:
                 command = command[1:]
-            journal = register(load(args.spec), args.evidence.absolute(),
-                args.journals.absolute(), command, args.cwd.absolute())
-            with locked(journal) as lock:
+            with register(load(args.spec), args.evidence.absolute(),
+                args.journals.absolute(), command, args.cwd.absolute()) as (journal, lock):
                 print("Execution journal:", journal, flush=True)
                 result = execute(journal, lock, args.config, args.launcher)
         else:
             result = recover(args.journal.absolute(), args.config, args.launcher)
         print(json.dumps(result, indent=2))
-        return 0 if result["academic"] == "verified" and result["outcome"] == "executed" else 1
+        return 0 if result["academic"] == "verified" and (args.action == "recover" or result["outcome"] == "executed") else 1
     except (OSError, ValueError, KeyError, TypeError, rs.Reject, rs.Blocked) as exc:
         print(json.dumps({"error": str(exc)}), file=sys.stderr)
         return 1
