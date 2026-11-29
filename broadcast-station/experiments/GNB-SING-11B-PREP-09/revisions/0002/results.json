@@ -1,0 +1,277 @@
+{
+  "ai_assistance": "ChatGPT",
+  "clock_control": {
+    "byte_deterministic": true,
+    "clock_checks": [
+      {
+        "delta_ms": 0.0,
+        "delta_samples": 0.0,
+        "expected_output_sample": 22050.0,
+        "observed_output_sample": 22050
+      },
+      {
+        "delta_ms": 0.0,
+        "delta_samples": 0.0,
+        "expected_output_sample": 44100.0,
+        "observed_output_sample": 44100
+      },
+      {
+        "delta_ms": 0.0,
+        "delta_samples": 0.0,
+        "expected_output_sample": 88200.0,
+        "observed_output_sample": 88200
+      }
+    ],
+    "maximum_absolute_clock_error_samples": 0.0,
+    "output_samples": 132300
+  },
+  "complete": true,
+  "conservative_backpointer_bytes": 917627984,
+  "conservative_backpointer_mib": 875.1182403564453,
+  "conservative_emitting_state_bound": 1211,
+  "converted_waveforms": 12,
+  "elapsed_seconds": 2.5146646270295605,
+  "experiment": "GNB-SING-11B-PREP-09",
+  "frame_period_seconds": 0.0029024943310657597,
+  "gpu_used": false,
+  "input_rate": 16000,
+  "limitations": [
+    "Controlled clock qualification is not natural boundary validation.",
+    "Equal sample clocks do not establish acoustic alignment accuracy.",
+    "Native SOFA frame counts are estimates until model capture.",
+    "Backpointer allocation is conservatively estimated, not measured.",
+    "No natural acoustic inference or decoder execution.",
+    "PCM conversion can alter peaks and introduce clipping; report observed full-scale samples.",
+    "No absolute natural singing timing accuracy established."
+  ],
+  "maximum_absolute_duration_error_ms": 0.0,
+  "maximum_estimated_native_frames": 94718,
+  "model_loaded": false,
+  "new_inference": false,
+  "new_separation": false,
+  "output_rate": 44100,
+  "paired_clock_matches": 6,
+  "production_changes": false,
+  "protected_holdouts_accessed": false,
+  "recording_pairs": 6,
+  "recordings": [
+    {
+      "graph_recording_id": "recording-01",
+      "pair_id": "pair-01",
+      "paired_clock_verified": true,
+      "waveforms": {
+        "mix": {
+          "conversion_seconds": 0.17093552299775183,
+          "duration_error_ms": 0.0,
+          "estimated_sofa_frames": 85099,
+          "input_full_scale_samples": 0,
+          "input_peak": 0.685333251953125,
+          "input_rms": 0.14184873933153444,
+          "input_samples": 3952000,
+          "output_full_scale_samples": 0,
+          "output_peak": 0.683197021484375,
+          "output_rms": 0.14184340154203134,
+          "output_samples": 10892700,
+          "sample_count_error": 0.0
+        },
+        "stem": {
+          "conversion_seconds": 0.18148941500112414,
+          "duration_error_ms": 0.0,
+          "estimated_sofa_frames": 85099,
+          "input_full_scale_samples": 0,
+          "input_peak": 0.618865966796875,
+          "input_rms": 0.06043851305263103,
+          "input_samples": 3952000,
+          "output_full_scale_samples": 0,
+          "output_peak": 0.618927001953125,
+          "output_rms": 0.06043606155629115,
+          "output_samples": 10892700,
+          "sample_count_error": 0.0
+        }
+      }
+    },
+    {
+      "graph_recording_id": "recording-02",
+      "pair_id": "pair-02",
+      "paired_clock_verified": true,
+      "waveforms": {
+        "mix": {
+          "conversion_seconds": 0.17229331703856587,
+          "duration_error_ms": 0.0,
+          "estimated_sofa_frames": 80069,
+          "input_full_scale_samples": 0,
+          "input_peak": 0.65411376953125,
+          "input_rms": 0.15328755628506463,
+          "input_samples": 3718400,
+          "output_full_scale_samples": 0,
+          "output_peak": 0.65374755859375,
+          "output_rms": 0.15328455271044528,
+          "output_samples": 10248840,
+          "sample_count_error": 0.0
+        },
+        "stem": {
+          "conversion_seconds": 0.16704674600623548,
+          "duration_error_ms": 0.0,
+          "estimated_sofa_frames": 80069,
+          "input_full_scale_samples": 0,
+          "input_peak": 0.62725830078125,
+          "input_rms": 0.05767149207356886,
+          "input_samples": 3718400,
+          "output_full_scale_samples": 0,
+          "output_peak": 0.63323974609375,
+          "output_rms": 0.0576673405851329,
+          "output_samples": 10248840,
+          "sample_count_error": 0.0
+        }
+      }
+    },
+    {
+      "graph_recording_id": "recording-03",
+      "pair_id": "pair-03",
+      "paired_clock_verified": true,
+      "waveforms": {
+        "mix": {
+          "conversion_seconds": 0.18671164702391252,
+          "duration_error_ms": 0.0,
+          "estimated_sofa_frames": 94718,
+          "input_full_scale_samples": 0,
+          "input_peak": 0.69317626953125,
+          "input_rms": 0.12464932619257531,
+          "input_samples": 4398720,
+          "output_full_scale_samples": 0,
+          "output_peak": 0.692962646484375,
+          "output_rms": 0.12464362397219116,
+          "output_samples": 12123972,
+          "sample_count_error": 0.0
+        },
+        "stem": {
+          "conversion_seconds": 0.18728576600551605,
+          "duration_error_ms": 0.0,
+          "estimated_sofa_frames": 94718,
+          "input_full_scale_samples": 0,
+          "input_peak": 0.68133544921875,
+          "input_rms": 0.06878625254111828,
+          "input_samples": 4398720,
+          "output_full_scale_samples": 0,
+          "output_peak": 0.67950439453125,
+          "output_rms": 0.06878246454775425,
+          "output_samples": 12123972,
+          "sample_count_error": 0.0
+        }
+      }
+    },
+    {
+      "graph_recording_id": "recording-04",
+      "pair_id": "pair-04",
+      "paired_clock_verified": true,
+      "waveforms": {
+        "mix": {
+          "conversion_seconds": 0.13972905301488936,
+          "duration_error_ms": 0.0,
+          "estimated_sofa_frames": 63669,
+          "input_full_scale_samples": 0,
+          "input_peak": 0.70587158203125,
+          "input_rms": 0.12463847012071116,
+          "input_samples": 2956800,
+          "output_full_scale_samples": 0,
+          "output_peak": 0.71697998046875,
+          "output_rms": 0.12461564357819237,
+          "output_samples": 8149680,
+          "sample_count_error": 0.0
+        },
+        "stem": {
+          "conversion_seconds": 0.1452955130371265,
+          "duration_error_ms": 0.0,
+          "estimated_sofa_frames": 63669,
+          "input_full_scale_samples": 0,
+          "input_peak": 0.552520751953125,
+          "input_rms": 0.05121756397340203,
+          "input_samples": 2956800,
+          "output_full_scale_samples": 0,
+          "output_peak": 0.5606689453125,
+          "output_rms": 0.05120780800795431,
+          "output_samples": 8149680,
+          "sample_count_error": 0.0
+        }
+      }
+    },
+    {
+      "graph_recording_id": "recording-05",
+      "pair_id": "pair-05",
+      "paired_clock_verified": true,
+      "waveforms": {
+        "mix": {
+          "conversion_seconds": 0.12223789398558438,
+          "duration_error_ms": 0.0,
+          "estimated_sofa_frames": 51541,
+          "input_full_scale_samples": 0,
+          "input_peak": 0.7047119140625,
+          "input_rms": 0.14683658476265202,
+          "input_samples": 2393600,
+          "output_full_scale_samples": 0,
+          "output_peak": 0.705352783203125,
+          "output_rms": 0.14683527638915164,
+          "output_samples": 6597360,
+          "sample_count_error": 0.0
+        },
+        "stem": {
+          "conversion_seconds": 0.1332895650411956,
+          "duration_error_ms": 0.0,
+          "estimated_sofa_frames": 51541,
+          "input_full_scale_samples": 0,
+          "input_peak": 0.6163330078125,
+          "input_rms": 0.06312440806194312,
+          "input_samples": 2393600,
+          "output_full_scale_samples": 0,
+          "output_peak": 0.619415283203125,
+          "output_rms": 0.0631233879566589,
+          "output_samples": 6597360,
+          "sample_count_error": 0.0
+        }
+      }
+    },
+    {
+      "graph_recording_id": "recording-06",
+      "pair_id": "pair-06",
+      "paired_clock_verified": true,
+      "waveforms": {
+        "mix": {
+          "conversion_seconds": 0.17321868595900014,
+          "duration_error_ms": 0.0,
+          "estimated_sofa_frames": 80592,
+          "input_full_scale_samples": 0,
+          "input_peak": 0.671234130859375,
+          "input_rms": 0.1348053780407171,
+          "input_samples": 3742720,
+          "output_full_scale_samples": 0,
+          "output_peak": 0.6756591796875,
+          "output_rms": 0.13480236560136893,
+          "output_samples": 10315872,
+          "sample_count_error": 0.0
+        },
+        "stem": {
+          "conversion_seconds": 0.1608790680184029,
+          "duration_error_ms": 0.0,
+          "estimated_sofa_frames": 80592,
+          "input_full_scale_samples": 0,
+          "input_peak": 0.65234375,
+          "input_rms": 0.06682291762474535,
+          "input_samples": 3742720,
+          "output_full_scale_samples": 0,
+          "output_peak": 0.65252685546875,
+          "output_rms": 0.06681977913631908,
+          "output_samples": 10315872,
+          "sample_count_error": 0.0
+        }
+      }
+    }
+  ],
+  "resampler": "aresample=44100:resampler=swr:filter_size=32:phase_shift=10:linear_interp=1:exact_rational=1:dither_method=none:async=0",
+  "revision": 2,
+  "runtime": {
+    "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "numpy": "2.5.4",
+    "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]"
+  },
+  "waveform_adapter_qualification_passed": true
+}
