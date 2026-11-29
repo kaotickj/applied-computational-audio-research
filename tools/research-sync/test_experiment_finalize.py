@@ -133,6 +133,23 @@ class FinalizationTests(unittest.TestCase):
                 pass
         self.assertFalse(self.journals.exists())
 
+    def test_inconclusive_declared_result(self):
+        self.spec["result_status_file"] = "status.json"
+        (self.evidence / "status.json").write_text('{"scientific_status":"unknown"}')
+        with self.register() as (journal, lock):
+            with patch.object(ef.subprocess, "run", side_effect=self.coordinator):
+                result = ef.execute(journal, lock, self.config, "fake-coordinator")
+        self.assertEqual(result["outcome"], "unknown")
+        self.assertEqual(result["academic"], "verified")
+
+    def test_recover_all_skips_active_and_verified(self):
+        with self.register() as (journal, lock):
+            self.assertEqual(ef.recover_all(self.journals, self.config, "fake-coordinator")[0]["academic"], "active")
+        with patch.object(ef.subprocess, "run", side_effect=self.coordinator):
+            self.assertEqual(ef.recover_all(self.journals, self.config, "fake-coordinator")[0]["academic"], "verified")
+        with patch.object(ef.subprocess, "run", side_effect=AssertionError("unexpected retry")):
+            self.assertEqual(ef.recover_all(self.journals, self.config, "fake-coordinator"), [])
+
     def test_wrong_receipt_cannot_certify(self):
         with self.register() as (journal, lock):
             with patch.object(ef.subprocess, "run", side_effect=self.coordinator):
