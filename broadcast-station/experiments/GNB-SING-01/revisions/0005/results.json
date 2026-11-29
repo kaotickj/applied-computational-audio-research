@@ -1,0 +1,78 @@
+{
+  "experiment": "GNB-SING-01",
+  "revision": 5,
+  "gpu_used": false,
+  "packages_installed": false,
+  "models_downloaded": 0,
+  "absolute_timing_validation": false,
+  "production_changes": false,
+  "runtime": {
+    "torch": "2.10.0+rocm7.1",
+    "numpy": "2.5.4",
+    "numba": "0.68.0",
+    "librosa": "1.0.0",
+    "upstream_revision": "9549c6a86d16019c817eefe4bb8183405da524cc",
+    "device": "cpu"
+  },
+  "state_comparison": {
+    "missing_keys": [],
+    "unexpected_keys": [
+      "CTC_GHM_loss_fn.ema",
+      "ph_edge_GHM_loss_fn.GD_stat_ema",
+      "ph_edge_GHM_loss_fn.label_stat_ema_each_class",
+      "ph_edge_diff_GHM_loss_fn.GD_stat_ema",
+      "ph_edge_diff_GHM_loss_fn.label_stat_ema_each_class",
+      "ph_frame_GHM_loss_fn.GD_ema",
+      "ph_frame_GHM_loss_fn.class_ema",
+      "pseudo_label_GHM_loss_fn.GD_stat_ema",
+      "pseudo_label_GHM_loss_fn.label_stat_ema_each_class"
+    ]
+  },
+  "excluded_training_buffers": [
+    "CTC_GHM_loss_fn.ema",
+    "ph_edge_GHM_loss_fn.GD_stat_ema",
+    "ph_edge_GHM_loss_fn.label_stat_ema_each_class",
+    "ph_edge_diff_GHM_loss_fn.GD_stat_ema",
+    "ph_edge_diff_GHM_loss_fn.label_stat_ema_each_class",
+    "ph_frame_GHM_loss_fn.GD_ema",
+    "ph_frame_GHM_loss_fn.class_ema",
+    "pseudo_label_GHM_loss_fn.GD_stat_ema",
+    "pseudo_label_GHM_loss_fn.label_stat_ema_each_class"
+  ],
+  "inference_tensor_count": 120,
+  "strict_state_load": true,
+  "parameters": 101504298,
+  "smoke_test": {
+    "synthetic_signal": true,
+    "elapsed_seconds": 1.239306330040563,
+    "mel_shape": [
+      1,
+      128,
+      348
+    ],
+    "phonemes": [
+      "aa"
+    ],
+    "phoneme_intervals": [
+      [
+        0.01160197070396406,
+        0.9984580498866213
+      ]
+    ],
+    "words": [
+      "ah"
+    ],
+    "word_intervals": [
+      [
+        0.01160197070396406,
+        0.9984580498866213
+      ]
+    ],
+    "confidence": 0.8386359810829163,
+    "source_hashes": {
+      "forced_alignment.py": "70be01ec99aa99cc080efd4aa3c134be0ccff85b743705e531db03006f433644",
+      "spec.py": "ad7cf119ac269e5f3236c217aa16187d42c6858503bae709af9f68be241a74cd"
+    }
+  },
+  "result": "cpu_smoke_test_passed"
+}
