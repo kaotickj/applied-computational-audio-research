@@ -2,7 +2,7 @@
 
 ## 1. Introduction
 
-Applied Computational Audio Research is an independent research program founded by Kaotick Jay, investigating computational audio intelligence, speech synthesis, voice transformation, music recognition, hallucination mitigation, temporal alignment and related technologies.
+Applied Computational Audio Research is an independent research program founded by Kaotick Jay, investigating computational audio intelligence, speech synthesis, voice transformation, music recognition, music synthesis and generation, musical coherence and perceptual audio quality, hallucination mitigation, temporal alignment and related technologies.
 
 We welcome contributions from researchers, developers, engineers, students, independent investigators and other interested individuals, regardless of institutional affiliation, academic credentials or professional background.
 
@@ -17,6 +17,8 @@ The canonical academic repository is public. Ordinary public contributors may su
 Public access does not confer access to restricted datasets, private applications, sealed validation materials or confidential manuscripts. Independent public research under valid SRRL permissions does not require internal participation.
 
 All publication and disclosure activities must comply with [PUBLICATION_POLICY.md](PUBLICATION_POLICY.md).
+
+The three scientific workstreams are Voice Studio, Broadcast Station Handy Edition and Music Studio. Local Chat is supporting infrastructure. See [Music Studio](music-studio/README.md) and AGENTS.md for current scope and acceptance boundaries.
 
 ## 3. Welcomed contributions
 

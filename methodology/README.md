@@ -6,6 +6,8 @@ Each experiment record should include identifier, status, dates, investigator, q
 
 For music recognition, report word error rate and its insertion/deletion/substitution components, normalized metrics with exact definitions, and instrumental false positives/false negatives. Report confidence intervals and paired comparisons where justified by study design. For speech synthesis/voice conversion, distinguish intelligibility, speaker similarity, naturalness, prosody and human preference; do not treat one as a proxy for all others.
 
+For Music Studio, separate perceptual quality, musical structure/coherence, prompt and lyric adherence, audio artifacts and runtime metrics. Predefine listening and objective measurement procedures, compare matched conditions, preserve prompts, seeds, model and decoder revisions and settings, and disclose limitations. Signal-path metrics diagnose artifacts but do not establish musical quality or causal explanations. Owner listening rejection remains a release blocker; formal scores and causal diagnosis require evidence. Do not change the acceptance criteria after viewing outcomes.
+
 Independence requires appropriate recording identity separation and independent reference labels; catalog labels alone do not establish audio-verified truth. Blind classification output must be frozen before scoring. Synthetic benchmarks supplement, not replace, real-world validation.
 
 ## Authoritative lyric reference and isolation (owner decision, 2026-11-27)
