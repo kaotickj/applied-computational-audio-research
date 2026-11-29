@@ -1,0 +1,512 @@
+{
+  "assignment": "MS-03-RESIDUAL-ANALYSIS",
+  "completed_at": "2026-11-29T00:11:54.172656+00:00",
+  "recordings": [
+    {
+      "recording": "A",
+      "wav_sha256": "af867e1078cdd87df289bbfdf18838dc408b86e793f7dd9e4593ff19d91d008a",
+      "pcm_sha256": "a2b084ee78b56b0e8361056a4d107493b92bce59ffc85fcb8ae25ce5f63c279d",
+      "sample_rate": 44100,
+      "samples_per_channel": 872960,
+      "sample_peak": 0.9998913407325745,
+      "rms": 0.14457648241698773,
+      "near_full_scale_samples": 206
+    },
+    {
+      "recording": "A2",
+      "wav_sha256": "f1438547aa4eede86dad41fe9a24f02fafacbcb5e7d3bc9b0cb796a970c7401f",
+      "pcm_sha256": "a2b084ee78b56b0e8361056a4d107493b92bce59ffc85fcb8ae25ce5f63c279d",
+      "sample_rate": 44100,
+      "samples_per_channel": 872960,
+      "sample_peak": 0.9998913407325745,
+      "rms": 0.14457648241698773,
+      "near_full_scale_samples": 206
+    },
+    {
+      "recording": "B",
+      "wav_sha256": "ab2a4a789802f45fb3ddf3d5589b90a75c52469e5bca6ecfbe6a7b63dced8c3a",
+      "pcm_sha256": "8db7fe41ca6be88625dc85fdc78d8a5567e6d3cf0514411b60f5a42989456a24",
+      "sample_rate": 44100,
+      "samples_per_channel": 872960,
+      "sample_peak": 0.9998913407325745,
+      "rms": 0.1445763551256592,
+      "near_full_scale_samples": 206
+    },
+    {
+      "recording": "C",
+      "wav_sha256": "a947df5e2ed0c6a5cf7a27aadbc0159cc80df9007d8bebfedbd6615f885f9a2c",
+      "pcm_sha256": "a8224a986948053304deb1e83e05b66dbbed2ab552434e71a19d7faeae0e32e3",
+      "sample_rate": 44100,
+      "samples_per_channel": 872960,
+      "sample_peak": 0.9998913407325745,
+      "rms": 0.1445765994041829,
+      "near_full_scale_samples": 206
+    },
+    {
+      "recording": "historical",
+      "wav_sha256": "387a37040df7f3c94ab31fb118bb7835b4f36726eb8efe1863221696b7a1ff2d",
+      "pcm_sha256": "a2b084ee78b56b0e8361056a4d107493b92bce59ffc85fcb8ae25ce5f63c279d",
+      "sample_rate": 44100,
+      "samples_per_channel": 872960,
+      "sample_peak": 0.9998913407325745,
+      "rms": 0.14457648241698773,
+      "near_full_scale_samples": 206
+    }
+  ],
+  "comparisons": [
+    {
+      "reference": "A",
+      "comparison": "A2",
+      "samples_per_channel": 872960,
+      "exact_sample_equality": true,
+      "different_channel_samples": 0,
+      "maximum_absolute_difference": 0.0,
+      "reference_rms": 0.14457648241698773,
+      "residual_rms": 0.0,
+      "residual_relative_db": null,
+      "spectral_residual": [
+        {
+          "frequency_band_hz": [
+            20,
+            80
+          ],
+          "residual_relative_db": null
+        },
+        {
+          "frequency_band_hz": [
+            80,
+            250
+          ],
+          "residual_relative_db": null
+        },
+        {
+          "frequency_band_hz": [
+            250,
+            500
+          ],
+          "residual_relative_db": null
+        },
+        {
+          "frequency_band_hz": [
+            500,
+            2000
+          ],
+          "residual_relative_db": null
+        },
+        {
+          "frequency_band_hz": [
+            2000,
+            4000
+          ],
+          "residual_relative_db": null
+        },
+        {
+          "frequency_band_hz": [
+            4000,
+            8000
+          ],
+          "residual_relative_db": null
+        },
+        {
+          "frequency_band_hz": [
+            8000,
+            12000
+          ],
+          "residual_relative_db": null
+        },
+        {
+          "frequency_band_hz": [
+            12000,
+            20000
+          ],
+          "residual_relative_db": null
+        }
+      ]
+    },
+    {
+      "reference": "B",
+      "comparison": "A",
+      "samples_per_channel": 872960,
+      "exact_sample_equality": false,
+      "different_channel_samples": 234029,
+      "maximum_absolute_difference": 0.000880703330039978,
+      "reference_rms": 0.1445763551256592,
+      "residual_rms": 1.2477345102778319e-05,
+      "residual_relative_db": -81.27950169103741,
+      "spectral_residual": [
+        {
+          "frequency_band_hz": [
+            20,
+            80
+          ],
+          "residual_relative_db": -110.20485899522753
+        },
+        {
+          "frequency_band_hz": [
+            80,
+            250
+          ],
+          "residual_relative_db": -91.16853573361905
+        },
+        {
+          "frequency_band_hz": [
+            250,
+            500
+          ],
+          "residual_relative_db": -96.51050138963548
+        },
+        {
+          "frequency_band_hz": [
+            500,
+            2000
+          ],
+          "residual_relative_db": -92.31671997062607
+        },
+        {
+          "frequency_band_hz": [
+            2000,
+            4000
+          ],
+          "residual_relative_db": -90.3360820424663
+        },
+        {
+          "frequency_band_hz": [
+            4000,
+            8000
+          ],
+          "residual_relative_db": -88.96854681417568
+        },
+        {
+          "frequency_band_hz": [
+            8000,
+            12000
+          ],
+          "residual_relative_db": -78.08912093865729
+        },
+        {
+          "frequency_band_hz": [
+            12000,
+            20000
+          ],
+          "residual_relative_db": -78.15887411183077
+        }
+      ],
+      "overlap_regions": [
+        {
+          "region": "before_overlap",
+          "start_sample": 0,
+          "end_sample_exclusive": 753664,
+          "start_seconds": 0.0,
+          "end_seconds": 17.08988662131519,
+          "samples_per_channel": 753664,
+          "exact_sample_equality": false,
+          "different_channel_samples": 6433,
+          "maximum_absolute_difference": 5.960464477539063e-08,
+          "reference_rms": 0.14188402430243682,
+          "residual_rms": 6.993319322995284e-10,
+          "residual_relative_db": -166.14500277862658
+        },
+        {
+          "region": "within_overlap",
+          "start_sample": 753664,
+          "end_sample_exclusive": 786432,
+          "start_seconds": 17.08988662131519,
+          "end_seconds": 17.832925170068027,
+          "samples_per_channel": 32768,
+          "exact_sample_equality": false,
+          "different_channel_samples": 62078,
+          "maximum_absolute_difference": 0.000880703330039978,
+          "reference_rms": 0.10932377399180773,
+          "residual_rms": 6.440111020700935e-05,
+          "residual_relative_db": -64.59642522919927
+        },
+        {
+          "region": "after_overlap",
+          "start_sample": 786432,
+          "end_sample_exclusive": 872960,
+          "start_seconds": 17.832925170068027,
+          "end_seconds": 19.79501133786848,
+          "samples_per_channel": 86528,
+          "exact_sample_equality": false,
+          "different_channel_samples": 165518,
+          "maximum_absolute_difference": 7.152557373046875e-07,
+          "reference_rms": 0.1760951766990265,
+          "residual_rms": 8.660699392953536e-08,
+          "residual_relative_db": -126.16388991756209
+        }
+      ]
+    },
+    {
+      "reference": "B",
+      "comparison": "C",
+      "samples_per_channel": 872960,
+      "exact_sample_equality": false,
+      "different_channel_samples": 413675,
+      "maximum_absolute_difference": 0.0004610717296600342,
+      "reference_rms": 0.1445763551256592,
+      "residual_rms": 4.765980066101291e-06,
+      "residual_relative_db": -89.63890100221727,
+      "spectral_residual": [
+        {
+          "frequency_band_hz": [
+            20,
+            80
+          ],
+          "residual_relative_db": -111.42144445896733
+        },
+        {
+          "frequency_band_hz": [
+            80,
+            250
+          ],
+          "residual_relative_db": -97.71985165791726
+        },
+        {
+          "frequency_band_hz": [
+            250,
+            500
+          ],
+          "residual_relative_db": -93.17780287026787
+        },
+        {
+          "frequency_band_hz": [
+            500,
+            2000
+          ],
+          "residual_relative_db": -102.19453650293362
+        },
+        {
+          "frequency_band_hz": [
+            2000,
+            4000
+          ],
+          "residual_relative_db": -84.88083452610836
+        },
+        {
+          "frequency_band_hz": [
+            4000,
+            8000
+          ],
+          "residual_relative_db": -78.26187942533424
+        },
+        {
+          "frequency_band_hz": [
+            8000,
+            12000
+          ],
+          "residual_relative_db": -72.37209185494483
+        },
+        {
+          "frequency_band_hz": [
+            12000,
+            20000
+          ],
+          "residual_relative_db": -73.42960290227562
+        }
+      ],
+      "overlap_regions": [
+        {
+          "region": "before_overlap",
+          "start_sample": 0,
+          "end_sample_exclusive": 655360,
+          "start_seconds": 0.0,
+          "end_seconds": 14.86077097505669,
+          "samples_per_channel": 655360,
+          "exact_sample_equality": false,
+          "different_channel_samples": 25813,
+          "maximum_absolute_difference": 5.960464477539063e-08,
+          "reference_rms": 0.12845378112666783,
+          "residual_rms": 1.4343836189744943e-09,
+          "residual_relative_db": -159.0416315144503
+        },
+        {
+          "region": "within_overlap",
+          "start_sample": 655360,
+          "end_sample_exclusive": 786432,
+          "start_seconds": 14.86077097505669,
+          "end_seconds": 17.832925170068027,
+          "samples_per_channel": 131072,
+          "exact_sample_equality": false,
+          "different_channel_samples": 223619,
+          "maximum_absolute_difference": 0.0004610717296600342,
+          "reference_rms": 0.19036738556466762,
+          "residual_rms": 1.2299553850245111e-05,
+          "residual_relative_db": -83.79406374456076
+        },
+        {
+          "region": "after_overlap",
+          "start_sample": 786432,
+          "end_sample_exclusive": 872960,
+          "start_seconds": 17.832925170068027,
+          "end_seconds": 19.79501133786848,
+          "samples_per_channel": 86528,
+          "exact_sample_equality": false,
+          "different_channel_samples": 164243,
+          "maximum_absolute_difference": 8.344650268554688e-07,
+          "reference_rms": 0.1760951766990265,
+          "residual_rms": 7.305675653657141e-08,
+          "residual_relative_db": -127.64174147033768
+        }
+      ]
+    },
+    {
+      "reference": "A",
+      "comparison": "C",
+      "samples_per_channel": 872960,
+      "exact_sample_equality": false,
+      "different_channel_samples": 407417,
+      "maximum_absolute_difference": 0.0008806884288787842,
+      "reference_rms": 0.14457648241698773,
+      "residual_rms": 1.1512457156796257e-05,
+      "residual_relative_db": -81.97859254093437,
+      "spectral_residual": [
+        {
+          "frequency_band_hz": [
+            20,
+            80
+          ],
+          "residual_relative_db": -108.95685314670494
+        },
+        {
+          "frequency_band_hz": [
+            80,
+            250
+          ],
+          "residual_relative_db": -91.55806494185856
+        },
+        {
+          "frequency_band_hz": [
+            250,
+            500
+          ],
+          "residual_relative_db": -91.6376711183055
+        },
+        {
+          "frequency_band_hz": [
+            500,
+            2000
+          ],
+          "residual_relative_db": -92.14732744039861
+        },
+        {
+          "frequency_band_hz": [
+            2000,
+            4000
+          ],
+          "residual_relative_db": -83.82060693899136
+        },
+        {
+          "frequency_band_hz": [
+            4000,
+            8000
+          ],
+          "residual_relative_db": -77.93421068365005
+        },
+        {
+          "frequency_band_hz": [
+            8000,
+            12000
+          ],
+          "residual_relative_db": -71.36721920355696
+        },
+        {
+          "frequency_band_hz": [
+            12000,
+            20000
+          ],
+          "residual_relative_db": -72.48948254095343
+        }
+      ]
+    },
+    {
+      "reference": "historical",
+      "comparison": "A",
+      "samples_per_channel": 872960,
+      "exact_sample_equality": true,
+      "different_channel_samples": 0,
+      "maximum_absolute_difference": 0.0,
+      "reference_rms": 0.14457648241698773,
+      "residual_rms": 0.0,
+      "residual_relative_db": null,
+      "spectral_residual": [
+        {
+          "frequency_band_hz": [
+            20,
+            80
+          ],
+          "residual_relative_db": null
+        },
+        {
+          "frequency_band_hz": [
+            80,
+            250
+          ],
+          "residual_relative_db": null
+        },
+        {
+          "frequency_band_hz": [
+            250,
+            500
+          ],
+          "residual_relative_db": null
+        },
+        {
+          "frequency_band_hz": [
+            500,
+            2000
+          ],
+          "residual_relative_db": null
+        },
+        {
+          "frequency_band_hz": [
+            2000,
+            4000
+          ],
+          "residual_relative_db": null
+        },
+        {
+          "frequency_band_hz": [
+            4000,
+            8000
+          ],
+          "residual_relative_db": null
+        },
+        {
+          "frequency_band_hz": [
+            8000,
+            12000
+          ],
+          "residual_relative_db": null
+        },
+        {
+          "frequency_band_hz": [
+            12000,
+            20000
+          ],
+          "residual_relative_db": null
+        }
+      ]
+    }
+  ],
+  "all_experimental_pcm_identical": false,
+  "blind_listening": {
+    "prepared": true,
+    "directory": "blind-listening",
+    "sample_count": 4,
+    "matching_method": "full-recording pooled RMS",
+    "target_rms": 0.1,
+    "key_sha256": "7b428f3afb623ec7cb0285f08b666bb54ddefa6bfd9b724df26f1ca65112cec6",
+    "formal_perceptual_results": "pending"
+  },
+  "original_audio_unchanged": true,
+  "gpu_requested": false,
+  "new_inference": false,
+  "academic_sync": "pending review",
+  "limitations": [
+    "Only one frozen musical latent.",
+    "Waveform residuals are not perceptual quality scores.",
+    "Null residual dB denotes a zero numerator or denominator.",
+    "Spectral ratios use a full-recording Hann window.",
+    "Listening copies use RMS matching, not LUFS matching."
+  ]
+}

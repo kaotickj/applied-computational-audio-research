@@ -1,0 +1,39 @@
+{
+  "assignment": "MS-03-DECODER-COMPARISON",
+  "reviewed_at": "2026-11-29T00:13:36.485040+00:00",
+  "scientific_status": "executed",
+  "objective_phase_completed": true,
+  "perceptual_phase": "pending",
+  "historical_pcm_reproduction": "sample-exact",
+  "baseline_decoder_repeatability": "sample-exact",
+  "full_recording_residual_db": {
+    "baseline_tiling": -81.27950169103741,
+    "increased_overlap": -89.63890100221727
+  },
+  "increased_overlap_improvement_db": 8.359399311179857,
+  "residual_rms_reduction_fraction": 0.6180293141815838,
+  "findings": [
+    "The historical recording was reproduced sample-exactly.",
+    "Repeated baseline decoding was sample-exact.",
+    "Single-tile and tiled decoding differ measurably.",
+    "Differences are concentrated around tile overlaps.",
+    "Increased overlap reduces full-recording residual energy.",
+    "All four conditions preserve identical peak amplitude and near-full-scale sample counts.",
+    "FP32 decoder input, parameters and output were observed.",
+    "Tiling is unlikely to explain broad musical quality problems in this particular recording."
+  ],
+  "limitations": [
+    "Only one frozen musical latent was tested.",
+    "Perceptual audibility is not established.",
+    "Overlap intervals differ between conditions.",
+    "FP32 tensor dtypes do not certify every internal arithmetic operation.",
+    "Performance measurements were not repeated benchmarks.",
+    "No causal diagnosis of overall sound quality established."
+  ],
+  "listening_key_disclosure": "withheld",
+  "recommendation": "Retain the existing decoder configuration pending perceptual evidence. Investigate AR and DiT precision, quantization and sampling independently.",
+  "generation_budget_consumed": 1,
+  "additional_generation": false,
+  "production_changes": false,
+  "publication": "withheld_pending_authorization"
+}

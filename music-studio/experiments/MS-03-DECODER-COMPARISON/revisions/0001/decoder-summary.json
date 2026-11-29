@@ -1,0 +1,216 @@
+{
+  "assignment": "MS-03-DECODER-COMPARISON",
+  "conditions_completed": 4,
+  "latent_sha256": "2797cb4d7e147e9b76df67796d27b24bcf71626bd60a92d5e745a2bf32ee3041",
+  "latent_unchanged": true,
+  "results": [
+    {
+      "condition": "A",
+      "tile_frames": 1536,
+      "overlap_frames": 64,
+      "decoder_calls": [
+        {
+          "input_shape": [
+            1,
+            128,
+            1536
+          ],
+          "input_dtype": "torch.float32",
+          "input_device": "cuda:0",
+          "parameter_dtypes": {
+            "torch.float32": 121
+          },
+          "output_shape": [
+            1,
+            2,
+            786432
+          ],
+          "output_dtype": "torch.float32"
+        },
+        {
+          "input_shape": [
+            1,
+            128,
+            233
+          ],
+          "input_dtype": "torch.float32",
+          "input_device": "cuda:0",
+          "parameter_dtypes": {
+            "torch.float32": 121
+          },
+          "output_shape": [
+            1,
+            2,
+            119296
+          ],
+          "output_dtype": "torch.float32"
+        }
+      ],
+      "decoder_call_count": 2,
+      "vae_dtype": "torch.float32",
+      "comfy_output_dtype": "torch.float32",
+      "sample_rate": 44100,
+      "samples_per_channel": 872960,
+      "duration_seconds": 19.79501133786848,
+      "decode_seconds": 4.260283377021551,
+      "wav_sha256": "af867e1078cdd87df289bbfdf18838dc408b86e793f7dd9e4593ff19d91d008a",
+      "sample_peak": 0.9998913407325745,
+      "near_full_scale_samples": 206,
+      "gpu_peak_allocated_bytes": 4794508800,
+      "gpu_peak_reserved_bytes": 8271167488,
+      "gpu_peak_measurement_scope": "decoder process lifetime"
+    },
+    {
+      "condition": "A2",
+      "tile_frames": 1536,
+      "overlap_frames": 64,
+      "decoder_calls": [
+        {
+          "input_shape": [
+            1,
+            128,
+            1536
+          ],
+          "input_dtype": "torch.float32",
+          "input_device": "cuda:0",
+          "parameter_dtypes": {
+            "torch.float32": 121
+          },
+          "output_shape": [
+            1,
+            2,
+            786432
+          ],
+          "output_dtype": "torch.float32"
+        },
+        {
+          "input_shape": [
+            1,
+            128,
+            233
+          ],
+          "input_dtype": "torch.float32",
+          "input_device": "cuda:0",
+          "parameter_dtypes": {
+            "torch.float32": 121
+          },
+          "output_shape": [
+            1,
+            2,
+            119296
+          ],
+          "output_dtype": "torch.float32"
+        }
+      ],
+      "decoder_call_count": 2,
+      "vae_dtype": "torch.float32",
+      "comfy_output_dtype": "torch.float32",
+      "sample_rate": 44100,
+      "samples_per_channel": 872960,
+      "duration_seconds": 19.79501133786848,
+      "decode_seconds": 4.165098296012729,
+      "wav_sha256": "f1438547aa4eede86dad41fe9a24f02fafacbcb5e7d3bc9b0cb796a970c7401f",
+      "sample_peak": 0.9998913407325745,
+      "near_full_scale_samples": 206,
+      "gpu_peak_allocated_bytes": 4794508800,
+      "gpu_peak_reserved_bytes": 8271167488,
+      "gpu_peak_measurement_scope": "decoder process lifetime"
+    },
+    {
+      "condition": "B",
+      "tile_frames": 1705,
+      "overlap_frames": 0,
+      "decoder_calls": [
+        {
+          "input_shape": [
+            1,
+            128,
+            1705
+          ],
+          "input_dtype": "torch.float32",
+          "input_device": "cuda:0",
+          "parameter_dtypes": {
+            "torch.float32": 121
+          },
+          "output_shape": [
+            1,
+            2,
+            872960
+          ],
+          "output_dtype": "torch.float32"
+        }
+      ],
+      "decoder_call_count": 1,
+      "vae_dtype": "torch.float32",
+      "comfy_output_dtype": "torch.float32",
+      "sample_rate": 44100,
+      "samples_per_channel": 872960,
+      "duration_seconds": 19.79501133786848,
+      "decode_seconds": 3.5379736140021123,
+      "wav_sha256": "ab2a4a789802f45fb3ddf3d5589b90a75c52469e5bca6ecfbe6a7b63dced8c3a",
+      "sample_peak": 0.9998913407325745,
+      "near_full_scale_samples": 206,
+      "gpu_peak_allocated_bytes": 5295888384,
+      "gpu_peak_reserved_bytes": 9227468800,
+      "gpu_peak_measurement_scope": "decoder process lifetime"
+    },
+    {
+      "condition": "C",
+      "tile_frames": 1536,
+      "overlap_frames": 256,
+      "decoder_calls": [
+        {
+          "input_shape": [
+            1,
+            128,
+            1536
+          ],
+          "input_dtype": "torch.float32",
+          "input_device": "cuda:0",
+          "parameter_dtypes": {
+            "torch.float32": 121
+          },
+          "output_shape": [
+            1,
+            2,
+            786432
+          ],
+          "output_dtype": "torch.float32"
+        },
+        {
+          "input_shape": [
+            1,
+            128,
+            425
+          ],
+          "input_dtype": "torch.float32",
+          "input_device": "cuda:0",
+          "parameter_dtypes": {
+            "torch.float32": 121
+          },
+          "output_shape": [
+            1,
+            2,
+            217600
+          ],
+          "output_dtype": "torch.float32"
+        }
+      ],
+      "decoder_call_count": 2,
+      "vae_dtype": "torch.float32",
+      "comfy_output_dtype": "torch.float32",
+      "sample_rate": 44100,
+      "samples_per_channel": 872960,
+      "duration_seconds": 19.79501133786848,
+      "decode_seconds": 5.85209057998145,
+      "wav_sha256": "a947df5e2ed0c6a5cf7a27aadbc0159cc80df9007d8bebfedbd6615f885f9a2c",
+      "sample_peak": 0.9998913407325745,
+      "near_full_scale_samples": 206,
+      "gpu_peak_allocated_bytes": 5295888384,
+      "gpu_peak_reserved_bytes": 9227468800,
+      "gpu_peak_measurement_scope": "decoder process lifetime"
+    }
+  ],
+  "new_ar_generations": 0,
+  "new_diffusion_generations": 0
+}
