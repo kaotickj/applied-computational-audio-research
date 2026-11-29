@@ -1,0 +1,49 @@
+[
+  {
+    "case": "normal",
+    "returncode": 0,
+    "reason": "process-exited",
+    "actions": [
+      "monitor",
+      "monitor",
+      "monitor",
+      "monitor",
+      "monitor"
+    ],
+    "passed": true
+  },
+  {
+    "case": "pause-resume",
+    "returncode": 0,
+    "reason": "process-exited",
+    "actions": [
+      "monitor",
+      "pause",
+      "resume",
+      "monitor",
+      "monitor"
+    ],
+    "passed": true
+  },
+  {
+    "case": "critical",
+    "returncode": -9,
+    "reason": "critical-kill",
+    "actions": [
+      "monitor",
+      "critical-kill"
+    ],
+    "passed": true
+  },
+  {
+    "case": "paused-critical",
+    "returncode": -9,
+    "reason": "critical-kill",
+    "actions": [
+      "monitor",
+      "pause",
+      "critical-kill"
+    ],
+    "passed": true
+  }
+]
