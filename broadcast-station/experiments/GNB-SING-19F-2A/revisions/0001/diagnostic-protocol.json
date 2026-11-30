@@ -1,0 +1,49 @@
+{
+  "experiment": "GNB-SING-19F-2A",
+  "recordings": 4,
+  "eligible_lexical": 1846,
+  "eligible_vowels": 782,
+  "sustained_vowels": 87,
+  "severe_sustained": 12,
+  "successful_sustained": 59,
+  "adjacent_controls": 170,
+  "boundary_window_ms": 100,
+  "peak_rule": "Strict interior plateau maxima, lower midpoint, no amplitude threshold",
+  "raw_clock": "Native frame centers",
+  "transformed_clock": "Native frame start edges",
+  "terminal_extrapolation": false,
+  "source_transform": "sigmoid; clip((p-.1)/.8); clip(current+previous)",
+  "sustained_interior_control": "Middle half",
+  "reference_freeze_required": true,
+  "new_inference": false,
+  "predictions_changed": false,
+  "references": [
+    {
+      "citation": "SOFA: Singing-Oriented Forced Aligner. Pinned upstream implementation.",
+      "url": "https://github.com/qiuqiao/SOFA/blob/9549c6a86d16019c817eefe4bb8183405da524cc/modules/task/forced_alignment.py",
+      "application": "Separate boundary head and original sigmoid/rescale/adjacent-frame transformation.",
+      "limitation": "Same-model evidence, not an independent reviewer or calibrated boundary probability."
+    },
+    {
+      "citation": "Duan et al. (2013). The NUS Sung and Spoken Lyrics Corpus: A Quantitative Comparison of Singing and Speech.",
+      "url": "https://doi.org/10.1109/APSIPA.2013.6694316",
+      "application": "Inherited corpus and annotation provenance.",
+      "limitation": "Previously exposed development recordings."
+    },
+    {
+      "citation": "GNB-SING-18A, revision 1.",
+      "url": "https://github.com/kaotickj/applied-computational-audio-research/tree/4c4ce61af448788736846f24c5866f8ac336274d/broadcast-station/experiments/GNB-SING-18A/revisions/0001",
+      "application": "Frozen ROCm acoustic outputs."
+    },
+    {
+      "citation": "GNB-SING-19E-2B, revision 1.",
+      "url": "https://github.com/kaotickj/applied-computational-audio-research/tree/e1a3ea66dc511a6d2904df100c0a926f6bb1f73d/broadcast-station/experiments/GNB-SING-19E-2B/revisions/0001",
+      "application": "Frozen alignment paths and failure cohorts."
+    },
+    {
+      "citation": "GNB-SING-19F-1, revision 1.",
+      "url": "https://github.com/kaotickj/applied-computational-audio-research/tree/27528e479792588da3e3a77a633be72cccf0bb75/broadcast-station/experiments/GNB-SING-19F-1/revisions/0001",
+      "application": "Frozen class-rank evidence and cohort controls."
+    }
+  ]
+}
