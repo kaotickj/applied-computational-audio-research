@@ -1,0 +1,108 @@
+{
+  "ai_assistance": "ChatGPT",
+  "complete": true,
+  "controlled_comparisons": 456,
+  "controlled_matches": 456,
+  "duration_scale_seconds": 0.5,
+  "duration_weight": 16,
+  "elapsed_seconds": 1.1577570540248416,
+  "experiment": "GNB-SING-15B-PREP01",
+  "feasible_cases": 380,
+  "gpu_used": false,
+  "hard_duration_maximum": false,
+  "impossible_cases": 76,
+  "limitations": [
+    "Controlled synthetic decoder qualification only.",
+    "Synthetic anchors are not CTC evidence.",
+    "No acoustic generalization established.",
+    "No fitted consonant duration model.",
+    "FP64 best-score agreement within declared tolerance.",
+    "No universal floating-point ranking guarantee.",
+    "No runner-up qualification.",
+    "No natural accuracy or production claim."
+  ],
+  "maximum_oracle_residual": 2.842170943040401e-14,
+  "maximum_reconstruction_residual": 2.842170943040401e-14,
+  "natural_recordings_accessed": false,
+  "new_inference": false,
+  "new_separation": false,
+  "production_changes": false,
+  "profiles": {
+    "anchor_only": [
+      16.0,
+      0.0
+    ],
+    "combined": [
+      16.0,
+      16.0
+    ],
+    "duration_only": [
+      0.0,
+      16.0
+    ],
+    "zero": [
+      0.0,
+      0.0
+    ]
+  },
+  "protected_holdouts_accessed": false,
+  "qualification_passed": true,
+  "revision": 1,
+  "stress_fixtures": [
+    {
+      "elapsed_seconds": 0.04265142302028835,
+      "exact_expected_intervals": true,
+      "frames": 512,
+      "lexical_occurrences": 6,
+      "maximum_vowel_frames": 204,
+      "maximum_vowel_seconds": 0.592108843537415,
+      "passed": true,
+      "reconstruction_residual": 3.909406132152071e-11,
+      "score": 84.66876604850404,
+      "states": 14,
+      "word_occurrences": 3
+    },
+    {
+      "elapsed_seconds": 0.08839221904054284,
+      "exact_expected_intervals": true,
+      "frames": 1024,
+      "lexical_occurrences": 6,
+      "maximum_vowel_frames": 409,
+      "maximum_vowel_seconds": 1.1871201814058958,
+      "passed": true,
+      "reconstruction_residual": 3.746691845663008e-11,
+      "score": 34.44042776362039,
+      "states": 14,
+      "word_occurrences": 3
+    },
+    {
+      "elapsed_seconds": 0.20880125503754243,
+      "exact_expected_intervals": true,
+      "frames": 2048,
+      "lexical_occurrences": 6,
+      "maximum_vowel_frames": 819,
+      "maximum_vowel_seconds": 2.3771428571428572,
+      "passed": true,
+      "reconstruction_residual": 1.2036593943776097e-10,
+      "score": -47.212368241511285,
+      "states": 14,
+      "word_occurrences": 3
+    },
+    {
+      "elapsed_seconds": 0.519943758030422,
+      "exact_expected_intervals": true,
+      "frames": 4096,
+      "lexical_occurrences": 6,
+      "maximum_vowel_frames": 1638,
+      "maximum_vowel_seconds": 4.7542857142857144,
+      "passed": true,
+      "reconstruction_residual": 1.375610736431554e-11,
+      "score": -142.12862015375867,
+      "states": 14,
+      "word_occurrences": 3
+    }
+  ],
+  "stress_passed": 4,
+  "top_two_qualified": false,
+  "zero_objective_matches": 114
+}
