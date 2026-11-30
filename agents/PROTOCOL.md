@@ -2,6 +2,10 @@
 
 This page references existing policies. It establishes no new licensing, scientific, reporting, deployment or resource requirements.
 
+## Research attribution and citation
+
+AI research agents and delegated subagents must comply with the [Standing Order: Research Attribution and Citation](../AGENTS.md#standing-order-research-attribution-and-citation), including point-of-use citations, documented methodological influence and a references section in formal reports.
+
 ## Independent public contributors
 
 - [Contributor policy](../CONTRIBUTING.md): experimental reporting, AI disclosure, contributor recognition and review.
