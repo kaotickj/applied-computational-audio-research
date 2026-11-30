@@ -1,0 +1,39 @@
+{
+  "experiment": "GNB-SING-19E-1",
+  "seed": 20261130,
+  "temperature": 1.0,
+  "score_tolerance": 1e-07,
+  "probability_tolerance": 1e-09,
+  "k": 5,
+  "expected_cases": 360,
+  "maximum_synthetic_frames": 7,
+  "maximum_synthetic_occurrences": 3,
+  "numeric_precision": "float64",
+  "duration_prior_added": false,
+  "topology_changed": false,
+  "hard_recurrence_changed": false,
+  "natural_data_access": false,
+  "references": [
+    {
+      "id": "Rousso2026",
+      "citation": "Rousso, R., Cohen, E., and Keshet, J. (2026). Fully Differentiable Neural Forced Alignment via Soft Dynamic Programming. arXiv:2606.25460.",
+      "url": "https://arxiv.org/abs/2606.25460",
+      "application": "Motivates comparing maximum-score alignment with soft aggregation of alternative paths.",
+      "limitation": "Speech model and differentiable training research; neither the FALCON model nor its implementation is imported or validated here."
+    },
+    {
+      "id": "Rabiner1989",
+      "citation": "Rabiner, L. R. (1989). A tutorial on hidden Markov models and selected applications in speech recognition. Proceedings of the IEEE, 77(2), 257-286.",
+      "url": "https://doi.org/10.1109/5.18626",
+      "application": "Established forward-backward and maximum-path dynamic-programming methodology.",
+      "limitation": "Our graph uses existing unnormalized acoustic and entry scores, not a newly fitted generative HMM."
+    },
+    {
+      "id": "KimLee2026",
+      "citation": "Kim, H., and Lee, K. (2026). Vocal Music under Phoneme-Conditional Analysis. arXiv:2608.30823v1.",
+      "url": "https://arxiv.org/abs/2608.30823",
+      "application": "Duration-bias observations reported in section 3.4 motivate distinguishing accurate onsets from accurate complete occupancy.",
+      "limitation": "Section 3.4 details were reviewed by the coordinator in issue comment 7278279158. Publication metadata and abstract were independently verified by the worker. No independent full-text replication claimed. NUS overlap prevents independent validation; their duration bins are not correction thresholds."
+    }
+  ]
+}
