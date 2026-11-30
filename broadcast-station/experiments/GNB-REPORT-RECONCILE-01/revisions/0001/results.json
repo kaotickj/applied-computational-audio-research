@@ -1,0 +1,1284 @@
+{
+  "ai_assistance": "ChatGPT",
+  "application_commit": "ec76c270dc5c34837563d92a4738ff4908b01bfc",
+  "application_documentation_updated": true,
+  "application_remote_verified": true,
+  "complete": true,
+  "experiment": "GNB-REPORT-RECONCILE-01",
+  "experiments_repeated": false,
+  "handoff_sha256": "b745315a3a8e2c736f4f207d2bc6e4cfb5abc84e3f1905260de3e88f46dadd39",
+  "historical_manifests_modified": false,
+  "historical_receipts_modified": false,
+  "limitations": [
+    "Reconciliation covers the 31 identified registered jobs.",
+    "Original application pending fields remain immutable.",
+    "Private dossier supplement covers this reconciliation scope.",
+    "Production implementation and natural accuracy are not established.",
+    "Earlier shell parser failure occurred before registration."
+  ],
+  "local_dossier_supplement_updated": true,
+  "new_inference": false,
+  "original_handoff_bytes_preserved": true,
+  "original_handoff_sha256": "f2036af49b78086c25e09ea1f6b27f3612a2d0ea93464a6b01f10b07578eaa8c",
+  "production_changes": false,
+  "reconciled_records": 31,
+  "records": [
+    {
+      "academic_commit": "936497bd1b97583db3d83263fe7f1da7c71c4328",
+      "academic_verified_at": "2026-11-29T22:08:47.794996+00:00",
+      "exit_code": 0,
+      "experiment": "GNB-SING-11B",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "b43c63a2ab14f69559b47675036f4d7def5bca119b36cbd841b57f2883332221"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "8675e41fb5ec1b85afc21e9566b45ababf8b266e3b72b64ef55e32555650a98a"
+        },
+        {
+          "path": "model-loader.py",
+          "sha256": "2b3ad49c1333242e2102d2b3d1bb5bfac8a8eed27f3bbd12baa27f5c2edd6e7f"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "3baeef11d3070b4ef18f0cbd3b37bfbfb2cc432d890666e3eb903bcf66d7ed09"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-11B--1",
+      "manifest_sha256": "40b954227f03affc06f868beebd85ab184f563f8430d7459c6dfd90f80e9ae9c",
+      "outcome": "executed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/936497bd1b97583db3d83263fe7f1da7c71c4328/broadcast-station/experiments/GNB-SING-11B/revisions/0001",
+      "revision": 1,
+      "source_commit": "ae5005b2b6110f26df68c3d4c445ae7559733d6a"
+    },
+    {
+      "academic_commit": "1be82652af3e1055ebac2f65e5774921269d614a",
+      "academic_verified_at": "2026-11-29T22:15:44.351520+00:00",
+      "exit_code": 1,
+      "experiment": "GNB-SING-11B",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "7c0da1d082eb33861b46212a4cba82c8c4075bb72e977785621b202a32537576"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "3f9002bdfb0e583d7932470b5934ccba4cd34989fb95d341f2bf0911d24d75a7"
+        },
+        {
+          "path": "compact.py",
+          "sha256": "555973f5ef0989cccc36bb443adb2a8def9d0ff00aba5fb258685b3b39a09469"
+        },
+        {
+          "path": "baseline.py",
+          "sha256": "6459f004b4e95398171c971dd67977449519d9984e3c82dcabfc1eb17a0a0290"
+        },
+        {
+          "path": "adapter.py",
+          "sha256": "802dc384edd6db6c2b00335afddac841d64e7aff45761c27642e797a4d8b3baa"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "eda31fb3796b59a49766ed35c76b39f097c1775ddc292429cf175714b8682c17"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-11B--2",
+      "manifest_sha256": "9207bb76071fe29963f8ae108b922ea155430a46f09bfd25ae6a8c9ba3c1bd2a",
+      "outcome": "failed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/1be82652af3e1055ebac2f65e5774921269d614a/broadcast-station/experiments/GNB-SING-11B/revisions/0002",
+      "revision": 2,
+      "source_commit": "ae5005b2b6110f26df68c3d4c445ae7559733d6a"
+    },
+    {
+      "academic_commit": "d98b1425faa8e9162518d95e35a4992e32355556",
+      "academic_verified_at": "2026-11-29T23:10:05.993617+00:00",
+      "exit_code": 0,
+      "experiment": "GNB-SING-11B",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "9a1387da95055633fd0bf5a159e6a4c9d4c4ac2ab226c4e3b717c270594e6439"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "0a51efc9cc236489d1d811692525f77a55d5e5ea878e89ae1c8edb61177c4cf2"
+        },
+        {
+          "path": "compact.py",
+          "sha256": "555973f5ef0989cccc36bb443adb2a8def9d0ff00aba5fb258685b3b39a09469"
+        },
+        {
+          "path": "baseline.py",
+          "sha256": "6459f004b4e95398171c971dd67977449519d9984e3c82dcabfc1eb17a0a0290"
+        },
+        {
+          "path": "adapter.py",
+          "sha256": "802dc384edd6db6c2b00335afddac841d64e7aff45761c27642e797a4d8b3baa"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "786537a7cf916f8e37127c0a4c426167779dc560660ffe33025b2b09a8709b6f"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-11B--3",
+      "manifest_sha256": "7b12e4bfa6abb4b587abc9724f8820d41f77cea0bf2b358caecb6be1f6c43f39",
+      "outcome": "executed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/d98b1425faa8e9162518d95e35a4992e32355556/broadcast-station/experiments/GNB-SING-11B/revisions/0003",
+      "revision": 3,
+      "source_commit": "ae5005b2b6110f26df68c3d4c445ae7559733d6a"
+    },
+    {
+      "academic_commit": "086b2bc94b55f9897b27220a3697f52e9688d7fd",
+      "academic_verified_at": "2026-11-29T19:49:18.449941+00:00",
+      "exit_code": 0,
+      "experiment": "GNB-SING-11B-PREP-01",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "53903c13e2a6970e81fc37e59758d157ddd4ae23a84dfbeadffb17e84e87a9a4"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "1673c1a1c5a7098ebcff08c5bcf73625104de9b5abdbb9d6e42e7592a5d73e66"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "dcc91b5902ed8cf7016de8de4721efb444c1ed189edc5a7bfac63c4e5d68e73d"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-11B-PREP-01--1",
+      "manifest_sha256": "98529574c7ed98b6a4756c5801b288c46d7dca778290389075cb2aae92d663a9",
+      "outcome": "incomplete",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/086b2bc94b55f9897b27220a3697f52e9688d7fd/broadcast-station/experiments/GNB-SING-11B-PREP-01/revisions/0001",
+      "revision": 1,
+      "source_commit": "b48a234ffeaafcde27846da6d300deecfc56a64e"
+    },
+    {
+      "academic_commit": "a5d945c1888470104a8b90b29049cad7b17190d6",
+      "academic_verified_at": "2026-11-29T19:53:25.242038+00:00",
+      "exit_code": 0,
+      "experiment": "GNB-SING-11B-PREP-02",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "98ead70592d84fa666c7850534bb9f935ce32ab79625317afbe561ec379008d4"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "c8c785481d6cd5af2791fed76f4eedaf7e28b791abe572b73d3aa51ae612e8ca"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "81317b4dac27aac3ecf8edce14e81693a09638fbb6b961fd8d51c8b6a3783fa4"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-11B-PREP-02--1",
+      "manifest_sha256": "9466d16bdb5e0bf0527aa93984bfa296ed029177d90ba996c52d4251eaee097e",
+      "outcome": "executed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/a5d945c1888470104a8b90b29049cad7b17190d6/broadcast-station/experiments/GNB-SING-11B-PREP-02/revisions/0001",
+      "revision": 1,
+      "source_commit": "b16199289f65c7ac1755d198460a2c24f263b4e3"
+    },
+    {
+      "academic_commit": "b7352a048f22a9502a028da34deca0b12acbcc4f",
+      "academic_verified_at": "2026-11-29T20:45:27.178379+00:00",
+      "exit_code": 1,
+      "experiment": "GNB-SING-11B-PREP-03",
+      "files": [
+        {
+          "path": "reproduce.py",
+          "sha256": "5bca1ed241266cc3d6828c9799376c711d6f1000aa9906a5a033d1c83f971edd"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "6afcce82069895000120a1462a45ef2daa54b6e7b6207200ba18c5b8f3aed8d7"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-11B-PREP-03--1",
+      "manifest_sha256": "964e431608c09a99292db9b4f60167f2a1bd02174595462fe62327b55ca26128",
+      "outcome": "failed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/b7352a048f22a9502a028da34deca0b12acbcc4f/broadcast-station/experiments/GNB-SING-11B-PREP-03/revisions/0001",
+      "revision": 1,
+      "source_commit": "80fa315616f9f5262aa476555e3552ee401f1d6b"
+    },
+    {
+      "academic_commit": "ab4c20d9b37e67d30378d7e95b88ae27bac7d37e",
+      "academic_verified_at": "2026-11-29T20:48:55.918638+00:00",
+      "exit_code": 1,
+      "experiment": "GNB-SING-11B-PREP-03",
+      "files": [
+        {
+          "path": "reproduce.py",
+          "sha256": "1570da20b129b5067c7713bf45be3e5b782b97e783a298edd87d5224d8eb8a73"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "752ff7f5f5aafb15495ef2363a63bfcf36485ef0152fa7b5e4b4e00296370977"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-11B-PREP-03--2",
+      "manifest_sha256": "21952b393b87a24cae857e7a6b88a5737458baf7ad84d21673c2d14561c9f7a1",
+      "outcome": "failed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/ab4c20d9b37e67d30378d7e95b88ae27bac7d37e/broadcast-station/experiments/GNB-SING-11B-PREP-03/revisions/0002",
+      "revision": 2,
+      "source_commit": "cb4d88c8b1543143a79b153aec1be701330c14e8"
+    },
+    {
+      "academic_commit": "e3752d2cf5fcf9f4e127054fb4cdd55f65f0aa7c",
+      "academic_verified_at": "2026-11-29T20:51:45.016324+00:00",
+      "exit_code": 0,
+      "experiment": "GNB-SING-11B-PREP-03",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "65ad799abb9bfde230c360b0d6aa7a6de75ebc7a956c073f8b25a3c1698eacc5"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "baff1935f2eeec1ccfec14822dac6340b449874e1568ab37bd2801df7d71907c"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "cf21bdc676c1c556d89144689f380aaddaed29461d6b5c106e470a3f4bb9aadb"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-11B-PREP-03--3",
+      "manifest_sha256": "6d244139f46c48d9748b62404846d5c837469462ae7a4b54831f7998c648c45a",
+      "outcome": "executed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/e3752d2cf5fcf9f4e127054fb4cdd55f65f0aa7c/broadcast-station/experiments/GNB-SING-11B-PREP-03/revisions/0003",
+      "revision": 3,
+      "source_commit": "99fd8543d31f9b4e61587db92009cb85d041d18b"
+    },
+    {
+      "academic_commit": "91e98d8af1e41b18919587c124ff81b51e28dba4",
+      "academic_verified_at": "2026-11-29T21:13:24.618250+00:00",
+      "exit_code": 0,
+      "experiment": "GNB-SING-11B-PREP-04",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "89d1553d551eb8c8225096e824eb473a93488e9b89214d0174dde41611722eb2"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "7ab738912fe4c1a0ec1ba21938339a6b6fa2af24c71fe0416861b1ae1a619422"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-11B-PREP-04--1",
+      "manifest_sha256": "c6ca89c5f6d196e34b8e16db8f8d84c2a5a875fe51c056e71adde897b9eed584",
+      "outcome": "executed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/91e98d8af1e41b18919587c124ff81b51e28dba4/broadcast-station/experiments/GNB-SING-11B-PREP-04/revisions/0001",
+      "revision": 1,
+      "source_commit": "ae5005b2b6110f26df68c3d4c445ae7559733d6a"
+    },
+    {
+      "academic_commit": "5186859603283ccca1dd843ef5d26f24c592318d",
+      "academic_verified_at": "2026-11-29T21:20:35.265285+00:00",
+      "exit_code": 0,
+      "experiment": "GNB-SING-11B-PREP-05",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "37494b012bdb900b5ad8e42a0a72114094c6a053f37adee6678f9641e4e304ca"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "243d96115f73d4dec9b797f9842bae77fdb5570fe445b5d5555e9dc59dbbb696"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-11B-PREP-05--1",
+      "manifest_sha256": "1a63e6b899740e58fd8d5a20e565981478ec608bb5f2adf0ec56f259ab1b2f46",
+      "outcome": "executed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/5186859603283ccca1dd843ef5d26f24c592318d/broadcast-station/experiments/GNB-SING-11B-PREP-05/revisions/0001",
+      "revision": 1,
+      "source_commit": "ae5005b2b6110f26df68c3d4c445ae7559733d6a"
+    },
+    {
+      "academic_commit": "e345cb24ad8b6c0a73ecbab54e381edbd379029b",
+      "academic_verified_at": "2026-11-29T21:31:53.378022+00:00",
+      "exit_code": 0,
+      "experiment": "GNB-SING-11B-PREP-06",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "0fb2b920d9c95dcfdbe984e1fdb4128b18e8d65c30f894aa57aec9c4677226dc"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "6459f004b4e95398171c971dd67977449519d9984e3c82dcabfc1eb17a0a0290"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "433f16e0d78a776150938a24b1d02bf1ddf8c42ae0451d9623e77bae15e31e4d"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-11B-PREP-06--1",
+      "manifest_sha256": "ef4929389593f28dba289e7c22e821a40cfcff8e1f0444704fe099c834a4884c",
+      "outcome": "executed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/e345cb24ad8b6c0a73ecbab54e381edbd379029b/broadcast-station/experiments/GNB-SING-11B-PREP-06/revisions/0001",
+      "revision": 1,
+      "source_commit": "ae5005b2b6110f26df68c3d4c445ae7559733d6a"
+    },
+    {
+      "academic_commit": "4d6fb70a6de9e1020c5af0a7f04f5679c5122e89",
+      "academic_verified_at": "2026-11-29T21:36:38.874932+00:00",
+      "exit_code": 0,
+      "experiment": "GNB-SING-11B-PREP-07",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "d635deb56f0efba3309d7c096d39349b6a782b472786fa52be712ae7c2b9aaab"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "555973f5ef0989cccc36bb443adb2a8def9d0ff00aba5fb258685b3b39a09469"
+        },
+        {
+          "path": "baseline.py",
+          "sha256": "6459f004b4e95398171c971dd67977449519d9984e3c82dcabfc1eb17a0a0290"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "89d86864cc6b3635c2cccb32eafa7d14f74240911f83c1c857823affb2860e96"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-11B-PREP-07--1",
+      "manifest_sha256": "f223b1abfc96ba81eba0959e77186373eb0ef36df8d0b6d805ccd32c82ae455f",
+      "outcome": "executed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/4d6fb70a6de9e1020c5af0a7f04f5679c5122e89/broadcast-station/experiments/GNB-SING-11B-PREP-07/revisions/0001",
+      "revision": 1,
+      "source_commit": "ae5005b2b6110f26df68c3d4c445ae7559733d6a"
+    },
+    {
+      "academic_commit": "07d7fa4ac063cf0da68f0210fd68d955b682c309",
+      "academic_verified_at": "2026-11-29T21:48:11.412662+00:00",
+      "exit_code": 1,
+      "experiment": "GNB-SING-11B-PREP-08",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "41f8ae71374890294d6ed3aedbce84d686af51bb645f5b7353ef37c5b4debac9"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "5e0de3125554d38fa8857f44ac35dc64dc837afb66517ecadbf6759932adbef1"
+        },
+        {
+          "path": "compact.py",
+          "sha256": "555973f5ef0989cccc36bb443adb2a8def9d0ff00aba5fb258685b3b39a09469"
+        },
+        {
+          "path": "baseline.py",
+          "sha256": "6459f004b4e95398171c971dd67977449519d9984e3c82dcabfc1eb17a0a0290"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "99a13a922d452755f362cc4794baa4430b2c49adbc2ae398ddf896ac75cbe1ce"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-11B-PREP-08--1",
+      "manifest_sha256": "89d32a0d27e28fba066ee1851acafb31c7e99bb9eb7d80264724a6193d2c232f",
+      "outcome": "failed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/07d7fa4ac063cf0da68f0210fd68d955b682c309/broadcast-station/experiments/GNB-SING-11B-PREP-08/revisions/0001",
+      "revision": 1,
+      "source_commit": "ae5005b2b6110f26df68c3d4c445ae7559733d6a"
+    },
+    {
+      "academic_commit": "341a8e21a7c19a29c7442508cdbd17ea4d58262d",
+      "academic_verified_at": "2026-11-29T21:50:08.066436+00:00",
+      "exit_code": 1,
+      "experiment": "GNB-SING-11B-PREP-08",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "80d7efad6a1de41a0a749ab7fb0fa14603d82ab12368a11e3d8a78777c520d5f"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "614e23ac69c0967dd0eb212c23c1238b4d2b2f0839a40bef3ecc805b5a7425b2"
+        },
+        {
+          "path": "compact.py",
+          "sha256": "555973f5ef0989cccc36bb443adb2a8def9d0ff00aba5fb258685b3b39a09469"
+        },
+        {
+          "path": "baseline.py",
+          "sha256": "6459f004b4e95398171c971dd67977449519d9984e3c82dcabfc1eb17a0a0290"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "37222d04d805a7ec85611fc0d6c270edbe04b39f8fb336b08c5fedf9f20badb3"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-11B-PREP-08--2",
+      "manifest_sha256": "f5f2053f2133ea003bcccad3198160fb2fc7a4a393626b4a1763b706c213737b",
+      "outcome": "failed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/341a8e21a7c19a29c7442508cdbd17ea4d58262d/broadcast-station/experiments/GNB-SING-11B-PREP-08/revisions/0002",
+      "revision": 2,
+      "source_commit": "ae5005b2b6110f26df68c3d4c445ae7559733d6a"
+    },
+    {
+      "academic_commit": "3741a526b555c932b01e7e735b1e134ab3e8b10c",
+      "academic_verified_at": "2026-11-29T21:56:23.978629+00:00",
+      "exit_code": 0,
+      "experiment": "GNB-SING-11B-PREP-08",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "cebd28be3b720635a47086a398e9b4a7e51c2d7527452b394df3a22bac3edd86"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "802dc384edd6db6c2b00335afddac841d64e7aff45761c27642e797a4d8b3baa"
+        },
+        {
+          "path": "compact.py",
+          "sha256": "555973f5ef0989cccc36bb443adb2a8def9d0ff00aba5fb258685b3b39a09469"
+        },
+        {
+          "path": "baseline.py",
+          "sha256": "6459f004b4e95398171c971dd67977449519d9984e3c82dcabfc1eb17a0a0290"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "3571fa4ee6720d57f17fbdc2661c028ae526332e7067cb64c54690df1960ab45"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-11B-PREP-08--3",
+      "manifest_sha256": "d0201fbd5043caafbca5028450e581c95d63edd13eb32046c609a89e6011ec31",
+      "outcome": "executed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/3741a526b555c932b01e7e735b1e134ab3e8b10c/broadcast-station/experiments/GNB-SING-11B-PREP-08/revisions/0003",
+      "revision": 3,
+      "source_commit": "ae5005b2b6110f26df68c3d4c445ae7559733d6a"
+    },
+    {
+      "academic_commit": "097a0d389e45aaaa55b3bf0b3975397f093f9aed",
+      "academic_verified_at": "2026-11-29T22:00:24.927881+00:00",
+      "exit_code": 1,
+      "experiment": "GNB-SING-11B-PREP-09",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "5d3e6405b9486c6d6ff73c23f836100ff3190460187252fc7234b8e7f238ef47"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "c62c5aa76d85a75cea1b11ad9ad63b9c92a4916f3b2acfacf48ff07bd3ddeb70"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "603e38f875e436f74d6ad2828e72e511b53411a2b60c39a8a37fd02ad1936bfc"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-11B-PREP-09--1",
+      "manifest_sha256": "90c85d8bbf4d923038fbf2f15f0d7895cf8c24a43a9515c52833922171efe623",
+      "outcome": "failed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/097a0d389e45aaaa55b3bf0b3975397f093f9aed/broadcast-station/experiments/GNB-SING-11B-PREP-09/revisions/0001",
+      "revision": 1,
+      "source_commit": "ae5005b2b6110f26df68c3d4c445ae7559733d6a"
+    },
+    {
+      "academic_commit": "0b7e14a582315abea3695b13d6fa140db65d51a3",
+      "academic_verified_at": "2026-11-29T22:03:38.873233+00:00",
+      "exit_code": 0,
+      "experiment": "GNB-SING-11B-PREP-09",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "98cc19f1507465631cdfc52f588acf24155057efda565b8c85efc27eab4c016b"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "842dc9cd4952a7fffd65e2c63c6f4b3a6c574201a3f54c448e305b6815bdd5e0"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "ce74bb34af513f9ef8c34b68b34b9363c6cbe6a37116e28a2d6aef8739e28a07"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-11B-PREP-09--2",
+      "manifest_sha256": "afe1a8575b82cf4e6b221faa9d8ff9e2d0568baa287adf974cf025ea5206b402",
+      "outcome": "executed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/0b7e14a582315abea3695b13d6fa140db65d51a3/broadcast-station/experiments/GNB-SING-11B-PREP-09/revisions/0002",
+      "revision": 2,
+      "source_commit": "ae5005b2b6110f26df68c3d4c445ae7559733d6a"
+    },
+    {
+      "academic_commit": "9bcaa82b61258e17a25541b30110c922a78bb4a7",
+      "academic_verified_at": "2026-11-29T23:45:44.630140+00:00",
+      "exit_code": 1,
+      "experiment": "GNB-SING-11C",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "005acd34acab30b74cec5460dadd5d0f6fa82381baeb762ca4df6dc5251a5e87"
+        },
+        {
+          "path": "controller-tests.json",
+          "sha256": "46d8b664f6600d7f7614d24d00851ca01fe2654a6cb0bc0cf4c3067075c6e6d5"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "d19c6f4ef69b44745099c8b1c14d00cdddbd6c1d071b930d7c075fa1953ca10c"
+        },
+        {
+          "path": "reference.py",
+          "sha256": "0a51efc9cc236489d1d811692525f77a55d5e5ea878e89ae1c8edb61177c4cf2"
+        },
+        {
+          "path": "compact.py",
+          "sha256": "555973f5ef0989cccc36bb443adb2a8def9d0ff00aba5fb258685b3b39a09469"
+        },
+        {
+          "path": "baseline.py",
+          "sha256": "6459f004b4e95398171c971dd67977449519d9984e3c82dcabfc1eb17a0a0290"
+        },
+        {
+          "path": "adapter.py",
+          "sha256": "802dc384edd6db6c2b00335afddac841d64e7aff45761c27642e797a4d8b3baa"
+        },
+        {
+          "path": "exact_decode.hip.txt",
+          "sha256": "b89be97fd5b55630db9781738ff3103881ecb86fe5fc05355e24378a5a51544f"
+        },
+        {
+          "path": "compile_hiprtc.py",
+          "sha256": "c15d0cda65620a4303e691d7ad43bcba97eb68ae55fe325dc86dded68c65f84e"
+        },
+        {
+          "path": "build-report.json",
+          "sha256": "a51b4c9118a7a8c28e852a8fd24c643253e2d83cec79315c1de3e960dd7fa615"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "9af4ef1dc65ca1cd70860f0763553914093898abcd321a9d674f008363f159a1"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-11C--1",
+      "manifest_sha256": "1f4d7bd332c75849aac33f3278a15ab94351255944403b367bfdaa7917fcc14a",
+      "outcome": "failed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/9bcaa82b61258e17a25541b30110c922a78bb4a7/broadcast-station/experiments/GNB-SING-11C/revisions/0001",
+      "revision": 1,
+      "source_commit": "ae5005b2b6110f26df68c3d4c445ae7559733d6a"
+    },
+    {
+      "academic_commit": "24582ee50bc9b04396816d216420859950e1547b",
+      "academic_verified_at": "2026-11-29T23:49:50.197867+00:00",
+      "exit_code": 1,
+      "experiment": "GNB-SING-11C",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "7af953113376ad72b698b1c7c781b883e49bcce9d0112a569fe716101ebc8a97"
+        },
+        {
+          "path": "controller-tests.json",
+          "sha256": "46d8b664f6600d7f7614d24d00851ca01fe2654a6cb0bc0cf4c3067075c6e6d5"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "b83c4033e12069e4c647b6d47c814eff967f559d7d48732c4e0313ec47e0594e"
+        },
+        {
+          "path": "reference.py",
+          "sha256": "0a51efc9cc236489d1d811692525f77a55d5e5ea878e89ae1c8edb61177c4cf2"
+        },
+        {
+          "path": "compact.py",
+          "sha256": "555973f5ef0989cccc36bb443adb2a8def9d0ff00aba5fb258685b3b39a09469"
+        },
+        {
+          "path": "baseline.py",
+          "sha256": "6459f004b4e95398171c971dd67977449519d9984e3c82dcabfc1eb17a0a0290"
+        },
+        {
+          "path": "adapter.py",
+          "sha256": "802dc384edd6db6c2b00335afddac841d64e7aff45761c27642e797a4d8b3baa"
+        },
+        {
+          "path": "exact_decode.hip.txt",
+          "sha256": "b89be97fd5b55630db9781738ff3103881ecb86fe5fc05355e24378a5a51544f"
+        },
+        {
+          "path": "compile_hiprtc.py",
+          "sha256": "c15d0cda65620a4303e691d7ad43bcba97eb68ae55fe325dc86dded68c65f84e"
+        },
+        {
+          "path": "build-report.json",
+          "sha256": "a51b4c9118a7a8c28e852a8fd24c643253e2d83cec79315c1de3e960dd7fa615"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "9c79fe40211d295f8fa9e871da98bc272669937303f01a98a02d878f8ae59378"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-11C--2",
+      "manifest_sha256": "c3ea6118e1ce6f88c57ec38368f8627c67a46db5c66acc2466b7531616f3e8b6",
+      "outcome": "failed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/24582ee50bc9b04396816d216420859950e1547b/broadcast-station/experiments/GNB-SING-11C/revisions/0002",
+      "revision": 2,
+      "source_commit": "ae5005b2b6110f26df68c3d4c445ae7559733d6a"
+    },
+    {
+      "academic_commit": "0f7beb87fc082e83aa68a4551580683d9e784acb",
+      "academic_verified_at": "2026-11-29T23:53:09.167462+00:00",
+      "exit_code": 0,
+      "experiment": "GNB-SING-11C",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "d9291c5cf1e47785849d40a23893d92497319e9a8c574561d8976425cfdafa06"
+        },
+        {
+          "path": "controller-tests.json",
+          "sha256": "46d8b664f6600d7f7614d24d00851ca01fe2654a6cb0bc0cf4c3067075c6e6d5"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "c4b2c60b06d70a5189dfa6598b37af64712fe737c3d1deacba50bd298eff592f"
+        },
+        {
+          "path": "reference.py",
+          "sha256": "0a51efc9cc236489d1d811692525f77a55d5e5ea878e89ae1c8edb61177c4cf2"
+        },
+        {
+          "path": "compact.py",
+          "sha256": "555973f5ef0989cccc36bb443adb2a8def9d0ff00aba5fb258685b3b39a09469"
+        },
+        {
+          "path": "baseline.py",
+          "sha256": "6459f004b4e95398171c971dd67977449519d9984e3c82dcabfc1eb17a0a0290"
+        },
+        {
+          "path": "adapter.py",
+          "sha256": "802dc384edd6db6c2b00335afddac841d64e7aff45761c27642e797a4d8b3baa"
+        },
+        {
+          "path": "exact_decode.hip.txt",
+          "sha256": "b89be97fd5b55630db9781738ff3103881ecb86fe5fc05355e24378a5a51544f"
+        },
+        {
+          "path": "compile_hiprtc.py",
+          "sha256": "c15d0cda65620a4303e691d7ad43bcba97eb68ae55fe325dc86dded68c65f84e"
+        },
+        {
+          "path": "build-report.json",
+          "sha256": "a51b4c9118a7a8c28e852a8fd24c643253e2d83cec79315c1de3e960dd7fa615"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "4f4054e11958713632c40854917ebd945d020969497d9e281124a52a62625d1b"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-11C--3",
+      "manifest_sha256": "568d4089698cdc21a1596efc5f2fef1ea84239a1d1f0e854e7bd1d7a2a9977c2",
+      "outcome": "executed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/0f7beb87fc082e83aa68a4551580683d9e784acb/broadcast-station/experiments/GNB-SING-11C/revisions/0003",
+      "revision": 3,
+      "source_commit": "ae5005b2b6110f26df68c3d4c445ae7559733d6a"
+    },
+    {
+      "academic_commit": "07cb4bd7baf93e14f8f3d166449a69ca87a37342",
+      "academic_verified_at": "2026-11-30T00:05:35.211845+00:00",
+      "exit_code": 0,
+      "experiment": "GNB-SING-12A",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "ba6fc59ba529072edbf835eba00972e23ec72e381f1a23a5a643da22b415a797"
+        },
+        {
+          "path": "metrics.json",
+          "sha256": "d8405ba4665c3d2d657049007ce37983f50c6d2c4767020de4e61c98cfd86bff"
+        },
+        {
+          "path": "prediction-freeze.json",
+          "sha256": "34003c70b52aa6fda0706a50a834bff3430b2ad58f889718a7a31d6625a33451"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "daf6760e47ddf16961e7caca33e332f2c6dc840d0bc40eadd79f0db8ab96db87"
+        },
+        {
+          "path": "adapter.py",
+          "sha256": "802dc384edd6db6c2b00335afddac841d64e7aff45761c27642e797a4d8b3baa"
+        },
+        {
+          "path": "compact.py",
+          "sha256": "555973f5ef0989cccc36bb443adb2a8def9d0ff00aba5fb258685b3b39a09469"
+        },
+        {
+          "path": "baseline.py",
+          "sha256": "6459f004b4e95398171c971dd67977449519d9984e3c82dcabfc1eb17a0a0290"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "b10d4216207038ffea0dd09ce05072263b81c749187e73a1731a31d33ccd0390"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-12A--1",
+      "manifest_sha256": "072114d39fc83971cac998f04653f5a658826d521acfa76ab9ebb842fff26c70",
+      "outcome": "executed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/07cb4bd7baf93e14f8f3d166449a69ca87a37342/broadcast-station/experiments/GNB-SING-12A/revisions/0001",
+      "revision": 1,
+      "source_commit": "ae5005b2b6110f26df68c3d4c445ae7559733d6a"
+    },
+    {
+      "academic_commit": "40d9a7dd3d685c64171a2026f834392555c39228",
+      "academic_verified_at": "2026-11-30T00:11:38.940378+00:00",
+      "exit_code": 0,
+      "experiment": "GNB-SING-12B",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "4e047b1316958d256bf7af99d0230ed9f9ec99d96fd96804f18c8c2db08ecd12"
+        },
+        {
+          "path": "controller-tests.json",
+          "sha256": "46d8b664f6600d7f7614d24d00851ca01fe2654a6cb0bc0cf4c3067075c6e6d5"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "f8d8aab15825a647f377dd5ddeee2b5c56b153ce3f5ec24b863d85dd76ace0ca"
+        },
+        {
+          "path": "ablation_worker.py",
+          "sha256": "a8c3e44b19065bc7bd83f54c30d37b0e483d42325e39c1f2842b8de863cba8ab"
+        },
+        {
+          "path": "reference.py",
+          "sha256": "0a51efc9cc236489d1d811692525f77a55d5e5ea878e89ae1c8edb61177c4cf2"
+        },
+        {
+          "path": "compact.py",
+          "sha256": "555973f5ef0989cccc36bb443adb2a8def9d0ff00aba5fb258685b3b39a09469"
+        },
+        {
+          "path": "baseline.py",
+          "sha256": "6459f004b4e95398171c971dd67977449519d9984e3c82dcabfc1eb17a0a0290"
+        },
+        {
+          "path": "adapter.py",
+          "sha256": "802dc384edd6db6c2b00335afddac841d64e7aff45761c27642e797a4d8b3baa"
+        },
+        {
+          "path": "exact_decode.hip.txt",
+          "sha256": "b89be97fd5b55630db9781738ff3103881ecb86fe5fc05355e24378a5a51544f"
+        },
+        {
+          "path": "compile_hiprtc.py",
+          "sha256": "c15d0cda65620a4303e691d7ad43bcba97eb68ae55fe325dc86dded68c65f84e"
+        },
+        {
+          "path": "build-report.json",
+          "sha256": "a51b4c9118a7a8c28e852a8fd24c643253e2d83cec79315c1de3e960dd7fa615"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "f334fb7733c02bb43c1baf08d5034c18566fec808fa20ad34ffab4e5b490e6c5"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-12B--1",
+      "manifest_sha256": "7c2e3947a243cefd84ed84ed6a15139dab2e09921584f5ee4f66ea2c1e3a631d",
+      "outcome": "executed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/40d9a7dd3d685c64171a2026f834392555c39228/broadcast-station/experiments/GNB-SING-12B/revisions/0001",
+      "revision": 1,
+      "source_commit": "ae5005b2b6110f26df68c3d4c445ae7559733d6a"
+    },
+    {
+      "academic_commit": "721f6afa5268847f3d9abde8f98cac4e0dc73c6b",
+      "academic_verified_at": "2026-11-30T00:20:36.339708+00:00",
+      "exit_code": 0,
+      "experiment": "GNB-SING-13A",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "fb48bb64eea79eb56b67f5bac9c7a08e81f2f0a50fe710c3796c6871adcf77a0"
+        },
+        {
+          "path": "metrics.json",
+          "sha256": "2f90e6ccb0b203724fd6eb978caca75091a55b02a63006eaf51b5470053c8c7f"
+        },
+        {
+          "path": "source-audit.json",
+          "sha256": "25dd135d454837f7fc9015b9c2fadb6b6c8825eb6d151f20aedf0734171da1a2"
+        },
+        {
+          "path": "prediction-freeze.json",
+          "sha256": "8b9bff09d274f7cfd78db618a55d0fd8b95b59ba6563c0920b26ae2d0887b37d"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "590e23d2aa27679c065b0d0f535f0e0903400f25e8b2972420acc6f9be7cc153"
+        },
+        {
+          "path": "adapter.py",
+          "sha256": "802dc384edd6db6c2b00335afddac841d64e7aff45761c27642e797a4d8b3baa"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "3ec9581c87e42091df66b9edfc481395aaaa71c1246d9c307ece426025cdcfad"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-13A--1",
+      "manifest_sha256": "7b94f1a0267ec1828928876bead2b7432a03eeb2dfae4f40a2745aa753cbdf4d",
+      "outcome": "executed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/721f6afa5268847f3d9abde8f98cac4e0dc73c6b/broadcast-station/experiments/GNB-SING-13A/revisions/0001",
+      "revision": 1,
+      "source_commit": "ae5005b2b6110f26df68c3d4c445ae7559733d6a"
+    },
+    {
+      "academic_commit": "d712703ac76494d4a559801fb3874488898d27bf",
+      "academic_verified_at": "2026-11-30T00:37:22.366788+00:00",
+      "exit_code": 0,
+      "experiment": "GNB-SING-13B",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "4dd5635a1081ee7d531db90f462bd758c6b40e2bf6ff3bbbd37afa3378bfb663"
+        },
+        {
+          "path": "fixture-results.json",
+          "sha256": "e45147a2b74a6bb7fadf533e97fca4b9cb89dd0133993b21dc4e41f7de177c75"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "19cf05802f4c5dfb1d01638e9e0cac3e2b2e57ce0af4c97baf413cab967245b6"
+        },
+        {
+          "path": "transition.py",
+          "sha256": "2c80eb9f6f200e69aafd811f07e56780d334f883480823a82dedc1a92ad6bf6d"
+        },
+        {
+          "path": "compact.py",
+          "sha256": "555973f5ef0989cccc36bb443adb2a8def9d0ff00aba5fb258685b3b39a09469"
+        },
+        {
+          "path": "baseline.py",
+          "sha256": "6459f004b4e95398171c971dd67977449519d9984e3c82dcabfc1eb17a0a0290"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "1cc32dfa69da8c26a8b4a3ab07242b8839586ac9a8fbc2403d95040cfddda928"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-13B--1",
+      "manifest_sha256": "0b3fc5d5702f677a631d14097dc9c1be9a6585c5d5cf20a7b014dbc42cc661b6",
+      "outcome": "executed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/d712703ac76494d4a559801fb3874488898d27bf/broadcast-station/experiments/GNB-SING-13B/revisions/0001",
+      "revision": 1,
+      "source_commit": "ae5005b2b6110f26df68c3d4c445ae7559733d6a"
+    },
+    {
+      "academic_commit": "46fb6f07bc78a5ea985943506529b99cc7f810f1",
+      "academic_verified_at": "2026-11-30T00:43:12.964103+00:00",
+      "exit_code": 0,
+      "experiment": "GNB-SING-13C",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "3053a324b5e42fefb6d6408a90d8cb7812dbb4bf3787826ef89f2e26bc7e3f22"
+        },
+        {
+          "path": "metrics.json",
+          "sha256": "9110e44ceedd9f4305e74c104b97ba48d96c74690a9b25e4a41b6a26d8bc9c42"
+        },
+        {
+          "path": "prediction-freeze.json",
+          "sha256": "1170a04b6cdb5c4581ac8b90f86a59b7aae0d26cd73851337500650144ddf4d0"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "4969f4c950a7c720f28c508e18d1bb0b7e44d1e711210641aa57d635bca9828d"
+        },
+        {
+          "path": "edge_objective.py",
+          "sha256": "b76eca1ceaf80a28606781d7cb6c3b6015977596c52348322e01375f8ff7a0da"
+        },
+        {
+          "path": "edge_audit.py",
+          "sha256": "590e23d2aa27679c065b0d0f535f0e0903400f25e8b2972420acc6f9be7cc153"
+        },
+        {
+          "path": "qualification.py",
+          "sha256": "19cf05802f4c5dfb1d01638e9e0cac3e2b2e57ce0af4c97baf413cab967245b6"
+        },
+        {
+          "path": "transition.py",
+          "sha256": "2c80eb9f6f200e69aafd811f07e56780d334f883480823a82dedc1a92ad6bf6d"
+        },
+        {
+          "path": "adapter.py",
+          "sha256": "802dc384edd6db6c2b00335afddac841d64e7aff45761c27642e797a4d8b3baa"
+        },
+        {
+          "path": "compact.py",
+          "sha256": "555973f5ef0989cccc36bb443adb2a8def9d0ff00aba5fb258685b3b39a09469"
+        },
+        {
+          "path": "baseline.py",
+          "sha256": "6459f004b4e95398171c971dd67977449519d9984e3c82dcabfc1eb17a0a0290"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "dd5c5475921c23736ecc6ad773d21636e3262e50bf5aa8385947a8087638bc17"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-13C--1",
+      "manifest_sha256": "e2eceff709cbfbc502b26072648ae9a7d74006ce8fd108f1db1ee75cf8d71df3",
+      "outcome": "executed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/46fb6f07bc78a5ea985943506529b99cc7f810f1/broadcast-station/experiments/GNB-SING-13C/revisions/0001",
+      "revision": 1,
+      "source_commit": "ae5005b2b6110f26df68c3d4c445ae7559733d6a"
+    },
+    {
+      "academic_commit": "f900e48dfe17d58870b5e0e48240cd52d67fa130",
+      "academic_verified_at": "2026-11-30T00:48:20.998893+00:00",
+      "exit_code": 0,
+      "experiment": "GNB-SING-14A",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "8229d4251669f9fc81f65f4cf3377f495a86e0bc1c2996562a079bb457544ab7"
+        },
+        {
+          "path": "metrics.json",
+          "sha256": "f82ebc49aea934861200634bc3cde460f6c5726c1c3bf2e29ee535bcaf397a71"
+        },
+        {
+          "path": "prediction-freeze.json",
+          "sha256": "1acc71b3f66c21c14759784aab6945d2b6088dcfb2f749ea77b72d92a4620aa4"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "8bc23935ea2a88d71d90230552aea2dc673b400cd5579503fa9e47e30a8e244a"
+        },
+        {
+          "path": "adapter.py",
+          "sha256": "802dc384edd6db6c2b00335afddac841d64e7aff45761c27642e797a4d8b3baa"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "989680f84a62c8f727c2d2c7b9319fcf9ee827cfc7adbadc2d18997edc09a09a"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-14A--1",
+      "manifest_sha256": "a2583166489826e3a219e943d6e2b9d737089f2e6a0ffa40cdff0253ed10aa00",
+      "outcome": "executed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/f900e48dfe17d58870b5e0e48240cd52d67fa130/broadcast-station/experiments/GNB-SING-14A/revisions/0001",
+      "revision": 1,
+      "source_commit": "ae5005b2b6110f26df68c3d4c445ae7559733d6a"
+    },
+    {
+      "academic_commit": "028506027eff03f1a2e949447dc7930ac1a4299b",
+      "academic_verified_at": "2026-11-30T00:58:03.280300+00:00",
+      "exit_code": 0,
+      "experiment": "GNB-SING-14B",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "9db86138456febbd3cd290c0150a6d9d1b9133e00aeabb7a0a830f1fd3e8a14a"
+        },
+        {
+          "path": "metrics.json",
+          "sha256": "16a40d7fd53cd61a65344d27dabb4cc55c79beabf6320bc4bc7ecbe5c6dbf0f0"
+        },
+        {
+          "path": "prediction-freeze.json",
+          "sha256": "b4620afc3643a7286396c463a13a76b6232264dfc65dcede746ad06ba5fcab52"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "fdc1d144e99fe5136e248d6584301e0f410d41f30c6595be2058cd1aaf6e71f2"
+        },
+        {
+          "path": "posterior.py",
+          "sha256": "6b1634162f2c567569143edfe311b79da7864ea5818d0bc1ed4e3858d70b05d7"
+        },
+        {
+          "path": "ctc_reference.py",
+          "sha256": "8bc23935ea2a88d71d90230552aea2dc673b400cd5579503fa9e47e30a8e244a"
+        },
+        {
+          "path": "adapter.py",
+          "sha256": "802dc384edd6db6c2b00335afddac841d64e7aff45761c27642e797a4d8b3baa"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "3229334e3236cf0b6fdd39edcd3efe27378bd973b02b87f8d3447b97c763f53b"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-14B--1",
+      "manifest_sha256": "c126883796980843dd099e0444d8ff7783db3f7f28721a6ee9d2f1da541a3aa3",
+      "outcome": "executed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/028506027eff03f1a2e949447dc7930ac1a4299b/broadcast-station/experiments/GNB-SING-14B/revisions/0001",
+      "revision": 1,
+      "source_commit": "ae5005b2b6110f26df68c3d4c445ae7559733d6a"
+    },
+    {
+      "academic_commit": "15f818e92546a2dbe2537712280abcaac4786086",
+      "academic_verified_at": "2026-11-30T01:04:22.067027+00:00",
+      "exit_code": 0,
+      "experiment": "GNB-SING-14C",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "b7ea850a87b878290db995d857ad1de15e37776b91c867add82bc58f9547b0b1"
+        },
+        {
+          "path": "metrics.json",
+          "sha256": "e0d78a1b1796e262f7a268363d00a693161a431759112cc373dd6fc861541c7c"
+        },
+        {
+          "path": "prediction-freeze.json",
+          "sha256": "82c3912d2ebf499ea25442c41fec65e8f9bd9f309ddc915c70df8edffa8a7592"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "58f8e724391a1b9c40eef18651d3d7e40e7a60151bebf81c7b717b61f7da1ca9"
+        },
+        {
+          "path": "anchor_objective.py",
+          "sha256": "e4db372701d843f43db543ae5c3941e19cfc511e3093acd96b7b551ab599e3fd"
+        },
+        {
+          "path": "anchor_decoder.py",
+          "sha256": "46734826f95a96cb6aadfaaf2556fd12a34b0bc6ebfad120920ea37fec0976ce"
+        },
+        {
+          "path": "adapter.py",
+          "sha256": "802dc384edd6db6c2b00335afddac841d64e7aff45761c27642e797a4d8b3baa"
+        },
+        {
+          "path": "baseline.py",
+          "sha256": "6459f004b4e95398171c971dd67977449519d9984e3c82dcabfc1eb17a0a0290"
+        },
+        {
+          "path": "compact.py",
+          "sha256": "555973f5ef0989cccc36bb443adb2a8def9d0ff00aba5fb258685b3b39a09469"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "8db6f532838db2cb000a64b6be2b54108fb0626ac6ce00267c85880608a8ae90"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-14C--1",
+      "manifest_sha256": "349a225b4558784e5b6e694dabf545b962b2d6e3847e2338bb22e34cd043ae3b",
+      "outcome": "executed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/15f818e92546a2dbe2537712280abcaac4786086/broadcast-station/experiments/GNB-SING-14C/revisions/0001",
+      "revision": 1,
+      "source_commit": "ae5005b2b6110f26df68c3d4c445ae7559733d6a"
+    },
+    {
+      "academic_commit": "fd06d2a44db470679ec51d8afbc0d53383a988b0",
+      "academic_verified_at": "2026-11-30T01:51:14.456284+00:00",
+      "exit_code": 0,
+      "experiment": "GNB-SING-15A",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "62acde81ae3ae59cfe3dad7bb042df316040cb62b8545f608cac99e299e82557"
+        },
+        {
+          "path": "metrics.json",
+          "sha256": "4678b7d1d73ba9d81d348bd5df696eb8293f7e20a7f73b99fc8d4f174f708ef3"
+        },
+        {
+          "path": "prediction-freeze.json",
+          "sha256": "fe758586b392e12c8ecc82ba9f8879db28b43536e9434f1d29a1cf94c3ba27f5"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "5b809889fea7682225b90383d8daa060c256560f5d3ea061dd320d55f4b926a1"
+        },
+        {
+          "path": "duration_objective.py",
+          "sha256": "db44fa550bb02a469020e891dc5321034cab06c89e7c9fc9787738e944ba4f39"
+        },
+        {
+          "path": "anchor_objective.py",
+          "sha256": "e4db372701d843f43db543ae5c3941e19cfc511e3093acd96b7b551ab599e3fd"
+        },
+        {
+          "path": "anchor_decoder.py",
+          "sha256": "46734826f95a96cb6aadfaaf2556fd12a34b0bc6ebfad120920ea37fec0976ce"
+        },
+        {
+          "path": "adapter.py",
+          "sha256": "802dc384edd6db6c2b00335afddac841d64e7aff45761c27642e797a4d8b3baa"
+        },
+        {
+          "path": "baseline.py",
+          "sha256": "6459f004b4e95398171c971dd67977449519d9984e3c82dcabfc1eb17a0a0290"
+        },
+        {
+          "path": "compact.py",
+          "sha256": "555973f5ef0989cccc36bb443adb2a8def9d0ff00aba5fb258685b3b39a09469"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "95d1a529895fb4fb19dd0490a2c2a9d42b006fbed8a558cf92772bd87a6fcd53"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-15A--1",
+      "manifest_sha256": "0f86d357b41a566c0601dbc3b71a0829189ce04bf6710efc2a19282af3aa09c9",
+      "outcome": "executed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/fd06d2a44db470679ec51d8afbc0d53383a988b0/broadcast-station/experiments/GNB-SING-15A/revisions/0001",
+      "revision": 1,
+      "source_commit": "ae5005b2b6110f26df68c3d4c445ae7559733d6a"
+    },
+    {
+      "academic_commit": "53753c5a349c3995cb7789f39932893205e07ffd",
+      "academic_verified_at": "2026-11-30T01:56:37.821645+00:00",
+      "exit_code": 0,
+      "experiment": "GNB-SING-15B-PREP01",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "c53cf5a9494be328f6fd09ae666e8929ffd5f97fd4729b4df8f329d8b465a6a8"
+        },
+        {
+          "path": "controlled-results.json",
+          "sha256": "a930d364f58eb8061b2499ae2afd892691b0b20b66a899a534c75031c403da33"
+        },
+        {
+          "path": "stress-results.json",
+          "sha256": "12908a036ddb5c732da9acf14d0448ce249df20fe0ab196ed1b315e8447ca86c"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "e56dd2fe39f65bc185869f7ba8ba0987a42dad7ca55e402852644435442817c6"
+        },
+        {
+          "path": "segmental.py",
+          "sha256": "cfd29a62ce2fcb544d2786875097963df3e56bab6c911170674bf1912b7f547e"
+        },
+        {
+          "path": "duration_objective.py",
+          "sha256": "db44fa550bb02a469020e891dc5321034cab06c89e7c9fc9787738e944ba4f39"
+        },
+        {
+          "path": "anchor_objective.py",
+          "sha256": "e4db372701d843f43db543ae5c3941e19cfc511e3093acd96b7b551ab599e3fd"
+        },
+        {
+          "path": "anchor_decoder.py",
+          "sha256": "46734826f95a96cb6aadfaaf2556fd12a34b0bc6ebfad120920ea37fec0976ce"
+        },
+        {
+          "path": "adapter.py",
+          "sha256": "802dc384edd6db6c2b00335afddac841d64e7aff45761c27642e797a4d8b3baa"
+        },
+        {
+          "path": "baseline.py",
+          "sha256": "6459f004b4e95398171c971dd67977449519d9984e3c82dcabfc1eb17a0a0290"
+        },
+        {
+          "path": "compact.py",
+          "sha256": "555973f5ef0989cccc36bb443adb2a8def9d0ff00aba5fb258685b3b39a09469"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "9ec1c1dfe73f72efe606feb0aca38d30b27a66527a94b3fea70a6cb12d13e143"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-15B-PREP01--1",
+      "manifest_sha256": "6acd8233a93afc1a2f9df8fbe4fd5a5986c5a8c4d1c84ac12418aef8c6309545",
+      "outcome": "executed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/53753c5a349c3995cb7789f39932893205e07ffd/broadcast-station/experiments/GNB-SING-15B-PREP01/revisions/0001",
+      "revision": 1,
+      "source_commit": "ae5005b2b6110f26df68c3d4c445ae7559733d6a"
+    },
+    {
+      "academic_commit": "15bc32f6adeff3ae2d234de14f0b6a7b346d09ec",
+      "academic_verified_at": "2026-11-30T02:01:06.427277+00:00",
+      "exit_code": 0,
+      "experiment": "GNB-SING-15B-PREP02",
+      "files": [
+        {
+          "path": "results.json",
+          "sha256": "9266182eced772b72edf10a6d06109f4a43e6a430f8364d655bfcfcf95125580"
+        },
+        {
+          "path": "reproduce.py",
+          "sha256": "9306ec74aecb2785f868c1680f5e88ca1edbbb23d129456762ad3592cb913ad3"
+        },
+        {
+          "path": "execution-report.json",
+          "sha256": "00aa2b7bb963c020efa336bf01eb807235c82e913f46582feee2f748d1d2ca79"
+        }
+      ],
+      "historical_application_status": "pending",
+      "job": "broadcast-station--GNB-SING-15B-PREP02--1",
+      "manifest_sha256": "948e5eb300426f23430d6540c138ef254527da4d03e12bb9e7badd49512414b7",
+      "outcome": "executed",
+      "publication": "published_verified",
+      "record_url": "https://github.com/kaotickj/applied-computational-audio-research/tree/15bc32f6adeff3ae2d234de14f0b6a7b346d09ec/broadcast-station/experiments/GNB-SING-15B-PREP02/revisions/0001",
+      "revision": 1,
+      "source_commit": "ae5005b2b6110f26df68c3d4c445ae7559733d6a"
+    }
+  ],
+  "revision": 1
+}
