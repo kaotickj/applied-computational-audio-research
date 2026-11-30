@@ -1,0 +1,26 @@
+{
+  "baseline": "GNB-SING-19A-3",
+  "repair_parent": "GNB-SING-19B-3",
+  "profiles": [
+    "local_acoustic_control",
+    "alternate_ctc_assisted",
+    "local_minimum_occupancy",
+    "combined_repair"
+  ],
+  "diagnostic_only": true,
+  "introduced_silence": "Baseline lexical frame becomes silence",
+  "removed_silence": "Baseline silence frame becomes lexical",
+  "geometry": "Compare against repaired interval of the original lexical occurrence",
+  "acoustic_support": "Frozen SOFA target and lexical logits relative to explicit silence logit",
+  "fixed_margin_thresholds": [
+    0,
+    2
+  ],
+  "onset_comparison": "Next repaired onset distance from frozen alternate CTC median",
+  "threshold_fitting": false,
+  "reference_access_before_feature_freeze": false,
+  "reference_scoring": "Explicit annotated frame centers; masked, overlapping and unannotated frames excluded",
+  "causal_mechanism_claimed": false,
+  "guard_policy_validated": false,
+  "prediction_changes": false
+}

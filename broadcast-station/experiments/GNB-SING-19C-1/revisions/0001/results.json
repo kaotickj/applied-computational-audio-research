@@ -1,0 +1,390 @@
+{
+  "experiment": "GNB-SING-19C-1",
+  "revision": 1,
+  "complete": true,
+  "diagnostic_only": true,
+  "gpu_required": false,
+  "new_acoustic_inference": false,
+  "new_decoder_execution": false,
+  "prediction_changes": false,
+  "fitted_thresholds": false,
+  "production_changes": false,
+  "research_only_corpus": true,
+  "benchmark_class": "Previously exposed natural development corpus",
+  "ai_assistance": "ChatGPT",
+  "citation": "Duan, Z., Fang, H., Li, B., Sim, K. C., and Wang, Y. (2013). The NUS Sung and Spoken Lyrics Corpus: A Quantitative Comparison of Singing and Speech. APSIPA ASC 2013.",
+  "recordings": 4,
+  "feature_packages": 16,
+  "baseline": {
+    "false_silence_frames": 162,
+    "false_lexical_frames": 3491
+  },
+  "profile_transitions": {
+    "local_acoustic_control": {
+      "introduced_silence_frames": 0,
+      "removed_silence_frames": 0,
+      "new_false_silence": 0,
+      "corrected_false_silence": 0,
+      "new_true_silence": 0,
+      "lost_true_silence": 0,
+      "unscored_introduced_silence": 0,
+      "unscored_removed_silence": 0,
+      "new_false_silence_delayed_entry": 0,
+      "new_false_silence_early_exit": 0,
+      "new_false_silence_next_onset_toward_ctc": 0,
+      "new_false_silence_next_onset_delayed": 0,
+      "scored_frames": 189517,
+      "net_false_silence_change": 0,
+      "net_false_lexical_change": 0,
+      "reconstructed_false_silence": 162,
+      "reconstructed_false_lexical": 3491
+    },
+    "alternate_ctc_assisted": {
+      "introduced_silence_frames": 579,
+      "removed_silence_frames": 24,
+      "new_false_silence": 490,
+      "corrected_false_silence": 2,
+      "new_true_silence": 89,
+      "lost_true_silence": 22,
+      "unscored_introduced_silence": 0,
+      "unscored_removed_silence": 0,
+      "new_false_silence_delayed_entry": 483,
+      "new_false_silence_early_exit": 7,
+      "new_false_silence_next_onset_toward_ctc": 485,
+      "new_false_silence_next_onset_delayed": 483,
+      "scored_frames": 189517,
+      "net_false_silence_change": 488,
+      "net_false_lexical_change": -67,
+      "reconstructed_false_silence": 650,
+      "reconstructed_false_lexical": 3424
+    },
+    "local_minimum_occupancy": {
+      "introduced_silence_frames": 4,
+      "removed_silence_frames": 2,
+      "new_false_silence": 4,
+      "corrected_false_silence": 1,
+      "new_true_silence": 0,
+      "lost_true_silence": 1,
+      "unscored_introduced_silence": 0,
+      "unscored_removed_silence": 0,
+      "new_false_silence_delayed_entry": 1,
+      "new_false_silence_early_exit": 3,
+      "new_false_silence_next_onset_toward_ctc": 1,
+      "new_false_silence_next_onset_delayed": 1,
+      "scored_frames": 189517,
+      "net_false_silence_change": 3,
+      "net_false_lexical_change": 1,
+      "reconstructed_false_silence": 165,
+      "reconstructed_false_lexical": 3492
+    },
+    "combined_repair": {
+      "introduced_silence_frames": 578,
+      "removed_silence_frames": 26,
+      "new_false_silence": 489,
+      "corrected_false_silence": 3,
+      "new_true_silence": 89,
+      "lost_true_silence": 23,
+      "unscored_introduced_silence": 0,
+      "unscored_removed_silence": 0,
+      "new_false_silence_delayed_entry": 482,
+      "new_false_silence_early_exit": 7,
+      "new_false_silence_next_onset_toward_ctc": 484,
+      "new_false_silence_next_onset_delayed": 482,
+      "scored_frames": 189517,
+      "net_false_silence_change": 486,
+      "net_false_lexical_change": -66,
+      "reconstructed_false_silence": 648,
+      "reconstructed_false_lexical": 3425
+    }
+  },
+  "diagnostic_detection": {
+    "local_acoustic_control": {
+      "evaluated_introduced_silence_frames": 0,
+      "acoustic_guard_candidates": {
+        "baseline_phone_beats_silence": {
+          "flagged_frames": 0,
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": null,
+          "recall": null
+        },
+        "baseline_phone_margin_above_2": {
+          "flagged_frames": 0,
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": null,
+          "recall": null
+        },
+        "any_lexical_class_beats_silence": {
+          "flagged_frames": 0,
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": null,
+          "recall": null
+        },
+        "lexical_top1": {
+          "flagged_frames": 0,
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": null,
+          "recall": null
+        },
+        "next_onset_moves_toward_ctc": {
+          "flagged_frames": 0,
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": null,
+          "recall": null
+        },
+        "next_onset_delayed": {
+          "flagged_frames": 0,
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": null,
+          "recall": null
+        },
+        "delayed_next_onset_toward_ctc": {
+          "flagged_frames": 0,
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": null,
+          "recall": null
+        }
+      },
+      "false_silence_target_margin": null,
+      "correct_silence_target_margin": null
+    },
+    "alternate_ctc_assisted": {
+      "evaluated_introduced_silence_frames": 579,
+      "acoustic_guard_candidates": {
+        "baseline_phone_beats_silence": {
+          "flagged_frames": 558,
+          "true_positive": 475,
+          "false_positive": 83,
+          "false_negative": 15,
+          "precision": 0.8512544802867383,
+          "recall": 0.9693877551020408
+        },
+        "baseline_phone_margin_above_2": {
+          "flagged_frames": 13,
+          "true_positive": 13,
+          "false_positive": 0,
+          "false_negative": 477,
+          "precision": 1.0,
+          "recall": 0.026530612244897958
+        },
+        "any_lexical_class_beats_silence": {
+          "flagged_frames": 577,
+          "true_positive": 488,
+          "false_positive": 89,
+          "false_negative": 2,
+          "precision": 0.8457538994800693,
+          "recall": 0.9959183673469387
+        },
+        "lexical_top1": {
+          "flagged_frames": 577,
+          "true_positive": 488,
+          "false_positive": 89,
+          "false_negative": 2,
+          "precision": 0.8457538994800693,
+          "recall": 0.9959183673469387
+        },
+        "next_onset_moves_toward_ctc": {
+          "flagged_frames": 574,
+          "true_positive": 485,
+          "false_positive": 89,
+          "false_negative": 5,
+          "precision": 0.8449477351916377,
+          "recall": 0.9897959183673469
+        },
+        "next_onset_delayed": {
+          "flagged_frames": 572,
+          "true_positive": 483,
+          "false_positive": 89,
+          "false_negative": 7,
+          "precision": 0.8444055944055944,
+          "recall": 0.9857142857142858
+        },
+        "delayed_next_onset_toward_ctc": {
+          "flagged_frames": 572,
+          "true_positive": 483,
+          "false_positive": 89,
+          "false_negative": 7,
+          "precision": 0.8444055944055944,
+          "recall": 0.9857142857142858
+        }
+      },
+      "false_silence_target_margin": {
+        "mean": 0.716133660549412,
+        "median": 0.5599460303783417,
+        "p05": 0.05107708871364594,
+        "p95": 1.8563860714435574
+      },
+      "correct_silence_target_margin": {
+        "mean": 0.45879027031864344,
+        "median": 0.2736102342605591,
+        "p05": -0.0030128896236419666,
+        "p95": 1.352055290341377
+      }
+    },
+    "local_minimum_occupancy": {
+      "evaluated_introduced_silence_frames": 4,
+      "acoustic_guard_candidates": {
+        "baseline_phone_beats_silence": {
+          "flagged_frames": 2,
+          "true_positive": 2,
+          "false_positive": 0,
+          "false_negative": 2,
+          "precision": 1.0,
+          "recall": 0.5
+        },
+        "baseline_phone_margin_above_2": {
+          "flagged_frames": 0,
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 4,
+          "precision": null,
+          "recall": 0.0
+        },
+        "any_lexical_class_beats_silence": {
+          "flagged_frames": 4,
+          "true_positive": 4,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "lexical_top1": {
+          "flagged_frames": 4,
+          "true_positive": 4,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "next_onset_moves_toward_ctc": {
+          "flagged_frames": 1,
+          "true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 3,
+          "precision": 1.0,
+          "recall": 0.25
+        },
+        "next_onset_delayed": {
+          "flagged_frames": 1,
+          "true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 3,
+          "precision": 1.0,
+          "recall": 0.25
+        },
+        "delayed_next_onset_toward_ctc": {
+          "flagged_frames": 1,
+          "true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 3,
+          "precision": 1.0,
+          "recall": 0.25
+        }
+      },
+      "false_silence_target_margin": {
+        "mean": 0.008003277704119682,
+        "median": 0.04257693886756897,
+        "p05": -0.15315440781414508,
+        "p95": 0.12075783759355543
+      },
+      "correct_silence_target_margin": null
+    },
+    "combined_repair": {
+      "evaluated_introduced_silence_frames": 578,
+      "acoustic_guard_candidates": {
+        "baseline_phone_beats_silence": {
+          "flagged_frames": 557,
+          "true_positive": 474,
+          "false_positive": 83,
+          "false_negative": 15,
+          "precision": 0.8509874326750448,
+          "recall": 0.9693251533742331
+        },
+        "baseline_phone_margin_above_2": {
+          "flagged_frames": 12,
+          "true_positive": 12,
+          "false_positive": 0,
+          "false_negative": 477,
+          "precision": 1.0,
+          "recall": 0.024539877300613498
+        },
+        "any_lexical_class_beats_silence": {
+          "flagged_frames": 576,
+          "true_positive": 487,
+          "false_positive": 89,
+          "false_negative": 2,
+          "precision": 0.8454861111111112,
+          "recall": 0.9959100204498977
+        },
+        "lexical_top1": {
+          "flagged_frames": 576,
+          "true_positive": 487,
+          "false_positive": 89,
+          "false_negative": 2,
+          "precision": 0.8454861111111112,
+          "recall": 0.9959100204498977
+        },
+        "next_onset_moves_toward_ctc": {
+          "flagged_frames": 573,
+          "true_positive": 484,
+          "false_positive": 89,
+          "false_negative": 5,
+          "precision": 0.8446771378708552,
+          "recall": 0.9897750511247444
+        },
+        "next_onset_delayed": {
+          "flagged_frames": 571,
+          "true_positive": 482,
+          "false_positive": 89,
+          "false_negative": 7,
+          "precision": 0.8441330998248686,
+          "recall": 0.9856850715746421
+        },
+        "delayed_next_onset_toward_ctc": {
+          "flagged_frames": 571,
+          "true_positive": 482,
+          "false_positive": 89,
+          "false_negative": 7,
+          "precision": 0.8441330998248686,
+          "recall": 0.9856850715746421
+        }
+      },
+      "false_silence_target_margin": {
+        "mean": 0.7120272467990838,
+        "median": 0.5598926246166229,
+        "p05": 0.05094577074050904,
+        "p95": 1.8495892763137816
+      },
+      "correct_silence_target_margin": {
+        "mean": 0.45879027031864344,
+        "median": 0.2736102342605591,
+        "p05": -0.0030128896236419666,
+        "p95": 1.352055290341377
+      }
+    }
+  },
+  "all_parent_structural_counts_reproduced": true,
+  "elapsed_seconds": 0.34271398501005024,
+  "limitations": [
+    "Exploratory exposed development cohort.",
+    "Geometric association is not causal proof.",
+    "Frame-level diagnostic precision is not independent occurrence-level validation.",
+    "Adjacent acoustic frames are correlated.",
+    "Preserving a baseline lexical frame may also preserve an original alignment error.",
+    "No candidate guard has been executed.",
+    "No production changes."
+  ]
+}
