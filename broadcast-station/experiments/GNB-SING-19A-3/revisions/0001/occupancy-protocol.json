@@ -1,0 +1,27 @@
+{
+  "profiles": [
+    "sofa_occupancy",
+    "sofa_occupancy_silence",
+    "uniform_occupancy_silence"
+  ],
+  "acoustic_source": "SOFA frame_logits",
+  "decoder": "Exact FP64 GPU Viterbi",
+  "lexical_minimum_frames": 1,
+  "maximum_duration": null,
+  "optional_silence_state": 0,
+  "ctc_blank_treated_as_physical_silence": false,
+  "lexical_occurrences_mandatory": true,
+  "repeated_occurrences_preserved": true,
+  "uniform_control": "Zero emission score; deterministic tied-path control",
+  "uniform_duration_prior": false,
+  "primary_clock": "Native frame edges",
+  "secondary_clock": "Inherited frame centers for CTC baseline comparison",
+  "known_text_alignment": true,
+  "blind_recognition": false,
+  "fitted_offsets": false,
+  "fitted_fusion_weights": false,
+  "reference_access_before_freeze": false,
+  "physical_uncertainty_calibration_claimed": false,
+  "no_silence_profile": "All frames assigned to mandatory lexical states",
+  "silence_scoring": "Explicit positive annotated silence intervals; masked, conflicting and unannotated frames excluded"
+}

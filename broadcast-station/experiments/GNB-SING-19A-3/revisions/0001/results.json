@@ -1,0 +1,484 @@
+{
+  "experiment": "GNB-SING-19A-3",
+  "revision": 1,
+  "complete": true,
+  "gpu_required": true,
+  "gpu_used": true,
+  "cpu_decoder_fallback": false,
+  "new_acoustic_inference": false,
+  "new_downloads": false,
+  "production_changes": false,
+  "fitted_offsets": false,
+  "fitted_fusion_weights": false,
+  "duration_caps": false,
+  "reference_access_before_prediction_freeze": false,
+  "research_only_corpus": true,
+  "benchmark_class": "Previously exposed natural development corpus",
+  "ai_assistance": "ChatGPT",
+  "citation": "Duan, Z., Fang, H., Li, B., Sim, K. C., and Wang, Y. (2013). The NUS Sung and Spoken Lyrics Corpus: A Quantitative Comparison of Singing and Speech. APSIPA ASC 2013.",
+  "gpu_controller_exit_code": 0,
+  "recordings": 4,
+  "frozen_paths": 12,
+  "target_occurrences_per_profile": 1852,
+  "scored_occurrences_per_profile": 1846,
+  "scored_profile_occurrences": 5538,
+  "overall": {
+    "sofa_occupancy": {
+      "occurrences": 1846,
+      "entry": {
+        "mae_ms": 193.78473095225806,
+        "median_absolute_error_ms": 13.144376417237424,
+        "p95_absolute_error_ms": 959.4437097505644,
+        "signed_bias_ms": -141.5390637057986,
+        "within_25ms_percent": 66.738894907909,
+        "within_50ms_percent": 77.7356446370531,
+        "within_100ms_percent": 84.50704225352112,
+        "within_200ms_percent": 87.86565547128927
+      },
+      "exit": {
+        "mae_ms": 175.64575216623317,
+        "median_absolute_error_ms": 13.098137188208625,
+        "p95_absolute_error_ms": 856.2819382086202,
+        "signed_bias_ms": -78.95271890193263,
+        "within_25ms_percent": 67.76814734561214,
+        "within_50ms_percent": 79.30660888407367,
+        "within_100ms_percent": 86.45720476706393,
+        "within_200ms_percent": 90.35752979414951
+      },
+      "duration": {
+        "mae_ms": 131.3327505693503,
+        "median_absolute_error_ms": 26.776499999996872,
+        "p95_absolute_error_ms": 488.8993044217682,
+        "signed_bias_ms": 62.58634480386601,
+        "within_25ms_percent": 48.0498374864572,
+        "within_50ms_percent": 65.2762730227519,
+        "within_100ms_percent": 78.92741061755146,
+        "within_200ms_percent": 87.43228602383532
+      },
+      "joint_within_100ms_percent": 76.97724810400867,
+      "one_frame_occurrences": 168,
+      "mean_predicted_duration_ms": 297.73994393712707,
+      "mean_reference_duration_ms": 235.15359913326103,
+      "mean_interval_iou": 0.632904094926976
+    },
+    "sofa_occupancy_silence": {
+      "occurrences": 1846,
+      "entry": {
+        "mae_ms": 76.50086732605641,
+        "median_absolute_error_ms": 11.857952380952774,
+        "p95_absolute_error_ms": 208.04628061224483,
+        "signed_bias_ms": -33.30558468761136,
+        "within_25ms_percent": 71.66847237269772,
+        "within_50ms_percent": 84.7237269772481,
+        "within_100ms_percent": 91.38678223185266,
+        "within_200ms_percent": 94.79956663055255
+      },
+      "exit": {
+        "mae_ms": 76.49465031949958,
+        "median_absolute_error_ms": 11.935499999996324,
+        "p95_absolute_error_ms": 212.34510770975135,
+        "signed_bias_ms": -28.23768388106257,
+        "within_25ms_percent": 72.64355362946912,
+        "within_50ms_percent": 85.04875406283857,
+        "within_100ms_percent": 91.22426868905742,
+        "within_200ms_percent": 94.63705308775732
+      },
+      "duration": {
+        "mae_ms": 66.25563095053855,
+        "median_absolute_error_ms": 22.236579365079834,
+        "p95_absolute_error_ms": 214.40731519273993,
+        "signed_bias_ms": 5.067900806548784,
+        "within_25ms_percent": 54.2795232936078,
+        "within_50ms_percent": 73.07692307692307,
+        "within_100ms_percent": 86.72806067172264,
+        "within_200ms_percent": 94.1495124593716
+      },
+      "joint_within_100ms_percent": 85.86132177681473,
+      "one_frame_occurrences": 139,
+      "mean_predicted_duration_ms": 240.22149993980983,
+      "mean_reference_duration_ms": 235.15359913326103,
+      "mean_interval_iou": 0.691638181535952
+    },
+    "uniform_occupancy_silence": {
+      "occurrences": 1846,
+      "entry": {
+        "mae_ms": 67499.49859132328,
+        "median_absolute_error_ms": 61900.872236961455,
+        "p95_absolute_error_ms": 154260.416042517,
+        "signed_bias_ms": -67499.49859132328,
+        "within_25ms_percent": 0.0,
+        "within_50ms_percent": 0.0,
+        "within_100ms_percent": 0.0,
+        "within_200ms_percent": 0.0
+      },
+      "exit": {
+        "mae_ms": 67443.66025232224,
+        "median_absolute_error_ms": 61851.1530170068,
+        "p95_absolute_error_ms": 154260.416042517,
+        "signed_bias_ms": -67435.87609063416,
+        "within_25ms_percent": 0.0,
+        "within_50ms_percent": 0.0,
+        "within_100ms_percent": 0.0,
+        "within_200ms_percent": 0.0
+      },
+      "duration": {
+        "mae_ms": 526.6564339959168,
+        "median_absolute_error_ms": 142.60000566893166,
+        "p95_absolute_error_ms": 977.1512556689304,
+        "signed_bias_ms": 63.622500689116464,
+        "within_25ms_percent": 2.275189599133261,
+        "within_50ms_percent": 7.90899241603467,
+        "within_100ms_percent": 30.76923076923077,
+        "within_200ms_percent": 69.5557963163597
+      },
+      "joint_within_100ms_percent": 0.0,
+      "one_frame_occurrences": 1842,
+      "mean_predicted_duration_ms": 298.7760998223775,
+      "mean_reference_duration_ms": 235.15359913326103,
+      "mean_interval_iou": 7.301763750441767e-06
+    }
+  },
+  "sustained_vowels": {
+    "sofa_occupancy": {
+      "occurrences": 87,
+      "entry": {
+        "mae_ms": 458.4879152917871,
+        "median_absolute_error_ms": 8.899380952385627,
+        "p95_absolute_error_ms": 3472.599960317455,
+        "signed_bias_ms": -213.45612719263823,
+        "within_25ms_percent": 74.71264367816092,
+        "within_50ms_percent": 81.60919540229885,
+        "within_100ms_percent": 83.9080459770115,
+        "within_200ms_percent": 85.0574712643678
+      },
+      "exit": {
+        "mae_ms": 526.4928435895433,
+        "median_absolute_error_ms": 37.66825170067989,
+        "p95_absolute_error_ms": 3259.3155356009115,
+        "signed_bias_ms": -278.86394933145596,
+        "within_25ms_percent": 47.12643678160919,
+        "within_50ms_percent": 56.32183908045977,
+        "within_100ms_percent": 65.51724137931035,
+        "within_200ms_percent": 74.71264367816092
+      },
+      "duration": {
+        "mae_ms": 395.83200271066215,
+        "median_absolute_error_ms": 55.12736507938598,
+        "p95_absolute_error_ms": 2076.394570294787,
+        "signed_bias_ms": -65.40782213881774,
+        "within_25ms_percent": 34.48275862068966,
+        "within_50ms_percent": 47.12643678160919,
+        "within_100ms_percent": 57.47126436781609,
+        "within_200ms_percent": 67.81609195402298
+      },
+      "joint_within_100ms_percent": 57.47126436781609,
+      "one_frame_occurrences": 9,
+      "mean_predicted_duration_ms": 1403.7396721140562,
+      "mean_reference_duration_ms": 1469.147494252874,
+      "mean_interval_iou": 0.7604426388070441
+    },
+    "sofa_occupancy_silence": {
+      "occurrences": 87,
+      "entry": {
+        "mae_ms": 262.16379518857354,
+        "median_absolute_error_ms": 8.381970521526227,
+        "p95_absolute_error_ms": 2160.2533809523834,
+        "signed_bias_ms": -63.79417812182228,
+        "within_25ms_percent": 77.01149425287356,
+        "within_50ms_percent": 85.0574712643678,
+        "within_100ms_percent": 88.50574712643679,
+        "within_200ms_percent": 90.80459770114942
+      },
+      "exit": {
+        "mae_ms": 221.68163630202991,
+        "median_absolute_error_ms": 24.025530612249213,
+        "p95_absolute_error_ms": 1249.3566972789133,
+        "signed_bias_ms": -123.63054562514597,
+        "within_25ms_percent": 54.02298850574713,
+        "within_50ms_percent": 67.81609195402298,
+        "within_100ms_percent": 75.86206896551724,
+        "within_200ms_percent": 85.0574712643678
+      },
+      "duration": {
+        "mae_ms": 297.92776026272486,
+        "median_absolute_error_ms": 33.11868253967987,
+        "p95_absolute_error_ms": 1602.275231065754,
+        "signed_bias_ms": -59.83636750332369,
+        "within_25ms_percent": 41.37931034482759,
+        "within_50ms_percent": 56.32183908045977,
+        "within_100ms_percent": 67.81609195402298,
+        "within_200ms_percent": 79.3103448275862
+      },
+      "joint_within_100ms_percent": 67.81609195402298,
+      "one_frame_occurrences": 5,
+      "mean_predicted_duration_ms": 1409.3111267495499,
+      "mean_reference_duration_ms": 1469.147494252874,
+      "mean_interval_iou": 0.8349542497553591
+    },
+    "uniform_occupancy_silence": {
+      "occurrences": 87,
+      "entry": {
+        "mae_ms": 85002.62181645686,
+        "median_absolute_error_ms": 84987.65695238094,
+        "p95_absolute_error_ms": 156196.86485578233,
+        "signed_bias_ms": -85002.62181645686,
+        "within_25ms_percent": 0.0,
+        "within_50ms_percent": 0.0,
+        "within_100ms_percent": 0.0,
+        "within_200ms_percent": 0.0
+      },
+      "exit": {
+        "mae_ms": 86468.86681637865,
+        "median_absolute_error_ms": 86030.48745804989,
+        "p95_absolute_error_ms": 157648.84416145127,
+        "signed_bias_ms": -86468.86681637865,
+        "within_25ms_percent": 0.0,
+        "within_50ms_percent": 0.0,
+        "within_100ms_percent": 0.0,
+        "within_200ms_percent": 0.0
+      },
+      "duration": {
+        "mae_ms": 1466.2449999218081,
+        "median_absolute_error_ms": 1362.768505668926,
+        "p95_absolute_error_ms": 2147.4940056689466,
+        "signed_bias_ms": -1466.2449999218081,
+        "within_25ms_percent": 0.0,
+        "within_50ms_percent": 0.0,
+        "within_100ms_percent": 0.0,
+        "within_200ms_percent": 0.0
+      },
+      "joint_within_100ms_percent": 0.0,
+      "one_frame_occurrences": 87,
+      "mean_predicted_duration_ms": 2.9024943310657614,
+      "mean_reference_duration_ms": 1469.147494252874,
+      "mean_interval_iou": 0.0
+    }
+  },
+  "repeated_adjacent_phones": {
+    "sofa_occupancy": {
+      "occurrences": 22,
+      "entry": {
+        "mae_ms": 396.1856805813237,
+        "median_absolute_error_ms": 51.47448866213011,
+        "p95_absolute_error_ms": 1971.6852401360513,
+        "signed_bias_ms": -222.90904277468616,
+        "within_25ms_percent": 36.36363636363637,
+        "within_50ms_percent": 45.45454545454545,
+        "within_100ms_percent": 59.09090909090909,
+        "within_200ms_percent": 59.09090909090909
+      },
+      "exit": {
+        "mae_ms": 250.8921803751791,
+        "median_absolute_error_ms": 51.47448866213011,
+        "p95_absolute_error_ms": 1720.3628586167717,
+        "signed_bias_ms": -81.23161142032505,
+        "within_25ms_percent": 31.818181818181817,
+        "within_50ms_percent": 45.45454545454545,
+        "within_100ms_percent": 63.63636363636363,
+        "within_200ms_percent": 72.72727272727273
+      },
+      "duration": {
+        "mae_ms": 291.99157338693124,
+        "median_absolute_error_ms": 156.8299920634928,
+        "p95_absolute_error_ms": 603.645547845798,
+        "signed_bias_ms": 141.67743135436112,
+        "within_25ms_percent": 9.090909090909092,
+        "within_50ms_percent": 22.727272727272727,
+        "within_100ms_percent": 45.45454545454545,
+        "within_200ms_percent": 54.54545454545454
+      },
+      "joint_within_100ms_percent": 31.818181818181817,
+      "one_frame_occurrences": 11,
+      "mean_predicted_duration_ms": 302.78293135435973,
+      "mean_reference_duration_ms": 161.1054999999986,
+      "mean_interval_iou": 0.1526787196315905
+    },
+    "sofa_occupancy_silence": {
+      "occurrences": 22,
+      "entry": {
+        "mae_ms": 51.76528416821327,
+        "median_absolute_error_ms": 11.956482993195294,
+        "p95_absolute_error_ms": 225.80216315193482,
+        "signed_bias_ms": -44.273709853638934,
+        "within_25ms_percent": 63.63636363636363,
+        "within_50ms_percent": 72.72727272727273,
+        "within_100ms_percent": 86.36363636363636,
+        "within_200ms_percent": 86.36363636363636
+      },
+      "exit": {
+        "mae_ms": 56.28804617604545,
+        "median_absolute_error_ms": 19.764731292516657,
+        "p95_absolute_error_ms": 225.80216315193482,
+        "signed_bias_ms": -35.31942836528498,
+        "within_25ms_percent": 54.54545454545454,
+        "within_50ms_percent": 77.27272727272727,
+        "within_100ms_percent": 86.36363636363636,
+        "within_200ms_percent": 86.36363636363636
+      },
+      "duration": {
+        "mae_ms": 95.96786796536834,
+        "median_absolute_error_ms": 43.74943424036282,
+        "p95_absolute_error_ms": 362.0953944444447,
+        "signed_bias_ms": 8.954281488353969,
+        "within_25ms_percent": 31.818181818181817,
+        "within_50ms_percent": 59.09090909090909,
+        "within_100ms_percent": 72.72727272727273,
+        "within_200ms_percent": 77.27272727272727
+      },
+      "joint_within_100ms_percent": 72.72727272727273,
+      "one_frame_occurrences": 5,
+      "mean_predicted_duration_ms": 170.0597814883526,
+      "mean_reference_duration_ms": 161.1054999999986,
+      "mean_interval_iou": 0.49762417024533784
+    },
+    "uniform_occupancy_silence": {
+      "occurrences": 22,
+      "entry": {
+        "mae_ms": 41498.75319861885,
+        "median_absolute_error_ms": 34408.68123922903,
+        "p95_absolute_error_ms": 67687.46968786849,
+        "signed_bias_ms": -41498.75319861885,
+        "within_25ms_percent": 0.0,
+        "within_50ms_percent": 0.0,
+        "within_100ms_percent": 0.0,
+        "within_200ms_percent": 0.0
+      },
+      "exit": {
+        "mae_ms": 41656.95620428777,
+        "median_absolute_error_ms": 34496.60324489795,
+        "p95_absolute_error_ms": 67914.24004353741,
+        "signed_bias_ms": -41656.95620428777,
+        "within_25ms_percent": 0.0,
+        "within_50ms_percent": 0.0,
+        "within_100ms_percent": 0.0,
+        "within_200ms_percent": 0.0
+      },
+      "duration": {
+        "mae_ms": 158.20300566893292,
+        "median_absolute_error_ms": 107.1495056689338,
+        "p95_absolute_error_ms": 374.6818556689342,
+        "signed_bias_ms": -158.20300566893292,
+        "within_25ms_percent": 0.0,
+        "within_50ms_percent": 22.727272727272727,
+        "within_100ms_percent": 50.0,
+        "within_200ms_percent": 72.72727272727273
+      },
+      "joint_within_100ms_percent": 0.0,
+      "one_frame_occurrences": 22,
+      "mean_predicted_duration_ms": 2.9024943310657574,
+      "mean_reference_duration_ms": 161.1054999999986,
+      "mean_interval_iou": 0.0
+    }
+  },
+  "structural_occupancy": {
+    "sofa_occupancy": {
+      "total_frames": 190029,
+      "scored_frames": 189517,
+      "excluded_frames": 512,
+      "reference_silence_frames": 39954,
+      "reference_lexical_frames": 149563,
+      "true_silence_frames": 0,
+      "false_silence_frames": 0,
+      "false_lexical_frames": 39954,
+      "true_lexical_frames": 149563,
+      "predicted_silence_frames": 0,
+      "silence_recall_percent": 0.0,
+      "false_silence_rate_percent": 0.0,
+      "false_lexical_rate_percent": 100.0,
+      "silence_precision_percent": null
+    },
+    "sofa_occupancy_silence": {
+      "total_frames": 190029,
+      "scored_frames": 189517,
+      "excluded_frames": 512,
+      "reference_silence_frames": 39954,
+      "reference_lexical_frames": 149563,
+      "true_silence_frames": 36463,
+      "false_silence_frames": 162,
+      "false_lexical_frames": 3491,
+      "true_lexical_frames": 149401,
+      "predicted_silence_frames": 36625,
+      "silence_recall_percent": 91.26245181959253,
+      "false_silence_rate_percent": 0.10831555932951331,
+      "false_lexical_rate_percent": 8.737548180407469,
+      "silence_precision_percent": 99.55767918088738
+    },
+    "uniform_occupancy_silence": {
+      "total_frames": 190029,
+      "scored_frames": 189517,
+      "excluded_frames": 512,
+      "reference_silence_frames": 39954,
+      "reference_lexical_frames": 149563,
+      "true_silence_frames": 0,
+      "false_silence_frames": 0,
+      "false_lexical_frames": 39954,
+      "true_lexical_frames": 149563,
+      "predicted_silence_frames": 0,
+      "silence_recall_percent": 0.0,
+      "false_silence_rate_percent": 0.0,
+      "false_lexical_rate_percent": 100.0,
+      "silence_precision_percent": null
+    }
+  },
+  "ctc_baseline_comparisons": {
+    "sofa_occupancy": {
+      "sofa_acoustic": {
+        "entry_mae_difference_ms": 118.89001741584887,
+        "exit_mae_difference_ms": -2.132368771847581,
+        "duration_mae_difference_ms": -100.91835423284493,
+        "sustained_duration_mae_difference_ms": -1070.4129972111455,
+        "joint_within_100ms_difference_pp": 36.72806067172265
+      },
+      "alternate_acoustic": {
+        "entry_mae_difference_ms": 133.8075150364942,
+        "exit_mae_difference_ms": 8.237648807374683,
+        "duration_mae_difference_ms": -79.20779655957696,
+        "sustained_duration_mae_difference_ms": -1040.2120432663485,
+        "joint_within_100ms_difference_pp": 20.36836403033587
+      }
+    },
+    "sofa_occupancy_silence": {
+      "sofa_acoustic": {
+        "entry_mae_difference_ms": 1.647233299674511,
+        "exit_mae_difference_ms": -101.25271404495132,
+        "duration_mae_difference_ms": -165.9954738516567,
+        "sustained_duration_mae_difference_ms": -1168.3172396590828,
+        "joint_within_100ms_difference_pp": 45.66630552546045
+      },
+      "alternate_acoustic": {
+        "entry_mae_difference_ms": 16.564730920319846,
+        "exit_mae_difference_ms": -90.88269646572905,
+        "duration_mae_difference_ms": -144.28491617838873,
+        "sustained_duration_mae_difference_ms": -1138.1162857142858,
+        "joint_within_100ms_difference_pp": 29.30660888407367
+      }
+    },
+    "uniform_occupancy_silence": {
+      "sofa_acoustic": {
+        "entry_mae_difference_ms": 67423.30226473861,
+        "exit_mae_difference_ms": 67264.41492960203,
+        "duration_mae_difference_ms": 294.40532919372157,
+        "sustained_duration_mae_difference_ms": 4.547473508864641e-13,
+        "joint_within_100ms_difference_pp": -40.08667388949079
+      },
+      "alternate_acoustic": {
+        "entry_mae_difference_ms": 67438.21976235925,
+        "exit_mae_difference_ms": 67274.78494718125,
+        "duration_mae_difference_ms": 316.1158868669895,
+        "sustained_duration_mae_difference_ms": 30.200953944797448,
+        "joint_within_100ms_difference_pp": -56.44637053087757
+      }
+    }
+  },
+  "elapsed_seconds": 62.245369751006365,
+  "limitations": [
+    "Exposed natural development corpus.",
+    "SOFA frame-logit semantics do not guarantee physical occupancy.",
+    "Mandatory states prevent omission, not single-frame collapse.",
+    "Uniform Viterbi control is tie-breaking dependent.",
+    "No-silence control necessarily assigns physical silence to lexical states.",
+    "Point estimates, not calibrated posterior intervals.",
+    "No fitted offsets, fusion or production promotion.",
+    "Known-text alignment is not blind recognition."
+  ]
+}
