@@ -1,0 +1,89 @@
+{
+  "experiment": "GNB-SING-18B-2",
+  "complete": true,
+  "gpu_used": true,
+  "cpu_fallback": false,
+  "device": "AMD Radeon Graphics",
+  "torch": "2.10.0+rocm7.1",
+  "hip": "7.1.25424",
+  "precision": "float64",
+  "oracle_comparisons": 144,
+  "feasible_cases": 98,
+  "impossible_cases": 46,
+  "maximum_oracle_residual": 2.220446049250313e-15,
+  "maximum_oracle_normalization_residual": 8.881784197001252e-16,
+  "moderate_comparisons": [
+    {
+      "occurrences": 8,
+      "frames": 64,
+      "states": 65,
+      "maximum_residual": 4.052314039881821e-15,
+      "cpu_reference_seconds": 0.01278609997825697,
+      "gpu_seconds": 0.01012092101154849
+    },
+    {
+      "occurrences": 20,
+      "frames": 160,
+      "states": 161,
+      "maximum_residual": 1.3766765505351941e-14,
+      "cpu_reference_seconds": 0.08836533699650317,
+      "gpu_seconds": 0.030785469978582114
+    },
+    {
+      "occurrences": 40,
+      "frames": 320,
+      "states": 321,
+      "maximum_residual": 1.4099832412739488e-14,
+      "cpu_reference_seconds": 0.33215888898121193,
+      "gpu_seconds": 0.045704058022238314
+    }
+  ],
+  "scalability": [
+    {
+      "occurrences": 100,
+      "frames": 2000,
+      "states": 801,
+      "edges": 2397,
+      "normalization_residual": 3.630207245919337e-12,
+      "maximum_order_violation": 3.503863865716994e-13,
+      "elapsed_seconds": 0.29308841802412644,
+      "peak_gpu_allocated_bytes": 58727424,
+      "peak_gpu_reserved_bytes": 67108864,
+      "device": "cuda",
+      "precision": "float64"
+    },
+    {
+      "occurrences": 300,
+      "frames": 6000,
+      "states": 2401,
+      "edges": 7197,
+      "normalization_residual": 3.959343963799711e-11,
+      "maximum_order_violation": 8.035794252236883e-13,
+      "elapsed_seconds": 0.8806590310414322,
+      "peak_gpu_allocated_bytes": 426223616,
+      "peak_gpu_reserved_bytes": 442499072,
+      "device": "cuda",
+      "precision": "float64"
+    },
+    {
+      "occurrences": 600,
+      "frames": 12000,
+      "states": 4801,
+      "edges": 14397,
+      "normalization_residual": 6.463363177999781e-11,
+      "maximum_order_violation": 9.00834962180852e-13,
+      "elapsed_seconds": 1.8631791090010665,
+      "peak_gpu_allocated_bytes": 1600985600,
+      "peak_gpu_reserved_bytes": 1663041536,
+      "device": "cuda",
+      "precision": "float64"
+    }
+  ],
+  "lattice_sha256": "bc88ece39571f12aa174e52f856160f0ade00e2726d8516ff6149610c5ad6f17",
+  "gpu_lattice_sha256": "9fcbd0395dca38f7978a0a7d08706e9bfdf576cb8f4c44237b49b9c7e50242a5",
+  "qualification_sha256": "4e070e9b37dfbaf179932fea2cd4a8041ff6bd0c403cc63d70ba7d031d72d1c9",
+  "new_acoustic_inference": false,
+  "natural_references_opened": false,
+  "production_changes": false,
+  "elapsed_seconds": 4.627908906026278
+}

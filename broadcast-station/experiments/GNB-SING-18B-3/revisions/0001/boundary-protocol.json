@@ -1,0 +1,32 @@
+{
+  "profiles": [
+    "sofa_acoustic",
+    "sofa_uniform",
+    "alternate_acoustic",
+    "alternate_uniform"
+  ],
+  "precision": "float64",
+  "device": "ROCm GPU",
+  "cpu_fallback": false,
+  "pronunciation_prior": "Equal independent prior across deduplicated options",
+  "occurrence_identity_preserved": true,
+  "uniform_emission_control": "Zero log-score for every class and frame",
+  "boundary_estimator": "Marginal posterior median",
+  "clock_policy": "Native frame centers, terminal index extrapolated one frame",
+  "boundary_semantics": "CTC first-token entry and last-token exit proxies",
+  "duration_estimator": "Difference of marginal boundary medians",
+  "duration_posterior_jointly_inferred": false,
+  "known_text_alignment": true,
+  "blind_transcription": false,
+  "reference_timestamp_access_before_freeze": false,
+  "tolerances_ms": [
+    25,
+    50,
+    100,
+    200
+  ],
+  "fitted_offsets": false,
+  "fitted_fusion_weights": false,
+  "gpu_lattice_sha256": "9fcbd0395dca38f7978a0a7d08706e9bfdf576cb8f4c44237b49b9c7e50242a5",
+  "lattice_sha256": "bc88ece39571f12aa174e52f856160f0ade00e2726d8516ff6149610c5ad6f17"
+}

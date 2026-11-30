@@ -1,0 +1,631 @@
+{
+  "experiment": "GNB-SING-18B-3",
+  "revision": 1,
+  "complete": true,
+  "gpu_required": true,
+  "gpu_used": true,
+  "cpu_posterior_fallback": false,
+  "new_acoustic_inference": false,
+  "new_downloads": false,
+  "production_changes": false,
+  "fitted_offsets": false,
+  "fitted_fusion_weights": false,
+  "reference_timestamp_access_before_prediction_freeze": false,
+  "research_only_corpus": true,
+  "commercial_license_required": false,
+  "noncommercial_operational_compatibility_required": true,
+  "benchmark_class": "Previously exposed natural development corpus",
+  "ai_assistance": "ChatGPT",
+  "citation": "Duan, Z., Fang, H., Li, B., Sim, K. C., and Wang, Y. (2013). The NUS Sung and Spoken Lyrics Corpus: A Quantitative Comparison of Singing and Speech. APSIPA ASC 2013.",
+  "gpu_controller_exit_code": 0,
+  "recordings": 4,
+  "posterior_packages": 16,
+  "target_occurrences": 1852,
+  "scored_occurrences_per_profile": 1846,
+  "scored_profile_occurrences": 7384,
+  "overall": {
+    "sofa_acoustic": {
+      "occurrences": 1846,
+      "entry": {
+        "mae_ms": 74.7450794191292,
+        "median_absolute_error_ms": 42.0693015873006,
+        "p95_absolute_error_ms": 194.97058730159722,
+        "signed_bias_ms": 64.7597302791126,
+        "mean_90_interval_width_ms": 76.4003803038008,
+        "coverage_90_percent": 13.651137594799568,
+        "mean_reference_50ms_mass": 0.5334958239311054,
+        "mean_reference_100ms_mass": 0.7663668680642367,
+        "within_25ms": 575,
+        "within_25ms_percent": 31.14842903575298,
+        "within_50ms": 1004,
+        "within_50ms_percent": 54.38786565547129,
+        "within_100ms": 1444,
+        "within_100ms_percent": 78.22318526543879,
+        "within_200ms": 1758,
+        "within_200ms_percent": 95.2329360780065
+      },
+      "exit": {
+        "mae_ms": 177.80036481649174,
+        "median_absolute_error_ms": 60.80436734693784,
+        "p95_absolute_error_ms": 821.9059591836668,
+        "signed_bias_ms": -167.49137452308264,
+        "mean_90_interval_width_ms": 76.40195261925648,
+        "coverage_90_percent": 11.971830985915492,
+        "mean_reference_50ms_mass": 0.4589004634089032,
+        "mean_reference_100ms_mass": 0.5946416358169584,
+        "within_25ms": 628,
+        "within_25ms_percent": 34.019501625135426,
+        "within_50ms": 852,
+        "within_50ms_percent": 46.15384615384615,
+        "within_100ms": 1103,
+        "within_100ms_percent": 59.75081256771397,
+        "within_200ms": 1400,
+        "within_200ms_percent": 75.83965330444204
+      },
+      "duration": {
+        "mae_ms": 232.25110480219524,
+        "signed_bias_ms": -232.25110480219524,
+        "p95_absolute_error_ms": 855.8632556689503
+      },
+      "joint_within_100ms_percent": 40.08667388949079
+    },
+    "sofa_uniform": {
+      "occurrences": 1846,
+      "entry": {
+        "mae_ms": 1842.9036068130392,
+        "median_absolute_error_ms": 1370.5635272108834,
+        "p95_absolute_error_ms": 4954.048324829931,
+        "signed_bias_ms": -838.1864449407044,
+        "mean_90_interval_width_ms": 5751.281510798613,
+        "coverage_90_percent": 78.22318526543879,
+        "mean_reference_50ms_mass": 0.015004829590305791,
+        "mean_reference_100ms_mass": 0.029988127427553638,
+        "within_25ms": 9,
+        "within_25ms_percent": 0.4875406283856988,
+        "within_50ms": 27,
+        "within_50ms_percent": 1.4626218851570965,
+        "within_100ms": 57,
+        "within_100ms_percent": 3.087757313109426,
+        "within_200ms": 115,
+        "within_200ms_percent": 6.229685807150596
+      },
+      "exit": {
+        "mae_ms": 1864.3635040032623,
+        "median_absolute_error_ms": 1388.4262267573818,
+        "p95_absolute_error_ms": 5069.36042063492,
+        "signed_bias_ms": -923.0738559808156,
+        "mean_90_interval_width_ms": 5751.265787644057,
+        "coverage_90_percent": 78.33152762730228,
+        "mean_reference_50ms_mass": 0.015151217524153784,
+        "mean_reference_100ms_mass": 0.03028306465829641,
+        "within_25ms": 14,
+        "within_25ms_percent": 0.7583965330444203,
+        "within_50ms": 30,
+        "within_50ms_percent": 1.6251354279523293,
+        "within_100ms": 55,
+        "within_100ms_percent": 2.9794149512459374,
+        "within_200ms": 121,
+        "within_200ms_percent": 6.554712892741062
+      },
+      "duration": {
+        "mae_ms": 150.5414803988767,
+        "signed_bias_ms": -84.88741104011116,
+        "p95_absolute_error_ms": 655.5911468253939
+      },
+      "joint_within_100ms_percent": 1.8418201516793065
+    },
+    "alternate_acoustic": {
+      "occurrences": 1846,
+      "entry": {
+        "mae_ms": 59.82758179848386,
+        "median_absolute_error_ms": 50.81625000000578,
+        "p95_absolute_error_ms": 131.30574999999567,
+        "signed_bias_ms": 47.04687784398751,
+        "mean_90_interval_width_ms": 28.407367280606707,
+        "coverage_90_percent": 5.742145178764897,
+        "mean_reference_50ms_mass": 0.4867904585331512,
+        "mean_reference_100ms_mass": 0.9015561898312537,
+        "within_25ms": 361,
+        "within_25ms_percent": 19.555796316359697,
+        "within_50ms": 901,
+        "within_50ms_percent": 48.808234019501626,
+        "within_100ms": 1669,
+        "within_100ms_percent": 90.41170097508126,
+        "within_200ms": 1816,
+        "within_200ms_percent": 98.37486457204767
+      },
+      "exit": {
+        "mae_ms": 167.43034723726947,
+        "median_absolute_error_ms": 62.9047500000004,
+        "p95_absolute_error_ms": 873.662749999994,
+        "signed_bias_ms": -163.3179888949074,
+        "mean_90_interval_width_ms": 30.975081256771546,
+        "coverage_90_percent": 5.471289274106176,
+        "mean_reference_50ms_mass": 0.4253864355824292,
+        "mean_reference_100ms_mass": 0.6403628006309998,
+        "within_25ms": 520,
+        "within_25ms_percent": 28.169014084507044,
+        "within_50ms": 789,
+        "within_50ms_percent": 42.74106175514626,
+        "within_100ms": 1185,
+        "within_100ms_percent": 64.19284940411701,
+        "within_200ms": 1468,
+        "within_200ms_percent": 79.52329360780065
+      },
+      "duration": {
+        "mae_ms": 210.54054712892727,
+        "signed_bias_ms": -210.36486673889488,
+        "p95_absolute_error_ms": 818.3162499999845
+      },
+      "joint_within_100ms_percent": 56.44637053087757
+    },
+    "alternate_uniform": {
+      "occurrences": 1846,
+      "entry": {
+        "mae_ms": 2337.662846695558,
+        "median_absolute_error_ms": 1704.4202499999983,
+        "p95_absolute_error_ms": 6935.363000000004,
+        "signed_bias_ms": -1469.9845414409526,
+        "mean_90_interval_width_ms": 5427.15059588299,
+        "coverage_90_percent": 65.87215601300109,
+        "mean_reference_50ms_mass": 0.013890982363616675,
+        "mean_reference_100ms_mass": 0.027787406926338167,
+        "within_25ms": 7,
+        "within_25ms_percent": 0.37919826652221017,
+        "within_50ms": 17,
+        "within_50ms_percent": 0.9209100758396532,
+        "within_100ms": 38,
+        "within_100ms_percent": 2.058504875406284,
+        "within_200ms": 96,
+        "within_200ms_percent": 5.200433369447454
+      },
+      "exit": {
+        "mae_ms": 2358.75920043337,
+        "median_absolute_error_ms": 1709.0797500000008,
+        "p95_absolute_error_ms": 6972.293500000003,
+        "signed_bias_ms": -1529.5260062296852,
+        "mean_90_interval_width_ms": 5426.348862405201,
+        "coverage_90_percent": 66.19718309859155,
+        "mean_reference_50ms_mass": 0.013949780803699128,
+        "mean_reference_100ms_mass": 0.02790654245044099,
+        "within_25ms": 6,
+        "within_25ms_percent": 0.3250270855904659,
+        "within_50ms": 30,
+        "within_50ms_percent": 1.6251354279523293,
+        "within_100ms": 62,
+        "within_100ms_percent": 3.358613217768147,
+        "within_200ms": 113,
+        "within_200ms_percent": 6.121343445287107
+      },
+      "duration": {
+        "mae_ms": 135.2991950162516,
+        "signed_bias_ms": -59.54146478873244,
+        "p95_absolute_error_ms": 499.65199999999845
+      },
+      "joint_within_100ms_percent": 1.2459371614301191
+    }
+  },
+  "paired": {
+    "sofa_acoustic_vs_sofa_uniform": {
+      "entry": {
+        "occurrences": 1846,
+        "mae_difference_ms": -1768.15852739391,
+        "improved": 1813,
+        "worsened": 33,
+        "tied": 0
+      },
+      "exit": {
+        "occurrences": 1846,
+        "mae_difference_ms": -1686.5631391867705,
+        "improved": 1765,
+        "worsened": 80,
+        "tied": 1
+      }
+    },
+    "alternate_acoustic_vs_alternate_uniform": {
+      "entry": {
+        "occurrences": 1846,
+        "mae_difference_ms": -2277.835264897074,
+        "improved": 1824,
+        "worsened": 14,
+        "tied": 8
+      },
+      "exit": {
+        "occurrences": 1846,
+        "mae_difference_ms": -2191.3288531961007,
+        "improved": 1783,
+        "worsened": 58,
+        "tied": 5
+      }
+    },
+    "alternate_acoustic_vs_sofa_acoustic": {
+      "entry": {
+        "occurrences": 1846,
+        "mae_difference_ms": -14.91749762064534,
+        "improved": 1031,
+        "worsened": 815,
+        "tied": 0
+      },
+      "exit": {
+        "occurrences": 1846,
+        "mae_difference_ms": -10.37001757922228,
+        "improved": 1209,
+        "worsened": 637,
+        "tied": 0
+      }
+    }
+  },
+  "sustained_vowels": {
+    "sofa_acoustic": {
+      "occurrences": 87,
+      "entry": {
+        "mae_ms": 125.62536132614073,
+        "median_absolute_error_ms": 20.14181179138319,
+        "p95_absolute_error_ms": 656.2494356009133,
+        "signed_bias_ms": 108.03682247765178,
+        "mean_90_interval_width_ms": 273.53506920009386,
+        "coverage_90_percent": 6.896551724137931,
+        "mean_reference_50ms_mass": 0.9071343269339586,
+        "mean_reference_100ms_mass": 0.9156184337010834,
+        "within_25ms": 53,
+        "within_25ms_percent": 60.91954022988506,
+        "within_50ms": 79,
+        "within_50ms_percent": 90.80459770114942,
+        "within_100ms": 80,
+        "within_100ms_percent": 91.95402298850574,
+        "within_200ms": 81,
+        "within_200ms_percent": 93.10344827586206
+      },
+      "exit": {
+        "mae_ms": 1370.3409248051692,
+        "median_absolute_error_ms": 1347.0278367346893,
+        "p95_absolute_error_ms": 2118.7686653061264,
+        "signed_bias_ms": -1358.2081774441556,
+        "mean_90_interval_width_ms": 273.5350692000936,
+        "coverage_90_percent": 8.045977011494253,
+        "mean_reference_50ms_mass": 0.0290370953716135,
+        "mean_reference_100ms_mass": 0.030842934421927516,
+        "within_25ms": 1,
+        "within_25ms_percent": 1.1494252873563218,
+        "within_50ms": 2,
+        "within_50ms_percent": 2.2988505747126435,
+        "within_100ms": 2,
+        "within_100ms_percent": 2.2988505747126435,
+        "within_200ms": 2,
+        "within_200ms_percent": 2.2988505747126435
+      },
+      "duration": {
+        "mae_ms": 1466.2449999218077,
+        "signed_bias_ms": -1466.2449999218077,
+        "p95_absolute_error_ms": 2147.4940056689447
+      },
+      "joint_within_100ms_percent": 0.0
+    },
+    "sofa_uniform": {
+      "occurrences": 87,
+      "entry": {
+        "mae_ms": 2759.36956884823,
+        "median_absolute_error_ms": 2736.7034557823117,
+        "p95_absolute_error_ms": 5445.01042675737,
+        "signed_bias_ms": -1123.454823989364,
+        "mean_90_interval_width_ms": 8090.552818828677,
+        "coverage_90_percent": 71.26436781609196,
+        "mean_reference_50ms_mass": 0.007842539262425594,
+        "mean_reference_100ms_mass": 0.015681519497780804,
+        "within_25ms": 1,
+        "within_25ms_percent": 1.1494252873563218,
+        "within_50ms": 2,
+        "within_50ms_percent": 2.2988505747126435,
+        "within_100ms": 2,
+        "within_100ms_percent": 2.2988505747126435,
+        "within_200ms": 2,
+        "within_200ms_percent": 2.2988505747126435
+      },
+      "exit": {
+        "mae_ms": 3322.193460942996,
+        "median_absolute_error_ms": 3103.5775170067977,
+        "p95_absolute_error_ms": 6561.882503854876,
+        "signed_bias_ms": -2359.668807673259,
+        "mean_90_interval_width_ms": 8091.620402950452,
+        "coverage_90_percent": 70.11494252873564,
+        "mean_reference_50ms_mass": 0.007672993489999971,
+        "mean_reference_100ms_mass": 0.015304471365738929,
+        "within_25ms": 0,
+        "within_25ms_percent": 0.0,
+        "within_50ms": 0,
+        "within_50ms_percent": 0.0,
+        "within_100ms": 0,
+        "within_100ms_percent": 0.0,
+        "within_200ms": 2,
+        "within_200ms_percent": 2.2988505747126435
+      },
+      "duration": {
+        "mae_ms": 1236.213983683895,
+        "signed_bias_ms": -1236.213983683895,
+        "p95_absolute_error_ms": 1932.128926303868
+      },
+      "joint_within_100ms_percent": 0.0
+    },
+    "alternate_acoustic": {
+      "occurrences": 87,
+      "entry": {
+        "mae_ms": 93.80754310344953,
+        "median_absolute_error_ms": 67.46975000000077,
+        "p95_absolute_error_ms": 104.32145000000902,
+        "signed_bias_ms": 49.98194540229995,
+        "mean_90_interval_width_ms": 118.16091954022956,
+        "coverage_90_percent": 2.2988505747126435,
+        "mean_reference_50ms_mass": 0.2725666421392287,
+        "mean_reference_100ms_mass": 0.9298958178028343,
+        "within_25ms": 8,
+        "within_25ms_percent": 9.195402298850574,
+        "within_50ms": 23,
+        "within_50ms_percent": 26.436781609195403,
+        "within_100ms": 81,
+        "within_100ms_percent": 93.10344827586206,
+        "within_200ms": 85,
+        "within_200ms_percent": 97.70114942528735
+      },
+      "exit": {
+        "mae_ms": 1386.062100574711,
+        "median_absolute_error_ms": 1289.3992499999988,
+        "p95_absolute_error_ms": 2218.575749999984,
+        "signed_bias_ms": -1386.062100574711,
+        "mean_90_interval_width_ms": 155.86206896551778,
+        "coverage_90_percent": 0.0,
+        "mean_reference_50ms_mass": 0.0011015194577504075,
+        "mean_reference_100ms_mass": 0.002305666251078144,
+        "within_25ms": 0,
+        "within_25ms_percent": 0.0,
+        "within_50ms": 0,
+        "within_50ms_percent": 0.0,
+        "within_100ms": 0,
+        "within_100ms_percent": 0.0,
+        "within_200ms": 1,
+        "within_200ms_percent": 1.1494252873563218
+      },
+      "duration": {
+        "mae_ms": 1436.0440459770107,
+        "signed_bias_ms": -1436.0440459770107,
+        "p95_absolute_error_ms": 2130.396500000016
+      },
+      "joint_within_100ms_percent": 0.0
+    },
+    "alternate_uniform": {
+      "occurrences": 87,
+      "entry": {
+        "mae_ms": 3193.1740488505757,
+        "median_absolute_error_ms": 3123.517250000001,
+        "p95_absolute_error_ms": 6408.133250000004,
+        "signed_bias_ms": -1972.08702011494,
+        "mean_90_interval_width_ms": 7644.137931034483,
+        "coverage_90_percent": 60.91954022988506,
+        "mean_reference_50ms_mass": 0.006885029461487619,
+        "mean_reference_100ms_mass": 0.013775315776105676,
+        "within_25ms": 0,
+        "within_25ms_percent": 0.0,
+        "within_50ms": 1,
+        "within_50ms_percent": 1.1494252873563218,
+        "within_100ms": 1,
+        "within_100ms_percent": 1.1494252873563218,
+        "within_200ms": 1,
+        "within_200ms_percent": 1.1494252873563218
+      },
+      "exit": {
+        "mae_ms": 3843.5992327586227,
+        "median_absolute_error_ms": 3542.34125,
+        "p95_absolute_error_ms": 7419.91435,
+        "signed_bias_ms": -3039.8552040229865,
+        "mean_90_interval_width_ms": 7642.988505747127,
+        "coverage_90_percent": 60.91954022988506,
+        "mean_reference_50ms_mass": 0.006314815130450215,
+        "mean_reference_100ms_mass": 0.012604939003137193,
+        "within_25ms": 0,
+        "within_25ms_percent": 0.0,
+        "within_50ms": 0,
+        "within_50ms_percent": 0.0,
+        "within_100ms": 1,
+        "within_100ms_percent": 1.1494252873563218,
+        "within_200ms": 1,
+        "within_200ms_percent": 1.1494252873563218
+      },
+      "duration": {
+        "mae_ms": 1067.7681839080471,
+        "signed_bias_ms": -1067.7681839080471,
+        "p95_absolute_error_ms": 1912.2010999999954
+      },
+      "joint_within_100ms_percent": 0.0
+    }
+  },
+  "repeated_adjacent_phones": {
+    "sofa_acoustic": {
+      "occurrences": 22,
+      "entry": {
+        "mae_ms": 85.01921943929169,
+        "median_absolute_error_ms": 48.06613832199602,
+        "p95_absolute_error_ms": 224.89193321995484,
+        "signed_bias_ms": 85.01921943929169,
+        "mean_90_interval_width_ms": 157.52628324056798,
+        "coverage_90_percent": 31.818181818181817,
+        "mean_reference_50ms_mass": 0.4563873533531545,
+        "mean_reference_100ms_mass": 0.6326472003496456,
+        "within_25ms": 7,
+        "within_25ms_percent": 31.818181818181817,
+        "within_50ms": 11,
+        "within_50ms_percent": 50.0,
+        "within_100ms": 15,
+        "within_100ms_percent": 68.18181818181817,
+        "within_200ms": 20,
+        "within_200ms_percent": 90.9090909090909
+      },
+      "exit": {
+        "mae_ms": 75.40165264893636,
+        "median_absolute_error_ms": 27.564602040818897,
+        "p95_absolute_error_ms": 351.7347581632646,
+        "signed_bias_ms": -73.18378622964089,
+        "mean_90_interval_width_ms": 157.52628324056957,
+        "coverage_90_percent": 31.818181818181817,
+        "mean_reference_50ms_mass": 0.7531053086120783,
+        "mean_reference_100ms_mass": 0.8104023660753252,
+        "within_25ms": 10,
+        "within_25ms_percent": 45.45454545454545,
+        "within_50ms": 18,
+        "within_50ms_percent": 81.81818181818183,
+        "within_100ms": 19,
+        "within_100ms_percent": 86.36363636363636,
+        "within_200ms": 19,
+        "within_200ms_percent": 86.36363636363636
+      },
+      "duration": {
+        "mae_ms": 158.20300566893252,
+        "signed_bias_ms": -158.20300566893252,
+        "p95_absolute_error_ms": 374.68185566893425
+      },
+      "joint_within_100ms_percent": 54.54545454545454
+    },
+    "sofa_uniform": {
+      "occurrences": 22,
+      "entry": {
+        "mae_ms": 2023.4406331684202,
+        "median_absolute_error_ms": 1862.7590566893455,
+        "p95_absolute_error_ms": 4723.2187724489795,
+        "signed_bias_ms": -1374.1438397237673,
+        "mean_90_interval_width_ms": 5946.023500309213,
+        "coverage_90_percent": 86.36363636363636,
+        "mean_reference_50ms_mass": 0.013800387709270152,
+        "mean_reference_100ms_mass": 0.02751268789479426,
+        "within_25ms": 0,
+        "within_25ms_percent": 0.0,
+        "within_50ms": 1,
+        "within_50ms_percent": 4.545454545454546,
+        "within_100ms": 1,
+        "within_100ms_percent": 4.545454545454546,
+        "within_200ms": 2,
+        "within_200ms_percent": 9.090909090909092
+      },
+      "exit": {
+        "mae_ms": 2052.507660482374,
+        "median_absolute_error_ms": 1873.023056689341,
+        "p95_absolute_error_ms": 4918.028014172334,
+        "signed_bias_ms": -1382.7364557823105,
+        "mean_90_interval_width_ms": 5957.765409193981,
+        "coverage_90_percent": 86.36363636363636,
+        "mean_reference_50ms_mass": 0.013587288636045691,
+        "mean_reference_100ms_mass": 0.02726639875035333,
+        "within_25ms": 0,
+        "within_25ms_percent": 0.0,
+        "within_50ms": 1,
+        "within_50ms_percent": 4.545454545454546,
+        "within_100ms": 1,
+        "within_100ms_percent": 4.545454545454546,
+        "within_200ms": 1,
+        "within_200ms_percent": 4.545454545454546
+      },
+      "duration": {
+        "mae_ms": 77.95585085549348,
+        "signed_bias_ms": -8.592616058542816,
+        "p95_absolute_error_ms": 172.77577789115605
+      },
+      "joint_within_100ms_percent": 4.545454545454546
+    },
+    "alternate_acoustic": {
+      "occurrences": 22,
+      "entry": {
+        "mae_ms": 64.93179545454258,
+        "median_absolute_error_ms": 59.857749999999044,
+        "p95_absolute_error_ms": 130.0397999999994,
+        "signed_bias_ms": 64.93179545454258,
+        "mean_90_interval_width_ms": 221.81818181818156,
+        "coverage_90_percent": 13.636363636363635,
+        "mean_reference_50ms_mass": 0.3832486953203346,
+        "mean_reference_100ms_mass": 0.7309337298180292,
+        "within_25ms": 5,
+        "within_25ms_percent": 22.727272727272727,
+        "within_50ms": 8,
+        "within_50ms_percent": 36.36363636363637,
+        "within_100ms": 17,
+        "within_100ms_percent": 77.27272727272727,
+        "within_200ms": 22,
+        "within_200ms_percent": 100.0
+      },
+      "exit": {
+        "mae_ms": 91.69845454545508,
+        "median_absolute_error_ms": 49.33825000000169,
+        "p95_absolute_error_ms": 296.30120000000056,
+        "signed_bias_ms": -72.53734090909226,
+        "mean_90_interval_width_ms": 219.09090909090884,
+        "coverage_90_percent": 13.636363636363635,
+        "mean_reference_50ms_mass": 0.5185257698308484,
+        "mean_reference_100ms_mass": 0.7200658485940041,
+        "within_25ms": 7,
+        "within_25ms_percent": 31.818181818181817,
+        "within_50ms": 11,
+        "within_50ms_percent": 50.0,
+        "within_100ms": 16,
+        "within_100ms_percent": 72.72727272727273,
+        "within_200ms": 20,
+        "within_200ms_percent": 90.9090909090909
+      },
+      "duration": {
+        "mae_ms": 137.46913636363485,
+        "signed_bias_ms": -137.46913636363485,
+        "p95_absolute_error_ms": 357.58435000000054
+      },
+      "joint_within_100ms_percent": 59.09090909090909
+    },
+    "alternate_uniform": {
+      "occurrences": 22,
+      "entry": {
+        "mae_ms": 2484.5705,
+        "median_absolute_error_ms": 2124.3157500000043,
+        "p95_absolute_error_ms": 5476.443900000002,
+        "signed_bias_ms": -1696.8863863636388,
+        "mean_90_interval_width_ms": 5573.636363636364,
+        "coverage_90_percent": 68.18181818181817,
+        "mean_reference_50ms_mass": 0.011594367189316812,
+        "mean_reference_100ms_mass": 0.0232318761467564,
+        "within_25ms": 0,
+        "within_25ms_percent": 0.0,
+        "within_50ms": 0,
+        "within_50ms_percent": 0.0,
+        "within_100ms": 1,
+        "within_100ms_percent": 4.545454545454546,
+        "within_200ms": 2,
+        "within_200ms_percent": 9.090909090909092
+      },
+      "exit": {
+        "mae_ms": 2517.3459090909096,
+        "median_absolute_error_ms": 2130.6057500000006,
+        "p95_absolute_error_ms": 5413.181450000003,
+        "signed_bias_ms": -1716.1737045454552,
+        "mean_90_interval_width_ms": 5583.636363636364,
+        "coverage_90_percent": 68.18181818181817,
+        "mean_reference_50ms_mass": 0.011478305540445172,
+        "mean_reference_100ms_mass": 0.022952995354191815,
+        "within_25ms": 0,
+        "within_25ms_percent": 0.0,
+        "within_50ms": 0,
+        "within_50ms_percent": 0.0,
+        "within_100ms": 1,
+        "within_100ms_percent": 4.545454545454546,
+        "within_200ms": 2,
+        "within_200ms_percent": 9.090909090909092
+      },
+      "duration": {
+        "mae_ms": 79.72404545454562,
+        "signed_bias_ms": -19.28731818181673,
+        "p95_absolute_error_ms": 195.58434999999983
+      },
+      "joint_within_100ms_percent": 0.0
+    }
+  },
+  "elapsed_seconds": 126.62436441797763,
+  "limitations": [
+    "Previously exposed natural development corpus.",
+    "CTC entry and exit are transition proxies, not proven physical boundaries.",
+    "Duration is calculated from marginal medians rather than a joint duration posterior.",
+    "Uniform controls retain sequence and pronunciation constraints.",
+    "Known-text alignment is not blind lyric recognition.",
+    "No fitted fusion or production promotion."
+  ]
+}

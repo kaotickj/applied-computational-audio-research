@@ -1,0 +1,44 @@
+{
+  "experiment": "GNB-SING-18B-LATTICE-QUALIFICATION",
+  "complete": true,
+  "oracle_comparisons": 144,
+  "feasible_cases": 98,
+  "impossible_cases": 46,
+  "maximum_absolute_residual": 2.220446049250313e-15,
+  "maximum_normalization_residual": 8.881784197001252e-16,
+  "graph_growth": [
+    {
+      "occurrences": 10,
+      "states": 81,
+      "edges": 237,
+      "log10_pronunciation_hypotheses": 4.771212547196624
+    },
+    {
+      "occurrences": 100,
+      "states": 801,
+      "edges": 2397,
+      "log10_pronunciation_hypotheses": 47.712125471966246
+    },
+    {
+      "occurrences": 500,
+      "states": 4001,
+      "edges": 11997,
+      "log10_pronunciation_hypotheses": 238.56062735983122
+    },
+    {
+      "occurrences": 1000,
+      "states": 8001,
+      "edges": 23997,
+      "log10_pronunciation_hypotheses": 477.12125471966243
+    }
+  ],
+  "lattice_sha256": "bc88ece39571f12aa174e52f856160f0ade00e2726d8516ff6149610c5ad6f17",
+  "qualification_sha256": "7f136d461674d672226cb4b04b2127a5c3b96708cdb85f4e01e4366bbb8339e9",
+  "parent_mixture_sha256": "033eecc8f139ed09eb60ab7389fe6689145600221139a5c12567a41ddcf47898",
+  "new_acoustic_inference": false,
+  "natural_references_opened": false,
+  "gpu_used": false,
+  "production_changes": false,
+  "accelerated_implementation_qualified": false,
+  "elapsed_seconds": 0.11710259498795494
+}
