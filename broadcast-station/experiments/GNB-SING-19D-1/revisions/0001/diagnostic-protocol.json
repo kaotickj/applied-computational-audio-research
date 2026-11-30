@@ -1,0 +1,25 @@
+{
+  "experiment": "GNB-SING-19D-1",
+  "coordinator_guidance": 7276059372,
+  "worker_protocol": 7276118251,
+  "profiles": [
+    "baseline",
+    "combined_repair",
+    "constant_preservation"
+  ],
+  "context_seconds_each_side_of_baseline": 2.0,
+  "strict_target_top1": true,
+  "target_support_thresholds_fitted": false,
+  "short_duration_ms": 100,
+  "ctc_disagreement_ms": 100,
+  "fixed_anchor_error_ms": 100,
+  "sustained_reference_duration_seconds": 1,
+  "low_target_support_fraction": 0.5,
+  "reference_free_features_before_scoring": true,
+  "pitch_voicing_evidence_available": false,
+  "cpu_only_cached_diagnostic": true,
+  "new_inference": false,
+  "decoder_execution": false,
+  "predictions_changed": false,
+  "production_changes": false
+}
