@@ -1,0 +1,65 @@
+{
+  "ai_assistance": "ChatGPT",
+  "audio_accessed": false,
+  "complete": true,
+  "completed_evaluations": 570,
+  "discrepancies": [],
+  "elapsed_seconds": 0.1583797379862517,
+  "exhaustive_matches": 570,
+  "experiment": "GNB-SING-13B",
+  "gpu_used": false,
+  "limitations": [
+    "Small controlled graph fixtures.",
+    "No acoustic timing evaluation.",
+    "No native SOFA decoder parity claim.",
+    "No GPU implementation qualification.",
+    "Finite precision additions can merge previously unequal prefix scores.",
+    "Finite fixture agreement is not a general proof of floating-point path ranking."
+  ],
+  "new_inference": false,
+  "new_separation": false,
+  "numerical_checks": 895,
+  "numerical_failures": 0,
+  "production_changes": false,
+  "protected_holdouts_accessed": false,
+  "qualification_passed": true,
+  "revision": 1,
+  "summaries": {
+    "advance_preference": {
+      "enumerated_feasible_paths": 4653,
+      "evaluations": 114,
+      "exact_matches": 114,
+      "feasible": 95,
+      "impossible": 19
+    },
+    "continuous_log_edge": {
+      "enumerated_feasible_paths": 4653,
+      "evaluations": 114,
+      "exact_matches": 114,
+      "feasible": 95,
+      "impossible": 19
+    },
+    "mixed_dyadic": {
+      "enumerated_feasible_paths": 4653,
+      "evaluations": 114,
+      "exact_matches": 114,
+      "feasible": 95,
+      "impossible": 19
+    },
+    "stay_preference": {
+      "enumerated_feasible_paths": 4653,
+      "evaluations": 114,
+      "exact_matches": 114,
+      "feasible": 95,
+      "impossible": 19
+    },
+    "zero": {
+      "enumerated_feasible_paths": 4653,
+      "evaluations": 114,
+      "exact_matches": 114,
+      "feasible": 95,
+      "impossible": 19
+    }
+  },
+  "zero_weight_matches": 114
+}
