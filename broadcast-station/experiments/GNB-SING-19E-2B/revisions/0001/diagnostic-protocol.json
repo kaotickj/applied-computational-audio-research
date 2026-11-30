@@ -1,0 +1,79 @@
+{
+  "experiment": "GNB-SING-19E-2B",
+  "repair_commit": "f7c8786bc4d2b4392600a0d3b0edf1c2eb6f0811",
+  "solver_commit": "d1f9ec54a498e163486b2ff50b6d61ea3edaba96",
+  "profiles": [
+    "local_acoustic_control",
+    "combined_repair",
+    "constant_preservation",
+    "acoustic_preservation",
+    "strong_acoustic_preservation"
+  ],
+  "regions": 163,
+  "profile_windows": 815,
+  "temperature": 1.0,
+  "boundary_tolerance_ms": 100,
+  "severe_tolerance_ms": 500,
+  "sustained_reference_seconds": 1,
+  "duration_strata_ms": [
+    0,
+    100,
+    250,
+    500,
+    1000
+  ],
+  "score_tolerance": 1e-07,
+  "mass_tolerance": 1e-07,
+  "alternative_count": 5,
+  "event_type": "single occurrence joint boundary neighborhood",
+  "reference_freeze_required": true,
+  "conditional_window_mass": true,
+  "parameter_fitting": false,
+  "predictions_changed": false,
+  "new_inference": false,
+  "references": [
+    {
+      "id": "Rabiner1989",
+      "citation": "Rabiner, L. R. (1989). A tutorial on hidden Markov models and selected applications in speech recognition. Proceedings of the IEEE, 77(2), 257-286.",
+      "url": "https://doi.org/10.1109/5.18626",
+      "application": "Forward-backward and maximum-path dynamic-programming methodology.",
+      "limitation": "The present graph uses frozen acoustic and entry scores, not a newly estimated generative HMM."
+    },
+    {
+      "id": "Rousso2026",
+      "citation": "Rousso, R., Cohen, E., and Keshet, J. (2026). Fully Differentiable Neural Forced Alignment via Soft Dynamic Programming. arXiv:2606.25460.",
+      "url": "https://arxiv.org/abs/2606.25460",
+      "application": "Motivates comparing hard alignment with normalized alternative-path aggregation.",
+      "limitation": "No external model, training procedure, or source implementation is imported. Speech evidence does not establish singing performance."
+    },
+    {
+      "id": "KimLee2026",
+      "citation": "Kim, H., and Lee, K. (2026). Vocal Music under Phoneme-Conditional Analysis. arXiv:2608.30823v1.",
+      "url": "https://arxiv.org/abs/2608.30823",
+      "application": "Duration-bias findings motivate joint interval diagnostics rather than onset-only confidence.",
+      "limitation": "Inherited literature motivation from 19E-1 and coordinator comment 7278279158. No new full-text replication, threshold transfer, or independent natural validation is claimed."
+    },
+    {
+      "id": "Duan2013",
+      "citation": "Duan, Z., Fang, H., Li, B., Sim, K. C., and Wang, Y. (2013). The NUS Sung and Spoken Lyrics Corpus: A Quantitative Comparison of Singing and Speech. APSIPA ASC 2013.",
+      "url": "https://doi.org/10.1109/APSIPA.2013.6694316",
+      "application": "Corpus identity and phone annotation provenance. The existing four-recording exposed subset is reused.",
+      "limitation": "This subset is not independent validation of the complete corpus or of Goodneighbor Blues."
+    },
+    {
+      "id": "SOFA",
+      "citation": "SOFA: Singing-Oriented Forced Aligner. Upstream implementation and SOFA-combined model card.",
+      "url": "https://github.com/qiuqiao/SOFA",
+      "additional_url": "https://huggingface.co/Silasimo/SOFA-combined",
+      "application": "Provenance of inherited native acoustic emission scores captured in GNB-SING-18A.",
+      "limitation": "No model loading or training in this experiment. Acoustic scores are not calibrated physical probabilities."
+    },
+    {
+      "id": "Wav2Vec2",
+      "citation": "Meta/Facebook. wav2vec2-lv-60-espeak-cv-ft. Published phoneme-recognition model card.",
+      "url": "https://huggingface.co/facebook/wav2vec2-lv-60-espeak-cv-ft",
+      "application": "Provenance of inherited alternate CTC evidence used by the frozen dual-disagreement flag.",
+      "limitation": "No new model inference. CTC event locations are not physical phoneme boundaries."
+    }
+  ]
+}
