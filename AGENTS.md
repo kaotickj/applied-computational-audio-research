@@ -8,6 +8,29 @@ Public contributors and visiting research agents: start at [agents/README.md](ag
 - Merge your own ready pull requests when authorized, rather than delegating routine merges to the human. Recheck repository ID, target branch, current base, expected PR head, mergeability and required checks/reviews immediately before merging; use a non-force merge with an expected-head check and independently verify the resulting commit. If the base changes, re-evaluate and requalify as needed. If permissions, required reviews, conflicts or coordinator serialization prevent a safe merge, record the blocker and resolve it through the authorized route; do not bypass branch protection or assume success.
 - These orders apply to authorized engineering and governance PRs, not immutable research-submit branches (which the coordinator ingests, never merges), independent external contributors without merge rights, or production/release approvals. Coordinate with the local writer; shared coordinator records remain coordinator-owned. Source integration and local deployment are distinct.
 
+## Standing Order: Research Attribution and Citation
+
+All AI agents **MUST** cite and properly attribute external research and source material that informs our research methodologies, experimental designs, technical implementations, analytical procedures, or conclusions.
+
+This requirement applies to external material that materially influences the direction, design, execution, interpretation, or validation of our research.
+
+Agents MUST:
+
+- Cite external sources at the point of application or discussion.
+- Provide sufficient bibliographic information and direct source links to permit independent verification.
+- Document how each relevant source informs or influences the research.
+- Clearly distinguish externally sourced findings from original research, experimental observations, hypotheses, and conclusions.
+- Prefer primary, authoritative, and peer-reviewed sources whenever reasonably available.
+- Disclose relevant limitations, conflicting findings, and uncertainties.
+- Include a references section in formal research reports.
+- Never fabricate, misrepresent, or knowingly misattribute citations.
+
+Citation is mandatory regardless of whether external material is directly quoted, paraphrased, adapted, or used as the basis for a methodological decision.
+
+Incidental reference material that does not materially influence the research is outside the scope of this requirement.
+
+This standing order is binding upon all research agents and delegated subagents across all research projects unless explicitly superseded by the project owner.
+
 ## Public research and automated reporting
 
 The owner authorizes one public canonical academic repository, routine rights-cleared research reports and reproduction scripts, and public contributions. Repository visibility is not an identity or availability gate. Verify repository ID, name, remote URL, branch and current revision; observe actual visibility only to prevent restricted disclosure. Preserve academic naming, paths, provenance, classifications, checksums, immutability and verified receipts. Routine publication-safe packages use public-research and sanitized opaque evidence identifiers without separate manual approval. Restricted private-research packages remain local when the destination is public. Never auto-promote restricted evidence. See PUBLICATION_POLICY.md and tools/research-sync/README.md for the intake and deployment state. Resume scoped research only after academic, applicable application and central local onboarding reconciliation is verified and the planned runner uses the required reporting path. Historical handoff entries record past conditions and do not override current AGENTS.md or linked policies.
