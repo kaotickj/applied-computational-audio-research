@@ -1,0 +1,79 @@
+{
+  "experiment": "GNB-SING-19D-2",
+  "parent": "874b9d1b3781efc3aefb0620a46fadda03bc6840",
+  "coordinator_guidance": [
+    7276467740,
+    7276494034,
+    7276791741,
+    7277078898
+  ],
+  "profiles": [
+    "baseline",
+    "combined_repair",
+    "constant_preservation"
+  ],
+  "feature_context": "Complete native recording",
+  "rank": "1 + number of strictly greater class logits",
+  "strict_top1": "Target logit greater than every other class",
+  "target_margin": "Target logit minus largest other class logit",
+  "silence_margin": "Target logit minus silence logit",
+  "joint_tolerance_ms": 100,
+  "severe_tolerance_ms": 500,
+  "duration_loss_ms": 100,
+  "sustained_reference_seconds": 1,
+  "weak_support_fraction": 0.5,
+  "coherent_displacement": "Consecutive distinct-label occurrences with both endpoint residuals exceeding 100ms in the same direction",
+  "isolated_duration_loss": "Duration residual below -100ms and both eligible immediate neighbors jointly successful",
+  "reference_free_features_before_scoring": true,
+  "parameter_fitting": false,
+  "pitch_voicing_available": false,
+  "new_inference": false,
+  "decoder_execution": false,
+  "predictions_changed": false,
+  "production_changes": false,
+  "references": [
+    {
+      "id": "Duan2013",
+      "citation": "Duan, Z., Fang, H., Li, B., Sim, K. C., and Wang, Y. (2013). The NUS Sung and Spoken Lyrics Corpus: A Quantitative Comparison of Singing and Speech. APSIPA ASC 2013.",
+      "url": "https://doi.org/10.1109/APSIPA.2013.6694316",
+      "application": "Corpus identity and phone annotation provenance. The existing four-recording exposed subset is reused.",
+      "limitation": "This subset is not independent validation of the complete corpus or of Goodneighbor Blues."
+    },
+    {
+      "id": "ChangLee2017",
+      "citation": "Chang, S., and Lee, K. (2017). Lyrics-to-Audio Alignment by Unsupervised Discovery of Repetitive Patterns in Vowel Acoustics. IEEE Access.",
+      "url": "https://doi.org/10.1109/ACCESS.2017.2738558",
+      "application": "Repeated vowel acoustics motivate separating phoneme-class evidence from occurrence identity.",
+      "limitation": "Canonical time warping is not implemented here. Shared-label support cannot identify a unique occurrence."
+    },
+    {
+      "id": "Huang2022",
+      "citation": "Huang, J., Benetos, E., and Ewert, S. (2022). Improving Lyrics Alignment through Joint Pitch Detection. ICASSP 2022.",
+      "url": "https://arxiv.org/abs/2202.01646",
+      "application": "Motivates investigating alignment errors at more than one temporal scale.",
+      "limitation": "No pitch detection, line-boundary model, multitask training or new inference is performed."
+    },
+    {
+      "id": "Chu2026",
+      "citation": "Chu, W., et al. (2026). FA-Bench: A Benchmark for Phone- and Word-Level Timestamp Accuracy in Forced Alignment and ASR on Clean and Noisy Speech. arXiv:2609.32396v2.",
+      "url": "https://arxiv.org/abs/2609.32396v2",
+      "application": "Supports separate evaluation of known-text alignment and recognized-transcript timing.",
+      "limitation": "Speech benchmark preprint. Its benchmark results and calibration properties are not transferred to singing."
+    },
+    {
+      "id": "SOFA",
+      "citation": "SOFA: Singing-Oriented Forced Aligner. Upstream implementation and SOFA-combined model card.",
+      "url": "https://github.com/qiuqiao/SOFA",
+      "additional_url": "https://huggingface.co/Silasimo/SOFA-combined",
+      "application": "Provenance of inherited native acoustic emission scores captured in GNB-SING-18A.",
+      "limitation": "No model loading or training in this experiment. Acoustic scores are not calibrated physical probabilities."
+    },
+    {
+      "id": "Wav2Vec2",
+      "citation": "Meta/Facebook. wav2vec2-lv-60-espeak-cv-ft. Published phoneme-recognition model card.",
+      "url": "https://huggingface.co/facebook/wav2vec2-lv-60-espeak-cv-ft",
+      "application": "Provenance of inherited alternate CTC evidence used by the frozen dual-disagreement flag.",
+      "limitation": "No new model inference. CTC event locations are not physical phoneme boundaries."
+    }
+  ]
+}
