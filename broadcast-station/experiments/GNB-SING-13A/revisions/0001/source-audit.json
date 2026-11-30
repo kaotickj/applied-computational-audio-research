@@ -1,0 +1,22 @@
+{
+  "ctc_blank_is_acoustic_silence": false,
+  "ctc_zero_class": "CTC_blank",
+  "edge_semantics": "Transition evidence, not occupancy evidence",
+  "frame_zero_class": "acoustic_SP",
+  "native_decoder_parity_claimed": false,
+  "semantic_markers_verified": [
+    "edge_head",
+    "frame_head",
+    "ctc_head",
+    "edge_rescaling",
+    "stay_score",
+    "transition_score",
+    "ctc_greedy"
+  ],
+  "source_hashes": {
+    "modules/loss/GHMLoss.py": "7f541dea4123b1c2ff5275b9ae8f00ec07936f39d0f3fb8f0b3c9753dc4a2000",
+    "modules/task/forced_alignment.py": "70be01ec99aa99cc080efd4aa3c134be0ccff85b743705e531db03006f433644"
+  },
+  "source_identity_verified": true,
+  "upstream_commit": "9549c6a86d16019c817eefe4bb8183405da524cc"
+}
