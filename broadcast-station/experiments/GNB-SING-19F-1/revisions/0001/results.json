@@ -1,0 +1,1984 @@
+{
+  "experiment": "GNB-SING-19F-1",
+  "revision": 1,
+  "complete": true,
+  "diagnostic_only": true,
+  "benchmark_class": "Previously exposed natural development corpus",
+  "research_only_corpus": true,
+  "gpu_used": false,
+  "natural_audio_read": false,
+  "new_acoustic_inference": false,
+  "predictions_changed": false,
+  "parameter_fitting": false,
+  "score_fusion": false,
+  "production_changes": false,
+  "references": [
+    {
+      "id": "Duan2013",
+      "citation": "Duan, Z., Fang, H., Li, B., Sim, K. C., and Wang, Y. (2013). The NUS Sung and Spoken Lyrics Corpus: A Quantitative Comparison of Singing and Speech. APSIPA ASC 2013.",
+      "url": "https://doi.org/10.1109/APSIPA.2013.6694316",
+      "application": "Identity of the previously acquired singing corpus and its phoneme annotation provenance.",
+      "limitation": "Four previously exposed development recordings; not independent validation of singing or blind lyrics."
+    },
+    {
+      "id": "SOFA",
+      "citation": "SOFA: Singing-Oriented Forced Aligner. Upstream repository and SOFA-combined model card.",
+      "url": "https://github.com/qiuqiao/SOFA",
+      "additional_url": "https://huggingface.co/Silasimo/SOFA-combined",
+      "application": "Provenance of the existing native acoustic emission evidence captured in GNB-SING-18A.",
+      "limitation": "The exact previously captured arrays are reused. No model reloading, training or new inference. Native scores are not calibrated physical probabilities."
+    },
+    {
+      "id": "Wav2Vec2",
+      "citation": "Meta/Facebook. wav2vec2-lv-60-espeak-cv-ft. Published phoneme-recognition model card.",
+      "url": "https://huggingface.co/facebook/wav2vec2-lv-60-espeak-cv-ft",
+      "application": "Independent model architecture and cached alternate CTC acoustic evidence.",
+      "limitation": "Speech phoneme recognition evidence is not a validated singing occupancy model. CTC blank is not physical silence; transition medians are not calibrated physical boundary estimates."
+    }
+  ],
+  "ai_assistance": "ChatGPT",
+  "recordings": 4,
+  "scored_occurrences": 1846,
+  "scored_vowels": 782,
+  "native_frames": {
+    "sofa": 190029,
+    "alternate": 27576
+  },
+  "matched_capture_frames": 27576,
+  "key_cohorts": {
+    "all_lexical": {
+      "occurrences": 1846,
+      "original_hard_joint_successes": 1640,
+      "original_hard_severe_failures": 45,
+      "native": {
+        "sofa": {
+          "covered_occurrences": 1846,
+          "frames": 149563,
+          "strict_mapped_top1": 80404,
+          "strict_mapped_top1_percent": 53.75928538475425,
+          "strict_full_vocabulary_support": 73030,
+          "strict_full_vocabulary_support_percent": 48.82892159157011,
+          "structural_argmax": 7,
+          "structural_argmax_percent": 0.004680301946336995,
+          "occurrence_top1_percent": {
+            "count": 1846,
+            "mean": 56.42395968180319,
+            "median": 70.75911208550288,
+            "p05": 0.0,
+            "p95": 100.0,
+            "minimum": 0.0,
+            "maximum": 100.0
+          },
+          "occurrence_mean_rank": {
+            "count": 1846,
+            "mean": 2.7109561984910746,
+            "median": 1.6044608472400514,
+            "p05": 1.0,
+            "p95": 7.900691699604742,
+            "minimum": 1.0,
+            "maximum": 30.818181818181817
+          },
+          "occurrence_mean_within_model_margin": {
+            "count": 1846,
+            "mean": 0.1194765933094106,
+            "median": 0.21468093421148216,
+            "p05": -1.6061218742444476,
+            "p95": 1.4776870281306875,
+            "minimum": -2.4431147634983064,
+            "maximum": 2.077850077958668
+          }
+        },
+        "alternate": {
+          "covered_occurrences": 1845,
+          "frames": 21702,
+          "strict_mapped_top1": 6697,
+          "strict_mapped_top1_percent": 30.85890701317851,
+          "strict_full_vocabulary_support": 1518,
+          "strict_full_vocabulary_support_percent": 6.994747027923694,
+          "structural_argmax": 19588,
+          "structural_argmax_percent": 90.25896230762142,
+          "occurrence_top1_percent": {
+            "count": 1845,
+            "mean": 45.113320505136755,
+            "median": 42.857142857142854,
+            "p05": 0.0,
+            "p95": 100.0,
+            "minimum": 0.0,
+            "maximum": 100.0
+          },
+          "occurrence_mean_rank": {
+            "count": 1845,
+            "mean": 5.183788233339835,
+            "median": 2.8461538461538463,
+            "p05": 1.0,
+            "p95": 17.379710144927532,
+            "minimum": 1.0,
+            "maximum": 34.5
+          },
+          "occurrence_mean_within_model_margin": {
+            "count": 1845,
+            "mean": -0.28550768261725007,
+            "median": -0.3649444111755916,
+            "p05": -4.933448889520433,
+            "p95": 4.841517755720351,
+            "minimum": -9.465451666287013,
+            "maximum": 7.75438866019249
+          }
+        }
+      },
+      "matched": {
+        "frames": 21702,
+        "both_correct": 4812,
+        "sofa_only": 6870,
+        "alternate_only": 1885,
+        "neither_correct": 8135,
+        "nearest_sofa_center_outside_interval": 63,
+        "covered_occurrences": 1845,
+        "uncovered_occurrences": 1,
+        "occurrences_alternate_higher_support": 564,
+        "occurrences_sofa_higher_support": 848,
+        "occurrences_equal_support": 433,
+        "models": {
+          "sofa": {
+            "covered_occurrences": 1845,
+            "frames": 21702,
+            "strict_mapped_top1": 11682,
+            "strict_mapped_top1_percent": 53.829140171412774,
+            "strict_full_vocabulary_support": 10628,
+            "strict_full_vocabulary_support_percent": 48.972444935950605,
+            "structural_argmax": 0,
+            "structural_argmax_percent": 0.0,
+            "occurrence_top1_percent": {
+              "count": 1845,
+              "mean": 56.48004694227055,
+              "median": 70.0,
+              "p05": 0.0,
+              "p95": 100.0,
+              "minimum": 0.0,
+              "maximum": 100.0
+            },
+            "occurrence_mean_rank": {
+              "count": 1845,
+              "mean": 2.6890559034907424,
+              "median": 1.625,
+              "p05": 1.0,
+              "p95": 7.666666666666667,
+              "minimum": 1.0,
+              "maximum": 31.666666666666668
+            },
+            "occurrence_mean_within_model_margin": {
+              "count": 1845,
+              "mean": 0.1204393053969163,
+              "median": 0.2149847415941102,
+              "p05": -1.6152945589806353,
+              "p95": 1.5021695701574735,
+              "minimum": -2.8043231442570686,
+              "maximum": 2.7697924375534058
+            }
+          },
+          "alternate": {
+            "covered_occurrences": 1845,
+            "frames": 21702,
+            "strict_mapped_top1": 6697,
+            "strict_mapped_top1_percent": 30.85890701317851,
+            "strict_full_vocabulary_support": 1518,
+            "strict_full_vocabulary_support_percent": 6.994747027923694,
+            "structural_argmax": 19588,
+            "structural_argmax_percent": 90.25896230762142,
+            "occurrence_top1_percent": {
+              "count": 1845,
+              "mean": 45.113320505136755,
+              "median": 42.857142857142854,
+              "p05": 0.0,
+              "p95": 100.0,
+              "minimum": 0.0,
+              "maximum": 100.0
+            },
+            "occurrence_mean_rank": {
+              "count": 1845,
+              "mean": 5.183788233339835,
+              "median": 2.8461538461538463,
+              "p05": 1.0,
+              "p95": 17.379710144927532,
+              "minimum": 1.0,
+              "maximum": 34.5
+            },
+            "occurrence_mean_within_model_margin": {
+              "count": 1845,
+              "mean": -0.28550768261725007,
+              "median": -0.3649444111755916,
+              "p05": -4.933448889520433,
+              "p95": 4.841517755720351,
+              "minimum": -9.465451666287013,
+              "maximum": 7.75438866019249
+            }
+          }
+        }
+      },
+      "ctc_boundary_proxy": {
+        "sofa": {
+          "occurrences": 1846,
+          "joint_within_100ms": 740,
+          "severe": 154,
+          "joint_proxy_success_where_hard_failed": 48,
+          "joint_proxy_failure_where_hard_succeeded": 948,
+          "signed_entry_ms": {
+            "count": 1846,
+            "mean": 64.7597302791126,
+            "median": 37.776740362813754,
+            "p05": -28.86169331065158,
+            "p95": 187.4248321995484,
+            "minimum": -654.0390249433087,
+            "maximum": 3875.6749750566896
+          },
+          "signed_exit_ms": {
+            "count": 1846,
+            "mean": -167.49137452308264,
+            "median": -59.08344897959239,
+            "p05": -745.8839387755098,
+            "p95": 5.311841836737274,
+            "minimum": -2663.072836734692,
+            "maximum": 1593.6272244898078
+          },
+          "signed_duration_ms": {
+            "count": 1846,
+            "mean": -232.25110480219524,
+            "median": -142.50850566892836,
+            "p05": -855.8632556689503,
+            "p95": -38.12050566893621,
+            "minimum": -3857.245505668935,
+            "maximum": -10.810505668942483
+          },
+          "absolute_entry_ms": {
+            "count": 1846,
+            "mean": 74.7450794191292,
+            "median": 42.0693015873006,
+            "p05": 5.345910997732517,
+            "p95": 194.97058730159722,
+            "minimum": 0.20466893424497812,
+            "maximum": 3875.6749750566896
+          },
+          "absolute_exit_ms": {
+            "count": 1846,
+            "mean": 177.80036481649174,
+            "median": 60.80436734693784,
+            "p05": 3.5053673469462865,
+            "p95": 821.9059591836668,
+            "minimum": 0.031469387753446654,
+            "maximum": 2663.072836734692
+          }
+        },
+        "alternate": {
+          "occurrences": 1846,
+          "joint_within_100ms": 1042,
+          "severe": 127,
+          "joint_proxy_success_where_hard_failed": 72,
+          "joint_proxy_failure_where_hard_succeeded": 670,
+          "signed_entry_ms": {
+            "count": 1846,
+            "mean": 47.04687784398751,
+            "median": 49.738749999995946,
+            "p05": -12.752499999971523,
+            "p95": 126.89275000000144,
+            "minimum": -1797.6122500000001,
+            "maximum": 1031.7757500000084
+          },
+          "signed_exit_ms": {
+            "count": 1846,
+            "mean": -163.3179888949074,
+            "median": -62.32824999999309,
+            "p05": -873.662749999994,
+            "p95": 14.018749999996416,
+            "minimum": -3792.775250000005,
+            "maximum": 143.69375000000062
+          },
+          "signed_duration_ms": {
+            "count": 1846,
+            "mean": -210.36486673889488,
+            "median": -120.25099999999878,
+            "p05": -818.3162499999845,
+            "p95": -16.855749999999503,
+            "minimum": -3840.1479999999992,
+            "maximum": 49.459999999982074
+          },
+          "absolute_entry_ms": {
+            "count": 1846,
+            "mean": 59.82758179848386,
+            "median": 50.81625000000578,
+            "p05": 7.195749999997503,
+            "p95": 131.30574999999567,
+            "minimum": 0.0917499999957272,
+            "maximum": 1797.6122500000001
+          },
+          "absolute_exit_ms": {
+            "count": 1846,
+            "mean": 167.43034723726947,
+            "median": 62.9047500000004,
+            "p05": 4.017624999992364,
+            "p95": 873.662749999994,
+            "minimum": 0.07525000000185855,
+            "maximum": 3792.775250000005
+          }
+        }
+      }
+    },
+    "all_vowels": {
+      "occurrences": 782,
+      "original_hard_joint_successes": 667,
+      "original_hard_severe_failures": 26,
+      "native": {
+        "sofa": {
+          "covered_occurrences": 782,
+          "frames": 105425,
+          "strict_mapped_top1": 51990,
+          "strict_mapped_top1_percent": 49.314678681527155,
+          "strict_full_vocabulary_support": 44871,
+          "strict_full_vocabulary_support_percent": 42.5620109082286,
+          "structural_argmax": 2,
+          "structural_argmax_percent": 0.001897083234526915,
+          "occurrence_top1_percent": {
+            "count": 782,
+            "mean": 49.67680211380355,
+            "median": 58.30801743494915,
+            "p05": 0.0,
+            "p95": 100.0,
+            "minimum": 0.0,
+            "maximum": 100.0
+          },
+          "occurrence_mean_rank": {
+            "count": 782,
+            "mean": 2.6520646251271818,
+            "median": 1.7025016903313048,
+            "p05": 1.0,
+            "p95": 7.145495495495485,
+            "minimum": 1.0,
+            "maximum": 24.427272727272726
+          },
+          "occurrence_mean_within_model_margin": {
+            "count": 782,
+            "mean": -0.07201653537701964,
+            "median": 0.020275362433932922,
+            "p05": -1.651514257117153,
+            "p95": 1.2934302235186086,
+            "minimum": -2.1393831574491093,
+            "maximum": 2.0558965132754836
+          }
+        },
+        "alternate": {
+          "covered_occurrences": 782,
+          "frames": 15278,
+          "strict_mapped_top1": 2425,
+          "strict_mapped_top1_percent": 15.872496400052363,
+          "strict_full_vocabulary_support": 377,
+          "strict_full_vocabulary_support_percent": 2.4676004712658726,
+          "structural_argmax": 14595,
+          "structural_argmax_percent": 95.52951957062443,
+          "occurrence_top1_percent": {
+            "count": 782,
+            "mean": 15.750272343908193,
+            "median": 6.25,
+            "p05": 0.0,
+            "p95": 74.95370370370364,
+            "minimum": 0.0,
+            "maximum": 100.0
+          },
+          "occurrence_mean_rank": {
+            "count": 782,
+            "mean": 8.559747244821896,
+            "median": 6.271889400921658,
+            "p05": 1.4219165085388996,
+            "p95": 22.433806818181814,
+            "minimum": 1.0,
+            "maximum": 34.5
+          },
+          "occurrence_mean_within_model_margin": {
+            "count": 782,
+            "mean": -2.4569107405187167,
+            "median": -2.4758482154365336,
+            "p05": -5.756131690960716,
+            "p95": 0.6586887476699685,
+            "minimum": -8.821087869730862,
+            "maximum": 3.3220251202583313
+          }
+        }
+      },
+      "matched": {
+        "frames": 15278,
+        "both_correct": 1721,
+        "sofa_only": 5830,
+        "alternate_only": 704,
+        "neither_correct": 7023,
+        "nearest_sofa_center_outside_interval": 23,
+        "covered_occurrences": 782,
+        "uncovered_occurrences": 0,
+        "occurrences_alternate_higher_support": 151,
+        "occurrences_sofa_higher_support": 490,
+        "occurrences_equal_support": 141,
+        "models": {
+          "sofa": {
+            "covered_occurrences": 782,
+            "frames": 15278,
+            "strict_mapped_top1": 7551,
+            "strict_mapped_top1_percent": 49.42400837805995,
+            "strict_full_vocabulary_support": 6538,
+            "strict_full_vocabulary_support_percent": 42.79355936640921,
+            "structural_argmax": 0,
+            "structural_argmax_percent": 0.0,
+            "occurrence_top1_percent": {
+              "count": 782,
+              "mean": 50.00503697357079,
+              "median": 59.27518427518427,
+              "p05": 0.0,
+              "p95": 100.0,
+              "minimum": 0.0,
+              "maximum": 100.0
+            },
+            "occurrence_mean_rank": {
+              "count": 782,
+              "mean": 2.637297910577091,
+              "median": 1.7272727272727273,
+              "p05": 1.0,
+              "p95": 7.189999999999986,
+              "minimum": 1.0,
+              "maximum": 24.291666666666668
+            },
+            "occurrence_mean_within_model_margin": {
+              "count": 782,
+              "mean": -0.07057465844884807,
+              "median": 0.009534048424525696,
+              "p05": -1.6530122870318993,
+              "p95": 1.31910553317771,
+              "minimum": -2.8043231442570686,
+              "maximum": 2.054886959054891
+            }
+          },
+          "alternate": {
+            "covered_occurrences": 782,
+            "frames": 15278,
+            "strict_mapped_top1": 2425,
+            "strict_mapped_top1_percent": 15.872496400052363,
+            "strict_full_vocabulary_support": 377,
+            "strict_full_vocabulary_support_percent": 2.4676004712658726,
+            "structural_argmax": 14595,
+            "structural_argmax_percent": 95.52951957062443,
+            "occurrence_top1_percent": {
+              "count": 782,
+              "mean": 15.750272343908193,
+              "median": 6.25,
+              "p05": 0.0,
+              "p95": 74.95370370370364,
+              "minimum": 0.0,
+              "maximum": 100.0
+            },
+            "occurrence_mean_rank": {
+              "count": 782,
+              "mean": 8.559747244821896,
+              "median": 6.271889400921658,
+              "p05": 1.4219165085388996,
+              "p95": 22.433806818181814,
+              "minimum": 1.0,
+              "maximum": 34.5
+            },
+            "occurrence_mean_within_model_margin": {
+              "count": 782,
+              "mean": -2.4569107405187167,
+              "median": -2.4758482154365336,
+              "p05": -5.756131690960716,
+              "p95": 0.6586887476699685,
+              "minimum": -8.821087869730862,
+              "maximum": 3.3220251202583313
+            }
+          }
+        }
+      },
+      "ctc_boundary_proxy": {
+        "sofa": {
+          "occurrences": 782,
+          "joint_within_100ms": 85,
+          "severe": 145,
+          "joint_proxy_success_where_hard_failed": 5,
+          "joint_proxy_failure_where_hard_succeeded": 587,
+          "signed_entry_ms": {
+            "count": 782,
+            "mean": 28.65897681391616,
+            "median": 16.33221995464673,
+            "p05": -44.79174841269326,
+            "p95": 64.4145438775535,
+            "minimum": -469.8088911564611,
+            "maximum": 3875.6749750566896
+          },
+          "signed_exit_ms": {
+            "count": 782,
+            "mean": -359.69836133583647,
+            "median": -221.18385714285972,
+            "p05": -1364.385138775508,
+            "p95": -60.42539285714211,
+            "minimum": -2663.072836734692,
+            "maximum": 634.5941428571429
+          },
+          "signed_duration_ms": {
+            "count": 782,
+            "mean": -388.3573381497526,
+            "median": -244.48850566893654,
+            "p05": -1383.7140056689325,
+            "p95": -75.71380566893009,
+            "minimum": -3857.245505668935,
+            "maximum": -31.118505668928265
+          },
+          "absolute_entry_ms": {
+            "count": 782,
+            "mean": 44.86645205908568,
+            "median": 21.962036281180985,
+            "p05": 2.84456836735032,
+            "p95": 99.65806893423078,
+            "minimum": 0.20466893424497812,
+            "maximum": 3875.6749750566896
+          },
+          "absolute_exit_ms": {
+            "count": 782,
+            "mean": 364.5317715868935,
+            "median": 223.20652040815503,
+            "p05": 63.01512142856289,
+            "p95": 1364.3851387755076,
+            "minimum": 2.7500816326551103,
+            "maximum": 2663.072836734692
+          }
+        },
+        "alternate": {
+          "occurrences": 782,
+          "joint_within_100ms": 191,
+          "severe": 125,
+          "joint_proxy_success_where_hard_failed": 18,
+          "joint_proxy_failure_where_hard_succeeded": 494,
+          "signed_entry_ms": {
+            "count": 782,
+            "mean": 31.70146355498765,
+            "median": 43.66124999999954,
+            "p05": -27.95590000000381,
+            "p95": 84.9586500000022,
+            "minimum": -1797.6122500000001,
+            "maximum": 1031.7757500000084
+          },
+          "signed_exit_ms": {
+            "count": 782,
+            "mean": -337.0519750639382,
+            "median": -189.31225000000396,
+            "p05": -1323.8440500000008,
+            "p95": -38.99360000000063,
+            "minimum": -3792.775250000005,
+            "maximum": 116.68174999999792
+          },
+          "signed_duration_ms": {
+            "count": 782,
+            "mean": -368.7534386189258,
+            "median": -226.02850000000174,
+            "p05": -1364.2526999999993,
+            "p95": -58.21680000000045,
+            "minimum": -3840.1479999999992,
+            "maximum": 49.459999999982074
+          },
+          "absolute_entry_ms": {
+            "count": 782,
+            "mean": 55.524804987212846,
+            "median": 46.12274999999855,
+            "p05": 6.317924999997615,
+            "p95": 92.92447500000551,
+            "minimum": 0.14924999999976762,
+            "maximum": 1797.6122500000001
+          },
+          "absolute_exit_ms": {
+            "count": 782,
+            "mean": 338.1419488491044,
+            "median": 189.31225000000396,
+            "p05": 44.161375000004746,
+            "p95": 1323.8440500000004,
+            "minimum": 0.07724999997549276,
+            "maximum": 3792.775250000005
+          }
+        }
+      }
+    },
+    "sustained_severe": {
+      "occurrences": 12,
+      "original_hard_joint_successes": 0,
+      "original_hard_severe_failures": 12,
+      "native": {
+        "sofa": {
+          "covered_occurrences": 12,
+          "frames": 6489,
+          "strict_mapped_top1": 1142,
+          "strict_mapped_top1_percent": 17.59901371551857,
+          "strict_full_vocabulary_support": 1125,
+          "strict_full_vocabulary_support_percent": 17.337031900138697,
+          "structural_argmax": 0,
+          "structural_argmax_percent": 0.0,
+          "occurrence_top1_percent": {
+            "count": 12,
+            "mean": 21.660063252005084,
+            "median": 0.8584254381434424,
+            "p05": 0.0,
+            "p95": 98.93055555555556,
+            "minimum": 0.0,
+            "maximum": 100.0
+          },
+          "occurrence_mean_rank": {
+            "count": 12,
+            "mean": 5.0375244391116825,
+            "median": 3.2570168494854688,
+            "p05": 1.0106944444444443,
+            "p95": 13.572278118798172,
+            "minimum": 1.0,
+            "maximum": 13.65943600867679
+          },
+          "occurrence_mean_within_model_margin": {
+            "count": 12,
+            "mean": -0.7523637573313486,
+            "median": -0.7604502293352813,
+            "p05": -1.6263030916093788,
+            "p95": 0.5134155488807823,
+            "minimum": -1.6457328632839512,
+            "maximum": 0.7662192563427256
+          }
+        },
+        "alternate": {
+          "covered_occurrences": 12,
+          "frames": 939,
+          "strict_mapped_top1": 72,
+          "strict_mapped_top1_percent": 7.667731629392971,
+          "strict_full_vocabulary_support": 4,
+          "strict_full_vocabulary_support_percent": 0.42598509052183176,
+          "structural_argmax": 920,
+          "structural_argmax_percent": 97.9765708200213,
+          "occurrence_top1_percent": {
+            "count": 12,
+            "mean": 7.730483092989446,
+            "median": 0.0,
+            "p05": 0.0,
+            "p95": 35.951238390092875,
+            "minimum": 0.0,
+            "maximum": 36.470588235294116
+          },
+          "occurrence_mean_rank": {
+            "count": 12,
+            "mean": 12.010759320927951,
+            "median": 12.768605602126355,
+            "p05": 2.022097523219814,
+            "p95": 28.398106591865357,
+            "minimum": 1.6470588235294117,
+            "maximum": 28.608695652173914
+          },
+          "occurrence_mean_within_model_margin": {
+            "count": 12,
+            "mean": -3.30284710262961,
+            "median": -3.6349087998964844,
+            "p05": -7.072282220981493,
+            "p95": -0.34124001463846365,
+            "minimum": -7.21385649892111,
+            "maximum": -0.17703412946532754
+          }
+        }
+      },
+      "matched": {
+        "frames": 939,
+        "both_correct": 21,
+        "sofa_only": 145,
+        "alternate_only": 51,
+        "neither_correct": 722,
+        "nearest_sofa_center_outside_interval": 0,
+        "covered_occurrences": 12,
+        "uncovered_occurrences": 0,
+        "occurrences_alternate_higher_support": 1,
+        "occurrences_sofa_higher_support": 4,
+        "occurrences_equal_support": 7,
+        "models": {
+          "sofa": {
+            "covered_occurrences": 12,
+            "frames": 939,
+            "strict_mapped_top1": 166,
+            "strict_mapped_top1_percent": 17.678381256656017,
+            "strict_full_vocabulary_support": 165,
+            "strict_full_vocabulary_support_percent": 17.57188498402556,
+            "structural_argmax": 0,
+            "structural_argmax_percent": 0.0,
+            "occurrence_top1_percent": {
+              "count": 12,
+              "mean": 21.823811617264266,
+              "median": 0.373134328358209,
+              "p05": 0.0,
+              "p95": 98.9423076923077,
+              "minimum": 0.0,
+              "maximum": 100.0
+            },
+            "occurrence_mean_rank": {
+              "count": 12,
+              "mean": 5.022386349556469,
+              "median": 3.2476635514018692,
+              "p05": 1.010576923076923,
+              "p95": 13.49228855721393,
+              "minimum": 1.0,
+              "maximum": 13.686567164179104
+            },
+            "occurrence_mean_within_model_margin": {
+              "count": 12,
+              "mean": -0.7517288735194482,
+              "median": -0.7582923160994822,
+              "p05": -1.6364124084304097,
+              "p95": 0.5154990892570749,
+              "minimum": -1.653307510479804,
+              "maximum": 0.7687227874994278
+            }
+          },
+          "alternate": {
+            "covered_occurrences": 12,
+            "frames": 939,
+            "strict_mapped_top1": 72,
+            "strict_mapped_top1_percent": 7.667731629392971,
+            "strict_full_vocabulary_support": 4,
+            "strict_full_vocabulary_support_percent": 0.42598509052183176,
+            "structural_argmax": 920,
+            "structural_argmax_percent": 97.9765708200213,
+            "occurrence_top1_percent": {
+              "count": 12,
+              "mean": 7.730483092989446,
+              "median": 0.0,
+              "p05": 0.0,
+              "p95": 35.951238390092875,
+              "minimum": 0.0,
+              "maximum": 36.470588235294116
+            },
+            "occurrence_mean_rank": {
+              "count": 12,
+              "mean": 12.010759320927951,
+              "median": 12.768605602126355,
+              "p05": 2.022097523219814,
+              "p95": 28.398106591865357,
+              "minimum": 1.6470588235294117,
+              "maximum": 28.608695652173914
+            },
+            "occurrence_mean_within_model_margin": {
+              "count": 12,
+              "mean": -3.30284710262961,
+              "median": -3.6349087998964844,
+              "p05": -7.072282220981493,
+              "p95": -0.34124001463846365,
+              "minimum": -7.21385649892111,
+              "maximum": -0.17703412946532754
+            }
+          }
+        }
+      },
+      "ctc_boundary_proxy": {
+        "sofa": {
+          "occurrences": 12,
+          "joint_within_100ms": 0,
+          "severe": 12,
+          "joint_proxy_success_where_hard_failed": 0,
+          "joint_proxy_failure_where_hard_succeeded": 0,
+          "signed_entry_ms": {
+            "count": 12,
+            "mean": -24.790561413455148,
+            "median": 13.4409138321967,
+            "p05": -223.5985912698414,
+            "p95": 32.124605668931316,
+            "minimum": -469.8088911564611,
+            "maximum": 32.33340362811887
+          },
+          "signed_exit_ms": {
+            "count": 12,
+            "mean": -1591.1429837490562,
+            "median": -1450.7491020408247,
+            "p05": -2371.4987551020395,
+            "p95": -1146.562868367346,
+            "minimum": -2663.072836734692,
+            "maximum": -1035.294714285712
+          },
+          "signed_duration_ms": {
+            "count": 12,
+            "mean": -1566.3524223356007,
+            "median": -1425.698505668934,
+            "p05": -2383.4357056689296,
+            "p95": -1150.9176056689384,
+            "minimum": -2674.097505668932,
+            "maximum": -1042.8305056689453
+          },
+          "absolute_entry_ms": {
+            "count": 12,
+            "mean": 57.20322052154106,
+            "median": 24.31671428571569,
+            "p05": 4.933110770981841,
+            "p95": 229.19737301587256,
+            "minimum": 1.752056689340975,
+            "maximum": 469.8088911564611
+          },
+          "absolute_exit_ms": {
+            "count": 12,
+            "mean": 1591.1429837490562,
+            "median": 1450.7491020408247,
+            "p05": 1146.562868367346,
+            "p95": 2371.4987551020395,
+            "minimum": 1035.294714285712,
+            "maximum": 2663.072836734692
+          }
+        },
+        "alternate": {
+          "occurrences": 12,
+          "joint_within_100ms": 0,
+          "severe": 11,
+          "joint_proxy_success_where_hard_failed": 0,
+          "joint_proxy_failure_where_hard_succeeded": 0,
+          "signed_entry_ms": {
+            "count": 12,
+            "mean": -90.43216666666831,
+            "median": 68.44974999999565,
+            "p05": -810.8600000000008,
+            "p95": 81.7798499999995,
+            "minimum": -1797.6122500000001,
+            "maximum": 84.97975000000224
+          },
+          "signed_exit_ms": {
+            "count": 12,
+            "mean": -1548.020416666669,
+            "median": -1382.971249999997,
+            "p05": -2837.8093500000077,
+            "p95": -630.5880000000022,
+            "minimum": -3139.45025000001,
+            "maximum": -217.53524999999917
+          },
+          "signed_duration_ms": {
+            "count": 12,
+            "mean": -1457.588250000001,
+            "median": -1404.9154999999996,
+            "p05": -2366.3382000000006,
+            "p95": -696.4891500000015,
+            "minimum": -2657.0000000000036,
+            "maximum": -294.07999999999925
+          },
+          "absolute_entry_ms": {
+            "count": 12,
+            "mean": 209.756083333332,
+            "median": 73.18574999999683,
+            "p05": 33.03877499999999,
+            "p95": 855.6643750000001,
+            "minimum": 3.5172500000015816,
+            "maximum": 1797.6122500000001
+          },
+          "absolute_exit_ms": {
+            "count": 12,
+            "mean": 1548.020416666669,
+            "median": 1382.971249999997,
+            "p05": 630.5880000000018,
+            "p95": 2837.8093500000073,
+            "minimum": 217.53524999999917,
+            "maximum": 3139.45025000001
+          }
+        }
+      }
+    },
+    "sustained_successful": {
+      "occurrences": 59,
+      "original_hard_joint_successes": 59,
+      "original_hard_severe_failures": 0,
+      "native": {
+        "sofa": {
+          "covered_occurrences": 59,
+          "frames": 29214,
+          "strict_mapped_top1": 16432,
+          "strict_mapped_top1_percent": 56.247004860683234,
+          "strict_full_vocabulary_support": 12276,
+          "strict_full_vocabulary_support_percent": 42.020948860135555,
+          "structural_argmax": 2,
+          "structural_argmax_percent": 0.006846032724036421,
+          "occurrence_top1_percent": {
+            "count": 59,
+            "mean": 55.87781188075105,
+            "median": 76.18147448015122,
+            "p05": 0.0,
+            "p95": 99.10261315376668,
+            "minimum": 0.0,
+            "maximum": 99.7872340425532
+          },
+          "occurrence_mean_rank": {
+            "count": 59,
+            "mean": 2.190522935155473,
+            "median": 1.5052473763118441,
+            "p05": 1.0106123411855896,
+            "p95": 5.881971590115871,
+            "minimum": 1.0021276595744681,
+            "maximum": 9.351456310679612
+          },
+          "occurrence_mean_within_model_margin": {
+            "count": 59,
+            "mean": 0.16347368962146136,
+            "median": 0.36812708186616583,
+            "p05": -1.444458562218983,
+            "p95": 1.2876910709357958,
+            "minimum": -1.8437850213183564,
+            "maximum": 1.4440806546721077
+          }
+        },
+        "alternate": {
+          "covered_occurrences": 59,
+          "frames": 4237,
+          "strict_mapped_top1": 888,
+          "strict_mapped_top1_percent": 20.95822515931083,
+          "strict_full_vocabulary_support": 26,
+          "strict_full_vocabulary_support_percent": 0.6136417276374794,
+          "structural_argmax": 4167,
+          "structural_argmax_percent": 98.34788765636063,
+          "occurrence_top1_percent": {
+            "count": 59,
+            "mean": 18.761616646338723,
+            "median": 1.9607843137254901,
+            "p05": 0.0,
+            "p95": 92.66368346679226,
+            "minimum": 0.0,
+            "maximum": 100.0
+          },
+          "occurrence_mean_rank": {
+            "count": 59,
+            "mean": 9.347067952117545,
+            "median": 8.306818181818182,
+            "p05": 1.1354812038364017,
+            "p95": 25.24838442419221,
+            "minimum": 1.0,
+            "maximum": 26.453333333333333
+          },
+          "occurrence_mean_within_model_margin": {
+            "count": 59,
+            "mean": -2.5025140706466407,
+            "median": -3.085482522082101,
+            "p05": -5.609256557961375,
+            "p95": 1.39328834362986,
+            "minimum": -6.475166322787603,
+            "maximum": 2.3192234495106865
+          }
+        }
+      },
+      "matched": {
+        "frames": 4237,
+        "both_correct": 802,
+        "sofa_only": 1583,
+        "alternate_only": 86,
+        "neither_correct": 1766,
+        "nearest_sofa_center_outside_interval": 1,
+        "covered_occurrences": 59,
+        "uncovered_occurrences": 0,
+        "occurrences_alternate_higher_support": 8,
+        "occurrences_sofa_higher_support": 43,
+        "occurrences_equal_support": 8,
+        "models": {
+          "sofa": {
+            "covered_occurrences": 59,
+            "frames": 4237,
+            "strict_mapped_top1": 2385,
+            "strict_mapped_top1_percent": 56.289827708284164,
+            "strict_full_vocabulary_support": 1789,
+            "strict_full_vocabulary_support_percent": 42.223271182440406,
+            "structural_argmax": 0,
+            "structural_argmax_percent": 0.0,
+            "occurrence_top1_percent": {
+              "count": 59,
+              "mean": 55.831233832710396,
+              "median": 75.32467532467533,
+              "p05": 0.0,
+              "p95": 100.0,
+              "minimum": 0.0,
+              "maximum": 100.0
+            },
+            "occurrence_mean_rank": {
+              "count": 59,
+              "mean": 2.1882243113436863,
+              "median": 1.5522388059701493,
+              "p05": 1.0,
+              "p95": 5.867731763716626,
+              "minimum": 1.0,
+              "maximum": 9.306666666666667
+            },
+            "occurrence_mean_within_model_margin": {
+              "count": 59,
+              "mean": 0.1633111731779365,
+              "median": 0.35869712240269613,
+              "p05": -1.4410910858694648,
+              "p95": 1.3217807438517775,
+              "minimum": -1.831454552395243,
+              "maximum": 1.445439965779181
+            }
+          },
+          "alternate": {
+            "covered_occurrences": 59,
+            "frames": 4237,
+            "strict_mapped_top1": 888,
+            "strict_mapped_top1_percent": 20.95822515931083,
+            "strict_full_vocabulary_support": 26,
+            "strict_full_vocabulary_support_percent": 0.6136417276374794,
+            "structural_argmax": 4167,
+            "structural_argmax_percent": 98.34788765636063,
+            "occurrence_top1_percent": {
+              "count": 59,
+              "mean": 18.761616646338723,
+              "median": 1.9607843137254901,
+              "p05": 0.0,
+              "p95": 92.66368346679226,
+              "minimum": 0.0,
+              "maximum": 100.0
+            },
+            "occurrence_mean_rank": {
+              "count": 59,
+              "mean": 9.347067952117545,
+              "median": 8.306818181818182,
+              "p05": 1.1354812038364017,
+              "p95": 25.24838442419221,
+              "minimum": 1.0,
+              "maximum": 26.453333333333333
+            },
+            "occurrence_mean_within_model_margin": {
+              "count": 59,
+              "mean": -2.5025140706466407,
+              "median": -3.085482522082101,
+              "p05": -5.609256557961375,
+              "p95": 1.39328834362986,
+              "minimum": -6.475166322787603,
+              "maximum": 2.3192234495106865
+            }
+          }
+        }
+      },
+      "ctc_boundary_proxy": {
+        "sofa": {
+          "occurrences": 59,
+          "joint_within_100ms": 0,
+          "severe": 59,
+          "joint_proxy_success_where_hard_failed": 0,
+          "joint_proxy_failure_where_hard_succeeded": 59,
+          "signed_entry_ms": {
+            "count": 59,
+            "mean": 134.12255928360284,
+            "median": 18.518770975056498,
+            "p05": -15.934380045343133,
+            "p95": 768.857821995473,
+            "minimum": -23.404820861671283,
+            "maximum": 3875.6749750566896
+          },
+          "signed_exit_ms": {
+            "count": 59,
+            "mean": -1300.2137768938062,
+            "median": -1317.626122448985,
+            "p05": -1936.6139734693704,
+            "p95": -366.40368367346446,
+            "minimum": -2592.139510204078,
+            "maximum": 18.429469387754693
+          },
+          "signed_duration_ms": {
+            "count": 59,
+            "mean": -1434.336336177409,
+            "median": -1361.392505668931,
+            "p05": -2058.1029056689417,
+            "p95": -1029.5869056689328,
+            "minimum": -3857.245505668935,
+            "maximum": -1007.1455056689445
+          },
+          "absolute_entry_ms": {
+            "count": 59,
+            "mean": 138.02828187094278,
+            "median": 18.852281179135844,
+            "p05": 3.878890249441725,
+            "p95": 768.857821995473,
+            "minimum": 1.1041995464893262,
+            "maximum": 3875.6749750566896
+          },
+          "absolute_exit_ms": {
+            "count": 59,
+            "mean": 1300.8385046696621,
+            "median": 1317.626122448985,
+            "p05": 366.4036836734639,
+            "p95": 1936.6139734693697,
+            "minimum": 18.429469387754693,
+            "maximum": 2592.139510204078
+          }
+        },
+        "alternate": {
+          "occurrences": 59,
+          "joint_within_100ms": 0,
+          "severe": 59,
+          "joint_proxy_success_where_hard_failed": 0,
+          "joint_proxy_failure_where_hard_succeeded": 59,
+          "signed_entry_ms": {
+            "count": 59,
+            "mean": 76.60552966101864,
+            "median": 66.06874999999945,
+            "p05": 12.480950000013992,
+            "p95": 100.41364999999726,
+            "minimum": -26.027249999998503,
+            "maximum": 1031.7757500000084
+          },
+          "signed_exit_ms": {
+            "count": 59,
+            "mean": -1339.9553347457604,
+            "median": -1258.386250000001,
+            "p05": -1970.1372500000048,
+            "p95": -938.8677499999958,
+            "minimum": -3792.775250000005,
+            "maximum": -154.24025000000086
+          },
+          "signed_duration_ms": {
+            "count": 59,
+            "mean": -1416.5608644067788,
+            "median": -1344.2949999999953,
+            "p05": -2041.0054000000052,
+            "p95": -1012.489400000004,
+            "minimum": -3840.1479999999992,
+            "maximum": -990.0480000000016
+          },
+          "absolute_entry_ms": {
+            "count": 59,
+            "mean": 77.66080084745941,
+            "median": 66.06874999999945,
+            "p05": 16.771550000002833,
+            "p95": 100.41364999999726,
+            "minimum": 5.103250000004778,
+            "maximum": 1031.7757500000084
+          },
+          "absolute_exit_ms": {
+            "count": 59,
+            "mean": 1339.9553347457604,
+            "median": 1258.386250000001,
+            "p05": 938.8677499999958,
+            "p95": 1970.1372500000045,
+            "minimum": 154.24025000000086,
+            "maximum": 3792.775250000005
+          }
+        }
+      }
+    },
+    "sustained_nonsevere_failure": {
+      "occurrences": 16,
+      "original_hard_joint_successes": 0,
+      "original_hard_severe_failures": 0,
+      "native": {
+        "sofa": {
+          "covered_occurrences": 16,
+          "frames": 8337,
+          "strict_mapped_top1": 4048,
+          "strict_mapped_top1_percent": 48.55463596017752,
+          "strict_full_vocabulary_support": 3517,
+          "strict_full_vocabulary_support_percent": 42.185438407100875,
+          "structural_argmax": 0,
+          "structural_argmax_percent": 0.0,
+          "occurrence_top1_percent": {
+            "count": 16,
+            "mean": 49.39791495846586,
+            "median": 57.64202930783107,
+            "p05": 0.0,
+            "p95": 90.8384484785164,
+            "minimum": 0.0,
+            "maximum": 97.76674937965261
+          },
+          "occurrence_mean_rank": {
+            "count": 16,
+            "mean": 3.0313374436265086,
+            "median": 1.9001406438060378,
+            "p05": 1.124101645069387,
+            "p95": 7.5960577467892225,
+            "minimum": 1.022332506203474,
+            "maximum": 8.411931818181818
+          },
+          "occurrence_mean_within_model_margin": {
+            "count": 16,
+            "mean": -0.17866431355234655,
+            "median": 0.07946019485682354,
+            "p05": -1.6178457397347448,
+            "p95": 0.6304106274951168,
+            "minimum": -1.8998459300491959,
+            "maximum": 0.643456307587339
+          }
+        },
+        "alternate": {
+          "covered_occurrences": 16,
+          "frames": 1207,
+          "strict_mapped_top1": 59,
+          "strict_mapped_top1_percent": 4.888152444076222,
+          "strict_full_vocabulary_support": 7,
+          "strict_full_vocabulary_support_percent": 0.579950289975145,
+          "structural_argmax": 1195,
+          "structural_argmax_percent": 99.00579950289975,
+          "occurrence_top1_percent": {
+            "count": 16,
+            "mean": 3.743213206039593,
+            "median": 0.42735042735042733,
+            "p05": 0.0,
+            "p95": 15.587875611460518,
+            "minimum": 0.0,
+            "maximum": 45.370370370370374
+          },
+          "occurrence_mean_rank": {
+            "count": 16,
+            "mean": 10.728271380419255,
+            "median": 9.920405982905983,
+            "p05": 3.381316698053986,
+            "p95": 18.932760364004046,
+            "minimum": 2.8981481481481484,
+            "maximum": 27.209302325581394
+          },
+          "occurrence_mean_within_model_margin": {
+            "count": 16,
+            "mean": -3.1972331073031954,
+            "median": -3.1849182869122687,
+            "p05": -4.704685438810064,
+            "p95": -1.6075002696794534,
+            "minimum": -5.169262767011343,
+            "maximum": -0.22263095648614345
+          }
+        }
+      },
+      "matched": {
+        "frames": 1207,
+        "both_correct": 52,
+        "sofa_only": 531,
+        "alternate_only": 7,
+        "neither_correct": 617,
+        "nearest_sofa_center_outside_interval": 0,
+        "covered_occurrences": 16,
+        "uncovered_occurrences": 0,
+        "occurrences_alternate_higher_support": 0,
+        "occurrences_sofa_higher_support": 12,
+        "occurrences_equal_support": 4,
+        "models": {
+          "sofa": {
+            "covered_occurrences": 16,
+            "frames": 1207,
+            "strict_mapped_top1": 583,
+            "strict_mapped_top1_percent": 48.301574150787076,
+            "strict_full_vocabulary_support": 515,
+            "strict_full_vocabulary_support_percent": 42.66777133388567,
+            "structural_argmax": 0,
+            "structural_argmax_percent": 0.0,
+            "occurrence_top1_percent": {
+              "count": 16,
+              "mean": 49.14253903940524,
+              "median": 58.54605993340732,
+              "p05": 0.0,
+              "p95": 90.5411877394636,
+              "minimum": 0.0,
+              "maximum": 98.27586206896552
+            },
+            "occurrence_mean_rank": {
+              "count": 16,
+              "mean": 3.054549506267152,
+              "median": 1.91037936913896,
+              "p05": 1.1441408533021624,
+              "p95": 7.609068627450981,
+              "minimum": 1.0172413793103448,
+              "maximum": 8.686274509803921
+            },
+            "occurrence_mean_within_model_margin": {
+              "count": 16,
+              "mean": -0.17525130373734388,
+              "median": 0.09068355954022445,
+              "p05": -1.6143760215069645,
+              "p95": 0.6391356621932528,
+              "minimum": -1.9033287079895245,
+              "maximum": 0.6459587515496156
+            }
+          },
+          "alternate": {
+            "covered_occurrences": 16,
+            "frames": 1207,
+            "strict_mapped_top1": 59,
+            "strict_mapped_top1_percent": 4.888152444076222,
+            "strict_full_vocabulary_support": 7,
+            "strict_full_vocabulary_support_percent": 0.579950289975145,
+            "structural_argmax": 1195,
+            "structural_argmax_percent": 99.00579950289975,
+            "occurrence_top1_percent": {
+              "count": 16,
+              "mean": 3.743213206039593,
+              "median": 0.42735042735042733,
+              "p05": 0.0,
+              "p95": 15.587875611460518,
+              "minimum": 0.0,
+              "maximum": 45.370370370370374
+            },
+            "occurrence_mean_rank": {
+              "count": 16,
+              "mean": 10.728271380419255,
+              "median": 9.920405982905983,
+              "p05": 3.381316698053986,
+              "p95": 18.932760364004046,
+              "minimum": 2.8981481481481484,
+              "maximum": 27.209302325581394
+            },
+            "occurrence_mean_within_model_margin": {
+              "count": 16,
+              "mean": -3.1972331073031954,
+              "median": -3.1849182869122687,
+              "p05": -4.704685438810064,
+              "p95": -1.6075002696794534,
+              "minimum": -5.169262767011343,
+              "maximum": -0.22263095648614345
+            }
+          }
+        }
+      },
+      "ctc_boundary_proxy": {
+        "sofa": {
+          "occurrences": 16,
+          "joint_within_100ms": 0,
+          "severe": 16,
+          "joint_proxy_success_where_hard_failed": 0,
+          "joint_proxy_failure_where_hard_succeeded": 0,
+          "signed_entry_ms": {
+            "count": 16,
+            "mean": 111.46620592403755,
+            "median": 20.357179138319026,
+            "p05": -45.66832596371917,
+            "p95": 463.86445464851886,
+            "minimum": -128.45631065759733,
+            "maximum": 1676.551546485257
+          },
+          "signed_exit_ms": {
+            "count": 16,
+            "mean": -1397.3614247448943,
+            "median": -1333.065438775508,
+            "p05": -2190.680464285716,
+            "p95": -615.7100153061199,
+            "minimum": -2341.8314081632443,
+            "maximum": 509.3450408163278
+          },
+          "signed_duration_ms": {
+            "count": 16,
+            "mean": -1508.8276306689318,
+            "median": -1343.0205056689317,
+            "p05": -2198.2197556689443,
+            "p95": -1055.374505668931,
+            "minimum": -2347.98950566892,
+            "maximum": -1017.3585056689305
+          },
+          "absolute_entry_ms": {
+            "count": 16,
+            "mean": 131.206197420633,
+            "median": 21.84573015872804,
+            "p05": 4.765357709750617,
+            "p95": 515.4801196145122,
+            "minimum": 0.5871383219755444,
+            "maximum": 1676.551546485257
+          },
+          "absolute_exit_ms": {
+            "count": 16,
+            "mean": 1461.0295548469353,
+            "median": 1333.065438775508,
+            "p05": 870.3825357142838,
+            "p95": 2190.680464285716,
+            "minimum": 509.3450408163278,
+            "maximum": 2341.8314081632443
+          }
+        },
+        "alternate": {
+          "occurrences": 16,
+          "joint_within_100ms": 0,
+          "severe": 16,
+          "joint_proxy_success_where_hard_failed": 0,
+          "joint_proxy_failure_where_hard_succeeded": 0,
+          "signed_entry_ms": {
+            "count": 16,
+            "mean": 57.11806250000096,
+            "median": 67.96975000001027,
+            "p05": -20.093000000001027,
+            "p95": 106.93399999999897,
+            "minimum": -71.04424999999992,
+            "maximum": 125.21074999999371
+          },
+          "signed_exit_ms": {
+            "count": 16,
+            "mean": -1434.6120624999974,
+            "median": -1251.7117500000002,
+            "p05": -2158.9260000000045,
+            "p95": -941.7100000000005,
+            "minimum": -2258.3422499999697,
+            "maximum": -939.8162500000069
+          },
+          "signed_duration_ms": {
+            "count": 16,
+            "mean": -1491.730124999998,
+            "median": -1325.9230000000011,
+            "p05": -2181.122250000012,
+            "p95": -1038.2769999999964,
+            "minimum": -2330.891999999977,
+            "maximum": -1000.2609999999983
+          },
+          "absolute_entry_ms": {
+            "count": 16,
+            "mean": 66.38725000000113,
+            "median": 69.75700000000984,
+            "p05": 4.836125000005964,
+            "p95": 106.93399999999897,
+            "minimum": 3.1092500000013956,
+            "maximum": 125.21074999999371
+          },
+          "absolute_exit_ms": {
+            "count": 16,
+            "mean": 1434.6120624999974,
+            "median": 1251.7117500000002,
+            "p05": 941.7100000000005,
+            "p95": 2158.9260000000045,
+            "minimum": 939.8162500000069,
+            "maximum": 2258.3422499999697
+          }
+        }
+      }
+    },
+    "ordinary_failed": {
+      "occurrences": 87,
+      "original_hard_joint_successes": 0,
+      "original_hard_severe_failures": 14,
+      "native": {
+        "sofa": {
+          "covered_occurrences": 87,
+          "frames": 8851,
+          "strict_mapped_top1": 1962,
+          "strict_mapped_top1_percent": 22.166986781154673,
+          "strict_full_vocabulary_support": 1738,
+          "strict_full_vocabulary_support_percent": 19.63619929951418,
+          "structural_argmax": 0,
+          "structural_argmax_percent": 0.0,
+          "occurrence_top1_percent": {
+            "count": 87,
+            "mean": 21.590691513285098,
+            "median": 0.0,
+            "p05": 0.0,
+            "p95": 98.76881720430107,
+            "minimum": 0.0,
+            "maximum": 100.0
+          },
+          "occurrence_mean_rank": {
+            "count": 87,
+            "mean": 4.632042426632163,
+            "median": 3.046511627906977,
+            "p05": 1.0167562724014336,
+            "p95": 11.123333333333335,
+            "minimum": 1.0,
+            "maximum": 24.427272727272726
+          },
+          "occurrence_mean_within_model_margin": {
+            "count": 87,
+            "mean": -0.7798657279068671,
+            "median": -0.9972047883023818,
+            "p05": -1.8672673458450633,
+            "p95": 0.9395079794551363,
+            "minimum": -2.090034891800447,
+            "maximum": 1.6161425281700963
+          }
+        },
+        "alternate": {
+          "covered_occurrences": 87,
+          "frames": 1286,
+          "strict_mapped_top1": 164,
+          "strict_mapped_top1_percent": 12.752721617418352,
+          "strict_full_vocabulary_support": 26,
+          "strict_full_vocabulary_support_percent": 2.021772939346812,
+          "structural_argmax": 1226,
+          "structural_argmax_percent": 95.3343701399689,
+          "occurrence_top1_percent": {
+            "count": 87,
+            "mean": 12.885715024629091,
+            "median": 0.0,
+            "p05": 0.0,
+            "p95": 79.07563025210088,
+            "minimum": 0.0,
+            "maximum": 90.9090909090909
+          },
+          "occurrence_mean_rank": {
+            "count": 87,
+            "mean": 10.007565226579723,
+            "median": 7.928571428571429,
+            "p05": 1.58,
+            "p95": 25.332817337461304,
+            "minimum": 1.0909090909090908,
+            "maximum": 34.5
+          },
+          "occurrence_mean_within_model_margin": {
+            "count": 87,
+            "mean": -3.093772304629747,
+            "median": -3.1835778849199414,
+            "p05": -6.686825423078104,
+            "p95": 0.9218980602242743,
+            "minimum": -8.821087869730862,
+            "maximum": 1.6468775022414424
+          }
+        }
+      },
+      "matched": {
+        "frames": 1286,
+        "both_correct": 65,
+        "sofa_only": 221,
+        "alternate_only": 99,
+        "neither_correct": 901,
+        "nearest_sofa_center_outside_interval": 3,
+        "covered_occurrences": 87,
+        "uncovered_occurrences": 0,
+        "occurrences_alternate_higher_support": 23,
+        "occurrences_sofa_higher_support": 27,
+        "occurrences_equal_support": 37,
+        "models": {
+          "sofa": {
+            "covered_occurrences": 87,
+            "frames": 1286,
+            "strict_mapped_top1": 286,
+            "strict_mapped_top1_percent": 22.23950233281493,
+            "strict_full_vocabulary_support": 255,
+            "strict_full_vocabulary_support_percent": 19.828926905132192,
+            "structural_argmax": 0,
+            "structural_argmax_percent": 0.0,
+            "occurrence_top1_percent": {
+              "count": 87,
+              "mean": 21.451986845824393,
+              "median": 0.0,
+              "p05": 0.0,
+              "p95": 100.0,
+              "minimum": 0.0,
+              "maximum": 100.0
+            },
+            "occurrence_mean_rank": {
+              "count": 87,
+              "mean": 4.602399283967149,
+              "median": 3.193548387096774,
+              "p05": 1.0,
+              "p95": 10.912987012987015,
+              "minimum": 1.0,
+              "maximum": 24.291666666666668
+            },
+            "occurrence_mean_within_model_margin": {
+              "count": 87,
+              "mean": -0.7880585207898206,
+              "median": -0.9562844349579378,
+              "p05": -1.8766393756324595,
+              "p95": 1.006805359348655,
+              "minimum": -2.0860707151393094,
+              "maximum": 1.6168360626325011
+            }
+          },
+          "alternate": {
+            "covered_occurrences": 87,
+            "frames": 1286,
+            "strict_mapped_top1": 164,
+            "strict_mapped_top1_percent": 12.752721617418352,
+            "strict_full_vocabulary_support": 26,
+            "strict_full_vocabulary_support_percent": 2.021772939346812,
+            "structural_argmax": 1226,
+            "structural_argmax_percent": 95.3343701399689,
+            "occurrence_top1_percent": {
+              "count": 87,
+              "mean": 12.885715024629091,
+              "median": 0.0,
+              "p05": 0.0,
+              "p95": 79.07563025210088,
+              "minimum": 0.0,
+              "maximum": 90.9090909090909
+            },
+            "occurrence_mean_rank": {
+              "count": 87,
+              "mean": 10.007565226579723,
+              "median": 7.928571428571429,
+              "p05": 1.58,
+              "p95": 25.332817337461304,
+              "minimum": 1.0909090909090908,
+              "maximum": 34.5
+            },
+            "occurrence_mean_within_model_margin": {
+              "count": 87,
+              "mean": -3.093772304629747,
+              "median": -3.1835778849199414,
+              "p05": -6.686825423078104,
+              "p95": 0.9218980602242743,
+              "minimum": -8.821087869730862,
+              "maximum": 1.6468775022414424
+            }
+          }
+        }
+      },
+      "ctc_boundary_proxy": {
+        "sofa": {
+          "occurrences": 87,
+          "joint_within_100ms": 5,
+          "severe": 12,
+          "joint_proxy_success_where_hard_failed": 5,
+          "joint_proxy_failure_where_hard_succeeded": 0,
+          "signed_entry_ms": {
+            "count": 87,
+            "mean": 54.78739507910779,
+            "median": 16.848689342403134,
+            "p05": -77.96621678003817,
+            "p95": 325.67292811791697,
+            "minimum": -407.1630657596401,
+            "maximum": 850.239648526081
+          },
+          "signed_exit_ms": {
+            "count": 87,
+            "mean": -237.64191518752858,
+            "median": -194.54553061224544,
+            "p05": -660.2116285714317,
+            "p95": 22.109363265307316,
+            "minimum": -1340.879571428573,
+            "maximum": 634.5941428571429
+          },
+          "signed_duration_ms": {
+            "count": 87,
+            "mean": -292.42931026663643,
+            "median": -242.5935056689337,
+            "p05": -663.9345056689365,
+            "p95": -114.46900566893561,
+            "minimum": -956.7085056689564,
+            "maximum": -73.4975056689251
+          },
+          "absolute_entry_ms": {
+            "count": 87,
+            "mean": 84.76324260432341,
+            "median": 29.889179138322675,
+            "p05": 3.869095464855832,
+            "p95": 366.12615464852865,
+            "minimum": 0.8082199546510793,
+            "maximum": 850.239648526081
+          },
+          "absolute_exit_ms": {
+            "count": 87,
+            "mean": 259.35405405687,
+            "median": 211.2748367346935,
+            "p05": 12.913606122452848,
+            "p95": 665.5617000000033,
+            "minimum": 5.235224489780421,
+            "maximum": 1340.879571428573
+          }
+        },
+        "alternate": {
+          "occurrences": 87,
+          "joint_within_100ms": 18,
+          "severe": 14,
+          "joint_proxy_success_where_hard_failed": 18,
+          "joint_proxy_failure_where_hard_succeeded": 0,
+          "signed_entry_ms": {
+            "count": 87,
+            "mean": -10.877146551722513,
+            "median": 40.64675000000051,
+            "p05": -278.57835000000154,
+            "p95": 180.13075000000143,
+            "minimum": -1339.450250000013,
+            "maximum": 225.39274999999748
+          },
+          "signed_exit_ms": {
+            "count": 87,
+            "mean": -285.2894109195392,
+            "median": -219.0332499999954,
+            "p05": -832.4636500000032,
+            "p95": -27.479050000002257,
+            "minimum": -1494.1242499999987,
+            "maximum": 100.29475000001753
+          },
+          "signed_duration_ms": {
+            "count": 87,
+            "mean": -274.4122643678168,
+            "median": -225.4959999999997,
+            "p05": -646.8369999999979,
+            "p95": -93.98839999999316,
+            "minimum": -939.6110000000419,
+            "maximum": -56.39999999999645
+          },
+          "absolute_entry_ms": {
+            "count": 87,
+            "mean": 101.8019798850598,
+            "median": 49.75774999999771,
+            "p05": 9.557699999997737,
+            "p95": 278.5783500000017,
+            "minimum": 1.9017500000018117,
+            "maximum": 1339.450250000013
+          },
+          "absolute_exit_ms": {
+            "count": 87,
+            "mean": 287.5950373563212,
+            "median": 219.0332499999954,
+            "p05": 40.31554999999969,
+            "p95": 832.4636500000033,
+            "minimum": 16.229250000009188,
+            "maximum": 1494.1242499999987
+          }
+        }
+      }
+    },
+    "adjacent_controls": {
+      "occurrences": 170,
+      "original_hard_joint_successes": 135,
+      "original_hard_severe_failures": 13,
+      "native": {
+        "sofa": {
+          "covered_occurrences": 170,
+          "frames": 9612,
+          "strict_mapped_top1": 5662,
+          "strict_mapped_top1_percent": 58.905534748231375,
+          "strict_full_vocabulary_support": 5380,
+          "strict_full_vocabulary_support_percent": 55.97170203911777,
+          "structural_argmax": 2,
+          "structural_argmax_percent": 0.020807324178110695,
+          "occurrence_top1_percent": {
+            "count": 170,
+            "mean": 60.16919575097257,
+            "median": 70.1063829787234,
+            "p05": 0.0,
+            "p95": 100.0,
+            "minimum": 0.0,
+            "maximum": 100.0
+          },
+          "occurrence_mean_rank": {
+            "count": 170,
+            "mean": 2.3022220511912246,
+            "median": 1.6004445679355377,
+            "p05": 1.0,
+            "p95": 5.790488505747112,
+            "minimum": 1.0,
+            "maximum": 17.9
+          },
+          "occurrence_mean_within_model_margin": {
+            "count": 170,
+            "mean": 0.3009780583624566,
+            "median": 0.31863885970286476,
+            "p05": -1.33119650281891,
+            "p95": 1.6211733393482368,
+            "minimum": -2.2964624739438295,
+            "maximum": 2.077850077958668
+          }
+        },
+        "alternate": {
+          "covered_occurrences": 170,
+          "frames": 1400,
+          "strict_mapped_top1": 697,
+          "strict_mapped_top1_percent": 49.785714285714285,
+          "strict_full_vocabulary_support": 180,
+          "strict_full_vocabulary_support_percent": 12.857142857142858,
+          "structural_argmax": 1182,
+          "structural_argmax_percent": 84.42857142857143,
+          "occurrence_top1_percent": {
+            "count": 170,
+            "mean": 57.78933451313098,
+            "median": 60.769230769230774,
+            "p05": 0.0,
+            "p95": 100.0,
+            "minimum": 0.0,
+            "maximum": 100.0
+          },
+          "occurrence_mean_rank": {
+            "count": 170,
+            "mean": 3.2858472762943305,
+            "median": 1.8452380952380953,
+            "p05": 1.0,
+            "p95": 10.479999999999995,
+            "minimum": 1.0,
+            "maximum": 22.133333333333333
+          },
+          "occurrence_mean_within_model_margin": {
+            "count": 170,
+            "mean": 0.937220086770857,
+            "median": 0.7816149684099051,
+            "p05": -3.753202003985643,
+            "p95": 5.246083413983385,
+            "minimum": -6.84633469581604,
+            "maximum": 6.619388103485107
+          }
+        }
+      },
+      "matched": {
+        "frames": 1400,
+        "both_correct": 515,
+        "sofa_only": 312,
+        "alternate_only": 182,
+        "neither_correct": 391,
+        "nearest_sofa_center_outside_interval": 14,
+        "covered_occurrences": 170,
+        "uncovered_occurrences": 0,
+        "occurrences_alternate_higher_support": 64,
+        "occurrences_sofa_higher_support": 62,
+        "occurrences_equal_support": 44,
+        "models": {
+          "sofa": {
+            "covered_occurrences": 170,
+            "frames": 1400,
+            "strict_mapped_top1": 827,
+            "strict_mapped_top1_percent": 59.07142857142857,
+            "strict_full_vocabulary_support": 782,
+            "strict_full_vocabulary_support_percent": 55.857142857142854,
+            "structural_argmax": 0,
+            "structural_argmax_percent": 0.0,
+            "occurrence_top1_percent": {
+              "count": 170,
+              "mean": 60.54485634535982,
+              "median": 71.42857142857143,
+              "p05": 0.0,
+              "p95": 100.0,
+              "minimum": 0.0,
+              "maximum": 100.0
+            },
+            "occurrence_mean_rank": {
+              "count": 170,
+              "mean": 2.305822900942247,
+              "median": 1.6458333333333335,
+              "p05": 1.0,
+              "p95": 6.0,
+              "minimum": 1.0,
+              "maximum": 20.0
+            },
+            "occurrence_mean_within_model_margin": {
+              "count": 170,
+              "mean": 0.30125141239430175,
+              "median": 0.34844396955200607,
+              "p05": -1.3323967336876583,
+              "p95": 1.8819817774263872,
+              "minimum": -2.233772804029286,
+              "maximum": 2.0931094711025557
+            }
+          },
+          "alternate": {
+            "covered_occurrences": 170,
+            "frames": 1400,
+            "strict_mapped_top1": 697,
+            "strict_mapped_top1_percent": 49.785714285714285,
+            "strict_full_vocabulary_support": 180,
+            "strict_full_vocabulary_support_percent": 12.857142857142858,
+            "structural_argmax": 1182,
+            "structural_argmax_percent": 84.42857142857143,
+            "occurrence_top1_percent": {
+              "count": 170,
+              "mean": 57.78933451313098,
+              "median": 60.769230769230774,
+              "p05": 0.0,
+              "p95": 100.0,
+              "minimum": 0.0,
+              "maximum": 100.0
+            },
+            "occurrence_mean_rank": {
+              "count": 170,
+              "mean": 3.2858472762943305,
+              "median": 1.8452380952380953,
+              "p05": 1.0,
+              "p95": 10.479999999999995,
+              "minimum": 1.0,
+              "maximum": 22.133333333333333
+            },
+            "occurrence_mean_within_model_margin": {
+              "count": 170,
+              "mean": 0.937220086770857,
+              "median": 0.7816149684099051,
+              "p05": -3.753202003985643,
+              "p95": 5.246083413983385,
+              "minimum": -6.84633469581604,
+              "maximum": 6.619388103485107
+            }
+          }
+        }
+      },
+      "ctc_boundary_proxy": {
+        "sofa": {
+          "occurrences": 170,
+          "joint_within_100ms": 72,
+          "severe": 8,
+          "joint_proxy_success_where_hard_failed": 12,
+          "joint_proxy_failure_where_hard_succeeded": 75,
+          "signed_entry_ms": {
+            "count": 170,
+            "mean": 124.33114054955513,
+            "median": 99.28731179138461,
+            "p05": 8.222458730159241,
+            "p95": 274.58008526076986,
+            "minimum": -654.0390249433087,
+            "maximum": 1506.18248526078
+          },
+          "signed_exit_ms": {
+            "count": 170,
+            "mean": -36.958453354672756,
+            "median": -16.863989795915302,
+            "p05": -159.56496938775473,
+            "p95": 12.644805102040335,
+            "minimum": -2132.9381428571423,
+            "maximum": 1457.6619795918475
+          },
+          "signed_duration_ms": {
+            "count": 170,
+            "mean": -161.28959390422787,
+            "median": -132.74000566893386,
+            "p05": -299.551605668934,
+            "p95": -35.686155668928585,
+            "minimum": -2145.6215056689275,
+            "maximum": -13.83350566894137
+          },
+          "absolute_entry_ms": {
+            "count": 170,
+            "mean": 142.0919888088586,
+            "median": 100.83538321995356,
+            "p05": 23.365549546487685,
+            "p95": 298.88243730159354,
+            "minimum": 0.22373922901408605,
+            "maximum": 1506.18248526078
+          },
+          "absolute_exit_ms": {
+            "count": 170,
+            "mean": 80.9087652394272,
+            "median": 20.613928571425078,
+            "p05": 2.167539795921059,
+            "p95": 247.49330306122465,
+            "minimum": 0.10104081632533735,
+            "maximum": 2132.9381428571423
+          }
+        },
+        "alternate": {
+          "occurrences": 170,
+          "joint_within_100ms": 104,
+          "severe": 6,
+          "joint_proxy_success_where_hard_failed": 17,
+          "joint_proxy_failure_where_hard_succeeded": 48,
+          "signed_entry_ms": {
+            "count": 170,
+            "mean": 42.03185000000227,
+            "median": 66.55724999999713,
+            "p05": 6.526850000000552,
+            "p95": 171.15240000000156,
+            "minimum": -1797.6122500000001,
+            "maximum": 340.18374999999423
+          },
+          "signed_exit_ms": {
+            "count": 170,
+            "mean": -95.92494411764486,
+            "median": -31.207750000007195,
+            "p05": -209.63999999999635,
+            "p95": 19.0204500000064,
+            "minimum": -3139.45025000001,
+            "maximum": 26.68774999999357
+          },
+          "signed_duration_ms": {
+            "count": 170,
+            "mean": -137.9567941176471,
+            "median": -109.72749999997689,
+            "p05": -282.4540999999975,
+            "p95": -18.588649999993542,
+            "minimum": -2128.5239999999985,
+            "maximum": 7.004000000002009
+          },
+          "absolute_entry_ms": {
+            "count": 170,
+            "mean": 109.03275294117881,
+            "median": 70.00525000000036,
+            "p05": 14.445750000000857,
+            "p95": 225.48259999999323,
+            "minimum": 3.866750000000252,
+            "maximum": 1797.6122500000001
+          },
+          "absolute_exit_ms": {
+            "count": 170,
+            "mean": 102.15590588235102,
+            "median": 31.207750000007195,
+            "p05": 2.445050000000926,
+            "p95": 209.63999999999615,
+            "minimum": 0.1102500000058626,
+            "maximum": 3139.45025000001
+          }
+        }
+      }
+    }
+  },
+  "process_peak_rss_kib": 589672,
+  "elapsed_seconds": 13.688544158998411
+}

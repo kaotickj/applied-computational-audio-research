@@ -1,0 +1,53 @@
+{
+  "experiment": "GNB-SING-19F-1",
+  "recordings": 4,
+  "lexical_identities": 1852,
+  "eligible_lexical": 1846,
+  "eligible_vowels": 782,
+  "sustained_vowels": 87,
+  "severe_sustained": 12,
+  "successful_sustained": 59,
+  "adjacent_controls": 170,
+  "mapping_policy": "Frozen single-token candidates, per-recording class set, maximum candidate score",
+  "tie_policy": "Strict top1, conservative rank",
+  "matched_clock": "Alternate centers, nearest SOFA native center",
+  "duration_strata_ms": [
+    0,
+    100,
+    250,
+    500,
+    1000
+  ],
+  "ctc_boundary_tolerance_ms": 100.0,
+  "ctc_median_policy": "First native event center reaching half of normalized posterior mass",
+  "native_and_matched_results_separate": true,
+  "reference_freeze_required": true,
+  "score_fusion": false,
+  "fitted_offsets": false,
+  "new_inference": false,
+  "predictions_changed": false,
+  "references": [
+    {
+      "id": "Duan2013",
+      "citation": "Duan, Z., Fang, H., Li, B., Sim, K. C., and Wang, Y. (2013). The NUS Sung and Spoken Lyrics Corpus: A Quantitative Comparison of Singing and Speech. APSIPA ASC 2013.",
+      "url": "https://doi.org/10.1109/APSIPA.2013.6694316",
+      "application": "Identity of the previously acquired singing corpus and its phoneme annotation provenance.",
+      "limitation": "Four previously exposed development recordings; not independent validation of singing or blind lyrics."
+    },
+    {
+      "id": "SOFA",
+      "citation": "SOFA: Singing-Oriented Forced Aligner. Upstream repository and SOFA-combined model card.",
+      "url": "https://github.com/qiuqiao/SOFA",
+      "additional_url": "https://huggingface.co/Silasimo/SOFA-combined",
+      "application": "Provenance of the existing native acoustic emission evidence captured in GNB-SING-18A.",
+      "limitation": "The exact previously captured arrays are reused. No model reloading, training or new inference. Native scores are not calibrated physical probabilities."
+    },
+    {
+      "id": "Wav2Vec2",
+      "citation": "Meta/Facebook. wav2vec2-lv-60-espeak-cv-ft. Published phoneme-recognition model card.",
+      "url": "https://huggingface.co/facebook/wav2vec2-lv-60-espeak-cv-ft",
+      "application": "Independent model architecture and cached alternate CTC acoustic evidence.",
+      "limitation": "Speech phoneme recognition evidence is not a validated singing occupancy model. CTC blank is not physical silence; transition medians are not calibrated physical boundary estimates."
+    }
+  ]
+}
