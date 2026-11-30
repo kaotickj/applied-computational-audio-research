@@ -1,0 +1,4869 @@
+{
+  "ai_assistance": "ChatGPT",
+  "all": {
+    "acoustic": {
+      "entry": {
+        "credible_interval": {
+          "mean_width_ms": 1009.3115260288513,
+          "median_width_ms": 52.24489795918362,
+          "nominal_posterior_mass": 0.9,
+          "p95_width_ms": 4466.938775510203,
+          "physical_reference_included": 61,
+          "physical_reference_inclusion_fraction": 0.324468085106383
+        },
+        "median": {
+          "bias_ms": 30.092874029044246,
+          "mae_ms": 211.15308534761425,
+          "maximum_absolute_ms": 4236.8707482993195,
+          "median_absolute_ms": 31.156462585033978,
+          "p95_absolute_ms": 1232.7891156462586,
+          "within_100ms": 164,
+          "within_20ms": 58,
+          "within_50ms": 164
+        },
+        "mode": {
+          "bias_ms": 27.035991701645184,
+          "mae_ms": 245.8201862305206,
+          "maximum_absolute_ms": 4236.8707482993195,
+          "median_absolute_ms": 31.156462585033978,
+          "p95_absolute_ms": 1232.7891156462586,
+          "within_100ms": 160,
+          "within_20ms": 56,
+          "within_50ms": 160
+        }
+      },
+      "exit": {
+        "credible_interval": {
+          "mean_width_ms": 1009.3115260288513,
+          "median_width_ms": 52.24489795918362,
+          "nominal_posterior_mass": 0.9,
+          "p95_width_ms": 4466.938775510203,
+          "physical_reference_included": 64,
+          "physical_reference_inclusion_fraction": 0.3404255319148936
+        },
+        "median": {
+          "bias_ms": -1592.0046316398902,
+          "mae_ms": 1627.6943117672602,
+          "maximum_absolute_ms": 4965.9410430839,
+          "median_absolute_ms": 760.2267573696145,
+          "p95_absolute_ms": 3965.9410430839002,
+          "within_100ms": 0,
+          "within_20ms": 0,
+          "within_50ms": 0
+        },
+        "mode": {
+          "bias_ms": -1595.0615139672893,
+          "mae_ms": 1636.463791190235,
+          "maximum_absolute_ms": 4965.9410430839,
+          "median_absolute_ms": 760.2267573696145,
+          "p95_absolute_ms": 3965.9410430839002,
+          "within_100ms": 1,
+          "within_20ms": 0,
+          "within_50ms": 0
+        }
+      },
+      "occurrences": 188
+    },
+    "paired_acoustic_vs_uniform": {
+      "entry": {
+        "median": {
+          "improved": 142,
+          "mae_change_ms": -196.98846914652384,
+          "regressions_over_20ms": 20,
+          "regressions_over_80ms": 20,
+          "unchanged": 0,
+          "worsened": 46
+        },
+        "mode": {
+          "improved": 164,
+          "mae_change_ms": -254.22516524340222,
+          "regressions_over_20ms": 24,
+          "regressions_over_80ms": 24,
+          "unchanged": 0,
+          "worsened": 24
+        }
+      },
+      "exit": {
+        "median": {
+          "improved": 10,
+          "mae_change_ms": 871.6476093983694,
+          "regressions_over_20ms": 178,
+          "regressions_over_80ms": 178,
+          "unchanged": 0,
+          "worsened": 178
+        },
+        "mode": {
+          "improved": 13,
+          "mae_change_ms": 632.6407584310319,
+          "regressions_over_20ms": 175,
+          "regressions_over_80ms": 173,
+          "unchanged": 0,
+          "worsened": 175
+        }
+      }
+    },
+    "uniform": {
+      "entry": {
+        "credible_interval": {
+          "mean_width_ms": 2614.0049211173828,
+          "median_width_ms": 2541.1337868480723,
+          "nominal_posterior_mass": 0.9,
+          "p95_width_ms": 3924.172335600907,
+          "physical_reference_included": 188,
+          "physical_reference_inclusion_fraction": 1.0
+        },
+        "median": {
+          "bias_ms": -133.58927968350463,
+          "mae_ms": 408.141554494138,
+          "maximum_absolute_ms": 1162.902494331066,
+          "median_absolute_ms": 301.76870748299314,
+          "p95_absolute_ms": 1063.8321995464853,
+          "within_100ms": 86,
+          "within_20ms": 4,
+          "within_50ms": 43
+        },
+        "mode": {
+          "bias_ms": -371.176967240797,
+          "mae_ms": 500.0453514739229,
+          "maximum_absolute_ms": 834.9206349206352,
+          "median_absolute_ms": 500.0,
+          "p95_absolute_ms": 750.3628117913831,
+          "within_100ms": 0,
+          "within_20ms": 0,
+          "within_50ms": 0
+        }
+      },
+      "exit": {
+        "credible_interval": {
+          "mean_width_ms": 2614.004921117383,
+          "median_width_ms": 2541.1337868480723,
+          "nominal_posterior_mass": 0.9,
+          "p95_width_ms": 3924.1723356009074,
+          "physical_reference_included": 180,
+          "physical_reference_inclusion_fraction": 0.9574468085106383
+        },
+        "median": {
+          "bias_ms": -742.5927534134221,
+          "mae_ms": 756.0467023688907,
+          "maximum_absolute_ms": 2282.4943310657595,
+          "median_absolute_ms": 420.5895691609976,
+          "p95_absolute_ms": 2186.7120181405894,
+          "within_100ms": 47,
+          "within_20ms": 2,
+          "within_50ms": 41
+        },
+        "mode": {
+          "bias_ms": -505.0050658561297,
+          "mae_ms": 1003.8230327592028,
+          "maximum_absolute_ms": 2581.451247165533,
+          "median_absolute_ms": 499.8185941043082,
+          "p95_absolute_ms": 2500.1814058956916,
+          "within_100ms": 0,
+          "within_20ms": 0,
+          "within_50ms": 0
+        }
+      },
+      "occurrences": 188
+    }
+  },
+  "by_base_configuration": {
+    "1": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 672.6530612244898,
+            "median_width_ms": 457.1428571428571,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 1666.6122448979588,
+            "physical_reference_included": 22,
+            "physical_reference_inclusion_fraction": 0.4583333333333333
+          },
+          "median": {
+            "bias_ms": 178.40797430083146,
+            "mae_ms": 180.5593348450491,
+            "maximum_absolute_ms": 1494.0136054421769,
+            "median_absolute_ms": 31.156462585033978,
+            "p95_absolute_ms": 1232.7891156462586,
+            "within_100ms": 41,
+            "within_20ms": 17,
+            "within_50ms": 41
+          },
+          "mode": {
+            "bias_ms": 129.97260015117158,
+            "mae_ms": 273.3456160241874,
+            "maximum_absolute_ms": 1494.0136054421769,
+            "median_absolute_ms": 31.156462585033978,
+            "p95_absolute_ms": 1232.7891156462586,
+            "within_100ms": 38,
+            "within_20ms": 16,
+            "within_50ms": 38
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 672.6530612244898,
+            "median_width_ms": 457.1428571428571,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 1666.6122448979586,
+            "physical_reference_included": 16,
+            "physical_reference_inclusion_fraction": 0.3333333333333333
+          },
+          "median": {
+            "bias_ms": -693.6895313681028,
+            "mae_ms": 763.4967876039304,
+            "maximum_absolute_ms": 992.063492063492,
+            "median_absolute_ms": 738.1859410430839,
+            "p95_absolute_ms": 965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -742.1249055177626,
+            "mae_ms": 821.7526455026455,
+            "maximum_absolute_ms": 1965.9410430839002,
+            "median_absolute_ms": 738.1859410430839,
+            "p95_absolute_ms": 1462.5839002267564,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 48
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 29,
+            "mae_change_ms": 115.93253968253968,
+            "regressions_over_20ms": 6,
+            "regressions_over_80ms": 6,
+            "unchanged": 0,
+            "worsened": 19
+          },
+          "mode": {
+            "improved": 38,
+            "mae_change_ms": -105.44028722600153,
+            "regressions_over_20ms": 10,
+            "regressions_over_80ms": 10,
+            "unchanged": 0,
+            "worsened": 10
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 5,
+            "mae_change_ms": 574.0315570672714,
+            "regressions_over_20ms": 43,
+            "regressions_over_80ms": 43,
+            "unchanged": 0,
+            "worsened": 43
+          },
+          "mode": {
+            "improved": 6,
+            "mae_change_ms": 317.9667422524565,
+            "regressions_over_20ms": 42,
+            "regressions_over_80ms": 41,
+            "unchanged": 0,
+            "worsened": 42
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 1737.8080120937263,
+            "median_width_ms": 1735.6916099773243,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 1962.0861678004533,
+            "physical_reference_included": 48,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": 35.943877551020385,
+            "mae_ms": 64.62679516250942,
+            "maximum_absolute_ms": 189.25170068027205,
+            "median_absolute_ms": 61.7233560090703,
+            "p95_absolute_ms": 160.93537414965976,
+            "within_100ms": 44,
+            "within_20ms": 2,
+            "within_50ms": 22
+          },
+          "mode": {
+            "bias_ms": -121.214096749811,
+            "mae_ms": 378.78590325018894,
+            "maximum_absolute_ms": 500.0,
+            "median_absolute_ms": 415.7369614512471,
+            "p95_absolute_ms": 500.0,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 1737.8080120937263,
+            "median_width_ms": 1735.6916099773243,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 1962.0861678004537,
+            "physical_reference_included": 48,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -162.6540060468632,
+            "mae_ms": 189.4652305366591,
+            "maximum_absolute_ms": 440.5895691609978,
+            "median_absolute_ms": 154.7052154195012,
+            "p95_absolute_ms": 413.1609977324262,
+            "within_100ms": 24,
+            "within_20ms": 1,
+            "within_50ms": 21
+          },
+          "mode": {
+            "bias_ms": -5.496031746031785,
+            "mae_ms": 503.78590325018894,
+            "maximum_absolute_ms": 582.81179138322,
+            "median_absolute_ms": 499.2290249433106,
+            "p95_absolute_ms": 562.2040816326531,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 48
+      }
+    },
+    "2": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 580.751257024549,
+            "median_width_ms": 274.2857142857142,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 1332.2448979591836,
+            "physical_reference_included": 20,
+            "physical_reference_inclusion_fraction": 0.43478260869565216
+          },
+          "median": {
+            "bias_ms": 64.90338164251207,
+            "mae_ms": 248.36389628315092,
+            "maximum_absolute_ms": 1494.0136054421769,
+            "median_absolute_ms": 31.156462585033978,
+            "p95_absolute_ms": 1232.7891156462586,
+            "within_100ms": 36,
+            "within_20ms": 14,
+            "within_50ms": 36
+          },
+          "mode": {
+            "bias_ms": 87.6185546682441,
+            "mae_ms": 277.8936212166025,
+            "maximum_absolute_ms": 1558.4353741496598,
+            "median_absolute_ms": 31.156462585033978,
+            "p95_absolute_ms": 1232.7891156462586,
+            "within_100ms": 35,
+            "within_20ms": 14,
+            "within_50ms": 35
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 580.751257024549,
+            "median_width_ms": 274.2857142857143,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 1332.2448979591838,
+            "physical_reference_included": 13,
+            "physical_reference_inclusion_fraction": 0.2826086956521739
+          },
+          "median": {
+            "bias_ms": -807.1941240264221,
+            "mae_ms": 869.7890170560977,
+            "maximum_absolute_ms": 2148.798185941043,
+            "median_absolute_ms": 751.2471655328798,
+            "p95_absolute_ms": 1639.4614512471655,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -784.4789510006901,
+            "mae_ms": 857.3213053337277,
+            "maximum_absolute_ms": 2305.532879818594,
+            "median_absolute_ms": 738.1859410430839,
+            "p95_absolute_ms": 1639.4614512471655,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 46
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 23,
+            "mae_change_ms": 183.40924775707387,
+            "regressions_over_20ms": 10,
+            "regressions_over_80ms": 10,
+            "unchanged": 0,
+            "worsened": 23
+          },
+          "mode": {
+            "improved": 37,
+            "mae_change_ms": -101.0608301291531,
+            "regressions_over_20ms": 9,
+            "regressions_over_80ms": 9,
+            "unchanged": 0,
+            "worsened": 9
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 4,
+            "mae_change_ms": 680.002957704821,
+            "regressions_over_20ms": 42,
+            "regressions_over_80ms": 42,
+            "unchanged": 0,
+            "worsened": 42
+          },
+          "mode": {
+            "improved": 5,
+            "mae_change_ms": 353.36685398797204,
+            "regressions_over_20ms": 41,
+            "regressions_over_80ms": 40,
+            "unchanged": 0,
+            "worsened": 41
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 1737.2059548457066,
+            "median_width_ms": 1735.6916099773243,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 1962.0861678004533,
+            "physical_reference_included": 46,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": 36.06773144040222,
+            "mae_ms": 64.95464852607708,
+            "maximum_absolute_ms": 189.25170068027205,
+            "median_absolute_ms": 61.7233560090703,
+            "p95_absolute_ms": 163.03287981859404,
+            "within_100ms": 42,
+            "within_20ms": 2,
+            "within_50ms": 21
+          },
+          "mode": {
+            "bias_ms": -121.04554865424427,
+            "mae_ms": 378.95445134575573,
+            "maximum_absolute_ms": 500.0,
+            "median_absolute_ms": 415.7369614512471,
+            "p95_absolute_ms": 500.0,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 1737.2059548457069,
+            "median_width_ms": 1735.6916099773243,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 1962.0861678004537,
+            "physical_reference_included": 46,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -162.7772848269743,
+            "mae_ms": 189.7860593512767,
+            "maximum_absolute_ms": 440.5895691609978,
+            "median_absolute_ms": 154.7052154195012,
+            "p95_absolute_ms": 415.1927437641723,
+            "within_100ms": 23,
+            "within_20ms": 1,
+            "within_50ms": 20
+          },
+          "mode": {
+            "bias_ms": -5.664004732327743,
+            "mae_ms": 503.9544513457557,
+            "maximum_absolute_ms": 582.81179138322,
+            "median_absolute_ms": 499.2290249433106,
+            "p95_absolute_ms": 563.9455782312925,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 46
+      }
+    },
+    "3": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 1370.8843537414966,
+            "median_width_ms": 26.122448979592036,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 4959.346938775509,
+            "physical_reference_included": 10,
+            "physical_reference_inclusion_fraction": 0.20833333333333334
+          },
+          "median": {
+            "bias_ms": -59.55120937263794,
+            "mae_ms": 293.6602418745276,
+            "maximum_absolute_ms": 4236.8707482993195,
+            "median_absolute_ms": 31.156462585033978,
+            "p95_absolute_ms": 2797.7244897959126,
+            "within_100ms": 43,
+            "within_20ms": 13,
+            "within_50ms": 43
+          },
+          "mode": {
+            "bias_ms": -45.401549508692376,
+            "mae_ms": 307.8099017384732,
+            "maximum_absolute_ms": 4236.8707482993195,
+            "median_absolute_ms": 31.156462585033978,
+            "p95_absolute_ms": 3026.692743764167,
+            "within_100ms": 43,
+            "within_20ms": 13,
+            "within_50ms": 43
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 1370.8843537414966,
+            "median_width_ms": 26.122448979592036,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 4959.346938775509,
+            "physical_reference_included": 19,
+            "physical_reference_inclusion_fraction": 0.3958333333333333
+          },
+          "median": {
+            "bias_ms": -2431.6487150415724,
+            "mae_ms": 2441.6392668178382,
+            "maximum_absolute_ms": 4965.9410430839,
+            "median_absolute_ms": 3965.9410430839002,
+            "p95_absolute_ms": 3992.063492063492,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -2417.499055177627,
+            "mae_ms": 2430.2229780801213,
+            "maximum_absolute_ms": 4965.9410430839,
+            "median_absolute_ms": 3965.9410430839002,
+            "p95_absolute_ms": 3992.063492063492,
+            "within_100ms": 1,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 48
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 45,
+            "mae_change_ms": -457.9695767195767,
+            "regressions_over_20ms": 3,
+            "regressions_over_80ms": 3,
+            "unchanged": 0,
+            "worsened": 3
+          },
+          "mode": {
+            "improved": 44,
+            "mae_change_ms": -313.4948979591836,
+            "regressions_over_20ms": 4,
+            "regressions_over_80ms": 4,
+            "unchanged": 0,
+            "worsened": 4
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 1,
+            "mae_change_ms": 1119.227135298564,
+            "regressions_over_20ms": 47,
+            "regressions_over_80ms": 47,
+            "unchanged": 0,
+            "worsened": 47
+          },
+          "mode": {
+            "improved": 2,
+            "mae_change_ms": 926.5277777777777,
+            "regressions_over_20ms": 46,
+            "regressions_over_80ms": 46,
+            "unchanged": 0,
+            "worsened": 46
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 3490.79365079365,
+            "median_width_ms": 3488.798185941043,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.172335600907,
+            "physical_reference_included": 48,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -303.2397959183674,
+            "mae_ms": 751.6298185941042,
+            "maximum_absolute_ms": 1162.902494331066,
+            "median_absolute_ms": 730.1587301587301,
+            "p95_absolute_ms": 1063.8321995464853,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -621.3047996976569,
+            "mae_ms": 621.3047996976569,
+            "maximum_absolute_ms": 834.9206349206352,
+            "median_absolute_ms": 584.3537414965986,
+            "p95_absolute_ms": 750.3628117913831,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 3490.7936507936515,
+            "median_width_ms": 3488.798185941043,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.1723356009074,
+            "physical_reference_included": 44,
+            "physical_reference_inclusion_fraction": 0.9166666666666666
+          },
+          "median": {
+            "bias_ms": -1322.4121315192745,
+            "mae_ms": 1322.4121315192745,
+            "maximum_absolute_ms": 2282.4943310657595,
+            "median_absolute_ms": 1290.8049886621316,
+            "p95_absolute_ms": 2256.081632653061,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -1004.3471277399848,
+            "mae_ms": 1503.6952003023434,
+            "maximum_absolute_ms": 2581.451247165533,
+            "median_absolute_ms": 1457.925170068027,
+            "p95_absolute_ms": 2560.8435374149662,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 48
+      }
+    },
+    "4": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 1411.8741989549442,
+            "median_width_ms": 26.12244897959181,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 4780.408163265305,
+            "physical_reference_included": 9,
+            "physical_reference_inclusion_fraction": 0.1956521739130435
+          },
+          "median": {
+            "bias_ms": -65.9395642314897,
+            "mae_ms": 119.77176377797498,
+            "maximum_absolute_ms": 4218.843537414966,
+            "median_absolute_ms": 31.156462585033978,
+            "p95_absolute_ms": 39.11564625850315,
+            "within_100ms": 44,
+            "within_20ms": 14,
+            "within_50ms": 44
+          },
+          "mode": {
+            "bias_ms": -65.37168490584641,
+            "mae_ms": 120.33964310361827,
+            "maximum_absolute_ms": 4218.843537414966,
+            "median_absolute_ms": 31.156462585033978,
+            "p95_absolute_ms": 39.11564625850315,
+            "within_100ms": 44,
+            "within_20ms": 13,
+            "within_50ms": 44
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 1411.8741989549442,
+            "median_width_ms": 26.122448979592036,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 4780.408163265307,
+            "physical_reference_included": 16,
+            "physical_reference_inclusion_fraction": 0.34782608695652173
+          },
+          "median": {
+            "bias_ms": -2438.0370699004243,
+            "mae_ms": 2438.0370699004243,
+            "maximum_absolute_ms": 4965.9410430839,
+            "median_absolute_ms": 3965.9410430839002,
+            "p95_absolute_ms": 3985.532879818594,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -2437.469190574781,
+            "mae_ms": 2437.469190574781,
+            "maximum_absolute_ms": 4965.9410430839,
+            "median_absolute_ms": 3965.9410430839002,
+            "p95_absolute_ms": 3985.532879818594,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 46
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 45,
+            "mae_change_ms": -631.5843438824804,
+            "regressions_over_20ms": 1,
+            "regressions_over_80ms": 1,
+            "unchanged": 0,
+            "worsened": 1
+          },
+          "mode": {
+            "improved": 45,
+            "mae_change_ms": -500.7966084984719,
+            "regressions_over_20ms": 1,
+            "regressions_over_80ms": 1,
+            "unchanged": 0,
+            "worsened": 1
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 0,
+            "mae_change_ms": 1115.504288671991,
+            "regressions_over_20ms": 46,
+            "regressions_over_80ms": 46,
+            "unchanged": 0,
+            "worsened": 46
+          },
+          "mode": {
+            "improved": 0,
+            "mae_change_ms": 933.6054421768708,
+            "regressions_over_20ms": 46,
+            "regressions_over_80ms": 46,
+            "unchanged": 0,
+            "worsened": 46
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 3490.1863354037273,
+            "median_width_ms": 3488.798185941043,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.172335600907,
+            "physical_reference_included": 46,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -303.1238292418417,
+            "mae_ms": 751.3561076604557,
+            "maximum_absolute_ms": 1162.902494331066,
+            "median_absolute_ms": 730.1587301587301,
+            "p95_absolute_ms": 1063.8321995464853,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -621.1362516020902,
+            "mae_ms": 621.1362516020902,
+            "maximum_absolute_ms": 834.9206349206352,
+            "median_absolute_ms": 584.3537414965986,
+            "p95_absolute_ms": 750.3628117913831,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 3490.1863354037273,
+            "median_width_ms": 3488.798185941043,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.1723356009074,
+            "physical_reference_included": 42,
+            "physical_reference_inclusion_fraction": 0.9130434782608695
+          },
+          "median": {
+            "bias_ms": -1322.5327812284334,
+            "mae_ms": 1322.5327812284334,
+            "maximum_absolute_ms": 2282.4943310657595,
+            "median_absolute_ms": 1290.8049886621316,
+            "p95_absolute_ms": 2257.8231292517007,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -1004.5203588681846,
+            "mae_ms": 1503.8637483979103,
+            "maximum_absolute_ms": 2581.451247165533,
+            "median_absolute_ms": 1457.925170068027,
+            "p95_absolute_ms": 2562.5850340136058,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 46
+      }
+    }
+  },
+  "by_condition": {
+    "breath_like": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 1377.9591836734694,
+            "median_width_ms": 626.9387755102041,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 4205.714285714285,
+            "physical_reference_included": 4,
+            "physical_reference_inclusion_fraction": 0.5
+          },
+          "median": {
+            "bias_ms": 321.46258503401356,
+            "mae_ms": 328.0272108843538,
+            "maximum_absolute_ms": 1232.7891156462586,
+            "median_absolute_ms": 33.095238095238074,
+            "p95_absolute_ms": 1232.7891156462586,
+            "within_100ms": 6,
+            "within_20ms": 2,
+            "within_50ms": 6
+          },
+          "mode": {
+            "bias_ms": 321.46258503401356,
+            "mae_ms": 328.0272108843538,
+            "maximum_absolute_ms": 1232.7891156462586,
+            "median_absolute_ms": 33.095238095238074,
+            "p95_absolute_ms": 1232.7891156462586,
+            "within_100ms": 6,
+            "within_20ms": 2,
+            "within_50ms": 6
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 1377.9591836734694,
+            "median_width_ms": 626.9387755102041,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 4205.714285714286,
+            "physical_reference_included": 4,
+            "physical_reference_inclusion_fraction": 0.5
+          },
+          "median": {
+            "bias_ms": -1300.6349206349207,
+            "mae_ms": 1418.4807256235829,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 736.1451247165533,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -1300.6349206349207,
+            "mae_ms": 1418.4807256235829,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 736.1451247165533,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 6,
+            "mae_change_ms": -79.47845804988657,
+            "regressions_over_20ms": 2,
+            "regressions_over_80ms": 2,
+            "unchanged": 0,
+            "worsened": 2
+          },
+          "mode": {
+            "improved": 6,
+            "mae_change_ms": -172.0181405895691,
+            "regressions_over_20ms": 2,
+            "regressions_over_80ms": 2,
+            "unchanged": 0,
+            "worsened": 2
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 2,
+            "mae_change_ms": 667.6190476190477,
+            "regressions_over_20ms": 6,
+            "regressions_over_80ms": 6,
+            "unchanged": 0,
+            "worsened": 6
+          },
+          "mode": {
+            "improved": 2,
+            "mae_change_ms": 418.61678004535145,
+            "regressions_over_20ms": 6,
+            "regressions_over_80ms": 6,
+            "unchanged": 0,
+            "worsened": 6
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.7188208616776,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.172335600907,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -136.40589569161,
+            "mae_ms": 407.50566893424036,
+            "maximum_absolute_ms": 1063.8321995464853,
+            "median_absolute_ms": 271.09977324263036,
+            "p95_absolute_ms": 1063.8321995464853,
+            "within_100ms": 4,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -375.1360544217687,
+            "mae_ms": 500.0453514739229,
+            "maximum_absolute_ms": 750.3628117913831,
+            "median_absolute_ms": 500.0,
+            "p95_absolute_ms": 750.3628117913831,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.718820861678,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.1723356009074,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -739.7278911564625,
+            "mae_ms": 750.8616780045351,
+            "maximum_absolute_ms": 2186.7120181405894,
+            "median_absolute_ms": 397.2335600907029,
+            "p95_absolute_ms": 2186.7120181405894,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -500.99773242630386,
+            "mae_ms": 999.8639455782313,
+            "maximum_absolute_ms": 2500.1814058956916,
+            "median_absolute_ms": 500.498866213152,
+            "p95_absolute_ms": 2500.1814058956916,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      }
+    },
+    "clean": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 1041.6326530612243,
+            "median_width_ms": 809.7959183673465,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3180.4081632653047,
+            "physical_reference_included": 2,
+            "physical_reference_inclusion_fraction": 0.25
+          },
+          "median": {
+            "bias_ms": 27.585034013605366,
+            "mae_ms": 27.585034013605366,
+            "maximum_absolute_ms": 39.11564625850315,
+            "median_absolute_ms": 31.156462585033978,
+            "p95_absolute_ms": 39.11564625850315,
+            "within_100ms": 8,
+            "within_20ms": 2,
+            "within_50ms": 8
+          },
+          "mode": {
+            "bias_ms": 27.585034013605366,
+            "mae_ms": 27.585034013605366,
+            "maximum_absolute_ms": 39.11564625850315,
+            "median_absolute_ms": 31.156462585033978,
+            "p95_absolute_ms": 39.11564625850315,
+            "within_100ms": 8,
+            "within_20ms": 2,
+            "within_50ms": 8
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 1041.6326530612246,
+            "median_width_ms": 809.7959183673474,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3180.4081632653047,
+            "physical_reference_included": 5,
+            "physical_reference_inclusion_fraction": 0.625
+          },
+          "median": {
+            "bias_ms": -1594.5124716553287,
+            "mae_ms": 1594.5124716553287,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 852.063492063492,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -1594.5124716553287,
+            "mae_ms": 1594.5124716553287,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 852.063492063492,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 6,
+            "mae_change_ms": -379.920634920635,
+            "regressions_over_20ms": 0,
+            "regressions_over_80ms": 0,
+            "unchanged": 0,
+            "worsened": 2
+          },
+          "mode": {
+            "improved": 8,
+            "mae_change_ms": -472.4603174603175,
+            "regressions_over_20ms": 0,
+            "regressions_over_80ms": 0,
+            "unchanged": 0,
+            "worsened": 0
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 0,
+            "mae_change_ms": 843.6507936507937,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          },
+          "mode": {
+            "improved": 0,
+            "mae_change_ms": 594.6485260770975,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.7188208616776,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.172335600907,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -136.40589569161,
+            "mae_ms": 407.50566893424036,
+            "maximum_absolute_ms": 1063.8321995464853,
+            "median_absolute_ms": 271.09977324263036,
+            "p95_absolute_ms": 1063.8321995464853,
+            "within_100ms": 4,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -375.1360544217687,
+            "mae_ms": 500.0453514739229,
+            "maximum_absolute_ms": 750.3628117913831,
+            "median_absolute_ms": 500.0,
+            "p95_absolute_ms": 750.3628117913831,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.718820861678,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.1723356009074,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -739.7278911564625,
+            "mae_ms": 750.8616780045351,
+            "maximum_absolute_ms": 2186.7120181405894,
+            "median_absolute_ms": 397.2335600907029,
+            "p95_absolute_ms": 2186.7120181405894,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -500.99773242630386,
+            "mae_ms": 999.8639455782313,
+            "maximum_absolute_ms": 2500.1814058956916,
+            "median_absolute_ms": 500.498866213152,
+            "p95_absolute_ms": 2500.1814058956916,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      }
+    },
+    "compression": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 313.46938775510205,
+            "median_width_ms": 0.0,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 1253.8775510204082,
+            "physical_reference_included": 0,
+            "physical_reference_inclusion_fraction": 0.0
+          },
+          "median": {
+            "bias_ms": 30.850340136054342,
+            "mae_ms": 30.850340136054342,
+            "maximum_absolute_ms": 39.11564625850315,
+            "median_absolute_ms": 33.095238095238074,
+            "p95_absolute_ms": 39.11564625850315,
+            "within_100ms": 8,
+            "within_20ms": 1,
+            "within_50ms": 8
+          },
+          "mode": {
+            "bias_ms": 30.850340136054342,
+            "mae_ms": 30.850340136054342,
+            "maximum_absolute_ms": 39.11564625850315,
+            "median_absolute_ms": 33.095238095238074,
+            "p95_absolute_ms": 39.11564625850315,
+            "within_100ms": 8,
+            "within_20ms": 1,
+            "within_50ms": 8
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 313.46938775510205,
+            "median_width_ms": 0.0,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 1253.8775510204082,
+            "physical_reference_included": 2,
+            "physical_reference_inclusion_fraction": 0.25
+          },
+          "median": {
+            "bias_ms": -1591.2471655328798,
+            "mae_ms": 1591.2471655328798,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 839.0022675736961,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -1591.2471655328798,
+            "mae_ms": 1591.2471655328798,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 839.0022675736961,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 7,
+            "mae_change_ms": -376.655328798186,
+            "regressions_over_20ms": 0,
+            "regressions_over_80ms": 0,
+            "unchanged": 0,
+            "worsened": 1
+          },
+          "mode": {
+            "improved": 8,
+            "mae_change_ms": -469.19501133786855,
+            "regressions_over_20ms": 0,
+            "regressions_over_80ms": 0,
+            "unchanged": 0,
+            "worsened": 0
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 0,
+            "mae_change_ms": 840.3854875283448,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          },
+          "mode": {
+            "improved": 0,
+            "mae_change_ms": 591.3832199546486,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.7188208616776,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.172335600907,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -136.40589569161,
+            "mae_ms": 407.50566893424036,
+            "maximum_absolute_ms": 1063.8321995464853,
+            "median_absolute_ms": 271.09977324263036,
+            "p95_absolute_ms": 1063.8321995464853,
+            "within_100ms": 4,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -375.1360544217687,
+            "mae_ms": 500.0453514739229,
+            "maximum_absolute_ms": 750.3628117913831,
+            "median_absolute_ms": 500.0,
+            "p95_absolute_ms": 750.3628117913831,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.718820861678,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.1723356009074,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -739.7278911564625,
+            "mae_ms": 750.8616780045351,
+            "maximum_absolute_ms": 2186.7120181405894,
+            "median_absolute_ms": 397.2335600907029,
+            "p95_absolute_ms": 2186.7120181405894,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -500.99773242630386,
+            "mae_ms": 999.8639455782313,
+            "maximum_absolute_ms": 2500.1814058956916,
+            "median_absolute_ms": 500.498866213152,
+            "p95_absolute_ms": 2500.1814058956916,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      }
+    },
+    "gain_minus_12": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 1358.3673469387754,
+            "median_width_ms": 613.8775510204082,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 4205.714285714285,
+            "physical_reference_included": 2,
+            "physical_reference_inclusion_fraction": 0.25
+          },
+          "median": {
+            "bias_ms": 321.46258503401367,
+            "mae_ms": 321.46258503401367,
+            "maximum_absolute_ms": 1232.7891156462586,
+            "median_absolute_ms": 22.074829931972886,
+            "p95_absolute_ms": 1232.7891156462586,
+            "within_100ms": 6,
+            "within_20ms": 4,
+            "within_50ms": 6
+          },
+          "mode": {
+            "bias_ms": 321.46258503401367,
+            "mae_ms": 321.46258503401367,
+            "maximum_absolute_ms": 1232.7891156462586,
+            "median_absolute_ms": 22.074829931972886,
+            "p95_absolute_ms": 1232.7891156462586,
+            "within_100ms": 6,
+            "within_20ms": 4,
+            "within_50ms": 6
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 1358.3673469387757,
+            "median_width_ms": 613.8775510204082,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 4205.714285714286,
+            "physical_reference_included": 4,
+            "physical_reference_inclusion_fraction": 0.5
+          },
+          "median": {
+            "bias_ms": -1300.634920634921,
+            "mae_ms": 1418.480725623583,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 736.1451247165535,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -1300.634920634921,
+            "mae_ms": 1418.480725623583,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 736.1451247165535,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 6,
+            "mae_change_ms": -86.04308390022669,
+            "regressions_over_20ms": 2,
+            "regressions_over_80ms": 2,
+            "unchanged": 0,
+            "worsened": 2
+          },
+          "mode": {
+            "improved": 6,
+            "mae_change_ms": -178.58276643990922,
+            "regressions_over_20ms": 2,
+            "regressions_over_80ms": 2,
+            "unchanged": 0,
+            "worsened": 2
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 2,
+            "mae_change_ms": 667.6190476190478,
+            "regressions_over_20ms": 6,
+            "regressions_over_80ms": 6,
+            "unchanged": 0,
+            "worsened": 6
+          },
+          "mode": {
+            "improved": 2,
+            "mae_change_ms": 418.61678004535156,
+            "regressions_over_20ms": 6,
+            "regressions_over_80ms": 6,
+            "unchanged": 0,
+            "worsened": 6
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.7188208616776,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.172335600907,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -136.40589569161,
+            "mae_ms": 407.50566893424036,
+            "maximum_absolute_ms": 1063.8321995464853,
+            "median_absolute_ms": 271.09977324263036,
+            "p95_absolute_ms": 1063.8321995464853,
+            "within_100ms": 4,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -375.1360544217687,
+            "mae_ms": 500.0453514739229,
+            "maximum_absolute_ms": 750.3628117913831,
+            "median_absolute_ms": 500.0,
+            "p95_absolute_ms": 750.3628117913831,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.718820861678,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.1723356009074,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -739.7278911564625,
+            "mae_ms": 750.8616780045351,
+            "maximum_absolute_ms": 2186.7120181405894,
+            "median_absolute_ms": 397.2335600907029,
+            "p95_absolute_ms": 2186.7120181405894,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -500.99773242630386,
+            "mae_ms": 999.8639455782313,
+            "maximum_absolute_ms": 2500.1814058956916,
+            "median_absolute_ms": 500.498866213152,
+            "p95_absolute_ms": 2500.1814058956916,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      }
+    },
+    "gain_minus_24": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 1368.1632653061224,
+            "median_width_ms": 613.8775510204084,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 4205.714285714285,
+            "physical_reference_included": 4,
+            "physical_reference_inclusion_fraction": 0.5
+          },
+          "median": {
+            "bias_ms": 847.1768707482994,
+            "mae_ms": 847.1768707482994,
+            "maximum_absolute_ms": 4236.8707482993195,
+            "median_absolute_ms": 22.074829931972886,
+            "p95_absolute_ms": 3185.4421768707466,
+            "within_100ms": 5,
+            "within_20ms": 4,
+            "within_50ms": 5
+          },
+          "mode": {
+            "bias_ms": 847.1768707482994,
+            "mae_ms": 847.1768707482994,
+            "maximum_absolute_ms": 4236.8707482993195,
+            "median_absolute_ms": 22.074829931972886,
+            "p95_absolute_ms": 3185.4421768707466,
+            "within_100ms": 5,
+            "within_20ms": 4,
+            "within_50ms": 5
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 1368.1632653061224,
+            "median_width_ms": 613.8775510204082,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 4205.714285714286,
+            "physical_reference_included": 4,
+            "physical_reference_inclusion_fraction": 0.5
+          },
+          "median": {
+            "bias_ms": -774.920634920635,
+            "mae_ms": 952.7097505668936,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 734.1043083900231,
+            "p95_absolute_ms": 2836.2267573696126,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -774.920634920635,
+            "mae_ms": 952.7097505668936,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 734.1043083900231,
+            "p95_absolute_ms": 2836.2267573696126,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 5,
+            "mae_change_ms": 439.67120181405903,
+            "regressions_over_20ms": 3,
+            "regressions_over_80ms": 3,
+            "unchanged": 0,
+            "worsened": 3
+          },
+          "mode": {
+            "improved": 5,
+            "mae_change_ms": 347.1315192743765,
+            "regressions_over_20ms": 3,
+            "regressions_over_80ms": 3,
+            "unchanged": 0,
+            "worsened": 3
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 3,
+            "mae_change_ms": 201.84807256235848,
+            "regressions_over_20ms": 5,
+            "regressions_over_80ms": 5,
+            "unchanged": 0,
+            "worsened": 5
+          },
+          "mode": {
+            "improved": 3,
+            "mae_change_ms": -47.15419501133775,
+            "regressions_over_20ms": 5,
+            "regressions_over_80ms": 5,
+            "unchanged": 0,
+            "worsened": 5
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.7188208616776,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.172335600907,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -136.40589569161,
+            "mae_ms": 407.50566893424036,
+            "maximum_absolute_ms": 1063.8321995464853,
+            "median_absolute_ms": 271.09977324263036,
+            "p95_absolute_ms": 1063.8321995464853,
+            "within_100ms": 4,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -375.1360544217687,
+            "mae_ms": 500.0453514739229,
+            "maximum_absolute_ms": 750.3628117913831,
+            "median_absolute_ms": 500.0,
+            "p95_absolute_ms": 750.3628117913831,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.718820861678,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.1723356009074,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -739.7278911564625,
+            "mae_ms": 750.8616780045351,
+            "maximum_absolute_ms": 2186.7120181405894,
+            "median_absolute_ms": 397.2335600907029,
+            "p95_absolute_ms": 2186.7120181405894,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -500.99773242630386,
+            "mae_ms": 999.8639455782313,
+            "maximum_absolute_ms": 2500.1814058956916,
+            "median_absolute_ms": 500.498866213152,
+            "p95_absolute_ms": 2500.1814058956916,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      }
+    },
+    "gap_0": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 1642.4489795918369,
+            "median_width_ms": 901.2244897959184,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 4752.9795918367345,
+            "physical_reference_included": 4,
+            "physical_reference_inclusion_fraction": 0.5
+          },
+          "median": {
+            "bias_ms": -56.39455782312919,
+            "mae_ms": 185.81632653061232,
+            "maximum_absolute_ms": 968.843537414966,
+            "median_absolute_ms": 66.66666666666663,
+            "p95_absolute_ms": 685.2244897959181,
+            "within_100ms": 4,
+            "within_20ms": 1,
+            "within_50ms": 4
+          },
+          "mode": {
+            "bias_ms": -190.27210884353735,
+            "mae_ms": 294.14965986394566,
+            "maximum_absolute_ms": 968.843537414966,
+            "median_absolute_ms": 94.82993197278927,
+            "p95_absolute_ms": 968.843537414966,
+            "within_100ms": 4,
+            "within_20ms": 1,
+            "within_50ms": 4
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 1642.4489795918366,
+            "median_width_ms": 901.2244897959183,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 4752.979591836735,
+            "physical_reference_included": 3,
+            "physical_reference_inclusion_fraction": 0.375
+          },
+          "median": {
+            "bias_ms": -1678.4920634920636,
+            "mae_ms": 1678.4920634920636,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 979.0022675736961,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -1812.3696145124718,
+            "mae_ms": 1812.3696145124718,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 1354.0022675736961,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 7,
+            "mae_change_ms": -223.14058956916094,
+            "regressions_over_20ms": 1,
+            "regressions_over_80ms": 1,
+            "unchanged": 0,
+            "worsened": 1
+          },
+          "mode": {
+            "improved": 6,
+            "mae_change_ms": -205.89569160997718,
+            "regressions_over_20ms": 2,
+            "regressions_over_80ms": 2,
+            "unchanged": 0,
+            "worsened": 2
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 0,
+            "mae_change_ms": 878.2879818594106,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          },
+          "mode": {
+            "improved": 0,
+            "mae_change_ms": 771.6780045351476,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 2483.0839002267576,
+            "median_width_ms": 2378.5941043083903,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3761.632653061224,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -107.1882086167801,
+            "mae_ms": 408.95691609977325,
+            "maximum_absolute_ms": 967.6643990929706,
+            "median_absolute_ms": 301.76870748299314,
+            "p95_absolute_ms": 967.6643990929706,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -334.3083900226757,
+            "mae_ms": 500.04535147392284,
+            "maximum_absolute_ms": 668.7074829931971,
+            "median_absolute_ms": 500.0,
+            "p95_absolute_ms": 668.7074829931971,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 2483.083900226757,
+            "median_width_ms": 2378.59410430839,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3761.632653061224,
+            "physical_reference_included": 6,
+            "physical_reference_inclusion_fraction": 0.75
+          },
+          "median": {
+            "bias_ms": -768.5600907029477,
+            "mae_ms": 800.204081632653,
+            "maximum_absolute_ms": 2282.4943310657595,
+            "median_absolute_ms": 427.5170068027211,
+            "p95_absolute_ms": 2282.4943310657595,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -541.4399092970523,
+            "mae_ms": 1040.691609977324,
+            "maximum_absolute_ms": 2581.451247165533,
+            "median_absolute_ms": 541.3265306122447,
+            "p95_absolute_ms": 2581.451247165533,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      }
+    },
+    "gap_100": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 1155.9183673469388,
+            "median_width_ms": 13.061224489795904,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 4075.1020408163267,
+            "physical_reference_included": 0,
+            "physical_reference_inclusion_fraction": 0.0
+          },
+          "median": {
+            "bias_ms": 30.748299319727835,
+            "mae_ms": 30.748299319727835,
+            "maximum_absolute_ms": 32.380952380952294,
+            "median_absolute_ms": 31.156462585033978,
+            "p95_absolute_ms": 32.380952380952294,
+            "within_100ms": 8,
+            "within_20ms": 0,
+            "within_50ms": 8
+          },
+          "mode": {
+            "bias_ms": 30.748299319727835,
+            "mae_ms": 30.748299319727835,
+            "maximum_absolute_ms": 32.380952380952294,
+            "median_absolute_ms": 31.156462585033978,
+            "p95_absolute_ms": 32.380952380952294,
+            "within_100ms": 8,
+            "within_20ms": 0,
+            "within_50ms": 8
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 1155.9183673469388,
+            "median_width_ms": 13.061224489795904,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 4075.1020408163263,
+            "physical_reference_included": 3,
+            "physical_reference_inclusion_fraction": 0.375
+          },
+          "median": {
+            "bias_ms": -1591.3492063492065,
+            "mae_ms": 1591.3492063492065,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 842.3696145124717,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -1591.3492063492065,
+            "mae_ms": 1591.3492063492065,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 842.3696145124717,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 8,
+            "mae_change_ms": -376.75736961451247,
+            "regressions_over_20ms": 0,
+            "regressions_over_80ms": 0,
+            "unchanged": 0,
+            "worsened": 0
+          },
+          "mode": {
+            "improved": 8,
+            "mae_change_ms": -469.29705215419506,
+            "regressions_over_20ms": 0,
+            "regressions_over_80ms": 0,
+            "unchanged": 0,
+            "worsened": 0
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 0,
+            "mae_change_ms": 811.4625850340137,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          },
+          "mode": {
+            "improved": 0,
+            "mae_change_ms": 567.2789115646258,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 2539.6825396825398,
+            "median_width_ms": 2435.1927437641725,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3822.5850340136053,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -119.45578231292514,
+            "mae_ms": 407.5056689342403,
+            "maximum_absolute_ms": 1006.7120181405894,
+            "median_absolute_ms": 288.0498866213152,
+            "p95_absolute_ms": 1006.7120181405894,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -350.9297052154195,
+            "mae_ms": 500.0453514739229,
+            "maximum_absolute_ms": 701.9501133786848,
+            "median_absolute_ms": 500.0,
+            "p95_absolute_ms": 701.9501133786848,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 2539.6825396825398,
+            "median_width_ms": 2435.1927437641725,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3822.5850340136058,
+            "physical_reference_included": 6,
+            "physical_reference_inclusion_fraction": 0.75
+          },
+          "median": {
+            "bias_ms": -757.6077097505669,
+            "mae_ms": 779.8866213151927,
+            "maximum_absolute_ms": 2244.7619047619046,
+            "median_absolute_ms": 415.11337868480723,
+            "p95_absolute_ms": 2244.7619047619046,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -526.1337868480725,
+            "mae_ms": 1024.0702947845805,
+            "maximum_absolute_ms": 2549.5238095238096,
+            "median_absolute_ms": 524.7052154195011,
+            "p95_absolute_ms": 2549.5238095238096,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      }
+    },
+    "gap_25": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 1214.6938775510203,
+            "median_width_ms": 26.12244897959181,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 4806.530612244897,
+            "physical_reference_included": 2,
+            "physical_reference_inclusion_fraction": 0.25
+          },
+          "median": {
+            "bias_ms": 42.131519274376444,
+            "mae_ms": 42.131519274376444,
+            "maximum_absolute_ms": 133.5147392290255,
+            "median_absolute_ms": 31.156462585033978,
+            "p95_absolute_ms": 97.68934240362842,
+            "within_100ms": 7,
+            "within_20ms": 0,
+            "within_50ms": 7
+          },
+          "mode": {
+            "bias_ms": 127.02947845804982,
+            "mae_ms": 127.02947845804982,
+            "maximum_absolute_ms": 812.6984126984125,
+            "median_absolute_ms": 31.156462585033978,
+            "p95_absolute_ms": 539.1587301587297,
+            "within_100ms": 7,
+            "within_20ms": 0,
+            "within_50ms": 7
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 1214.6938775510203,
+            "median_width_ms": 26.12244897959181,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 4806.530612244898,
+            "physical_reference_included": 2,
+            "physical_reference_inclusion_fraction": 0.25
+          },
+          "median": {
+            "bias_ms": -1579.9659863945576,
+            "mae_ms": 1579.9659863945576,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 844.0476190476189,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -1495.068027210884,
+            "mae_ms": 1511.4682539682537,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 844.0476190476189,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 1,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 8,
+            "mae_change_ms": -366.09977324263036,
+            "regressions_over_20ms": 0,
+            "regressions_over_80ms": 0,
+            "unchanged": 0,
+            "worsened": 0
+          },
+          "mode": {
+            "improved": 7,
+            "mae_change_ms": -373.01587301587307,
+            "regressions_over_20ms": 1,
+            "regressions_over_80ms": 1,
+            "unchanged": 0,
+            "worsened": 1
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 0,
+            "mae_change_ms": 784.8412698412698,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          },
+          "mode": {
+            "improved": 1,
+            "mae_change_ms": 474.563492063492,
+            "regressions_over_20ms": 7,
+            "regressions_over_80ms": 7,
+            "unchanged": 0,
+            "worsened": 7
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 2497.596371882086,
+            "median_width_ms": 2393.1065759637186,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3776.145124716553,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -110.24943310657595,
+            "mae_ms": 408.2312925170068,
+            "maximum_absolute_ms": 978.140589569161,
+            "median_absolute_ms": 297.98185941043084,
+            "p95_absolute_ms": 978.140589569161,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -338.0952380952381,
+            "mae_ms": 500.0453514739229,
+            "maximum_absolute_ms": 676.2811791383219,
+            "median_absolute_ms": 500.0,
+            "p95_absolute_ms": 676.2811791383219,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 2497.596371882086,
+            "median_width_ms": 2393.1065759637186,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3776.1451247165533,
+            "physical_reference_included": 6,
+            "physical_reference_inclusion_fraction": 0.75
+          },
+          "median": {
+            "bias_ms": -765.8163265306121,
+            "mae_ms": 795.124716553288,
+            "maximum_absolute_ms": 2273.7868480725624,
+            "median_absolute_ms": 424.0476190476189,
+            "p95_absolute_ms": 2273.7868480725624,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -537.9705215419501,
+            "mae_ms": 1036.904761904762,
+            "maximum_absolute_ms": 2575.6462585034014,
+            "median_absolute_ms": 536.9501133786848,
+            "p95_absolute_ms": 2575.6462585034014,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      }
+    },
+    "gap_50": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 3.265306122448976,
+            "median_width_ms": 0.0,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 16.979591836734663,
+            "physical_reference_included": 0,
+            "physical_reference_inclusion_fraction": 0.0
+          },
+          "median": {
+            "bias_ms": 29.625850340136026,
+            "mae_ms": 29.625850340136026,
+            "maximum_absolute_ms": 31.156462585033978,
+            "median_absolute_ms": 30.646258503401327,
+            "p95_absolute_ms": 31.156462585033978,
+            "within_100ms": 8,
+            "within_20ms": 0,
+            "within_50ms": 8
+          },
+          "mode": {
+            "bias_ms": 29.625850340136026,
+            "mae_ms": 29.625850340136026,
+            "maximum_absolute_ms": 31.156462585033978,
+            "median_absolute_ms": 30.646258503401327,
+            "p95_absolute_ms": 31.156462585033978,
+            "within_100ms": 8,
+            "within_20ms": 0,
+            "within_50ms": 8
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 3.265306122448976,
+            "median_width_ms": 0.0,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 16.979591836734663,
+            "physical_reference_included": 0,
+            "physical_reference_inclusion_fraction": 0.0
+          },
+          "median": {
+            "bias_ms": -1592.471655328798,
+            "mae_ms": 1592.471655328798,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 843.4920634920635,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -1592.471655328798,
+            "mae_ms": 1592.471655328798,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 843.4920634920635,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 8,
+            "mae_change_ms": -378.6054421768707,
+            "regressions_over_20ms": 0,
+            "regressions_over_80ms": 0,
+            "unchanged": 0,
+            "worsened": 0
+          },
+          "mode": {
+            "improved": 8,
+            "mae_change_ms": -470.41950113378687,
+            "regressions_over_20ms": 0,
+            "regressions_over_80ms": 0,
+            "unchanged": 0,
+            "worsened": 0
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 0,
+            "mae_change_ms": 803.1519274376417,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          },
+          "mode": {
+            "improved": 0,
+            "mae_change_ms": 559.3650793650792,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 2512.108843537415,
+            "median_width_ms": 2407.6190476190477,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3793.5600907029475,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -114.04761904761904,
+            "mae_ms": 408.23129251700675,
+            "maximum_absolute_ms": 988.6394557823128,
+            "median_absolute_ms": 294.1836734693877,
+            "p95_absolute_ms": 988.6394557823128,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -341.8934240362812,
+            "mae_ms": 500.0453514739229,
+            "maximum_absolute_ms": 683.8775510204082,
+            "median_absolute_ms": 500.0,
+            "p95_absolute_ms": 683.8775510204082,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 2512.108843537415,
+            "median_width_ms": 2407.6190476190477,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3793.560090702948,
+            "physical_reference_included": 6,
+            "physical_reference_inclusion_fraction": 0.75
+          },
+          "median": {
+            "bias_ms": -762.3582766439908,
+            "mae_ms": 789.3197278911564,
+            "maximum_absolute_ms": 2262.1768707482993,
+            "median_absolute_ms": 420.5895691609976,
+            "p95_absolute_ms": 2262.1768707482993,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -534.5124716553288,
+            "mae_ms": 1033.106575963719,
+            "maximum_absolute_ms": 2566.9387755102043,
+            "median_absolute_ms": 533.7414965986395,
+            "p95_absolute_ms": 2566.9387755102043,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      }
+    },
+    "gap_500": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 1482.4489795918366,
+            "median_width_ms": 731.4285714285714,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 4466.938775510203,
+            "physical_reference_included": 0,
+            "physical_reference_inclusion_fraction": 0.0
+          },
+          "median": {
+            "bias_ms": 392.38095238095235,
+            "mae_ms": 392.38095238095235,
+            "maximum_absolute_ms": 1494.0136054421769,
+            "median_absolute_ms": 27.68707482993193,
+            "p95_absolute_ms": 1494.0136054421769,
+            "within_100ms": 6,
+            "within_20ms": 0,
+            "within_50ms": 6
+          },
+          "mode": {
+            "bias_ms": 392.38095238095235,
+            "mae_ms": 392.38095238095235,
+            "maximum_absolute_ms": 1494.0136054421769,
+            "median_absolute_ms": 27.68707482993193,
+            "p95_absolute_ms": 1494.0136054421769,
+            "within_100ms": 6,
+            "within_20ms": 0,
+            "within_50ms": 6
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 1482.4489795918366,
+            "median_width_ms": 731.4285714285714,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 4466.938775510203,
+            "physical_reference_included": 4,
+            "physical_reference_inclusion_fraction": 0.5
+          },
+          "median": {
+            "bias_ms": -1229.716553287982,
+            "mae_ms": 1478.1746031746034,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 724.9206349206348,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -1229.716553287982,
+            "mae_ms": 1478.1746031746034,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 724.9206349206348,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 4,
+            "mae_change_ms": -27.16553287981867,
+            "regressions_over_20ms": 2,
+            "regressions_over_80ms": 2,
+            "unchanged": 0,
+            "worsened": 4
+          },
+          "mode": {
+            "improved": 6,
+            "mae_change_ms": -107.66439909297065,
+            "regressions_over_20ms": 2,
+            "regressions_over_80ms": 2,
+            "unchanged": 0,
+            "worsened": 2
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 0,
+            "mae_change_ms": 766.5532879818594,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          },
+          "mode": {
+            "improved": 0,
+            "mae_change_ms": 520.5895691609978,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 6,
+            "unchanged": 0,
+            "worsened": 8
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 2774.7845804988665,
+            "median_width_ms": 2670.294784580499,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 4086.71201814059,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -164.89795918367355,
+            "mae_ms": 419.54648526077096,
+            "maximum_absolute_ms": 1162.902494331066,
+            "median_absolute_ms": 254.64852607709747,
+            "p95_absolute_ms": 1162.902494331066,
+            "within_100ms": 4,
+            "within_20ms": 4,
+            "within_50ms": 4
+          },
+          "mode": {
+            "bias_ms": -417.4149659863946,
+            "mae_ms": 500.045351473923,
+            "maximum_absolute_ms": 834.9206349206352,
+            "median_absolute_ms": 500.0,
+            "p95_absolute_ms": 834.9206349206352,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 2774.7845804988665,
+            "median_width_ms": 2670.2947845804993,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 4086.7120181405894,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -711.6213151927437,
+            "mae_ms": 711.6213151927437,
+            "maximum_absolute_ms": 2088.0272108843537,
+            "median_absolute_ms": 369.8526077097506,
+            "p95_absolute_ms": 2088.0272108843537,
+            "within_100ms": 2,
+            "within_20ms": 2,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -459.1043083900227,
+            "mae_ms": 957.5850340136053,
+            "maximum_absolute_ms": 2416.0090702947846,
+            "median_absolute_ms": 498.48072562358266,
+            "p95_absolute_ms": 2416.0090702947846,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      }
+    },
+    "long_reverb": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 384.21768707482994,
+            "median_width_ms": 47.89115646258503,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 1227.7551020408164,
+            "physical_reference_included": 4,
+            "physical_reference_inclusion_fraction": 0.5
+          },
+          "median": {
+            "bias_ms": 27.585034013605366,
+            "mae_ms": 27.585034013605366,
+            "maximum_absolute_ms": 39.11564625850315,
+            "median_absolute_ms": 31.156462585033978,
+            "p95_absolute_ms": 39.11564625850315,
+            "within_100ms": 8,
+            "within_20ms": 2,
+            "within_50ms": 8
+          },
+          "mode": {
+            "bias_ms": 27.585034013605366,
+            "mae_ms": 27.585034013605366,
+            "maximum_absolute_ms": 39.11564625850315,
+            "median_absolute_ms": 31.156462585033978,
+            "p95_absolute_ms": 39.11564625850315,
+            "within_100ms": 8,
+            "within_20ms": 2,
+            "within_50ms": 8
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 384.21768707482994,
+            "median_width_ms": 47.89115646258503,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 1227.7551020408164,
+            "physical_reference_included": 0,
+            "physical_reference_inclusion_fraction": 0.0
+          },
+          "median": {
+            "bias_ms": -1594.5124716553287,
+            "mae_ms": 1594.5124716553287,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 852.063492063492,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -1594.5124716553287,
+            "mae_ms": 1594.5124716553287,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 852.063492063492,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 6,
+            "mae_change_ms": -379.920634920635,
+            "regressions_over_20ms": 0,
+            "regressions_over_80ms": 0,
+            "unchanged": 0,
+            "worsened": 2
+          },
+          "mode": {
+            "improved": 8,
+            "mae_change_ms": -472.4603174603175,
+            "regressions_over_20ms": 0,
+            "regressions_over_80ms": 0,
+            "unchanged": 0,
+            "worsened": 0
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 0,
+            "mae_change_ms": 843.6507936507937,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          },
+          "mode": {
+            "improved": 0,
+            "mae_change_ms": 594.6485260770975,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.7188208616776,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.172335600907,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -136.40589569161,
+            "mae_ms": 407.50566893424036,
+            "maximum_absolute_ms": 1063.8321995464853,
+            "median_absolute_ms": 271.09977324263036,
+            "p95_absolute_ms": 1063.8321995464853,
+            "within_100ms": 4,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -375.1360544217687,
+            "mae_ms": 500.0453514739229,
+            "maximum_absolute_ms": 750.3628117913831,
+            "median_absolute_ms": 500.0,
+            "p95_absolute_ms": 750.3628117913831,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.718820861678,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.1723356009074,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -739.7278911564625,
+            "mae_ms": 750.8616780045351,
+            "maximum_absolute_ms": 2186.7120181405894,
+            "median_absolute_ms": 397.2335600907029,
+            "p95_absolute_ms": 2186.7120181405894,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -500.99773242630386,
+            "mae_ms": 999.8639455782313,
+            "maximum_absolute_ms": 2500.1814058956916,
+            "median_absolute_ms": 500.498866213152,
+            "p95_absolute_ms": 2500.1814058956916,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      }
+    },
+    "matched_gap_burst": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 319.9999999999999,
+            "median_width_ms": 26.12244897959158,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 1227.7551020408164,
+            "physical_reference_included": 0,
+            "physical_reference_inclusion_fraction": 0.0
+          },
+          "median": {
+            "bias_ms": 27.58503401360548,
+            "mae_ms": 27.58503401360548,
+            "maximum_absolute_ms": 35.03401360544217,
+            "median_absolute_ms": 31.156462585033978,
+            "p95_absolute_ms": 35.03401360544217,
+            "within_100ms": 8,
+            "within_20ms": 2,
+            "within_50ms": 8
+          },
+          "mode": {
+            "bias_ms": 27.58503401360548,
+            "mae_ms": 27.58503401360548,
+            "maximum_absolute_ms": 35.03401360544217,
+            "median_absolute_ms": 31.156462585033978,
+            "p95_absolute_ms": 35.03401360544217,
+            "within_100ms": 8,
+            "within_20ms": 2,
+            "within_50ms": 8
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 320.0000000000001,
+            "median_width_ms": 26.122448979592036,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 1227.7551020408164,
+            "physical_reference_included": 2,
+            "physical_reference_inclusion_fraction": 0.25
+          },
+          "median": {
+            "bias_ms": -1594.5124716553291,
+            "mae_ms": 1594.5124716553291,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 850.0226757369617,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -1594.5124716553291,
+            "mae_ms": 1594.5124716553291,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 850.0226757369617,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 6,
+            "mae_change_ms": -379.9206349206349,
+            "regressions_over_20ms": 0,
+            "regressions_over_80ms": 0,
+            "unchanged": 0,
+            "worsened": 2
+          },
+          "mode": {
+            "improved": 8,
+            "mae_change_ms": -472.4603174603174,
+            "regressions_over_20ms": 0,
+            "regressions_over_80ms": 0,
+            "unchanged": 0,
+            "worsened": 0
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 0,
+            "mae_change_ms": 843.6507936507938,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          },
+          "mode": {
+            "improved": 0,
+            "mae_change_ms": 594.6485260770976,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.7188208616776,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.172335600907,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -136.40589569161,
+            "mae_ms": 407.50566893424036,
+            "maximum_absolute_ms": 1063.8321995464853,
+            "median_absolute_ms": 271.09977324263036,
+            "p95_absolute_ms": 1063.8321995464853,
+            "within_100ms": 4,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -375.1360544217687,
+            "mae_ms": 500.0453514739229,
+            "maximum_absolute_ms": 750.3628117913831,
+            "median_absolute_ms": 500.0,
+            "p95_absolute_ms": 750.3628117913831,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.718820861678,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.1723356009074,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -739.7278911564625,
+            "mae_ms": 750.8616780045351,
+            "maximum_absolute_ms": 2186.7120181405894,
+            "median_absolute_ms": 397.2335600907029,
+            "p95_absolute_ms": 2186.7120181405894,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -500.99773242630386,
+            "mae_ms": 999.8639455782313,
+            "maximum_absolute_ms": 2500.1814058956916,
+            "median_absolute_ms": 500.498866213152,
+            "p95_absolute_ms": 2500.1814058956916,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      }
+    },
+    "noise_15db": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 1671.8367346938776,
+            "median_width_ms": 222.0408163265306,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 5370.775510204081,
+            "physical_reference_included": 3,
+            "physical_reference_inclusion_fraction": 0.375
+          },
+          "median": {
+            "bias_ms": -743.0272108843537,
+            "mae_ms": 768.6224489795918,
+            "maximum_absolute_ms": 4218.843537414966,
+            "median_absolute_ms": 33.095238095238074,
+            "p95_absolute_ms": 3232.8435374149644,
+            "within_100ms": 5,
+            "within_20ms": 2,
+            "within_50ms": 5
+          },
+          "mode": {
+            "bias_ms": -919.3537414965987,
+            "mae_ms": 936.1904761904761,
+            "maximum_absolute_ms": 4218.843537414966,
+            "median_absolute_ms": 222.0408163265306,
+            "p95_absolute_ms": 3287.700680272107,
+            "within_100ms": 4,
+            "within_20ms": 2,
+            "within_50ms": 4
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 1671.8367346938776,
+            "median_width_ms": 222.0408163265306,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 5370.775510204082,
+            "physical_reference_included": 3,
+            "physical_reference_inclusion_fraction": 0.375
+          },
+          "median": {
+            "bias_ms": -2365.124716553288,
+            "mae_ms": 2365.124716553288,
+            "maximum_absolute_ms": 4965.9410430839,
+            "median_absolute_ms": 1779.4104308390022,
+            "p95_absolute_ms": 4625.083900226757,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -2541.451247165533,
+            "mae_ms": 2541.451247165533,
+            "maximum_absolute_ms": 4965.9410430839,
+            "median_absolute_ms": 2135.736961451247,
+            "p95_absolute_ms": 4625.083900226757,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 4,
+            "mae_change_ms": 361.1167800453515,
+            "regressions_over_20ms": 3,
+            "regressions_over_80ms": 3,
+            "unchanged": 0,
+            "worsened": 4
+          },
+          "mode": {
+            "improved": 5,
+            "mae_change_ms": 436.14512471655325,
+            "regressions_over_20ms": 3,
+            "regressions_over_80ms": 3,
+            "unchanged": 0,
+            "worsened": 3
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 0,
+            "mae_change_ms": 1614.2630385487528,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          },
+          "mode": {
+            "improved": 0,
+            "mae_change_ms": 1541.5873015873015,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.7188208616776,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.172335600907,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -136.40589569161,
+            "mae_ms": 407.50566893424036,
+            "maximum_absolute_ms": 1063.8321995464853,
+            "median_absolute_ms": 271.09977324263036,
+            "p95_absolute_ms": 1063.8321995464853,
+            "within_100ms": 4,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -375.1360544217687,
+            "mae_ms": 500.0453514739229,
+            "maximum_absolute_ms": 750.3628117913831,
+            "median_absolute_ms": 500.0,
+            "p95_absolute_ms": 750.3628117913831,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.718820861678,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.1723356009074,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -739.7278911564625,
+            "mae_ms": 750.8616780045351,
+            "maximum_absolute_ms": 2186.7120181405894,
+            "median_absolute_ms": 397.2335600907029,
+            "p95_absolute_ms": 2186.7120181405894,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -500.99773242630386,
+            "mae_ms": 999.8639455782313,
+            "maximum_absolute_ms": 2500.1814058956916,
+            "median_absolute_ms": 500.498866213152,
+            "p95_absolute_ms": 2500.1814058956916,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      }
+    },
+    "noise_30db": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 1016.2358276643992,
+            "median_width_ms": 640.0000000000002,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3209.8684807256222,
+            "physical_reference_included": 4,
+            "physical_reference_inclusion_fraction": 0.5
+          },
+          "median": {
+            "bias_ms": -148.74149659863951,
+            "mae_ms": 166.8367346938776,
+            "maximum_absolute_ms": 1218.843537414966,
+            "median_absolute_ms": 15.17006802721096,
+            "p95_absolute_ms": 803.1530612244892,
+            "within_100ms": 7,
+            "within_20ms": 5,
+            "within_50ms": 7
+          },
+          "mode": {
+            "bias_ms": -298.9455782312926,
+            "mae_ms": 317.04081632653066,
+            "maximum_absolute_ms": 1218.843537414966,
+            "median_absolute_ms": 22.142857142857224,
+            "p95_absolute_ms": 1218.843537414966,
+            "within_100ms": 6,
+            "within_20ms": 4,
+            "within_50ms": 6
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 1016.235827664399,
+            "median_width_ms": 640.0,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3209.868480725622,
+            "physical_reference_included": 1,
+            "physical_reference_inclusion_fraction": 0.125
+          },
+          "median": {
+            "bias_ms": -1770.8390022675737,
+            "mae_ms": 1770.8390022675737,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 992.063492063492,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -1921.043083900227,
+            "mae_ms": 1921.043083900227,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 1479.0022675736961,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 7,
+            "mae_change_ms": -240.66893424036277,
+            "regressions_over_20ms": 1,
+            "regressions_over_80ms": 1,
+            "unchanged": 0,
+            "worsened": 1
+          },
+          "mode": {
+            "improved": 6,
+            "mae_change_ms": -183.00453514739223,
+            "regressions_over_20ms": 2,
+            "regressions_over_80ms": 2,
+            "unchanged": 0,
+            "worsened": 2
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 0,
+            "mae_change_ms": 1019.9773242630386,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          },
+          "mode": {
+            "improved": 0,
+            "mae_change_ms": 921.1791383219954,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.7188208616776,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.172335600907,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -136.40589569161,
+            "mae_ms": 407.50566893424036,
+            "maximum_absolute_ms": 1063.8321995464853,
+            "median_absolute_ms": 271.09977324263036,
+            "p95_absolute_ms": 1063.8321995464853,
+            "within_100ms": 4,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -375.1360544217687,
+            "mae_ms": 500.0453514739229,
+            "maximum_absolute_ms": 750.3628117913831,
+            "median_absolute_ms": 500.0,
+            "p95_absolute_ms": 750.3628117913831,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.718820861678,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.1723356009074,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -739.7278911564625,
+            "mae_ms": 750.8616780045351,
+            "maximum_absolute_ms": 2186.7120181405894,
+            "median_absolute_ms": 397.2335600907029,
+            "p95_absolute_ms": 2186.7120181405894,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -500.99773242630386,
+            "mae_ms": 999.8639455782313,
+            "maximum_absolute_ms": 2500.1814058956916,
+            "median_absolute_ms": 500.498866213152,
+            "p95_absolute_ms": 2500.1814058956916,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      }
+    },
+    "noise_5db": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 1779.591836734694,
+            "median_width_ms": 927.3469387755101,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 4911.020408163265,
+            "physical_reference_included": 7,
+            "physical_reference_inclusion_fraction": 0.875
+          },
+          "median": {
+            "bias_ms": -1072.8231292517007,
+            "mae_ms": 1090.9183673469386,
+            "maximum_absolute_ms": 4218.843537414966,
+            "median_absolute_ms": 31.156462585033978,
+            "p95_absolute_ms": 4218.843537414966,
+            "within_100ms": 5,
+            "within_20ms": 3,
+            "within_50ms": 5
+          },
+          "mode": {
+            "bias_ms": -1072.8231292517007,
+            "mae_ms": 1090.9183673469386,
+            "maximum_absolute_ms": 4218.843537414966,
+            "median_absolute_ms": 31.156462585033978,
+            "p95_absolute_ms": 4218.843537414966,
+            "within_100ms": 5,
+            "within_20ms": 3,
+            "within_50ms": 5
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 1779.5918367346937,
+            "median_width_ms": 927.3469387755102,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 4911.020408163265,
+            "physical_reference_included": 3,
+            "physical_reference_inclusion_fraction": 0.375
+          },
+          "median": {
+            "bias_ms": -2694.920634920635,
+            "mae_ms": 2694.920634920635,
+            "maximum_absolute_ms": 4965.9410430839,
+            "median_absolute_ms": 2479.0022675736964,
+            "p95_absolute_ms": 4965.9410430839,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -2694.920634920635,
+            "mae_ms": 2694.920634920635,
+            "maximum_absolute_ms": 4965.9410430839,
+            "median_absolute_ms": 2479.0022675736964,
+            "p95_absolute_ms": 4965.9410430839,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 3,
+            "mae_change_ms": 683.4126984126984,
+            "regressions_over_20ms": 3,
+            "regressions_over_80ms": 3,
+            "unchanged": 0,
+            "worsened": 5
+          },
+          "mode": {
+            "improved": 6,
+            "mae_change_ms": 590.8730158730158,
+            "regressions_over_20ms": 2,
+            "regressions_over_80ms": 2,
+            "unchanged": 0,
+            "worsened": 2
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 0,
+            "mae_change_ms": 1944.0589569160998,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          },
+          "mode": {
+            "improved": 0,
+            "mae_change_ms": 1695.0566893424034,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.7188208616776,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.172335600907,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -136.40589569161,
+            "mae_ms": 407.50566893424036,
+            "maximum_absolute_ms": 1063.8321995464853,
+            "median_absolute_ms": 271.09977324263036,
+            "p95_absolute_ms": 1063.8321995464853,
+            "within_100ms": 4,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -375.1360544217687,
+            "mae_ms": 500.0453514739229,
+            "maximum_absolute_ms": 750.3628117913831,
+            "median_absolute_ms": 500.0,
+            "p95_absolute_ms": 750.3628117913831,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.718820861678,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.1723356009074,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -739.7278911564625,
+            "mae_ms": 750.8616780045351,
+            "maximum_absolute_ms": 2186.7120181405894,
+            "median_absolute_ms": 397.2335600907029,
+            "p95_absolute_ms": 2186.7120181405894,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -500.99773242630386,
+            "mae_ms": 999.8639455782313,
+            "maximum_absolute_ms": 2500.1814058956916,
+            "median_absolute_ms": 500.498866213152,
+            "p95_absolute_ms": 2500.1814058956916,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      }
+    },
+    "pitch_glide": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 515.9183673469387,
+            "median_width_ms": 417.95918367346917,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 1165.0612244897957,
+            "physical_reference_included": 1,
+            "physical_reference_inclusion_fraction": 0.25
+          },
+          "median": {
+            "bias_ms": 27.585034013605366,
+            "mae_ms": 27.585034013605366,
+            "maximum_absolute_ms": 39.11564625850315,
+            "median_absolute_ms": 31.156462585033978,
+            "p95_absolute_ms": 37.92176870748277,
+            "within_100ms": 4,
+            "within_20ms": 1,
+            "within_50ms": 4
+          },
+          "mode": {
+            "bias_ms": 327.9931972789115,
+            "mae_ms": 327.9931972789115,
+            "maximum_absolute_ms": 1232.7891156462586,
+            "median_absolute_ms": 35.13605442176856,
+            "p95_absolute_ms": 1053.7380952380947,
+            "within_100ms": 3,
+            "within_20ms": 1,
+            "within_50ms": 3
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 515.9183673469389,
+            "median_width_ms": 417.9591836734696,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 1165.061224489796,
+            "physical_reference_included": 2,
+            "physical_reference_inclusion_fraction": 0.5
+          },
+          "median": {
+            "bias_ms": -1594.5124716553287,
+            "mae_ms": 1594.5124716553287,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 852.063492063492,
+            "p95_absolute_ms": 3515.9410430838993,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -1294.1043083900227,
+            "mae_ms": 1411.9501133786848,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 723.0839002267574,
+            "p95_absolute_ms": 3481.7777777777765,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 4
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 3,
+            "mae_change_ms": -379.920634920635,
+            "regressions_over_20ms": 0,
+            "regressions_over_80ms": 0,
+            "unchanged": 0,
+            "worsened": 1
+          },
+          "mode": {
+            "improved": 3,
+            "mae_change_ms": -172.05215419501138,
+            "regressions_over_20ms": 1,
+            "regressions_over_80ms": 1,
+            "unchanged": 0,
+            "worsened": 1
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 0,
+            "mae_change_ms": 843.6507936507937,
+            "regressions_over_20ms": 4,
+            "regressions_over_80ms": 4,
+            "unchanged": 0,
+            "worsened": 4
+          },
+          "mode": {
+            "improved": 1,
+            "mae_change_ms": 412.0861678004535,
+            "regressions_over_20ms": 3,
+            "regressions_over_80ms": 3,
+            "unchanged": 0,
+            "worsened": 3
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.7188208616776,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3798.349206349206,
+            "physical_reference_included": 4,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -136.40589569161,
+            "mae_ms": 407.50566893424036,
+            "maximum_absolute_ms": 1063.8321995464853,
+            "median_absolute_ms": 271.09977324263036,
+            "p95_absolute_ms": 972.0600907029477,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 1
+          },
+          "mode": {
+            "bias_ms": -375.1360544217687,
+            "mae_ms": 500.0453514739229,
+            "maximum_absolute_ms": 750.3628117913831,
+            "median_absolute_ms": 500.0,
+            "p95_absolute_ms": 712.8083900226756,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800458,
+            "median_width_ms": 2523.718820861678,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3798.3492063492063,
+            "physical_reference_included": 4,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -739.7278911564625,
+            "mae_ms": 750.8616780045351,
+            "maximum_absolute_ms": 2186.7120181405894,
+            "median_absolute_ms": 397.2335600907029,
+            "p95_absolute_ms": 1926.589569160997,
+            "within_100ms": 1,
+            "within_20ms": 0,
+            "within_50ms": 1
+          },
+          "mode": {
+            "bias_ms": -500.99773242630386,
+            "mae_ms": 999.8639455782313,
+            "maximum_absolute_ms": 2500.1814058956916,
+            "median_absolute_ms": 500.498866213152,
+            "p95_absolute_ms": 2200.385487528344,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 4
+      }
+    },
+    "quiet_first": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 1355.1020408163265,
+            "median_width_ms": 600.8163265306123,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 4205.714285714285,
+            "physical_reference_included": 0,
+            "physical_reference_inclusion_fraction": 0.0
+          },
+          "median": {
+            "bias_ms": 321.46258503401367,
+            "mae_ms": 321.46258503401367,
+            "maximum_absolute_ms": 1232.7891156462586,
+            "median_absolute_ms": 22.074829931972886,
+            "p95_absolute_ms": 1232.7891156462586,
+            "within_100ms": 6,
+            "within_20ms": 4,
+            "within_50ms": 6
+          },
+          "mode": {
+            "bias_ms": 321.46258503401367,
+            "mae_ms": 321.46258503401367,
+            "maximum_absolute_ms": 1232.7891156462586,
+            "median_absolute_ms": 22.074829931972886,
+            "p95_absolute_ms": 1232.7891156462586,
+            "within_100ms": 6,
+            "within_20ms": 4,
+            "within_50ms": 6
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 1355.1020408163267,
+            "median_width_ms": 600.8163265306123,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 4205.714285714286,
+            "physical_reference_included": 4,
+            "physical_reference_inclusion_fraction": 0.5
+          },
+          "median": {
+            "bias_ms": -1300.634920634921,
+            "mae_ms": 1418.480725623583,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 736.1451247165535,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -1300.634920634921,
+            "mae_ms": 1418.480725623583,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 736.1451247165535,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 6,
+            "mae_change_ms": -86.04308390022669,
+            "regressions_over_20ms": 2,
+            "regressions_over_80ms": 2,
+            "unchanged": 0,
+            "worsened": 2
+          },
+          "mode": {
+            "improved": 6,
+            "mae_change_ms": -178.58276643990922,
+            "regressions_over_20ms": 2,
+            "regressions_over_80ms": 2,
+            "unchanged": 0,
+            "worsened": 2
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 2,
+            "mae_change_ms": 667.6190476190478,
+            "regressions_over_20ms": 6,
+            "regressions_over_80ms": 6,
+            "unchanged": 0,
+            "worsened": 6
+          },
+          "mode": {
+            "improved": 2,
+            "mae_change_ms": 418.61678004535156,
+            "regressions_over_20ms": 6,
+            "regressions_over_80ms": 6,
+            "unchanged": 0,
+            "worsened": 6
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.7188208616776,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.172335600907,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -136.40589569161,
+            "mae_ms": 407.50566893424036,
+            "maximum_absolute_ms": 1063.8321995464853,
+            "median_absolute_ms": 271.09977324263036,
+            "p95_absolute_ms": 1063.8321995464853,
+            "within_100ms": 4,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -375.1360544217687,
+            "mae_ms": 500.0453514739229,
+            "maximum_absolute_ms": 750.3628117913831,
+            "median_absolute_ms": 500.0,
+            "p95_absolute_ms": 750.3628117913831,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.718820861678,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.1723356009074,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -739.7278911564625,
+            "mae_ms": 750.8616780045351,
+            "maximum_absolute_ms": 2186.7120181405894,
+            "median_absolute_ms": 397.2335600907029,
+            "p95_absolute_ms": 2186.7120181405894,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -500.99773242630386,
+            "mae_ms": 999.8639455782313,
+            "maximum_absolute_ms": 2500.1814058956916,
+            "median_absolute_ms": 500.498866213152,
+            "p95_absolute_ms": 2500.1814058956916,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      }
+    },
+    "quiet_second": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 326.53061224489795,
+            "median_width_ms": 39.18367346938771,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 1227.7551020408164,
+            "physical_reference_included": 4,
+            "physical_reference_inclusion_fraction": 0.5
+          },
+          "median": {
+            "bias_ms": 7.993197278911509,
+            "mae_ms": 23.16326530612247,
+            "maximum_absolute_ms": 31.156462585033978,
+            "median_absolute_ms": 24.183673469387713,
+            "p95_absolute_ms": 31.156462585033978,
+            "within_100ms": 8,
+            "within_20ms": 4,
+            "within_50ms": 8
+          },
+          "mode": {
+            "bias_ms": 7.993197278911509,
+            "mae_ms": 23.16326530612247,
+            "maximum_absolute_ms": 31.156462585033978,
+            "median_absolute_ms": 24.183673469387713,
+            "p95_absolute_ms": 31.156462585033978,
+            "within_100ms": 8,
+            "within_20ms": 4,
+            "within_50ms": 8
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 326.53061224489795,
+            "median_width_ms": 39.18367346938771,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 1227.7551020408164,
+            "physical_reference_included": 2,
+            "physical_reference_inclusion_fraction": 0.25
+          },
+          "median": {
+            "bias_ms": -1614.1043083900227,
+            "mae_ms": 1614.1043083900227,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 865.124716553288,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -1614.1043083900227,
+            "mae_ms": 1614.1043083900227,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 865.124716553288,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 6,
+            "mae_change_ms": -384.3424036281179,
+            "regressions_over_20ms": 0,
+            "regressions_over_80ms": 0,
+            "unchanged": 0,
+            "worsened": 2
+          },
+          "mode": {
+            "improved": 8,
+            "mae_change_ms": -476.8820861678004,
+            "regressions_over_20ms": 0,
+            "regressions_over_80ms": 0,
+            "unchanged": 0,
+            "worsened": 0
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 0,
+            "mae_change_ms": 863.2426303854876,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          },
+          "mode": {
+            "improved": 0,
+            "mae_change_ms": 614.2403628117913,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.7188208616776,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.172335600907,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -136.40589569161,
+            "mae_ms": 407.50566893424036,
+            "maximum_absolute_ms": 1063.8321995464853,
+            "median_absolute_ms": 271.09977324263036,
+            "p95_absolute_ms": 1063.8321995464853,
+            "within_100ms": 4,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -375.1360544217687,
+            "mae_ms": 500.0453514739229,
+            "maximum_absolute_ms": 750.3628117913831,
+            "median_absolute_ms": 500.0,
+            "p95_absolute_ms": 750.3628117913831,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.718820861678,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.1723356009074,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -739.7278911564625,
+            "mae_ms": 750.8616780045351,
+            "maximum_absolute_ms": 2186.7120181405894,
+            "median_absolute_ms": 397.2335600907029,
+            "p95_absolute_ms": 2186.7120181405894,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -500.99773242630386,
+            "mae_ms": 999.8639455782313,
+            "maximum_absolute_ms": 2500.1814058956916,
+            "median_absolute_ms": 500.498866213152,
+            "p95_absolute_ms": 2500.1814058956916,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      }
+    },
+    "short_reverb": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 1377.9591836734694,
+            "median_width_ms": 626.9387755102041,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 4231.836734693878,
+            "physical_reference_included": 2,
+            "physical_reference_inclusion_fraction": 0.25
+          },
+          "median": {
+            "bias_ms": 27.585034013605366,
+            "mae_ms": 27.585034013605366,
+            "maximum_absolute_ms": 39.11564625850315,
+            "median_absolute_ms": 31.156462585033978,
+            "p95_absolute_ms": 39.11564625850315,
+            "within_100ms": 8,
+            "within_20ms": 2,
+            "within_50ms": 8
+          },
+          "mode": {
+            "bias_ms": 27.585034013605366,
+            "mae_ms": 27.585034013605366,
+            "maximum_absolute_ms": 39.11564625850315,
+            "median_absolute_ms": 31.156462585033978,
+            "p95_absolute_ms": 39.11564625850315,
+            "within_100ms": 8,
+            "within_20ms": 2,
+            "within_50ms": 8
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 1377.9591836734694,
+            "median_width_ms": 626.9387755102043,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 4231.836734693878,
+            "physical_reference_included": 2,
+            "physical_reference_inclusion_fraction": 0.25
+          },
+          "median": {
+            "bias_ms": -1594.5124716553287,
+            "mae_ms": 1594.5124716553287,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 852.063492063492,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -1594.5124716553287,
+            "mae_ms": 1594.5124716553287,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 852.063492063492,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 6,
+            "mae_change_ms": -379.920634920635,
+            "regressions_over_20ms": 0,
+            "regressions_over_80ms": 0,
+            "unchanged": 0,
+            "worsened": 2
+          },
+          "mode": {
+            "improved": 8,
+            "mae_change_ms": -472.4603174603175,
+            "regressions_over_20ms": 0,
+            "regressions_over_80ms": 0,
+            "unchanged": 0,
+            "worsened": 0
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 0,
+            "mae_change_ms": 843.6507936507937,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          },
+          "mode": {
+            "improved": 0,
+            "mae_change_ms": 594.6485260770975,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.7188208616776,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.172335600907,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -136.40589569161,
+            "mae_ms": 407.50566893424036,
+            "maximum_absolute_ms": 1063.8321995464853,
+            "median_absolute_ms": 271.09977324263036,
+            "p95_absolute_ms": 1063.8321995464853,
+            "within_100ms": 4,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -375.1360544217687,
+            "mae_ms": 500.0453514739229,
+            "maximum_absolute_ms": 750.3628117913831,
+            "median_absolute_ms": 500.0,
+            "p95_absolute_ms": 750.3628117913831,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.718820861678,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.1723356009074,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -739.7278911564625,
+            "mae_ms": 750.8616780045351,
+            "maximum_absolute_ms": 2186.7120181405894,
+            "median_absolute_ms": 397.2335600907029,
+            "p95_absolute_ms": 2186.7120181405894,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -500.99773242630386,
+            "mae_ms": 999.8639455782313,
+            "maximum_absolute_ms": 2500.1814058956916,
+            "median_absolute_ms": 500.498866213152,
+            "p95_absolute_ms": 2500.1814058956916,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      }
+    },
+    "slow_attack": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 1580.408163265306,
+            "median_width_ms": 626.9387755102041,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 5041.632653061224,
+            "physical_reference_included": 4,
+            "physical_reference_inclusion_fraction": 0.5
+          },
+          "median": {
+            "bias_ms": 17.789115646258495,
+            "mae_ms": 17.789115646258495,
+            "maximum_absolute_ms": 39.11564625850315,
+            "median_absolute_ms": 10.952380952381077,
+            "p95_absolute_ms": 36.329931972788934,
+            "within_100ms": 8,
+            "within_20ms": 5,
+            "within_50ms": 8
+          },
+          "mode": {
+            "bias_ms": 21.054421768707414,
+            "mae_ms": 21.054421768707414,
+            "maximum_absolute_ms": 39.11564625850315,
+            "median_absolute_ms": 20.03401360544217,
+            "p95_absolute_ms": 39.11564625850315,
+            "within_100ms": 8,
+            "within_20ms": 4,
+            "within_50ms": 8
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 1580.408163265306,
+            "median_width_ms": 626.9387755102041,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 5041.632653061224,
+            "physical_reference_included": 4,
+            "physical_reference_inclusion_fraction": 0.5
+          },
+          "median": {
+            "bias_ms": -1604.3083900226757,
+            "mae_ms": 1604.3083900226757,
+            "maximum_absolute_ms": 3992.063492063492,
+            "median_absolute_ms": 852.063492063492,
+            "p95_absolute_ms": 3992.063492063492,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -1601.0430839002267,
+            "mae_ms": 1601.0430839002267,
+            "maximum_absolute_ms": 3992.063492063492,
+            "median_absolute_ms": 852.063492063492,
+            "p95_absolute_ms": 3992.063492063492,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 6,
+            "mae_change_ms": -389.71655328798187,
+            "regressions_over_20ms": 0,
+            "regressions_over_80ms": 0,
+            "unchanged": 0,
+            "worsened": 2
+          },
+          "mode": {
+            "improved": 8,
+            "mae_change_ms": -478.9909297052155,
+            "regressions_over_20ms": 0,
+            "regressions_over_80ms": 0,
+            "unchanged": 0,
+            "worsened": 0
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 0,
+            "mae_change_ms": 853.4467120181407,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          },
+          "mode": {
+            "improved": 0,
+            "mae_change_ms": 601.1791383219954,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.7188208616776,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.172335600907,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -136.40589569161,
+            "mae_ms": 407.50566893424036,
+            "maximum_absolute_ms": 1063.8321995464853,
+            "median_absolute_ms": 271.09977324263036,
+            "p95_absolute_ms": 1063.8321995464853,
+            "within_100ms": 4,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -375.1360544217687,
+            "mae_ms": 500.0453514739229,
+            "maximum_absolute_ms": 750.3628117913831,
+            "median_absolute_ms": 500.0,
+            "p95_absolute_ms": 750.3628117913831,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.718820861678,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.1723356009074,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -739.7278911564625,
+            "mae_ms": 750.8616780045351,
+            "maximum_absolute_ms": 2186.7120181405894,
+            "median_absolute_ms": 397.2335600907029,
+            "p95_absolute_ms": 2186.7120181405894,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -500.99773242630386,
+            "mae_ms": 999.8639455782313,
+            "maximum_absolute_ms": 2500.1814058956916,
+            "median_absolute_ms": 500.498866213152,
+            "p95_absolute_ms": 2500.1814058956916,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      }
+    },
+    "slow_decay": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 515.9183673469387,
+            "median_width_ms": 417.95918367346917,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 1227.7551020408164,
+            "physical_reference_included": 2,
+            "physical_reference_inclusion_fraction": 0.25
+          },
+          "median": {
+            "bias_ms": 177.78911564625844,
+            "mae_ms": 177.78911564625844,
+            "maximum_absolute_ms": 1232.7891156462586,
+            "median_absolute_ms": 31.156462585033978,
+            "p95_absolute_ms": 815.0034013605435,
+            "within_100ms": 7,
+            "within_20ms": 2,
+            "within_50ms": 7
+          },
+          "mode": {
+            "bias_ms": 327.9931972789115,
+            "mae_ms": 327.9931972789115,
+            "maximum_absolute_ms": 1232.7891156462586,
+            "median_absolute_ms": 35.13605442176856,
+            "p95_absolute_ms": 1232.7891156462586,
+            "within_100ms": 6,
+            "within_20ms": 2,
+            "within_50ms": 6
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 515.9183673469389,
+            "median_width_ms": 417.9591836734696,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 1227.7551020408164,
+            "physical_reference_included": 4,
+            "physical_reference_inclusion_fraction": 0.5
+          },
+          "median": {
+            "bias_ms": -1444.3083900226757,
+            "mae_ms": 1503.2312925170068,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 738.1859410430839,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -1294.1043083900227,
+            "mae_ms": 1411.9501133786848,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 723.0839002267574,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 6,
+            "mae_change_ms": -229.71655328798192,
+            "regressions_over_20ms": 1,
+            "regressions_over_80ms": 1,
+            "unchanged": 0,
+            "worsened": 2
+          },
+          "mode": {
+            "improved": 6,
+            "mae_change_ms": -172.05215419501138,
+            "regressions_over_20ms": 2,
+            "regressions_over_80ms": 2,
+            "unchanged": 0,
+            "worsened": 2
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 1,
+            "mae_change_ms": 752.3696145124718,
+            "regressions_over_20ms": 7,
+            "regressions_over_80ms": 7,
+            "unchanged": 0,
+            "worsened": 7
+          },
+          "mode": {
+            "improved": 2,
+            "mae_change_ms": 412.0861678004535,
+            "regressions_over_20ms": 6,
+            "regressions_over_80ms": 6,
+            "unchanged": 0,
+            "worsened": 6
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.7188208616776,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.172335600907,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -136.40589569161,
+            "mae_ms": 407.50566893424036,
+            "maximum_absolute_ms": 1063.8321995464853,
+            "median_absolute_ms": 271.09977324263036,
+            "p95_absolute_ms": 1063.8321995464853,
+            "within_100ms": 4,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -375.1360544217687,
+            "mae_ms": 500.0453514739229,
+            "maximum_absolute_ms": 750.3628117913831,
+            "median_absolute_ms": 500.0,
+            "p95_absolute_ms": 750.3628117913831,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.718820861678,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.1723356009074,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -739.7278911564625,
+            "mae_ms": 750.8616780045351,
+            "maximum_absolute_ms": 2186.7120181405894,
+            "median_absolute_ms": 397.2335600907029,
+            "p95_absolute_ms": 2186.7120181405894,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -500.99773242630386,
+            "mae_ms": 999.8639455782313,
+            "maximum_absolute_ms": 2500.1814058956916,
+            "median_absolute_ms": 500.498866213152,
+            "p95_absolute_ms": 2500.1814058956916,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      }
+    },
+    "tone_0db": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 724.8979591836735,
+            "median_width_ms": 822.8571428571429,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 1253.8775510204082,
+            "physical_reference_included": 4,
+            "physical_reference_inclusion_fraction": 0.5
+          },
+          "median": {
+            "bias_ms": 21.054421768707527,
+            "mae_ms": 21.054421768707527,
+            "maximum_absolute_ms": 31.156462585033978,
+            "median_absolute_ms": 22.074829931972886,
+            "p95_absolute_ms": 31.156462585033978,
+            "within_100ms": 8,
+            "within_20ms": 4,
+            "within_50ms": 8
+          },
+          "mode": {
+            "bias_ms": 21.054421768707527,
+            "mae_ms": 21.054421768707527,
+            "maximum_absolute_ms": 31.156462585033978,
+            "median_absolute_ms": 22.074829931972886,
+            "p95_absolute_ms": 31.156462585033978,
+            "within_100ms": 8,
+            "within_20ms": 4,
+            "within_50ms": 8
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 724.8979591836735,
+            "median_width_ms": 822.8571428571429,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 1253.8775510204082,
+            "physical_reference_included": 2,
+            "physical_reference_inclusion_fraction": 0.25
+          },
+          "median": {
+            "bias_ms": -1601.043083900227,
+            "mae_ms": 1601.043083900227,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 852.063492063492,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -1601.043083900227,
+            "mae_ms": 1601.043083900227,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 852.063492063492,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 6,
+            "mae_change_ms": -386.45124716553283,
+            "regressions_over_20ms": 0,
+            "regressions_over_80ms": 0,
+            "unchanged": 0,
+            "worsened": 2
+          },
+          "mode": {
+            "improved": 8,
+            "mae_change_ms": -478.99092970521536,
+            "regressions_over_20ms": 0,
+            "regressions_over_80ms": 0,
+            "unchanged": 0,
+            "worsened": 0
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 0,
+            "mae_change_ms": 850.1814058956918,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          },
+          "mode": {
+            "improved": 0,
+            "mae_change_ms": 601.1791383219955,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.7188208616776,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.172335600907,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -136.40589569161,
+            "mae_ms": 407.50566893424036,
+            "maximum_absolute_ms": 1063.8321995464853,
+            "median_absolute_ms": 271.09977324263036,
+            "p95_absolute_ms": 1063.8321995464853,
+            "within_100ms": 4,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -375.1360544217687,
+            "mae_ms": 500.0453514739229,
+            "maximum_absolute_ms": 750.3628117913831,
+            "median_absolute_ms": 500.0,
+            "p95_absolute_ms": 750.3628117913831,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.718820861678,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.1723356009074,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -739.7278911564625,
+            "mae_ms": 750.8616780045351,
+            "maximum_absolute_ms": 2186.7120181405894,
+            "median_absolute_ms": 397.2335600907029,
+            "p95_absolute_ms": 2186.7120181405894,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -500.99773242630386,
+            "mae_ms": 999.8639455782313,
+            "maximum_absolute_ms": 2500.1814058956916,
+            "median_absolute_ms": 500.498866213152,
+            "p95_absolute_ms": 2500.1814058956916,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      }
+    },
+    "tone_10db": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 724.8979591836735,
+            "median_width_ms": 822.8571428571429,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 1253.8775510204082,
+            "physical_reference_included": 4,
+            "physical_reference_inclusion_fraction": 0.5
+          },
+          "median": {
+            "bias_ms": 21.054421768707527,
+            "mae_ms": 21.054421768707527,
+            "maximum_absolute_ms": 31.156462585033978,
+            "median_absolute_ms": 22.074829931972886,
+            "p95_absolute_ms": 31.156462585033978,
+            "within_100ms": 8,
+            "within_20ms": 4,
+            "within_50ms": 8
+          },
+          "mode": {
+            "bias_ms": 21.054421768707527,
+            "mae_ms": 21.054421768707527,
+            "maximum_absolute_ms": 31.156462585033978,
+            "median_absolute_ms": 22.074829931972886,
+            "p95_absolute_ms": 31.156462585033978,
+            "within_100ms": 8,
+            "within_20ms": 4,
+            "within_50ms": 8
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 724.8979591836735,
+            "median_width_ms": 822.8571428571429,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 1253.8775510204082,
+            "physical_reference_included": 2,
+            "physical_reference_inclusion_fraction": 0.25
+          },
+          "median": {
+            "bias_ms": -1601.043083900227,
+            "mae_ms": 1601.043083900227,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 852.063492063492,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -1601.043083900227,
+            "mae_ms": 1601.043083900227,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 852.063492063492,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 6,
+            "mae_change_ms": -386.45124716553283,
+            "regressions_over_20ms": 0,
+            "regressions_over_80ms": 0,
+            "unchanged": 0,
+            "worsened": 2
+          },
+          "mode": {
+            "improved": 8,
+            "mae_change_ms": -478.99092970521536,
+            "regressions_over_20ms": 0,
+            "regressions_over_80ms": 0,
+            "unchanged": 0,
+            "worsened": 0
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 0,
+            "mae_change_ms": 850.1814058956918,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          },
+          "mode": {
+            "improved": 0,
+            "mae_change_ms": 601.1791383219955,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.7188208616776,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.172335600907,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -136.40589569161,
+            "mae_ms": 407.50566893424036,
+            "maximum_absolute_ms": 1063.8321995464853,
+            "median_absolute_ms": 271.09977324263036,
+            "p95_absolute_ms": 1063.8321995464853,
+            "within_100ms": 4,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -375.1360544217687,
+            "mae_ms": 500.0453514739229,
+            "maximum_absolute_ms": 750.3628117913831,
+            "median_absolute_ms": 500.0,
+            "p95_absolute_ms": 750.3628117913831,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.718820861678,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.1723356009074,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -739.7278911564625,
+            "mae_ms": 750.8616780045351,
+            "maximum_absolute_ms": 2186.7120181405894,
+            "median_absolute_ms": 397.2335600907029,
+            "p95_absolute_ms": 2186.7120181405894,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -500.99773242630386,
+            "mae_ms": 999.8639455782313,
+            "maximum_absolute_ms": 2500.1814058956916,
+            "median_absolute_ms": 500.498866213152,
+            "p95_absolute_ms": 2500.1814058956916,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      }
+    },
+    "tone_20db": {
+      "acoustic": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 724.8979591836735,
+            "median_width_ms": 822.8571428571429,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 1253.8775510204082,
+            "physical_reference_included": 4,
+            "physical_reference_inclusion_fraction": 0.5
+          },
+          "median": {
+            "bias_ms": 21.054421768707527,
+            "mae_ms": 21.054421768707527,
+            "maximum_absolute_ms": 31.156462585033978,
+            "median_absolute_ms": 22.074829931972886,
+            "p95_absolute_ms": 31.156462585033978,
+            "within_100ms": 8,
+            "within_20ms": 4,
+            "within_50ms": 8
+          },
+          "mode": {
+            "bias_ms": 21.054421768707527,
+            "mae_ms": 21.054421768707527,
+            "maximum_absolute_ms": 31.156462585033978,
+            "median_absolute_ms": 22.074829931972886,
+            "p95_absolute_ms": 31.156462585033978,
+            "within_100ms": 8,
+            "within_20ms": 4,
+            "within_50ms": 8
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 724.8979591836735,
+            "median_width_ms": 822.8571428571429,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 1253.8775510204082,
+            "physical_reference_included": 2,
+            "physical_reference_inclusion_fraction": 0.25
+          },
+          "median": {
+            "bias_ms": -1601.043083900227,
+            "mae_ms": 1601.043083900227,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 852.063492063492,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          },
+          "mode": {
+            "bias_ms": -1601.043083900227,
+            "mae_ms": 1601.043083900227,
+            "maximum_absolute_ms": 3965.9410430839002,
+            "median_absolute_ms": 852.063492063492,
+            "p95_absolute_ms": 3965.9410430839002,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      },
+      "paired_acoustic_vs_uniform": {
+        "entry": {
+          "median": {
+            "improved": 6,
+            "mae_change_ms": -386.45124716553283,
+            "regressions_over_20ms": 0,
+            "regressions_over_80ms": 0,
+            "unchanged": 0,
+            "worsened": 2
+          },
+          "mode": {
+            "improved": 8,
+            "mae_change_ms": -478.99092970521536,
+            "regressions_over_20ms": 0,
+            "regressions_over_80ms": 0,
+            "unchanged": 0,
+            "worsened": 0
+          }
+        },
+        "exit": {
+          "median": {
+            "improved": 0,
+            "mae_change_ms": 850.1814058956918,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          },
+          "mode": {
+            "improved": 0,
+            "mae_change_ms": 601.1791383219955,
+            "regressions_over_20ms": 8,
+            "regressions_over_80ms": 8,
+            "unchanged": 0,
+            "worsened": 8
+          }
+        }
+      },
+      "uniform": {
+        "entry": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.7188208616776,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.172335600907,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -136.40589569161,
+            "mae_ms": 407.50566893424036,
+            "maximum_absolute_ms": 1063.8321995464853,
+            "median_absolute_ms": 271.09977324263036,
+            "p95_absolute_ms": 1063.8321995464853,
+            "within_100ms": 4,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -375.1360544217687,
+            "mae_ms": 500.0453514739229,
+            "maximum_absolute_ms": 750.3628117913831,
+            "median_absolute_ms": 500.0,
+            "p95_absolute_ms": 750.3628117913831,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "exit": {
+          "credible_interval": {
+            "mean_width_ms": 2628.2086167800453,
+            "median_width_ms": 2523.718820861678,
+            "nominal_posterior_mass": 0.9,
+            "p95_width_ms": 3924.1723356009074,
+            "physical_reference_included": 8,
+            "physical_reference_inclusion_fraction": 1.0
+          },
+          "median": {
+            "bias_ms": -739.7278911564625,
+            "mae_ms": 750.8616780045351,
+            "maximum_absolute_ms": 2186.7120181405894,
+            "median_absolute_ms": 397.2335600907029,
+            "p95_absolute_ms": 2186.7120181405894,
+            "within_100ms": 2,
+            "within_20ms": 0,
+            "within_50ms": 2
+          },
+          "mode": {
+            "bias_ms": -500.99773242630386,
+            "mae_ms": 999.8639455782313,
+            "maximum_absolute_ms": 2500.1814058956916,
+            "median_absolute_ms": 500.498866213152,
+            "p95_absolute_ms": 2500.1814058956916,
+            "within_100ms": 0,
+            "within_20ms": 0,
+            "within_50ms": 0
+          }
+        },
+        "occurrences": 8
+      }
+    }
+  },
+  "complete": true,
+  "completed_packages": 94,
+  "condition_count": 24,
+  "ctc_blank_is_acoustic_silence": false,
+  "ctc_events_are_full_phoneme_boundaries": false,
+  "elapsed_seconds": 7.595969694957603,
+  "exhaustive_oracle": {
+    "comparisons": 150,
+    "feasible": 90,
+    "impossible": 60,
+    "maximum_absolute_residual": 1.887379141862766e-15,
+    "passed": 150,
+    "repeated_label_feasible_cases": 32
+  },
+  "experiment": "GNB-SING-14B",
+  "fixture_count": 94,
+  "frame_period_seconds": 0.0029024943310657597,
+  "gpu_used": false,
+  "implementation_qualified": true,
+  "limitations": [
+    "Known target sequence on exposed synthetic fixtures.",
+    "Only two distinct lexical identities.",
+    "Repeated occurrence handling qualified on tiny fixtures.",
+    "Uniform path control is not a fitted duration model.",
+    "CTC label entry and exit are not full phoneme boundaries.",
+    "Physical reference inclusion is not calibrated token-event coverage.",
+    "No independent natural-song accuracy.",
+    "No recognition acceptance criterion changed.",
+    "No production candidate or CTC fusion."
+  ],
+  "maximum_normalization_error": 1.0613732115416497e-13,
+  "maximum_partition_residual": 1.7763568394002505e-14,
+  "model_loaded": false,
+  "natural_recordings_accessed": false,
+  "new_inference": false,
+  "new_separation": false,
+  "partition_checks": 188,
+  "posterior_evaluations": 188,
+  "prediction_freeze_sha256": "a1a20310f2e823bb6dc9d68dd9b1f32d6cc5231893a2b2670b7713e6eb2152de",
+  "production_changes": false,
+  "protected_holdouts_accessed": false,
+  "reference_scoring_started": true,
+  "revision": 1,
+  "scored_occurrences": 376,
+  "variants": [
+    "acoustic",
+    "uniform"
+  ]
+}
