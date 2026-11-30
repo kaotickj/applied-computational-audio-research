@@ -1,0 +1,149 @@
+{
+  "experiment": "GNB-SING-19F-2C-1",
+  "revision": 1,
+  "complete": true,
+  "weight_identity_verified": true,
+  "source_identity_verified": true,
+  "runtime_qualified": false,
+  "model_loaded": false,
+  "checkpoint_deserialized": false,
+  "new_inference": false,
+  "cpu_inference": false,
+  "gpu_inference": false,
+  "packages_installed": false,
+  "training_data_acquired": false,
+  "production_changes": false,
+  "commercial_use_qualified": false,
+  "research_scope": "Private noncommercial research",
+  "references": [
+    {
+      "citation": "Rousso, R., Cohen, E., and Keshet, J. (2026). FALCON: Fully Differentiable Neural Forced Alignment.",
+      "url": "https://arxiv.org/abs/2606.25460",
+      "application": "Independent speech acoustic reviewer candidate.",
+      "limitation": "Speech performance is not singing validation."
+    },
+    {
+      "citation": "FALCON author source repository.",
+      "url": "https://github.com/MLSpeech/FALCON/tree/3d6e3d876ebaf2472757720d92222d55dd7410f8",
+      "application": "Pinned architecture and serialization review."
+    },
+    {
+      "citation": "FALCON author-published TIMIT checkpoint.",
+      "url": "https://huggingface.co/MLSpeech/FALCON-weights/blob/b94a36298af110fd78a6083ca4108f2a288125f7/falcon_timit_english.pt",
+      "application": "Checkpoint identity and MIT license metadata.",
+      "limitation": "Underlying corpus agreement and operational rights have not been independently established."
+    },
+    {
+      "citation": "Garofolo et al. (1993). TIMIT Acoustic-Phonetic Continuous Speech Corpus, LDC93S1.",
+      "url": "https://doi.org/10.35111/17gk-bn40",
+      "application": "Original training-corpus provenance.",
+      "limitation": "Corpus not acquired in this experiment."
+    }
+  ],
+  "ai_assistance": "ChatGPT",
+  "weight_sha256": "a8f223c6ebdc56506a358ce74748b588c983ae68a53da45d9bd1ce7c1f3af016",
+  "weight_bytes": 347332226,
+  "acquisition_disposition": "downloaded_verified",
+  "architecture": {
+    "sample_rate": 16000,
+    "convolutions": [
+      {
+        "kernel": 10,
+        "stride": 5,
+        "padding": 0
+      },
+      {
+        "kernel": 8,
+        "stride": 4,
+        "padding": 0
+      },
+      {
+        "kernel": 4,
+        "stride": 2,
+        "padding": 0
+      },
+      {
+        "kernel": 4,
+        "stride": 2,
+        "padding": 0
+      },
+      {
+        "kernel": 4,
+        "stride": 2,
+        "padding": 0
+      }
+    ],
+    "stride_samples": 160,
+    "receptive_field_samples": 465,
+    "first_center_samples": 232.0,
+    "first_center_ms": 14.5,
+    "nominal_frame_ms": 10.0,
+    "upstream_clock_samples_per_frame": 161.34011627906978,
+    "upstream_clock_slope_difference_ms_per_second": 8.375726744186185,
+    "upstream_loader_uses_dill": true,
+    "upstream_dense_decoder_present": true,
+    "native_head_extraction_anchors_verified": true,
+    "clock_runtime_validated": false,
+    "gpu_runtime_validated": false
+  },
+  "serialization": {
+    "archive_format": "PyTorch ZIP candidate",
+    "archive_members": 210,
+    "pickle_metadata_bytes": 29041,
+    "pickle_metadata_sha256": "d1a237654dea547fd9cccc9bcab11a27ea818f613e4bf5aff401a1242906cf0e",
+    "explicit_global_references": [
+      "__builtin__ dict",
+      "_codecs encode",
+      "argparse Namespace",
+      "collections OrderedDict",
+      "collections defaultdict",
+      "omegaconf.dictconfig DictConfig",
+      "omegaconf.listconfig ListConfig",
+      "omegaconf.nodes UntypedNode",
+      "torch FloatStorage",
+      "torch LongStorage",
+      "torch._utils _rebuild_tensor_v2"
+    ],
+    "opcode_counts": {
+      "APPEND": 2,
+      "APPENDS": 1,
+      "BINFLOAT": 24,
+      "BINGET": 977,
+      "BININT": 131,
+      "BININT1": 690,
+      "BININT2": 396,
+      "BINPERSID": 245,
+      "BINPUT": 256,
+      "BINUNICODE": 603,
+      "BUILD": 46,
+      "EMPTY_DICT": 133,
+      "EMPTY_LIST": 3,
+      "EMPTY_TUPLE": 416,
+      "GLOBAL": 11,
+      "LONG_BINGET": 409,
+      "LONG_BINPUT": 1894,
+      "MARK": 561,
+      "NEWFALSE": 254,
+      "NEWOBJ": 45,
+      "NEWTRUE": 2,
+      "NONE": 8,
+      "PROTO": 1,
+      "REDUCE": 495,
+      "SETITEM": 65,
+      "SETITEMS": 70,
+      "STOP": 1,
+      "TUPLE": 490,
+      "TUPLE1": 206,
+      "TUPLE2": 134,
+      "TUPLE3": 30
+    },
+    "stack_global_count": 0,
+    "reduce_count": 495,
+    "build_count": 46,
+    "deserialization_performed": false,
+    "safe_loading_qualified": false,
+    "limitation": "Static opcode inspection does not prove safe deserialization or tensor compatibility."
+  },
+  "elapsed_seconds": 17.13406405900605,
+  "next_step": "Safe state extraction and qualified ROCm head-only inference runtime"
+}

@@ -1,0 +1,42 @@
+{
+  "sample_rate": 16000,
+  "convolutions": [
+    {
+      "kernel": 10,
+      "stride": 5,
+      "padding": 0
+    },
+    {
+      "kernel": 8,
+      "stride": 4,
+      "padding": 0
+    },
+    {
+      "kernel": 4,
+      "stride": 2,
+      "padding": 0
+    },
+    {
+      "kernel": 4,
+      "stride": 2,
+      "padding": 0
+    },
+    {
+      "kernel": 4,
+      "stride": 2,
+      "padding": 0
+    }
+  ],
+  "stride_samples": 160,
+  "receptive_field_samples": 465,
+  "first_center_samples": 232.0,
+  "first_center_ms": 14.5,
+  "nominal_frame_ms": 10.0,
+  "upstream_clock_samples_per_frame": 161.34011627906978,
+  "upstream_clock_slope_difference_ms_per_second": 8.375726744186185,
+  "upstream_loader_uses_dill": true,
+  "upstream_dense_decoder_present": true,
+  "native_head_extraction_anchors_verified": true,
+  "clock_runtime_validated": false,
+  "gpu_runtime_validated": false
+}
