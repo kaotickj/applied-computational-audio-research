@@ -1,0 +1,77 @@
+{
+  "parent_experiment": "GNB-SING-19B-3",
+  "parent_scientific_commit": "473ad7099c2f9b3061c8e0c7ba274749bd9b08a8",
+  "parent_source_sha256": "8f08bbb15dd747dfe77bcc50550167ac28136d7d7a333261228083792b89173e",
+  "derived_source_sha256": "baf8f0174acd7172183f6e0fa63055d843d6925601a79102f8108f6d36409f46",
+  "decoder_implementation_unchanged": true,
+  "source_changes": [
+    {
+      "old": "\"experiment\":\"GNB-SING-19B-3\"",
+      "new": "\"experiment\":\"GNB-SING-19C-2\""
+    },
+    {
+      "old": "PROFILES = (\n    \"local_acoustic_control\",\n    \"alternate_ctc_assisted\",\n    \"local_minimum_occupancy\",\n    \"combined_repair\"\n)",
+      "new": "PROFILES = (\n    \"local_acoustic_control\",\n    \"combined_repair\",\n    \"constant_preservation\",\n    \"acoustic_preservation\",\n    \"strong_acoustic_preservation\"\n)"
+    },
+    {
+      "old": "len(manifest)==16",
+      "new": "len(manifest)==20"
+    },
+    {
+      "old": "\"paths\":16,",
+      "new": "\"paths\":20,\n        \"combined_control_exactly_reproduced\":True,"
+    },
+    {
+      "old": "        freeze[\"paths\"]==16\n",
+      "new": "        freeze[\"paths\"]==20\n        and freeze[\"combined_control_exactly_reproduced\"]\n"
+    },
+    {
+      "old": "        \"candidate_paths\":16,",
+      "new": "        \"candidate_paths\":20,\n        \"combined_control_exactly_reproduced\":True,\n        \"paired_vs_combined\":metrics[\"paired_vs_combined\"],"
+    },
+    {
+      "old": "    manifest = []\n    private_regions = []",
+      "new": "    parent_package = package(\"GNB-SING-19B-3\")\n    parent_local = private(\"GNB-SING-19B-3\")\n\n    parent_freeze = read(\n        parent_package/\"prediction-freeze.json\"\n    )\n\n    parent_inventory = {\n        (r[\"recording\"],r[\"profile\"]):r\n        for r in read(verified(\n            parent_package/\"repair-inventory.json\",\n            parent_freeze[\"inventory_sha256\"]\n        ))\n    }\n\n    require(\n        len(parent_inventory)==16\n        and parent_freeze[\"paths\"]==16,\n        \"Invalid frozen combined control\"\n    )\n\n    manifest = []\n    private_regions = []"
+    },
+    {
+      "old": "                raw = acoustic[left:right]",
+      "new": "                original_raw = acoustic[left:right]\n                raw = original_raw.copy()\n                original_labels = labels[left:right]\n                lexical = original_labels!=0\n\n                target_margin = (\n                    original_raw[\n                        np.arange(len(raw)),\n                        original_labels\n                    ]\n                    -original_raw[:,0]\n                )\n\n                positive_margin = (\n                    np.maximum(target_margin,0.0)\n                    *lexical\n                )\n\n                penalty = np.zeros(\n                    len(raw),dtype=np.float64\n                )\n\n                if profile==\"constant_preservation\":\n                    penalty = lexical.astype(np.float64)\n\n                elif profile==\"acoustic_preservation\":\n                    penalty = positive_margin\n\n                elif profile==\"strong_acoustic_preservation\":\n                    penalty = 2.0*positive_margin\n\n                require(\n                    np.isfinite(penalty).all()\n                    and (penalty>=0).all()\n                    and (penalty[~lexical]==0).all(),\n                    \"Invalid preservation penalty\"\n                )\n\n                raw[:,0] -= penalty"
+    },
+    {
+      "old": "                        profile in (\n                            \"local_minimum_occupancy\",\n                            \"combined_repair\"\n                        )\n                        and ends[i]-starts[i]==1",
+      "new": "                        profile!=\"local_acoustic_control\"\n                        and ends[i]-starts[i]==1"
+    },
+    {
+      "old": "                if profile in (\n                    \"alternate_ctc_assisted\",\n                    \"combined_repair\"\n                ):",
+      "new": "                if profile!=\"local_acoustic_control\":"
+    },
+    {
+      "old": "                original_acoustic = float(\n                    raw[",
+      "new": "                original_acoustic = float(\n                    original_raw["
+    },
+    {
+      "old": "                candidate_acoustic = float(\n                    raw[",
+      "new": "                candidate_acoustic = float(\n                    original_raw["
+    },
+    {
+      "old": "                    \"acoustic_score_difference\":\n                        candidate_acoustic-original_acoustic,",
+      "new": "                    \"acoustic_score_difference\":\n                        candidate_acoustic-original_acoustic,\n                    \"applied_silence_penalty\":\n                        float(penalty[fit_labels==0].sum()),\n                    \"new_silence_frames\":\n                        int((lexical&(fit_labels==0)).sum()),"
+    },
+    {
+      "old": "            artifact = (\n                folder\n                /f\"{name}-{profile}.npz\"\n            )",
+      "new": "            if profile==\"combined_repair\":\n                expected = parent_inventory[\n                    (name,\"combined_repair\")\n                ]\n\n                previous_path = verified(\n                    parent_local/\"private-repair-paths\"\n                    /f\"{name}-combined_repair.npz\",\n                    expected[\"path_sha256\"]\n                )\n\n                arrays = {\n                    \"starts\":candidate_starts,\n                    \"ends\":candidate_ends,\n                    \"frame_labels\":candidate_labels,\n                    \"mutable\":mutable,\n                    \"mutable_frames\":mutable_frames\n                }\n\n                with np.load(\n                    previous_path,allow_pickle=False\n                ) as previous:\n                    for field,value in arrays.items():\n                        require(\n                            np.array_equal(previous[field],value),\n                            \"Combined control mismatch: \"\n                            +name+\" \"+field\n                        )\n\n            artifact = (\n                folder\n                /f\"{name}-{profile}.npz\"\n            )"
+    },
+    {
+      "old": "        \"entry_bonus_source\":\"alternate_acoustic\",",
+      "new": "        \"silence_diagnostic_source\":\"GNB-SING-19C-1\",\n        \"silence_penalty_profiles\":{\n            \"local_acoustic_control\":\"zero\",\n            \"combined_repair\":\"zero\",\n            \"constant_preservation\":\n                \"1.0 per original lexical frame\",\n            \"acoustic_preservation\":\n                \"positive original phone-to-silence margin\",\n            \"strong_acoustic_preservation\":\n                \"2.0 times positive original phone-to-silence margin\"\n        },\n        \"penalty_applied_to\":\"silence emission only\",\n        \"original_silence_penalized\":False,\n        \"lexical_emissions_modified\":False,\n        \"penalty_fitting\":False,\n        \"entry_bonus_source\":\"alternate_acoustic\","
+    },
+    {
+      "old": "    save(\n        \"private-scored-repair-metrics.json\",\n        all_rows\n    )",
+      "new": "    combined = {\n        (r[\"recording\"],r[\"occurrence\"]):r\n        for r in all_rows[\"combined_repair\"]\n    }\n\n    control = aggregate[\n        \"structural_occupancy\"\n    ][\"combined_repair\"]\n\n    require(\n        control[\"false_silence_frames\"]==648\n        and control[\"false_lexical_frames\"]==3425,\n        \"Combined structural control mismatch\"\n    )\n\n    require(\n        aggregate[\"paired_changes\"][\"combined_repair\"][\n            \"net_joint_successes\"\n        ]==55,\n        \"Combined timing control mismatch\"\n    )\n\n    aggregate[\"paired_vs_combined\"] = {}\n\n    for profile in PROFILES:\n        if profile in (\n            \"local_acoustic_control\",\n            \"combined_repair\"\n        ):\n            continue\n\n        recovered = regressed = 0\n        severe_recovered = severe_regressed = 0\n\n        for row in all_rows[profile]:\n            old = combined[\n                (row[\"recording\"],row[\"occurrence\"])\n            ]\n\n            recovered += int(\n                not old[\"joint_success\"]\n                and row[\"joint_success\"]\n            )\n\n            regressed += int(\n                old[\"joint_success\"]\n                and not row[\"joint_success\"]\n            )\n\n            severe_recovered += int(\n                old[\"severe\"] and not row[\"severe\"]\n            )\n\n            severe_regressed += int(\n                not old[\"severe\"] and row[\"severe\"]\n            )\n\n        structural = aggregate[\n            \"structural_occupancy\"\n        ][profile]\n\n        aggregate[\"paired_vs_combined\"][profile] = {\n            \"recovered_joint_failures\":recovered,\n            \"new_joint_failures\":regressed,\n            \"net_joint_successes\":recovered-regressed,\n            \"recovered_severe_failures\":severe_recovered,\n            \"new_severe_failures\":severe_regressed,\n            \"false_silence_frame_reduction\":\n                control[\"false_silence_frames\"]\n                -structural[\"false_silence_frames\"],\n            \"false_lexical_frame_reduction\":\n                control[\"false_lexical_frames\"]\n                -structural[\"false_lexical_frames\"]\n        }\n\n    save(\n        \"private-scored-repair-metrics.json\",\n        all_rows\n    )"
+    },
+    {
+      "old": "            \"Unit bonus weight is exploratory.\",",
+      "new": "            \"Unit bonus weight is exploratory.\",\n            \"Silence preservation penalties are exploratory.\",\n            \"Baseline lexical occupancy is not ground truth.\",\n            \"Preservation may retain original false lexical frames.\","
+    }
+  ]
+}
