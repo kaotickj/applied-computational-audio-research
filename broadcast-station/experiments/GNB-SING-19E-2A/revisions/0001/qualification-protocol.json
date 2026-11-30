@@ -1,0 +1,52 @@
+{
+  "experiment": "GNB-SING-19E-2A",
+  "parent_commit": "167bbd80d699726a7c812bd966d8bc39ba2236a5",
+  "parent_runner_sha256": "a688b473e9dfb10e67f44284fa24f8f56a2d1faf703cd78d2d208870f2419a88",
+  "seed": 202611302,
+  "temperature": 1.0,
+  "alternative_count": 5,
+  "expected_new_tiny_cases": 96,
+  "stress_fixtures": [
+    {
+      "occurrences": 5,
+      "frames": 256
+    },
+    {
+      "occurrences": 17,
+      "frames": 3072
+    },
+    {
+      "occurrences": 48,
+      "frames": 24000
+    }
+  ],
+  "score_tolerance": 1e-07,
+  "probability_tolerance": 1e-09,
+  "stress_probability_tolerance": 1e-07,
+  "numeric_precision": "float64",
+  "natural_data_access": false,
+  "quadratic_solver_storage": false,
+  "references": [
+    {
+      "id": "Rabiner1989",
+      "citation": "Rabiner, L. R. (1989). A tutorial on hidden Markov models and selected applications in speech recognition. Proceedings of the IEEE, 77(2), 257-286.",
+      "url": "https://doi.org/10.1109/5.18626",
+      "application": "Forward-backward and maximum-path dynamic-programming methodology.",
+      "limitation": "The present graph uses frozen acoustic and entry scores, not a newly estimated generative HMM."
+    },
+    {
+      "id": "Rousso2026",
+      "citation": "Rousso, R., Cohen, E., and Keshet, J. (2026). Fully Differentiable Neural Forced Alignment via Soft Dynamic Programming. arXiv:2606.25460.",
+      "url": "https://arxiv.org/abs/2606.25460",
+      "application": "Motivates comparing hard alignment with normalized alternative-path aggregation.",
+      "limitation": "No external model, training procedure, or source implementation is imported. Speech evidence does not establish singing performance."
+    },
+    {
+      "id": "KimLee2026",
+      "citation": "Kim, H., and Lee, K. (2026). Vocal Music under Phoneme-Conditional Analysis. arXiv:2608.30823v1.",
+      "url": "https://arxiv.org/abs/2608.30823",
+      "application": "Duration-bias findings motivate joint interval diagnostics rather than onset-only confidence.",
+      "limitation": "Inherited literature motivation from 19E-1 and coordinator comment 7278279158. No new full-text replication, threshold transfer, or independent natural validation is claimed."
+    }
+  ]
+}
