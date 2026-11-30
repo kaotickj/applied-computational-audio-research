@@ -1,0 +1,18 @@
+{
+  "timestamp_unit": "seconds",
+  "timestamp_precision": "Original decimal strings preserved",
+  "zero_duration_sp": "Structural point marker; no required frame occupancy",
+  "positive_sil": "Separate reference silence intervals",
+  "positive_sp": "Separate pause intervals if present",
+  "unannotated_gap": "Unknown acoustic occupancy; not filled",
+  "local_discontinuity_tolerance_seconds": 0.002,
+  "scoring_mask": "Exclude nearest lexical occurrence on each side of each discontinuity",
+  "masked_occurrences_remain_in_target_sequence": true,
+  "original_reference_repairs": false,
+  "known_text_forced_alignment": true,
+  "blind_transcription_evaluation": false,
+  "no_reference_times_in_inference_manifest": true,
+  "stereo_downmix": "Arithmetic mean in float64 then little-endian float32",
+  "no_gain_normalization": true,
+  "no_trim": true
+}
