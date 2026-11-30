@@ -1,0 +1,116 @@
+{
+  "acquisition_disposition": "pending_rights_and_resource_qualification",
+  "ai_assistance": "ChatGPT",
+  "alternate_model": {
+    "architecture": [
+      "Wav2Vec2ForCTC"
+    ],
+    "arpabet_to_ipa_mapping_qualified": false,
+    "cache_lookup_exhaustive": false,
+    "configured_vocabulary_size": 392,
+    "license_metadata": "apache-2.0",
+    "metadata_files": {
+      "README.md": {
+        "bytes": 3035,
+        "sha256": "81a55816a87034bcf0828d6181fa88abad32a0cbfcebc2ebc8b336664b69ba60"
+      },
+      "config.json": {
+        "bytes": 1856,
+        "sha256": "4609fb49b7e1d28aecb2840da1926c40bd915bc6f1120a940afacf7159bbfb13"
+      },
+      "preprocessor_config.json": {
+        "bytes": 212,
+        "sha256": "a2254a5b58f72cd4de3632f8eee64f3f098b7c1402128d2f419e7d00ae13e335"
+      },
+      "special_tokens_map.json": {
+        "bytes": 85,
+        "sha256": "bb7068de1150661a10b55f9e4b12a0e77af8bf91f5e45e1b58afaf1d0e17f675"
+      },
+      "tokenizer_config.json": {
+        "bytes": 321,
+        "sha256": "1273ec458332cc55226ec596904bae811420755ace7e5d69462b61c4f480b457"
+      },
+      "vocab.json": {
+        "bytes": 4637,
+        "sha256": "d732ab2456c0c017930001dc9af0b41b3b93d25b2eb9740bf9d925508d7d87d0"
+      }
+    },
+    "model_training_domain": "Speech",
+    "nominal_frame_stride_ms": 20.0,
+    "nominal_frame_stride_samples": 320,
+    "repository": "facebook/wav2vec2-lv-60-espeak-cv-ft",
+    "revision": "ae45363bf3413b374fecd9dc8bc1df0e24c3b7f4",
+    "runtime_qualified": false,
+    "sample_rate": 16000,
+    "singing_accuracy_established": false,
+    "targeted_cache_matches": [],
+    "vocabulary_size": 392,
+    "weight_candidates": [
+      {
+        "blob_id": "48fa6dae8f59a9922dc1175cbc3c481aba249fa2",
+        "bytes": 1263535127,
+        "filename": "pytorch_model.bin",
+        "lfs_sha256": "3173bde9e9ce490fa0f989e413c42f25bc1820c020adc1e6b9b87025b3cfcc5e"
+      }
+    ],
+    "weight_identity_verified": false
+  },
+  "audio_downloaded": false,
+  "complete": true,
+  "dataset": {
+    "acquisition_authorized_by_this_check": false,
+    "annotation_contents_accessed": false,
+    "indexed_files": 296,
+    "intended_use": "Natural acoustic development benchmark",
+    "known_clock_issue": "ADIZ_09 requires independent clock audit",
+    "metadata_files": [
+      {
+        "bytes": 2476,
+        "filename": "README.md",
+        "sha256": "d51afe2ca75de7e32228c73e5ca8c6f1aadbed25589efd6696ed4ab1e4bfe432"
+      },
+      {
+        "bytes": 532,
+        "filename": "LICENSE",
+        "sha256": "71eef5fd588827b343f1778e412cb149c9788eaeb7dc5fe817f375ae9ae6a4b8"
+      },
+      {
+        "bytes": 1367,
+        "filename": "corpus/README.txt",
+        "sha256": "c68197cbd40532347b71bc28c62de8fddfeac58e0385cfaf1de8e2faab1f2cf5"
+      }
+    ],
+    "mirror_license_metadata": "other",
+    "mirror_redistribution_authority_verified": false,
+    "official_distribution": "https://drive.google.com/drive/folders/12pP9uUl0HTVANU3IPLnumTJiRjPtVUMx",
+    "original_readme_retrieved": true,
+    "paired_annotation_candidates": 48,
+    "pristine_holdout": false,
+    "repository": "guey-khala-mari/NUS-48E",
+    "revision": "4bed1dc4e0dd77808edb3f3be87cb144a5ec3a06",
+    "sung_audio_candidates": 48,
+    "upstream_benchmark_exposure": true
+  },
+  "elapsed_seconds": 1.9929314070031978,
+  "experiment": "GNB-SING-16A",
+  "license_accepted_on_owner_behalf": false,
+  "limitations": [
+    "Mirror provenance not independently established.",
+    "No pristine independent natural holdout established.",
+    "Metadata checks are not runtime qualification.",
+    "Nominal frame stride does not establish boundary clock accuracy.",
+    "Targeted cache lookup does not prove model absence."
+  ],
+  "metadata_only": true,
+  "new_inference": false,
+  "next_step": [
+    "Review original corpus usage terms.",
+    "Acquire a bounded natural singing pilot from an authorized source.",
+    "Qualify exact IPA token mapping and acoustic frontend.",
+    "Compare frozen SOFA and independent phonetic CTC evidence."
+  ],
+  "packages_installed": false,
+  "production_changes": false,
+  "revision": 1,
+  "weights_downloaded": false
+}
