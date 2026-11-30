@@ -1,0 +1,26 @@
+{
+  "source_profile": "sofa_occupancy_silence",
+  "diagnostic_only": true,
+  "feature_generation": "Frozen predictions and acoustic evidence",
+  "fixed_duration_flags_ms": [
+    10,
+    25
+  ],
+  "fixed_ctc_disagreement_ms": 100,
+  "fixed_ctc_local_mass_threshold": 0.1,
+  "fixed_top1_fraction_threshold": 0.5,
+  "evaluation_error_tolerances_ms": [
+    100,
+    500,
+    1000
+  ],
+  "threshold_selection": "Prespecified exploratory diagnostic conditions",
+  "reference_metrics_access_before_freeze": false,
+  "threshold_fitting": false,
+  "prediction_changes": false,
+  "ctc_semantics": "Event evidence, not physical occupancy",
+  "engine_independence": "Alternate model distinct; SOFA CTC and SOFA frame emissions share an acoustic model",
+  "calibration_claimed": false,
+  "repair_policy_selected": false,
+  "new_inference": false
+}
