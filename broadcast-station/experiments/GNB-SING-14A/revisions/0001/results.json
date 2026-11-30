@@ -1,0 +1,2415 @@
+{
+  "ai_assistance": "ChatGPT",
+  "all": {
+    "comparisons": {
+      "blank_only": {
+        "losses": 2,
+        "maximum_margin": 13.220656617154283,
+        "mean_log_likelihood_margin": 6.750209551614488,
+        "median_log_likelihood_margin": 6.778805398024929,
+        "minimum_margin": -1.1742712035887308,
+        "ties": 0,
+        "wins": 92
+      },
+      "delete_aa": {
+        "losses": 2,
+        "maximum_margin": 6.108799472236129,
+        "mean_log_likelihood_margin": 2.792561396098008,
+        "median_log_likelihood_margin": 2.9404980538634504,
+        "minimum_margin": -1.7099968070223994,
+        "ties": 0,
+        "wins": 92
+      },
+      "delete_iy": {
+        "losses": 7,
+        "maximum_margin": 7.730063633209909,
+        "mean_log_likelihood_margin": 2.84359444005936,
+        "median_log_likelihood_margin": 2.913395346761826,
+        "minimum_margin": -2.398284037859839,
+        "ties": 0,
+        "wins": 87
+      },
+      "repeat_aa": {
+        "losses": 14,
+        "maximum_margin": 3.9241570335092693,
+        "mean_log_likelihood_margin": 1.1301430573786582,
+        "median_log_likelihood_margin": 1.0851372143105618,
+        "minimum_margin": -2.463916993914097,
+        "ties": 0,
+        "wins": 80
+      },
+      "repeat_iy": {
+        "losses": 0,
+        "maximum_margin": 2.6691416600899913,
+        "mean_log_likelihood_margin": 0.972828547867103,
+        "median_log_likelihood_margin": 1.0008805135785686,
+        "minimum_margin": 0.01579521323723654,
+        "ties": 0,
+        "wins": 94
+      },
+      "reverse": {
+        "losses": 7,
+        "maximum_margin": 4.8453486817118545,
+        "mean_log_likelihood_margin": 2.036166679025336,
+        "median_log_likelihood_margin": 1.9698709734346007,
+        "minimum_margin": -2.4529232462108297,
+        "ties": 0,
+        "wins": 87
+      },
+      "strongest_any_competitor": {
+        "losses": 82,
+        "maximum_margin": 1.3198020897356706,
+        "mean_log_likelihood_margin": -1.2500899027484271,
+        "median_log_likelihood_margin": -1.3143896084913864,
+        "minimum_margin": -4.196265845997857,
+        "ties": 0,
+        "wins": 12
+      },
+      "strongest_length2_competitor": {
+        "losses": 14,
+        "maximum_margin": 1.3530607214137618,
+        "mean_log_likelihood_margin": 0.3983877616630694,
+        "median_log_likelihood_margin": 0.527659586902832,
+        "minimum_margin": -2.463916993914097,
+        "ties": 0,
+        "wins": 80
+      },
+      "strongest_length3_competitor": {
+        "losses": 75,
+        "maximum_margin": 2.899605728606627,
+        "mean_log_likelihood_margin": -1.0175290607614995,
+        "median_log_likelihood_margin": -1.1688571811709885,
+        "minimum_margin": -4.196265845997857,
+        "ties": 0,
+        "wins": 19
+      }
+    },
+    "expected_tied_for_top_all": 0,
+    "expected_tied_for_top_length2": 0,
+    "expected_top1_among_all_15": 12,
+    "expected_top1_among_four_length2": 80,
+    "fixtures": 94,
+    "restricted_candidate_mass": {
+      "mean_expected_share": 0.10627635556508505,
+      "median_expected_share": 0.0852714152977671
+    }
+  },
+  "by_condition": {
+    "breath_like": {
+      "comparisons": {
+        "blank_only": {
+          "losses": 0,
+          "maximum_margin": 10.407291846119158,
+          "mean_log_likelihood_margin": 9.521816897985197,
+          "median_log_likelihood_margin": 9.58693321371315,
+          "minimum_margin": 8.506109318395325,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_aa": {
+          "losses": 0,
+          "maximum_margin": 4.285315676560067,
+          "mean_log_likelihood_margin": 3.8251361114592264,
+          "median_log_likelihood_margin": 3.8606744659823917,
+          "minimum_margin": 3.293879837312055,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_iy": {
+          "losses": 0,
+          "maximum_margin": 4.269023607881071,
+          "mean_log_likelihood_margin": 3.976475316327911,
+          "median_log_likelihood_margin": 4.056406568477064,
+          "minimum_margin": 3.524064520476447,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_aa": {
+          "losses": 0,
+          "maximum_margin": 1.5849283762974515,
+          "mean_log_likelihood_margin": 0.8302606452949748,
+          "median_log_likelihood_margin": 0.771593412133214,
+          "minimum_margin": 0.19292738061601966,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_iy": {
+          "losses": 0,
+          "maximum_margin": 1.1094485996812011,
+          "mean_log_likelihood_margin": 0.5600580959140098,
+          "median_log_likelihood_margin": 0.5574942853688007,
+          "minimum_margin": 0.01579521323723654,
+          "ties": 0,
+          "wins": 4
+        },
+        "reverse": {
+          "losses": 0,
+          "maximum_margin": 2.565650602991248,
+          "mean_log_likelihood_margin": 1.9937867715872226,
+          "median_log_likelihood_margin": 1.9724280480514054,
+          "minimum_margin": 1.464640387254832,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_any_competitor": {
+          "losses": 4,
+          "maximum_margin": -1.7946005784193595,
+          "mean_log_likelihood_margin": -2.087713322323043,
+          "median_log_likelihood_margin": -2.0784235791345367,
+          "minimum_margin": -2.3994055526037386,
+          "ties": 0,
+          "wins": 0
+        },
+        "strongest_length2_competitor": {
+          "losses": 0,
+          "maximum_margin": 0.3003335584015403,
+          "mean_log_likelihood_margin": 0.16797123392249436,
+          "median_log_likelihood_margin": 0.1778780820256003,
+          "minimum_margin": 0.01579521323723654,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_length3_competitor": {
+          "losses": 4,
+          "maximum_margin": -1.7946005784193595,
+          "mean_log_likelihood_margin": -2.087713322323043,
+          "median_log_likelihood_margin": -2.0784235791345367,
+          "minimum_margin": -2.3994055526037386,
+          "ties": 0,
+          "wins": 0
+        }
+      },
+      "expected_tied_for_top_all": 0,
+      "expected_tied_for_top_length2": 0,
+      "expected_top1_among_all_15": 0,
+      "expected_top1_among_four_length2": 4,
+      "fixtures": 4,
+      "restricted_candidate_mass": {
+        "mean_expected_share": 0.04279425725063212,
+        "median_expected_share": 0.04485692736441199
+      }
+    },
+    "clean": {
+      "comparisons": {
+        "blank_only": {
+          "losses": 0,
+          "maximum_margin": 7.247850839775442,
+          "mean_log_likelihood_margin": 6.866666076169887,
+          "median_log_likelihood_margin": 6.897035592232486,
+          "minimum_margin": 6.424742280439133,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_aa": {
+          "losses": 0,
+          "maximum_margin": 3.5895092134375766,
+          "mean_log_likelihood_margin": 3.3439281790618667,
+          "median_log_likelihood_margin": 3.367560659489568,
+          "minimum_margin": 3.0510821838307542,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_iy": {
+          "losses": 0,
+          "maximum_margin": 3.221358382368564,
+          "mean_log_likelihood_margin": 3.0900673128138845,
+          "median_log_likelihood_margin": 3.106063838932938,
+          "minimum_margin": 2.926783191021098,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_aa": {
+          "losses": 0,
+          "maximum_margin": 1.5172449701749606,
+          "mean_log_likelihood_margin": 1.086075858845875,
+          "median_log_likelihood_margin": 1.0581544500724176,
+          "minimum_margin": 0.7107495650637041,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_iy": {
+          "losses": 0,
+          "maximum_margin": 1.0047806632470824,
+          "mean_log_likelihood_margin": 0.971026222897573,
+          "median_log_likelihood_margin": 0.9888180390980619,
+          "minimum_margin": 0.9016881501470859,
+          "ties": 0,
+          "wins": 4
+        },
+        "reverse": {
+          "losses": 0,
+          "maximum_margin": 2.416329103568053,
+          "mean_log_likelihood_margin": 2.3181312023636496,
+          "median_log_likelihood_margin": 2.3026904341989436,
+          "minimum_margin": 2.250814837488658,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_any_competitor": {
+          "losses": 4,
+          "maximum_margin": -1.8055708385693006,
+          "mean_log_likelihood_margin": -1.892701793324723,
+          "median_log_likelihood_margin": -1.8789210010122819,
+          "minimum_margin": -2.0073943327050277,
+          "ties": 0,
+          "wins": 0
+        },
+        "strongest_length2_competitor": {
+          "losses": 0,
+          "maximum_margin": 1.0047806632470824,
+          "mean_log_likelihood_margin": 0.8738934500853435,
+          "median_log_likelihood_margin": 0.8900217860152937,
+          "minimum_margin": 0.7107495650637041,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_length3_competitor": {
+          "losses": 4,
+          "maximum_margin": -1.8055708385693006,
+          "mean_log_likelihood_margin": -1.892701793324723,
+          "median_log_likelihood_margin": -1.8789210010122819,
+          "minimum_margin": -2.0073943327050277,
+          "ties": 0,
+          "wins": 0
+        }
+      },
+      "expected_tied_for_top_all": 0,
+      "expected_tied_for_top_length2": 0,
+      "expected_top1_among_all_15": 0,
+      "expected_top1_among_four_length2": 4,
+      "fixtures": 4,
+      "restricted_candidate_mass": {
+        "mean_expected_share": 0.0610328586262785,
+        "median_expected_share": 0.060963184261957605
+      }
+    },
+    "compression": {
+      "comparisons": {
+        "blank_only": {
+          "losses": 0,
+          "maximum_margin": 13.035932329684353,
+          "mean_log_likelihood_margin": 10.903303109951349,
+          "median_log_likelihood_margin": 10.381974599949928,
+          "minimum_margin": 9.813330910221183,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_aa": {
+          "losses": 0,
+          "maximum_margin": 6.108799472236129,
+          "mean_log_likelihood_margin": 3.9997528768389934,
+          "median_log_likelihood_margin": 3.6353881832865635,
+          "minimum_margin": 2.6194356685467177,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_iy": {
+          "losses": 0,
+          "maximum_margin": 5.675909043113236,
+          "mean_log_likelihood_margin": 4.9053633953918325,
+          "median_log_likelihood_margin": 4.935916087094833,
+          "minimum_margin": 4.073712364264427,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_aa": {
+          "losses": 0,
+          "maximum_margin": 3.1354451878353267,
+          "mean_log_likelihood_margin": 2.1225235705386254,
+          "median_log_likelihood_margin": 2.013564741076058,
+          "minimum_margin": 1.327519612167059,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_iy": {
+          "losses": 0,
+          "maximum_margin": 1.716978967362408,
+          "mean_log_likelihood_margin": 0.6315875413360272,
+          "median_log_likelihood_margin": 0.3724266705133825,
+          "minimum_margin": 0.06451785695493584,
+          "ties": 0,
+          "wins": 4
+        },
+        "reverse": {
+          "losses": 0,
+          "maximum_margin": 3.2267775502603193,
+          "mean_log_likelihood_margin": 2.6401512371462026,
+          "median_log_likelihood_margin": 2.749895506667235,
+          "minimum_margin": 1.8340363849900214,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_any_competitor": {
+          "losses": 4,
+          "maximum_margin": -0.9134186656240466,
+          "mean_log_likelihood_margin": -1.422751503065541,
+          "median_log_likelihood_margin": -1.4327314004753733,
+          "minimum_margin": -1.9121245456873712,
+          "ties": 0,
+          "wins": 0
+        },
+        "strongest_length2_competitor": {
+          "losses": 0,
+          "maximum_margin": 1.3530607214137618,
+          "mean_log_likelihood_margin": 0.5406079798488657,
+          "median_log_likelihood_margin": 0.3724266705133825,
+          "minimum_margin": 0.06451785695493584,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_length3_competitor": {
+          "losses": 4,
+          "maximum_margin": -0.9134186656240466,
+          "mean_log_likelihood_margin": -1.422751503065541,
+          "median_log_likelihood_margin": -1.4327314004753733,
+          "minimum_margin": -1.9121245456873712,
+          "ties": 0,
+          "wins": 0
+        }
+      },
+      "expected_tied_for_top_all": 0,
+      "expected_tied_for_top_length2": 0,
+      "expected_top1_among_all_15": 0,
+      "expected_top1_among_four_length2": 4,
+      "fixtures": 4,
+      "restricted_candidate_mass": {
+        "mean_expected_share": 0.06677014449873978,
+        "median_expected_share": 0.057441101486452775
+      }
+    },
+    "gain_minus_12": {
+      "comparisons": {
+        "blank_only": {
+          "losses": 0,
+          "maximum_margin": 7.608615412968604,
+          "mean_log_likelihood_margin": 6.805309203066331,
+          "median_log_likelihood_margin": 6.751407556524707,
+          "minimum_margin": 6.109806286247306,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_aa": {
+          "losses": 0,
+          "maximum_margin": 3.2122455839487323,
+          "mean_log_likelihood_margin": 2.9140006981444224,
+          "median_log_likelihood_margin": 2.8889886703337533,
+          "minimum_margin": 2.665779867961451,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_iy": {
+          "losses": 0,
+          "maximum_margin": 4.098539576887383,
+          "mean_log_likelihood_margin": 3.4755551478326514,
+          "median_log_likelihood_margin": 3.4442807539038762,
+          "minimum_margin": 2.9151195066354703,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_aa": {
+          "losses": 0,
+          "maximum_margin": 2.065291069054595,
+          "mean_log_likelihood_margin": 1.7195198963689018,
+          "median_log_likelihood_margin": 1.6951860705324924,
+          "minimum_margin": 1.4224163753560273,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_iy": {
+          "losses": 0,
+          "maximum_margin": 0.9924666854449704,
+          "mean_log_likelihood_margin": 0.7571437186474732,
+          "median_log_likelihood_margin": 0.7460807740675035,
+          "minimum_margin": 0.5439466410099154,
+          "ties": 0,
+          "wins": 4
+        },
+        "reverse": {
+          "losses": 0,
+          "maximum_margin": 2.773837994079999,
+          "mean_log_likelihood_margin": 2.4638777675855605,
+          "median_log_likelihood_margin": 2.529837456934481,
+          "minimum_margin": 2.021998162393281,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_any_competitor": {
+          "losses": 4,
+          "maximum_margin": -1.1199162682741601,
+          "mean_log_likelihood_margin": -1.229066051580919,
+          "median_log_likelihood_margin": -1.2384516327376955,
+          "minimum_margin": -1.3194446725741251,
+          "ties": 0,
+          "wins": 0
+        },
+        "strongest_length2_competitor": {
+          "losses": 0,
+          "maximum_margin": 0.9924666854449704,
+          "mean_log_likelihood_margin": 0.7571437186474732,
+          "median_log_likelihood_margin": 0.7460807740675035,
+          "minimum_margin": 0.5439466410099154,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_length3_competitor": {
+          "losses": 4,
+          "maximum_margin": -1.1199162682741601,
+          "mean_log_likelihood_margin": -1.229066051580919,
+          "median_log_likelihood_margin": -1.2384516327376955,
+          "minimum_margin": -1.3194446725741251,
+          "ties": 0,
+          "wins": 0
+        }
+      },
+      "expected_tied_for_top_all": 0,
+      "expected_tied_for_top_length2": 0,
+      "expected_top1_among_all_15": 0,
+      "expected_top1_among_four_length2": 4,
+      "fixtures": 4,
+      "restricted_candidate_mass": {
+        "mean_expected_share": 0.09031184649070384,
+        "median_expected_share": 0.09064992870283126
+      }
+    },
+    "gain_minus_24": {
+      "comparisons": {
+        "blank_only": {
+          "losses": 0,
+          "maximum_margin": 7.314976682952064,
+          "mean_log_likelihood_margin": 6.167608209337728,
+          "median_log_likelihood_margin": 6.173857564466497,
+          "minimum_margin": 5.0077410254658545,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_aa": {
+          "losses": 0,
+          "maximum_margin": 2.9973287533818116,
+          "mean_log_likelihood_margin": 2.546869909285508,
+          "median_log_likelihood_margin": 2.557694052856691,
+          "minimum_margin": 2.0747627780468374,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_iy": {
+          "losses": 0,
+          "maximum_margin": 4.133325092188706,
+          "mean_log_likelihood_margin": 3.2023310593073275,
+          "median_log_likelihood_margin": 3.2006470064844184,
+          "minimum_margin": 2.2747051320717677,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_aa": {
+          "losses": 0,
+          "maximum_margin": 2.20214420143909,
+          "mean_log_likelihood_margin": 1.749220752200344,
+          "median_log_likelihood_margin": 1.7927486970799764,
+          "minimum_margin": 1.2092414132023332,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_iy": {
+          "losses": 0,
+          "maximum_margin": 0.6752901341187965,
+          "mean_log_likelihood_margin": 0.5619188307471257,
+          "median_log_likelihood_margin": 0.5550211752089185,
+          "minimum_margin": 0.4623428384518693,
+          "ties": 0,
+          "wins": 4
+        },
+        "reverse": {
+          "losses": 0,
+          "maximum_margin": 2.8437232296970265,
+          "mean_log_likelihood_margin": 2.6342545738086924,
+          "median_log_likelihood_margin": 2.6244131872195062,
+          "minimum_margin": 2.4444686910987308,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_any_competitor": {
+          "losses": 4,
+          "maximum_margin": -0.6082412238787942,
+          "mean_log_likelihood_margin": -1.1759236411921843,
+          "median_log_likelihood_margin": -1.2265603418977875,
+          "minimum_margin": -1.642332657094368,
+          "ties": 0,
+          "wins": 0
+        },
+        "strongest_length2_competitor": {
+          "losses": 0,
+          "maximum_margin": 0.6752901341187965,
+          "mean_log_likelihood_margin": 0.5619188307471257,
+          "median_log_likelihood_margin": 0.5550211752089185,
+          "minimum_margin": 0.4623428384518693,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_length3_competitor": {
+          "losses": 4,
+          "maximum_margin": -0.6082412238787942,
+          "mean_log_likelihood_margin": -1.1759236411921843,
+          "median_log_likelihood_margin": -1.2265603418977875,
+          "minimum_margin": -1.642332657094368,
+          "ties": 0,
+          "wins": 0
+        }
+      },
+      "expected_tied_for_top_all": 0,
+      "expected_tied_for_top_length2": 0,
+      "expected_top1_among_all_15": 0,
+      "expected_top1_among_four_length2": 4,
+      "fixtures": 4,
+      "restricted_candidate_mass": {
+        "mean_expected_share": 0.1029916837706425,
+        "median_expected_share": 0.0971714459941121
+      }
+    },
+    "gap_0": {
+      "comparisons": {
+        "blank_only": {
+          "losses": 0,
+          "maximum_margin": 3.016199230682478,
+          "mean_log_likelihood_margin": 2.6887020822341907,
+          "median_log_likelihood_margin": 2.669303448379287,
+          "minimum_margin": 2.4000022014957114,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_aa": {
+          "losses": 0,
+          "maximum_margin": 1.063281567353764,
+          "mean_log_likelihood_margin": 0.6860739241097265,
+          "median_log_likelihood_margin": 0.6474852085607834,
+          "minimum_margin": 0.3860437119635751,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_iy": {
+          "losses": 4,
+          "maximum_margin": -0.2955955865017028,
+          "mean_log_likelihood_margin": -0.6083008735904727,
+          "median_log_likelihood_margin": -0.5923249257824041,
+          "minimum_margin": -0.9529580562953797,
+          "ties": 0,
+          "wins": 0
+        },
+        "repeat_aa": {
+          "losses": 2,
+          "maximum_margin": 0.2056287187371737,
+          "mean_log_likelihood_margin": -0.31683784271578075,
+          "median_log_likelihood_margin": -0.25614975268921825,
+          "minimum_margin": -0.9606805842218602,
+          "ties": 0,
+          "wins": 2
+        },
+        "repeat_iy": {
+          "losses": 0,
+          "maximum_margin": 1.3346075785609628,
+          "mean_log_likelihood_margin": 1.2522393337745807,
+          "median_log_likelihood_margin": 1.2570169570461251,
+          "minimum_margin": 1.1603158424451099,
+          "ties": 0,
+          "wins": 4
+        },
+        "reverse": {
+          "losses": 0,
+          "maximum_margin": 1.0694724876684916,
+          "mean_log_likelihood_margin": 0.7648684436511419,
+          "median_log_likelihood_margin": 0.8212719783543116,
+          "minimum_margin": 0.34745733022745284,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_any_competitor": {
+          "losses": 4,
+          "maximum_margin": -0.6262649511915974,
+          "mean_log_likelihood_margin": -0.7974987171095069,
+          "median_log_likelihood_margin": -0.801524666512285,
+          "minimum_margin": -0.9606805842218602,
+          "ties": 0,
+          "wins": 0
+        },
+        "strongest_length2_competitor": {
+          "losses": 2,
+          "maximum_margin": 0.2056287187371737,
+          "mean_log_likelihood_margin": -0.31683784271578075,
+          "median_log_likelihood_margin": -0.25614975268921825,
+          "minimum_margin": -0.9606805842218602,
+          "ties": 0,
+          "wins": 2
+        },
+        "strongest_length3_competitor": {
+          "losses": 0,
+          "maximum_margin": 1.3823750946453472,
+          "mean_log_likelihood_margin": 0.849305639832977,
+          "median_log_likelihood_margin": 0.8732392783872021,
+          "minimum_margin": 0.26836890791215673,
+          "ties": 0,
+          "wins": 4
+        }
+      },
+      "expected_tied_for_top_all": 0,
+      "expected_tied_for_top_length2": 0,
+      "expected_top1_among_all_15": 0,
+      "expected_top1_among_four_length2": 2,
+      "fixtures": 4,
+      "restricted_candidate_mass": {
+        "mean_expected_share": 0.14285768263736598,
+        "median_expected_share": 0.14104876766582963
+      }
+    },
+    "gap_100": {
+      "comparisons": {
+        "blank_only": {
+          "losses": 0,
+          "maximum_margin": 10.804942218997756,
+          "mean_log_likelihood_margin": 9.666240924458757,
+          "median_log_likelihood_margin": 9.669483605782519,
+          "minimum_margin": 8.521054267272234,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_aa": {
+          "losses": 0,
+          "maximum_margin": 3.8939718964301484,
+          "mean_log_likelihood_margin": 3.3473084585135906,
+          "median_log_likelihood_margin": 3.3639128794981215,
+          "minimum_margin": 2.767436178627971,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_iy": {
+          "losses": 0,
+          "maximum_margin": 6.584049321456451,
+          "mean_log_likelihood_margin": 6.003624842053318,
+          "median_log_likelihood_margin": 5.994054858102144,
+          "minimum_margin": 5.442340330552533,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_aa": {
+          "losses": 0,
+          "maximum_margin": 3.760499465805374,
+          "mean_log_likelihood_margin": 3.6882814390721457,
+          "median_log_likelihood_margin": 3.6794293290500324,
+          "minimum_margin": 3.633767632383144,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_iy": {
+          "losses": 0,
+          "maximum_margin": 1.2991390155912903,
+          "mean_log_likelihood_margin": 1.017338175700305,
+          "median_log_likelihood_margin": 1.008507392991162,
+          "minimum_margin": 0.7531989012276057,
+          "ties": 0,
+          "wins": 4
+        },
+        "reverse": {
+          "losses": 0,
+          "maximum_margin": 4.8453486817118545,
+          "mean_log_likelihood_margin": 4.321101747521179,
+          "median_log_likelihood_margin": 4.332432239502401,
+          "minimum_margin": 3.774193829368059,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_any_competitor": {
+          "losses": 4,
+          "maximum_margin": -0.48018218428529735,
+          "mean_log_likelihood_margin": -1.415050747132212,
+          "median_log_likelihood_margin": -1.440814296690439,
+          "minimum_margin": -2.298392210862673,
+          "ties": 0,
+          "wins": 0
+        },
+        "strongest_length2_competitor": {
+          "losses": 0,
+          "maximum_margin": 1.2991390155912903,
+          "mean_log_likelihood_margin": 1.017338175700305,
+          "median_log_likelihood_margin": 1.008507392991162,
+          "minimum_margin": 0.7531989012276057,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_length3_competitor": {
+          "losses": 4,
+          "maximum_margin": -0.48018218428529735,
+          "mean_log_likelihood_margin": -1.415050747132212,
+          "median_log_likelihood_margin": -1.440814296690439,
+          "minimum_margin": -2.298392210862673,
+          "ties": 0,
+          "wins": 0
+        }
+      },
+      "expected_tied_for_top_all": 0,
+      "expected_tied_for_top_length2": 0,
+      "expected_top1_among_all_15": 0,
+      "expected_top1_among_four_length2": 4,
+      "fixtures": 4,
+      "restricted_candidate_mass": {
+        "mean_expected_share": 0.11752005282345095,
+        "median_expected_share": 0.1129329172040873
+      }
+    },
+    "gap_25": {
+      "comparisons": {
+        "blank_only": {
+          "losses": 0,
+          "maximum_margin": 6.110317933675052,
+          "mean_log_likelihood_margin": 4.604418374458001,
+          "median_log_likelihood_margin": 4.569480568394207,
+          "minimum_margin": 3.1683944273685416,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_aa": {
+          "losses": 0,
+          "maximum_margin": 2.8326041417487744,
+          "mean_log_likelihood_margin": 1.917329611253844,
+          "median_log_likelihood_margin": 1.8918958798147099,
+          "minimum_margin": 1.052922543637182,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_iy": {
+          "losses": 1,
+          "maximum_margin": 3.0431636506321063,
+          "mean_log_likelihood_margin": 1.389579044001061,
+          "median_log_likelihood_margin": 1.3783827122888548,
+          "minimum_margin": -0.24161289920557216,
+          "ties": 0,
+          "wins": 3
+        },
+        "repeat_aa": {
+          "losses": 0,
+          "maximum_margin": 2.187327573136674,
+          "mean_log_likelihood_margin": 1.1707245558465087,
+          "median_log_likelihood_margin": 1.1965683439367183,
+          "minimum_margin": 0.10243396237592428,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_iy": {
+          "losses": 0,
+          "maximum_margin": 1.3305986037950923,
+          "mean_log_likelihood_margin": 1.2670692650284945,
+          "median_log_likelihood_margin": 1.2725655096660216,
+          "minimum_margin": 1.1925474369868425,
+          "ties": 0,
+          "wins": 4
+        },
+        "reverse": {
+          "losses": 0,
+          "maximum_margin": 3.426966335835562,
+          "mean_log_likelihood_margin": 2.3407797551180294,
+          "median_log_likelihood_margin": 2.3521755883976745,
+          "minimum_margin": 1.2318015078412063,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_any_competitor": {
+          "losses": 2,
+          "maximum_margin": 0.0975608512013384,
+          "mean_log_likelihood_margin": -0.1384461330625517,
+          "median_log_likelihood_margin": -0.08797348449902387,
+          "minimum_margin": -0.4753984144534975,
+          "ties": 0,
+          "wins": 2
+        },
+        "strongest_length2_competitor": {
+          "losses": 0,
+          "maximum_margin": 1.3305986037950923,
+          "mean_log_likelihood_margin": 0.7374669648416647,
+          "median_log_likelihood_margin": 0.7584176465978212,
+          "minimum_margin": 0.10243396237592428,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_length3_competitor": {
+          "losses": 1,
+          "maximum_margin": 1.1865936794708158,
+          "mean_log_likelihood_margin": 0.4330695406608367,
+          "median_log_likelihood_margin": 0.5105414488130142,
+          "minimum_margin": -0.4753984144534975,
+          "ties": 0,
+          "wins": 3
+        }
+      },
+      "expected_tied_for_top_all": 0,
+      "expected_tied_for_top_length2": 0,
+      "expected_top1_among_all_15": 2,
+      "expected_top1_among_four_length2": 4,
+      "fixtures": 4,
+      "restricted_candidate_mass": {
+        "mean_expected_share": 0.2100427456019407,
+        "median_expected_share": 0.197176820232269
+      }
+    },
+    "gap_50": {
+      "comparisons": {
+        "blank_only": {
+          "losses": 0,
+          "maximum_margin": 11.15722043445873,
+          "mean_log_likelihood_margin": 10.457428308033403,
+          "median_log_likelihood_margin": 10.425028735250741,
+          "minimum_margin": 9.8224353271734,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_aa": {
+          "losses": 0,
+          "maximum_margin": 3.6235781392573436,
+          "mean_log_likelihood_margin": 3.2463377556209054,
+          "median_log_likelihood_margin": 3.267343959091024,
+          "minimum_margin": 2.8270849650442305,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_iy": {
+          "losses": 0,
+          "maximum_margin": 6.685643487936474,
+          "mean_log_likelihood_margin": 6.428182821934717,
+          "median_log_likelihood_margin": 6.410238857476882,
+          "minimum_margin": 6.206610084848629,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_aa": {
+          "losses": 0,
+          "maximum_margin": 3.9241570335092693,
+          "mean_log_likelihood_margin": 3.742426709749672,
+          "median_log_likelihood_margin": 3.7524513632951493,
+          "minimum_margin": 3.54064707889912,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_iy": {
+          "losses": 0,
+          "maximum_margin": 1.348966675618538,
+          "mean_log_likelihood_margin": 1.2503067592276391,
+          "median_log_likelihood_margin": 1.2541260400064065,
+          "minimum_margin": 1.1440082812792056,
+          "ties": 0,
+          "wins": 4
+        },
+        "reverse": {
+          "losses": 0,
+          "maximum_margin": 4.645190563356984,
+          "mean_log_likelihood_margin": 4.333660151304841,
+          "median_log_likelihood_margin": 4.300409204708212,
+          "minimum_margin": 4.088631632445956,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_any_competitor": {
+          "losses": 4,
+          "maximum_margin": -0.13585678821510427,
+          "mean_log_likelihood_margin": -0.4166631532008491,
+          "median_log_likelihood_margin": -0.4721637435748587,
+          "minimum_margin": -0.5864683374385748,
+          "ties": 0,
+          "wins": 0
+        },
+        "strongest_length2_competitor": {
+          "losses": 0,
+          "maximum_margin": 1.348966675618538,
+          "mean_log_likelihood_margin": 1.2503067592276391,
+          "median_log_likelihood_margin": 1.2541260400064065,
+          "minimum_margin": 1.1440082812792056,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_length3_competitor": {
+          "losses": 4,
+          "maximum_margin": -0.13585678821510427,
+          "mean_log_likelihood_margin": -0.4166631532008491,
+          "median_log_likelihood_margin": -0.4721637435748587,
+          "minimum_margin": -0.5864683374385748,
+          "ties": 0,
+          "wins": 0
+        }
+      },
+      "expected_tied_for_top_all": 0,
+      "expected_tied_for_top_length2": 0,
+      "expected_top1_among_all_15": 0,
+      "expected_top1_among_four_length2": 4,
+      "fixtures": 4,
+      "restricted_candidate_mass": {
+        "mean_expected_share": 0.20643987230552469,
+        "median_expected_share": 0.19804215469774
+      }
+    },
+    "gap_500": {
+      "comparisons": {
+        "blank_only": {
+          "losses": 0,
+          "maximum_margin": 13.220656617154283,
+          "mean_log_likelihood_margin": 11.966209205849433,
+          "median_log_likelihood_margin": 11.95901771444094,
+          "minimum_margin": 10.726144777361569,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_aa": {
+          "losses": 0,
+          "maximum_margin": 4.149707212005566,
+          "mean_log_likelihood_margin": 3.9611878986954903,
+          "median_log_likelihood_margin": 3.965572292686801,
+          "minimum_margin": 3.763899797402793,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_iy": {
+          "losses": 0,
+          "maximum_margin": 7.730063633209909,
+          "mean_log_likelihood_margin": 7.146062464497708,
+          "median_log_likelihood_margin": 7.132084060926216,
+          "minimum_margin": 6.590018102928493,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_aa": {
+          "losses": 0,
+          "maximum_margin": 3.803727124824828,
+          "mean_log_likelihood_margin": 3.6797362993460423,
+          "median_log_likelihood_margin": 3.709874528546031,
+          "minimum_margin": 3.495469015467279,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_iy": {
+          "losses": 0,
+          "maximum_margin": 0.9028001240147674,
+          "mean_log_likelihood_margin": 0.8203990375073813,
+          "median_log_likelihood_margin": 0.8303227807154805,
+          "minimum_margin": 0.7181504645837968,
+          "ties": 0,
+          "wins": 4
+        },
+        "reverse": {
+          "losses": 0,
+          "maximum_margin": 4.589562013967765,
+          "mean_log_likelihood_margin": 4.0464033180547165,
+          "median_log_likelihood_margin": 4.070197818622047,
+          "minimum_margin": 3.4556556210070077,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_any_competitor": {
+          "losses": 4,
+          "maximum_margin": -2.3845563606704108,
+          "mean_log_likelihood_margin": -2.453308131757912,
+          "median_log_likelihood_margin": -2.4152938868999048,
+          "minimum_margin": -2.5980883925614275,
+          "ties": 0,
+          "wins": 0
+        },
+        "strongest_length2_competitor": {
+          "losses": 0,
+          "maximum_margin": 0.9028001240147674,
+          "mean_log_likelihood_margin": 0.8203990375073813,
+          "median_log_likelihood_margin": 0.8303227807154805,
+          "minimum_margin": 0.7181504645837968,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_length3_competitor": {
+          "losses": 4,
+          "maximum_margin": -2.3845563606704108,
+          "mean_log_likelihood_margin": -2.453308131757912,
+          "median_log_likelihood_margin": -2.4152938868999048,
+          "minimum_margin": -2.5980883925614275,
+          "ties": 0,
+          "wins": 0
+        }
+      },
+      "expected_tied_for_top_all": 0,
+      "expected_tied_for_top_length2": 0,
+      "expected_top1_among_all_15": 0,
+      "expected_top1_among_four_length2": 4,
+      "fixtures": 4,
+      "restricted_candidate_mass": {
+        "mean_expected_share": 0.03548614591662664,
+        "median_expected_share": 0.033695406371126134
+      }
+    },
+    "long_reverb": {
+      "comparisons": {
+        "blank_only": {
+          "losses": 2,
+          "maximum_margin": 4.82719181337535,
+          "mean_log_likelihood_margin": 2.0054233614697528,
+          "median_log_likelihood_margin": 2.184386418046196,
+          "minimum_margin": -1.1742712035887308,
+          "ties": 0,
+          "wins": 2
+        },
+        "delete_aa": {
+          "losses": 2,
+          "maximum_margin": 2.32768476037225,
+          "mean_log_likelihood_margin": 0.396412195509686,
+          "median_log_likelihood_margin": 0.4839804143444466,
+          "minimum_margin": -1.7099968070223994,
+          "ties": 0,
+          "wins": 2
+        },
+        "delete_iy": {
+          "losses": 2,
+          "maximum_margin": 2.050180610256392,
+          "mean_log_likelihood_margin": -0.1919012918501093,
+          "median_log_likelihood_margin": -0.20975086989849512,
+          "minimum_margin": -2.398284037859839,
+          "ties": 0,
+          "wins": 2
+        },
+        "repeat_aa": {
+          "losses": 2,
+          "maximum_margin": 2.0599270631692477,
+          "mean_log_likelihood_margin": 0.8916343558640927,
+          "median_log_likelihood_margin": 0.8510255929595285,
+          "minimum_margin": -0.195440825631934,
+          "ties": 0,
+          "wins": 2
+        },
+        "repeat_iy": {
+          "losses": 0,
+          "maximum_margin": 1.3198020897356706,
+          "mean_log_likelihood_margin": 1.00931136426086,
+          "median_log_likelihood_margin": 1.0609851840236688,
+          "minimum_margin": 0.5954729992604317,
+          "ties": 0,
+          "wins": 4
+        },
+        "reverse": {
+          "losses": 0,
+          "maximum_margin": 3.2179646507283977,
+          "mean_log_likelihood_margin": 1.7692499207684742,
+          "median_log_likelihood_margin": 1.7228595929102521,
+          "minimum_margin": 0.41331584652499487,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_any_competitor": {
+          "losses": 2,
+          "maximum_margin": 1.3198020897356706,
+          "mean_log_likelihood_margin": -0.4638253731777475,
+          "median_log_likelihood_margin": -0.3884097722934108,
+          "minimum_margin": -2.398284037859839,
+          "ties": 0,
+          "wins": 2
+        },
+        "strongest_length2_competitor": {
+          "losses": 2,
+          "maximum_margin": 1.3198020897356706,
+          "mean_log_likelihood_margin": 0.5859916844735946,
+          "median_log_likelihood_margin": 0.6098027368953209,
+          "minimum_margin": -0.195440825631934,
+          "ties": 0,
+          "wins": 2
+        },
+        "strongest_length3_competitor": {
+          "losses": 0,
+          "maximum_margin": 2.899605728606627,
+          "mean_log_likelihood_margin": 2.1119089331758754,
+          "median_log_likelihood_margin": 2.0090590067467033,
+          "minimum_margin": 1.529911990603468,
+          "ties": 0,
+          "wins": 4
+        }
+      },
+      "expected_tied_for_top_all": 0,
+      "expected_tied_for_top_length2": 0,
+      "expected_top1_among_all_15": 2,
+      "expected_top1_among_four_length2": 2,
+      "fixtures": 4,
+      "restricted_candidate_mass": {
+        "mean_expected_share": 0.2538007454705316,
+        "median_expected_share": 0.2516254161358452
+      }
+    },
+    "matched_gap_burst": {
+      "comparisons": {
+        "blank_only": {
+          "losses": 0,
+          "maximum_margin": 6.994433380389779,
+          "mean_log_likelihood_margin": 5.620299042663559,
+          "median_log_likelihood_margin": 5.57236912786562,
+          "minimum_margin": 4.3420245345332145,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_aa": {
+          "losses": 0,
+          "maximum_margin": 3.4644395289440553,
+          "mean_log_likelihood_margin": 2.6511599930234957,
+          "median_log_likelihood_margin": 2.6374504913034897,
+          "minimum_margin": 1.865299460542948,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_iy": {
+          "losses": 0,
+          "maximum_margin": 2.9852997068820315,
+          "mean_log_likelihood_margin": 2.5814697906097255,
+          "median_log_likelihood_margin": 2.563146214045883,
+          "minimum_margin": 2.2142870274651045,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_aa": {
+          "losses": 0,
+          "maximum_margin": 1.974291261175864,
+          "mean_log_likelihood_margin": 1.602975535634668,
+          "median_log_likelihood_margin": 1.6075621960622382,
+          "minimum_margin": 1.2224864892383316,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_iy": {
+          "losses": 0,
+          "maximum_margin": 1.0696159678599386,
+          "mean_log_likelihood_margin": 0.8251888017956777,
+          "median_log_likelihood_margin": 0.8292987518640471,
+          "minimum_margin": 0.5725417355946778,
+          "ties": 0,
+          "wins": 4
+        },
+        "reverse": {
+          "losses": 0,
+          "maximum_margin": 3.0231151747439995,
+          "mean_log_likelihood_margin": 2.7367186233714023,
+          "median_log_likelihood_margin": 2.7483461419122204,
+          "minimum_margin": 2.427067034917169,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_any_competitor": {
+          "losses": 4,
+          "maximum_margin": -0.7657830568924702,
+          "mean_log_likelihood_margin": -1.168946690885715,
+          "median_log_likelihood_margin": -1.1642659963821131,
+          "minimum_margin": -1.5814717138861631,
+          "ties": 0,
+          "wins": 0
+        },
+        "strongest_length2_competitor": {
+          "losses": 0,
+          "maximum_margin": 1.0696159678599386,
+          "mean_log_likelihood_margin": 0.8251888017956777,
+          "median_log_likelihood_margin": 0.8292987518640471,
+          "minimum_margin": 0.5725417355946778,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_length3_competitor": {
+          "losses": 4,
+          "maximum_margin": -0.7657830568924702,
+          "mean_log_likelihood_margin": -1.168946690885715,
+          "median_log_likelihood_margin": -1.1642659963821131,
+          "minimum_margin": -1.5814717138861631,
+          "ties": 0,
+          "wins": 0
+        }
+      },
+      "expected_tied_for_top_all": 0,
+      "expected_tied_for_top_length2": 0,
+      "expected_top1_among_all_15": 0,
+      "expected_top1_among_four_length2": 4,
+      "fixtures": 4,
+      "restricted_candidate_mass": {
+        "mean_expected_share": 0.1266895479381569,
+        "median_expected_share": 0.12603081935583368
+      }
+    },
+    "noise_15db": {
+      "comparisons": {
+        "blank_only": {
+          "losses": 0,
+          "maximum_margin": 8.579114987548834,
+          "mean_log_likelihood_margin": 6.598347598496458,
+          "median_log_likelihood_margin": 6.748401206960379,
+          "minimum_margin": 4.31747299251624,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_aa": {
+          "losses": 0,
+          "maximum_margin": 3.3397495726998088,
+          "mean_log_likelihood_margin": 2.765305899737651,
+          "median_log_likelihood_margin": 2.814207843906555,
+          "minimum_margin": 2.093058338437686,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_iy": {
+          "losses": 0,
+          "maximum_margin": 2.8071417123731877,
+          "mean_log_likelihood_margin": 1.4466951082173205,
+          "median_log_likelihood_margin": 1.419401492403983,
+          "minimum_margin": 0.14083573568812824,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_aa": {
+          "losses": 4,
+          "maximum_margin": -0.9696016656787414,
+          "mean_log_likelihood_margin": -1.0754259294058368,
+          "median_log_likelihood_margin": -1.0403855487393603,
+          "minimum_margin": -1.2513309544658853,
+          "ties": 0,
+          "wins": 0
+        },
+        "repeat_iy": {
+          "losses": 0,
+          "maximum_margin": 1.7139463924719145,
+          "mean_log_likelihood_margin": 0.8327886147863763,
+          "median_log_likelihood_margin": 0.7921413526983123,
+          "minimum_margin": 0.032925361276966214,
+          "ties": 0,
+          "wins": 4
+        },
+        "reverse": {
+          "losses": 3,
+          "maximum_margin": 0.3240404662568217,
+          "mean_log_likelihood_margin": -0.5113987892648879,
+          "median_log_likelihood_margin": -0.67760588052729,
+          "minimum_margin": -1.0144238622617934,
+          "ties": 0,
+          "wins": 1
+        },
+        "strongest_any_competitor": {
+          "losses": 4,
+          "maximum_margin": -0.9696016656787414,
+          "mean_log_likelihood_margin": -2.0999222430922204,
+          "median_log_likelihood_margin": -1.7209825450463612,
+          "minimum_margin": -3.988122216597418,
+          "ties": 0,
+          "wins": 0
+        },
+        "strongest_length2_competitor": {
+          "losses": 4,
+          "maximum_margin": -0.9696016656787414,
+          "mean_log_likelihood_margin": -1.0754259294058368,
+          "median_log_likelihood_margin": -1.0403855487393603,
+          "minimum_margin": -1.2513309544658853,
+          "ties": 0,
+          "wins": 0
+        },
+        "strongest_length3_competitor": {
+          "losses": 4,
+          "maximum_margin": -0.6957903904287015,
+          "mean_log_likelihood_margin": -2.0314694242797104,
+          "median_log_likelihood_margin": -1.7209825450463612,
+          "minimum_margin": -3.988122216597418,
+          "ties": 0,
+          "wins": 0
+        }
+      },
+      "expected_tied_for_top_all": 0,
+      "expected_tied_for_top_length2": 0,
+      "expected_top1_among_all_15": 0,
+      "expected_top1_among_four_length2": 0,
+      "fixtures": 4,
+      "restricted_candidate_mass": {
+        "mean_expected_share": 0.041435344080788375,
+        "median_expected_share": 0.03663452830337052
+      }
+    },
+    "noise_30db": {
+      "comparisons": {
+        "blank_only": {
+          "losses": 0,
+          "maximum_margin": 5.527095032781563,
+          "mean_log_likelihood_margin": 4.72787414413675,
+          "median_log_likelihood_margin": 5.012435139032525,
+          "minimum_margin": 3.359531265700385,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_aa": {
+          "losses": 0,
+          "maximum_margin": 2.748786216655418,
+          "mean_log_likelihood_margin": 2.3291903923904345,
+          "median_log_likelihood_margin": 2.4013113125664587,
+          "minimum_margin": 1.7653527277734025,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_iy": {
+          "losses": 0,
+          "maximum_margin": 2.21514765898689,
+          "mean_log_likelihood_margin": 1.4741409539027766,
+          "median_log_likelihood_margin": 1.5260731249919788,
+          "minimum_margin": 0.6292699066402587,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_aa": {
+          "losses": 2,
+          "maximum_margin": 0.38888563589821246,
+          "mean_log_likelihood_margin": -0.2982104273457957,
+          "median_log_likelihood_margin": -0.2544408654312287,
+          "minimum_margin": -1.072845614418938,
+          "ties": 0,
+          "wins": 2
+        },
+        "repeat_iy": {
+          "losses": 0,
+          "maximum_margin": 1.2995577175860138,
+          "mean_log_likelihood_margin": 1.1354986904319486,
+          "median_log_likelihood_margin": 1.1145910351125359,
+          "minimum_margin": 1.013254973916709,
+          "ties": 0,
+          "wins": 4
+        },
+        "reverse": {
+          "losses": 1,
+          "maximum_margin": 1.4470122418740523,
+          "mean_log_likelihood_margin": 0.837680476844413,
+          "median_log_likelihood_margin": 0.9991477464070462,
+          "minimum_margin": -0.09458582731049248,
+          "ties": 0,
+          "wins": 3
+        },
+        "strongest_any_competitor": {
+          "losses": 4,
+          "maximum_margin": -0.24231044558323944,
+          "mean_log_likelihood_margin": -0.9717420266266843,
+          "median_log_likelihood_margin": -1.09363695802912,
+          "minimum_margin": -1.4573837448652576,
+          "ties": 0,
+          "wins": 0
+        },
+        "strongest_length2_competitor": {
+          "losses": 2,
+          "maximum_margin": 0.38888563589821246,
+          "mean_log_likelihood_margin": -0.2982104273457957,
+          "median_log_likelihood_margin": -0.2544408654312287,
+          "minimum_margin": -1.072845614418938,
+          "ties": 0,
+          "wins": 2
+        },
+        "strongest_length3_competitor": {
+          "losses": 4,
+          "maximum_margin": -0.24231044558323944,
+          "mean_log_likelihood_margin": -0.9717420266266843,
+          "median_log_likelihood_margin": -1.09363695802912,
+          "minimum_margin": -1.4573837448652576,
+          "ties": 0,
+          "wins": 0
+        }
+      },
+      "expected_tied_for_top_all": 0,
+      "expected_tied_for_top_length2": 0,
+      "expected_top1_among_all_15": 0,
+      "expected_top1_among_four_length2": 2,
+      "fixtures": 4,
+      "restricted_candidate_mass": {
+        "mean_expected_share": 0.09420863686206396,
+        "median_expected_share": 0.08646590800784545
+      }
+    },
+    "noise_5db": {
+      "comparisons": {
+        "blank_only": {
+          "losses": 0,
+          "maximum_margin": 9.524075417230613,
+          "mean_log_likelihood_margin": 8.306600835713818,
+          "median_log_likelihood_margin": 8.202527575253157,
+          "minimum_margin": 7.297272775118344,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_aa": {
+          "losses": 0,
+          "maximum_margin": 4.859891914180999,
+          "mean_log_likelihood_margin": 3.863687921002171,
+          "median_log_likelihood_margin": 3.8439585267539194,
+          "minimum_margin": 2.906942716319847,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_iy": {
+          "losses": 0,
+          "maximum_margin": 2.413579301103468,
+          "mean_log_likelihood_margin": 1.927479553329266,
+          "median_log_likelihood_margin": 2.016149289385215,
+          "minimum_margin": 1.264040333443166,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_aa": {
+          "losses": 4,
+          "maximum_margin": -0.302746828886022,
+          "mean_log_likelihood_margin": -1.4458980644392811,
+          "median_log_likelihood_margin": -1.5084642174785028,
+          "minimum_margin": -2.463916993914097,
+          "ties": 0,
+          "wins": 0
+        },
+        "repeat_iy": {
+          "losses": 0,
+          "maximum_margin": 2.6691416600899913,
+          "mean_log_likelihood_margin": 1.0255028888169768,
+          "median_log_likelihood_margin": 0.5921645369885695,
+          "minimum_margin": 0.24854082120077692,
+          "ties": 0,
+          "wins": 4
+        },
+        "reverse": {
+          "losses": 3,
+          "maximum_margin": 0.958837665433677,
+          "mean_log_likelihood_margin": -1.0520615707159857,
+          "median_log_likelihood_margin": -1.357080351043395,
+          "minimum_margin": -2.4529232462108297,
+          "ties": 0,
+          "wins": 1
+        },
+        "strongest_any_competitor": {
+          "losses": 4,
+          "maximum_margin": -1.4900285287871817,
+          "mean_log_likelihood_margin": -2.747715397956555,
+          "median_log_likelihood_margin": -2.652283608520591,
+          "minimum_margin": -4.196265845997857,
+          "ties": 0,
+          "wins": 0
+        },
+        "strongest_length2_competitor": {
+          "losses": 4,
+          "maximum_margin": -0.302746828886022,
+          "mean_log_likelihood_margin": -1.4458980644392811,
+          "median_log_likelihood_margin": -1.5084642174785028,
+          "minimum_margin": -2.463916993914097,
+          "ties": 0,
+          "wins": 0
+        },
+        "strongest_length3_competitor": {
+          "losses": 4,
+          "maximum_margin": -1.1769985992497851,
+          "mean_log_likelihood_margin": -2.669457915572206,
+          "median_log_likelihood_margin": -2.652283608520591,
+          "minimum_margin": -4.196265845997857,
+          "ties": 0,
+          "wins": 0
+        }
+      },
+      "expected_tied_for_top_all": 0,
+      "expected_tied_for_top_length2": 0,
+      "expected_top1_among_all_15": 0,
+      "expected_top1_among_four_length2": 0,
+      "fixtures": 4,
+      "restricted_candidate_mass": {
+        "mean_expected_share": 0.020726283111086756,
+        "median_expected_share": 0.019101107457805484
+      }
+    },
+    "pitch_glide": {
+      "comparisons": {
+        "blank_only": {
+          "losses": 0,
+          "maximum_margin": 7.401410256563707,
+          "mean_log_likelihood_margin": 6.934400388259715,
+          "median_log_likelihood_margin": 6.934400388259715,
+          "minimum_margin": 6.467390519955723,
+          "ties": 0,
+          "wins": 2
+        },
+        "delete_aa": {
+          "losses": 0,
+          "maximum_margin": 3.690236591881277,
+          "mean_log_likelihood_margin": 3.3515170985930043,
+          "median_log_likelihood_margin": 3.3515170985930043,
+          "minimum_margin": 3.0127976053047316,
+          "ties": 0,
+          "wins": 2
+        },
+        "delete_iy": {
+          "losses": 0,
+          "maximum_margin": 3.197813351004818,
+          "mean_log_likelihood_margin": 3.115399135039824,
+          "median_log_likelihood_margin": 3.115399135039824,
+          "minimum_margin": 3.0329849190748295,
+          "ties": 0,
+          "wins": 2
+        },
+        "repeat_aa": {
+          "losses": 0,
+          "maximum_margin": 1.4861695004916555,
+          "mean_log_likelihood_margin": 1.223601257955223,
+          "median_log_likelihood_margin": 1.223601257955223,
+          "minimum_margin": 0.9610330154187903,
+          "ties": 0,
+          "wins": 2
+        },
+        "repeat_iy": {
+          "losses": 0,
+          "maximum_margin": 1.076724816503809,
+          "mean_log_likelihood_margin": 0.9428619986101205,
+          "median_log_likelihood_margin": 0.9428619986101205,
+          "minimum_margin": 0.8089991807164321,
+          "ties": 0,
+          "wins": 2
+        },
+        "reverse": {
+          "losses": 0,
+          "maximum_margin": 2.48131023056132,
+          "mean_log_likelihood_margin": 2.4199022515408144,
+          "median_log_likelihood_margin": 2.4199022515408144,
+          "minimum_margin": 2.358494272520309,
+          "ties": 0,
+          "wins": 2
+        },
+        "strongest_any_competitor": {
+          "losses": 2,
+          "maximum_margin": -1.8081986442677316,
+          "mean_log_likelihood_margin": -1.8215571009785867,
+          "median_log_likelihood_margin": -1.8215571009785867,
+          "minimum_margin": -1.8349155576894418,
+          "ties": 0,
+          "wins": 0
+        },
+        "strongest_length2_competitor": {
+          "losses": 0,
+          "maximum_margin": 1.076724816503809,
+          "mean_log_likelihood_margin": 0.9428619986101205,
+          "median_log_likelihood_margin": 0.9428619986101205,
+          "minimum_margin": 0.8089991807164321,
+          "ties": 0,
+          "wins": 2
+        },
+        "strongest_length3_competitor": {
+          "losses": 2,
+          "maximum_margin": -1.8081986442677316,
+          "mean_log_likelihood_margin": -1.8215571009785867,
+          "median_log_likelihood_margin": -1.8215571009785867,
+          "minimum_margin": -1.8349155576894418,
+          "ties": 0,
+          "wins": 0
+        }
+      },
+      "expected_tied_for_top_all": 0,
+      "expected_tied_for_top_length2": 0,
+      "expected_top1_among_all_15": 0,
+      "expected_top1_among_four_length2": 2,
+      "fixtures": 2,
+      "restricted_candidate_mass": {
+        "mean_expected_share": 0.06423566410274284,
+        "median_expected_share": 0.06423566410274284
+      }
+    },
+    "quiet_first": {
+      "comparisons": {
+        "blank_only": {
+          "losses": 0,
+          "maximum_margin": 8.744511055700983,
+          "mean_log_likelihood_margin": 8.023706207976705,
+          "median_log_likelihood_margin": 8.056019889836463,
+          "minimum_margin": 7.238273996532907,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_aa": {
+          "losses": 0,
+          "maximum_margin": 3.4213650871428847,
+          "mean_log_likelihood_margin": 3.0801559597561043,
+          "median_log_likelihood_margin": 3.0971064477916155,
+          "minimum_margin": 2.7050458562983017,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_iy": {
+          "losses": 0,
+          "maximum_margin": 5.159951521659355,
+          "mean_log_likelihood_margin": 4.584734955377065,
+          "median_log_likelihood_margin": 4.617180874712725,
+          "minimum_margin": 3.944626550423454,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_aa": {
+          "losses": 0,
+          "maximum_margin": 3.0722005951258495,
+          "mean_log_likelihood_margin": 2.384459781496444,
+          "median_log_likelihood_margin": 2.3458451820840835,
+          "minimum_margin": 1.7739481666917598,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_iy": {
+          "losses": 0,
+          "maximum_margin": 0.8692890559095403,
+          "mean_log_likelihood_margin": 0.6995283817322178,
+          "median_log_likelihood_margin": 0.7053625124161549,
+          "minimum_margin": 0.518099446187021,
+          "ties": 0,
+          "wins": 4
+        },
+        "reverse": {
+          "losses": 0,
+          "maximum_margin": 3.931978957777819,
+          "mean_log_likelihood_margin": 2.818023401614817,
+          "median_log_likelihood_margin": 2.8658574674698585,
+          "minimum_margin": 1.6083997137417327,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_any_competitor": {
+          "losses": 4,
+          "maximum_margin": -1.01403252288209,
+          "mean_log_likelihood_margin": -1.45413400616046,
+          "median_log_likelihood_margin": -1.3603771596939396,
+          "minimum_margin": -2.081749182371871,
+          "ties": 0,
+          "wins": 0
+        },
+        "strongest_length2_competitor": {
+          "losses": 0,
+          "maximum_margin": 0.8692890559095403,
+          "mean_log_likelihood_margin": 0.6995283817322178,
+          "median_log_likelihood_margin": 0.7053625124161549,
+          "minimum_margin": 0.518099446187021,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_length3_competitor": {
+          "losses": 4,
+          "maximum_margin": -1.01403252288209,
+          "mean_log_likelihood_margin": -1.45413400616046,
+          "median_log_likelihood_margin": -1.3603771596939396,
+          "minimum_margin": -2.081749182371871,
+          "ties": 0,
+          "wins": 0
+        }
+      },
+      "expected_tied_for_top_all": 0,
+      "expected_tied_for_top_length2": 0,
+      "expected_top1_among_all_15": 0,
+      "expected_top1_among_four_length2": 4,
+      "fixtures": 4,
+      "restricted_candidate_mass": {
+        "mean_expected_share": 0.0712786298715931,
+        "median_expected_share": 0.07596105273493475
+      }
+    },
+    "quiet_second": {
+      "comparisons": {
+        "blank_only": {
+          "losses": 0,
+          "maximum_margin": 5.896248321853822,
+          "mean_log_likelihood_margin": 5.4146853307641525,
+          "median_log_likelihood_margin": 5.430274471780871,
+          "minimum_margin": 4.901944057641048,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_aa": {
+          "losses": 0,
+          "maximum_margin": 2.947710497161207,
+          "mean_log_likelihood_margin": 2.750448963330998,
+          "median_log_likelihood_margin": 2.7901379467513916,
+          "minimum_margin": 2.473809462660002,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_iy": {
+          "losses": 0,
+          "maximum_margin": 1.9636758257934694,
+          "mean_log_likelihood_margin": 1.893311635346067,
+          "median_log_likelihood_margin": 1.8812477893225026,
+          "minimum_margin": 1.8470751369457936,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_aa": {
+          "losses": 0,
+          "maximum_margin": 0.28497065735820115,
+          "mean_log_likelihood_margin": 0.16942181288472202,
+          "median_log_likelihood_margin": 0.17557548814278512,
+          "minimum_margin": 0.0415656178951167,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_iy": {
+          "losses": 0,
+          "maximum_margin": 1.3897688762743385,
+          "mean_log_likelihood_margin": 1.3409225156448024,
+          "median_log_likelihood_margin": 1.338436009900521,
+          "minimum_margin": 1.2970491665038288,
+          "ties": 0,
+          "wins": 4
+        },
+        "reverse": {
+          "losses": 0,
+          "maximum_margin": 1.8151983726217242,
+          "mean_log_likelihood_margin": 1.728328413207874,
+          "median_log_likelihood_margin": 1.7343298276504413,
+          "minimum_margin": 1.6294556249088892,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_any_competitor": {
+          "losses": 4,
+          "maximum_margin": -0.6217496207686963,
+          "mean_log_likelihood_margin": -0.9258576018100149,
+          "median_log_likelihood_margin": -0.9188415107965184,
+          "minimum_margin": -1.2439977648783263,
+          "ties": 0,
+          "wins": 0
+        },
+        "strongest_length2_competitor": {
+          "losses": 0,
+          "maximum_margin": 0.28497065735820115,
+          "mean_log_likelihood_margin": 0.16942181288472202,
+          "median_log_likelihood_margin": 0.17557548814278512,
+          "minimum_margin": 0.0415656178951167,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_length3_competitor": {
+          "losses": 4,
+          "maximum_margin": -0.6217496207686963,
+          "mean_log_likelihood_margin": -0.9258576018100149,
+          "median_log_likelihood_margin": -0.9188415107965184,
+          "minimum_margin": -1.2439977648783263,
+          "ties": 0,
+          "wins": 0
+        }
+      },
+      "expected_tied_for_top_all": 0,
+      "expected_tied_for_top_length2": 0,
+      "expected_top1_among_all_15": 0,
+      "expected_top1_among_four_length2": 4,
+      "fixtures": 4,
+      "restricted_candidate_mass": {
+        "mean_expected_share": 0.11215271780996935,
+        "median_expected_share": 0.11247051747616074
+      }
+    },
+    "short_reverb": {
+      "comparisons": {
+        "blank_only": {
+          "losses": 0,
+          "maximum_margin": 7.672866506486944,
+          "mean_log_likelihood_margin": 5.372442926188877,
+          "median_log_likelihood_margin": 5.456918392780901,
+          "minimum_margin": 2.9030684127067623,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_aa": {
+          "losses": 0,
+          "maximum_margin": 3.641035682050491,
+          "mean_log_likelihood_margin": 2.5123068364836008,
+          "median_log_likelihood_margin": 2.542550575287123,
+          "minimum_margin": 1.3230905133096655,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_iy": {
+          "losses": 0,
+          "maximum_margin": 3.895172818593913,
+          "mean_log_likelihood_margin": 2.057935223773698,
+          "median_log_likelihood_margin": 2.0387496831379917,
+          "minimum_margin": 0.25906871022489497,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_aa": {
+          "losses": 0,
+          "maximum_margin": 2.633091435896702,
+          "mean_log_likelihood_margin": 1.4643577255252422,
+          "median_log_likelihood_margin": 1.4593595327092022,
+          "minimum_margin": 0.3056204007858625,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_iy": {
+          "losses": 0,
+          "maximum_margin": 1.3284755903970655,
+          "mean_log_likelihood_margin": 1.19493926784142,
+          "median_log_likelihood_margin": 1.1981287108928234,
+          "minimum_margin": 1.0550240591829674,
+          "ties": 0,
+          "wins": 4
+        },
+        "reverse": {
+          "losses": 0,
+          "maximum_margin": 3.9291298949585496,
+          "mean_log_likelihood_margin": 2.7551231919845933,
+          "median_log_likelihood_margin": 2.7423532791052434,
+          "minimum_margin": 1.606656314769337,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_any_competitor": {
+          "losses": 2,
+          "maximum_margin": 0.25906871022489497,
+          "mean_log_likelihood_margin": -0.6718572969383132,
+          "median_log_likelihood_margin": -0.6479344613528673,
+          "minimum_margin": -1.6506289752724133,
+          "ties": 0,
+          "wins": 2
+        },
+        "strongest_length2_competitor": {
+          "losses": 0,
+          "maximum_margin": 1.099093604113568,
+          "mean_log_likelihood_margin": 0.7622004777343538,
+          "median_log_likelihood_margin": 0.8220439530189925,
+          "minimum_margin": 0.3056204007858625,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_length3_competitor": {
+          "losses": 2,
+          "maximum_margin": 0.5742706314257724,
+          "mean_log_likelihood_margin": -0.5930568166380938,
+          "median_log_likelihood_margin": -0.6479344613528673,
+          "minimum_margin": -1.6506289752724133,
+          "ties": 0,
+          "wins": 2
+        }
+      },
+      "expected_tied_for_top_all": 0,
+      "expected_tied_for_top_length2": 0,
+      "expected_top1_among_all_15": 2,
+      "expected_top1_among_four_length2": 4,
+      "fixtures": 4,
+      "restricted_candidate_mass": {
+        "mean_expected_share": 0.15429478504010477,
+        "median_expected_share": 0.15064909386906675
+      }
+    },
+    "slow_attack": {
+      "comparisons": {
+        "blank_only": {
+          "losses": 0,
+          "maximum_margin": 8.819119794524966,
+          "mean_log_likelihood_margin": 8.716612589916657,
+          "median_log_likelihood_margin": 8.729879697914466,
+          "minimum_margin": 8.587571169312731,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_aa": {
+          "losses": 0,
+          "maximum_margin": 4.72513249114472,
+          "mean_log_likelihood_margin": 4.220206438677888,
+          "median_log_likelihood_margin": 4.186762931871195,
+          "minimum_margin": 3.7821673998244414,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_iy": {
+          "losses": 0,
+          "maximum_margin": 3.59156226442445,
+          "mean_log_likelihood_margin": 3.443766330370636,
+          "median_log_likelihood_margin": 3.4548439714909893,
+          "minimum_margin": 3.2738151140761147,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_aa": {
+          "losses": 0,
+          "maximum_margin": 0.46658239294210446,
+          "mean_log_likelihood_margin": 0.2716368907735518,
+          "median_log_likelihood_margin": 0.30875377518308866,
+          "minimum_margin": 0.0024576197859254023,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_iy": {
+          "losses": 0,
+          "maximum_margin": 1.6800928514224474,
+          "mean_log_likelihood_margin": 1.1174827764121114,
+          "median_log_likelihood_margin": 1.1204646679478856,
+          "minimum_margin": 0.5489089183302269,
+          "ties": 0,
+          "wins": 4
+        },
+        "reverse": {
+          "losses": 0,
+          "maximum_margin": 1.7769936452039872,
+          "mean_log_likelihood_margin": 1.1915657735205905,
+          "median_log_likelihood_margin": 1.2379481062432678,
+          "minimum_margin": 0.5133732363918391,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_any_competitor": {
+          "losses": 4,
+          "maximum_margin": -2.7391893512022136,
+          "mean_log_likelihood_margin": -2.8855038024263444,
+          "median_log_likelihood_margin": -2.845006176519923,
+          "minimum_margin": -3.1128135054633184,
+          "ties": 0,
+          "wins": 0
+        },
+        "strongest_length2_competitor": {
+          "losses": 0,
+          "maximum_margin": 0.46658239294210446,
+          "mean_log_likelihood_margin": 0.2716368907735518,
+          "median_log_likelihood_margin": 0.30875377518308866,
+          "minimum_margin": 0.0024576197859254023,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_length3_competitor": {
+          "losses": 4,
+          "maximum_margin": -2.7391893512022136,
+          "mean_log_likelihood_margin": -2.8855038024263444,
+          "median_log_likelihood_margin": -2.845006176519923,
+          "minimum_margin": -3.1128135054633184,
+          "ties": 0,
+          "wins": 0
+        }
+      },
+      "expected_tied_for_top_all": 0,
+      "expected_tied_for_top_length2": 0,
+      "expected_top1_among_all_15": 0,
+      "expected_top1_among_four_length2": 4,
+      "fixtures": 4,
+      "restricted_candidate_mass": {
+        "mean_expected_share": 0.02111144248204548,
+        "median_expected_share": 0.021369926154115766
+      }
+    },
+    "slow_decay": {
+      "comparisons": {
+        "blank_only": {
+          "losses": 0,
+          "maximum_margin": 6.924026227350648,
+          "mean_log_likelihood_margin": 6.808824560985774,
+          "median_log_likelihood_margin": 6.848383285183152,
+          "minimum_margin": 6.614505446226145,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_aa": {
+          "losses": 0,
+          "maximum_margin": 3.475001085874144,
+          "mean_log_likelihood_margin": 3.219870817106934,
+          "median_log_likelihood_margin": 3.2475624150266853,
+          "minimum_margin": 2.909357352500221,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_iy": {
+          "losses": 0,
+          "maximum_margin": 3.57850242361544,
+          "mean_log_likelihood_margin": 3.2362377669288738,
+          "median_log_likelihood_margin": 3.238721967168572,
+          "minimum_margin": 2.8890047097629115,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_aa": {
+          "losses": 0,
+          "maximum_margin": 1.6571454394229015,
+          "mean_log_likelihood_margin": 1.4860601217267648,
+          "median_log_likelihood_margin": 1.5120752414464764,
+          "minimum_margin": 1.262944564591205,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_iy": {
+          "losses": 0,
+          "maximum_margin": 1.1116607525098523,
+          "mean_log_likelihood_margin": 0.9624219316023783,
+          "median_log_likelihood_margin": 0.9724595454348659,
+          "minimum_margin": 0.7931078830299292,
+          "ties": 0,
+          "wins": 4
+        },
+        "reverse": {
+          "losses": 0,
+          "maximum_margin": 3.106013827979657,
+          "mean_log_likelihood_margin": 2.7237546660608323,
+          "median_log_likelihood_margin": 2.742874264710874,
+          "minimum_margin": 2.3032563068419236,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_any_competitor": {
+          "losses": 4,
+          "maximum_margin": -1.6610205381120728,
+          "mean_log_likelihood_margin": -1.7133033735452687,
+          "median_log_likelihood_margin": -1.6727496430882063,
+          "minimum_margin": -1.8466936698925895,
+          "ties": 0,
+          "wins": 0
+        },
+        "strongest_length2_competitor": {
+          "losses": 0,
+          "maximum_margin": 1.1116607525098523,
+          "mean_log_likelihood_margin": 0.9624219316023783,
+          "median_log_likelihood_margin": 0.9724595454348659,
+          "minimum_margin": 0.7931078830299292,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_length3_competitor": {
+          "losses": 4,
+          "maximum_margin": -1.6610205381120728,
+          "mean_log_likelihood_margin": -1.7133033735452687,
+          "median_log_likelihood_margin": -1.6727496430882063,
+          "minimum_margin": -1.8466936698925895,
+          "ties": 0,
+          "wins": 0
+        }
+      },
+      "expected_tied_for_top_all": 0,
+      "expected_tied_for_top_length2": 0,
+      "expected_top1_among_all_15": 0,
+      "expected_top1_among_four_length2": 4,
+      "fixtures": 4,
+      "restricted_candidate_mass": {
+        "mean_expected_share": 0.07282669920133891,
+        "median_expected_share": 0.07219352583782736
+      }
+    },
+    "tone_0db": {
+      "comparisons": {
+        "blank_only": {
+          "losses": 0,
+          "maximum_margin": 6.203110674821268,
+          "mean_log_likelihood_margin": 4.380326129289962,
+          "median_log_likelihood_margin": 4.350597167199712,
+          "minimum_margin": 2.6169995079391555,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_aa": {
+          "losses": 0,
+          "maximum_margin": 2.782129517228043,
+          "mean_log_likelihood_margin": 1.8472990625727324,
+          "median_log_likelihood_margin": 1.8295415944290543,
+          "minimum_margin": 0.9479835442047779,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_iy": {
+          "losses": 0,
+          "maximum_margin": 1.3780709775058817,
+          "mean_log_likelihood_margin": 0.8402991869411531,
+          "median_log_likelihood_margin": 0.8291959393030659,
+          "minimum_margin": 0.324733891652599,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_aa": {
+          "losses": 0,
+          "maximum_margin": 0.37729611141965336,
+          "mean_log_likelihood_margin": 0.2716246250343417,
+          "median_log_likelihood_margin": 0.27027598434203703,
+          "minimum_margin": 0.1686504200336394,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_iy": {
+          "losses": 0,
+          "maximum_margin": 1.4658341749721693,
+          "mean_log_likelihood_margin": 1.0784864773378855,
+          "median_log_likelihood_margin": 1.0692269338333453,
+          "minimum_margin": 0.709657866712682,
+          "ties": 0,
+          "wins": 4
+        },
+        "reverse": {
+          "losses": 0,
+          "maximum_margin": 1.5435783270556627,
+          "mean_log_likelihood_margin": 1.2330704916842663,
+          "median_log_likelihood_margin": 1.229321812879796,
+          "minimum_margin": 0.9300600139218105,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_any_competitor": {
+          "losses": 2,
+          "maximum_margin": 0.3747578684226909,
+          "mean_log_likelihood_margin": 0.08400375136613647,
+          "median_log_likelihood_margin": 0.09846902331757512,
+          "minimum_margin": -0.23568090959329524,
+          "ties": 0,
+          "wins": 2
+        },
+        "strongest_length2_competitor": {
+          "losses": 0,
+          "maximum_margin": 0.37729611141965336,
+          "mean_log_likelihood_margin": 0.2716246250343417,
+          "median_log_likelihood_margin": 0.27027598434203703,
+          "minimum_margin": 0.1686504200336394,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_length3_competitor": {
+          "losses": 2,
+          "maximum_margin": 0.7383030018689496,
+          "mean_log_likelihood_margin": 0.2741267289002609,
+          "median_log_likelihood_margin": 0.29694241166269464,
+          "minimum_margin": -0.23568090959329524,
+          "ties": 0,
+          "wins": 2
+        }
+      },
+      "expected_tied_for_top_all": 0,
+      "expected_tied_for_top_length2": 0,
+      "expected_top1_among_all_15": 2,
+      "expected_top1_among_four_length2": 4,
+      "fixtures": 4,
+      "restricted_candidate_mass": {
+        "mean_expected_share": 0.15185435873230035,
+        "median_expected_share": 0.15248850304187453
+      }
+    },
+    "tone_10db": {
+      "comparisons": {
+        "blank_only": {
+          "losses": 0,
+          "maximum_margin": 6.308258447296804,
+          "mean_log_likelihood_margin": 4.633061938629718,
+          "median_log_likelihood_margin": 4.577725359614325,
+          "minimum_margin": 3.068538587993416,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_aa": {
+          "losses": 0,
+          "maximum_margin": 3.150503635771834,
+          "mean_log_likelihood_margin": 2.1582209131792576,
+          "median_log_likelihood_margin": 2.123715390522383,
+          "minimum_margin": 1.2349492359004302,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_iy": {
+          "losses": 0,
+          "maximum_margin": 1.9111542415769804,
+          "mean_log_likelihood_margin": 1.235542213272172,
+          "median_log_likelihood_margin": 1.2156662238482614,
+          "minimum_margin": 0.599682163815185,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_aa": {
+          "losses": 0,
+          "maximum_margin": 0.3537611670064216,
+          "mean_log_likelihood_margin": 0.2570131713895689,
+          "median_log_likelihood_margin": 0.2581828809377047,
+          "minimum_margin": 0.1579257566764447,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_iy": {
+          "losses": 0,
+          "maximum_margin": 1.4304665989560092,
+          "mean_log_likelihood_margin": 1.066613220157314,
+          "median_log_likelihood_margin": 1.0538687960642257,
+          "minimum_margin": 0.7282486895447953,
+          "ties": 0,
+          "wins": 4
+        },
+        "reverse": {
+          "losses": 0,
+          "maximum_margin": 1.7042241472863253,
+          "mean_log_likelihood_margin": 1.1835547293937951,
+          "median_log_likelihood_margin": 1.1676167219508908,
+          "minimum_margin": 0.6947613263870736,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_any_competitor": {
+          "losses": 2,
+          "maximum_margin": 0.164441392497217,
+          "mean_log_likelihood_margin": -0.21483230735739145,
+          "median_log_likelihood_margin": -0.18557365123683667,
+          "minimum_margin": -0.6526233194531095,
+          "ties": 0,
+          "wins": 2
+        },
+        "strongest_length2_competitor": {
+          "losses": 0,
+          "maximum_margin": 0.3537611670064216,
+          "mean_log_likelihood_margin": 0.2570131713895689,
+          "median_log_likelihood_margin": 0.2581828809377047,
+          "minimum_margin": 0.1579257566764447,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_length3_competitor": {
+          "losses": 2,
+          "maximum_margin": 0.6809801490467358,
+          "mean_log_likelihood_margin": 0.04065938328471219,
+          "median_log_likelihood_margin": 0.06714035177261124,
+          "minimum_margin": -0.6526233194531095,
+          "ties": 0,
+          "wins": 2
+        }
+      },
+      "expected_tied_for_top_all": 0,
+      "expected_tied_for_top_length2": 0,
+      "expected_top1_among_all_15": 2,
+      "expected_top1_among_four_length2": 4,
+      "fixtures": 4,
+      "restricted_candidate_mass": {
+        "mean_expected_share": 0.134421055660722,
+        "median_expected_share": 0.1353917380828627
+      }
+    },
+    "tone_20db": {
+      "comparisons": {
+        "blank_only": {
+          "losses": 0,
+          "maximum_margin": 6.31212789268897,
+          "mean_log_likelihood_margin": 4.906817211034143,
+          "median_log_likelihood_margin": 4.807485955919425,
+          "minimum_margin": 3.7001690396087525,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_aa": {
+          "losses": 0,
+          "maximum_margin": 3.230961614738284,
+          "mean_log_likelihood_margin": 2.3672434432521587,
+          "median_log_likelihood_margin": 2.3061860137141146,
+          "minimum_margin": 1.6256401308421218,
+          "ties": 0,
+          "wins": 4
+        },
+        "delete_iy": {
+          "losses": 0,
+          "maximum_margin": 2.328719777192216,
+          "mean_log_likelihood_margin": 1.7281178170864608,
+          "median_log_likelihood_margin": 1.7133738535681342,
+          "minimum_margin": 1.157003784017359,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_aa": {
+          "losses": 0,
+          "maximum_margin": 0.6110986801128035,
+          "mean_log_likelihood_margin": 0.4949797357350638,
+          "median_log_likelihood_margin": 0.49735466124721306,
+          "minimum_margin": 0.3741109403330256,
+          "ties": 0,
+          "wins": 4
+        },
+        "repeat_iy": {
+          "losses": 0,
+          "maximum_margin": 1.3414606088016008,
+          "mean_log_likelihood_margin": 1.0122679639712775,
+          "median_log_likelihood_margin": 0.9859341599774076,
+          "minimum_margin": 0.7357429271286939,
+          "ties": 0,
+          "wins": 4
+        },
+        "reverse": {
+          "losses": 0,
+          "maximum_margin": 1.885188631112694,
+          "mean_log_likelihood_margin": 1.3693415347135787,
+          "median_log_likelihood_margin": 1.349221384383208,
+          "minimum_margin": 0.8937347389752048,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_any_competitor": {
+          "losses": 2,
+          "maximum_margin": 0.35089957430910346,
+          "mean_log_likelihood_margin": -0.20357460173871988,
+          "median_log_likelihood_margin": -0.19579274136365576,
+          "minimum_margin": -0.7736124985366715,
+          "ties": 0,
+          "wins": 2
+        },
+        "strongest_length2_competitor": {
+          "losses": 0,
+          "maximum_margin": 0.6110986801128035,
+          "mean_log_likelihood_margin": 0.4949797357350638,
+          "median_log_likelihood_margin": 0.49735466124721306,
+          "minimum_margin": 0.3741109403330256,
+          "ties": 0,
+          "wins": 4
+        },
+        "strongest_length3_competitor": {
+          "losses": 2,
+          "maximum_margin": 0.35089957430910346,
+          "mean_log_likelihood_margin": -0.20357460173871988,
+          "median_log_likelihood_margin": -0.19579274136365576,
+          "minimum_margin": -0.7736124985366715,
+          "ties": 0,
+          "wins": 2
+        }
+      },
+      "expected_tied_for_top_all": 0,
+      "expected_tied_for_top_length2": 0,
+      "expected_top1_among_all_15": 2,
+      "expected_top1_among_four_length2": 4,
+      "fixtures": 4,
+      "restricted_candidate_mass": {
+        "mean_expected_share": 0.13432898754552086,
+        "median_expected_share": 0.135750362813022
+      }
+    }
+  },
+  "complete": true,
+  "completed_packages": 94,
+  "condition_count": 24,
+  "ctc_blank_is_acoustic_silence": false,
+  "elapsed_seconds": 2.9523490730207413,
+  "exhaustive_oracle": {
+    "comparisons": 150,
+    "maximum_absolute_residual": 1.3322676295501878e-15,
+    "passed": 150
+  },
+  "experiment": "GNB-SING-14A",
+  "fixture_count": 94,
+  "gpu_used": false,
+  "implementation_qualified": true,
+  "limitations": [
+    "Exposed synthetic development cohort.",
+    "Only aa and iy candidate identities.",
+    "Known target sequence evaluation.",
+    "Restricted candidate ranking is not blind recognition accuracy.",
+    "Raw CTC likelihood may favor particular sequence lengths.",
+    "No phoneme boundary localization performed.",
+    "No absolute natural timing accuracy established.",
+    "No production decision or CTC fusion."
+  ],
+  "maximum_torch_residual": 2.1316282072803006e-13,
+  "model_loaded": false,
+  "natural_recordings_accessed": false,
+  "new_inference": false,
+  "new_separation": false,
+  "prediction_freeze_sha256": "96c6c6cc8a96084a8fe8e037db5cddaf95d0a2f8822a042957e8849bb694b73b",
+  "production_changes": false,
+  "protected_holdouts_accessed": false,
+  "reference_conditions_opened": true,
+  "revision": 1,
+  "runtime": {
+    "numpy": "2.5.4",
+    "precision": "FP64",
+    "torch": "2.10.0+rocm7.1",
+    "torch_device": "cpu"
+  },
+  "sequence_evaluations": 1410,
+  "target_sequences": [
+    "empty",
+    "aa",
+    "iy",
+    "aa aa",
+    "aa iy",
+    "iy aa",
+    "iy iy",
+    "aa aa aa",
+    "aa aa iy",
+    "aa iy aa",
+    "aa iy iy",
+    "iy aa aa",
+    "iy aa iy",
+    "iy iy aa",
+    "iy iy iy"
+  ],
+  "tie_tolerance": 1e-08,
+  "torch_crosschecks": 1410
+}
