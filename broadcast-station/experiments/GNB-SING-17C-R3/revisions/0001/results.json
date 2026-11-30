@@ -1,0 +1,59 @@
+{
+  "experiment": "GNB-SING-17C-R3",
+  "revision": 1,
+  "corrects": "GNB-SING-17C-R2 filename identity failure",
+  "complete": true,
+  "official_rights_verified": true,
+  "research_only_corpus": true,
+  "commercial_license_required": false,
+  "noncommercial_operational_compatibility_required": true,
+  "raw_corpus_publication": false,
+  "new_inference": false,
+  "production_changes": false,
+  "models_deleted": 0,
+  "packages_installed": false,
+  "wav_downloads": 4,
+  "annotation_downloads": 4,
+  "pilot_frozen": false,
+  "benchmark_class": "Previously exposed natural development corpus",
+  "ai_assistance": "ChatGPT",
+  "citation": "Duan, Z., Fang, H., Li, B., Sim, K. C., and Wang, Y. (2013). The NUS Sung and Spoken Lyrics Corpus: A Quantitative Comparison of Singing and Speech. APSIPA ASC 2013.",
+  "selected_recordings": [
+    "JLEE_05",
+    "JTAN_07",
+    "KENN_04",
+    "MCUR_10"
+  ],
+  "sung_recording_candidates": 16,
+  "official_singer_directories": 4,
+  "qualified_pilot_recordings": 0,
+  "quarantined_pilot_recordings": 4,
+  "qualification_failures": [
+    {
+      "recording": "JLEE_05",
+      "error_type": "RuntimeError",
+      "reason": "Invalid annotation interval"
+    },
+    {
+      "recording": "JTAN_07",
+      "error_type": "RuntimeError",
+      "reason": "Invalid annotation interval"
+    },
+    {
+      "recording": "KENN_04",
+      "error_type": "RuntimeError",
+      "reason": "Invalid annotation interval"
+    },
+    {
+      "recording": "MCUR_10",
+      "error_type": "RuntimeError",
+      "reason": "Invalid annotation interval"
+    }
+  ],
+  "total_qualified_annotation_intervals": 0,
+  "total_qualified_audio_seconds": 0,
+  "unique_original_phonetic_labels": 0,
+  "adiz_09_scoring_quarantined": true,
+  "natural_phonetic_mapping_qualified": false,
+  "elapsed_seconds": 22.82094339397736
+}
