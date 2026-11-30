@@ -1,0 +1,28 @@
+{
+  "classification": "Benchmark-exposed natural development cohort",
+  "source": "Official NUS distribution only unless separately authorized",
+  "maximum_initial_recordings": 4,
+  "distinct_singers_required": 4,
+  "distinct_song_ids_preferred": true,
+  "selection_method": "Deterministic metadata-only selection after official inventory",
+  "exclude": [
+    {
+      "recording": "ADIZ_09",
+      "reason": "Previously reported annotation/audio clock discrepancy",
+      "automatic_clock_repair": false
+    }
+  ],
+  "references": {
+    "sung": "Human phoneme annotations",
+    "spoken": "Not accepted as independent manual singing references",
+    "retain_original_labels": true,
+    "validate_sample_clock": true,
+    "preserve_silence_and_inhalation": true
+  },
+  "reference_access_policy": "Qualification and scoring separated from acoustic inference",
+  "raw_audio_publication": false,
+  "raw_annotation_publication": false,
+  "production_training": false,
+  "fit_offsets": false,
+  "fit_fusion_weights": false
+}
