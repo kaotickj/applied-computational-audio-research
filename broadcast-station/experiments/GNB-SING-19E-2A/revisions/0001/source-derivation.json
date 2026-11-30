@@ -1,0 +1,26 @@
+{
+  "parent_commit": "f7c8786bc4d2b4392600a0d3b0edf1c2eb6f0811",
+  "source_hashes": {
+    "occupancy.py": "10580b6e633f0f6a001a452c976428b6e0990c41b2dd785dfe3571d71af418f5",
+    "local_repair.py": "d683b452dd11278bc6666e623a6c5cbcab4bc05bc9f38dc2109591a02aef6660"
+  },
+  "cpu_reference_port_sha256": "15e242f3cc7cdc1ca88caf3b33480e84a1dd9ca0ebc64c0ec52d2f72833de8a5",
+  "substitutions": [
+    {
+      "original": "    if not torch.version.hip or not torch.cuda.is_available():\n        raise RuntimeError(\"ROCm required\")",
+      "replacement": "    # Synthetic CPU-only reference port."
+    },
+    {
+      "original": "device = torch.device(\"cuda\")",
+      "replacement": "device = torch.device(\"cpu\")"
+    },
+    {
+      "original": "\"device\":\"cuda\"",
+      "replacement": "\"device\":\"cpu_reference_port\""
+    }
+  ],
+  "hard_recurrence_modified": false,
+  "actual_rocm_execution": false,
+  "numpy_version": "2.5.4",
+  "torch_version": "2.10.0+rocm7.1"
+}

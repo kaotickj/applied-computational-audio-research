@@ -1,0 +1,1298 @@
+{
+  "experiment": "GNB-SING-19D-1",
+  "revision": 1,
+  "complete": true,
+  "diagnostic_only": true,
+  "gpu_required": false,
+  "gpu_used": false,
+  "new_acoustic_inference": false,
+  "decoder_executed": false,
+  "predictions_changed": false,
+  "production_changes": false,
+  "parameter_fitting": false,
+  "research_only_corpus": true,
+  "benchmark_class": "Previously exposed natural development corpus",
+  "ai_assistance": "ChatGPT",
+  "citation": "Duan, Z., Fang, H., Li, B., Sim, K. C., and Wang, Y. (2013). The NUS Sung and Spoken Lyrics Corpus: A Quantitative Comparison of Singing and Speech. APSIPA ASC 2013.",
+  "recordings": 4,
+  "scored_occurrences_per_profile": 1846,
+  "overall": {
+    "baseline": {
+      "occurrences": 1846,
+      "joint_successes": 1585,
+      "joint_failures": 261,
+      "severe_failures": 61,
+      "joint_within_100ms_percent": 85.86132177681473,
+      "entry": {
+        "mae_ms": 76.50086732605641,
+        "median_absolute_error_ms": 11.857952380952774,
+        "p95_absolute_error_ms": 208.04628061224483,
+        "maximum_absolute_error_ms": 4605.12126303855,
+        "signed_bias_ms": -33.30558468761136
+      },
+      "exit": {
+        "mae_ms": 76.49465031949958,
+        "median_absolute_error_ms": 11.935499999996324,
+        "p95_absolute_error_ms": 212.34510770975135,
+        "maximum_absolute_error_ms": 4610.926251700681,
+        "signed_bias_ms": -28.23768388106257
+      },
+      "duration": {
+        "mae_ms": 66.25563095053855,
+        "median_absolute_error_ms": 22.236579365079834,
+        "p95_absolute_error_ms": 214.40731519273993,
+        "maximum_absolute_error_ms": 4600.220544217686,
+        "signed_bias_ms": 5.067900806548784
+      }
+    },
+    "combined_repair": {
+      "occurrences": 1846,
+      "joint_successes": 1640,
+      "joint_failures": 206,
+      "severe_failures": 45,
+      "joint_within_100ms_percent": 88.84073672806068,
+      "entry": {
+        "mae_ms": 64.83736267667062,
+        "median_absolute_error_ms": 12.51392176870425,
+        "p95_absolute_error_ms": 135.84177777777828,
+        "maximum_absolute_error_ms": 4602.218768707482,
+        "signed_bias_ms": -21.385861218592098
+      },
+      "exit": {
+        "mae_ms": 64.58225793098049,
+        "median_absolute_error_ms": 12.17966439909901,
+        "p95_absolute_error_ms": 137.20328741496957,
+        "maximum_absolute_error_ms": 4602.218768707482,
+        "signed_bias_ms": -17.184306228087344
+      },
+      "duration": {
+        "mae_ms": 61.64679943888014,
+        "median_absolute_error_ms": 21.867247165528347,
+        "p95_absolute_error_ms": 195.72098696145002,
+        "maximum_absolute_error_ms": 4597.318049886619,
+        "signed_bias_ms": 4.201554990504756
+      }
+    },
+    "constant_preservation": {
+      "occurrences": 1846,
+      "joint_successes": 1635,
+      "joint_failures": 211,
+      "severe_failures": 47,
+      "joint_within_100ms_percent": 88.56988082340195,
+      "entry": {
+        "mae_ms": 67.15852248042596,
+        "median_absolute_error_ms": 12.323200680274926,
+        "p95_absolute_error_ms": 153.09138548753154,
+        "maximum_absolute_error_ms": 4602.218768707482,
+        "signed_bias_ms": -24.775773340898585
+      },
+      "exit": {
+        "mae_ms": 67.23138308237729,
+        "median_absolute_error_ms": 12.286899092970316,
+        "p95_absolute_error_ms": 153.09138548753154,
+        "maximum_absolute_error_ms": 4602.218768707482,
+        "signed_bias_ms": -19.739318843462122
+      },
+      "duration": {
+        "mae_ms": 61.88522054426706,
+        "median_absolute_error_ms": 21.846247165539623,
+        "p95_absolute_error_ms": 195.72098696145002,
+        "maximum_absolute_error_ms": 4597.318049886619,
+        "signed_bias_ms": 5.036454497436463
+      }
+    }
+  },
+  "sustained_vowels": {
+    "baseline": {
+      "occurrences": 87,
+      "joint_successes": 59,
+      "joint_failures": 28,
+      "severe_failures": 12,
+      "joint_within_100ms_percent": 67.816091954023,
+      "entry": {
+        "mae_ms": 262.16379518857354,
+        "median_absolute_error_ms": 8.381970521526227,
+        "p95_absolute_error_ms": 2160.2533809523834,
+        "maximum_absolute_error_ms": 4605.12126303855,
+        "signed_bias_ms": -63.79417812182228
+      },
+      "exit": {
+        "mae_ms": 221.68163630202991,
+        "median_absolute_error_ms": 24.025530612249213,
+        "p95_absolute_error_ms": 1249.3566972789133,
+        "maximum_absolute_error_ms": 4517.695664399092,
+        "signed_bias_ms": -123.63054562514597
+      },
+      "duration": {
+        "mae_ms": 297.92776026272486,
+        "median_absolute_error_ms": 33.11868253967987,
+        "p95_absolute_error_ms": 1602.275231065754,
+        "maximum_absolute_error_ms": 4600.220544217686,
+        "signed_bias_ms": -59.83636750332369
+      }
+    },
+    "combined_repair": {
+      "occurrences": 87,
+      "joint_successes": 59,
+      "joint_failures": 28,
+      "severe_failures": 12,
+      "joint_within_100ms_percent": 67.816091954023,
+      "entry": {
+        "mae_ms": 263.522983762088,
+        "median_absolute_error_ms": 9.741120181402607,
+        "p95_absolute_error_ms": 2159.382632653063,
+        "maximum_absolute_error_ms": 4602.218768707482,
+        "signed_bias_ms": -60.92504579456183
+      },
+      "exit": {
+        "mae_ms": 222.04861834388885,
+        "median_absolute_error_ms": 24.425823129249125,
+        "p95_absolute_error_ms": 1247.3249512471689,
+        "maximum_absolute_error_ms": 4517.695664399092,
+        "signed_bias_ms": -123.39701159850839
+      },
+      "duration": {
+        "mae_ms": 298.89242781556925,
+        "median_absolute_error_ms": 34.71695011337772,
+        "p95_absolute_error_ms": 1601.4044827664338,
+        "maximum_absolute_error_ms": 4597.318049886619,
+        "signed_bias_ms": -62.471965803946546
+      }
+    },
+    "constant_preservation": {
+      "occurrences": 87,
+      "joint_successes": 59,
+      "joint_failures": 28,
+      "severe_failures": 12,
+      "joint_within_100ms_percent": 67.816091954023,
+      "entry": {
+        "mae_ms": 263.04948914431725,
+        "median_absolute_error_ms": 9.741120181402607,
+        "p95_absolute_error_ms": 2159.382632653063,
+        "maximum_absolute_error_ms": 4602.218768707482,
+        "signed_bias_ms": -61.859181901111725
+      },
+      "exit": {
+        "mae_ms": 222.04861834388885,
+        "median_absolute_error_ms": 24.425823129249125,
+        "p95_absolute_error_ms": 1247.3249512471689,
+        "maximum_absolute_error_ms": 4517.695664399092,
+        "signed_bias_ms": -123.39701159850839
+      },
+      "duration": {
+        "mae_ms": 298.0250157166301,
+        "median_absolute_error_ms": 34.71695011337772,
+        "p95_absolute_error_ms": 1601.4044827664338,
+        "maximum_absolute_error_ms": 4597.318049886619,
+        "signed_bias_ms": -61.53782969739667
+      }
+    }
+  },
+  "paired": {
+    "baseline_to_combined_repair": {
+      "occurrences": 87,
+      "joint_recovered": 0,
+      "joint_regressed": 0,
+      "severe_recovered": 0,
+      "new_severe": 0,
+      "severe_persistent": 12
+    },
+    "baseline_to_constant_preservation": {
+      "occurrences": 87,
+      "joint_recovered": 0,
+      "joint_regressed": 0,
+      "severe_recovered": 0,
+      "new_severe": 0,
+      "severe_persistent": 12
+    },
+    "combined_repair_to_constant_preservation": {
+      "occurrences": 87,
+      "joint_recovered": 0,
+      "joint_regressed": 0,
+      "severe_recovered": 0,
+      "new_severe": 0,
+      "severe_persistent": 12
+    }
+  },
+  "diagnostic_overlaps": {
+    "baseline": {
+      "severe_denominator": 12,
+      "combinations": {
+        "reference_support_assigned_other_occurrence + weak_target_support_in_reference": 1,
+        "reference_context_incomplete": 5,
+        "weak_target_support_in_reference": 3,
+        "fixed_anchor_intrudes_reference + reference_outside_fixed_region + reference_support_assigned_other_occurrence + weak_target_support_in_reference": 1,
+        "unresolved": 2
+      }
+    },
+    "combined_repair": {
+      "severe_denominator": 12,
+      "combinations": {
+        "reference_support_assigned_other_occurrence + weak_target_support_in_reference": 1,
+        "reference_context_incomplete": 5,
+        "weak_target_support_in_reference": 3,
+        "fixed_anchor_intrudes_reference + reference_outside_fixed_region + reference_support_assigned_other_occurrence + weak_target_support_in_reference": 1,
+        "unresolved": 2
+      }
+    },
+    "constant_preservation": {
+      "severe_denominator": 12,
+      "combinations": {
+        "reference_support_assigned_other_occurrence + weak_target_support_in_reference": 1,
+        "reference_context_incomplete": 5,
+        "weak_target_support_in_reference": 3,
+        "fixed_anchor_intrudes_reference + reference_outside_fixed_region + reference_support_assigned_other_occurrence + weak_target_support_in_reference": 1,
+        "unresolved": 2
+      }
+    }
+  },
+  "reference_free_flags": {
+    "baseline": {
+      "all_vowels": {
+        "both_ctc_disagree_100ms": {
+          "eligible": 782,
+          "missing": 0,
+          "flagged": 55,
+          "joint_failures_flagged": 51,
+          "severe_failures_flagged": 25,
+          "failure_precision": 0.9272727272727272,
+          "failure_recall": 0.35664335664335667,
+          "severe_recall": 0.7352941176470589
+        },
+        "outside_repair_region": {
+          "eligible": 782,
+          "missing": 0,
+          "flagged": 398,
+          "joint_failures_flagged": 19,
+          "severe_failures_flagged": 0,
+          "failure_precision": 0.04773869346733668,
+          "failure_recall": 0.13286713286713286,
+          "severe_recall": 0.0
+        },
+        "predicted_duration_at_most_100ms": {
+          "eligible": 782,
+          "missing": 0,
+          "flagged": 117,
+          "joint_failures_flagged": 63,
+          "severe_failures_flagged": 18,
+          "failure_precision": 0.5384615384615384,
+          "failure_recall": 0.4405594405594406,
+          "severe_recall": 0.5294117647058824
+        },
+        "target_support_outside_interval": {
+          "eligible": 782,
+          "missing": 0,
+          "flagged": 461,
+          "joint_failures_flagged": 76,
+          "severe_failures_flagged": 19,
+          "failure_precision": 0.1648590021691974,
+          "failure_recall": 0.5314685314685315,
+          "severe_recall": 0.5588235294117647
+        },
+        "target_top1_below_half": {
+          "eligible": 782,
+          "missing": 0,
+          "flagged": 400,
+          "joint_failures_flagged": 108,
+          "severe_failures_flagged": 25,
+          "failure_precision": 0.27,
+          "failure_recall": 0.7552447552447552,
+          "severe_recall": 0.7352941176470589
+        }
+      },
+      "sustained_vowels": {
+        "both_ctc_disagree_100ms": {
+          "eligible": 87,
+          "missing": 0,
+          "flagged": 10,
+          "joint_failures_flagged": 10,
+          "severe_failures_flagged": 8,
+          "failure_precision": 1.0,
+          "failure_recall": 0.35714285714285715,
+          "severe_recall": 0.6666666666666666
+        },
+        "outside_repair_region": {
+          "eligible": 87,
+          "missing": 0,
+          "flagged": 36,
+          "joint_failures_flagged": 4,
+          "severe_failures_flagged": 0,
+          "failure_precision": 0.1111111111111111,
+          "failure_recall": 0.14285714285714285,
+          "severe_recall": 0.0
+        },
+        "predicted_duration_at_most_100ms": {
+          "eligible": 87,
+          "missing": 0,
+          "flagged": 7,
+          "joint_failures_flagged": 7,
+          "severe_failures_flagged": 7,
+          "failure_precision": 1.0,
+          "failure_recall": 0.25,
+          "severe_recall": 0.5833333333333334
+        },
+        "target_support_outside_interval": {
+          "eligible": 87,
+          "missing": 0,
+          "flagged": 38,
+          "joint_failures_flagged": 10,
+          "severe_failures_flagged": 5,
+          "failure_precision": 0.2631578947368421,
+          "failure_recall": 0.35714285714285715,
+          "severe_recall": 0.4166666666666667
+        },
+        "target_top1_below_half": {
+          "eligible": 87,
+          "missing": 0,
+          "flagged": 51,
+          "joint_failures_flagged": 16,
+          "severe_failures_flagged": 8,
+          "failure_precision": 0.3137254901960784,
+          "failure_recall": 0.5714285714285714,
+          "severe_recall": 0.6666666666666666
+        }
+      },
+      "other_vowels": {
+        "both_ctc_disagree_100ms": {
+          "eligible": 695,
+          "missing": 0,
+          "flagged": 45,
+          "joint_failures_flagged": 41,
+          "severe_failures_flagged": 17,
+          "failure_precision": 0.9111111111111111,
+          "failure_recall": 0.3565217391304348,
+          "severe_recall": 0.7727272727272727
+        },
+        "outside_repair_region": {
+          "eligible": 695,
+          "missing": 0,
+          "flagged": 362,
+          "joint_failures_flagged": 15,
+          "severe_failures_flagged": 0,
+          "failure_precision": 0.04143646408839779,
+          "failure_recall": 0.13043478260869565,
+          "severe_recall": 0.0
+        },
+        "predicted_duration_at_most_100ms": {
+          "eligible": 695,
+          "missing": 0,
+          "flagged": 110,
+          "joint_failures_flagged": 56,
+          "severe_failures_flagged": 11,
+          "failure_precision": 0.509090909090909,
+          "failure_recall": 0.48695652173913045,
+          "severe_recall": 0.5
+        },
+        "target_support_outside_interval": {
+          "eligible": 695,
+          "missing": 0,
+          "flagged": 423,
+          "joint_failures_flagged": 66,
+          "severe_failures_flagged": 14,
+          "failure_precision": 0.15602836879432624,
+          "failure_recall": 0.5739130434782609,
+          "severe_recall": 0.6363636363636364
+        },
+        "target_top1_below_half": {
+          "eligible": 695,
+          "missing": 0,
+          "flagged": 349,
+          "joint_failures_flagged": 92,
+          "severe_failures_flagged": 17,
+          "failure_precision": 0.2636103151862464,
+          "failure_recall": 0.8,
+          "severe_recall": 0.7727272727272727
+        }
+      }
+    },
+    "combined_repair": {
+      "all_vowels": {
+        "both_ctc_disagree_100ms": {
+          "eligible": 782,
+          "missing": 0,
+          "flagged": 38,
+          "joint_failures_flagged": 34,
+          "severe_failures_flagged": 18,
+          "failure_precision": 0.8947368421052632,
+          "failure_recall": 0.2956521739130435,
+          "severe_recall": 0.6923076923076923
+        },
+        "outside_repair_region": {
+          "eligible": 782,
+          "missing": 0,
+          "flagged": 398,
+          "joint_failures_flagged": 19,
+          "severe_failures_flagged": 0,
+          "failure_precision": 0.04773869346733668,
+          "failure_recall": 0.16521739130434782,
+          "severe_recall": 0.0
+        },
+        "predicted_duration_at_most_100ms": {
+          "eligible": 782,
+          "missing": 0,
+          "flagged": 111,
+          "joint_failures_flagged": 47,
+          "severe_failures_flagged": 13,
+          "failure_precision": 0.42342342342342343,
+          "failure_recall": 0.40869565217391307,
+          "severe_recall": 0.5
+        },
+        "target_support_outside_interval": {
+          "eligible": 782,
+          "missing": 0,
+          "flagged": 484,
+          "joint_failures_flagged": 61,
+          "severe_failures_flagged": 14,
+          "failure_precision": 0.12603305785123967,
+          "failure_recall": 0.5304347826086957,
+          "severe_recall": 0.5384615384615384
+        },
+        "target_top1_below_half": {
+          "eligible": 782,
+          "missing": 0,
+          "flagged": 395,
+          "joint_failures_flagged": 82,
+          "severe_failures_flagged": 17,
+          "failure_precision": 0.20759493670886076,
+          "failure_recall": 0.7130434782608696,
+          "severe_recall": 0.6538461538461539
+        }
+      },
+      "sustained_vowels": {
+        "both_ctc_disagree_100ms": {
+          "eligible": 87,
+          "missing": 0,
+          "flagged": 10,
+          "joint_failures_flagged": 10,
+          "severe_failures_flagged": 8,
+          "failure_precision": 1.0,
+          "failure_recall": 0.35714285714285715,
+          "severe_recall": 0.6666666666666666
+        },
+        "outside_repair_region": {
+          "eligible": 87,
+          "missing": 0,
+          "flagged": 36,
+          "joint_failures_flagged": 4,
+          "severe_failures_flagged": 0,
+          "failure_precision": 0.1111111111111111,
+          "failure_recall": 0.14285714285714285,
+          "severe_recall": 0.0
+        },
+        "predicted_duration_at_most_100ms": {
+          "eligible": 87,
+          "missing": 0,
+          "flagged": 7,
+          "joint_failures_flagged": 7,
+          "severe_failures_flagged": 7,
+          "failure_precision": 1.0,
+          "failure_recall": 0.25,
+          "severe_recall": 0.5833333333333334
+        },
+        "target_support_outside_interval": {
+          "eligible": 87,
+          "missing": 0,
+          "flagged": 41,
+          "joint_failures_flagged": 12,
+          "severe_failures_flagged": 6,
+          "failure_precision": 0.2926829268292683,
+          "failure_recall": 0.42857142857142855,
+          "severe_recall": 0.5
+        },
+        "target_top1_below_half": {
+          "eligible": 87,
+          "missing": 0,
+          "flagged": 51,
+          "joint_failures_flagged": 16,
+          "severe_failures_flagged": 8,
+          "failure_precision": 0.3137254901960784,
+          "failure_recall": 0.5714285714285714,
+          "severe_recall": 0.6666666666666666
+        }
+      },
+      "other_vowels": {
+        "both_ctc_disagree_100ms": {
+          "eligible": 695,
+          "missing": 0,
+          "flagged": 28,
+          "joint_failures_flagged": 24,
+          "severe_failures_flagged": 10,
+          "failure_precision": 0.8571428571428571,
+          "failure_recall": 0.27586206896551724,
+          "severe_recall": 0.7142857142857143
+        },
+        "outside_repair_region": {
+          "eligible": 695,
+          "missing": 0,
+          "flagged": 362,
+          "joint_failures_flagged": 15,
+          "severe_failures_flagged": 0,
+          "failure_precision": 0.04143646408839779,
+          "failure_recall": 0.1724137931034483,
+          "severe_recall": 0.0
+        },
+        "predicted_duration_at_most_100ms": {
+          "eligible": 695,
+          "missing": 0,
+          "flagged": 104,
+          "joint_failures_flagged": 40,
+          "severe_failures_flagged": 6,
+          "failure_precision": 0.38461538461538464,
+          "failure_recall": 0.45977011494252873,
+          "severe_recall": 0.42857142857142855
+        },
+        "target_support_outside_interval": {
+          "eligible": 695,
+          "missing": 0,
+          "flagged": 443,
+          "joint_failures_flagged": 49,
+          "severe_failures_flagged": 8,
+          "failure_precision": 0.11060948081264109,
+          "failure_recall": 0.5632183908045977,
+          "severe_recall": 0.5714285714285714
+        },
+        "target_top1_below_half": {
+          "eligible": 695,
+          "missing": 0,
+          "flagged": 344,
+          "joint_failures_flagged": 66,
+          "severe_failures_flagged": 9,
+          "failure_precision": 0.19186046511627908,
+          "failure_recall": 0.7586206896551724,
+          "severe_recall": 0.6428571428571429
+        }
+      }
+    },
+    "constant_preservation": {
+      "all_vowels": {
+        "both_ctc_disagree_100ms": {
+          "eligible": 782,
+          "missing": 0,
+          "flagged": 40,
+          "joint_failures_flagged": 36,
+          "severe_failures_flagged": 19,
+          "failure_precision": 0.9,
+          "failure_recall": 0.3076923076923077,
+          "severe_recall": 0.7037037037037037
+        },
+        "outside_repair_region": {
+          "eligible": 782,
+          "missing": 0,
+          "flagged": 398,
+          "joint_failures_flagged": 19,
+          "severe_failures_flagged": 0,
+          "failure_precision": 0.04773869346733668,
+          "failure_recall": 0.1623931623931624,
+          "severe_recall": 0.0
+        },
+        "predicted_duration_at_most_100ms": {
+          "eligible": 782,
+          "missing": 0,
+          "flagged": 107,
+          "joint_failures_flagged": 46,
+          "severe_failures_flagged": 14,
+          "failure_precision": 0.42990654205607476,
+          "failure_recall": 0.39316239316239315,
+          "severe_recall": 0.5185185185185185
+        },
+        "target_support_outside_interval": {
+          "eligible": 782,
+          "missing": 0,
+          "flagged": 481,
+          "joint_failures_flagged": 61,
+          "severe_failures_flagged": 14,
+          "failure_precision": 0.12681912681912683,
+          "failure_recall": 0.5213675213675214,
+          "severe_recall": 0.5185185185185185
+        },
+        "target_top1_below_half": {
+          "eligible": 782,
+          "missing": 0,
+          "flagged": 396,
+          "joint_failures_flagged": 84,
+          "severe_failures_flagged": 18,
+          "failure_precision": 0.21212121212121213,
+          "failure_recall": 0.717948717948718,
+          "severe_recall": 0.6666666666666666
+        }
+      },
+      "sustained_vowels": {
+        "both_ctc_disagree_100ms": {
+          "eligible": 87,
+          "missing": 0,
+          "flagged": 10,
+          "joint_failures_flagged": 10,
+          "severe_failures_flagged": 8,
+          "failure_precision": 1.0,
+          "failure_recall": 0.35714285714285715,
+          "severe_recall": 0.6666666666666666
+        },
+        "outside_repair_region": {
+          "eligible": 87,
+          "missing": 0,
+          "flagged": 36,
+          "joint_failures_flagged": 4,
+          "severe_failures_flagged": 0,
+          "failure_precision": 0.1111111111111111,
+          "failure_recall": 0.14285714285714285,
+          "severe_recall": 0.0
+        },
+        "predicted_duration_at_most_100ms": {
+          "eligible": 87,
+          "missing": 0,
+          "flagged": 7,
+          "joint_failures_flagged": 7,
+          "severe_failures_flagged": 7,
+          "failure_precision": 1.0,
+          "failure_recall": 0.25,
+          "severe_recall": 0.5833333333333334
+        },
+        "target_support_outside_interval": {
+          "eligible": 87,
+          "missing": 0,
+          "flagged": 39,
+          "joint_failures_flagged": 10,
+          "severe_failures_flagged": 5,
+          "failure_precision": 0.2564102564102564,
+          "failure_recall": 0.35714285714285715,
+          "severe_recall": 0.4166666666666667
+        },
+        "target_top1_below_half": {
+          "eligible": 87,
+          "missing": 0,
+          "flagged": 51,
+          "joint_failures_flagged": 16,
+          "severe_failures_flagged": 8,
+          "failure_precision": 0.3137254901960784,
+          "failure_recall": 0.5714285714285714,
+          "severe_recall": 0.6666666666666666
+        }
+      },
+      "other_vowels": {
+        "both_ctc_disagree_100ms": {
+          "eligible": 695,
+          "missing": 0,
+          "flagged": 30,
+          "joint_failures_flagged": 26,
+          "severe_failures_flagged": 11,
+          "failure_precision": 0.8666666666666667,
+          "failure_recall": 0.29213483146067415,
+          "severe_recall": 0.7333333333333333
+        },
+        "outside_repair_region": {
+          "eligible": 695,
+          "missing": 0,
+          "flagged": 362,
+          "joint_failures_flagged": 15,
+          "severe_failures_flagged": 0,
+          "failure_precision": 0.04143646408839779,
+          "failure_recall": 0.16853932584269662,
+          "severe_recall": 0.0
+        },
+        "predicted_duration_at_most_100ms": {
+          "eligible": 695,
+          "missing": 0,
+          "flagged": 100,
+          "joint_failures_flagged": 39,
+          "severe_failures_flagged": 7,
+          "failure_precision": 0.39,
+          "failure_recall": 0.43820224719101125,
+          "severe_recall": 0.4666666666666667
+        },
+        "target_support_outside_interval": {
+          "eligible": 695,
+          "missing": 0,
+          "flagged": 442,
+          "joint_failures_flagged": 51,
+          "severe_failures_flagged": 9,
+          "failure_precision": 0.11538461538461539,
+          "failure_recall": 0.5730337078651685,
+          "severe_recall": 0.6
+        },
+        "target_top1_below_half": {
+          "eligible": 695,
+          "missing": 0,
+          "flagged": 345,
+          "joint_failures_flagged": 68,
+          "severe_failures_flagged": 10,
+          "failure_precision": 0.19710144927536233,
+          "failure_recall": 0.7640449438202247,
+          "severe_recall": 0.6666666666666666
+        }
+      }
+    }
+  },
+  "diagnostic_flags": {
+    "baseline": {
+      "sustained_vowels": {
+        "fixed_anchor_error_over_100ms": {
+          "eligible": 51,
+          "missing": 36,
+          "flagged": 1,
+          "joint_failures_flagged": 1,
+          "severe_failures_flagged": 0,
+          "failure_precision": 1.0,
+          "failure_recall": 0.041666666666666664,
+          "severe_recall": 0.0
+        },
+        "fixed_anchor_intrudes_reference": {
+          "eligible": 51,
+          "missing": 36,
+          "flagged": 21,
+          "joint_failures_flagged": 6,
+          "severe_failures_flagged": 1,
+          "failure_precision": 0.2857142857142857,
+          "failure_recall": 0.25,
+          "severe_recall": 0.08333333333333333
+        },
+        "reference_context_incomplete": {
+          "eligible": 87,
+          "missing": 0,
+          "flagged": 5,
+          "joint_failures_flagged": 5,
+          "severe_failures_flagged": 5,
+          "failure_precision": 1.0,
+          "failure_recall": 0.17857142857142858,
+          "severe_recall": 0.4166666666666667
+        },
+        "reference_outside_fixed_region": {
+          "eligible": 51,
+          "missing": 36,
+          "flagged": 21,
+          "joint_failures_flagged": 6,
+          "severe_failures_flagged": 1,
+          "failure_precision": 0.2857142857142857,
+          "failure_recall": 0.25,
+          "severe_recall": 0.08333333333333333
+        },
+        "reference_support_assigned_other_occurrence": {
+          "eligible": 85,
+          "missing": 2,
+          "flagged": 4,
+          "joint_failures_flagged": 3,
+          "severe_failures_flagged": 2,
+          "failure_precision": 0.75,
+          "failure_recall": 0.11538461538461539,
+          "severe_recall": 0.2
+        },
+        "reference_support_assigned_same_label_occurrence": {
+          "eligible": 85,
+          "missing": 2,
+          "flagged": 0,
+          "joint_failures_flagged": 0,
+          "severe_failures_flagged": 0,
+          "failure_precision": null,
+          "failure_recall": 0.0,
+          "severe_recall": 0.0
+        },
+        "reference_support_assigned_silence": {
+          "eligible": 85,
+          "missing": 2,
+          "flagged": 0,
+          "joint_failures_flagged": 0,
+          "severe_failures_flagged": 0,
+          "failure_precision": null,
+          "failure_recall": 0.0,
+          "severe_recall": 0.0
+        },
+        "region_excluded": {
+          "eligible": 87,
+          "missing": 0,
+          "flagged": 36,
+          "joint_failures_flagged": 4,
+          "severe_failures_flagged": 0,
+          "failure_precision": 0.1111111111111111,
+          "failure_recall": 0.14285714285714285,
+          "severe_recall": 0.0
+        },
+        "weak_target_support_in_reference": {
+          "eligible": 82,
+          "missing": 5,
+          "flagged": 47,
+          "joint_failures_flagged": 12,
+          "severe_failures_flagged": 5,
+          "failure_precision": 0.2553191489361702,
+          "failure_recall": 0.5217391304347826,
+          "severe_recall": 0.7142857142857143
+        }
+      },
+      "other_vowels": {
+        "fixed_anchor_error_over_100ms": {
+          "eligible": 333,
+          "missing": 362,
+          "flagged": 16,
+          "joint_failures_flagged": 8,
+          "severe_failures_flagged": 0,
+          "failure_precision": 0.5,
+          "failure_recall": 0.08,
+          "severe_recall": 0.0
+        },
+        "fixed_anchor_intrudes_reference": {
+          "eligible": 333,
+          "missing": 362,
+          "flagged": 111,
+          "joint_failures_flagged": 15,
+          "severe_failures_flagged": 1,
+          "failure_precision": 0.13513513513513514,
+          "failure_recall": 0.15,
+          "severe_recall": 0.045454545454545456
+        },
+        "reference_context_incomplete": {
+          "eligible": 695,
+          "missing": 0,
+          "flagged": 3,
+          "joint_failures_flagged": 3,
+          "severe_failures_flagged": 3,
+          "failure_precision": 1.0,
+          "failure_recall": 0.02608695652173913,
+          "severe_recall": 0.13636363636363635
+        },
+        "reference_outside_fixed_region": {
+          "eligible": 333,
+          "missing": 362,
+          "flagged": 111,
+          "joint_failures_flagged": 15,
+          "severe_failures_flagged": 1,
+          "failure_precision": 0.13513513513513514,
+          "failure_recall": 0.15,
+          "severe_recall": 0.045454545454545456
+        },
+        "reference_support_assigned_other_occurrence": {
+          "eligible": 694,
+          "missing": 1,
+          "flagged": 13,
+          "joint_failures_flagged": 9,
+          "severe_failures_flagged": 6,
+          "failure_precision": 0.6923076923076923,
+          "failure_recall": 0.07894736842105263,
+          "severe_recall": 0.2857142857142857
+        },
+        "reference_support_assigned_same_label_occurrence": {
+          "eligible": 694,
+          "missing": 1,
+          "flagged": 3,
+          "joint_failures_flagged": 3,
+          "severe_failures_flagged": 2,
+          "failure_precision": 1.0,
+          "failure_recall": 0.02631578947368421,
+          "severe_recall": 0.09523809523809523
+        },
+        "reference_support_assigned_silence": {
+          "eligible": 694,
+          "missing": 1,
+          "flagged": 0,
+          "joint_failures_flagged": 0,
+          "severe_failures_flagged": 0,
+          "failure_precision": null,
+          "failure_recall": 0.0,
+          "severe_recall": 0.0
+        },
+        "region_excluded": {
+          "eligible": 695,
+          "missing": 0,
+          "flagged": 362,
+          "joint_failures_flagged": 15,
+          "severe_failures_flagged": 0,
+          "failure_precision": 0.04143646408839779,
+          "failure_recall": 0.13043478260869565,
+          "severe_recall": 0.0
+        },
+        "weak_target_support_in_reference": {
+          "eligible": 692,
+          "missing": 3,
+          "flagged": 354,
+          "joint_failures_flagged": 89,
+          "severe_failures_flagged": 15,
+          "failure_precision": 0.2514124293785311,
+          "failure_recall": 0.7946428571428571,
+          "severe_recall": 0.7894736842105263
+        }
+      }
+    },
+    "combined_repair": {
+      "sustained_vowels": {
+        "fixed_anchor_error_over_100ms": {
+          "eligible": 51,
+          "missing": 36,
+          "flagged": 1,
+          "joint_failures_flagged": 1,
+          "severe_failures_flagged": 0,
+          "failure_precision": 1.0,
+          "failure_recall": 0.041666666666666664,
+          "severe_recall": 0.0
+        },
+        "fixed_anchor_intrudes_reference": {
+          "eligible": 51,
+          "missing": 36,
+          "flagged": 21,
+          "joint_failures_flagged": 6,
+          "severe_failures_flagged": 1,
+          "failure_precision": 0.2857142857142857,
+          "failure_recall": 0.25,
+          "severe_recall": 0.08333333333333333
+        },
+        "reference_context_incomplete": {
+          "eligible": 87,
+          "missing": 0,
+          "flagged": 5,
+          "joint_failures_flagged": 5,
+          "severe_failures_flagged": 5,
+          "failure_precision": 1.0,
+          "failure_recall": 0.17857142857142858,
+          "severe_recall": 0.4166666666666667
+        },
+        "reference_outside_fixed_region": {
+          "eligible": 51,
+          "missing": 36,
+          "flagged": 21,
+          "joint_failures_flagged": 6,
+          "severe_failures_flagged": 1,
+          "failure_precision": 0.2857142857142857,
+          "failure_recall": 0.25,
+          "severe_recall": 0.08333333333333333
+        },
+        "reference_support_assigned_other_occurrence": {
+          "eligible": 85,
+          "missing": 2,
+          "flagged": 5,
+          "joint_failures_flagged": 3,
+          "severe_failures_flagged": 2,
+          "failure_precision": 0.6,
+          "failure_recall": 0.11538461538461539,
+          "severe_recall": 0.2
+        },
+        "reference_support_assigned_same_label_occurrence": {
+          "eligible": 85,
+          "missing": 2,
+          "flagged": 0,
+          "joint_failures_flagged": 0,
+          "severe_failures_flagged": 0,
+          "failure_precision": null,
+          "failure_recall": 0.0,
+          "severe_recall": 0.0
+        },
+        "reference_support_assigned_silence": {
+          "eligible": 85,
+          "missing": 2,
+          "flagged": 1,
+          "joint_failures_flagged": 0,
+          "severe_failures_flagged": 0,
+          "failure_precision": 0.0,
+          "failure_recall": 0.0,
+          "severe_recall": 0.0
+        },
+        "region_excluded": {
+          "eligible": 87,
+          "missing": 0,
+          "flagged": 36,
+          "joint_failures_flagged": 4,
+          "severe_failures_flagged": 0,
+          "failure_precision": 0.1111111111111111,
+          "failure_recall": 0.14285714285714285,
+          "severe_recall": 0.0
+        },
+        "weak_target_support_in_reference": {
+          "eligible": 82,
+          "missing": 5,
+          "flagged": 47,
+          "joint_failures_flagged": 12,
+          "severe_failures_flagged": 5,
+          "failure_precision": 0.2553191489361702,
+          "failure_recall": 0.5217391304347826,
+          "severe_recall": 0.7142857142857143
+        }
+      },
+      "other_vowels": {
+        "fixed_anchor_error_over_100ms": {
+          "eligible": 333,
+          "missing": 362,
+          "flagged": 16,
+          "joint_failures_flagged": 8,
+          "severe_failures_flagged": 0,
+          "failure_precision": 0.5,
+          "failure_recall": 0.1111111111111111,
+          "severe_recall": 0.0
+        },
+        "fixed_anchor_intrudes_reference": {
+          "eligible": 333,
+          "missing": 362,
+          "flagged": 111,
+          "joint_failures_flagged": 14,
+          "severe_failures_flagged": 1,
+          "failure_precision": 0.12612612612612611,
+          "failure_recall": 0.19444444444444445,
+          "severe_recall": 0.07142857142857142
+        },
+        "reference_context_incomplete": {
+          "eligible": 695,
+          "missing": 0,
+          "flagged": 3,
+          "joint_failures_flagged": 2,
+          "severe_failures_flagged": 2,
+          "failure_precision": 0.6666666666666666,
+          "failure_recall": 0.022988505747126436,
+          "severe_recall": 0.14285714285714285
+        },
+        "reference_outside_fixed_region": {
+          "eligible": 333,
+          "missing": 362,
+          "flagged": 111,
+          "joint_failures_flagged": 14,
+          "severe_failures_flagged": 1,
+          "failure_precision": 0.12612612612612611,
+          "failure_recall": 0.19444444444444445,
+          "severe_recall": 0.07142857142857142
+        },
+        "reference_support_assigned_other_occurrence": {
+          "eligible": 694,
+          "missing": 1,
+          "flagged": 28,
+          "joint_failures_flagged": 6,
+          "severe_failures_flagged": 4,
+          "failure_precision": 0.21428571428571427,
+          "failure_recall": 0.06976744186046512,
+          "severe_recall": 0.3076923076923077
+        },
+        "reference_support_assigned_same_label_occurrence": {
+          "eligible": 694,
+          "missing": 1,
+          "flagged": 1,
+          "joint_failures_flagged": 0,
+          "severe_failures_flagged": 0,
+          "failure_precision": 0.0,
+          "failure_recall": 0.0,
+          "severe_recall": 0.0
+        },
+        "reference_support_assigned_silence": {
+          "eligible": 694,
+          "missing": 1,
+          "flagged": 9,
+          "joint_failures_flagged": 0,
+          "severe_failures_flagged": 0,
+          "failure_precision": 0.0,
+          "failure_recall": 0.0,
+          "severe_recall": 0.0
+        },
+        "region_excluded": {
+          "eligible": 695,
+          "missing": 0,
+          "flagged": 362,
+          "joint_failures_flagged": 15,
+          "severe_failures_flagged": 0,
+          "failure_precision": 0.04143646408839779,
+          "failure_recall": 0.1724137931034483,
+          "severe_recall": 0.0
+        },
+        "weak_target_support_in_reference": {
+          "eligible": 692,
+          "missing": 3,
+          "flagged": 354,
+          "joint_failures_flagged": 69,
+          "severe_failures_flagged": 11,
+          "failure_precision": 0.19491525423728814,
+          "failure_recall": 0.8117647058823529,
+          "severe_recall": 0.9166666666666666
+        }
+      }
+    },
+    "constant_preservation": {
+      "sustained_vowels": {
+        "fixed_anchor_error_over_100ms": {
+          "eligible": 51,
+          "missing": 36,
+          "flagged": 1,
+          "joint_failures_flagged": 1,
+          "severe_failures_flagged": 0,
+          "failure_precision": 1.0,
+          "failure_recall": 0.041666666666666664,
+          "severe_recall": 0.0
+        },
+        "fixed_anchor_intrudes_reference": {
+          "eligible": 51,
+          "missing": 36,
+          "flagged": 21,
+          "joint_failures_flagged": 6,
+          "severe_failures_flagged": 1,
+          "failure_precision": 0.2857142857142857,
+          "failure_recall": 0.25,
+          "severe_recall": 0.08333333333333333
+        },
+        "reference_context_incomplete": {
+          "eligible": 87,
+          "missing": 0,
+          "flagged": 5,
+          "joint_failures_flagged": 5,
+          "severe_failures_flagged": 5,
+          "failure_precision": 1.0,
+          "failure_recall": 0.17857142857142858,
+          "severe_recall": 0.4166666666666667
+        },
+        "reference_outside_fixed_region": {
+          "eligible": 51,
+          "missing": 36,
+          "flagged": 21,
+          "joint_failures_flagged": 6,
+          "severe_failures_flagged": 1,
+          "failure_precision": 0.2857142857142857,
+          "failure_recall": 0.25,
+          "severe_recall": 0.08333333333333333
+        },
+        "reference_support_assigned_other_occurrence": {
+          "eligible": 85,
+          "missing": 2,
+          "flagged": 5,
+          "joint_failures_flagged": 3,
+          "severe_failures_flagged": 2,
+          "failure_precision": 0.6,
+          "failure_recall": 0.11538461538461539,
+          "severe_recall": 0.2
+        },
+        "reference_support_assigned_same_label_occurrence": {
+          "eligible": 85,
+          "missing": 2,
+          "flagged": 0,
+          "joint_failures_flagged": 0,
+          "severe_failures_flagged": 0,
+          "failure_precision": null,
+          "failure_recall": 0.0,
+          "severe_recall": 0.0
+        },
+        "reference_support_assigned_silence": {
+          "eligible": 85,
+          "missing": 2,
+          "flagged": 1,
+          "joint_failures_flagged": 0,
+          "severe_failures_flagged": 0,
+          "failure_precision": 0.0,
+          "failure_recall": 0.0,
+          "severe_recall": 0.0
+        },
+        "region_excluded": {
+          "eligible": 87,
+          "missing": 0,
+          "flagged": 36,
+          "joint_failures_flagged": 4,
+          "severe_failures_flagged": 0,
+          "failure_precision": 0.1111111111111111,
+          "failure_recall": 0.14285714285714285,
+          "severe_recall": 0.0
+        },
+        "weak_target_support_in_reference": {
+          "eligible": 82,
+          "missing": 5,
+          "flagged": 47,
+          "joint_failures_flagged": 12,
+          "severe_failures_flagged": 5,
+          "failure_precision": 0.2553191489361702,
+          "failure_recall": 0.5217391304347826,
+          "severe_recall": 0.7142857142857143
+        }
+      },
+      "other_vowels": {
+        "fixed_anchor_error_over_100ms": {
+          "eligible": 333,
+          "missing": 362,
+          "flagged": 16,
+          "joint_failures_flagged": 8,
+          "severe_failures_flagged": 0,
+          "failure_precision": 0.5,
+          "failure_recall": 0.10810810810810811,
+          "severe_recall": 0.0
+        },
+        "fixed_anchor_intrudes_reference": {
+          "eligible": 333,
+          "missing": 362,
+          "flagged": 111,
+          "joint_failures_flagged": 14,
+          "severe_failures_flagged": 1,
+          "failure_precision": 0.12612612612612611,
+          "failure_recall": 0.1891891891891892,
+          "severe_recall": 0.06666666666666667
+        },
+        "reference_context_incomplete": {
+          "eligible": 695,
+          "missing": 0,
+          "flagged": 3,
+          "joint_failures_flagged": 3,
+          "severe_failures_flagged": 3,
+          "failure_precision": 1.0,
+          "failure_recall": 0.033707865168539325,
+          "severe_recall": 0.2
+        },
+        "reference_outside_fixed_region": {
+          "eligible": 333,
+          "missing": 362,
+          "flagged": 111,
+          "joint_failures_flagged": 14,
+          "severe_failures_flagged": 1,
+          "failure_precision": 0.12612612612612611,
+          "failure_recall": 0.1891891891891892,
+          "severe_recall": 0.06666666666666667
+        },
+        "reference_support_assigned_other_occurrence": {
+          "eligible": 694,
+          "missing": 1,
+          "flagged": 27,
+          "joint_failures_flagged": 7,
+          "severe_failures_flagged": 5,
+          "failure_precision": 0.25925925925925924,
+          "failure_recall": 0.07954545454545454,
+          "severe_recall": 0.35714285714285715
+        },
+        "reference_support_assigned_same_label_occurrence": {
+          "eligible": 694,
+          "missing": 1,
+          "flagged": 2,
+          "joint_failures_flagged": 1,
+          "severe_failures_flagged": 1,
+          "failure_precision": 0.5,
+          "failure_recall": 0.011363636363636364,
+          "severe_recall": 0.07142857142857142
+        },
+        "reference_support_assigned_silence": {
+          "eligible": 694,
+          "missing": 1,
+          "flagged": 3,
+          "joint_failures_flagged": 0,
+          "severe_failures_flagged": 0,
+          "failure_precision": 0.0,
+          "failure_recall": 0.0,
+          "severe_recall": 0.0
+        },
+        "region_excluded": {
+          "eligible": 695,
+          "missing": 0,
+          "flagged": 362,
+          "joint_failures_flagged": 15,
+          "severe_failures_flagged": 0,
+          "failure_precision": 0.04143646408839779,
+          "failure_recall": 0.16853932584269662,
+          "severe_recall": 0.0
+        },
+        "weak_target_support_in_reference": {
+          "eligible": 692,
+          "missing": 3,
+          "flagged": 354,
+          "joint_failures_flagged": 70,
+          "severe_failures_flagged": 11,
+          "failure_precision": 0.1977401129943503,
+          "failure_recall": 0.813953488372093,
+          "severe_recall": 0.9166666666666666
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 0.5693136199843138,
+  "limitations": [
+    "Previously exposed four-recording development cohort.",
+    "Known-text timing, not blind lyric recognition.",
+    "CTC evidence is not calibrated physical timing.",
+    "Frame-level acoustic support is not independent ground truth.",
+    "Nearby same-label phones may share acoustic evidence.",
+    "Diagnostic context is fixed and can truncate evidence.",
+    "Reference-dependent classifications are not deployable selectors.",
+    "No qualified pitch or voicing evidence available.",
+    "Associations do not establish causation.",
+    "No production selection or independent validation."
+  ]
+}

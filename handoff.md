@@ -9,6 +9,10 @@
 - **Verified documentation integration:** [PR #44](https://github.com/kaotickj/applied-computational-audio-research/pull/44) merged at `5a636958ae0711de03d5f3ce37701a4eae09e9a0`; exact candidate tree `c4b37fec24a676e6d4b2dca5b26ceaec6aaf5f35` verified. Twelve discovery paths changed, including citation metadata and participation templates; twelve public research opportunities linked in issue #36. Concurrent scientific records preserved. Application leg not applicable (documentation only); public documentation integration verified; local coordinator checkout/receipt reconciliation must be verified separately. See [roadmap integration record](https://github.com/kaotickj/applied-computational-audio-research/issues/3#issuecomment-7256494856).
 - **Scientific continuity:** The generated Research Sync block below is the coordinator's current immutable-submission pointer. At the verified documentation baseline the latest listed submission was `broadcast-station--GNB-TIMING-02--2`, with [index entry](research-sync-index/broadcast-station--GNB-TIMING-02--2.json) and [execution status](broadcast-station/experiments/GNB-TIMING-02/revisions/0002/status.json) present. Its scientific status is executed; its manifest records application handoff review pending. Local receipt verification and next experiment selection require the current coordinator and application records. This orientation does not assert scientific acceptance, a verified receipt, production readiness or a new experiment authorization.
 
+## Prospective recognition policy reconciliation (2026-11-30)
+
+Owner-directed correction: the current acceptance criteria for blind lyric recognition are at least 98% normalized accuracy (1 - WER), zero unsupported hallucinations and zero unsupported word insertions; the existing zero-insertion gate remains in force. Evaluate known-text temporal alignment separately under its registered methodology. Historical 95% criteria and results remain frozen and do not satisfy the new target merely by having passed their original criteria. See [AGENTS.md](AGENTS.md), [methodology](methodology/README.md), [original reconciliation request](https://github.com/kaotickj/applied-computational-audio-research/issues/46#issuecomment-7273712109) and [receipt supplement](https://github.com/kaotickj/applied-computational-audio-research/issues/46#issuecomment-7273777287). The coordinator-maintained Research Sync block and all historical checkpoints remain unchanged. No experimental methodology, corpus priority, reference isolation, licensing, resource policy or release gate is changed. AI assistance: ChatGPT.
+
 ## Historical checkpoints retained below
 
 The original opening and all dated checkpoints below are preserved as historical evidence. References to private canonical visibility, separate publication credentials/transfers, two focused manuscripts, old GPU scope, earlier next steps and previous synchronization state describe their respective checkpoints, not current authority. The bounded Research Sync block remains coordinator-maintained and is not historical merely because it appears among these records. Use current policies, owner directions and verified records above and in the applicable application handoffs.
@@ -88,7 +92,7 @@ Service source and 31 synthetic acceptance tests added under `tools/research-syn
 
 <!-- research-sync:begin -->
 ## Plague’s Research Sync
-Latest immutable submission: `broadcast-station--GNB-SING-19C-2-REPORT--1`.
+Latest immutable submission: `broadcast-station--GNB-SING-19E-2A-REPORT--1`.
 Machine-readable records: `research-sync-index/`. Remote receipts are maintained in the private local service state. Application-leg status is recorded separately in each manifest.
 <!-- research-sync:end -->
 
