@@ -1,0 +1,1127 @@
+{
+  "experiment": "MS-BARK-11-CONTROL",
+  "experiment_revision": 1,
+  "model": "suno/bark",
+  "revision": "70a8a7d34168586dc5d028fa9666aceade177992",
+  "torch": "2.10.0+rocm7.1",
+  "transformers": "4.57.3",
+  "hip": "7.1.25424",
+  "precision": "float32",
+  "conditions": [
+    {
+      "id": "phrase-B-41103",
+      "seed": 41103,
+      "prompt": "\u266a Morning finds me leaving you behind. \u266a",
+      "generation_overrides": {
+        "semantic_temperature": 0.7,
+        "coarse_temperature": 0.7,
+        "fine_temperature": 0.5
+      },
+      "capture_tokens": true,
+      "phrase": "B",
+      "configuration": "independent",
+      "status": "generated",
+      "installed_interfaces": {
+        "semantic": "(input_ids: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, history_prompt: Optional[dict[str, torch.Tensor]] = None, attention_mask: Optional[torch.Tensor] = None, **kwargs) -> torch.LongTensor",
+        "coarse": "(semantic_output: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, coarse_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkCoarseGenerationConfig] = None, codebook_size: int = 1024, history_prompt: Optional[dict[str, torch.Tensor]] = None, return_output_lengths: Optional[bool] = None, **kwargs) -> Union[torch.LongTensor, tuple[torch.LongTensor, torch.LongTensor]]",
+        "fine": "(coarse_output: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, coarse_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkCoarseGenerationConfig] = None, fine_generation_config: transformers.models.bark.generation_configuration_bark.BarkFineGenerationConfig = None, codebook_size: int = 1024, history_prompt: Optional[dict[str, torch.Tensor]] = None, **kwargs) -> torch.LongTensor"
+      },
+      "installed_source_hashes": {
+        "bark_generate": {
+          "sha256": "d88b5b2b0506dc13ea7a1526c0361a72b517ee55c8e3adbe7f40f5b165e8c9c0"
+        },
+        "semantic_generate": {
+          "sha256": "3c1125566686c476f2f9980ec5d9ae2ab1883a257d74b93a0856148d234f4feb"
+        },
+        "coarse_generate": {
+          "sha256": "dd306660e4fee0e0c4c30a7b2de573c9a549f5d8041e8e7cf359b17eb9d91fc1"
+        },
+        "fine_generate": {
+          "sha256": "bba036775661de115c8e6e455278a09dea6767e8a7631dc1d00e6fe3e6e477f1"
+        }
+      },
+      "raw_semantic_owner": "GenerationMixin",
+      "captured_tokens": [
+        {
+          "stage": "semantic_raw",
+          "output_index": 0,
+          "shape": [
+            1,
+            546
+          ],
+          "dtype": "int64",
+          "element_count": 546,
+          "sha256": "2087448fa6458c2c4a027d9290dce6821fa873f17156c0cf7ec61df9cd9ae55e",
+          "minimum": 1,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            545
+          ],
+          "configured_max_new_tokens": 768
+        },
+        {
+          "stage": "semantic",
+          "output_index": 0,
+          "shape": [
+            1,
+            289
+          ],
+          "dtype": "int64",
+          "element_count": 289,
+          "sha256": "20fd69e9de016fbd8677bbff7e74a61b6fd22e25f5f84c704fbd3c882a014aa3",
+          "minimum": 6,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            288
+          ],
+          "configured_max_new_tokens": 768
+        },
+        {
+          "stage": "coarse",
+          "output_index": 0,
+          "shape": [
+            1,
+            864
+          ],
+          "dtype": "int64",
+          "element_count": 864,
+          "sha256": "887f0134a98887a22abe706aaa012eeb3cbdb9702425d2116baaada94bb1ef94",
+          "minimum": 10024,
+          "maximum": 12040
+        },
+        {
+          "stage": "fine",
+          "output_index": 0,
+          "shape": [
+            1,
+            8,
+            432
+          ],
+          "dtype": "int64",
+          "element_count": 3456,
+          "sha256": "ae50b27fdd2a1b3f43d8b1b0ac13f1d1211e0631f78f357df2b94ada48717355",
+          "minimum": 0,
+          "maximum": 1022
+        }
+      ],
+      "captured_stages": [
+        "coarse",
+        "fine",
+        "semantic",
+        "semantic_raw"
+      ],
+      "generation_seconds": 39.971511201001704,
+      "peak_gpu_allocated_bytes": 4875335680,
+      "peak_gpu_reserved_bytes": 5685379072,
+      "samples": 138240,
+      "nonfinite_samples": 0,
+      "duration_seconds": 5.76,
+      "wav_sha256": "a8d40eb83bb30061b69aa8f9669a11904ab435aa009f8ac5b3669ba3eae6f1be",
+      "peak_absolute": 0.7686342597007751,
+      "rms": 0.15881935974958633,
+      "samples_at_or_above_full_scale": 0,
+      "stage_diagnostics": {
+        "raw_semantic_tokens": 546,
+        "semantic_tokens": 289,
+        "semantic_eos_positions": [
+          288
+        ],
+        "terminal_eos": true,
+        "semantic_non_eos_tokens": 288,
+        "semantic_token_cap": 768,
+        "coarse_tokens": 864,
+        "fine_shape": [
+          1,
+          8,
+          432
+        ],
+        "native_duration_seconds": 5.76,
+        "codec_frames": 432
+      }
+    },
+    {
+      "id": "phrase-B-41102",
+      "seed": 41102,
+      "prompt": "\u266a Morning finds me leaving you behind. \u266a",
+      "generation_overrides": {
+        "semantic_temperature": 0.7,
+        "coarse_temperature": 0.7,
+        "fine_temperature": 0.5
+      },
+      "capture_tokens": true,
+      "phrase": "B",
+      "configuration": "independent",
+      "status": "generated",
+      "installed_interfaces": {
+        "semantic": "(input_ids: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, history_prompt: Optional[dict[str, torch.Tensor]] = None, attention_mask: Optional[torch.Tensor] = None, **kwargs) -> torch.LongTensor",
+        "coarse": "(semantic_output: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, coarse_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkCoarseGenerationConfig] = None, codebook_size: int = 1024, history_prompt: Optional[dict[str, torch.Tensor]] = None, return_output_lengths: Optional[bool] = None, **kwargs) -> Union[torch.LongTensor, tuple[torch.LongTensor, torch.LongTensor]]",
+        "fine": "(coarse_output: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, coarse_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkCoarseGenerationConfig] = None, fine_generation_config: transformers.models.bark.generation_configuration_bark.BarkFineGenerationConfig = None, codebook_size: int = 1024, history_prompt: Optional[dict[str, torch.Tensor]] = None, **kwargs) -> torch.LongTensor"
+      },
+      "installed_source_hashes": {
+        "bark_generate": {
+          "sha256": "d88b5b2b0506dc13ea7a1526c0361a72b517ee55c8e3adbe7f40f5b165e8c9c0"
+        },
+        "semantic_generate": {
+          "sha256": "3c1125566686c476f2f9980ec5d9ae2ab1883a257d74b93a0856148d234f4feb"
+        },
+        "coarse_generate": {
+          "sha256": "dd306660e4fee0e0c4c30a7b2de573c9a549f5d8041e8e7cf359b17eb9d91fc1"
+        },
+        "fine_generate": {
+          "sha256": "bba036775661de115c8e6e455278a09dea6767e8a7631dc1d00e6fe3e6e477f1"
+        }
+      },
+      "raw_semantic_owner": "GenerationMixin",
+      "captured_tokens": [
+        {
+          "stage": "semantic_raw",
+          "output_index": 0,
+          "shape": [
+            1,
+            466
+          ],
+          "dtype": "int64",
+          "element_count": 466,
+          "sha256": "e51ded778c3df1b6ed4f666331161c7599cc5e5c9e65e17bb623c4fd56f19c4d",
+          "minimum": 1,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            465
+          ],
+          "configured_max_new_tokens": 768
+        },
+        {
+          "stage": "semantic",
+          "output_index": 0,
+          "shape": [
+            1,
+            209
+          ],
+          "dtype": "int64",
+          "element_count": 209,
+          "sha256": "ad86656445c2736dd86c757fccbc9244a553287e071c57bca5c4a4aff386a3c6",
+          "minimum": 10,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            208
+          ],
+          "configured_max_new_tokens": 768
+        },
+        {
+          "stage": "coarse",
+          "output_index": 0,
+          "shape": [
+            1,
+            624
+          ],
+          "dtype": "int64",
+          "element_count": 624,
+          "sha256": "d6743a23fe050e0effd895d9e3ecb2a85a291a857cc59852810ab95d3f0474a6",
+          "minimum": 10081,
+          "maximum": 12047
+        },
+        {
+          "stage": "fine",
+          "output_index": 0,
+          "shape": [
+            1,
+            8,
+            312
+          ],
+          "dtype": "int64",
+          "element_count": 2496,
+          "sha256": "8c090d3da83f4abfd0be1ecf1f5bab10a406482f1fc8bf29ec034c4ba527fd76",
+          "minimum": 0,
+          "maximum": 1023
+        }
+      ],
+      "captured_stages": [
+        "coarse",
+        "fine",
+        "semantic",
+        "semantic_raw"
+      ],
+      "generation_seconds": 27.41854650800815,
+      "peak_gpu_allocated_bytes": 4861155328,
+      "peak_gpu_reserved_bytes": 5039456256,
+      "samples": 99840,
+      "nonfinite_samples": 0,
+      "duration_seconds": 4.16,
+      "wav_sha256": "fcc73db71298e7a2dcd44a269dfe9603619f6967d1af2011621430f115836b0b",
+      "peak_absolute": 0.55562824010849,
+      "rms": 0.10457419106735007,
+      "samples_at_or_above_full_scale": 0,
+      "stage_diagnostics": {
+        "raw_semantic_tokens": 466,
+        "semantic_tokens": 209,
+        "semantic_eos_positions": [
+          208
+        ],
+        "terminal_eos": true,
+        "semantic_non_eos_tokens": 208,
+        "semantic_token_cap": 768,
+        "coarse_tokens": 624,
+        "fine_shape": [
+          1,
+          8,
+          312
+        ],
+        "native_duration_seconds": 4.16,
+        "codec_frames": 312
+      }
+    },
+    {
+      "id": "phrase-A-41101",
+      "seed": 41101,
+      "prompt": "\u266a Cold wind rolling down the railroad line. \u266a",
+      "generation_overrides": {
+        "semantic_temperature": 0.7,
+        "coarse_temperature": 0.7,
+        "fine_temperature": 0.5
+      },
+      "capture_tokens": true,
+      "phrase": "A",
+      "configuration": "independent",
+      "status": "generated",
+      "installed_interfaces": {
+        "semantic": "(input_ids: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, history_prompt: Optional[dict[str, torch.Tensor]] = None, attention_mask: Optional[torch.Tensor] = None, **kwargs) -> torch.LongTensor",
+        "coarse": "(semantic_output: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, coarse_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkCoarseGenerationConfig] = None, codebook_size: int = 1024, history_prompt: Optional[dict[str, torch.Tensor]] = None, return_output_lengths: Optional[bool] = None, **kwargs) -> Union[torch.LongTensor, tuple[torch.LongTensor, torch.LongTensor]]",
+        "fine": "(coarse_output: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, coarse_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkCoarseGenerationConfig] = None, fine_generation_config: transformers.models.bark.generation_configuration_bark.BarkFineGenerationConfig = None, codebook_size: int = 1024, history_prompt: Optional[dict[str, torch.Tensor]] = None, **kwargs) -> torch.LongTensor"
+      },
+      "installed_source_hashes": {
+        "bark_generate": {
+          "sha256": "d88b5b2b0506dc13ea7a1526c0361a72b517ee55c8e3adbe7f40f5b165e8c9c0"
+        },
+        "semantic_generate": {
+          "sha256": "3c1125566686c476f2f9980ec5d9ae2ab1883a257d74b93a0856148d234f4feb"
+        },
+        "coarse_generate": {
+          "sha256": "dd306660e4fee0e0c4c30a7b2de573c9a549f5d8041e8e7cf359b17eb9d91fc1"
+        },
+        "fine_generate": {
+          "sha256": "bba036775661de115c8e6e455278a09dea6767e8a7631dc1d00e6fe3e6e477f1"
+        }
+      },
+      "raw_semantic_owner": "GenerationMixin",
+      "captured_tokens": [
+        {
+          "stage": "semantic_raw",
+          "output_index": 0,
+          "shape": [
+            1,
+            782
+          ],
+          "dtype": "int64",
+          "element_count": 782,
+          "sha256": "700623246f95f4c0a146d528528036df8f489b1cd079b9736d546d67d2173959",
+          "minimum": 1,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            781
+          ],
+          "configured_max_new_tokens": 768
+        },
+        {
+          "stage": "semantic",
+          "output_index": 0,
+          "shape": [
+            1,
+            525
+          ],
+          "dtype": "int64",
+          "element_count": 525,
+          "sha256": "1f906bbe9ee1519a354acff747085a9511eb4e2d67ebdba60075f74e68d323d1",
+          "minimum": 184,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            524
+          ],
+          "configured_max_new_tokens": 768
+        },
+        {
+          "stage": "coarse",
+          "output_index": 0,
+          "shape": [
+            1,
+            1574
+          ],
+          "dtype": "int64",
+          "element_count": 1574,
+          "sha256": "b2b1603d6191c766aa7655b443524b124ad4c67eec5f2d5c37fc5b036b4b450c",
+          "minimum": 10026,
+          "maximum": 11949
+        },
+        {
+          "stage": "fine",
+          "output_index": 0,
+          "shape": [
+            1,
+            8,
+            787
+          ],
+          "dtype": "int64",
+          "element_count": 6296,
+          "sha256": "d7426b78fb85a2e1247834a76bda9b0453444d4a11c486767555a0d832b5c2d1",
+          "minimum": 11,
+          "maximum": 1021
+        }
+      ],
+      "captured_stages": [
+        "coarse",
+        "fine",
+        "semantic",
+        "semantic_raw"
+      ],
+      "generation_seconds": 69.65905507199932,
+      "peak_gpu_allocated_bytes": 4876187136,
+      "peak_gpu_reserved_bytes": 5244977152,
+      "samples": 251840,
+      "nonfinite_samples": 0,
+      "duration_seconds": 10.493333333333334,
+      "wav_sha256": "fdbcfb24c7fe219d72c1057ef47b438f4014a92872b7578c6097f830ddd45ac4",
+      "peak_absolute": 2.298387050628662,
+      "rms": 0.8758355597546966,
+      "samples_at_or_above_full_scale": 79269,
+      "stage_diagnostics": {
+        "raw_semantic_tokens": 782,
+        "semantic_tokens": 525,
+        "semantic_eos_positions": [
+          524
+        ],
+        "terminal_eos": true,
+        "semantic_non_eos_tokens": 524,
+        "semantic_token_cap": 768,
+        "coarse_tokens": 1574,
+        "fine_shape": [
+          1,
+          8,
+          787
+        ],
+        "native_duration_seconds": 10.493333333333334,
+        "codec_frames": 787
+      }
+    },
+    {
+      "id": "phrase-A-41103",
+      "seed": 41103,
+      "prompt": "\u266a Cold wind rolling down the railroad line. \u266a",
+      "generation_overrides": {
+        "semantic_temperature": 0.7,
+        "coarse_temperature": 0.7,
+        "fine_temperature": 0.5
+      },
+      "capture_tokens": true,
+      "phrase": "A",
+      "configuration": "independent",
+      "status": "generated",
+      "installed_interfaces": {
+        "semantic": "(input_ids: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, history_prompt: Optional[dict[str, torch.Tensor]] = None, attention_mask: Optional[torch.Tensor] = None, **kwargs) -> torch.LongTensor",
+        "coarse": "(semantic_output: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, coarse_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkCoarseGenerationConfig] = None, codebook_size: int = 1024, history_prompt: Optional[dict[str, torch.Tensor]] = None, return_output_lengths: Optional[bool] = None, **kwargs) -> Union[torch.LongTensor, tuple[torch.LongTensor, torch.LongTensor]]",
+        "fine": "(coarse_output: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, coarse_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkCoarseGenerationConfig] = None, fine_generation_config: transformers.models.bark.generation_configuration_bark.BarkFineGenerationConfig = None, codebook_size: int = 1024, history_prompt: Optional[dict[str, torch.Tensor]] = None, **kwargs) -> torch.LongTensor"
+      },
+      "installed_source_hashes": {
+        "bark_generate": {
+          "sha256": "d88b5b2b0506dc13ea7a1526c0361a72b517ee55c8e3adbe7f40f5b165e8c9c0"
+        },
+        "semantic_generate": {
+          "sha256": "3c1125566686c476f2f9980ec5d9ae2ab1883a257d74b93a0856148d234f4feb"
+        },
+        "coarse_generate": {
+          "sha256": "dd306660e4fee0e0c4c30a7b2de573c9a549f5d8041e8e7cf359b17eb9d91fc1"
+        },
+        "fine_generate": {
+          "sha256": "bba036775661de115c8e6e455278a09dea6767e8a7631dc1d00e6fe3e6e477f1"
+        }
+      },
+      "raw_semantic_owner": "GenerationMixin",
+      "captured_tokens": [
+        {
+          "stage": "semantic_raw",
+          "output_index": 0,
+          "shape": [
+            1,
+            1004
+          ],
+          "dtype": "int64",
+          "element_count": 1004,
+          "sha256": "8a5229e9767481c926049e15ac8884b137cebefc1c76fdc0fb0aa083e5319f5f",
+          "minimum": 1,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            1003
+          ],
+          "configured_max_new_tokens": 768
+        },
+        {
+          "stage": "semantic",
+          "output_index": 0,
+          "shape": [
+            1,
+            747
+          ],
+          "dtype": "int64",
+          "element_count": 747,
+          "sha256": "0296d9ba1364354463c07dacb23c3d14f5cb7ca4a3f74c0bfb63b1b9ff42f182",
+          "minimum": 215,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            746
+          ],
+          "configured_max_new_tokens": 768
+        },
+        {
+          "stage": "coarse",
+          "output_index": 0,
+          "shape": [
+            1,
+            2242
+          ],
+          "dtype": "int64",
+          "element_count": 2242,
+          "sha256": "6ef21aa18d5a9ec88256675cbf809a5a67677f18b12c508a9a6136cf8dd8c1e5",
+          "minimum": 10061,
+          "maximum": 12017
+        },
+        {
+          "stage": "fine",
+          "output_index": 0,
+          "shape": [
+            1,
+            8,
+            1121
+          ],
+          "dtype": "int64",
+          "element_count": 8968,
+          "sha256": "f9e93b1a3cfd3669a46ec8b4ad859d5dd4bb12e876fdbcd381c3bd0041796e8f",
+          "minimum": 0,
+          "maximum": 1023
+        }
+      ],
+      "captured_stages": [
+        "coarse",
+        "fine",
+        "semantic",
+        "semantic_raw"
+      ],
+      "generation_seconds": 98.83311491500353,
+      "peak_gpu_allocated_bytes": 4940630016,
+      "peak_gpu_reserved_bytes": 5049942016,
+      "samples": 358720,
+      "nonfinite_samples": 0,
+      "duration_seconds": 14.946666666666667,
+      "wav_sha256": "11e90e31b923df073129f3ee5054072d2649b4a40f5980708a1e6b18bdeabbc7",
+      "peak_absolute": 0.6787471771240234,
+      "rms": 0.17726406943970655,
+      "samples_at_or_above_full_scale": 0,
+      "stage_diagnostics": {
+        "raw_semantic_tokens": 1004,
+        "semantic_tokens": 747,
+        "semantic_eos_positions": [
+          746
+        ],
+        "terminal_eos": true,
+        "semantic_non_eos_tokens": 746,
+        "semantic_token_cap": 768,
+        "coarse_tokens": 2242,
+        "fine_shape": [
+          1,
+          8,
+          1121
+        ],
+        "native_duration_seconds": 14.946666666666667,
+        "codec_frames": 1121
+      }
+    },
+    {
+      "id": "phrase-B-41101",
+      "seed": 41101,
+      "prompt": "\u266a Morning finds me leaving you behind. \u266a",
+      "generation_overrides": {
+        "semantic_temperature": 0.7,
+        "coarse_temperature": 0.7,
+        "fine_temperature": 0.5
+      },
+      "capture_tokens": true,
+      "phrase": "B",
+      "configuration": "independent",
+      "status": "generated",
+      "installed_interfaces": {
+        "semantic": "(input_ids: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, history_prompt: Optional[dict[str, torch.Tensor]] = None, attention_mask: Optional[torch.Tensor] = None, **kwargs) -> torch.LongTensor",
+        "coarse": "(semantic_output: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, coarse_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkCoarseGenerationConfig] = None, codebook_size: int = 1024, history_prompt: Optional[dict[str, torch.Tensor]] = None, return_output_lengths: Optional[bool] = None, **kwargs) -> Union[torch.LongTensor, tuple[torch.LongTensor, torch.LongTensor]]",
+        "fine": "(coarse_output: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, coarse_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkCoarseGenerationConfig] = None, fine_generation_config: transformers.models.bark.generation_configuration_bark.BarkFineGenerationConfig = None, codebook_size: int = 1024, history_prompt: Optional[dict[str, torch.Tensor]] = None, **kwargs) -> torch.LongTensor"
+      },
+      "installed_source_hashes": {
+        "bark_generate": {
+          "sha256": "d88b5b2b0506dc13ea7a1526c0361a72b517ee55c8e3adbe7f40f5b165e8c9c0"
+        },
+        "semantic_generate": {
+          "sha256": "3c1125566686c476f2f9980ec5d9ae2ab1883a257d74b93a0856148d234f4feb"
+        },
+        "coarse_generate": {
+          "sha256": "dd306660e4fee0e0c4c30a7b2de573c9a549f5d8041e8e7cf359b17eb9d91fc1"
+        },
+        "fine_generate": {
+          "sha256": "bba036775661de115c8e6e455278a09dea6767e8a7631dc1d00e6fe3e6e477f1"
+        }
+      },
+      "raw_semantic_owner": "GenerationMixin",
+      "captured_tokens": [
+        {
+          "stage": "semantic_raw",
+          "output_index": 0,
+          "shape": [
+            1,
+            491
+          ],
+          "dtype": "int64",
+          "element_count": 491,
+          "sha256": "80a372dc7373ba69782aa765f80c54c592c1f11efc28296c7a855e5726f92ec1",
+          "minimum": 1,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            490
+          ],
+          "configured_max_new_tokens": 768
+        },
+        {
+          "stage": "semantic",
+          "output_index": 0,
+          "shape": [
+            1,
+            234
+          ],
+          "dtype": "int64",
+          "element_count": 234,
+          "sha256": "ac9a2710fbd2784cdbef17df830eef1b16662ca7ca6dd1121671d0cfe4ca10d2",
+          "minimum": 7,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            233
+          ],
+          "configured_max_new_tokens": 768
+        },
+        {
+          "stage": "coarse",
+          "output_index": 0,
+          "shape": [
+            1,
+            700
+          ],
+          "dtype": "int64",
+          "element_count": 700,
+          "sha256": "120462f5a17ec3950bd1fcea84c63e1189655ca74d86ffbdc96b36a166c8690d",
+          "minimum": 10021,
+          "maximum": 12034
+        },
+        {
+          "stage": "fine",
+          "output_index": 0,
+          "shape": [
+            1,
+            8,
+            350
+          ],
+          "dtype": "int64",
+          "element_count": 2800,
+          "sha256": "b70a868a864788b338f8136702c2d583d8bd71c7e6495003627c6bdaa418d694",
+          "minimum": 0,
+          "maximum": 1023
+        }
+      ],
+      "captured_stages": [
+        "coarse",
+        "fine",
+        "semantic",
+        "semantic_raw"
+      ],
+      "generation_seconds": 30.656411317992024,
+      "peak_gpu_allocated_bytes": 4876983808,
+      "peak_gpu_reserved_bytes": 4957667328,
+      "samples": 112000,
+      "nonfinite_samples": 0,
+      "duration_seconds": 4.666666666666667,
+      "wav_sha256": "e56ade2b9e5bc90dc72f4af278028b97ed2035b4fdb06da78c67d89c5e60c3dd",
+      "peak_absolute": 2.061924457550049,
+      "rms": 0.3408877036222889,
+      "samples_at_or_above_full_scale": 2109,
+      "stage_diagnostics": {
+        "raw_semantic_tokens": 491,
+        "semantic_tokens": 234,
+        "semantic_eos_positions": [
+          233
+        ],
+        "terminal_eos": true,
+        "semantic_non_eos_tokens": 233,
+        "semantic_token_cap": 768,
+        "coarse_tokens": 700,
+        "fine_shape": [
+          1,
+          8,
+          350
+        ],
+        "native_duration_seconds": 4.666666666666667,
+        "codec_frames": 350
+      }
+    },
+    {
+      "id": "phrase-A-41102",
+      "seed": 41102,
+      "prompt": "\u266a Cold wind rolling down the railroad line. \u266a",
+      "generation_overrides": {
+        "semantic_temperature": 0.7,
+        "coarse_temperature": 0.7,
+        "fine_temperature": 0.5
+      },
+      "capture_tokens": true,
+      "phrase": "A",
+      "configuration": "independent",
+      "status": "generated",
+      "installed_interfaces": {
+        "semantic": "(input_ids: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, history_prompt: Optional[dict[str, torch.Tensor]] = None, attention_mask: Optional[torch.Tensor] = None, **kwargs) -> torch.LongTensor",
+        "coarse": "(semantic_output: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, coarse_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkCoarseGenerationConfig] = None, codebook_size: int = 1024, history_prompt: Optional[dict[str, torch.Tensor]] = None, return_output_lengths: Optional[bool] = None, **kwargs) -> Union[torch.LongTensor, tuple[torch.LongTensor, torch.LongTensor]]",
+        "fine": "(coarse_output: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, coarse_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkCoarseGenerationConfig] = None, fine_generation_config: transformers.models.bark.generation_configuration_bark.BarkFineGenerationConfig = None, codebook_size: int = 1024, history_prompt: Optional[dict[str, torch.Tensor]] = None, **kwargs) -> torch.LongTensor"
+      },
+      "installed_source_hashes": {
+        "bark_generate": {
+          "sha256": "d88b5b2b0506dc13ea7a1526c0361a72b517ee55c8e3adbe7f40f5b165e8c9c0"
+        },
+        "semantic_generate": {
+          "sha256": "3c1125566686c476f2f9980ec5d9ae2ab1883a257d74b93a0856148d234f4feb"
+        },
+        "coarse_generate": {
+          "sha256": "dd306660e4fee0e0c4c30a7b2de573c9a549f5d8041e8e7cf359b17eb9d91fc1"
+        },
+        "fine_generate": {
+          "sha256": "bba036775661de115c8e6e455278a09dea6767e8a7631dc1d00e6fe3e6e477f1"
+        }
+      },
+      "raw_semantic_owner": "GenerationMixin",
+      "captured_tokens": [
+        {
+          "stage": "semantic_raw",
+          "output_index": 0,
+          "shape": [
+            1,
+            445
+          ],
+          "dtype": "int64",
+          "element_count": 445,
+          "sha256": "73438e500ab1bbd83a08779bf9d23da6ea9e7f341f4619663a1dd49f46e751c1",
+          "minimum": 1,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            444
+          ],
+          "configured_max_new_tokens": 768
+        },
+        {
+          "stage": "semantic",
+          "output_index": 0,
+          "shape": [
+            1,
+            188
+          ],
+          "dtype": "int64",
+          "element_count": 188,
+          "sha256": "cb6369ecc6724691ae46c6b930a65654508e9fc7e04c7360a6100cd05ff39177",
+          "minimum": 4,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            187
+          ],
+          "configured_max_new_tokens": 768
+        },
+        {
+          "stage": "coarse",
+          "output_index": 0,
+          "shape": [
+            1,
+            562
+          ],
+          "dtype": "int64",
+          "element_count": 562,
+          "sha256": "7e044cbaed2db42690e4875551c82edf29988907540fbd7724dc67220e2b57cc",
+          "minimum": 10011,
+          "maximum": 12047
+        },
+        {
+          "stage": "fine",
+          "output_index": 0,
+          "shape": [
+            1,
+            8,
+            281
+          ],
+          "dtype": "int64",
+          "element_count": 2248,
+          "sha256": "ef1976b752d9381b45c6330e450dc5427589126ad217a0503da2ee74d7342e7b",
+          "minimum": 5,
+          "maximum": 1023
+        }
+      ],
+      "captured_stages": [
+        "coarse",
+        "fine",
+        "semantic",
+        "semantic_raw"
+      ],
+      "generation_seconds": 24.803580139996484,
+      "peak_gpu_allocated_bytes": 4825541632,
+      "peak_gpu_reserved_bytes": 5043650560,
+      "samples": 89920,
+      "nonfinite_samples": 0,
+      "duration_seconds": 3.7466666666666666,
+      "wav_sha256": "c3c8948a8053b163033836fb1acb6790d676effacfe602899a7ea9b44f0dfa2f",
+      "peak_absolute": 0.10313161462545395,
+      "rms": 0.018300113353087975,
+      "samples_at_or_above_full_scale": 0,
+      "stage_diagnostics": {
+        "raw_semantic_tokens": 445,
+        "semantic_tokens": 188,
+        "semantic_eos_positions": [
+          187
+        ],
+        "terminal_eos": true,
+        "semantic_non_eos_tokens": 187,
+        "semantic_token_cap": 768,
+        "coarse_tokens": 562,
+        "fine_shape": [
+          1,
+          8,
+          281
+        ],
+        "native_duration_seconds": 3.7466666666666666,
+        "codec_frames": 281
+      }
+    }
+  ],
+  "perceptual_evaluation": "pending",
+  "gpu": "AMD Radeon Graphics",
+  "gpu_identity": {
+    "architecture": "gfx1102",
+    "pci_address": "0000:2d:00.0",
+    "pci_vendor": "0x1002",
+    "pci_device": "0x7480",
+    "vram_bytes": 17163091968
+  },
+  "load_seconds": 4.842862835037522,
+  "parameter_count": 1100590818,
+  "sample_rate": 24000,
+  "generation_config": {
+    "max_length": 20,
+    "max_new_tokens": null,
+    "min_length": 0,
+    "min_new_tokens": null,
+    "early_stopping": false,
+    "max_time": null,
+    "stop_strings": null,
+    "do_sample": false,
+    "num_beams": 1,
+    "use_cache": true,
+    "cache_implementation": null,
+    "cache_config": null,
+    "return_legacy_cache": null,
+    "prefill_chunk_size": null,
+    "temperature": 1.0,
+    "top_k": 50,
+    "top_p": 1.0,
+    "min_p": null,
+    "typical_p": 1.0,
+    "epsilon_cutoff": 0.0,
+    "eta_cutoff": 0.0,
+    "repetition_penalty": 1.0,
+    "encoder_repetition_penalty": 1.0,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "bad_words_ids": null,
+    "renormalize_logits": false,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "remove_invalid_values": false,
+    "exponential_decay_length_penalty": null,
+    "suppress_tokens": null,
+    "begin_suppress_tokens": null,
+    "sequence_bias": null,
+    "token_healing": false,
+    "guidance_scale": null,
+    "watermarking_config": null,
+    "num_return_sequences": 1,
+    "output_attentions": false,
+    "output_hidden_states": false,
+    "output_scores": false,
+    "output_logits": null,
+    "return_dict_in_generate": false,
+    "pad_token_id": null,
+    "bos_token_id": null,
+    "eos_token_id": null,
+    "encoder_no_repeat_ngram_size": 0,
+    "decoder_start_token_id": null,
+    "is_assistant": false,
+    "num_assistant_tokens": 20,
+    "num_assistant_tokens_schedule": "constant",
+    "assistant_confidence_threshold": 0.4,
+    "prompt_lookup_num_tokens": null,
+    "max_matching_ngram_size": null,
+    "assistant_early_exit": null,
+    "assistant_lookbehind": 10,
+    "target_lookbehind": 10,
+    "disable_compile": false,
+    "low_memory": null,
+    "penalty_alpha": null,
+    "dola_layers": null,
+    "diversity_penalty": 0.0,
+    "num_beam_groups": 1,
+    "constraints": null,
+    "force_words_ids": null,
+    "_from_model_config": false,
+    "transformers_version": "4.57.3",
+    "coarse_acoustics_config": {
+      "_from_model_config": false,
+      "bad_words_ids": null,
+      "begin_suppress_tokens": null,
+      "bos_token_id": null,
+      "coarse_infer_token": 12050,
+      "coarse_rate_hz": 75,
+      "coarse_semantic_pad_token": 12048,
+      "constraints": null,
+      "decoder_start_token_id": null,
+      "diversity_penalty": 0.0,
+      "do_sample": true,
+      "early_stopping": false,
+      "encoder_no_repeat_ngram_size": 0,
+      "encoder_repetition_penalty": 1.0,
+      "eos_token_id": null,
+      "epsilon_cutoff": 0.0,
+      "eta_cutoff": 0.0,
+      "exponential_decay_length_penalty": null,
+      "force_words_ids": null,
+      "forced_bos_token_id": null,
+      "forced_decoder_ids": null,
+      "forced_eos_token_id": null,
+      "generation_kwargs": {},
+      "guidance_scale": null,
+      "length_penalty": 1.0,
+      "max_coarse_history": 630,
+      "max_coarse_input_length": 256,
+      "max_length": 20,
+      "max_new_tokens": null,
+      "max_time": null,
+      "min_length": 0,
+      "min_new_tokens": null,
+      "n_coarse_codebooks": 2,
+      "no_repeat_ngram_size": 0,
+      "num_beam_groups": 1,
+      "num_beams": 1,
+      "num_return_sequences": 1,
+      "output_attentions": false,
+      "output_hidden_states": false,
+      "output_scores": false,
+      "pad_token_id": null,
+      "penalty_alpha": null,
+      "remove_invalid_values": false,
+      "renormalize_logits": true,
+      "repetition_penalty": 1.0,
+      "return_dict_in_generate": false,
+      "sequence_bias": null,
+      "sliding_window_len": 60,
+      "suppress_tokens": null,
+      "temperature": 0.7,
+      "top_k": 50,
+      "top_p": 1.0,
+      "transformers_version": "4.31.0.dev0",
+      "typical_p": 1.0,
+      "use_cache": true
+    },
+    "codebook_size": 1024,
+    "fine_acoustics_config": {
+      "_from_model_config": false,
+      "bad_words_ids": null,
+      "begin_suppress_tokens": null,
+      "bos_token_id": null,
+      "constraints": null,
+      "decoder_start_token_id": null,
+      "diversity_penalty": 0.0,
+      "do_sample": false,
+      "early_stopping": false,
+      "encoder_no_repeat_ngram_size": 0,
+      "encoder_repetition_penalty": 1.0,
+      "eos_token_id": null,
+      "epsilon_cutoff": 0.0,
+      "eta_cutoff": 0.0,
+      "exponential_decay_length_penalty": null,
+      "force_words_ids": null,
+      "forced_bos_token_id": null,
+      "forced_decoder_ids": null,
+      "forced_eos_token_id": null,
+      "generation_kwargs": {},
+      "guidance_scale": null,
+      "length_penalty": 1.0,
+      "max_fine_history_length": 512,
+      "max_fine_input_length": 1024,
+      "max_length": 20,
+      "max_new_tokens": null,
+      "max_time": null,
+      "min_length": 0,
+      "min_new_tokens": null,
+      "n_fine_codebooks": 8,
+      "no_repeat_ngram_size": 0,
+      "num_beam_groups": 1,
+      "num_beams": 1,
+      "num_return_sequences": 1,
+      "output_attentions": false,
+      "output_hidden_states": false,
+      "output_scores": false,
+      "pad_token_id": null,
+      "penalty_alpha": null,
+      "remove_invalid_values": false,
+      "renormalize_logits": false,
+      "repetition_penalty": 1.0,
+      "return_dict_in_generate": false,
+      "sequence_bias": null,
+      "suppress_tokens": null,
+      "temperature": 0.5,
+      "top_k": 50,
+      "top_p": 1.0,
+      "transformers_version": "4.31.0.dev0",
+      "typical_p": 1.0,
+      "use_cache": true
+    },
+    "model_type": "bark",
+    "sample_rate": 24000,
+    "semantic_config": {
+      "_from_model_config": false,
+      "bad_words_ids": null,
+      "begin_suppress_tokens": null,
+      "bos_token_id": null,
+      "constraints": null,
+      "decoder_start_token_id": null,
+      "diversity_penalty": 0.0,
+      "do_sample": true,
+      "early_stopping": false,
+      "encoder_no_repeat_ngram_size": 0,
+      "encoder_repetition_penalty": 1.0,
+      "eos_token_id": 10000,
+      "epsilon_cutoff": 0.0,
+      "eta_cutoff": 0.0,
+      "exponential_decay_length_penalty": null,
+      "force_words_ids": null,
+      "forced_bos_token_id": null,
+      "forced_decoder_ids": null,
+      "forced_eos_token_id": null,
+      "generation_kwargs": {},
+      "guidance_scale": null,
+      "length_penalty": 1.0,
+      "max_input_semantic_length": 256,
+      "max_length": 20,
+      "max_new_tokens": 768,
+      "max_time": null,
+      "min_length": 0,
+      "min_new_tokens": null,
+      "no_repeat_ngram_size": 0,
+      "num_beam_groups": 1,
+      "num_beams": 1,
+      "num_return_sequences": 1,
+      "output_attentions": false,
+      "output_hidden_states": false,
+      "output_scores": false,
+      "pad_token_id": null,
+      "penalty_alpha": null,
+      "remove_invalid_values": false,
+      "renormalize_logits": true,
+      "repetition_penalty": 1.0,
+      "return_dict_in_generate": false,
+      "semantic_infer_token": 129599,
+      "semantic_pad_token": 10000,
+      "semantic_rate_hz": 49.9,
+      "semantic_vocab_size": 10000,
+      "sequence_bias": null,
+      "suppress_tokens": null,
+      "temperature": 0.7,
+      "text_encoding_offset": 10048,
+      "text_pad_token": 129595,
+      "top_k": 50,
+      "top_p": 1.0,
+      "transformers_version": "4.31.0.dev0",
+      "typical_p": 1.0,
+      "use_cache": true
+    }
+  },
+  "protocol": {
+    "matched_seeds": [
+      41101,
+      41102,
+      41103
+    ],
+    "execution_order_seed": 4110101,
+    "new_generations": 6,
+    "history_conditioning": false,
+    "precision": "float32",
+    "backend": "ROCm",
+    "cpu_fallback": false,
+    "capture_all_token_stages": true,
+    "preserve_native_float_audio": true,
+    "outcome_based_selection": false,
+    "automatic_retry": false,
+    "new_downloads": false,
+    "publish_raw_audio": false,
+    "publish_raw_tokens": false,
+    "owner_playback_optional": true
+  },
+  "new_generations": 6,
+  "configuration": "independent",
+  "control_summaries": [
+    {
+      "seed": 41101,
+      "phrase_A_duration_seconds": 10.493333333333334,
+      "phrase_B_duration_seconds": 4.666666666666667,
+      "combined_duration_seconds": 15.16,
+      "phrase_A_wav_sha256": "fdbcfb24c7fe219d72c1057ef47b438f4014a92872b7578c6097f830ddd45ac4",
+      "phrase_B_wav_sha256": "e56ade2b9e5bc90dc72f4af278028b97ed2035b4fdb06da78c67d89c5e60c3dd",
+      "phrase_A_semantic_tokens": 524,
+      "phrase_B_semantic_tokens": 233,
+      "phrase_A_full_scale_samples": 79269,
+      "phrase_B_full_scale_samples": 2109
+    },
+    {
+      "seed": 41102,
+      "phrase_A_duration_seconds": 3.7466666666666666,
+      "phrase_B_duration_seconds": 4.16,
+      "combined_duration_seconds": 7.906666666666666,
+      "phrase_A_wav_sha256": "c3c8948a8053b163033836fb1acb6790d676effacfe602899a7ea9b44f0dfa2f",
+      "phrase_B_wav_sha256": "fcc73db71298e7a2dcd44a269dfe9603619f6967d1af2011621430f115836b0b",
+      "phrase_A_semantic_tokens": 187,
+      "phrase_B_semantic_tokens": 208,
+      "phrase_A_full_scale_samples": 0,
+      "phrase_B_full_scale_samples": 0
+    },
+    {
+      "seed": 41103,
+      "phrase_A_duration_seconds": 14.946666666666667,
+      "phrase_B_duration_seconds": 5.76,
+      "combined_duration_seconds": 20.706666666666667,
+      "phrase_A_wav_sha256": "11e90e31b923df073129f3ee5054072d2649b4a40f5980708a1e6b18bdeabbc7",
+      "phrase_B_wav_sha256": "a8d40eb83bb30061b69aa8f9669a11904ab435aa009f8ac5b3669ba3eae6f1be",
+      "phrase_A_semantic_tokens": 746,
+      "phrase_B_semantic_tokens": 288,
+      "phrase_A_full_scale_samples": 0,
+      "phrase_B_full_scale_samples": 0
+    }
+  ],
+  "interpretation": "Novel original lyrical passage with three prospectively frozen fresh seeds and six independent phrase generations. Exploratory matched controls for subsequent coarse-only and coarse-plus-fine history ablations. No outcome-based selection. No lexical, perceptual or production acceptance claim.",
+  "history_qualification": "pending",
+  "lexical_evaluation": "pending",
+  "acoustic_evaluation": "pending",
+  "status": "executed"
+}
