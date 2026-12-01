@@ -1,0 +1,974 @@
+{
+  "experiment": "MS-BARK-08-ASR",
+  "revision": 1,
+  "status": "executed",
+  "new_generations": 0,
+  "recognition_runs": 9,
+  "historical_transcripts_verified": 18,
+  "frozen_recognition_index_sha256": "f8c970856d719598020567074d793a947df136cf47cfe7cd18917f5683993c68",
+  "conditions": [
+    {
+      "id": "conditioned-B-41005",
+      "seed": 41005,
+      "engine": "qwen",
+      "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "9dc554bb03f950bbd1644990b7d78f383e779bc0ea6b7808713073d414fe4eec",
+      "raw_result_sha256": "1bd83d574f37c4f04f80174c6c518ba1c57d6f118c4aa6ab41035ae6bd58a532",
+      "elapsed_seconds": 1.6162023170036264,
+      "reference_words": 6,
+      "recognized_words": 8,
+      "edit_distance": 6,
+      "substitutions": 4,
+      "deletions": 0,
+      "insertions": 2,
+      "wer": 1.0,
+      "exact_match": false,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "id": "conditioned-B-41006",
+      "seed": 41006,
+      "engine": "qwen",
+      "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "75123f2334cfdc5f64a2c0829d4ae59e91fff1904c08417e812773979efda696",
+      "raw_result_sha256": "8b440ea4c99850ff1d74acf94f3706a0a667f5a91a2924afc773dd7384889c1e",
+      "elapsed_seconds": 1.5447928530047648,
+      "reference_words": 6,
+      "recognized_words": 7,
+      "edit_distance": 1,
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 1,
+      "wer": 0.16666666666666666,
+      "exact_match": false,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "id": "conditioned-B-41004",
+      "seed": 41004,
+      "engine": "qwen",
+      "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "5585e5bf42f308c967c981f3ac54fb93cb0d3918e1939036dbe7c75ae11f128e",
+      "raw_result_sha256": "2f661530c8da884e396a79324d71efc90ff7efcddf372526e4fa3db614c9affc",
+      "elapsed_seconds": 1.4725096140173264,
+      "reference_words": 6,
+      "recognized_words": 5,
+      "edit_distance": 4,
+      "substitutions": 3,
+      "deletions": 1,
+      "insertions": 0,
+      "wer": 0.6666666666666666,
+      "exact_match": false,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "id": "conditioned-B-41005",
+      "seed": 41005,
+      "engine": "cohere",
+      "model": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "9dc554bb03f950bbd1644990b7d78f383e779bc0ea6b7808713073d414fe4eec",
+      "raw_result_sha256": "b21144d5e07bae1ae177ca3188dddd48b4bbc182b55d7580d0aef10bba9c2123",
+      "elapsed_seconds": 4.028040540986694,
+      "reference_words": 6,
+      "recognized_words": 8,
+      "edit_distance": 7,
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 2,
+      "wer": 1.1666666666666667,
+      "exact_match": false,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "id": "conditioned-B-41006",
+      "seed": 41006,
+      "engine": "cohere",
+      "model": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "75123f2334cfdc5f64a2c0829d4ae59e91fff1904c08417e812773979efda696",
+      "raw_result_sha256": "40c3a7761420cbfea676834d8fbc13de2d5e35290ee9433cdcbcc8534615d577",
+      "elapsed_seconds": 1.4541974389576353,
+      "reference_words": 6,
+      "recognized_words": 6,
+      "edit_distance": 0,
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 0,
+      "wer": 0.0,
+      "exact_match": true,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "id": "conditioned-B-41004",
+      "seed": 41004,
+      "engine": "cohere",
+      "model": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "5585e5bf42f308c967c981f3ac54fb93cb0d3918e1939036dbe7c75ae11f128e",
+      "raw_result_sha256": "02a4dbc77c24b2dc98431ccad03f4f0105dbf67e7df53020ee9c7cdbc99a315f",
+      "elapsed_seconds": 1.4696390759781934,
+      "reference_words": 6,
+      "recognized_words": 3,
+      "edit_distance": 4,
+      "substitutions": 1,
+      "deletions": 3,
+      "insertions": 0,
+      "wer": 0.6666666666666666,
+      "exact_match": false,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "id": "conditioned-B-41005",
+      "seed": 41005,
+      "engine": "canary",
+      "model": "handy-computer/canary-qwen-2.5b-gguf/canary-qwen-2.5b-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "9dc554bb03f950bbd1644990b7d78f383e779bc0ea6b7808713073d414fe4eec",
+      "raw_result_sha256": "da79c8c70e5e21bfaf030528c6a611a447d38d5dce17895bb8d85a756095646e",
+      "elapsed_seconds": 1.844068670005072,
+      "reference_words": 6,
+      "recognized_words": 7,
+      "edit_distance": 6,
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 1,
+      "wer": 1.0,
+      "exact_match": false,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "id": "conditioned-B-41006",
+      "seed": 41006,
+      "engine": "canary",
+      "model": "handy-computer/canary-qwen-2.5b-gguf/canary-qwen-2.5b-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "75123f2334cfdc5f64a2c0829d4ae59e91fff1904c08417e812773979efda696",
+      "raw_result_sha256": "6db2141f36796e51f0b0df18f493648da48611bd72cf321d7b6d073c0b85f8bc",
+      "elapsed_seconds": 1.9382434650324285,
+      "reference_words": 6,
+      "recognized_words": 6,
+      "edit_distance": 0,
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 0,
+      "wer": 0.0,
+      "exact_match": true,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "id": "conditioned-B-41004",
+      "seed": 41004,
+      "engine": "canary",
+      "model": "handy-computer/canary-qwen-2.5b-gguf/canary-qwen-2.5b-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "5585e5bf42f308c967c981f3ac54fb93cb0d3918e1939036dbe7c75ae11f128e",
+      "raw_result_sha256": "7f78e1a0456b3ebd9bd2809bddb9d8881581034a950e15eb7888ee1470929286",
+      "elapsed_seconds": 2.2294433200149797,
+      "reference_words": 6,
+      "recognized_words": 4,
+      "edit_distance": 5,
+      "substitutions": 3,
+      "deletions": 2,
+      "insertions": 0,
+      "wer": 0.8333333333333334,
+      "exact_match": false,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "seed": 41005,
+      "engine": "qwen",
+      "independent_B": {
+        "reference_words": 6,
+        "substitutions": 0,
+        "deletions": 1,
+        "insertions": 0,
+        "edit_distance": 1,
+        "wer": 0.16666666666666666,
+        "exact_match": false
+      },
+      "conditioned_B": {
+        "reference_words": 6,
+        "recognized_words": 8,
+        "edit_distance": 6,
+        "substitutions": 4,
+        "deletions": 0,
+        "insertions": 2,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "independent_combined_line": {
+        "reference_words": 13,
+        "substitutions": 0,
+        "deletions": 1,
+        "insertions": 0,
+        "edit_distance": 1,
+        "wer": 0.07692307692307693
+      },
+      "conditioned_combined_line": {
+        "reference_words": 13,
+        "substitutions": 4,
+        "deletions": 0,
+        "insertions": 2,
+        "edit_distance": 6,
+        "wer": 0.46153846153846156
+      },
+      "independent_concatenated": {
+        "reference_words": 13,
+        "recognized_words": 12,
+        "edit_distance": 1,
+        "substitutions": 0,
+        "deletions": 1,
+        "insertions": 0,
+        "wer": 0.07692307692307693
+      },
+      "conditioned_concatenated": {
+        "reference_words": 13,
+        "recognized_words": 15,
+        "edit_distance": 6,
+        "substitutions": 4,
+        "deletions": 0,
+        "insertions": 2,
+        "wer": 0.46153846153846156
+      },
+      "paired_error_difference": 5,
+      "improved": false,
+      "tied": false,
+      "regressed": true,
+      "independent_carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      },
+      "conditioned_carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "seed": 41006,
+      "engine": "qwen",
+      "independent_B": {
+        "reference_words": 6,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "edit_distance": 0,
+        "wer": 0.0,
+        "exact_match": true
+      },
+      "conditioned_B": {
+        "reference_words": 6,
+        "recognized_words": 7,
+        "edit_distance": 1,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 1,
+        "wer": 0.16666666666666666,
+        "exact_match": false
+      },
+      "independent_combined_line": {
+        "reference_words": 13,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "edit_distance": 0,
+        "wer": 0.0
+      },
+      "conditioned_combined_line": {
+        "reference_words": 13,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 1,
+        "edit_distance": 1,
+        "wer": 0.07692307692307693
+      },
+      "independent_concatenated": {
+        "reference_words": 13,
+        "recognized_words": 13,
+        "edit_distance": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.0
+      },
+      "conditioned_concatenated": {
+        "reference_words": 13,
+        "recognized_words": 14,
+        "edit_distance": 1,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 1,
+        "wer": 0.07692307692307693
+      },
+      "paired_error_difference": 1,
+      "improved": false,
+      "tied": false,
+      "regressed": true,
+      "independent_carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      },
+      "conditioned_carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "seed": 41004,
+      "engine": "qwen",
+      "independent_B": {
+        "reference_words": 6,
+        "substitutions": 3,
+        "deletions": 1,
+        "insertions": 0,
+        "edit_distance": 4,
+        "wer": 0.6666666666666666,
+        "exact_match": false
+      },
+      "conditioned_B": {
+        "reference_words": 6,
+        "recognized_words": 5,
+        "edit_distance": 4,
+        "substitutions": 3,
+        "deletions": 1,
+        "insertions": 0,
+        "wer": 0.6666666666666666,
+        "exact_match": false
+      },
+      "independent_combined_line": {
+        "reference_words": 13,
+        "substitutions": 6,
+        "deletions": 4,
+        "insertions": 0,
+        "edit_distance": 10,
+        "wer": 0.7692307692307693
+      },
+      "conditioned_combined_line": {
+        "reference_words": 13,
+        "substitutions": 6,
+        "deletions": 4,
+        "insertions": 0,
+        "edit_distance": 10,
+        "wer": 0.7692307692307693
+      },
+      "independent_concatenated": {
+        "reference_words": 13,
+        "recognized_words": 9,
+        "edit_distance": 10,
+        "substitutions": 6,
+        "deletions": 4,
+        "insertions": 0,
+        "wer": 0.7692307692307693
+      },
+      "conditioned_concatenated": {
+        "reference_words": 13,
+        "recognized_words": 9,
+        "edit_distance": 10,
+        "substitutions": 6,
+        "deletions": 4,
+        "insertions": 0,
+        "wer": 0.7692307692307693
+      },
+      "paired_error_difference": 0,
+      "improved": false,
+      "tied": true,
+      "regressed": false,
+      "independent_carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      },
+      "conditioned_carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "seed": 41005,
+      "engine": "cohere",
+      "independent_B": {
+        "reference_words": 6,
+        "substitutions": 1,
+        "deletions": 1,
+        "insertions": 1,
+        "edit_distance": 3,
+        "wer": 0.5,
+        "exact_match": false
+      },
+      "conditioned_B": {
+        "reference_words": 6,
+        "recognized_words": 8,
+        "edit_distance": 7,
+        "substitutions": 5,
+        "deletions": 0,
+        "insertions": 2,
+        "wer": 1.1666666666666667,
+        "exact_match": false
+      },
+      "independent_combined_line": {
+        "reference_words": 13,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 1,
+        "edit_distance": 4,
+        "wer": 0.3076923076923077
+      },
+      "conditioned_combined_line": {
+        "reference_words": 13,
+        "substitutions": 6,
+        "deletions": 0,
+        "insertions": 2,
+        "edit_distance": 8,
+        "wer": 0.6153846153846154
+      },
+      "independent_concatenated": {
+        "reference_words": 13,
+        "recognized_words": 13,
+        "edit_distance": 4,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 1,
+        "wer": 0.3076923076923077
+      },
+      "conditioned_concatenated": {
+        "reference_words": 13,
+        "recognized_words": 15,
+        "edit_distance": 8,
+        "substitutions": 6,
+        "deletions": 0,
+        "insertions": 2,
+        "wer": 0.6153846153846154
+      },
+      "paired_error_difference": 4,
+      "improved": false,
+      "tied": false,
+      "regressed": true,
+      "independent_carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      },
+      "conditioned_carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "seed": 41006,
+      "engine": "cohere",
+      "independent_B": {
+        "reference_words": 6,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "edit_distance": 0,
+        "wer": 0.0,
+        "exact_match": true
+      },
+      "conditioned_B": {
+        "reference_words": 6,
+        "recognized_words": 6,
+        "edit_distance": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.0,
+        "exact_match": true
+      },
+      "independent_combined_line": {
+        "reference_words": 13,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 0,
+        "edit_distance": 3,
+        "wer": 0.23076923076923078
+      },
+      "conditioned_combined_line": {
+        "reference_words": 13,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 0,
+        "edit_distance": 3,
+        "wer": 0.23076923076923078
+      },
+      "independent_concatenated": {
+        "reference_words": 13,
+        "recognized_words": 12,
+        "edit_distance": 3,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 0,
+        "wer": 0.23076923076923078
+      },
+      "conditioned_concatenated": {
+        "reference_words": 13,
+        "recognized_words": 12,
+        "edit_distance": 3,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 0,
+        "wer": 0.23076923076923078
+      },
+      "paired_error_difference": 0,
+      "improved": false,
+      "tied": true,
+      "regressed": false,
+      "independent_carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      },
+      "conditioned_carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "seed": 41004,
+      "engine": "cohere",
+      "independent_B": {
+        "reference_words": 6,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0,
+        "edit_distance": 1,
+        "wer": 0.16666666666666666,
+        "exact_match": false
+      },
+      "conditioned_B": {
+        "reference_words": 6,
+        "recognized_words": 3,
+        "edit_distance": 4,
+        "substitutions": 1,
+        "deletions": 3,
+        "insertions": 0,
+        "wer": 0.6666666666666666,
+        "exact_match": false
+      },
+      "independent_combined_line": {
+        "reference_words": 13,
+        "substitutions": 4,
+        "deletions": 4,
+        "insertions": 0,
+        "edit_distance": 8,
+        "wer": 0.6153846153846154
+      },
+      "conditioned_combined_line": {
+        "reference_words": 13,
+        "substitutions": 4,
+        "deletions": 7,
+        "insertions": 0,
+        "edit_distance": 11,
+        "wer": 0.8461538461538461
+      },
+      "independent_concatenated": {
+        "reference_words": 13,
+        "recognized_words": 9,
+        "edit_distance": 8,
+        "substitutions": 4,
+        "deletions": 4,
+        "insertions": 0,
+        "wer": 0.6153846153846154
+      },
+      "conditioned_concatenated": {
+        "reference_words": 13,
+        "recognized_words": 6,
+        "edit_distance": 11,
+        "substitutions": 4,
+        "deletions": 7,
+        "insertions": 0,
+        "wer": 0.8461538461538461
+      },
+      "paired_error_difference": 3,
+      "improved": false,
+      "tied": false,
+      "regressed": true,
+      "independent_carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      },
+      "conditioned_carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "seed": 41005,
+      "engine": "canary",
+      "independent_B": {
+        "reference_words": 6,
+        "substitutions": 5,
+        "deletions": 0,
+        "insertions": 0,
+        "edit_distance": 5,
+        "wer": 0.8333333333333334,
+        "exact_match": false
+      },
+      "conditioned_B": {
+        "reference_words": 6,
+        "recognized_words": 7,
+        "edit_distance": 6,
+        "substitutions": 5,
+        "deletions": 0,
+        "insertions": 1,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "independent_combined_line": {
+        "reference_words": 13,
+        "substitutions": 5,
+        "deletions": 0,
+        "insertions": 0,
+        "edit_distance": 5,
+        "wer": 0.38461538461538464
+      },
+      "conditioned_combined_line": {
+        "reference_words": 13,
+        "substitutions": 5,
+        "deletions": 0,
+        "insertions": 1,
+        "edit_distance": 6,
+        "wer": 0.46153846153846156
+      },
+      "independent_concatenated": {
+        "reference_words": 13,
+        "recognized_words": 13,
+        "edit_distance": 5,
+        "substitutions": 5,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.38461538461538464
+      },
+      "conditioned_concatenated": {
+        "reference_words": 13,
+        "recognized_words": 14,
+        "edit_distance": 6,
+        "substitutions": 5,
+        "deletions": 0,
+        "insertions": 1,
+        "wer": 0.46153846153846156
+      },
+      "paired_error_difference": 1,
+      "improved": false,
+      "tied": false,
+      "regressed": true,
+      "independent_carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      },
+      "conditioned_carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "seed": 41006,
+      "engine": "canary",
+      "independent_B": {
+        "reference_words": 6,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "edit_distance": 0,
+        "wer": 0.0,
+        "exact_match": true
+      },
+      "conditioned_B": {
+        "reference_words": 6,
+        "recognized_words": 6,
+        "edit_distance": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.0,
+        "exact_match": true
+      },
+      "independent_combined_line": {
+        "reference_words": 13,
+        "substitutions": 1,
+        "deletions": 2,
+        "insertions": 0,
+        "edit_distance": 3,
+        "wer": 0.23076923076923078
+      },
+      "conditioned_combined_line": {
+        "reference_words": 13,
+        "substitutions": 1,
+        "deletions": 2,
+        "insertions": 0,
+        "edit_distance": 3,
+        "wer": 0.23076923076923078
+      },
+      "independent_concatenated": {
+        "reference_words": 13,
+        "recognized_words": 11,
+        "edit_distance": 3,
+        "substitutions": 1,
+        "deletions": 2,
+        "insertions": 0,
+        "wer": 0.23076923076923078
+      },
+      "conditioned_concatenated": {
+        "reference_words": 13,
+        "recognized_words": 11,
+        "edit_distance": 3,
+        "substitutions": 1,
+        "deletions": 2,
+        "insertions": 0,
+        "wer": 0.23076923076923078
+      },
+      "paired_error_difference": 0,
+      "improved": false,
+      "tied": true,
+      "regressed": false,
+      "independent_carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      },
+      "conditioned_carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "seed": 41004,
+      "engine": "canary",
+      "independent_B": {
+        "reference_words": 6,
+        "substitutions": 3,
+        "deletions": 1,
+        "insertions": 0,
+        "edit_distance": 4,
+        "wer": 0.6666666666666666,
+        "exact_match": false
+      },
+      "conditioned_B": {
+        "reference_words": 6,
+        "recognized_words": 4,
+        "edit_distance": 5,
+        "substitutions": 3,
+        "deletions": 2,
+        "insertions": 0,
+        "wer": 0.8333333333333334,
+        "exact_match": false
+      },
+      "independent_combined_line": {
+        "reference_words": 13,
+        "substitutions": 5,
+        "deletions": 4,
+        "insertions": 0,
+        "edit_distance": 9,
+        "wer": 0.6923076923076923
+      },
+      "conditioned_combined_line": {
+        "reference_words": 13,
+        "substitutions": 5,
+        "deletions": 5,
+        "insertions": 0,
+        "edit_distance": 10,
+        "wer": 0.7692307692307693
+      },
+      "independent_concatenated": {
+        "reference_words": 13,
+        "recognized_words": 9,
+        "edit_distance": 9,
+        "substitutions": 5,
+        "deletions": 4,
+        "insertions": 0,
+        "wer": 0.6923076923076923
+      },
+      "conditioned_concatenated": {
+        "reference_words": 13,
+        "recognized_words": 8,
+        "edit_distance": 10,
+        "substitutions": 5,
+        "deletions": 5,
+        "insertions": 0,
+        "wer": 0.7692307692307693
+      },
+      "paired_error_difference": 1,
+      "improved": false,
+      "tied": false,
+      "regressed": true,
+      "independent_carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      },
+      "conditioned_carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    }
+  ],
+  "engine_summaries": [
+    {
+      "engine": "qwen",
+      "matched_seeds": 3,
+      "reference_words": 18,
+      "independent_B_errors": 5,
+      "conditioned_B_errors": 11,
+      "independent_B_wer": 0.2777777777777778,
+      "conditioned_B_wer": 0.6111111111111112,
+      "absolute_B_wer_difference": 0.3333333333333333,
+      "independent_combined_wer": 0.28205128205128205,
+      "conditioned_combined_wer": 0.4358974358974359,
+      "improved_seeds": 0,
+      "tied_seeds": 1,
+      "regressed_seeds": 2,
+      "independent_exact_B": 1,
+      "conditioned_exact_B": 0,
+      "independent_sdi": {
+        "substitutions": 3,
+        "deletions": 2,
+        "insertions": 0
+      },
+      "conditioned_sdi": {
+        "substitutions": 7,
+        "deletions": 1,
+        "insertions": 3
+      }
+    },
+    {
+      "engine": "cohere",
+      "matched_seeds": 3,
+      "reference_words": 18,
+      "independent_B_errors": 4,
+      "conditioned_B_errors": 11,
+      "independent_B_wer": 0.2222222222222222,
+      "conditioned_B_wer": 0.6111111111111112,
+      "absolute_B_wer_difference": 0.3888888888888889,
+      "independent_combined_wer": 0.38461538461538464,
+      "conditioned_combined_wer": 0.5641025641025641,
+      "improved_seeds": 0,
+      "tied_seeds": 1,
+      "regressed_seeds": 2,
+      "independent_exact_B": 1,
+      "conditioned_exact_B": 1,
+      "independent_sdi": {
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 1
+      },
+      "conditioned_sdi": {
+        "substitutions": 6,
+        "deletions": 3,
+        "insertions": 2
+      }
+    },
+    {
+      "engine": "canary",
+      "matched_seeds": 3,
+      "reference_words": 18,
+      "independent_B_errors": 9,
+      "conditioned_B_errors": 11,
+      "independent_B_wer": 0.5,
+      "conditioned_B_wer": 0.6111111111111112,
+      "absolute_B_wer_difference": 0.1111111111111111,
+      "independent_combined_wer": 0.4358974358974359,
+      "conditioned_combined_wer": 0.48717948717948717,
+      "improved_seeds": 0,
+      "tied_seeds": 1,
+      "regressed_seeds": 2,
+      "independent_exact_B": 1,
+      "conditioned_exact_B": 1,
+      "independent_sdi": {
+        "substitutions": 8,
+        "deletions": 1,
+        "insertions": 0
+      },
+      "conditioned_sdi": {
+        "substitutions": 8,
+        "deletions": 2,
+        "insertions": 1
+      }
+    }
+  ],
+  "cross_engine_agreement": [
+    {
+      "seed": 41004,
+      "unanimous_agreement": false,
+      "unanimous_exact_match": false,
+      "unanimous_empty": false
+    },
+    {
+      "seed": 41005,
+      "unanimous_agreement": false,
+      "unanimous_exact_match": false,
+      "unanimous_empty": false
+    },
+    {
+      "seed": 41006,
+      "unanimous_agreement": false,
+      "unanimous_exact_match": false,
+      "unanimous_empty": false
+    }
+  ],
+  "exact_conditioned_B_matches": 2,
+  "unanimous_exact_conditioned_B": 0,
+  "interpretation": "Matched history-conditioning intended-text adherence diagnostics. Lexical carryover indicators are exploratory. No independent performed-text or perceptual ground truth."
+}
