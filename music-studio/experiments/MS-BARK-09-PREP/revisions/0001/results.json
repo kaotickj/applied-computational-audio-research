@@ -1,0 +1,316 @@
+{
+  "experiment": "MS-BARK-09-PREP",
+  "revision": 1,
+  "status": "executed",
+  "new_generations": 0,
+  "model_weights_loaded": false,
+  "gpu_usage": false,
+  "versions": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  },
+  "synthetic_checks": [
+    {
+      "name": "identical_signal_level",
+      "passed": true,
+      "observed": 0.0
+    },
+    {
+      "name": "known_half_gain",
+      "passed": true,
+      "observed": -6.020599913279624
+    },
+    {
+      "name": "known_dc_offset",
+      "passed": true,
+      "observed": 0.2000000000000001
+    },
+    {
+      "name": "boundary_jump_detection",
+      "passed": true,
+      "observed": {
+        "control": 0.01726920808789465,
+        "perturbed": 0.21726920808789466
+      }
+    },
+    {
+      "name": "spectral_identity",
+      "passed": true,
+      "observed": 0.0
+    },
+    {
+      "name": "spectral_gain_invariance",
+      "passed": true,
+      "observed": 0.0
+    },
+    {
+      "name": "spectral_harmonic_sensitivity",
+      "passed": true,
+      "observed": 0.7785027488114975
+    },
+    {
+      "name": "chroma_identity",
+      "passed": true,
+      "observed": 0.0
+    },
+    {
+      "name": "chroma_gain_invariance",
+      "passed": true,
+      "observed": 0.0
+    },
+    {
+      "name": "chroma_pitch_class_sensitivity",
+      "passed": true,
+      "observed": 0.9997493147245065
+    },
+    {
+      "name": "chroma_octave_tolerance",
+      "passed": true,
+      "observed": {
+        "octave": 0.13959772288142436,
+        "changed_pitch_class": 0.9997493147245065
+      }
+    },
+    {
+      "name": "pitch_identity",
+      "passed": true,
+      "observed": 0.0
+    },
+    {
+      "name": "pitch_gain_invariance",
+      "passed": true,
+      "observed": 0.0
+    },
+    {
+      "name": "known_pitch_interval",
+      "passed": true,
+      "observed": {
+        "expected": 701.9550008653874,
+        "observed": 701.0993626353911
+      }
+    },
+    {
+      "name": "known_octave_interval",
+      "passed": true,
+      "observed": 1198.5751597932858
+    },
+    {
+      "name": "rhythm_identity",
+      "passed": true,
+      "observed": 0.0
+    },
+    {
+      "name": "rhythm_gain_invariance",
+      "passed": true,
+      "observed": 0.0
+    },
+    {
+      "name": "rhythm_rate_sensitivity",
+      "passed": true,
+      "observed": 1.002566542540746
+    },
+    {
+      "name": "silence_unavailable_evidence",
+      "passed": true,
+      "observed": {
+        "level_difference_db": null,
+        "boundary_sample_jump": 0.01726920808789465,
+        "dc_difference": 6.957397620984315e-17,
+        "spectral_distance": null,
+        "chroma_distance": null,
+        "pitch_difference_cents": null,
+        "pitch_coverage_A": 1.0,
+        "pitch_coverage_B": 0.0,
+        "rhythm_distance": null
+      }
+    }
+  ],
+  "recording_smoke_tests": [
+    {
+      "id": "phrase-A-41005",
+      "wav_sha256": "3bf1c522cb18a01a86c216375dbb2b85c7b9bb51b0e8f1c5a996a8cec3afe3de",
+      "duration_seconds": 5.88,
+      "head_availability": {
+        "spectral_available": true,
+        "chroma_available": true,
+        "pitch_available": true,
+        "pitch_coverage": 0.9246575342465754,
+        "rhythm_available": true
+      },
+      "tail_availability": {
+        "spectral_available": true,
+        "chroma_available": true,
+        "pitch_available": true,
+        "pitch_coverage": 0.952054794520548,
+        "rhythm_available": true
+      },
+      "source_unchanged": true
+    },
+    {
+      "id": "phrase-A-41004",
+      "wav_sha256": "703e597b416965223d0a903e16eeac9d287673f042ddfef3ad1339a7df896e2d",
+      "duration_seconds": 12.973333333333333,
+      "head_availability": {
+        "spectral_available": true,
+        "chroma_available": true,
+        "pitch_available": true,
+        "pitch_coverage": 0.5342465753424658,
+        "rhythm_available": true
+      },
+      "tail_availability": {
+        "spectral_available": true,
+        "chroma_available": true,
+        "pitch_available": false,
+        "pitch_coverage": 0.00684931506849315,
+        "rhythm_available": true
+      },
+      "source_unchanged": true
+    },
+    {
+      "id": "phrase-B-41004",
+      "wav_sha256": "7d21827d19a3fc3d5a8c59d1b7e81921d5857f1c76bf2985c40a5d6ba82e5fa8",
+      "duration_seconds": 5.346666666666667,
+      "head_availability": {
+        "spectral_available": true,
+        "chroma_available": true,
+        "pitch_available": true,
+        "pitch_coverage": 0.7534246575342466,
+        "rhythm_available": true
+      },
+      "tail_availability": {
+        "spectral_available": true,
+        "chroma_available": true,
+        "pitch_available": true,
+        "pitch_coverage": 0.9931506849315068,
+        "rhythm_available": true
+      },
+      "source_unchanged": true
+    },
+    {
+      "id": "phrase-B-41005",
+      "wav_sha256": "4c0c16a8a52a2b97980ecabba397bfa219753319fe8f12279b04bc0041ecdbd1",
+      "duration_seconds": 7.986666666666666,
+      "head_availability": {
+        "spectral_available": true,
+        "chroma_available": true,
+        "pitch_available": false,
+        "pitch_coverage": 0.2808219178082192,
+        "rhythm_available": true
+      },
+      "tail_availability": {
+        "spectral_available": true,
+        "chroma_available": true,
+        "pitch_available": true,
+        "pitch_coverage": 1.0,
+        "rhythm_available": true
+      },
+      "source_unchanged": true
+    },
+    {
+      "id": "phrase-B-41006",
+      "wav_sha256": "13cca9fcc90c9f9a3c8899477c3e7f4a9a1227bb6976351d113debceda561bed",
+      "duration_seconds": 7.493333333333333,
+      "head_availability": {
+        "spectral_available": true,
+        "chroma_available": true,
+        "pitch_available": true,
+        "pitch_coverage": 0.9315068493150684,
+        "rhythm_available": true
+      },
+      "tail_availability": {
+        "spectral_available": true,
+        "chroma_available": true,
+        "pitch_available": true,
+        "pitch_coverage": 1.0,
+        "rhythm_available": true
+      },
+      "source_unchanged": true
+    },
+    {
+      "id": "phrase-A-41006",
+      "wav_sha256": "6dc116007628a79637add55a77868f2e5576cd3f14102cc7000e27a1151453bf",
+      "duration_seconds": 14.96,
+      "head_availability": {
+        "spectral_available": true,
+        "chroma_available": true,
+        "pitch_available": true,
+        "pitch_coverage": 0.8904109589041096,
+        "rhythm_available": true
+      },
+      "tail_availability": {
+        "spectral_available": true,
+        "chroma_available": true,
+        "pitch_available": true,
+        "pitch_coverage": 1.0,
+        "rhythm_available": true
+      },
+      "source_unchanged": true
+    },
+    {
+      "id": "conditioned-B-41005",
+      "wav_sha256": "66048b7233c93b00a52e654b3bfee275aeed64f202c9883dbe39835ec8d33bba",
+      "duration_seconds": 6.0,
+      "head_availability": {
+        "spectral_available": true,
+        "chroma_available": true,
+        "pitch_available": true,
+        "pitch_coverage": 1.0,
+        "rhythm_available": true
+      },
+      "tail_availability": {
+        "spectral_available": true,
+        "chroma_available": true,
+        "pitch_available": true,
+        "pitch_coverage": 1.0,
+        "rhythm_available": true
+      },
+      "source_unchanged": true
+    },
+    {
+      "id": "conditioned-B-41006",
+      "wav_sha256": "8a9f555ee2c81d83eda98c2594dbcce470ddf1a4fda961687cd2d57a51323601",
+      "duration_seconds": 5.786666666666667,
+      "head_availability": {
+        "spectral_available": true,
+        "chroma_available": true,
+        "pitch_available": true,
+        "pitch_coverage": 0.863013698630137,
+        "rhythm_available": true
+      },
+      "tail_availability": {
+        "spectral_available": true,
+        "chroma_available": true,
+        "pitch_available": true,
+        "pitch_coverage": 0.7054794520547946,
+        "rhythm_available": true
+      },
+      "source_unchanged": true
+    },
+    {
+      "id": "conditioned-B-41004",
+      "wav_sha256": "4ddbd41c30aa9a453bd96f128cbeea4f4b05631810de915f481070a1e41d8e57",
+      "duration_seconds": 14.986666666666666,
+      "head_availability": {
+        "spectral_available": true,
+        "chroma_available": true,
+        "pitch_available": false,
+        "pitch_coverage": 0.0958904109589041,
+        "rhythm_available": true
+      },
+      "tail_availability": {
+        "spectral_available": true,
+        "chroma_available": true,
+        "pitch_available": true,
+        "pitch_coverage": 1.0,
+        "rhythm_available": true
+      },
+      "source_unchanged": true
+    }
+  ],
+  "synthetic_checks_passed": 19,
+  "synthetic_checks_total": 19,
+  "recording_smoke_tests_completed": 9,
+  "all_metrics_qualified": true,
+  "qualified_for_comparative_testing": true,
+  "interpretation": "Synthetic perturbation qualification and frozen-recording feature availability only. A successful execution does not imply all metrics passed. No Bark continuity comparison, voice identity or perceptual quality claim."
+}
