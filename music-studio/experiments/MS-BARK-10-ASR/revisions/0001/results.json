@@ -1,0 +1,3241 @@
+{
+  "experiment": "MS-BARK-10-ASR",
+  "revision": 1,
+  "status": "executed",
+  "new_generations": 0,
+  "recognition_runs": 18,
+  "historical_transcripts_verified": 27,
+  "frozen_recognition_index_sha256": "75d57d17ed74b4ac486b030eb13eba808e41f25ea267d258d3a1144e8b69badb",
+  "conditions": [
+    {
+      "id": "fine-only-B-41006",
+      "seed": 41006,
+      "engine": "qwen",
+      "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "eedaec2b9d489868f55fbfdf941fa547a7c51b612b415ec723dd2d4035ec36da",
+      "raw_result_sha256": "84f5549bc15be4508235565023a8391037b4b98272f96406c1c20145015ff701",
+      "elapsed_seconds": 1.802811851957813,
+      "configuration": "fine-only",
+      "reference_words": 6,
+      "recognized_words": 6,
+      "edit_distance": 0,
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 0,
+      "wer": 0.0,
+      "exact_match": true,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "id": "coarse-fine-B-41006",
+      "seed": 41006,
+      "engine": "qwen",
+      "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "e5195930144a3beabeab483149bed53a3685f8827d8ffb25b914d5f414c3e847",
+      "raw_result_sha256": "773a6c13457349f88f3c178f67982ff841e8dbd16c2778824b94aff3ca01965a",
+      "elapsed_seconds": 1.8929563770070672,
+      "configuration": "coarse-fine",
+      "reference_words": 6,
+      "recognized_words": 6,
+      "edit_distance": 0,
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 0,
+      "wer": 0.0,
+      "exact_match": true,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "id": "coarse-fine-B-41005",
+      "seed": 41005,
+      "engine": "qwen",
+      "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "f63fbe36382cc8b1713b9cbeddfbb5a75c0f161458786f0de37012abedff58a7",
+      "raw_result_sha256": "d6985b1dddca34c72f79ddd3c51b19d3ce03c1d362c7e75fc796eb29154a713c",
+      "elapsed_seconds": 1.8859996590181254,
+      "configuration": "coarse-fine",
+      "reference_words": 6,
+      "recognized_words": 3,
+      "edit_distance": 6,
+      "substitutions": 3,
+      "deletions": 3,
+      "insertions": 0,
+      "wer": 1.0,
+      "exact_match": false,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 1,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "id": "fine-only-B-41004",
+      "seed": 41004,
+      "engine": "qwen",
+      "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "f4442870b190d6c69c08b92a9872d141fbaf1d3eb9476e25400272418b5f9d80",
+      "raw_result_sha256": "627d6b2e3e67486c92b0cbda587183bbe80cb1db6669c2bd0708a7db6f2062b5",
+      "elapsed_seconds": 1.7349921939894557,
+      "configuration": "fine-only",
+      "reference_words": 6,
+      "recognized_words": 5,
+      "edit_distance": 4,
+      "substitutions": 3,
+      "deletions": 1,
+      "insertions": 0,
+      "wer": 0.6666666666666666,
+      "exact_match": false,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "id": "fine-only-B-41005",
+      "seed": 41005,
+      "engine": "qwen",
+      "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "fd71ce8a9b010885d0f2f3099e90a13d993f549ddea7447e104eaa391b864e02",
+      "raw_result_sha256": "f1778b863e6a12ed0371da69f14716e308a4a9263a8ef313b87d1069a510f48a",
+      "elapsed_seconds": 1.8827907129889354,
+      "configuration": "fine-only",
+      "reference_words": 6,
+      "recognized_words": 5,
+      "edit_distance": 2,
+      "substitutions": 1,
+      "deletions": 1,
+      "insertions": 0,
+      "wer": 0.3333333333333333,
+      "exact_match": false,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "id": "coarse-fine-B-41004",
+      "seed": 41004,
+      "engine": "qwen",
+      "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "7742cca941e2b5030cc7e8750640c1d4c132b7b28b79178b67854521e5658912",
+      "raw_result_sha256": "cad03af04806b2e3609992a3379f4a93550a6e71e2c3421285747d6050280cde",
+      "elapsed_seconds": 1.7810868459637277,
+      "configuration": "coarse-fine",
+      "reference_words": 6,
+      "recognized_words": 6,
+      "edit_distance": 2,
+      "substitutions": 2,
+      "deletions": 0,
+      "insertions": 0,
+      "wer": 0.3333333333333333,
+      "exact_match": false,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "id": "fine-only-B-41006",
+      "seed": 41006,
+      "engine": "cohere",
+      "model": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "eedaec2b9d489868f55fbfdf941fa547a7c51b612b415ec723dd2d4035ec36da",
+      "raw_result_sha256": "0b3f1cc6a152cd2fe4bbacbc3396e6c3370f88963db0bce694717ab0c8e19c9f",
+      "elapsed_seconds": 1.7107456189696677,
+      "configuration": "fine-only",
+      "reference_words": 6,
+      "recognized_words": 6,
+      "edit_distance": 0,
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 0,
+      "wer": 0.0,
+      "exact_match": true,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "id": "coarse-fine-B-41006",
+      "seed": 41006,
+      "engine": "cohere",
+      "model": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "e5195930144a3beabeab483149bed53a3685f8827d8ffb25b914d5f414c3e847",
+      "raw_result_sha256": "7a116cd9edc826eab88c1f048ae39a78a51af6b5066daf42cedc6600478ec86a",
+      "elapsed_seconds": 1.7235798109904863,
+      "configuration": "coarse-fine",
+      "reference_words": 6,
+      "recognized_words": 6,
+      "edit_distance": 2,
+      "substitutions": 2,
+      "deletions": 0,
+      "insertions": 0,
+      "wer": 0.3333333333333333,
+      "exact_match": false,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "id": "coarse-fine-B-41005",
+      "seed": 41005,
+      "engine": "cohere",
+      "model": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "f63fbe36382cc8b1713b9cbeddfbb5a75c0f161458786f0de37012abedff58a7",
+      "raw_result_sha256": "e2f0aca9634349a515de64fa0e9c1b3ce68eaadc8318664d04697cd4d1322847",
+      "elapsed_seconds": 1.656055497995112,
+      "configuration": "coarse-fine",
+      "reference_words": 6,
+      "recognized_words": 3,
+      "edit_distance": 6,
+      "substitutions": 3,
+      "deletions": 3,
+      "insertions": 0,
+      "wer": 1.0,
+      "exact_match": false,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 1,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "id": "fine-only-B-41004",
+      "seed": 41004,
+      "engine": "cohere",
+      "model": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "f4442870b190d6c69c08b92a9872d141fbaf1d3eb9476e25400272418b5f9d80",
+      "raw_result_sha256": "8518561c23cd62b6932f49fac30c8cfc1533306ac9747a732a9cd90abab9345e",
+      "elapsed_seconds": 1.7175804100115784,
+      "configuration": "fine-only",
+      "reference_words": 6,
+      "recognized_words": 7,
+      "edit_distance": 3,
+      "substitutions": 2,
+      "deletions": 0,
+      "insertions": 1,
+      "wer": 0.5,
+      "exact_match": false,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 1,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "id": "fine-only-B-41005",
+      "seed": 41005,
+      "engine": "cohere",
+      "model": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "fd71ce8a9b010885d0f2f3099e90a13d993f549ddea7447e104eaa391b864e02",
+      "raw_result_sha256": "a916477863483accbadeae0eb38eb5c7416f57de79a74482707d1e784e12e570",
+      "elapsed_seconds": 1.6528500900021754,
+      "configuration": "fine-only",
+      "reference_words": 6,
+      "recognized_words": 6,
+      "edit_distance": 4,
+      "substitutions": 4,
+      "deletions": 0,
+      "insertions": 0,
+      "wer": 0.6666666666666666,
+      "exact_match": false,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "id": "coarse-fine-B-41004",
+      "seed": 41004,
+      "engine": "cohere",
+      "model": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "7742cca941e2b5030cc7e8750640c1d4c132b7b28b79178b67854521e5658912",
+      "raw_result_sha256": "d0b434ffab9d94b3c6a4197293da76545c44e6240f55476ea0bb13a8b40a9f82",
+      "elapsed_seconds": 1.780743598996196,
+      "configuration": "coarse-fine",
+      "reference_words": 6,
+      "recognized_words": 3,
+      "edit_distance": 4,
+      "substitutions": 1,
+      "deletions": 3,
+      "insertions": 0,
+      "wer": 0.6666666666666666,
+      "exact_match": false,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "id": "fine-only-B-41006",
+      "seed": 41006,
+      "engine": "canary",
+      "model": "handy-computer/canary-qwen-2.5b-gguf/canary-qwen-2.5b-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "eedaec2b9d489868f55fbfdf941fa547a7c51b612b415ec723dd2d4035ec36da",
+      "raw_result_sha256": "cc704b30d0743a3c002b5f2c6a942ce789f7089fdf34e3b1d0087e7de095039c",
+      "elapsed_seconds": 2.629306781978812,
+      "configuration": "fine-only",
+      "reference_words": 6,
+      "recognized_words": 6,
+      "edit_distance": 0,
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 0,
+      "wer": 0.0,
+      "exact_match": true,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "id": "coarse-fine-B-41006",
+      "seed": 41006,
+      "engine": "canary",
+      "model": "handy-computer/canary-qwen-2.5b-gguf/canary-qwen-2.5b-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "e5195930144a3beabeab483149bed53a3685f8827d8ffb25b914d5f414c3e847",
+      "raw_result_sha256": "a466dc49f1c77f83755e395ad27b2eae13fde697ca250ca8fc0067d9e3e2c40d",
+      "elapsed_seconds": 2.5408927620155737,
+      "configuration": "coarse-fine",
+      "reference_words": 6,
+      "recognized_words": 4,
+      "edit_distance": 5,
+      "substitutions": 3,
+      "deletions": 2,
+      "insertions": 0,
+      "wer": 0.8333333333333334,
+      "exact_match": false,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "id": "coarse-fine-B-41005",
+      "seed": 41005,
+      "engine": "canary",
+      "model": "handy-computer/canary-qwen-2.5b-gguf/canary-qwen-2.5b-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "f63fbe36382cc8b1713b9cbeddfbb5a75c0f161458786f0de37012abedff58a7",
+      "raw_result_sha256": "1426a4ab6765fc99f9ff386338dd0b58d05f7d067c9e6e65a65909daaf4b35ed",
+      "elapsed_seconds": 2.7699582900386304,
+      "configuration": "coarse-fine",
+      "reference_words": 6,
+      "recognized_words": 3,
+      "edit_distance": 6,
+      "substitutions": 3,
+      "deletions": 3,
+      "insertions": 0,
+      "wer": 1.0,
+      "exact_match": false,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "id": "fine-only-B-41004",
+      "seed": 41004,
+      "engine": "canary",
+      "model": "handy-computer/canary-qwen-2.5b-gguf/canary-qwen-2.5b-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "f4442870b190d6c69c08b92a9872d141fbaf1d3eb9476e25400272418b5f9d80",
+      "raw_result_sha256": "56fdd5c69e82852f41e2aaa00b7bd986c9fde83d55aaf39e90336b984548be39",
+      "elapsed_seconds": 2.282861632993445,
+      "configuration": "fine-only",
+      "reference_words": 6,
+      "recognized_words": 4,
+      "edit_distance": 4,
+      "substitutions": 2,
+      "deletions": 2,
+      "insertions": 0,
+      "wer": 0.6666666666666666,
+      "exact_match": false,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "id": "fine-only-B-41005",
+      "seed": 41005,
+      "engine": "canary",
+      "model": "handy-computer/canary-qwen-2.5b-gguf/canary-qwen-2.5b-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "fd71ce8a9b010885d0f2f3099e90a13d993f549ddea7447e104eaa391b864e02",
+      "raw_result_sha256": "e518da50b880f868f2538c77b32e46a1c270fb867edab37146f3dd7d025d19e1",
+      "elapsed_seconds": 2.5810586489969864,
+      "configuration": "fine-only",
+      "reference_words": 6,
+      "recognized_words": 5,
+      "edit_distance": 4,
+      "substitutions": 3,
+      "deletions": 1,
+      "insertions": 0,
+      "wer": 0.6666666666666666,
+      "exact_match": false,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    },
+    {
+      "id": "coarse-fine-B-41004",
+      "seed": 41004,
+      "engine": "canary",
+      "model": "handy-computer/canary-qwen-2.5b-gguf/canary-qwen-2.5b-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "7742cca941e2b5030cc7e8750640c1d4c132b7b28b79178b67854521e5658912",
+      "raw_result_sha256": "851fc4fa080e5c45637eb32b3c6473d89c387138e0f4f1cf39ced99c367f0c9c",
+      "elapsed_seconds": 2.203858417982701,
+      "configuration": "coarse-fine",
+      "reference_words": 6,
+      "recognized_words": 5,
+      "edit_distance": 3,
+      "substitutions": 2,
+      "deletions": 1,
+      "insertions": 0,
+      "wer": 0.5,
+      "exact_match": false,
+      "empty_transcript": false,
+      "carryover": {
+        "a_specific_word_occurrences": 0,
+        "a_specific_bigram_occurrences": 0,
+        "complete_a_phrase_present": false
+      }
+    }
+  ],
+  "conversion_diagnostics": [
+    {
+      "id": "fine-only-B-41006",
+      "native_wav_sha256": "426d914dfb07ee5c3df2624e1475ca5055377d58ada7b31bdb6b1d4bd9786709",
+      "native_peak_absolute": 0.7728667259216309,
+      "native_full_scale_samples": 0,
+      "derived_audio_sha256": "eedaec2b9d489868f55fbfdf941fa547a7c51b612b415ec723dd2d4035ec36da",
+      "derived_samples": 119894,
+      "pcm16_positive_limit_samples": 0,
+      "pcm16_negative_limit_samples": 0,
+      "pcm16_minimum": -24047,
+      "pcm16_maximum": 22571,
+      "normalization_applied": false
+    },
+    {
+      "id": "coarse-fine-B-41006",
+      "native_wav_sha256": "4ba2cf924784ad588ca24c36ec87b6ce37bb098c4243da61f8c7a89d03d040dd",
+      "native_peak_absolute": 0.6269439458847046,
+      "native_full_scale_samples": 0,
+      "derived_audio_sha256": "e5195930144a3beabeab483149bed53a3685f8827d8ffb25b914d5f414c3e847",
+      "derived_samples": 119894,
+      "pcm16_positive_limit_samples": 0,
+      "pcm16_negative_limit_samples": 0,
+      "pcm16_minimum": -16778,
+      "pcm16_maximum": 20521,
+      "normalization_applied": false
+    },
+    {
+      "id": "coarse-fine-B-41005",
+      "native_wav_sha256": "129eaa8b089cb116345dcd18bdd5e2232dded0d34c746c1d73fe75ed27504f9d",
+      "native_peak_absolute": 1.071631669998169,
+      "native_full_scale_samples": 7,
+      "derived_audio_sha256": "f63fbe36382cc8b1713b9cbeddfbb5a75c0f161458786f0de37012abedff58a7",
+      "derived_samples": 127787,
+      "pcm16_positive_limit_samples": 1,
+      "pcm16_negative_limit_samples": 5,
+      "pcm16_minimum": -32768,
+      "pcm16_maximum": 32767,
+      "normalization_applied": false
+    },
+    {
+      "id": "fine-only-B-41004",
+      "native_wav_sha256": "1bd122d8c2f16d2bc41ebfbfc17c6b793154008ec90866e1c46b0cdacc760604",
+      "native_peak_absolute": 0.6282325387001038,
+      "native_full_scale_samples": 0,
+      "derived_audio_sha256": "f4442870b190d6c69c08b92a9872d141fbaf1d3eb9476e25400272418b5f9d80",
+      "derived_samples": 85547,
+      "pcm16_positive_limit_samples": 0,
+      "pcm16_negative_limit_samples": 0,
+      "pcm16_minimum": -18024,
+      "pcm16_maximum": 20100,
+      "normalization_applied": false
+    },
+    {
+      "id": "fine-only-B-41005",
+      "native_wav_sha256": "a83bb89ca11d3cb4d603bf32450499f25585725f3105166c240fc56a15dddcec",
+      "native_peak_absolute": 0.9243099689483643,
+      "native_full_scale_samples": 0,
+      "derived_audio_sha256": "fd71ce8a9b010885d0f2f3099e90a13d993f549ddea7447e104eaa391b864e02",
+      "derived_samples": 127787,
+      "pcm16_positive_limit_samples": 0,
+      "pcm16_negative_limit_samples": 0,
+      "pcm16_minimum": -29914,
+      "pcm16_maximum": 30213,
+      "normalization_applied": false
+    },
+    {
+      "id": "coarse-fine-B-41004",
+      "native_wav_sha256": "b30404691ae2b57960dcbc4fa2a051556a0604e2be27cc582d8b38db54ff6349",
+      "native_peak_absolute": 0.2681831419467926,
+      "native_full_scale_samples": 0,
+      "derived_audio_sha256": "7742cca941e2b5030cc7e8750640c1d4c132b7b28b79178b67854521e5658912",
+      "derived_samples": 85547,
+      "pcm16_positive_limit_samples": 0,
+      "pcm16_negative_limit_samples": 0,
+      "pcm16_minimum": -7498,
+      "pcm16_maximum": 8793,
+      "normalization_applied": false
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "configuration": "fine-only",
+      "seed": 41006,
+      "engine": "qwen",
+      "independent_B": {
+        "reference_words": 6,
+        "recognized_words": 6,
+        "edit_distance": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.0,
+        "exact_match": true
+      },
+      "full_history_B": {
+        "reference_words": 6,
+        "recognized_words": 7,
+        "edit_distance": 1,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 1,
+        "wer": 0.16666666666666666,
+        "exact_match": false
+      },
+      "selective_B": {
+        "reference_words": 6,
+        "recognized_words": 6,
+        "edit_distance": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.0,
+        "exact_match": true
+      },
+      "difference_vs_independent": 0,
+      "difference_vs_full_history": -1,
+      "combined_line": {
+        "independent": {
+          "reference_words": 13,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "edit_distance": 0,
+          "wer": 0.0
+        },
+        "full_history": {
+          "reference_words": 13,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 1,
+          "edit_distance": 1,
+          "wer": 0.07692307692307693
+        },
+        "selective": {
+          "reference_words": 13,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "edit_distance": 0,
+          "wer": 0.0
+        }
+      },
+      "concatenated_line": {
+        "independent": {
+          "reference_words": 13,
+          "recognized_words": 13,
+          "edit_distance": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        "full_history": {
+          "reference_words": 13,
+          "recognized_words": 14,
+          "edit_distance": 1,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.07692307692307693
+        },
+        "selective": {
+          "reference_words": 13,
+          "recognized_words": 13,
+          "edit_distance": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        }
+      },
+      "carryover": {
+        "independent": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "full_history": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "selective": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        }
+      }
+    },
+    {
+      "configuration": "coarse-fine",
+      "seed": 41006,
+      "engine": "qwen",
+      "independent_B": {
+        "reference_words": 6,
+        "recognized_words": 6,
+        "edit_distance": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.0,
+        "exact_match": true
+      },
+      "full_history_B": {
+        "reference_words": 6,
+        "recognized_words": 7,
+        "edit_distance": 1,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 1,
+        "wer": 0.16666666666666666,
+        "exact_match": false
+      },
+      "selective_B": {
+        "reference_words": 6,
+        "recognized_words": 6,
+        "edit_distance": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.0,
+        "exact_match": true
+      },
+      "difference_vs_independent": 0,
+      "difference_vs_full_history": -1,
+      "combined_line": {
+        "independent": {
+          "reference_words": 13,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "edit_distance": 0,
+          "wer": 0.0
+        },
+        "full_history": {
+          "reference_words": 13,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 1,
+          "edit_distance": 1,
+          "wer": 0.07692307692307693
+        },
+        "selective": {
+          "reference_words": 13,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "edit_distance": 0,
+          "wer": 0.0
+        }
+      },
+      "concatenated_line": {
+        "independent": {
+          "reference_words": 13,
+          "recognized_words": 13,
+          "edit_distance": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        "full_history": {
+          "reference_words": 13,
+          "recognized_words": 14,
+          "edit_distance": 1,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.07692307692307693
+        },
+        "selective": {
+          "reference_words": 13,
+          "recognized_words": 13,
+          "edit_distance": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        }
+      },
+      "carryover": {
+        "independent": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "full_history": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "selective": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        }
+      }
+    },
+    {
+      "configuration": "coarse-fine",
+      "seed": 41005,
+      "engine": "qwen",
+      "independent_B": {
+        "reference_words": 6,
+        "recognized_words": 5,
+        "edit_distance": 1,
+        "substitutions": 0,
+        "deletions": 1,
+        "insertions": 0,
+        "wer": 0.16666666666666666,
+        "exact_match": false
+      },
+      "full_history_B": {
+        "reference_words": 6,
+        "recognized_words": 8,
+        "edit_distance": 6,
+        "substitutions": 4,
+        "deletions": 0,
+        "insertions": 2,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "selective_B": {
+        "reference_words": 6,
+        "recognized_words": 3,
+        "edit_distance": 6,
+        "substitutions": 3,
+        "deletions": 3,
+        "insertions": 0,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "difference_vs_independent": 5,
+      "difference_vs_full_history": 0,
+      "combined_line": {
+        "independent": {
+          "reference_words": 13,
+          "substitutions": 0,
+          "deletions": 1,
+          "insertions": 0,
+          "edit_distance": 1,
+          "wer": 0.07692307692307693
+        },
+        "full_history": {
+          "reference_words": 13,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 2,
+          "edit_distance": 6,
+          "wer": 0.46153846153846156
+        },
+        "selective": {
+          "reference_words": 13,
+          "substitutions": 3,
+          "deletions": 3,
+          "insertions": 0,
+          "edit_distance": 6,
+          "wer": 0.46153846153846156
+        }
+      },
+      "concatenated_line": {
+        "independent": {
+          "reference_words": 13,
+          "recognized_words": 12,
+          "edit_distance": 1,
+          "substitutions": 0,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.07692307692307693
+        },
+        "full_history": {
+          "reference_words": 13,
+          "recognized_words": 15,
+          "edit_distance": 6,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.46153846153846156
+        },
+        "selective": {
+          "reference_words": 13,
+          "recognized_words": 10,
+          "edit_distance": 6,
+          "substitutions": 3,
+          "deletions": 3,
+          "insertions": 0,
+          "wer": 0.46153846153846156
+        }
+      },
+      "carryover": {
+        "independent": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "full_history": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "selective": {
+          "a_specific_word_occurrences": 1,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        }
+      }
+    },
+    {
+      "configuration": "fine-only",
+      "seed": 41004,
+      "engine": "qwen",
+      "independent_B": {
+        "reference_words": 6,
+        "recognized_words": 5,
+        "edit_distance": 4,
+        "substitutions": 3,
+        "deletions": 1,
+        "insertions": 0,
+        "wer": 0.6666666666666666,
+        "exact_match": false
+      },
+      "full_history_B": {
+        "reference_words": 6,
+        "recognized_words": 5,
+        "edit_distance": 4,
+        "substitutions": 3,
+        "deletions": 1,
+        "insertions": 0,
+        "wer": 0.6666666666666666,
+        "exact_match": false
+      },
+      "selective_B": {
+        "reference_words": 6,
+        "recognized_words": 5,
+        "edit_distance": 4,
+        "substitutions": 3,
+        "deletions": 1,
+        "insertions": 0,
+        "wer": 0.6666666666666666,
+        "exact_match": false
+      },
+      "difference_vs_independent": 0,
+      "difference_vs_full_history": 0,
+      "combined_line": {
+        "independent": {
+          "reference_words": 13,
+          "substitutions": 6,
+          "deletions": 4,
+          "insertions": 0,
+          "edit_distance": 10,
+          "wer": 0.7692307692307693
+        },
+        "full_history": {
+          "reference_words": 13,
+          "substitutions": 6,
+          "deletions": 4,
+          "insertions": 0,
+          "edit_distance": 10,
+          "wer": 0.7692307692307693
+        },
+        "selective": {
+          "reference_words": 13,
+          "substitutions": 6,
+          "deletions": 4,
+          "insertions": 0,
+          "edit_distance": 10,
+          "wer": 0.7692307692307693
+        }
+      },
+      "concatenated_line": {
+        "independent": {
+          "reference_words": 13,
+          "recognized_words": 9,
+          "edit_distance": 10,
+          "substitutions": 6,
+          "deletions": 4,
+          "insertions": 0,
+          "wer": 0.7692307692307693
+        },
+        "full_history": {
+          "reference_words": 13,
+          "recognized_words": 9,
+          "edit_distance": 10,
+          "substitutions": 6,
+          "deletions": 4,
+          "insertions": 0,
+          "wer": 0.7692307692307693
+        },
+        "selective": {
+          "reference_words": 13,
+          "recognized_words": 9,
+          "edit_distance": 10,
+          "substitutions": 6,
+          "deletions": 4,
+          "insertions": 0,
+          "wer": 0.7692307692307693
+        }
+      },
+      "carryover": {
+        "independent": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "full_history": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "selective": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        }
+      }
+    },
+    {
+      "configuration": "fine-only",
+      "seed": 41005,
+      "engine": "qwen",
+      "independent_B": {
+        "reference_words": 6,
+        "recognized_words": 5,
+        "edit_distance": 1,
+        "substitutions": 0,
+        "deletions": 1,
+        "insertions": 0,
+        "wer": 0.16666666666666666,
+        "exact_match": false
+      },
+      "full_history_B": {
+        "reference_words": 6,
+        "recognized_words": 8,
+        "edit_distance": 6,
+        "substitutions": 4,
+        "deletions": 0,
+        "insertions": 2,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "selective_B": {
+        "reference_words": 6,
+        "recognized_words": 5,
+        "edit_distance": 2,
+        "substitutions": 1,
+        "deletions": 1,
+        "insertions": 0,
+        "wer": 0.3333333333333333,
+        "exact_match": false
+      },
+      "difference_vs_independent": 1,
+      "difference_vs_full_history": -4,
+      "combined_line": {
+        "independent": {
+          "reference_words": 13,
+          "substitutions": 0,
+          "deletions": 1,
+          "insertions": 0,
+          "edit_distance": 1,
+          "wer": 0.07692307692307693
+        },
+        "full_history": {
+          "reference_words": 13,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 2,
+          "edit_distance": 6,
+          "wer": 0.46153846153846156
+        },
+        "selective": {
+          "reference_words": 13,
+          "substitutions": 1,
+          "deletions": 1,
+          "insertions": 0,
+          "edit_distance": 2,
+          "wer": 0.15384615384615385
+        }
+      },
+      "concatenated_line": {
+        "independent": {
+          "reference_words": 13,
+          "recognized_words": 12,
+          "edit_distance": 1,
+          "substitutions": 0,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.07692307692307693
+        },
+        "full_history": {
+          "reference_words": 13,
+          "recognized_words": 15,
+          "edit_distance": 6,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.46153846153846156
+        },
+        "selective": {
+          "reference_words": 13,
+          "recognized_words": 12,
+          "edit_distance": 2,
+          "substitutions": 1,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.15384615384615385
+        }
+      },
+      "carryover": {
+        "independent": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "full_history": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "selective": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        }
+      }
+    },
+    {
+      "configuration": "coarse-fine",
+      "seed": 41004,
+      "engine": "qwen",
+      "independent_B": {
+        "reference_words": 6,
+        "recognized_words": 5,
+        "edit_distance": 4,
+        "substitutions": 3,
+        "deletions": 1,
+        "insertions": 0,
+        "wer": 0.6666666666666666,
+        "exact_match": false
+      },
+      "full_history_B": {
+        "reference_words": 6,
+        "recognized_words": 5,
+        "edit_distance": 4,
+        "substitutions": 3,
+        "deletions": 1,
+        "insertions": 0,
+        "wer": 0.6666666666666666,
+        "exact_match": false
+      },
+      "selective_B": {
+        "reference_words": 6,
+        "recognized_words": 6,
+        "edit_distance": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.3333333333333333,
+        "exact_match": false
+      },
+      "difference_vs_independent": -2,
+      "difference_vs_full_history": -2,
+      "combined_line": {
+        "independent": {
+          "reference_words": 13,
+          "substitutions": 6,
+          "deletions": 4,
+          "insertions": 0,
+          "edit_distance": 10,
+          "wer": 0.7692307692307693
+        },
+        "full_history": {
+          "reference_words": 13,
+          "substitutions": 6,
+          "deletions": 4,
+          "insertions": 0,
+          "edit_distance": 10,
+          "wer": 0.7692307692307693
+        },
+        "selective": {
+          "reference_words": 13,
+          "substitutions": 5,
+          "deletions": 3,
+          "insertions": 0,
+          "edit_distance": 8,
+          "wer": 0.6153846153846154
+        }
+      },
+      "concatenated_line": {
+        "independent": {
+          "reference_words": 13,
+          "recognized_words": 9,
+          "edit_distance": 10,
+          "substitutions": 6,
+          "deletions": 4,
+          "insertions": 0,
+          "wer": 0.7692307692307693
+        },
+        "full_history": {
+          "reference_words": 13,
+          "recognized_words": 9,
+          "edit_distance": 10,
+          "substitutions": 6,
+          "deletions": 4,
+          "insertions": 0,
+          "wer": 0.7692307692307693
+        },
+        "selective": {
+          "reference_words": 13,
+          "recognized_words": 10,
+          "edit_distance": 8,
+          "substitutions": 5,
+          "deletions": 3,
+          "insertions": 0,
+          "wer": 0.6153846153846154
+        }
+      },
+      "carryover": {
+        "independent": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "full_history": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "selective": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        }
+      }
+    },
+    {
+      "configuration": "fine-only",
+      "seed": 41006,
+      "engine": "cohere",
+      "independent_B": {
+        "reference_words": 6,
+        "recognized_words": 6,
+        "edit_distance": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.0,
+        "exact_match": true
+      },
+      "full_history_B": {
+        "reference_words": 6,
+        "recognized_words": 6,
+        "edit_distance": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.0,
+        "exact_match": true
+      },
+      "selective_B": {
+        "reference_words": 6,
+        "recognized_words": 6,
+        "edit_distance": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.0,
+        "exact_match": true
+      },
+      "difference_vs_independent": 0,
+      "difference_vs_full_history": 0,
+      "combined_line": {
+        "independent": {
+          "reference_words": 13,
+          "substitutions": 2,
+          "deletions": 1,
+          "insertions": 0,
+          "edit_distance": 3,
+          "wer": 0.23076923076923078
+        },
+        "full_history": {
+          "reference_words": 13,
+          "substitutions": 2,
+          "deletions": 1,
+          "insertions": 0,
+          "edit_distance": 3,
+          "wer": 0.23076923076923078
+        },
+        "selective": {
+          "reference_words": 13,
+          "substitutions": 2,
+          "deletions": 1,
+          "insertions": 0,
+          "edit_distance": 3,
+          "wer": 0.23076923076923078
+        }
+      },
+      "concatenated_line": {
+        "independent": {
+          "reference_words": 13,
+          "recognized_words": 12,
+          "edit_distance": 3,
+          "substitutions": 2,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.23076923076923078
+        },
+        "full_history": {
+          "reference_words": 13,
+          "recognized_words": 12,
+          "edit_distance": 3,
+          "substitutions": 2,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.23076923076923078
+        },
+        "selective": {
+          "reference_words": 13,
+          "recognized_words": 12,
+          "edit_distance": 3,
+          "substitutions": 2,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.23076923076923078
+        }
+      },
+      "carryover": {
+        "independent": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "full_history": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "selective": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        }
+      }
+    },
+    {
+      "configuration": "coarse-fine",
+      "seed": 41006,
+      "engine": "cohere",
+      "independent_B": {
+        "reference_words": 6,
+        "recognized_words": 6,
+        "edit_distance": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.0,
+        "exact_match": true
+      },
+      "full_history_B": {
+        "reference_words": 6,
+        "recognized_words": 6,
+        "edit_distance": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.0,
+        "exact_match": true
+      },
+      "selective_B": {
+        "reference_words": 6,
+        "recognized_words": 6,
+        "edit_distance": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.3333333333333333,
+        "exact_match": false
+      },
+      "difference_vs_independent": 2,
+      "difference_vs_full_history": 2,
+      "combined_line": {
+        "independent": {
+          "reference_words": 13,
+          "substitutions": 2,
+          "deletions": 1,
+          "insertions": 0,
+          "edit_distance": 3,
+          "wer": 0.23076923076923078
+        },
+        "full_history": {
+          "reference_words": 13,
+          "substitutions": 2,
+          "deletions": 1,
+          "insertions": 0,
+          "edit_distance": 3,
+          "wer": 0.23076923076923078
+        },
+        "selective": {
+          "reference_words": 13,
+          "substitutions": 4,
+          "deletions": 1,
+          "insertions": 0,
+          "edit_distance": 5,
+          "wer": 0.38461538461538464
+        }
+      },
+      "concatenated_line": {
+        "independent": {
+          "reference_words": 13,
+          "recognized_words": 12,
+          "edit_distance": 3,
+          "substitutions": 2,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.23076923076923078
+        },
+        "full_history": {
+          "reference_words": 13,
+          "recognized_words": 12,
+          "edit_distance": 3,
+          "substitutions": 2,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.23076923076923078
+        },
+        "selective": {
+          "reference_words": 13,
+          "recognized_words": 12,
+          "edit_distance": 5,
+          "substitutions": 4,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.38461538461538464
+        }
+      },
+      "carryover": {
+        "independent": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "full_history": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "selective": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        }
+      }
+    },
+    {
+      "configuration": "coarse-fine",
+      "seed": 41005,
+      "engine": "cohere",
+      "independent_B": {
+        "reference_words": 6,
+        "recognized_words": 6,
+        "edit_distance": 3,
+        "substitutions": 1,
+        "deletions": 1,
+        "insertions": 1,
+        "wer": 0.5,
+        "exact_match": false
+      },
+      "full_history_B": {
+        "reference_words": 6,
+        "recognized_words": 8,
+        "edit_distance": 7,
+        "substitutions": 5,
+        "deletions": 0,
+        "insertions": 2,
+        "wer": 1.1666666666666667,
+        "exact_match": false
+      },
+      "selective_B": {
+        "reference_words": 6,
+        "recognized_words": 3,
+        "edit_distance": 6,
+        "substitutions": 3,
+        "deletions": 3,
+        "insertions": 0,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "difference_vs_independent": 3,
+      "difference_vs_full_history": -1,
+      "combined_line": {
+        "independent": {
+          "reference_words": 13,
+          "substitutions": 2,
+          "deletions": 1,
+          "insertions": 1,
+          "edit_distance": 4,
+          "wer": 0.3076923076923077
+        },
+        "full_history": {
+          "reference_words": 13,
+          "substitutions": 6,
+          "deletions": 0,
+          "insertions": 2,
+          "edit_distance": 8,
+          "wer": 0.6153846153846154
+        },
+        "selective": {
+          "reference_words": 13,
+          "substitutions": 4,
+          "deletions": 3,
+          "insertions": 0,
+          "edit_distance": 7,
+          "wer": 0.5384615384615384
+        }
+      },
+      "concatenated_line": {
+        "independent": {
+          "reference_words": 13,
+          "recognized_words": 13,
+          "edit_distance": 4,
+          "substitutions": 2,
+          "deletions": 1,
+          "insertions": 1,
+          "wer": 0.3076923076923077
+        },
+        "full_history": {
+          "reference_words": 13,
+          "recognized_words": 15,
+          "edit_distance": 8,
+          "substitutions": 6,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.6153846153846154
+        },
+        "selective": {
+          "reference_words": 13,
+          "recognized_words": 10,
+          "edit_distance": 7,
+          "substitutions": 4,
+          "deletions": 3,
+          "insertions": 0,
+          "wer": 0.5384615384615384
+        }
+      },
+      "carryover": {
+        "independent": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "full_history": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "selective": {
+          "a_specific_word_occurrences": 1,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        }
+      }
+    },
+    {
+      "configuration": "fine-only",
+      "seed": 41004,
+      "engine": "cohere",
+      "independent_B": {
+        "reference_words": 6,
+        "recognized_words": 6,
+        "edit_distance": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.16666666666666666,
+        "exact_match": false
+      },
+      "full_history_B": {
+        "reference_words": 6,
+        "recognized_words": 3,
+        "edit_distance": 4,
+        "substitutions": 1,
+        "deletions": 3,
+        "insertions": 0,
+        "wer": 0.6666666666666666,
+        "exact_match": false
+      },
+      "selective_B": {
+        "reference_words": 6,
+        "recognized_words": 7,
+        "edit_distance": 3,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 1,
+        "wer": 0.5,
+        "exact_match": false
+      },
+      "difference_vs_independent": 2,
+      "difference_vs_full_history": -1,
+      "combined_line": {
+        "independent": {
+          "reference_words": 13,
+          "substitutions": 4,
+          "deletions": 4,
+          "insertions": 0,
+          "edit_distance": 8,
+          "wer": 0.6153846153846154
+        },
+        "full_history": {
+          "reference_words": 13,
+          "substitutions": 4,
+          "deletions": 7,
+          "insertions": 0,
+          "edit_distance": 11,
+          "wer": 0.8461538461538461
+        },
+        "selective": {
+          "reference_words": 13,
+          "substitutions": 5,
+          "deletions": 4,
+          "insertions": 1,
+          "edit_distance": 10,
+          "wer": 0.7692307692307693
+        }
+      },
+      "concatenated_line": {
+        "independent": {
+          "reference_words": 13,
+          "recognized_words": 9,
+          "edit_distance": 8,
+          "substitutions": 4,
+          "deletions": 4,
+          "insertions": 0,
+          "wer": 0.6153846153846154
+        },
+        "full_history": {
+          "reference_words": 13,
+          "recognized_words": 6,
+          "edit_distance": 11,
+          "substitutions": 4,
+          "deletions": 7,
+          "insertions": 0,
+          "wer": 0.8461538461538461
+        },
+        "selective": {
+          "reference_words": 13,
+          "recognized_words": 10,
+          "edit_distance": 9,
+          "substitutions": 6,
+          "deletions": 3,
+          "insertions": 0,
+          "wer": 0.6923076923076923
+        }
+      },
+      "carryover": {
+        "independent": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "full_history": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "selective": {
+          "a_specific_word_occurrences": 1,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        }
+      }
+    },
+    {
+      "configuration": "fine-only",
+      "seed": 41005,
+      "engine": "cohere",
+      "independent_B": {
+        "reference_words": 6,
+        "recognized_words": 6,
+        "edit_distance": 3,
+        "substitutions": 1,
+        "deletions": 1,
+        "insertions": 1,
+        "wer": 0.5,
+        "exact_match": false
+      },
+      "full_history_B": {
+        "reference_words": 6,
+        "recognized_words": 8,
+        "edit_distance": 7,
+        "substitutions": 5,
+        "deletions": 0,
+        "insertions": 2,
+        "wer": 1.1666666666666667,
+        "exact_match": false
+      },
+      "selective_B": {
+        "reference_words": 6,
+        "recognized_words": 6,
+        "edit_distance": 4,
+        "substitutions": 4,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.6666666666666666,
+        "exact_match": false
+      },
+      "difference_vs_independent": 1,
+      "difference_vs_full_history": -3,
+      "combined_line": {
+        "independent": {
+          "reference_words": 13,
+          "substitutions": 2,
+          "deletions": 1,
+          "insertions": 1,
+          "edit_distance": 4,
+          "wer": 0.3076923076923077
+        },
+        "full_history": {
+          "reference_words": 13,
+          "substitutions": 6,
+          "deletions": 0,
+          "insertions": 2,
+          "edit_distance": 8,
+          "wer": 0.6153846153846154
+        },
+        "selective": {
+          "reference_words": 13,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 0,
+          "edit_distance": 5,
+          "wer": 0.38461538461538464
+        }
+      },
+      "concatenated_line": {
+        "independent": {
+          "reference_words": 13,
+          "recognized_words": 13,
+          "edit_distance": 4,
+          "substitutions": 2,
+          "deletions": 1,
+          "insertions": 1,
+          "wer": 0.3076923076923077
+        },
+        "full_history": {
+          "reference_words": 13,
+          "recognized_words": 15,
+          "edit_distance": 8,
+          "substitutions": 6,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.6153846153846154
+        },
+        "selective": {
+          "reference_words": 13,
+          "recognized_words": 13,
+          "edit_distance": 5,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.38461538461538464
+        }
+      },
+      "carryover": {
+        "independent": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "full_history": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "selective": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        }
+      }
+    },
+    {
+      "configuration": "coarse-fine",
+      "seed": 41004,
+      "engine": "cohere",
+      "independent_B": {
+        "reference_words": 6,
+        "recognized_words": 6,
+        "edit_distance": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.16666666666666666,
+        "exact_match": false
+      },
+      "full_history_B": {
+        "reference_words": 6,
+        "recognized_words": 3,
+        "edit_distance": 4,
+        "substitutions": 1,
+        "deletions": 3,
+        "insertions": 0,
+        "wer": 0.6666666666666666,
+        "exact_match": false
+      },
+      "selective_B": {
+        "reference_words": 6,
+        "recognized_words": 3,
+        "edit_distance": 4,
+        "substitutions": 1,
+        "deletions": 3,
+        "insertions": 0,
+        "wer": 0.6666666666666666,
+        "exact_match": false
+      },
+      "difference_vs_independent": 3,
+      "difference_vs_full_history": 0,
+      "combined_line": {
+        "independent": {
+          "reference_words": 13,
+          "substitutions": 4,
+          "deletions": 4,
+          "insertions": 0,
+          "edit_distance": 8,
+          "wer": 0.6153846153846154
+        },
+        "full_history": {
+          "reference_words": 13,
+          "substitutions": 4,
+          "deletions": 7,
+          "insertions": 0,
+          "edit_distance": 11,
+          "wer": 0.8461538461538461
+        },
+        "selective": {
+          "reference_words": 13,
+          "substitutions": 4,
+          "deletions": 7,
+          "insertions": 0,
+          "edit_distance": 11,
+          "wer": 0.8461538461538461
+        }
+      },
+      "concatenated_line": {
+        "independent": {
+          "reference_words": 13,
+          "recognized_words": 9,
+          "edit_distance": 8,
+          "substitutions": 4,
+          "deletions": 4,
+          "insertions": 0,
+          "wer": 0.6153846153846154
+        },
+        "full_history": {
+          "reference_words": 13,
+          "recognized_words": 6,
+          "edit_distance": 11,
+          "substitutions": 4,
+          "deletions": 7,
+          "insertions": 0,
+          "wer": 0.8461538461538461
+        },
+        "selective": {
+          "reference_words": 13,
+          "recognized_words": 6,
+          "edit_distance": 11,
+          "substitutions": 4,
+          "deletions": 7,
+          "insertions": 0,
+          "wer": 0.8461538461538461
+        }
+      },
+      "carryover": {
+        "independent": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "full_history": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "selective": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        }
+      }
+    },
+    {
+      "configuration": "fine-only",
+      "seed": 41006,
+      "engine": "canary",
+      "independent_B": {
+        "reference_words": 6,
+        "recognized_words": 6,
+        "edit_distance": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.0,
+        "exact_match": true
+      },
+      "full_history_B": {
+        "reference_words": 6,
+        "recognized_words": 6,
+        "edit_distance": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.0,
+        "exact_match": true
+      },
+      "selective_B": {
+        "reference_words": 6,
+        "recognized_words": 6,
+        "edit_distance": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.0,
+        "exact_match": true
+      },
+      "difference_vs_independent": 0,
+      "difference_vs_full_history": 0,
+      "combined_line": {
+        "independent": {
+          "reference_words": 13,
+          "substitutions": 1,
+          "deletions": 2,
+          "insertions": 0,
+          "edit_distance": 3,
+          "wer": 0.23076923076923078
+        },
+        "full_history": {
+          "reference_words": 13,
+          "substitutions": 1,
+          "deletions": 2,
+          "insertions": 0,
+          "edit_distance": 3,
+          "wer": 0.23076923076923078
+        },
+        "selective": {
+          "reference_words": 13,
+          "substitutions": 1,
+          "deletions": 2,
+          "insertions": 0,
+          "edit_distance": 3,
+          "wer": 0.23076923076923078
+        }
+      },
+      "concatenated_line": {
+        "independent": {
+          "reference_words": 13,
+          "recognized_words": 11,
+          "edit_distance": 3,
+          "substitutions": 1,
+          "deletions": 2,
+          "insertions": 0,
+          "wer": 0.23076923076923078
+        },
+        "full_history": {
+          "reference_words": 13,
+          "recognized_words": 11,
+          "edit_distance": 3,
+          "substitutions": 1,
+          "deletions": 2,
+          "insertions": 0,
+          "wer": 0.23076923076923078
+        },
+        "selective": {
+          "reference_words": 13,
+          "recognized_words": 11,
+          "edit_distance": 3,
+          "substitutions": 1,
+          "deletions": 2,
+          "insertions": 0,
+          "wer": 0.23076923076923078
+        }
+      },
+      "carryover": {
+        "independent": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "full_history": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "selective": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        }
+      }
+    },
+    {
+      "configuration": "coarse-fine",
+      "seed": 41006,
+      "engine": "canary",
+      "independent_B": {
+        "reference_words": 6,
+        "recognized_words": 6,
+        "edit_distance": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.0,
+        "exact_match": true
+      },
+      "full_history_B": {
+        "reference_words": 6,
+        "recognized_words": 6,
+        "edit_distance": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.0,
+        "exact_match": true
+      },
+      "selective_B": {
+        "reference_words": 6,
+        "recognized_words": 4,
+        "edit_distance": 5,
+        "substitutions": 3,
+        "deletions": 2,
+        "insertions": 0,
+        "wer": 0.8333333333333334,
+        "exact_match": false
+      },
+      "difference_vs_independent": 5,
+      "difference_vs_full_history": 5,
+      "combined_line": {
+        "independent": {
+          "reference_words": 13,
+          "substitutions": 1,
+          "deletions": 2,
+          "insertions": 0,
+          "edit_distance": 3,
+          "wer": 0.23076923076923078
+        },
+        "full_history": {
+          "reference_words": 13,
+          "substitutions": 1,
+          "deletions": 2,
+          "insertions": 0,
+          "edit_distance": 3,
+          "wer": 0.23076923076923078
+        },
+        "selective": {
+          "reference_words": 13,
+          "substitutions": 4,
+          "deletions": 4,
+          "insertions": 0,
+          "edit_distance": 8,
+          "wer": 0.6153846153846154
+        }
+      },
+      "concatenated_line": {
+        "independent": {
+          "reference_words": 13,
+          "recognized_words": 11,
+          "edit_distance": 3,
+          "substitutions": 1,
+          "deletions": 2,
+          "insertions": 0,
+          "wer": 0.23076923076923078
+        },
+        "full_history": {
+          "reference_words": 13,
+          "recognized_words": 11,
+          "edit_distance": 3,
+          "substitutions": 1,
+          "deletions": 2,
+          "insertions": 0,
+          "wer": 0.23076923076923078
+        },
+        "selective": {
+          "reference_words": 13,
+          "recognized_words": 9,
+          "edit_distance": 8,
+          "substitutions": 4,
+          "deletions": 4,
+          "insertions": 0,
+          "wer": 0.6153846153846154
+        }
+      },
+      "carryover": {
+        "independent": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "full_history": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "selective": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        }
+      }
+    },
+    {
+      "configuration": "coarse-fine",
+      "seed": 41005,
+      "engine": "canary",
+      "independent_B": {
+        "reference_words": 6,
+        "recognized_words": 6,
+        "edit_distance": 5,
+        "substitutions": 5,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.8333333333333334,
+        "exact_match": false
+      },
+      "full_history_B": {
+        "reference_words": 6,
+        "recognized_words": 7,
+        "edit_distance": 6,
+        "substitutions": 5,
+        "deletions": 0,
+        "insertions": 1,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "selective_B": {
+        "reference_words": 6,
+        "recognized_words": 3,
+        "edit_distance": 6,
+        "substitutions": 3,
+        "deletions": 3,
+        "insertions": 0,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "difference_vs_independent": 1,
+      "difference_vs_full_history": 0,
+      "combined_line": {
+        "independent": {
+          "reference_words": 13,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 0,
+          "edit_distance": 5,
+          "wer": 0.38461538461538464
+        },
+        "full_history": {
+          "reference_words": 13,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 1,
+          "edit_distance": 6,
+          "wer": 0.46153846153846156
+        },
+        "selective": {
+          "reference_words": 13,
+          "substitutions": 3,
+          "deletions": 3,
+          "insertions": 0,
+          "edit_distance": 6,
+          "wer": 0.46153846153846156
+        }
+      },
+      "concatenated_line": {
+        "independent": {
+          "reference_words": 13,
+          "recognized_words": 13,
+          "edit_distance": 5,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.38461538461538464
+        },
+        "full_history": {
+          "reference_words": 13,
+          "recognized_words": 14,
+          "edit_distance": 6,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.46153846153846156
+        },
+        "selective": {
+          "reference_words": 13,
+          "recognized_words": 10,
+          "edit_distance": 6,
+          "substitutions": 3,
+          "deletions": 3,
+          "insertions": 0,
+          "wer": 0.46153846153846156
+        }
+      },
+      "carryover": {
+        "independent": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "full_history": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "selective": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        }
+      }
+    },
+    {
+      "configuration": "fine-only",
+      "seed": 41004,
+      "engine": "canary",
+      "independent_B": {
+        "reference_words": 6,
+        "recognized_words": 5,
+        "edit_distance": 4,
+        "substitutions": 3,
+        "deletions": 1,
+        "insertions": 0,
+        "wer": 0.6666666666666666,
+        "exact_match": false
+      },
+      "full_history_B": {
+        "reference_words": 6,
+        "recognized_words": 4,
+        "edit_distance": 5,
+        "substitutions": 3,
+        "deletions": 2,
+        "insertions": 0,
+        "wer": 0.8333333333333334,
+        "exact_match": false
+      },
+      "selective_B": {
+        "reference_words": 6,
+        "recognized_words": 4,
+        "edit_distance": 4,
+        "substitutions": 2,
+        "deletions": 2,
+        "insertions": 0,
+        "wer": 0.6666666666666666,
+        "exact_match": false
+      },
+      "difference_vs_independent": 0,
+      "difference_vs_full_history": -1,
+      "combined_line": {
+        "independent": {
+          "reference_words": 13,
+          "substitutions": 5,
+          "deletions": 4,
+          "insertions": 0,
+          "edit_distance": 9,
+          "wer": 0.6923076923076923
+        },
+        "full_history": {
+          "reference_words": 13,
+          "substitutions": 5,
+          "deletions": 5,
+          "insertions": 0,
+          "edit_distance": 10,
+          "wer": 0.7692307692307693
+        },
+        "selective": {
+          "reference_words": 13,
+          "substitutions": 4,
+          "deletions": 5,
+          "insertions": 0,
+          "edit_distance": 9,
+          "wer": 0.6923076923076923
+        }
+      },
+      "concatenated_line": {
+        "independent": {
+          "reference_words": 13,
+          "recognized_words": 9,
+          "edit_distance": 9,
+          "substitutions": 5,
+          "deletions": 4,
+          "insertions": 0,
+          "wer": 0.6923076923076923
+        },
+        "full_history": {
+          "reference_words": 13,
+          "recognized_words": 8,
+          "edit_distance": 10,
+          "substitutions": 5,
+          "deletions": 5,
+          "insertions": 0,
+          "wer": 0.7692307692307693
+        },
+        "selective": {
+          "reference_words": 13,
+          "recognized_words": 8,
+          "edit_distance": 9,
+          "substitutions": 4,
+          "deletions": 5,
+          "insertions": 0,
+          "wer": 0.6923076923076923
+        }
+      },
+      "carryover": {
+        "independent": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "full_history": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "selective": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        }
+      }
+    },
+    {
+      "configuration": "fine-only",
+      "seed": 41005,
+      "engine": "canary",
+      "independent_B": {
+        "reference_words": 6,
+        "recognized_words": 6,
+        "edit_distance": 5,
+        "substitutions": 5,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.8333333333333334,
+        "exact_match": false
+      },
+      "full_history_B": {
+        "reference_words": 6,
+        "recognized_words": 7,
+        "edit_distance": 6,
+        "substitutions": 5,
+        "deletions": 0,
+        "insertions": 1,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "selective_B": {
+        "reference_words": 6,
+        "recognized_words": 5,
+        "edit_distance": 4,
+        "substitutions": 3,
+        "deletions": 1,
+        "insertions": 0,
+        "wer": 0.6666666666666666,
+        "exact_match": false
+      },
+      "difference_vs_independent": -1,
+      "difference_vs_full_history": -2,
+      "combined_line": {
+        "independent": {
+          "reference_words": 13,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 0,
+          "edit_distance": 5,
+          "wer": 0.38461538461538464
+        },
+        "full_history": {
+          "reference_words": 13,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 1,
+          "edit_distance": 6,
+          "wer": 0.46153846153846156
+        },
+        "selective": {
+          "reference_words": 13,
+          "substitutions": 3,
+          "deletions": 1,
+          "insertions": 0,
+          "edit_distance": 4,
+          "wer": 0.3076923076923077
+        }
+      },
+      "concatenated_line": {
+        "independent": {
+          "reference_words": 13,
+          "recognized_words": 13,
+          "edit_distance": 5,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.38461538461538464
+        },
+        "full_history": {
+          "reference_words": 13,
+          "recognized_words": 14,
+          "edit_distance": 6,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.46153846153846156
+        },
+        "selective": {
+          "reference_words": 13,
+          "recognized_words": 12,
+          "edit_distance": 4,
+          "substitutions": 3,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.3076923076923077
+        }
+      },
+      "carryover": {
+        "independent": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "full_history": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "selective": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        }
+      }
+    },
+    {
+      "configuration": "coarse-fine",
+      "seed": 41004,
+      "engine": "canary",
+      "independent_B": {
+        "reference_words": 6,
+        "recognized_words": 5,
+        "edit_distance": 4,
+        "substitutions": 3,
+        "deletions": 1,
+        "insertions": 0,
+        "wer": 0.6666666666666666,
+        "exact_match": false
+      },
+      "full_history_B": {
+        "reference_words": 6,
+        "recognized_words": 4,
+        "edit_distance": 5,
+        "substitutions": 3,
+        "deletions": 2,
+        "insertions": 0,
+        "wer": 0.8333333333333334,
+        "exact_match": false
+      },
+      "selective_B": {
+        "reference_words": 6,
+        "recognized_words": 5,
+        "edit_distance": 3,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 0,
+        "wer": 0.5,
+        "exact_match": false
+      },
+      "difference_vs_independent": -1,
+      "difference_vs_full_history": -2,
+      "combined_line": {
+        "independent": {
+          "reference_words": 13,
+          "substitutions": 5,
+          "deletions": 4,
+          "insertions": 0,
+          "edit_distance": 9,
+          "wer": 0.6923076923076923
+        },
+        "full_history": {
+          "reference_words": 13,
+          "substitutions": 5,
+          "deletions": 5,
+          "insertions": 0,
+          "edit_distance": 10,
+          "wer": 0.7692307692307693
+        },
+        "selective": {
+          "reference_words": 13,
+          "substitutions": 4,
+          "deletions": 4,
+          "insertions": 0,
+          "edit_distance": 8,
+          "wer": 0.6153846153846154
+        }
+      },
+      "concatenated_line": {
+        "independent": {
+          "reference_words": 13,
+          "recognized_words": 9,
+          "edit_distance": 9,
+          "substitutions": 5,
+          "deletions": 4,
+          "insertions": 0,
+          "wer": 0.6923076923076923
+        },
+        "full_history": {
+          "reference_words": 13,
+          "recognized_words": 8,
+          "edit_distance": 10,
+          "substitutions": 5,
+          "deletions": 5,
+          "insertions": 0,
+          "wer": 0.7692307692307693
+        },
+        "selective": {
+          "reference_words": 13,
+          "recognized_words": 9,
+          "edit_distance": 8,
+          "substitutions": 4,
+          "deletions": 4,
+          "insertions": 0,
+          "wer": 0.6153846153846154
+        }
+      },
+      "carryover": {
+        "independent": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "full_history": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        },
+        "selective": {
+          "a_specific_word_occurrences": 0,
+          "a_specific_bigram_occurrences": 0,
+          "complete_a_phrase_present": false
+        }
+      }
+    }
+  ],
+  "configuration_summaries": [
+    {
+      "configuration": "fine-only",
+      "recognition_comparisons": 9,
+      "independent_B": {
+        "errors": 18,
+        "reference_words": 54,
+        "wer": 0.3333333333333333,
+        "exact_matches": 3,
+        "substitutions": 13,
+        "deletions": 4,
+        "insertions": 1
+      },
+      "full_history_B": {
+        "errors": 33,
+        "reference_words": 54,
+        "wer": 0.6111111111111112,
+        "exact_matches": 2,
+        "substitutions": 21,
+        "deletions": 6,
+        "insertions": 6
+      },
+      "selective_B": {
+        "errors": 21,
+        "reference_words": 54,
+        "wer": 0.3888888888888889,
+        "exact_matches": 3,
+        "substitutions": 15,
+        "deletions": 5,
+        "insertions": 1
+      },
+      "vs_independent": {
+        "improved": 1,
+        "tied": 5,
+        "regressed": 3,
+        "error_difference": 3
+      },
+      "vs_full_history": {
+        "improved": 6,
+        "tied": 3,
+        "regressed": 0,
+        "error_difference": -12
+      },
+      "combined_line_wer": {
+        "independent": 0.36752136752136755,
+        "full_history": 0.49572649572649574,
+        "selective": 0.39316239316239315
+      }
+    },
+    {
+      "configuration": "coarse-fine",
+      "recognition_comparisons": 9,
+      "independent_B": {
+        "errors": 18,
+        "reference_words": 54,
+        "wer": 0.3333333333333333,
+        "exact_matches": 3,
+        "substitutions": 13,
+        "deletions": 4,
+        "insertions": 1
+      },
+      "full_history_B": {
+        "errors": 33,
+        "reference_words": 54,
+        "wer": 0.6111111111111112,
+        "exact_matches": 2,
+        "substitutions": 21,
+        "deletions": 6,
+        "insertions": 6
+      },
+      "selective_B": {
+        "errors": 34,
+        "reference_words": 54,
+        "wer": 0.6296296296296297,
+        "exact_matches": 1,
+        "substitutions": 19,
+        "deletions": 15,
+        "insertions": 0
+      },
+      "vs_independent": {
+        "improved": 2,
+        "tied": 1,
+        "regressed": 6,
+        "error_difference": 16
+      },
+      "vs_full_history": {
+        "improved": 4,
+        "tied": 3,
+        "regressed": 2,
+        "error_difference": 1
+      },
+      "combined_line_wer": {
+        "independent": 0.36752136752136755,
+        "full_history": 0.49572649572649574,
+        "selective": 0.5042735042735043
+      }
+    }
+  ],
+  "engine_summaries": [
+    {
+      "configuration": "fine-only",
+      "engine": "qwen",
+      "recognition_comparisons": 3,
+      "independent_B": {
+        "errors": 5,
+        "reference_words": 18,
+        "wer": 0.2777777777777778,
+        "exact_matches": 1,
+        "substitutions": 3,
+        "deletions": 2,
+        "insertions": 0
+      },
+      "full_history_B": {
+        "errors": 11,
+        "reference_words": 18,
+        "wer": 0.6111111111111112,
+        "exact_matches": 0,
+        "substitutions": 7,
+        "deletions": 1,
+        "insertions": 3
+      },
+      "selective_B": {
+        "errors": 6,
+        "reference_words": 18,
+        "wer": 0.3333333333333333,
+        "exact_matches": 1,
+        "substitutions": 4,
+        "deletions": 2,
+        "insertions": 0
+      },
+      "vs_independent": {
+        "improved": 0,
+        "tied": 2,
+        "regressed": 1,
+        "error_difference": 1
+      },
+      "vs_full_history": {
+        "improved": 2,
+        "tied": 1,
+        "regressed": 0,
+        "error_difference": -5
+      },
+      "combined_line_wer": {
+        "independent": 0.28205128205128205,
+        "full_history": 0.4358974358974359,
+        "selective": 0.3076923076923077
+      }
+    },
+    {
+      "configuration": "fine-only",
+      "engine": "cohere",
+      "recognition_comparisons": 3,
+      "independent_B": {
+        "errors": 4,
+        "reference_words": 18,
+        "wer": 0.2222222222222222,
+        "exact_matches": 1,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 1
+      },
+      "full_history_B": {
+        "errors": 11,
+        "reference_words": 18,
+        "wer": 0.6111111111111112,
+        "exact_matches": 1,
+        "substitutions": 6,
+        "deletions": 3,
+        "insertions": 2
+      },
+      "selective_B": {
+        "errors": 7,
+        "reference_words": 18,
+        "wer": 0.3888888888888889,
+        "exact_matches": 1,
+        "substitutions": 6,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "vs_independent": {
+        "improved": 0,
+        "tied": 1,
+        "regressed": 2,
+        "error_difference": 3
+      },
+      "vs_full_history": {
+        "improved": 2,
+        "tied": 1,
+        "regressed": 0,
+        "error_difference": -4
+      },
+      "combined_line_wer": {
+        "independent": 0.38461538461538464,
+        "full_history": 0.5641025641025641,
+        "selective": 0.46153846153846156
+      }
+    },
+    {
+      "configuration": "fine-only",
+      "engine": "canary",
+      "recognition_comparisons": 3,
+      "independent_B": {
+        "errors": 9,
+        "reference_words": 18,
+        "wer": 0.5,
+        "exact_matches": 1,
+        "substitutions": 8,
+        "deletions": 1,
+        "insertions": 0
+      },
+      "full_history_B": {
+        "errors": 11,
+        "reference_words": 18,
+        "wer": 0.6111111111111112,
+        "exact_matches": 1,
+        "substitutions": 8,
+        "deletions": 2,
+        "insertions": 1
+      },
+      "selective_B": {
+        "errors": 8,
+        "reference_words": 18,
+        "wer": 0.4444444444444444,
+        "exact_matches": 1,
+        "substitutions": 5,
+        "deletions": 3,
+        "insertions": 0
+      },
+      "vs_independent": {
+        "improved": 1,
+        "tied": 2,
+        "regressed": 0,
+        "error_difference": -1
+      },
+      "vs_full_history": {
+        "improved": 2,
+        "tied": 1,
+        "regressed": 0,
+        "error_difference": -3
+      },
+      "combined_line_wer": {
+        "independent": 0.4358974358974359,
+        "full_history": 0.48717948717948717,
+        "selective": 0.41025641025641024
+      }
+    },
+    {
+      "configuration": "coarse-fine",
+      "engine": "qwen",
+      "recognition_comparisons": 3,
+      "independent_B": {
+        "errors": 5,
+        "reference_words": 18,
+        "wer": 0.2777777777777778,
+        "exact_matches": 1,
+        "substitutions": 3,
+        "deletions": 2,
+        "insertions": 0
+      },
+      "full_history_B": {
+        "errors": 11,
+        "reference_words": 18,
+        "wer": 0.6111111111111112,
+        "exact_matches": 0,
+        "substitutions": 7,
+        "deletions": 1,
+        "insertions": 3
+      },
+      "selective_B": {
+        "errors": 8,
+        "reference_words": 18,
+        "wer": 0.4444444444444444,
+        "exact_matches": 1,
+        "substitutions": 5,
+        "deletions": 3,
+        "insertions": 0
+      },
+      "vs_independent": {
+        "improved": 1,
+        "tied": 1,
+        "regressed": 1,
+        "error_difference": 3
+      },
+      "vs_full_history": {
+        "improved": 2,
+        "tied": 1,
+        "regressed": 0,
+        "error_difference": -3
+      },
+      "combined_line_wer": {
+        "independent": 0.28205128205128205,
+        "full_history": 0.4358974358974359,
+        "selective": 0.358974358974359
+      }
+    },
+    {
+      "configuration": "coarse-fine",
+      "engine": "cohere",
+      "recognition_comparisons": 3,
+      "independent_B": {
+        "errors": 4,
+        "reference_words": 18,
+        "wer": 0.2222222222222222,
+        "exact_matches": 1,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 1
+      },
+      "full_history_B": {
+        "errors": 11,
+        "reference_words": 18,
+        "wer": 0.6111111111111112,
+        "exact_matches": 1,
+        "substitutions": 6,
+        "deletions": 3,
+        "insertions": 2
+      },
+      "selective_B": {
+        "errors": 12,
+        "reference_words": 18,
+        "wer": 0.6666666666666666,
+        "exact_matches": 0,
+        "substitutions": 6,
+        "deletions": 6,
+        "insertions": 0
+      },
+      "vs_independent": {
+        "improved": 0,
+        "tied": 0,
+        "regressed": 3,
+        "error_difference": 8
+      },
+      "vs_full_history": {
+        "improved": 1,
+        "tied": 1,
+        "regressed": 1,
+        "error_difference": 1
+      },
+      "combined_line_wer": {
+        "independent": 0.38461538461538464,
+        "full_history": 0.5641025641025641,
+        "selective": 0.5897435897435898
+      }
+    },
+    {
+      "configuration": "coarse-fine",
+      "engine": "canary",
+      "recognition_comparisons": 3,
+      "independent_B": {
+        "errors": 9,
+        "reference_words": 18,
+        "wer": 0.5,
+        "exact_matches": 1,
+        "substitutions": 8,
+        "deletions": 1,
+        "insertions": 0
+      },
+      "full_history_B": {
+        "errors": 11,
+        "reference_words": 18,
+        "wer": 0.6111111111111112,
+        "exact_matches": 1,
+        "substitutions": 8,
+        "deletions": 2,
+        "insertions": 1
+      },
+      "selective_B": {
+        "errors": 14,
+        "reference_words": 18,
+        "wer": 0.7777777777777778,
+        "exact_matches": 0,
+        "substitutions": 8,
+        "deletions": 6,
+        "insertions": 0
+      },
+      "vs_independent": {
+        "improved": 1,
+        "tied": 0,
+        "regressed": 2,
+        "error_difference": 5
+      },
+      "vs_full_history": {
+        "improved": 1,
+        "tied": 1,
+        "regressed": 1,
+        "error_difference": 3
+      },
+      "combined_line_wer": {
+        "independent": 0.4358974358974359,
+        "full_history": 0.48717948717948717,
+        "selective": 0.5641025641025641
+      }
+    }
+  ],
+  "seed_summaries": [
+    {
+      "configuration": "fine-only",
+      "seed": 41004,
+      "recognition_comparisons": 3,
+      "independent_B": {
+        "errors": 9,
+        "reference_words": 18,
+        "wer": 0.5,
+        "exact_matches": 0,
+        "substitutions": 7,
+        "deletions": 2,
+        "insertions": 0
+      },
+      "full_history_B": {
+        "errors": 13,
+        "reference_words": 18,
+        "wer": 0.7222222222222222,
+        "exact_matches": 0,
+        "substitutions": 7,
+        "deletions": 6,
+        "insertions": 0
+      },
+      "selective_B": {
+        "errors": 11,
+        "reference_words": 18,
+        "wer": 0.6111111111111112,
+        "exact_matches": 0,
+        "substitutions": 7,
+        "deletions": 3,
+        "insertions": 1
+      },
+      "vs_independent": {
+        "improved": 0,
+        "tied": 2,
+        "regressed": 1,
+        "error_difference": 2
+      },
+      "vs_full_history": {
+        "improved": 2,
+        "tied": 1,
+        "regressed": 0,
+        "error_difference": -2
+      },
+      "combined_line_wer": {
+        "independent": 0.6923076923076923,
+        "full_history": 0.7948717948717948,
+        "selective": 0.7435897435897436
+      }
+    },
+    {
+      "configuration": "fine-only",
+      "seed": 41005,
+      "recognition_comparisons": 3,
+      "independent_B": {
+        "errors": 9,
+        "reference_words": 18,
+        "wer": 0.5,
+        "exact_matches": 0,
+        "substitutions": 6,
+        "deletions": 2,
+        "insertions": 1
+      },
+      "full_history_B": {
+        "errors": 19,
+        "reference_words": 18,
+        "wer": 1.0555555555555556,
+        "exact_matches": 0,
+        "substitutions": 14,
+        "deletions": 0,
+        "insertions": 5
+      },
+      "selective_B": {
+        "errors": 10,
+        "reference_words": 18,
+        "wer": 0.5555555555555556,
+        "exact_matches": 0,
+        "substitutions": 8,
+        "deletions": 2,
+        "insertions": 0
+      },
+      "vs_independent": {
+        "improved": 1,
+        "tied": 0,
+        "regressed": 2,
+        "error_difference": 1
+      },
+      "vs_full_history": {
+        "improved": 3,
+        "tied": 0,
+        "regressed": 0,
+        "error_difference": -9
+      },
+      "combined_line_wer": {
+        "independent": 0.2564102564102564,
+        "full_history": 0.5128205128205128,
+        "selective": 0.28205128205128205
+      }
+    },
+    {
+      "configuration": "fine-only",
+      "seed": 41006,
+      "recognition_comparisons": 3,
+      "independent_B": {
+        "errors": 0,
+        "reference_words": 18,
+        "wer": 0.0,
+        "exact_matches": 3,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "full_history_B": {
+        "errors": 1,
+        "reference_words": 18,
+        "wer": 0.05555555555555555,
+        "exact_matches": 2,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "selective_B": {
+        "errors": 0,
+        "reference_words": 18,
+        "wer": 0.0,
+        "exact_matches": 3,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "vs_independent": {
+        "improved": 0,
+        "tied": 3,
+        "regressed": 0,
+        "error_difference": 0
+      },
+      "vs_full_history": {
+        "improved": 1,
+        "tied": 2,
+        "regressed": 0,
+        "error_difference": -1
+      },
+      "combined_line_wer": {
+        "independent": 0.15384615384615385,
+        "full_history": 0.1794871794871795,
+        "selective": 0.15384615384615385
+      }
+    },
+    {
+      "configuration": "coarse-fine",
+      "seed": 41004,
+      "recognition_comparisons": 3,
+      "independent_B": {
+        "errors": 9,
+        "reference_words": 18,
+        "wer": 0.5,
+        "exact_matches": 0,
+        "substitutions": 7,
+        "deletions": 2,
+        "insertions": 0
+      },
+      "full_history_B": {
+        "errors": 13,
+        "reference_words": 18,
+        "wer": 0.7222222222222222,
+        "exact_matches": 0,
+        "substitutions": 7,
+        "deletions": 6,
+        "insertions": 0
+      },
+      "selective_B": {
+        "errors": 9,
+        "reference_words": 18,
+        "wer": 0.5,
+        "exact_matches": 0,
+        "substitutions": 5,
+        "deletions": 4,
+        "insertions": 0
+      },
+      "vs_independent": {
+        "improved": 2,
+        "tied": 0,
+        "regressed": 1,
+        "error_difference": 0
+      },
+      "vs_full_history": {
+        "improved": 2,
+        "tied": 1,
+        "regressed": 0,
+        "error_difference": -4
+      },
+      "combined_line_wer": {
+        "independent": 0.6923076923076923,
+        "full_history": 0.7948717948717948,
+        "selective": 0.6923076923076923
+      }
+    },
+    {
+      "configuration": "coarse-fine",
+      "seed": 41005,
+      "recognition_comparisons": 3,
+      "independent_B": {
+        "errors": 9,
+        "reference_words": 18,
+        "wer": 0.5,
+        "exact_matches": 0,
+        "substitutions": 6,
+        "deletions": 2,
+        "insertions": 1
+      },
+      "full_history_B": {
+        "errors": 19,
+        "reference_words": 18,
+        "wer": 1.0555555555555556,
+        "exact_matches": 0,
+        "substitutions": 14,
+        "deletions": 0,
+        "insertions": 5
+      },
+      "selective_B": {
+        "errors": 18,
+        "reference_words": 18,
+        "wer": 1.0,
+        "exact_matches": 0,
+        "substitutions": 9,
+        "deletions": 9,
+        "insertions": 0
+      },
+      "vs_independent": {
+        "improved": 0,
+        "tied": 0,
+        "regressed": 3,
+        "error_difference": 9
+      },
+      "vs_full_history": {
+        "improved": 1,
+        "tied": 2,
+        "regressed": 0,
+        "error_difference": -1
+      },
+      "combined_line_wer": {
+        "independent": 0.2564102564102564,
+        "full_history": 0.5128205128205128,
+        "selective": 0.48717948717948717
+      }
+    },
+    {
+      "configuration": "coarse-fine",
+      "seed": 41006,
+      "recognition_comparisons": 3,
+      "independent_B": {
+        "errors": 0,
+        "reference_words": 18,
+        "wer": 0.0,
+        "exact_matches": 3,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "full_history_B": {
+        "errors": 1,
+        "reference_words": 18,
+        "wer": 0.05555555555555555,
+        "exact_matches": 2,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "selective_B": {
+        "errors": 7,
+        "reference_words": 18,
+        "wer": 0.3888888888888889,
+        "exact_matches": 1,
+        "substitutions": 5,
+        "deletions": 2,
+        "insertions": 0
+      },
+      "vs_independent": {
+        "improved": 0,
+        "tied": 1,
+        "regressed": 2,
+        "error_difference": 7
+      },
+      "vs_full_history": {
+        "improved": 1,
+        "tied": 0,
+        "regressed": 2,
+        "error_difference": 6
+      },
+      "combined_line_wer": {
+        "independent": 0.15384615384615385,
+        "full_history": 0.1794871794871795,
+        "selective": 0.3333333333333333
+      }
+    }
+  ],
+  "cross_engine_agreement": [
+    {
+      "configuration": "fine-only",
+      "seed": 41004,
+      "unanimous_agreement": false,
+      "unanimous_exact_match": false,
+      "unanimous_empty": false
+    },
+    {
+      "configuration": "fine-only",
+      "seed": 41005,
+      "unanimous_agreement": false,
+      "unanimous_exact_match": false,
+      "unanimous_empty": false
+    },
+    {
+      "configuration": "fine-only",
+      "seed": 41006,
+      "unanimous_agreement": true,
+      "unanimous_exact_match": true,
+      "unanimous_empty": false
+    },
+    {
+      "configuration": "coarse-fine",
+      "seed": 41004,
+      "unanimous_agreement": false,
+      "unanimous_exact_match": false,
+      "unanimous_empty": false
+    },
+    {
+      "configuration": "coarse-fine",
+      "seed": 41005,
+      "unanimous_agreement": false,
+      "unanimous_exact_match": false,
+      "unanimous_empty": false
+    },
+    {
+      "configuration": "coarse-fine",
+      "seed": 41006,
+      "unanimous_agreement": false,
+      "unanimous_exact_match": false,
+      "unanimous_empty": false
+    }
+  ],
+  "all_native_waveforms_unchanged": true,
+  "interpretation": "Matched intended-text recognition comparisons with frozen independent and full-history controls. Recognizer assessments are correlated. PCM16 limit values are conversion diagnostics, not independent proof of audible clipping. No perceptual quality or performed-text ground truth claim."
+}
