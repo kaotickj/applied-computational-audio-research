@@ -1,0 +1,469 @@
+{
+  "experiment": "MS-BARK-09",
+  "revision": 1,
+  "status": "executed",
+  "new_generations": 0,
+  "new_recognition_runs": 0,
+  "model_weights_loaded": false,
+  "gpu_usage": false,
+  "versions": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  },
+  "verified_recordings": [
+    {
+      "id": "phrase-A-41005",
+      "seed": 41005,
+      "wav_sha256": "3bf1c522cb18a01a86c216375dbb2b85c7b9bb51b0e8f1c5a996a8cec3afe3de",
+      "samples": 141120,
+      "duration_seconds": 5.88
+    },
+    {
+      "id": "phrase-A-41004",
+      "seed": 41004,
+      "wav_sha256": "703e597b416965223d0a903e16eeac9d287673f042ddfef3ad1339a7df896e2d",
+      "samples": 311360,
+      "duration_seconds": 12.973333333333333
+    },
+    {
+      "id": "phrase-B-41004",
+      "seed": 41004,
+      "wav_sha256": "7d21827d19a3fc3d5a8c59d1b7e81921d5857f1c76bf2985c40a5d6ba82e5fa8",
+      "samples": 128320,
+      "duration_seconds": 5.346666666666667
+    },
+    {
+      "id": "phrase-B-41005",
+      "seed": 41005,
+      "wav_sha256": "4c0c16a8a52a2b97980ecabba397bfa219753319fe8f12279b04bc0041ecdbd1",
+      "samples": 191680,
+      "duration_seconds": 7.986666666666666
+    },
+    {
+      "id": "phrase-B-41006",
+      "seed": 41006,
+      "wav_sha256": "13cca9fcc90c9f9a3c8899477c3e7f4a9a1227bb6976351d113debceda561bed",
+      "samples": 179840,
+      "duration_seconds": 7.493333333333333
+    },
+    {
+      "id": "phrase-A-41006",
+      "seed": 41006,
+      "wav_sha256": "6dc116007628a79637add55a77868f2e5576cd3f14102cc7000e27a1151453bf",
+      "samples": 359040,
+      "duration_seconds": 14.96
+    },
+    {
+      "id": "conditioned-B-41005",
+      "seed": 41005,
+      "wav_sha256": "66048b7233c93b00a52e654b3bfee275aeed64f202c9883dbe39835ec8d33bba",
+      "samples": 144000,
+      "duration_seconds": 6.0
+    },
+    {
+      "id": "conditioned-B-41006",
+      "seed": 41006,
+      "wav_sha256": "8a9f555ee2c81d83eda98c2594dbcce470ddf1a4fda961687cd2d57a51323601",
+      "samples": 138880,
+      "duration_seconds": 5.786666666666667
+    },
+    {
+      "id": "conditioned-B-41004",
+      "seed": 41004,
+      "wav_sha256": "4ddbd41c30aa9a453bd96f128cbeea4f4b05631810de915f481070a1e41d8e57",
+      "samples": 359680,
+      "duration_seconds": 14.986666666666666
+    }
+  ],
+  "transitions": [
+    {
+      "seed": 41004,
+      "configuration": "independent",
+      "preceding_id": "phrase-A-41004",
+      "following_id": "phrase-B-41004",
+      "preceding_sha256": "703e597b416965223d0a903e16eeac9d287673f042ddfef3ad1339a7df896e2d",
+      "following_sha256": "7d21827d19a3fc3d5a8c59d1b7e81921d5857f1c76bf2985c40a5d6ba82e5fa8",
+      "measurements": {
+        "level_difference_db": 8.066917754517027,
+        "boundary_sample_jump": 0.015006582252681255,
+        "dc_difference": 0.0006548231229135126,
+        "spectral_distance": 0.620957158049975,
+        "chroma_distance": 0.3400982081421687,
+        "pitch_difference_cents": null,
+        "pitch_coverage_A": 0.00684931506849315,
+        "pitch_coverage_B": 0.7534246575342466,
+        "rhythm_distance": 0.36083733775975746
+      }
+    },
+    {
+      "seed": 41004,
+      "configuration": "conditioned",
+      "preceding_id": "phrase-A-41004",
+      "following_id": "conditioned-B-41004",
+      "preceding_sha256": "703e597b416965223d0a903e16eeac9d287673f042ddfef3ad1339a7df896e2d",
+      "following_sha256": "4ddbd41c30aa9a453bd96f128cbeea4f4b05631810de915f481070a1e41d8e57",
+      "measurements": {
+        "level_difference_db": -3.9689629139422293,
+        "boundary_sample_jump": 0.030301716178655624,
+        "dc_difference": -0.00018375799587981118,
+        "spectral_distance": 0.26333127003413037,
+        "chroma_distance": 0.24137802494619048,
+        "pitch_difference_cents": null,
+        "pitch_coverage_A": 0.00684931506849315,
+        "pitch_coverage_B": 0.0958904109589041,
+        "rhythm_distance": 0.22966225312561261
+      }
+    },
+    {
+      "seed": 41005,
+      "configuration": "independent",
+      "preceding_id": "phrase-A-41005",
+      "following_id": "phrase-B-41005",
+      "preceding_sha256": "3bf1c522cb18a01a86c216375dbb2b85c7b9bb51b0e8f1c5a996a8cec3afe3de",
+      "following_sha256": "4c0c16a8a52a2b97980ecabba397bfa219753319fe8f12279b04bc0041ecdbd1",
+      "measurements": {
+        "level_difference_db": 1.9631468323888892,
+        "boundary_sample_jump": 0.2371930500958115,
+        "dc_difference": 0.011386524947241319,
+        "spectral_distance": 0.8513260506272909,
+        "chroma_distance": 0.4952186092870246,
+        "pitch_difference_cents": null,
+        "pitch_coverage_A": 0.952054794520548,
+        "pitch_coverage_B": 0.2808219178082192,
+        "rhythm_distance": 0.3403060560246525
+      }
+    },
+    {
+      "seed": 41005,
+      "configuration": "conditioned",
+      "preceding_id": "phrase-A-41005",
+      "following_id": "conditioned-B-41005",
+      "preceding_sha256": "3bf1c522cb18a01a86c216375dbb2b85c7b9bb51b0e8f1c5a996a8cec3afe3de",
+      "following_sha256": "66048b7233c93b00a52e654b3bfee275aeed64f202c9883dbe39835ec8d33bba",
+      "measurements": {
+        "level_difference_db": -1.5693628122708116,
+        "boundary_sample_jump": 0.06833495199680328,
+        "dc_difference": -0.002294913259526463,
+        "spectral_distance": 0.20353115830178845,
+        "chroma_distance": 0.1652586873518343,
+        "pitch_difference_cents": 360.9630152213023,
+        "pitch_coverage_A": 0.952054794520548,
+        "pitch_coverage_B": 1.0,
+        "rhythm_distance": 0.3611387484840769
+      }
+    },
+    {
+      "seed": 41006,
+      "configuration": "independent",
+      "preceding_id": "phrase-A-41006",
+      "following_id": "phrase-B-41006",
+      "preceding_sha256": "6dc116007628a79637add55a77868f2e5576cd3f14102cc7000e27a1151453bf",
+      "following_sha256": "13cca9fcc90c9f9a3c8899477c3e7f4a9a1227bb6976351d113debceda561bed",
+      "measurements": {
+        "level_difference_db": 5.97629321100968,
+        "boundary_sample_jump": 0.04491782188415527,
+        "dc_difference": 0.0006030174915698202,
+        "spectral_distance": 0.8147794107203872,
+        "chroma_distance": 0.6709603561741265,
+        "pitch_difference_cents": 383.6192329416016,
+        "pitch_coverage_A": 1.0,
+        "pitch_coverage_B": 0.9315068493150684,
+        "rhythm_distance": 0.2270584678248545
+      }
+    },
+    {
+      "seed": 41006,
+      "configuration": "conditioned",
+      "preceding_id": "phrase-A-41006",
+      "following_id": "conditioned-B-41006",
+      "preceding_sha256": "6dc116007628a79637add55a77868f2e5576cd3f14102cc7000e27a1151453bf",
+      "following_sha256": "8a9f555ee2c81d83eda98c2594dbcce470ddf1a4fda961687cd2d57a51323601",
+      "measurements": {
+        "level_difference_db": -1.9166823885491642,
+        "boundary_sample_jump": 0.08977564983069897,
+        "dc_difference": 0.0004270716529814915,
+        "spectral_distance": 0.1250509725114951,
+        "chroma_distance": 0.09389220853980022,
+        "pitch_difference_cents": 0.9352433208652311,
+        "pitch_coverage_A": 1.0,
+        "pitch_coverage_B": 0.863013698630137,
+        "rhythm_distance": 0.3550399417323472
+      }
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "seed": 41004,
+      "metrics": {
+        "absolute_level_difference_db": {
+          "independent": 8.066917754517027,
+          "conditioned": 3.9689629139422293,
+          "difference": -4.097954840574797,
+          "comparison_available": true,
+          "direction": "lower"
+        },
+        "boundary_sample_jump": {
+          "independent": 0.015006582252681255,
+          "conditioned": 0.030301716178655624,
+          "difference": 0.015295133925974369,
+          "comparison_available": true,
+          "direction": "higher"
+        },
+        "absolute_dc_difference": {
+          "independent": 0.0006548231229135126,
+          "conditioned": 0.00018375799587981118,
+          "difference": -0.00047106512703370143,
+          "comparison_available": true,
+          "direction": "lower"
+        },
+        "spectral_distance": {
+          "independent": 0.620957158049975,
+          "conditioned": 0.26333127003413037,
+          "difference": -0.3576258880158446,
+          "comparison_available": true,
+          "direction": "lower"
+        },
+        "chroma_distance": {
+          "independent": 0.3400982081421687,
+          "conditioned": 0.24137802494619048,
+          "difference": -0.0987201831959782,
+          "comparison_available": true,
+          "direction": "lower"
+        },
+        "pitch_difference_cents": {
+          "independent": null,
+          "conditioned": null,
+          "difference": null,
+          "comparison_available": false,
+          "direction": "unavailable"
+        },
+        "rhythm_distance": {
+          "independent": 0.36083733775975746,
+          "conditioned": 0.22966225312561261,
+          "difference": -0.13117508463414485,
+          "comparison_available": true,
+          "direction": "lower"
+        }
+      }
+    },
+    {
+      "seed": 41005,
+      "metrics": {
+        "absolute_level_difference_db": {
+          "independent": 1.9631468323888892,
+          "conditioned": 1.5693628122708116,
+          "difference": -0.39378402011807756,
+          "comparison_available": true,
+          "direction": "lower"
+        },
+        "boundary_sample_jump": {
+          "independent": 0.2371930500958115,
+          "conditioned": 0.06833495199680328,
+          "difference": -0.1688580980990082,
+          "comparison_available": true,
+          "direction": "lower"
+        },
+        "absolute_dc_difference": {
+          "independent": 0.011386524947241319,
+          "conditioned": 0.002294913259526463,
+          "difference": -0.009091611687714857,
+          "comparison_available": true,
+          "direction": "lower"
+        },
+        "spectral_distance": {
+          "independent": 0.8513260506272909,
+          "conditioned": 0.20353115830178845,
+          "difference": -0.6477948923255025,
+          "comparison_available": true,
+          "direction": "lower"
+        },
+        "chroma_distance": {
+          "independent": 0.4952186092870246,
+          "conditioned": 0.1652586873518343,
+          "difference": -0.3299599219351903,
+          "comparison_available": true,
+          "direction": "lower"
+        },
+        "pitch_difference_cents": {
+          "independent": null,
+          "conditioned": 360.9630152213023,
+          "difference": null,
+          "comparison_available": false,
+          "direction": "unavailable"
+        },
+        "rhythm_distance": {
+          "independent": 0.3403060560246525,
+          "conditioned": 0.3611387484840769,
+          "difference": 0.020832692459424373,
+          "comparison_available": true,
+          "direction": "higher"
+        }
+      }
+    },
+    {
+      "seed": 41006,
+      "metrics": {
+        "absolute_level_difference_db": {
+          "independent": 5.97629321100968,
+          "conditioned": 1.9166823885491642,
+          "difference": -4.059610822460516,
+          "comparison_available": true,
+          "direction": "lower"
+        },
+        "boundary_sample_jump": {
+          "independent": 0.04491782188415527,
+          "conditioned": 0.08977564983069897,
+          "difference": 0.044857827946543694,
+          "comparison_available": true,
+          "direction": "higher"
+        },
+        "absolute_dc_difference": {
+          "independent": 0.0006030174915698202,
+          "conditioned": 0.0004270716529814915,
+          "difference": -0.0001759458385883287,
+          "comparison_available": true,
+          "direction": "lower"
+        },
+        "spectral_distance": {
+          "independent": 0.8147794107203872,
+          "conditioned": 0.1250509725114951,
+          "difference": -0.6897284382088921,
+          "comparison_available": true,
+          "direction": "lower"
+        },
+        "chroma_distance": {
+          "independent": 0.6709603561741265,
+          "conditioned": 0.09389220853980022,
+          "difference": -0.5770681476343263,
+          "comparison_available": true,
+          "direction": "lower"
+        },
+        "pitch_difference_cents": {
+          "independent": 383.6192329416016,
+          "conditioned": 0.9352433208652311,
+          "difference": -382.6839896207363,
+          "comparison_available": true,
+          "direction": "lower"
+        },
+        "rhythm_distance": {
+          "independent": 0.2270584678248545,
+          "conditioned": 0.3550399417323472,
+          "difference": 0.1279814739074927,
+          "comparison_available": true,
+          "direction": "higher"
+        }
+      }
+    }
+  ],
+  "qualified_functions_preserved": true,
+  "metric_summaries": [
+    {
+      "metric": "absolute_level_difference_db",
+      "available_matched_seeds": 3,
+      "unavailable_matched_seeds": 0,
+      "conditioned_lower": 3,
+      "conditioned_higher": 0,
+      "numerically_equal": 0,
+      "median_paired_difference": -4.059610822460516,
+      "minimum_paired_difference": -4.097954840574797,
+      "maximum_paired_difference": -0.39378402011807756
+    },
+    {
+      "metric": "boundary_sample_jump",
+      "available_matched_seeds": 3,
+      "unavailable_matched_seeds": 0,
+      "conditioned_lower": 1,
+      "conditioned_higher": 2,
+      "numerically_equal": 0,
+      "median_paired_difference": 0.015295133925974369,
+      "minimum_paired_difference": -0.1688580980990082,
+      "maximum_paired_difference": 0.044857827946543694
+    },
+    {
+      "metric": "absolute_dc_difference",
+      "available_matched_seeds": 3,
+      "unavailable_matched_seeds": 0,
+      "conditioned_lower": 3,
+      "conditioned_higher": 0,
+      "numerically_equal": 0,
+      "median_paired_difference": -0.00047106512703370143,
+      "minimum_paired_difference": -0.009091611687714857,
+      "maximum_paired_difference": -0.0001759458385883287
+    },
+    {
+      "metric": "spectral_distance",
+      "available_matched_seeds": 3,
+      "unavailable_matched_seeds": 0,
+      "conditioned_lower": 3,
+      "conditioned_higher": 0,
+      "numerically_equal": 0,
+      "median_paired_difference": -0.6477948923255025,
+      "minimum_paired_difference": -0.6897284382088921,
+      "maximum_paired_difference": -0.3576258880158446
+    },
+    {
+      "metric": "chroma_distance",
+      "available_matched_seeds": 3,
+      "unavailable_matched_seeds": 0,
+      "conditioned_lower": 3,
+      "conditioned_higher": 0,
+      "numerically_equal": 0,
+      "median_paired_difference": -0.3299599219351903,
+      "minimum_paired_difference": -0.5770681476343263,
+      "maximum_paired_difference": -0.0987201831959782
+    },
+    {
+      "metric": "pitch_difference_cents",
+      "available_matched_seeds": 1,
+      "unavailable_matched_seeds": 2,
+      "conditioned_lower": 1,
+      "conditioned_higher": 0,
+      "numerically_equal": 0,
+      "median_paired_difference": -382.6839896207363,
+      "minimum_paired_difference": -382.6839896207363,
+      "maximum_paired_difference": -382.6839896207363
+    },
+    {
+      "metric": "rhythm_distance",
+      "available_matched_seeds": 3,
+      "unavailable_matched_seeds": 0,
+      "conditioned_lower": 1,
+      "conditioned_higher": 2,
+      "numerically_equal": 0,
+      "median_paired_difference": 0.020832692459424373,
+      "minimum_paired_difference": -0.13117508463414485,
+      "maximum_paired_difference": 0.1279814739074927
+    }
+  ],
+  "lexical_context": {
+    "source_commit": "9731c7aa36f1201d6015899401b81122398c9459",
+    "independent_B_errors": 18,
+    "conditioned_B_errors": 33,
+    "by_seed": [
+      {
+        "seed": 41004,
+        "correlated_reference_assessments": 18,
+        "independent_B_errors": 9,
+        "conditioned_B_errors": 13,
+        "error_difference": 4
+      },
+      {
+        "seed": 41005,
+        "correlated_reference_assessments": 18,
+        "independent_B_errors": 9,
+        "conditioned_B_errors": 19,
+        "error_difference": 10
+      },
+      {
+        "seed": 41006,
+        "correlated_reference_assessments": 18,
+        "independent_B_errors": 0,
+        "conditioned_B_errors": 1,
+        "error_difference": 1
+      }
+    ],
+    "interpretation": "Previously recorded intended-text recognition evidence, not a new recognition experiment."
+  },
+  "all_source_waveforms_unchanged": true,
+  "interpretation": "Matched descriptive acoustic diagnostics. Lower distances indicate greater similarity under the respective descriptor, not necessarily better musical continuity. No imputation, composite score, production threshold or perceptual preference claim."
+}
