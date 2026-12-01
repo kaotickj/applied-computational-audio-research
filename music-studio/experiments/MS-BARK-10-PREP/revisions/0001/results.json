@@ -1,0 +1,1454 @@
+{
+  "experiment": "MS-BARK-10-PREP",
+  "revision": 1,
+  "status": "executed",
+  "new_generations": 0,
+  "model_weights_loaded": false,
+  "gpu_usage": false,
+  "routing_checks": [
+    {
+      "seed": 41004,
+      "configuration": "independent",
+      "history_sha256": "395d66b56b7425454eeeb8787ff98fa31bdc3afac938cea37e1d4b79c9cdb8ca",
+      "enabled_stages": [],
+      "checks": [
+        {
+          "stage": "semantic",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "semantic",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "fine",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "fine",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        }
+      ],
+      "history_unchanged": true,
+      "status": "qualified_simulated"
+    },
+    {
+      "seed": 41004,
+      "configuration": "fine_only",
+      "history_sha256": "395d66b56b7425454eeeb8787ff98fa31bdc3afac938cea37e1d4b79c9cdb8ca",
+      "enabled_stages": [
+        "fine"
+      ],
+      "checks": [
+        {
+          "stage": "semantic",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "semantic",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "fine",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              648
+            ],
+            "coarse_prompt": [
+              2,
+              973
+            ],
+            "fine_prompt": [
+              8,
+              973
+            ]
+          },
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "fine",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              648
+            ],
+            "coarse_prompt": [
+              2,
+              973
+            ],
+            "fine_prompt": [
+              8,
+              973
+            ]
+          },
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        }
+      ],
+      "history_unchanged": true,
+      "status": "qualified_simulated"
+    },
+    {
+      "seed": 41004,
+      "configuration": "coarse_fine",
+      "history_sha256": "395d66b56b7425454eeeb8787ff98fa31bdc3afac938cea37e1d4b79c9cdb8ca",
+      "enabled_stages": [
+        "coarse",
+        "fine"
+      ],
+      "checks": [
+        {
+          "stage": "semantic",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "semantic",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              648
+            ],
+            "coarse_prompt": [
+              2,
+              973
+            ],
+            "fine_prompt": [
+              8,
+              973
+            ]
+          },
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              648
+            ],
+            "coarse_prompt": [
+              2,
+              973
+            ],
+            "fine_prompt": [
+              8,
+              973
+            ]
+          },
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "fine",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              648
+            ],
+            "coarse_prompt": [
+              2,
+              973
+            ],
+            "fine_prompt": [
+              8,
+              973
+            ]
+          },
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "fine",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              648
+            ],
+            "coarse_prompt": [
+              2,
+              973
+            ],
+            "fine_prompt": [
+              8,
+              973
+            ]
+          },
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        }
+      ],
+      "history_unchanged": true,
+      "status": "qualified_simulated"
+    },
+    {
+      "seed": 41004,
+      "configuration": "full_history",
+      "history_sha256": "395d66b56b7425454eeeb8787ff98fa31bdc3afac938cea37e1d4b79c9cdb8ca",
+      "enabled_stages": [
+        "semantic",
+        "coarse",
+        "fine"
+      ],
+      "checks": [
+        {
+          "stage": "semantic",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              648
+            ],
+            "coarse_prompt": [
+              2,
+              973
+            ],
+            "fine_prompt": [
+              8,
+              973
+            ]
+          },
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "semantic",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              648
+            ],
+            "coarse_prompt": [
+              2,
+              973
+            ],
+            "fine_prompt": [
+              8,
+              973
+            ]
+          },
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              648
+            ],
+            "coarse_prompt": [
+              2,
+              973
+            ],
+            "fine_prompt": [
+              8,
+              973
+            ]
+          },
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              648
+            ],
+            "coarse_prompt": [
+              2,
+              973
+            ],
+            "fine_prompt": [
+              8,
+              973
+            ]
+          },
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "fine",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              648
+            ],
+            "coarse_prompt": [
+              2,
+              973
+            ],
+            "fine_prompt": [
+              8,
+              973
+            ]
+          },
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "fine",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              648
+            ],
+            "coarse_prompt": [
+              2,
+              973
+            ],
+            "fine_prompt": [
+              8,
+              973
+            ]
+          },
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        }
+      ],
+      "history_unchanged": true,
+      "status": "qualified_simulated"
+    },
+    {
+      "seed": 41005,
+      "configuration": "independent",
+      "history_sha256": "a43db1bb4844ed898bda3614243e6549cddca20081532a02094b4b70e188bf1d",
+      "enabled_stages": [],
+      "checks": [
+        {
+          "stage": "semantic",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "semantic",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "fine",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "fine",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        }
+      ],
+      "history_unchanged": true,
+      "status": "qualified_simulated"
+    },
+    {
+      "seed": 41005,
+      "configuration": "fine_only",
+      "history_sha256": "a43db1bb4844ed898bda3614243e6549cddca20081532a02094b4b70e188bf1d",
+      "enabled_stages": [
+        "fine"
+      ],
+      "checks": [
+        {
+          "stage": "semantic",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "semantic",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "fine",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              294
+            ],
+            "coarse_prompt": [
+              2,
+              441
+            ],
+            "fine_prompt": [
+              8,
+              441
+            ]
+          },
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "fine",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              294
+            ],
+            "coarse_prompt": [
+              2,
+              441
+            ],
+            "fine_prompt": [
+              8,
+              441
+            ]
+          },
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        }
+      ],
+      "history_unchanged": true,
+      "status": "qualified_simulated"
+    },
+    {
+      "seed": 41005,
+      "configuration": "coarse_fine",
+      "history_sha256": "a43db1bb4844ed898bda3614243e6549cddca20081532a02094b4b70e188bf1d",
+      "enabled_stages": [
+        "coarse",
+        "fine"
+      ],
+      "checks": [
+        {
+          "stage": "semantic",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "semantic",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              294
+            ],
+            "coarse_prompt": [
+              2,
+              441
+            ],
+            "fine_prompt": [
+              8,
+              441
+            ]
+          },
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              294
+            ],
+            "coarse_prompt": [
+              2,
+              441
+            ],
+            "fine_prompt": [
+              8,
+              441
+            ]
+          },
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "fine",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              294
+            ],
+            "coarse_prompt": [
+              2,
+              441
+            ],
+            "fine_prompt": [
+              8,
+              441
+            ]
+          },
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "fine",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              294
+            ],
+            "coarse_prompt": [
+              2,
+              441
+            ],
+            "fine_prompt": [
+              8,
+              441
+            ]
+          },
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        }
+      ],
+      "history_unchanged": true,
+      "status": "qualified_simulated"
+    },
+    {
+      "seed": 41005,
+      "configuration": "full_history",
+      "history_sha256": "a43db1bb4844ed898bda3614243e6549cddca20081532a02094b4b70e188bf1d",
+      "enabled_stages": [
+        "semantic",
+        "coarse",
+        "fine"
+      ],
+      "checks": [
+        {
+          "stage": "semantic",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              294
+            ],
+            "coarse_prompt": [
+              2,
+              441
+            ],
+            "fine_prompt": [
+              8,
+              441
+            ]
+          },
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "semantic",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              294
+            ],
+            "coarse_prompt": [
+              2,
+              441
+            ],
+            "fine_prompt": [
+              8,
+              441
+            ]
+          },
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              294
+            ],
+            "coarse_prompt": [
+              2,
+              441
+            ],
+            "fine_prompt": [
+              8,
+              441
+            ]
+          },
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              294
+            ],
+            "coarse_prompt": [
+              2,
+              441
+            ],
+            "fine_prompt": [
+              8,
+              441
+            ]
+          },
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "fine",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              294
+            ],
+            "coarse_prompt": [
+              2,
+              441
+            ],
+            "fine_prompt": [
+              8,
+              441
+            ]
+          },
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "fine",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              294
+            ],
+            "coarse_prompt": [
+              2,
+              441
+            ],
+            "fine_prompt": [
+              8,
+              441
+            ]
+          },
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        }
+      ],
+      "history_unchanged": true,
+      "status": "qualified_simulated"
+    },
+    {
+      "seed": 41006,
+      "configuration": "independent",
+      "history_sha256": "030db4866d16e0ae1bf86a88bfbdce2dfda0d2f2169874da1b248b4436c8beae",
+      "enabled_stages": [],
+      "checks": [
+        {
+          "stage": "semantic",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "semantic",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "fine",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "fine",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        }
+      ],
+      "history_unchanged": true,
+      "status": "qualified_simulated"
+    },
+    {
+      "seed": 41006,
+      "configuration": "fine_only",
+      "history_sha256": "030db4866d16e0ae1bf86a88bfbdce2dfda0d2f2169874da1b248b4436c8beae",
+      "enabled_stages": [
+        "fine"
+      ],
+      "checks": [
+        {
+          "stage": "semantic",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "semantic",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "fine",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              747
+            ],
+            "coarse_prompt": [
+              2,
+              1122
+            ],
+            "fine_prompt": [
+              8,
+              1122
+            ]
+          },
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "fine",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              747
+            ],
+            "coarse_prompt": [
+              2,
+              1122
+            ],
+            "fine_prompt": [
+              8,
+              1122
+            ]
+          },
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        }
+      ],
+      "history_unchanged": true,
+      "status": "qualified_simulated"
+    },
+    {
+      "seed": 41006,
+      "configuration": "coarse_fine",
+      "history_sha256": "030db4866d16e0ae1bf86a88bfbdce2dfda0d2f2169874da1b248b4436c8beae",
+      "enabled_stages": [
+        "coarse",
+        "fine"
+      ],
+      "checks": [
+        {
+          "stage": "semantic",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "semantic",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null,
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              747
+            ],
+            "coarse_prompt": [
+              2,
+              1122
+            ],
+            "fine_prompt": [
+              8,
+              1122
+            ]
+          },
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              747
+            ],
+            "coarse_prompt": [
+              2,
+              1122
+            ],
+            "fine_prompt": [
+              8,
+              1122
+            ]
+          },
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "fine",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              747
+            ],
+            "coarse_prompt": [
+              2,
+              1122
+            ],
+            "fine_prompt": [
+              8,
+              1122
+            ]
+          },
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "fine",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              747
+            ],
+            "coarse_prompt": [
+              2,
+              1122
+            ],
+            "fine_prompt": [
+              8,
+              1122
+            ]
+          },
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        }
+      ],
+      "history_unchanged": true,
+      "status": "qualified_simulated"
+    },
+    {
+      "seed": 41006,
+      "configuration": "full_history",
+      "history_sha256": "030db4866d16e0ae1bf86a88bfbdce2dfda0d2f2169874da1b248b4436c8beae",
+      "enabled_stages": [
+        "semantic",
+        "coarse",
+        "fine"
+      ],
+      "checks": [
+        {
+          "stage": "semantic",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              747
+            ],
+            "coarse_prompt": [
+              2,
+              1122
+            ],
+            "fine_prompt": [
+              8,
+              1122
+            ]
+          },
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "semantic",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              747
+            ],
+            "coarse_prompt": [
+              2,
+              1122
+            ],
+            "fine_prompt": [
+              8,
+              1122
+            ]
+          },
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              747
+            ],
+            "coarse_prompt": [
+              2,
+              1122
+            ],
+            "fine_prompt": [
+              8,
+              1122
+            ]
+          },
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              747
+            ],
+            "coarse_prompt": [
+              2,
+              1122
+            ],
+            "fine_prompt": [
+              8,
+              1122
+            ]
+          },
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "fine",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              747
+            ],
+            "coarse_prompt": [
+              2,
+              1122
+            ],
+            "fine_prompt": [
+              8,
+              1122
+            ]
+          },
+          "call_style": "bound",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        },
+        {
+          "stage": "fine",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              747
+            ],
+            "coarse_prompt": [
+              2,
+              1122
+            ],
+            "fine_prompt": [
+              8,
+              1122
+            ]
+          },
+          "call_style": "keyword",
+          "return_value_preserved": true,
+          "spy_called_once": true
+        }
+      ],
+      "history_unchanged": true,
+      "status": "qualified_simulated"
+    }
+  ],
+  "negative_checks": [
+    {
+      "name": "unexpected_incoming_history",
+      "rejected_before_stage_call": true
+    },
+    {
+      "name": "unknown_stage",
+      "rejected_before_stage_call": true
+    },
+    {
+      "name": "unknown_enabled_stage",
+      "rejected_before_stage_call": true
+    },
+    {
+      "name": "malformed_history",
+      "rejected_before_stage_call": true
+    }
+  ],
+  "versions": {
+    "transformers": "4.57.3",
+    "torch": "2.10.0+rocm7.1",
+    "numpy": "2.5.4"
+  },
+  "source_audit": {
+    "installed_methods": {
+      "bark_generate": {
+        "sha256": "d88b5b2b0506dc13ea7a1526c0361a72b517ee55c8e3adbe7f40f5b165e8c9c0",
+        "signature": "(self, input_ids: Optional[torch.Tensor] = None, history_prompt: Optional[dict[str, torch.Tensor]] = None, return_output_lengths: Optional[bool] = None, **kwargs) -> torch.LongTensor"
+      },
+      "semantic_generate": {
+        "sha256": "3c1125566686c476f2f9980ec5d9ae2ab1883a257d74b93a0856148d234f4feb",
+        "signature": "(self, input_ids: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, history_prompt: Optional[dict[str, torch.Tensor]] = None, attention_mask: Optional[torch.Tensor] = None, **kwargs) -> torch.LongTensor"
+      },
+      "coarse_generate": {
+        "sha256": "dd306660e4fee0e0c4c30a7b2de573c9a549f5d8041e8e7cf359b17eb9d91fc1",
+        "signature": "(self, semantic_output: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, coarse_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkCoarseGenerationConfig] = None, codebook_size: int = 1024, history_prompt: Optional[dict[str, torch.Tensor]] = None, return_output_lengths: Optional[bool] = None, **kwargs) -> Union[torch.LongTensor, tuple[torch.LongTensor, torch.LongTensor]]"
+      },
+      "fine_generate": {
+        "sha256": "bba036775661de115c8e6e455278a09dea6767e8a7631dc1d00e6fe3e6e477f1",
+        "signature": "(self, coarse_output: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, coarse_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkCoarseGenerationConfig] = None, fine_generation_config: transformers.models.bark.generation_configuration_bark.BarkFineGenerationConfig = None, codebook_size: int = 1024, history_prompt: Optional[dict[str, torch.Tensor]] = None, **kwargs) -> torch.LongTensor"
+      }
+    },
+    "top_level_forwarding": [
+      {
+        "stage": "semantic",
+        "line": 87,
+        "direct_history_forwarding": true
+      },
+      {
+        "stage": "coarse",
+        "line": 97,
+        "direct_history_forwarding": true
+      },
+      {
+        "stage": "fine",
+        "line": 116,
+        "direct_history_forwarding": true
+      }
+    ],
+    "additional_top_level_history_uses": [],
+    "direct_stage_routing_feasible": true,
+    "history_window_source_sha256": "215d505b6fef1224f84f6a0c49903f48446a133f1ec526fb6ebe190001960be0"
+  },
+  "generation_config_sha256": "ab2969fcd40e085bc924ad99ad419c27f62f5acb61afac5de7490ab0c796b5b9",
+  "configured_history_limits": {
+    "semantic_max_input_tokens": 256,
+    "coarse_max_history_tokens": 630,
+    "fine_max_history_frames": 512
+  },
+  "simulated_stage_calls_passed": 72,
+  "routing_helper_sha256": "7b7cba0aea4a5379ef2580d71892a313796ea2f6d996095f4275e8b86b2ee48e",
+  "ready_for_live_equivalence_test": true,
+  "interpretation": "Installed stage interfaces and synthetic routing behavior qualified. Direct top-level forwarding was audited without model inference. Live no-history waveform equivalence and selective conditioning remain untested."
+}
