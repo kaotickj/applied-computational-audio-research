@@ -1,0 +1,388 @@
+{
+  "experiment": "MS-BARK-VOCOS-PREP",
+  "experiment_revision": 1,
+  "status": "executed",
+  "torch": "2.10.0+rocm7.1",
+  "numpy": "2.5.4",
+  "backend": "CPU",
+  "new_generations": 0,
+  "decoder_inference": false,
+  "codebooks": [
+    {
+      "index": 0,
+      "shape": [
+        1024,
+        128
+      ],
+      "bark_tensor_sha256": "e8dcfe68ad3f9a837dbe097da425a74a29bb2d8db9496e6dc7d502cf5ebb7adb",
+      "vocos_tensor_sha256": "e8dcfe68ad3f9a837dbe097da425a74a29bb2d8db9496e6dc7d502cf5ebb7adb",
+      "exact_equal": true,
+      "unequal_elements": 0,
+      "maximum_absolute_difference": 0.0,
+      "rms_difference": 0.0
+    },
+    {
+      "index": 1,
+      "shape": [
+        1024,
+        128
+      ],
+      "bark_tensor_sha256": "4195180ccbfd177228d413cc329033bada564a4079fd4b3755eafdb36f5f1b65",
+      "vocos_tensor_sha256": "4195180ccbfd177228d413cc329033bada564a4079fd4b3755eafdb36f5f1b65",
+      "exact_equal": true,
+      "unequal_elements": 0,
+      "maximum_absolute_difference": 0.0,
+      "rms_difference": 0.0
+    },
+    {
+      "index": 2,
+      "shape": [
+        1024,
+        128
+      ],
+      "bark_tensor_sha256": "324bb51abc478f57cc99f83e04765204df34c0fa263384fa717e3a30899b0151",
+      "vocos_tensor_sha256": "324bb51abc478f57cc99f83e04765204df34c0fa263384fa717e3a30899b0151",
+      "exact_equal": true,
+      "unequal_elements": 0,
+      "maximum_absolute_difference": 0.0,
+      "rms_difference": 0.0
+    },
+    {
+      "index": 3,
+      "shape": [
+        1024,
+        128
+      ],
+      "bark_tensor_sha256": "2a7bf77977611713a2ea5251c88036feed2712c71b1107a80b46011eb4df6b6f",
+      "vocos_tensor_sha256": "2a7bf77977611713a2ea5251c88036feed2712c71b1107a80b46011eb4df6b6f",
+      "exact_equal": true,
+      "unequal_elements": 0,
+      "maximum_absolute_difference": 0.0,
+      "rms_difference": 0.0
+    },
+    {
+      "index": 4,
+      "shape": [
+        1024,
+        128
+      ],
+      "bark_tensor_sha256": "564be227f07e23a3c1d67f5ebbe73ef1125ad03b6376cf4ae3ed6309c24e5d6c",
+      "vocos_tensor_sha256": "564be227f07e23a3c1d67f5ebbe73ef1125ad03b6376cf4ae3ed6309c24e5d6c",
+      "exact_equal": true,
+      "unequal_elements": 0,
+      "maximum_absolute_difference": 0.0,
+      "rms_difference": 0.0
+    },
+    {
+      "index": 5,
+      "shape": [
+        1024,
+        128
+      ],
+      "bark_tensor_sha256": "6453541bcd384e90baab1f8c8b6b3f9aa61150dede37edc8514b2eacc7f9279c",
+      "vocos_tensor_sha256": "6453541bcd384e90baab1f8c8b6b3f9aa61150dede37edc8514b2eacc7f9279c",
+      "exact_equal": true,
+      "unequal_elements": 0,
+      "maximum_absolute_difference": 0.0,
+      "rms_difference": 0.0
+    },
+    {
+      "index": 6,
+      "shape": [
+        1024,
+        128
+      ],
+      "bark_tensor_sha256": "e097a91e5f77e46c07c79dd59fd4dbc4c5582b43f3490f14959a0915e93c7073",
+      "vocos_tensor_sha256": "e097a91e5f77e46c07c79dd59fd4dbc4c5582b43f3490f14959a0915e93c7073",
+      "exact_equal": true,
+      "unequal_elements": 0,
+      "maximum_absolute_difference": 0.0,
+      "rms_difference": 0.0
+    },
+    {
+      "index": 7,
+      "shape": [
+        1024,
+        128
+      ],
+      "bark_tensor_sha256": "caadc0e308294840bace30fb7fe2dcced75f6521ccf1afd382e5ae663481a7d5",
+      "vocos_tensor_sha256": "caadc0e308294840bace30fb7fe2dcced75f6521ccf1afd382e5ae663481a7d5",
+      "exact_equal": true,
+      "unequal_elements": 0,
+      "maximum_absolute_difference": 0.0,
+      "rms_difference": 0.0
+    }
+  ],
+  "frozen_inputs": [
+    {
+      "id": "phrase-B-41103",
+      "sha256": "ae50b27fdd2a1b3f43d8b1b0ac13f1d1211e0631f78f357df2b94ada48717355",
+      "shape": [
+        1,
+        8,
+        432
+      ],
+      "minimum": 0,
+      "maximum": 1022,
+      "verified": true
+    },
+    {
+      "id": "phrase-B-41102",
+      "sha256": "8c090d3da83f4abfd0be1ecf1f5bab10a406482f1fc8bf29ec034c4ba527fd76",
+      "shape": [
+        1,
+        8,
+        312
+      ],
+      "minimum": 0,
+      "maximum": 1023,
+      "verified": true
+    },
+    {
+      "id": "phrase-A-41101",
+      "sha256": "d7426b78fb85a2e1247834a76bda9b0453444d4a11c486767555a0d832b5c2d1",
+      "shape": [
+        1,
+        8,
+        787
+      ],
+      "minimum": 11,
+      "maximum": 1021,
+      "verified": true
+    },
+    {
+      "id": "phrase-A-41103",
+      "sha256": "f9e93b1a3cfd3669a46ec8b4ad859d5dd4bb12e876fdbcd381c3bd0041796e8f",
+      "shape": [
+        1,
+        8,
+        1121
+      ],
+      "minimum": 0,
+      "maximum": 1023,
+      "verified": true
+    },
+    {
+      "id": "phrase-B-41101",
+      "sha256": "b70a868a864788b338f8136702c2d583d8bd71c7e6495003627c6bdaa418d694",
+      "shape": [
+        1,
+        8,
+        350
+      ],
+      "minimum": 0,
+      "maximum": 1023,
+      "verified": true
+    },
+    {
+      "id": "phrase-A-41102",
+      "sha256": "ef1976b752d9381b45c6330e450dc5427589126ad217a0503da2ee74d7342e7b",
+      "shape": [
+        1,
+        8,
+        281
+      ],
+      "minimum": 5,
+      "maximum": 1023,
+      "verified": true
+    }
+  ],
+  "vocos_manifest": {
+    "repository": "charactr/vocos-encodec-24khz",
+    "revision": "8853c58dec981b99fa1ff39bd31243443939d351",
+    "declared_license": "mit",
+    "files": {
+      "README.md": {
+        "bytes": 2226,
+        "sha256": "f6e61b53f8ed5aad3e10aff2d7e53592e3ff28d903e2b8775f78745530db9f78",
+        "hub_lfs_sha256": null,
+        "hub_git_blob": "ee1550910386edecd77cb660c3a8339471ff891e",
+        "verification": "hub_git_blob_sha1"
+      },
+      "config.yaml": {
+        "bytes": 503,
+        "sha256": "43b8b45282e8eeb424e29937badf7b92743dfb68b78299fcbbf64c880f971cb2",
+        "hub_lfs_sha256": null,
+        "hub_git_blob": "943725ef0c2ce567f75551dfed0cf5c4e01c8908",
+        "verification": "hub_git_blob_sha1"
+      },
+      "pytorch_model.bin": {
+        "bytes": 40356708,
+        "sha256": "23a2069d616c02ad5cf1332f458be05ff4d5b2ff477bffbe882d370d6b244067",
+        "hub_lfs_sha256": "23a2069d616c02ad5cf1332f458be05ff4d5b2ff477bffbe882d370d6b244067",
+        "hub_git_blob": null,
+        "verification": "hub_lfs_sha256"
+      }
+    }
+  },
+  "bark_weights_sha256": "4e3d407b9b3b619da184c85786c88e5e35f90f9089303e16db696ed0be477989",
+  "vocos_config": {
+    "feature_extractor": {
+      "class_path": "vocos.feature_extractors.EncodecFeatures",
+      "init_args": {
+        "encodec_model": "encodec_24khz",
+        "bandwidths": [
+          1.5,
+          3.0,
+          6.0,
+          12.0
+        ],
+        "train_codebooks": false
+      }
+    },
+    "backbone": {
+      "class_path": "vocos.models.VocosBackbone",
+      "init_args": {
+        "input_channels": 128,
+        "dim": 384,
+        "intermediate_dim": 1152,
+        "num_layers": 8,
+        "adanorm_num_embeddings": 4
+      }
+    },
+    "head": {
+      "class_path": "vocos.heads.ISTFTHead",
+      "init_args": {
+        "dim": 384,
+        "n_fft": 1280,
+        "hop_length": 320,
+        "padding": "same"
+      }
+    }
+  },
+  "vocos_checkpoint_tensor_keys": [
+    "backbone.convnext.0.dwconv.bias",
+    "backbone.convnext.0.dwconv.weight",
+    "backbone.convnext.0.gamma",
+    "backbone.convnext.0.norm.scale.weight",
+    "backbone.convnext.0.norm.shift.weight",
+    "backbone.convnext.0.pwconv1.bias",
+    "backbone.convnext.0.pwconv1.weight",
+    "backbone.convnext.0.pwconv2.bias",
+    "backbone.convnext.0.pwconv2.weight",
+    "backbone.convnext.1.dwconv.bias",
+    "backbone.convnext.1.dwconv.weight",
+    "backbone.convnext.1.gamma",
+    "backbone.convnext.1.norm.scale.weight",
+    "backbone.convnext.1.norm.shift.weight",
+    "backbone.convnext.1.pwconv1.bias",
+    "backbone.convnext.1.pwconv1.weight",
+    "backbone.convnext.1.pwconv2.bias",
+    "backbone.convnext.1.pwconv2.weight",
+    "backbone.convnext.2.dwconv.bias",
+    "backbone.convnext.2.dwconv.weight",
+    "backbone.convnext.2.gamma",
+    "backbone.convnext.2.norm.scale.weight",
+    "backbone.convnext.2.norm.shift.weight",
+    "backbone.convnext.2.pwconv1.bias",
+    "backbone.convnext.2.pwconv1.weight",
+    "backbone.convnext.2.pwconv2.bias",
+    "backbone.convnext.2.pwconv2.weight",
+    "backbone.convnext.3.dwconv.bias",
+    "backbone.convnext.3.dwconv.weight",
+    "backbone.convnext.3.gamma",
+    "backbone.convnext.3.norm.scale.weight",
+    "backbone.convnext.3.norm.shift.weight",
+    "backbone.convnext.3.pwconv1.bias",
+    "backbone.convnext.3.pwconv1.weight",
+    "backbone.convnext.3.pwconv2.bias",
+    "backbone.convnext.3.pwconv2.weight",
+    "backbone.convnext.4.dwconv.bias",
+    "backbone.convnext.4.dwconv.weight",
+    "backbone.convnext.4.gamma",
+    "backbone.convnext.4.norm.scale.weight",
+    "backbone.convnext.4.norm.shift.weight",
+    "backbone.convnext.4.pwconv1.bias",
+    "backbone.convnext.4.pwconv1.weight",
+    "backbone.convnext.4.pwconv2.bias",
+    "backbone.convnext.4.pwconv2.weight",
+    "backbone.convnext.5.dwconv.bias",
+    "backbone.convnext.5.dwconv.weight",
+    "backbone.convnext.5.gamma",
+    "backbone.convnext.5.norm.scale.weight",
+    "backbone.convnext.5.norm.shift.weight",
+    "backbone.convnext.5.pwconv1.bias",
+    "backbone.convnext.5.pwconv1.weight",
+    "backbone.convnext.5.pwconv2.bias",
+    "backbone.convnext.5.pwconv2.weight",
+    "backbone.convnext.6.dwconv.bias",
+    "backbone.convnext.6.dwconv.weight",
+    "backbone.convnext.6.gamma",
+    "backbone.convnext.6.norm.scale.weight",
+    "backbone.convnext.6.norm.shift.weight",
+    "backbone.convnext.6.pwconv1.bias",
+    "backbone.convnext.6.pwconv1.weight",
+    "backbone.convnext.6.pwconv2.bias",
+    "backbone.convnext.6.pwconv2.weight",
+    "backbone.convnext.7.dwconv.bias",
+    "backbone.convnext.7.dwconv.weight",
+    "backbone.convnext.7.gamma",
+    "backbone.convnext.7.norm.scale.weight",
+    "backbone.convnext.7.norm.shift.weight",
+    "backbone.convnext.7.pwconv1.bias",
+    "backbone.convnext.7.pwconv1.weight",
+    "backbone.convnext.7.pwconv2.bias",
+    "backbone.convnext.7.pwconv2.weight",
+    "backbone.embed.bias",
+    "backbone.embed.weight",
+    "backbone.final_layer_norm.bias",
+    "backbone.final_layer_norm.weight",
+    "backbone.norm.scale.weight",
+    "backbone.norm.shift.weight",
+    "feature_extractor.codebook_weights",
+    "head.istft.window",
+    "head.out.bias",
+    "head.out.weight"
+  ],
+  "vocos_codebook_shape": [
+    16384,
+    128
+  ],
+  "vocos_codebook_sha256": "f525317275e8ef984fe20fbaddacb22c6655499d24169c9f9f2f35f4414f159c",
+  "vocos_state_tensor_count": 82,
+  "bark_codebook_keys": [
+    "codec_model.quantizer.layers.0.codebook.embed",
+    "codec_model.quantizer.layers.1.codebook.embed",
+    "codec_model.quantizer.layers.10.codebook.embed",
+    "codec_model.quantizer.layers.11.codebook.embed",
+    "codec_model.quantizer.layers.12.codebook.embed",
+    "codec_model.quantizer.layers.13.codebook.embed",
+    "codec_model.quantizer.layers.14.codebook.embed",
+    "codec_model.quantizer.layers.15.codebook.embed",
+    "codec_model.quantizer.layers.16.codebook.embed",
+    "codec_model.quantizer.layers.17.codebook.embed",
+    "codec_model.quantizer.layers.18.codebook.embed",
+    "codec_model.quantizer.layers.19.codebook.embed",
+    "codec_model.quantizer.layers.2.codebook.embed",
+    "codec_model.quantizer.layers.20.codebook.embed",
+    "codec_model.quantizer.layers.21.codebook.embed",
+    "codec_model.quantizer.layers.22.codebook.embed",
+    "codec_model.quantizer.layers.23.codebook.embed",
+    "codec_model.quantizer.layers.24.codebook.embed",
+    "codec_model.quantizer.layers.25.codebook.embed",
+    "codec_model.quantizer.layers.26.codebook.embed",
+    "codec_model.quantizer.layers.27.codebook.embed",
+    "codec_model.quantizer.layers.28.codebook.embed",
+    "codec_model.quantizer.layers.29.codebook.embed",
+    "codec_model.quantizer.layers.3.codebook.embed",
+    "codec_model.quantizer.layers.30.codebook.embed",
+    "codec_model.quantizer.layers.31.codebook.embed",
+    "codec_model.quantizer.layers.4.codebook.embed",
+    "codec_model.quantizer.layers.5.codebook.embed",
+    "codec_model.quantizer.layers.6.codebook.embed",
+    "codec_model.quantizer.layers.7.codebook.embed",
+    "codec_model.quantizer.layers.8.codebook.embed",
+    "codec_model.quantizer.layers.9.codebook.embed"
+  ],
+  "summary": {
+    "codebooks_compared": 8,
+    "exact_codebook_matches": 8,
+    "unequal_codebooks": 0,
+    "verified_frozen_inputs": 6,
+    "codebook_compatibility_qualified": true,
+    "decoder_runtime_qualified": false,
+    "new_generations": 0
+  },
+  "elapsed_seconds": 2.8665198649978265,
+  "limitations": "Stored acoustic codebook compatibility only. No Vocos model instantiation, feature decoding, waveform reconstruction, ROCm qualification or perceptual evaluation was performed. Declared license is not comprehensive training-data rights verification."
+}
