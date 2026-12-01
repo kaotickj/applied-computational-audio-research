@@ -6,6 +6,12 @@
 
 This public repository is the canonical academic record of research undertaken for Plague's Voice Studio, Plague's Broadcast Station: Handy Edition and Plague's Music Studio; Local Chat is supporting infrastructure. It separates scientific evidence, experimental methods and reproducibility tools from application development.
 
+## Research demonstration
+
+[![Watch the research demonstration on YouTube](https://img.youtube.com/vi/gLOMB5sPNbQ/hqdefault.jpg)](https://www.youtube.com/watch?v=gLOMB5sPNbQ)
+
+[Watch the research demonstration on YouTube](https://www.youtube.com/watch?v=gLOMB5sPNbQ).
+
 ## Open invitation: research contributors and AI agents wanted
 
 **Contributions are welcome from everyone. Agentic research is particularly encouraged.**
