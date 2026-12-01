@@ -1,0 +1,610 @@
+{
+  "experiment": "MS-BARK-06B",
+  "revision": 1,
+  "status": "executed",
+  "new_generations": 0,
+  "recognition_runs": 18,
+  "frozen_recognition_index_sha256": "d7e7b959973ab5f836b42ea34f566321eab36fe95e0805cef058d33d30724ca4",
+  "reference_word_count": 13,
+  "conditions": [
+    {
+      "id": "preferred-41004",
+      "seed": 41004,
+      "engine": "qwen",
+      "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "6c7a7996fe5ebcc274213fb5b8954df128c85de50afff409247f0d11a8572302",
+      "raw_result_sha256": "a0131fe4a268f3f241c9d5c965ae42ab4612d044ad7c1c9302cc18c6bd6b02a0",
+      "elapsed_seconds": 5.612965244974475,
+      "reference_words": 13,
+      "recognized_words": 0,
+      "edit_distance": 13,
+      "substitutions": 0,
+      "deletions": 13,
+      "insertions": 0,
+      "wer": 1.0,
+      "exact_match": false,
+      "empty_transcript": true
+    },
+    {
+      "id": "default-41006",
+      "seed": 41006,
+      "engine": "qwen",
+      "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "faefa3fe809fe6f38b70387f43a420269b85732986318a487747f00cdfe1ac62",
+      "raw_result_sha256": "ec2dd818453774a85175da6d9c5607aedb0e10cbc6987fb9218145bd83179efa",
+      "elapsed_seconds": 1.5581866839784198,
+      "reference_words": 13,
+      "recognized_words": 7,
+      "edit_distance": 6,
+      "substitutions": 0,
+      "deletions": 6,
+      "insertions": 0,
+      "wer": 0.46153846153846156,
+      "exact_match": false,
+      "empty_transcript": false
+    },
+    {
+      "id": "default-41005",
+      "seed": 41005,
+      "engine": "qwen",
+      "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "74914d58eebf673e4cb6fc8e1b6743d80f200b9eaf157f1ce38c715a35b7910d",
+      "raw_result_sha256": "4d6209abd405bfbb94d0a643daf45645f0debb63a52f3fc3f17cf28706dbefd2",
+      "elapsed_seconds": 1.6544040569569916,
+      "reference_words": 13,
+      "recognized_words": 13,
+      "edit_distance": 6,
+      "substitutions": 4,
+      "deletions": 1,
+      "insertions": 1,
+      "wer": 0.46153846153846156,
+      "exact_match": false,
+      "empty_transcript": false
+    },
+    {
+      "id": "preferred-41005",
+      "seed": 41005,
+      "engine": "qwen",
+      "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "19dd920647bcf17d67e2774573f014b77f5b0995b2e1e3c4ee175fa2b48f7a06",
+      "raw_result_sha256": "074175ddce89fbb53851e91a16d5974ecac9f27e00ef65d754976cbdedc9f795",
+      "elapsed_seconds": 1.468830568017438,
+      "reference_words": 13,
+      "recognized_words": 7,
+      "edit_distance": 6,
+      "substitutions": 0,
+      "deletions": 6,
+      "insertions": 0,
+      "wer": 0.46153846153846156,
+      "exact_match": false,
+      "empty_transcript": false
+    },
+    {
+      "id": "default-41004",
+      "seed": 41004,
+      "engine": "qwen",
+      "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "c0e24c13b64a124409e0a47ad64e23be29f0f5bd6cacd7d6a54cbf2d7e76057c",
+      "raw_result_sha256": "cde5e1e089b2caf30ea3eab88eb898969b064cd75b35a6aa0395c0f62508c70d",
+      "elapsed_seconds": 1.6006867769756354,
+      "reference_words": 13,
+      "recognized_words": 10,
+      "edit_distance": 6,
+      "substitutions": 3,
+      "deletions": 3,
+      "insertions": 0,
+      "wer": 0.46153846153846156,
+      "exact_match": false,
+      "empty_transcript": false
+    },
+    {
+      "id": "preferred-41006",
+      "seed": 41006,
+      "engine": "qwen",
+      "model": "handy-computer/Qwen3-ASR-1.7B-gguf/Qwen3-ASR-1.7B-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "5805f9623b1317dbdc54031f6995557084f0daa1fc65c80a3f2928c63f65da87",
+      "raw_result_sha256": "d77e72172b94c672d3952e4d591153fd5dda615949617a2fffc2e0a36ef6fc34",
+      "elapsed_seconds": 1.5092592790024355,
+      "reference_words": 13,
+      "recognized_words": 2,
+      "edit_distance": 12,
+      "substitutions": 1,
+      "deletions": 11,
+      "insertions": 0,
+      "wer": 0.9230769230769231,
+      "exact_match": false,
+      "empty_transcript": false
+    },
+    {
+      "id": "preferred-41004",
+      "seed": 41004,
+      "engine": "cohere",
+      "model": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "6c7a7996fe5ebcc274213fb5b8954df128c85de50afff409247f0d11a8572302",
+      "raw_result_sha256": "c2f12ec956d65c6676f9a09e634bb45d11b51e4a43e4cc0168a36ac4d16c901c",
+      "elapsed_seconds": 5.814847164961975,
+      "reference_words": 13,
+      "recognized_words": 2,
+      "edit_distance": 13,
+      "substitutions": 2,
+      "deletions": 11,
+      "insertions": 0,
+      "wer": 1.0,
+      "exact_match": false,
+      "empty_transcript": false
+    },
+    {
+      "id": "default-41006",
+      "seed": 41006,
+      "engine": "cohere",
+      "model": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "faefa3fe809fe6f38b70387f43a420269b85732986318a487747f00cdfe1ac62",
+      "raw_result_sha256": "aa76077b5ee8433c0f26fcc7a2b7362436e85235866a9df94b9203236f694bc9",
+      "elapsed_seconds": 1.7043256090255454,
+      "reference_words": 13,
+      "recognized_words": 7,
+      "edit_distance": 6,
+      "substitutions": 0,
+      "deletions": 6,
+      "insertions": 0,
+      "wer": 0.46153846153846156,
+      "exact_match": false,
+      "empty_transcript": false
+    },
+    {
+      "id": "default-41005",
+      "seed": 41005,
+      "engine": "cohere",
+      "model": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "74914d58eebf673e4cb6fc8e1b6743d80f200b9eaf157f1ce38c715a35b7910d",
+      "raw_result_sha256": "0e55227f5b646b56bafa579d28722d59be7ac71ac9db101e3c3ca48f258aa45b",
+      "elapsed_seconds": 1.9292436109972186,
+      "reference_words": 13,
+      "recognized_words": 13,
+      "edit_distance": 11,
+      "substitutions": 11,
+      "deletions": 0,
+      "insertions": 0,
+      "wer": 0.8461538461538461,
+      "exact_match": false,
+      "empty_transcript": false
+    },
+    {
+      "id": "preferred-41005",
+      "seed": 41005,
+      "engine": "cohere",
+      "model": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "19dd920647bcf17d67e2774573f014b77f5b0995b2e1e3c4ee175fa2b48f7a06",
+      "raw_result_sha256": "c722e857e7eedd6eaba5457a6a809b3053ed75934edc5a34f2c5d68bc82a42b2",
+      "elapsed_seconds": 1.6991919039865024,
+      "reference_words": 13,
+      "recognized_words": 7,
+      "edit_distance": 6,
+      "substitutions": 0,
+      "deletions": 6,
+      "insertions": 0,
+      "wer": 0.46153846153846156,
+      "exact_match": false,
+      "empty_transcript": false
+    },
+    {
+      "id": "default-41004",
+      "seed": 41004,
+      "engine": "cohere",
+      "model": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "c0e24c13b64a124409e0a47ad64e23be29f0f5bd6cacd7d6a54cbf2d7e76057c",
+      "raw_result_sha256": "ef73ea9d6df0155be81afce394cf662d1e5e08dc5b0d63f43c3694289016f6f8",
+      "elapsed_seconds": 1.832189520006068,
+      "reference_words": 13,
+      "recognized_words": 7,
+      "edit_distance": 7,
+      "substitutions": 1,
+      "deletions": 6,
+      "insertions": 0,
+      "wer": 0.5384615384615384,
+      "exact_match": false,
+      "empty_transcript": false
+    },
+    {
+      "id": "preferred-41006",
+      "seed": 41006,
+      "engine": "cohere",
+      "model": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "5805f9623b1317dbdc54031f6995557084f0daa1fc65c80a3f2928c63f65da87",
+      "raw_result_sha256": "cc9ad8d3eeb33b47c7234f853e4793efd8ea8cb7fd3189a6112dfd8090776d7b",
+      "elapsed_seconds": 1.673629652010277,
+      "reference_words": 13,
+      "recognized_words": 2,
+      "edit_distance": 12,
+      "substitutions": 1,
+      "deletions": 11,
+      "insertions": 0,
+      "wer": 0.9230769230769231,
+      "exact_match": false,
+      "empty_transcript": false
+    },
+    {
+      "id": "preferred-41004",
+      "seed": 41004,
+      "engine": "canary",
+      "model": "handy-computer/canary-qwen-2.5b-gguf/canary-qwen-2.5b-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "6c7a7996fe5ebcc274213fb5b8954df128c85de50afff409247f0d11a8572302",
+      "raw_result_sha256": "01125f3ec76c13185b998d559ae92275c8c78a5b48f55658fae62562dd3b19ce",
+      "elapsed_seconds": 7.784321736020502,
+      "reference_words": 13,
+      "recognized_words": 1,
+      "edit_distance": 13,
+      "substitutions": 1,
+      "deletions": 12,
+      "insertions": 0,
+      "wer": 1.0,
+      "exact_match": false,
+      "empty_transcript": false
+    },
+    {
+      "id": "default-41006",
+      "seed": 41006,
+      "engine": "canary",
+      "model": "handy-computer/canary-qwen-2.5b-gguf/canary-qwen-2.5b-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "faefa3fe809fe6f38b70387f43a420269b85732986318a487747f00cdfe1ac62",
+      "raw_result_sha256": "1d3706413b34c076c29edb5e144d1eabeb9d342840dcd150446ea661e222204d",
+      "elapsed_seconds": 2.5111421839683317,
+      "reference_words": 13,
+      "recognized_words": 7,
+      "edit_distance": 6,
+      "substitutions": 0,
+      "deletions": 6,
+      "insertions": 0,
+      "wer": 0.46153846153846156,
+      "exact_match": false,
+      "empty_transcript": false
+    },
+    {
+      "id": "default-41005",
+      "seed": 41005,
+      "engine": "canary",
+      "model": "handy-computer/canary-qwen-2.5b-gguf/canary-qwen-2.5b-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "74914d58eebf673e4cb6fc8e1b6743d80f200b9eaf157f1ce38c715a35b7910d",
+      "raw_result_sha256": "74e487dc9446bd739298de6c3446eecb2141e88c37b56cf788d3db1f0b248fcf",
+      "elapsed_seconds": 2.698882676952053,
+      "reference_words": 13,
+      "recognized_words": 13,
+      "edit_distance": 9,
+      "substitutions": 7,
+      "deletions": 1,
+      "insertions": 1,
+      "wer": 0.6923076923076923,
+      "exact_match": false,
+      "empty_transcript": false
+    },
+    {
+      "id": "preferred-41005",
+      "seed": 41005,
+      "engine": "canary",
+      "model": "handy-computer/canary-qwen-2.5b-gguf/canary-qwen-2.5b-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "19dd920647bcf17d67e2774573f014b77f5b0995b2e1e3c4ee175fa2b48f7a06",
+      "raw_result_sha256": "c6d67d9ca747076f8b5f68dbea2dd4e16dace813101c95a5ef58800ae10aa754",
+      "elapsed_seconds": 2.489563126990106,
+      "reference_words": 13,
+      "recognized_words": 7,
+      "edit_distance": 6,
+      "substitutions": 0,
+      "deletions": 6,
+      "insertions": 0,
+      "wer": 0.46153846153846156,
+      "exact_match": false,
+      "empty_transcript": false
+    },
+    {
+      "id": "default-41004",
+      "seed": 41004,
+      "engine": "canary",
+      "model": "handy-computer/canary-qwen-2.5b-gguf/canary-qwen-2.5b-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "c0e24c13b64a124409e0a47ad64e23be29f0f5bd6cacd7d6a54cbf2d7e76057c",
+      "raw_result_sha256": "70bd9daf8e2c250e2c9de34ab9ccc1384b13a994040c22f618ad503c2ad42daf",
+      "elapsed_seconds": 2.5886555039905943,
+      "reference_words": 13,
+      "recognized_words": 10,
+      "edit_distance": 5,
+      "substitutions": 2,
+      "deletions": 3,
+      "insertions": 0,
+      "wer": 0.38461538461538464,
+      "exact_match": false,
+      "empty_transcript": false
+    },
+    {
+      "id": "preferred-41006",
+      "seed": 41006,
+      "engine": "canary",
+      "model": "handy-computer/canary-qwen-2.5b-gguf/canary-qwen-2.5b-Q8_0.gguf",
+      "bound_backend": "Vulkan0",
+      "derived_audio_sha256": "5805f9623b1317dbdc54031f6995557084f0daa1fc65c80a3f2928c63f65da87",
+      "raw_result_sha256": "3b04814eceec5b1e4f44339823c82343ad72e23d0589bd363025634bfd79b73d",
+      "elapsed_seconds": 2.4943497930071317,
+      "reference_words": 13,
+      "recognized_words": 2,
+      "edit_distance": 12,
+      "substitutions": 1,
+      "deletions": 11,
+      "insertions": 0,
+      "wer": 0.9230769230769231,
+      "exact_match": false,
+      "empty_transcript": false
+    }
+  ],
+  "engine_summaries": [
+    {
+      "engine": "qwen",
+      "configuration": "default",
+      "recordings": 3,
+      "reference_words": 39,
+      "substitutions": 7,
+      "deletions": 10,
+      "insertions": 1,
+      "aggregate_wer": 0.46153846153846156,
+      "exact_matches": 0,
+      "empty_transcripts": 0
+    },
+    {
+      "engine": "qwen",
+      "configuration": "preferred",
+      "recordings": 3,
+      "reference_words": 39,
+      "substitutions": 1,
+      "deletions": 30,
+      "insertions": 0,
+      "aggregate_wer": 0.7948717948717948,
+      "exact_matches": 0,
+      "empty_transcripts": 1
+    },
+    {
+      "engine": "cohere",
+      "configuration": "default",
+      "recordings": 3,
+      "reference_words": 39,
+      "substitutions": 12,
+      "deletions": 12,
+      "insertions": 0,
+      "aggregate_wer": 0.6153846153846154,
+      "exact_matches": 0,
+      "empty_transcripts": 0
+    },
+    {
+      "engine": "cohere",
+      "configuration": "preferred",
+      "recordings": 3,
+      "reference_words": 39,
+      "substitutions": 3,
+      "deletions": 28,
+      "insertions": 0,
+      "aggregate_wer": 0.7948717948717948,
+      "exact_matches": 0,
+      "empty_transcripts": 0
+    },
+    {
+      "engine": "canary",
+      "configuration": "default",
+      "recordings": 3,
+      "reference_words": 39,
+      "substitutions": 9,
+      "deletions": 10,
+      "insertions": 1,
+      "aggregate_wer": 0.5128205128205128,
+      "exact_matches": 0,
+      "empty_transcripts": 0
+    },
+    {
+      "engine": "canary",
+      "configuration": "preferred",
+      "recordings": 3,
+      "reference_words": 39,
+      "substitutions": 2,
+      "deletions": 29,
+      "insertions": 0,
+      "aggregate_wer": 0.7948717948717948,
+      "exact_matches": 0,
+      "empty_transcripts": 0
+    }
+  ],
+  "cross_engine_disagreement": [
+    {
+      "id": "preferred-41004",
+      "engines": [
+        "qwen",
+        "cohere"
+      ],
+      "exact_agreement": false,
+      "edit_distance": 2,
+      "normalized_disagreement": 1.0
+    },
+    {
+      "id": "preferred-41004",
+      "engines": [
+        "qwen",
+        "canary"
+      ],
+      "exact_agreement": false,
+      "edit_distance": 1,
+      "normalized_disagreement": 1.0
+    },
+    {
+      "id": "preferred-41004",
+      "engines": [
+        "cohere",
+        "canary"
+      ],
+      "exact_agreement": false,
+      "edit_distance": 2,
+      "normalized_disagreement": 1.0
+    },
+    {
+      "id": "default-41006",
+      "engines": [
+        "qwen",
+        "cohere"
+      ],
+      "exact_agreement": true,
+      "edit_distance": 0,
+      "normalized_disagreement": 0.0
+    },
+    {
+      "id": "default-41006",
+      "engines": [
+        "qwen",
+        "canary"
+      ],
+      "exact_agreement": true,
+      "edit_distance": 0,
+      "normalized_disagreement": 0.0
+    },
+    {
+      "id": "default-41006",
+      "engines": [
+        "cohere",
+        "canary"
+      ],
+      "exact_agreement": true,
+      "edit_distance": 0,
+      "normalized_disagreement": 0.0
+    },
+    {
+      "id": "default-41005",
+      "engines": [
+        "qwen",
+        "cohere"
+      ],
+      "exact_agreement": false,
+      "edit_distance": 7,
+      "normalized_disagreement": 0.5384615384615384
+    },
+    {
+      "id": "default-41005",
+      "engines": [
+        "qwen",
+        "canary"
+      ],
+      "exact_agreement": false,
+      "edit_distance": 7,
+      "normalized_disagreement": 0.5384615384615384
+    },
+    {
+      "id": "default-41005",
+      "engines": [
+        "cohere",
+        "canary"
+      ],
+      "exact_agreement": false,
+      "edit_distance": 10,
+      "normalized_disagreement": 0.7692307692307693
+    },
+    {
+      "id": "preferred-41005",
+      "engines": [
+        "qwen",
+        "cohere"
+      ],
+      "exact_agreement": true,
+      "edit_distance": 0,
+      "normalized_disagreement": 0.0
+    },
+    {
+      "id": "preferred-41005",
+      "engines": [
+        "qwen",
+        "canary"
+      ],
+      "exact_agreement": true,
+      "edit_distance": 0,
+      "normalized_disagreement": 0.0
+    },
+    {
+      "id": "preferred-41005",
+      "engines": [
+        "cohere",
+        "canary"
+      ],
+      "exact_agreement": true,
+      "edit_distance": 0,
+      "normalized_disagreement": 0.0
+    },
+    {
+      "id": "default-41004",
+      "engines": [
+        "qwen",
+        "cohere"
+      ],
+      "exact_agreement": false,
+      "edit_distance": 3,
+      "normalized_disagreement": 0.3
+    },
+    {
+      "id": "default-41004",
+      "engines": [
+        "qwen",
+        "canary"
+      ],
+      "exact_agreement": false,
+      "edit_distance": 3,
+      "normalized_disagreement": 0.3
+    },
+    {
+      "id": "default-41004",
+      "engines": [
+        "cohere",
+        "canary"
+      ],
+      "exact_agreement": false,
+      "edit_distance": 3,
+      "normalized_disagreement": 0.3
+    },
+    {
+      "id": "preferred-41006",
+      "engines": [
+        "qwen",
+        "cohere"
+      ],
+      "exact_agreement": false,
+      "edit_distance": 1,
+      "normalized_disagreement": 0.5
+    },
+    {
+      "id": "preferred-41006",
+      "engines": [
+        "qwen",
+        "canary"
+      ],
+      "exact_agreement": false,
+      "edit_distance": 2,
+      "normalized_disagreement": 1.0
+    },
+    {
+      "id": "preferred-41006",
+      "engines": [
+        "cohere",
+        "canary"
+      ],
+      "exact_agreement": false,
+      "edit_distance": 2,
+      "normalized_disagreement": 1.0
+    }
+  ],
+  "interpretation": "Audio-only intended-lyric adherence diagnostics, not independently verified performed-text ground truth."
+}
