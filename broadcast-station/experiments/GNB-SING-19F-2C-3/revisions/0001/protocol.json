@@ -1,0 +1,54 @@
+{
+  "experiment": "GNB-SING-19F-2C-3",
+  "revision": 1,
+  "sample_rate": 16000,
+  "receptive_field_samples": 465,
+  "stride_samples": 160,
+  "first_center_samples": 232,
+  "prediction_step": 1,
+  "atol": 1e-05,
+  "rtol": 0.0001,
+  "seed": 19423,
+  "fixtures": [
+    [
+      "silence",
+      465
+    ],
+    [
+      "silence",
+      624
+    ],
+    [
+      "silence",
+      625
+    ],
+    [
+      "impulse",
+      785
+    ],
+    [
+      "sine",
+      1600
+    ],
+    [
+      "sine",
+      16000
+    ],
+    [
+      "noise",
+      16000
+    ]
+  ],
+  "rejected_lengths": [
+    0,
+    1,
+    464
+  ],
+  "gpu_required": true,
+  "cpu_neural_fallback": false,
+  "dense_decoder": false,
+  "natural_audio": false,
+  "protected_holdout": false,
+  "reference_input": false,
+  "production_changes": false
+}
