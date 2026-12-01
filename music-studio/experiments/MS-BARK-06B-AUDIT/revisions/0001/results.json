@@ -1,0 +1,4262 @@
+{
+  "experiment": "MS-BARK-06B-AUDIT",
+  "revision": 1,
+  "status": "executed",
+  "verified_transcripts": 18,
+  "original_error_counts_reproduced": 18,
+  "new_recognition_runs": 0,
+  "new_generations": 0,
+  "reference_word_count": 13,
+  "first_phrase_positions": [
+    1,
+    7
+  ],
+  "second_phrase_positions": [
+    8,
+    13
+  ],
+  "multiple_optimal_alignments": 10,
+  "conditions": [
+    {
+      "id": "preferred-41004",
+      "engine": "qwen",
+      "seed": 41004,
+      "recognized_words": 0,
+      "raw_result_sha256": "a0131fe4a268f3f241c9d5c965ae42ab4612d044ad7c1c9302cc18c6bd6b02a0",
+      "wer": 1.0,
+      "exact_prefix_words": 0,
+      "exact_suffix_words": 0,
+      "exact_first_phrase": false,
+      "exact_second_phrase": false,
+      "edit_distance": 13,
+      "substitutions": 0,
+      "deletions": 13,
+      "insertions": 0,
+      "optimal_path_count": 1,
+      "occurrences": [
+        {
+          "position": 1,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 2,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 3,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 4,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 5,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 6,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 7,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 8,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 9,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 10,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 11,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 12,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 13,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        }
+      ],
+      "deterministic_alignment": [
+        {
+          "operation": "deletion",
+          "reference_position": 1,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 2,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 3,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 4,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 5,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 6,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 7,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 8,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 9,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 10,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 11,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 12,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 13,
+          "hypothesis_position": null
+        }
+      ]
+    },
+    {
+      "id": "default-41006",
+      "engine": "qwen",
+      "seed": 41006,
+      "recognized_words": 7,
+      "raw_result_sha256": "ec2dd818453774a85175da6d9c5607aedb0e10cbc6987fb9218145bd83179efa",
+      "wer": 0.46153846153846156,
+      "exact_prefix_words": 7,
+      "exact_suffix_words": 0,
+      "exact_first_phrase": true,
+      "exact_second_phrase": false,
+      "edit_distance": 6,
+      "substitutions": 0,
+      "deletions": 6,
+      "insertions": 0,
+      "optimal_path_count": 1,
+      "occurrences": [
+        {
+          "position": 1,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 2,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 3,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 4,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 5,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 6,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 7,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 8,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 9,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 10,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 11,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 12,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 13,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        }
+      ],
+      "deterministic_alignment": [
+        {
+          "operation": "match",
+          "reference_position": 1,
+          "hypothesis_position": 1
+        },
+        {
+          "operation": "match",
+          "reference_position": 2,
+          "hypothesis_position": 2
+        },
+        {
+          "operation": "match",
+          "reference_position": 3,
+          "hypothesis_position": 3
+        },
+        {
+          "operation": "match",
+          "reference_position": 4,
+          "hypothesis_position": 4
+        },
+        {
+          "operation": "match",
+          "reference_position": 5,
+          "hypothesis_position": 5
+        },
+        {
+          "operation": "match",
+          "reference_position": 6,
+          "hypothesis_position": 6
+        },
+        {
+          "operation": "match",
+          "reference_position": 7,
+          "hypothesis_position": 7
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 8,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 9,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 10,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 11,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 12,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 13,
+          "hypothesis_position": null
+        }
+      ]
+    },
+    {
+      "id": "default-41005",
+      "engine": "qwen",
+      "seed": 41005,
+      "recognized_words": 13,
+      "raw_result_sha256": "4d6209abd405bfbb94d0a643daf45645f0debb63a52f3fc3f17cf28706dbefd2",
+      "wer": 0.46153846153846156,
+      "exact_prefix_words": 0,
+      "exact_suffix_words": 0,
+      "exact_first_phrase": false,
+      "exact_second_phrase": false,
+      "edit_distance": 6,
+      "substitutions": 4,
+      "deletions": 1,
+      "insertions": 1,
+      "optimal_path_count": 3,
+      "occurrences": [
+        {
+          "position": 1,
+          "possible_operations": [
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": true,
+          "ambiguous": false
+        },
+        {
+          "position": 2,
+          "possible_operations": [
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": true,
+          "ambiguous": false
+        },
+        {
+          "position": 3,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 4,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 5,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 6,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 7,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 8,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 9,
+          "possible_operations": [
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": true,
+          "ambiguous": false
+        },
+        {
+          "position": 10,
+          "possible_operations": [
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": true,
+          "ambiguous": false
+        },
+        {
+          "position": 11,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 12,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 13,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        }
+      ],
+      "deterministic_alignment": [
+        {
+          "operation": "substitution",
+          "reference_position": 1,
+          "hypothesis_position": 1
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 2,
+          "hypothesis_position": 2
+        },
+        {
+          "operation": "match",
+          "reference_position": 3,
+          "hypothesis_position": 3
+        },
+        {
+          "operation": "match",
+          "reference_position": 4,
+          "hypothesis_position": 4
+        },
+        {
+          "operation": "match",
+          "reference_position": 5,
+          "hypothesis_position": 5
+        },
+        {
+          "operation": "match",
+          "reference_position": 6,
+          "hypothesis_position": 6
+        },
+        {
+          "operation": "match",
+          "reference_position": 7,
+          "hypothesis_position": 7
+        },
+        {
+          "operation": "match",
+          "reference_position": 8,
+          "hypothesis_position": 8
+        },
+        {
+          "operation": "insertion",
+          "reference_position": null,
+          "hypothesis_position": 9
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 9,
+          "hypothesis_position": 10
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 10,
+          "hypothesis_position": 11
+        },
+        {
+          "operation": "match",
+          "reference_position": 11,
+          "hypothesis_position": 12
+        },
+        {
+          "operation": "match",
+          "reference_position": 12,
+          "hypothesis_position": 13
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 13,
+          "hypothesis_position": null
+        }
+      ]
+    },
+    {
+      "id": "preferred-41005",
+      "engine": "qwen",
+      "seed": 41005,
+      "recognized_words": 7,
+      "raw_result_sha256": "074175ddce89fbb53851e91a16d5974ecac9f27e00ef65d754976cbdedc9f795",
+      "wer": 0.46153846153846156,
+      "exact_prefix_words": 7,
+      "exact_suffix_words": 0,
+      "exact_first_phrase": true,
+      "exact_second_phrase": false,
+      "edit_distance": 6,
+      "substitutions": 0,
+      "deletions": 6,
+      "insertions": 0,
+      "optimal_path_count": 1,
+      "occurrences": [
+        {
+          "position": 1,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 2,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 3,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 4,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 5,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 6,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 7,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 8,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 9,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 10,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 11,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 12,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 13,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        }
+      ],
+      "deterministic_alignment": [
+        {
+          "operation": "match",
+          "reference_position": 1,
+          "hypothesis_position": 1
+        },
+        {
+          "operation": "match",
+          "reference_position": 2,
+          "hypothesis_position": 2
+        },
+        {
+          "operation": "match",
+          "reference_position": 3,
+          "hypothesis_position": 3
+        },
+        {
+          "operation": "match",
+          "reference_position": 4,
+          "hypothesis_position": 4
+        },
+        {
+          "operation": "match",
+          "reference_position": 5,
+          "hypothesis_position": 5
+        },
+        {
+          "operation": "match",
+          "reference_position": 6,
+          "hypothesis_position": 6
+        },
+        {
+          "operation": "match",
+          "reference_position": 7,
+          "hypothesis_position": 7
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 8,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 9,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 10,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 11,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 12,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 13,
+          "hypothesis_position": null
+        }
+      ]
+    },
+    {
+      "id": "default-41004",
+      "engine": "qwen",
+      "seed": 41004,
+      "recognized_words": 10,
+      "raw_result_sha256": "cde5e1e089b2caf30ea3eab88eb898969b064cd75b35a6aa0395c0f62508c70d",
+      "wer": 0.46153846153846156,
+      "exact_prefix_words": 0,
+      "exact_suffix_words": 0,
+      "exact_first_phrase": false,
+      "exact_second_phrase": false,
+      "edit_distance": 6,
+      "substitutions": 3,
+      "deletions": 3,
+      "insertions": 0,
+      "optimal_path_count": 6,
+      "occurrences": [
+        {
+          "position": 1,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 2,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 3,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 4,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 5,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 6,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 7,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 8,
+          "possible_operations": [
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": true,
+          "ambiguous": false
+        },
+        {
+          "position": 9,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 10,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 11,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 12,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 13,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        }
+      ],
+      "deterministic_alignment": [
+        {
+          "operation": "deletion",
+          "reference_position": 1,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 2,
+          "hypothesis_position": 1
+        },
+        {
+          "operation": "match",
+          "reference_position": 3,
+          "hypothesis_position": 2
+        },
+        {
+          "operation": "match",
+          "reference_position": 4,
+          "hypothesis_position": 3
+        },
+        {
+          "operation": "match",
+          "reference_position": 5,
+          "hypothesis_position": 4
+        },
+        {
+          "operation": "match",
+          "reference_position": 6,
+          "hypothesis_position": 5
+        },
+        {
+          "operation": "match",
+          "reference_position": 7,
+          "hypothesis_position": 6
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 8,
+          "hypothesis_position": 7
+        },
+        {
+          "operation": "match",
+          "reference_position": 9,
+          "hypothesis_position": 8
+        },
+        {
+          "operation": "match",
+          "reference_position": 10,
+          "hypothesis_position": 9
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 11,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 12,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 13,
+          "hypothesis_position": 10
+        }
+      ]
+    },
+    {
+      "id": "preferred-41006",
+      "engine": "qwen",
+      "seed": 41006,
+      "recognized_words": 2,
+      "raw_result_sha256": "d77e72172b94c672d3952e4d591153fd5dda615949617a2fffc2e0a36ef6fc34",
+      "wer": 0.9230769230769231,
+      "exact_prefix_words": 1,
+      "exact_suffix_words": 0,
+      "exact_first_phrase": false,
+      "exact_second_phrase": false,
+      "edit_distance": 12,
+      "substitutions": 1,
+      "deletions": 11,
+      "insertions": 0,
+      "optimal_path_count": 12,
+      "occurrences": [
+        {
+          "position": 1,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 2,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 3,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 4,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 5,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 6,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 7,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 8,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 9,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 10,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 11,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 12,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 13,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        }
+      ],
+      "deterministic_alignment": [
+        {
+          "operation": "match",
+          "reference_position": 1,
+          "hypothesis_position": 1
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 2,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 3,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 4,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 5,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 6,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 7,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 8,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 9,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 10,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 11,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 12,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 13,
+          "hypothesis_position": 2
+        }
+      ]
+    },
+    {
+      "id": "preferred-41004",
+      "engine": "cohere",
+      "seed": 41004,
+      "recognized_words": 2,
+      "raw_result_sha256": "c2f12ec956d65c6676f9a09e634bb45d11b51e4a43e4cc0168a36ac4d16c901c",
+      "wer": 1.0,
+      "exact_prefix_words": 0,
+      "exact_suffix_words": 0,
+      "exact_first_phrase": false,
+      "exact_second_phrase": false,
+      "edit_distance": 13,
+      "substitutions": 2,
+      "deletions": 11,
+      "insertions": 0,
+      "optimal_path_count": 78,
+      "occurrences": [
+        {
+          "position": 1,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 2,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 3,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 4,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 5,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 6,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 7,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 8,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 9,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 10,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 11,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 12,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 13,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        }
+      ],
+      "deterministic_alignment": [
+        {
+          "operation": "deletion",
+          "reference_position": 1,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 2,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 3,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 4,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 5,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 6,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 7,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 8,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 9,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 10,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 11,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 12,
+          "hypothesis_position": 1
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 13,
+          "hypothesis_position": 2
+        }
+      ]
+    },
+    {
+      "id": "default-41006",
+      "engine": "cohere",
+      "seed": 41006,
+      "recognized_words": 7,
+      "raw_result_sha256": "aa76077b5ee8433c0f26fcc7a2b7362436e85235866a9df94b9203236f694bc9",
+      "wer": 0.46153846153846156,
+      "exact_prefix_words": 7,
+      "exact_suffix_words": 0,
+      "exact_first_phrase": true,
+      "exact_second_phrase": false,
+      "edit_distance": 6,
+      "substitutions": 0,
+      "deletions": 6,
+      "insertions": 0,
+      "optimal_path_count": 1,
+      "occurrences": [
+        {
+          "position": 1,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 2,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 3,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 4,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 5,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 6,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 7,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 8,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 9,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 10,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 11,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 12,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 13,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        }
+      ],
+      "deterministic_alignment": [
+        {
+          "operation": "match",
+          "reference_position": 1,
+          "hypothesis_position": 1
+        },
+        {
+          "operation": "match",
+          "reference_position": 2,
+          "hypothesis_position": 2
+        },
+        {
+          "operation": "match",
+          "reference_position": 3,
+          "hypothesis_position": 3
+        },
+        {
+          "operation": "match",
+          "reference_position": 4,
+          "hypothesis_position": 4
+        },
+        {
+          "operation": "match",
+          "reference_position": 5,
+          "hypothesis_position": 5
+        },
+        {
+          "operation": "match",
+          "reference_position": 6,
+          "hypothesis_position": 6
+        },
+        {
+          "operation": "match",
+          "reference_position": 7,
+          "hypothesis_position": 7
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 8,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 9,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 10,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 11,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 12,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 13,
+          "hypothesis_position": null
+        }
+      ]
+    },
+    {
+      "id": "default-41005",
+      "engine": "cohere",
+      "seed": 41005,
+      "recognized_words": 13,
+      "raw_result_sha256": "0e55227f5b646b56bafa579d28722d59be7ac71ac9db101e3c3ca48f258aa45b",
+      "wer": 0.8461538461538461,
+      "exact_prefix_words": 0,
+      "exact_suffix_words": 0,
+      "exact_first_phrase": false,
+      "exact_second_phrase": false,
+      "edit_distance": 11,
+      "substitutions": 11,
+      "deletions": 0,
+      "insertions": 0,
+      "optimal_path_count": 21,
+      "occurrences": [
+        {
+          "position": 1,
+          "possible_operations": [
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": true,
+          "ambiguous": false
+        },
+        {
+          "position": 2,
+          "possible_operations": [
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": true,
+          "ambiguous": false
+        },
+        {
+          "position": 3,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 4,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 5,
+          "possible_operations": [
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": true,
+          "ambiguous": false
+        },
+        {
+          "position": 6,
+          "possible_operations": [
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": true,
+          "ambiguous": false
+        },
+        {
+          "position": 7,
+          "possible_operations": [
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": true,
+          "ambiguous": false
+        },
+        {
+          "position": 8,
+          "possible_operations": [
+            "match",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 9,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 10,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 11,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 12,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 13,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        }
+      ],
+      "deterministic_alignment": [
+        {
+          "operation": "substitution",
+          "reference_position": 1,
+          "hypothesis_position": 1
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 2,
+          "hypothesis_position": 2
+        },
+        {
+          "operation": "match",
+          "reference_position": 3,
+          "hypothesis_position": 3
+        },
+        {
+          "operation": "match",
+          "reference_position": 4,
+          "hypothesis_position": 4
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 5,
+          "hypothesis_position": 5
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 6,
+          "hypothesis_position": 6
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 7,
+          "hypothesis_position": 7
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 8,
+          "hypothesis_position": 8
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 9,
+          "hypothesis_position": 9
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 10,
+          "hypothesis_position": 10
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 11,
+          "hypothesis_position": 11
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 12,
+          "hypothesis_position": 12
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 13,
+          "hypothesis_position": 13
+        }
+      ]
+    },
+    {
+      "id": "preferred-41005",
+      "engine": "cohere",
+      "seed": 41005,
+      "recognized_words": 7,
+      "raw_result_sha256": "c722e857e7eedd6eaba5457a6a809b3053ed75934edc5a34f2c5d68bc82a42b2",
+      "wer": 0.46153846153846156,
+      "exact_prefix_words": 7,
+      "exact_suffix_words": 0,
+      "exact_first_phrase": true,
+      "exact_second_phrase": false,
+      "edit_distance": 6,
+      "substitutions": 0,
+      "deletions": 6,
+      "insertions": 0,
+      "optimal_path_count": 1,
+      "occurrences": [
+        {
+          "position": 1,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 2,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 3,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 4,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 5,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 6,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 7,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 8,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 9,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 10,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 11,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 12,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 13,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        }
+      ],
+      "deterministic_alignment": [
+        {
+          "operation": "match",
+          "reference_position": 1,
+          "hypothesis_position": 1
+        },
+        {
+          "operation": "match",
+          "reference_position": 2,
+          "hypothesis_position": 2
+        },
+        {
+          "operation": "match",
+          "reference_position": 3,
+          "hypothesis_position": 3
+        },
+        {
+          "operation": "match",
+          "reference_position": 4,
+          "hypothesis_position": 4
+        },
+        {
+          "operation": "match",
+          "reference_position": 5,
+          "hypothesis_position": 5
+        },
+        {
+          "operation": "match",
+          "reference_position": 6,
+          "hypothesis_position": 6
+        },
+        {
+          "operation": "match",
+          "reference_position": 7,
+          "hypothesis_position": 7
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 8,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 9,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 10,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 11,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 12,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 13,
+          "hypothesis_position": null
+        }
+      ]
+    },
+    {
+      "id": "default-41004",
+      "engine": "cohere",
+      "seed": 41004,
+      "recognized_words": 7,
+      "raw_result_sha256": "ef73ea9d6df0155be81afce394cf662d1e5e08dc5b0d63f43c3694289016f6f8",
+      "wer": 0.5384615384615384,
+      "exact_prefix_words": 0,
+      "exact_suffix_words": 0,
+      "exact_first_phrase": false,
+      "exact_second_phrase": false,
+      "edit_distance": 7,
+      "substitutions": 1,
+      "deletions": 6,
+      "insertions": 0,
+      "optimal_path_count": 2,
+      "occurrences": [
+        {
+          "position": 1,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 2,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 3,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 4,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 5,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 6,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 7,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 8,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 9,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 10,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 11,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 12,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 13,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        }
+      ],
+      "deterministic_alignment": [
+        {
+          "operation": "deletion",
+          "reference_position": 1,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 2,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "match",
+          "reference_position": 3,
+          "hypothesis_position": 1
+        },
+        {
+          "operation": "match",
+          "reference_position": 4,
+          "hypothesis_position": 2
+        },
+        {
+          "operation": "match",
+          "reference_position": 5,
+          "hypothesis_position": 3
+        },
+        {
+          "operation": "match",
+          "reference_position": 6,
+          "hypothesis_position": 4
+        },
+        {
+          "operation": "match",
+          "reference_position": 7,
+          "hypothesis_position": 5
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 8,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 9,
+          "hypothesis_position": 6
+        },
+        {
+          "operation": "match",
+          "reference_position": 10,
+          "hypothesis_position": 7
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 11,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 12,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 13,
+          "hypothesis_position": null
+        }
+      ]
+    },
+    {
+      "id": "preferred-41006",
+      "engine": "cohere",
+      "seed": 41006,
+      "recognized_words": 2,
+      "raw_result_sha256": "cc9ad8d3eeb33b47c7234f853e4793efd8ea8cb7fd3189a6112dfd8090776d7b",
+      "wer": 0.9230769230769231,
+      "exact_prefix_words": 1,
+      "exact_suffix_words": 0,
+      "exact_first_phrase": false,
+      "exact_second_phrase": false,
+      "edit_distance": 12,
+      "substitutions": 1,
+      "deletions": 11,
+      "insertions": 0,
+      "optimal_path_count": 12,
+      "occurrences": [
+        {
+          "position": 1,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 2,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 3,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 4,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 5,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 6,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 7,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 8,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 9,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 10,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 11,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 12,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 13,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        }
+      ],
+      "deterministic_alignment": [
+        {
+          "operation": "match",
+          "reference_position": 1,
+          "hypothesis_position": 1
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 2,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 3,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 4,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 5,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 6,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 7,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 8,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 9,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 10,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 11,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 12,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 13,
+          "hypothesis_position": 2
+        }
+      ]
+    },
+    {
+      "id": "preferred-41004",
+      "engine": "canary",
+      "seed": 41004,
+      "recognized_words": 1,
+      "raw_result_sha256": "01125f3ec76c13185b998d559ae92275c8c78a5b48f55658fae62562dd3b19ce",
+      "wer": 1.0,
+      "exact_prefix_words": 0,
+      "exact_suffix_words": 0,
+      "exact_first_phrase": false,
+      "exact_second_phrase": false,
+      "edit_distance": 13,
+      "substitutions": 1,
+      "deletions": 12,
+      "insertions": 0,
+      "optimal_path_count": 13,
+      "occurrences": [
+        {
+          "position": 1,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 2,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 3,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 4,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 5,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 6,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 7,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 8,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 9,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 10,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 11,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 12,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 13,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        }
+      ],
+      "deterministic_alignment": [
+        {
+          "operation": "deletion",
+          "reference_position": 1,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 2,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 3,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 4,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 5,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 6,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 7,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 8,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 9,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 10,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 11,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 12,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 13,
+          "hypothesis_position": 1
+        }
+      ]
+    },
+    {
+      "id": "default-41006",
+      "engine": "canary",
+      "seed": 41006,
+      "recognized_words": 7,
+      "raw_result_sha256": "1d3706413b34c076c29edb5e144d1eabeb9d342840dcd150446ea661e222204d",
+      "wer": 0.46153846153846156,
+      "exact_prefix_words": 7,
+      "exact_suffix_words": 0,
+      "exact_first_phrase": true,
+      "exact_second_phrase": false,
+      "edit_distance": 6,
+      "substitutions": 0,
+      "deletions": 6,
+      "insertions": 0,
+      "optimal_path_count": 1,
+      "occurrences": [
+        {
+          "position": 1,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 2,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 3,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 4,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 5,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 6,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 7,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 8,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 9,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 10,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 11,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 12,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 13,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        }
+      ],
+      "deterministic_alignment": [
+        {
+          "operation": "match",
+          "reference_position": 1,
+          "hypothesis_position": 1
+        },
+        {
+          "operation": "match",
+          "reference_position": 2,
+          "hypothesis_position": 2
+        },
+        {
+          "operation": "match",
+          "reference_position": 3,
+          "hypothesis_position": 3
+        },
+        {
+          "operation": "match",
+          "reference_position": 4,
+          "hypothesis_position": 4
+        },
+        {
+          "operation": "match",
+          "reference_position": 5,
+          "hypothesis_position": 5
+        },
+        {
+          "operation": "match",
+          "reference_position": 6,
+          "hypothesis_position": 6
+        },
+        {
+          "operation": "match",
+          "reference_position": 7,
+          "hypothesis_position": 7
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 8,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 9,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 10,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 11,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 12,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 13,
+          "hypothesis_position": null
+        }
+      ]
+    },
+    {
+      "id": "default-41005",
+      "engine": "canary",
+      "seed": 41005,
+      "recognized_words": 13,
+      "raw_result_sha256": "74e487dc9446bd739298de6c3446eecb2141e88c37b56cf788d3db1f0b248fcf",
+      "wer": 0.6923076923076923,
+      "exact_prefix_words": 0,
+      "exact_suffix_words": 0,
+      "exact_first_phrase": false,
+      "exact_second_phrase": false,
+      "edit_distance": 9,
+      "substitutions": 7,
+      "deletions": 1,
+      "insertions": 1,
+      "optimal_path_count": 15,
+      "occurrences": [
+        {
+          "position": 1,
+          "possible_operations": [
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": true,
+          "ambiguous": false
+        },
+        {
+          "position": 2,
+          "possible_operations": [
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": true,
+          "ambiguous": false
+        },
+        {
+          "position": 3,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 4,
+          "possible_operations": [
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": true,
+          "ambiguous": false
+        },
+        {
+          "position": 5,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 6,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 7,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 8,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 9,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 10,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 11,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 12,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 13,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        }
+      ],
+      "deterministic_alignment": [
+        {
+          "operation": "insertion",
+          "reference_position": null,
+          "hypothesis_position": 1
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 1,
+          "hypothesis_position": 2
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 2,
+          "hypothesis_position": 3
+        },
+        {
+          "operation": "match",
+          "reference_position": 3,
+          "hypothesis_position": 4
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 4,
+          "hypothesis_position": 5
+        },
+        {
+          "operation": "match",
+          "reference_position": 5,
+          "hypothesis_position": 6
+        },
+        {
+          "operation": "match",
+          "reference_position": 6,
+          "hypothesis_position": 7
+        },
+        {
+          "operation": "match",
+          "reference_position": 7,
+          "hypothesis_position": 8
+        },
+        {
+          "operation": "match",
+          "reference_position": 8,
+          "hypothesis_position": 9
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 9,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 10,
+          "hypothesis_position": 10
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 11,
+          "hypothesis_position": 11
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 12,
+          "hypothesis_position": 12
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 13,
+          "hypothesis_position": 13
+        }
+      ]
+    },
+    {
+      "id": "preferred-41005",
+      "engine": "canary",
+      "seed": 41005,
+      "recognized_words": 7,
+      "raw_result_sha256": "c6d67d9ca747076f8b5f68dbea2dd4e16dace813101c95a5ef58800ae10aa754",
+      "wer": 0.46153846153846156,
+      "exact_prefix_words": 7,
+      "exact_suffix_words": 0,
+      "exact_first_phrase": true,
+      "exact_second_phrase": false,
+      "edit_distance": 6,
+      "substitutions": 0,
+      "deletions": 6,
+      "insertions": 0,
+      "optimal_path_count": 1,
+      "occurrences": [
+        {
+          "position": 1,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 2,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 3,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 4,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 5,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 6,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 7,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 8,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 9,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 10,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 11,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 12,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 13,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        }
+      ],
+      "deterministic_alignment": [
+        {
+          "operation": "match",
+          "reference_position": 1,
+          "hypothesis_position": 1
+        },
+        {
+          "operation": "match",
+          "reference_position": 2,
+          "hypothesis_position": 2
+        },
+        {
+          "operation": "match",
+          "reference_position": 3,
+          "hypothesis_position": 3
+        },
+        {
+          "operation": "match",
+          "reference_position": 4,
+          "hypothesis_position": 4
+        },
+        {
+          "operation": "match",
+          "reference_position": 5,
+          "hypothesis_position": 5
+        },
+        {
+          "operation": "match",
+          "reference_position": 6,
+          "hypothesis_position": 6
+        },
+        {
+          "operation": "match",
+          "reference_position": 7,
+          "hypothesis_position": 7
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 8,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 9,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 10,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 11,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 12,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 13,
+          "hypothesis_position": null
+        }
+      ]
+    },
+    {
+      "id": "default-41004",
+      "engine": "canary",
+      "seed": 41004,
+      "recognized_words": 10,
+      "raw_result_sha256": "70bd9daf8e2c250e2c9de34ab9ccc1384b13a994040c22f618ad503c2ad42daf",
+      "wer": 0.38461538461538464,
+      "exact_prefix_words": 1,
+      "exact_suffix_words": 0,
+      "exact_first_phrase": false,
+      "exact_second_phrase": false,
+      "edit_distance": 5,
+      "substitutions": 2,
+      "deletions": 3,
+      "insertions": 0,
+      "optimal_path_count": 1,
+      "occurrences": [
+        {
+          "position": 1,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 2,
+          "possible_operations": [
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": true,
+          "ambiguous": false
+        },
+        {
+          "position": 3,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 4,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 5,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 6,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 7,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 8,
+          "possible_operations": [
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": true,
+          "ambiguous": false
+        },
+        {
+          "position": 9,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 10,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 11,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 12,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 13,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        }
+      ],
+      "deterministic_alignment": [
+        {
+          "operation": "match",
+          "reference_position": 1,
+          "hypothesis_position": 1
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 2,
+          "hypothesis_position": 2
+        },
+        {
+          "operation": "match",
+          "reference_position": 3,
+          "hypothesis_position": 3
+        },
+        {
+          "operation": "match",
+          "reference_position": 4,
+          "hypothesis_position": 4
+        },
+        {
+          "operation": "match",
+          "reference_position": 5,
+          "hypothesis_position": 5
+        },
+        {
+          "operation": "match",
+          "reference_position": 6,
+          "hypothesis_position": 6
+        },
+        {
+          "operation": "match",
+          "reference_position": 7,
+          "hypothesis_position": 7
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 8,
+          "hypothesis_position": 8
+        },
+        {
+          "operation": "match",
+          "reference_position": 9,
+          "hypothesis_position": 9
+        },
+        {
+          "operation": "match",
+          "reference_position": 10,
+          "hypothesis_position": 10
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 11,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 12,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 13,
+          "hypothesis_position": null
+        }
+      ]
+    },
+    {
+      "id": "preferred-41006",
+      "engine": "canary",
+      "seed": 41006,
+      "recognized_words": 2,
+      "raw_result_sha256": "3b04814eceec5b1e4f44339823c82343ad72e23d0589bd363025634bfd79b73d",
+      "wer": 0.9230769230769231,
+      "exact_prefix_words": 0,
+      "exact_suffix_words": 0,
+      "exact_first_phrase": false,
+      "exact_second_phrase": false,
+      "edit_distance": 12,
+      "substitutions": 1,
+      "deletions": 11,
+      "insertions": 0,
+      "optimal_path_count": 10,
+      "occurrences": [
+        {
+          "position": 1,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 2,
+          "possible_operations": [
+            "deletion"
+          ],
+          "certain_match": false,
+          "certain_deletion": true,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 3,
+          "possible_operations": [
+            "match"
+          ],
+          "certain_match": true,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": false
+        },
+        {
+          "position": 4,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 5,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 6,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 7,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 8,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 9,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 10,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 11,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 12,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        },
+        {
+          "position": 13,
+          "possible_operations": [
+            "deletion",
+            "substitution"
+          ],
+          "certain_match": false,
+          "certain_deletion": false,
+          "certain_substitution": false,
+          "ambiguous": true
+        }
+      ],
+      "deterministic_alignment": [
+        {
+          "operation": "deletion",
+          "reference_position": 1,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 2,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "match",
+          "reference_position": 3,
+          "hypothesis_position": 1
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 4,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 5,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 6,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 7,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 8,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 9,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 10,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 11,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "deletion",
+          "reference_position": 12,
+          "hypothesis_position": null
+        },
+        {
+          "operation": "substitution",
+          "reference_position": 13,
+          "hypothesis_position": 2
+        }
+      ]
+    }
+  ],
+  "configuration_summaries": [
+    {
+      "configuration": "default",
+      "recognition_results": 9,
+      "positions": [
+        {
+          "position": 1,
+          "certain_matches": 4,
+          "possible_matches": 4,
+          "certain_deletions": 1,
+          "possible_deletions": 2,
+          "ambiguous_alignments": 1
+        },
+        {
+          "position": 2,
+          "certain_matches": 3,
+          "possible_matches": 3,
+          "certain_deletions": 1,
+          "possible_deletions": 2,
+          "ambiguous_alignments": 1
+        },
+        {
+          "position": 3,
+          "certain_matches": 9,
+          "possible_matches": 9,
+          "certain_deletions": 0,
+          "possible_deletions": 0,
+          "ambiguous_alignments": 0
+        },
+        {
+          "position": 4,
+          "certain_matches": 8,
+          "possible_matches": 8,
+          "certain_deletions": 0,
+          "possible_deletions": 0,
+          "ambiguous_alignments": 0
+        },
+        {
+          "position": 5,
+          "certain_matches": 8,
+          "possible_matches": 8,
+          "certain_deletions": 0,
+          "possible_deletions": 0,
+          "ambiguous_alignments": 0
+        },
+        {
+          "position": 6,
+          "certain_matches": 8,
+          "possible_matches": 8,
+          "certain_deletions": 0,
+          "possible_deletions": 0,
+          "ambiguous_alignments": 0
+        },
+        {
+          "position": 7,
+          "certain_matches": 8,
+          "possible_matches": 8,
+          "certain_deletions": 0,
+          "possible_deletions": 0,
+          "ambiguous_alignments": 0
+        },
+        {
+          "position": 8,
+          "certain_matches": 2,
+          "possible_matches": 3,
+          "certain_deletions": 3,
+          "possible_deletions": 4,
+          "ambiguous_alignments": 2
+        },
+        {
+          "position": 9,
+          "certain_matches": 2,
+          "possible_matches": 2,
+          "certain_deletions": 3,
+          "possible_deletions": 6,
+          "ambiguous_alignments": 3
+        },
+        {
+          "position": 10,
+          "certain_matches": 3,
+          "possible_matches": 3,
+          "certain_deletions": 3,
+          "possible_deletions": 5,
+          "ambiguous_alignments": 2
+        },
+        {
+          "position": 11,
+          "certain_matches": 1,
+          "possible_matches": 1,
+          "certain_deletions": 5,
+          "possible_deletions": 8,
+          "ambiguous_alignments": 3
+        },
+        {
+          "position": 12,
+          "certain_matches": 1,
+          "possible_matches": 1,
+          "certain_deletions": 5,
+          "possible_deletions": 8,
+          "ambiguous_alignments": 3
+        },
+        {
+          "position": 13,
+          "certain_matches": 0,
+          "possible_matches": 0,
+          "certain_deletions": 6,
+          "possible_deletions": 9,
+          "ambiguous_alignments": 3
+        }
+      ],
+      "exact_first_phrase_count": 3,
+      "exact_second_phrase_count": 0
+    },
+    {
+      "configuration": "preferred",
+      "recognition_results": 9,
+      "positions": [
+        {
+          "position": 1,
+          "certain_matches": 5,
+          "possible_matches": 5,
+          "certain_deletions": 2,
+          "possible_deletions": 4,
+          "ambiguous_alignments": 2
+        },
+        {
+          "position": 2,
+          "certain_matches": 3,
+          "possible_matches": 3,
+          "certain_deletions": 2,
+          "possible_deletions": 6,
+          "ambiguous_alignments": 4
+        },
+        {
+          "position": 3,
+          "certain_matches": 4,
+          "possible_matches": 4,
+          "certain_deletions": 1,
+          "possible_deletions": 5,
+          "ambiguous_alignments": 4
+        },
+        {
+          "position": 4,
+          "certain_matches": 3,
+          "possible_matches": 3,
+          "certain_deletions": 1,
+          "possible_deletions": 6,
+          "ambiguous_alignments": 5
+        },
+        {
+          "position": 5,
+          "certain_matches": 3,
+          "possible_matches": 3,
+          "certain_deletions": 1,
+          "possible_deletions": 6,
+          "ambiguous_alignments": 5
+        },
+        {
+          "position": 6,
+          "certain_matches": 3,
+          "possible_matches": 3,
+          "certain_deletions": 1,
+          "possible_deletions": 6,
+          "ambiguous_alignments": 5
+        },
+        {
+          "position": 7,
+          "certain_matches": 3,
+          "possible_matches": 3,
+          "certain_deletions": 1,
+          "possible_deletions": 6,
+          "ambiguous_alignments": 5
+        },
+        {
+          "position": 8,
+          "certain_matches": 0,
+          "possible_matches": 0,
+          "certain_deletions": 4,
+          "possible_deletions": 9,
+          "ambiguous_alignments": 5
+        },
+        {
+          "position": 9,
+          "certain_matches": 0,
+          "possible_matches": 0,
+          "certain_deletions": 4,
+          "possible_deletions": 9,
+          "ambiguous_alignments": 5
+        },
+        {
+          "position": 10,
+          "certain_matches": 0,
+          "possible_matches": 0,
+          "certain_deletions": 4,
+          "possible_deletions": 9,
+          "ambiguous_alignments": 5
+        },
+        {
+          "position": 11,
+          "certain_matches": 0,
+          "possible_matches": 0,
+          "certain_deletions": 4,
+          "possible_deletions": 9,
+          "ambiguous_alignments": 5
+        },
+        {
+          "position": 12,
+          "certain_matches": 0,
+          "possible_matches": 0,
+          "certain_deletions": 4,
+          "possible_deletions": 9,
+          "ambiguous_alignments": 5
+        },
+        {
+          "position": 13,
+          "certain_matches": 0,
+          "possible_matches": 0,
+          "certain_deletions": 4,
+          "possible_deletions": 9,
+          "ambiguous_alignments": 5
+        }
+      ],
+      "exact_first_phrase_count": 3,
+      "exact_second_phrase_count": 0
+    }
+  ],
+  "unanimous_phrase_results": [
+    {
+      "id": "default-41004",
+      "unanimous": false,
+      "unanimous_exact_first_phrase": false,
+      "unanimous_exact_second_phrase": false
+    },
+    {
+      "id": "default-41005",
+      "unanimous": false,
+      "unanimous_exact_first_phrase": false,
+      "unanimous_exact_second_phrase": false
+    },
+    {
+      "id": "default-41006",
+      "unanimous": true,
+      "unanimous_exact_first_phrase": true,
+      "unanimous_exact_second_phrase": false
+    },
+    {
+      "id": "preferred-41004",
+      "unanimous": false,
+      "unanimous_exact_first_phrase": false,
+      "unanimous_exact_second_phrase": false
+    },
+    {
+      "id": "preferred-41005",
+      "unanimous": true,
+      "unanimous_exact_first_phrase": true,
+      "unanimous_exact_second_phrase": false
+    },
+    {
+      "id": "preferred-41006",
+      "unanimous": false,
+      "unanimous_exact_first_phrase": false,
+      "unanimous_exact_second_phrase": false
+    }
+  ],
+  "interpretation": "Occurrence-level intended-lyric adherence diagnostics. Recognition omissions are not necessarily generation omissions."
+}
