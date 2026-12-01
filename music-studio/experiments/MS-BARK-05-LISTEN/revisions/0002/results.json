@@ -1,0 +1,94 @@
+{
+  "experiment": "MS-BARK-05-LISTEN",
+  "revision": 2,
+  "status": "executed",
+  "pairs": [
+    {
+      "pair": 1,
+      "scores": {
+        "A": {
+          "quality": 2,
+          "clarity": 2,
+          "naturalness": 2,
+          "mode": "sung",
+          "lyrics_complete": "yes",
+          "production_ready": "no"
+        },
+        "B": {
+          "quality": 1,
+          "clarity": 2,
+          "naturalness": 1,
+          "mode": "other",
+          "lyrics_complete": "no",
+          "production_ready": "no"
+        }
+      },
+      "preference": "neither"
+    },
+    {
+      "pair": 2,
+      "scores": {
+        "A": {
+          "quality": 2,
+          "clarity": 2,
+          "naturalness": 3,
+          "mode": "sung",
+          "lyrics_complete": "yes",
+          "production_ready": "no"
+        },
+        "B": {
+          "quality": 1,
+          "clarity": 1,
+          "naturalness": 1,
+          "mode": "noise",
+          "lyrics_complete": "no",
+          "production_ready": "no"
+        }
+      },
+      "preference": "neither"
+    },
+    {
+      "pair": 3,
+      "scores": {
+        "A": {
+          "quality": 1,
+          "clarity": 1,
+          "naturalness": 1,
+          "mode": "noise",
+          "lyrics_complete": "no",
+          "production_ready": "no"
+        },
+        "B": {
+          "quality": 1,
+          "clarity": 2,
+          "naturalness": 1,
+          "mode": "sung",
+          "lyrics_complete": "no",
+          "production_ready": "no"
+        }
+      },
+      "preference": "neither"
+    }
+  ],
+  "new_generations": 0,
+  "mapping": {
+    "1": {
+      "A": "default-41005",
+      "B": "preferred-41005"
+    },
+    "2": {
+      "A": "default-41004",
+      "B": "preferred-41004"
+    },
+    "3": {
+      "A": "preferred-41006",
+      "B": "default-41006"
+    }
+  },
+  "preference_counts": {
+    "default": 0,
+    "preferred": 0,
+    "tie": 0,
+    "neither": 3
+  }
+}
