@@ -1,0 +1,2370 @@
+{
+  "experiment": "MS-BARK-10",
+  "experiment_revision": 1,
+  "model": "suno/bark",
+  "revision": "70a8a7d34168586dc5d028fa9666aceade177992",
+  "torch": "2.10.0+rocm7.1",
+  "transformers": "4.57.3",
+  "hip": "7.1.25424",
+  "precision": "float32",
+  "conditions": [
+    {
+      "id": "fine-only-B-41006",
+      "seed": 41006,
+      "prompt": "\u266a Let the midnight carry them away. \u266a",
+      "generation_overrides": {
+        "semantic_temperature": 0.7,
+        "coarse_temperature": 0.7,
+        "fine_temperature": 0.5
+      },
+      "capture_tokens": true,
+      "phrase": "B",
+      "history_id": "phrase-A-41006",
+      "history_sha256": "030db4866d16e0ae1bf86a88bfbdce2dfda0d2f2169874da1b248b4436c8beae",
+      "enabled_stages": [
+        "fine"
+      ],
+      "control_id": "phrase-B-41006",
+      "configuration": "fine-only",
+      "status": "generated",
+      "routing_audit": [
+        {
+          "stage": "semantic",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null
+        },
+        {
+          "stage": "fine",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              747
+            ],
+            "coarse_prompt": [
+              2,
+              1122
+            ],
+            "fine_prompt": [
+              8,
+              1122
+            ]
+          }
+        }
+      ],
+      "routing_helper_sha256": "7b7cba0aea4a5379ef2580d71892a313796ea2f6d996095f4275e8b86b2ee48e",
+      "top_level_history_absent": true,
+      "history_shapes": {
+        "semantic_prompt": [
+          747
+        ],
+        "coarse_prompt": [
+          2,
+          1122
+        ],
+        "fine_prompt": [
+          8,
+          1122
+        ]
+      },
+      "installed_interfaces": {
+        "semantic": "(input_ids: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, history_prompt: Optional[dict[str, torch.Tensor]] = None, attention_mask: Optional[torch.Tensor] = None, **kwargs) -> torch.LongTensor",
+        "coarse": "(semantic_output: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, coarse_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkCoarseGenerationConfig] = None, codebook_size: int = 1024, history_prompt: Optional[dict[str, torch.Tensor]] = None, return_output_lengths: Optional[bool] = None, **kwargs) -> Union[torch.LongTensor, tuple[torch.LongTensor, torch.LongTensor]]",
+        "fine": "(coarse_output: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, coarse_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkCoarseGenerationConfig] = None, fine_generation_config: transformers.models.bark.generation_configuration_bark.BarkFineGenerationConfig = None, codebook_size: int = 1024, history_prompt: Optional[dict[str, torch.Tensor]] = None, **kwargs) -> torch.LongTensor"
+      },
+      "installed_source_hashes": {
+        "bark_generate": {
+          "sha256": "d88b5b2b0506dc13ea7a1526c0361a72b517ee55c8e3adbe7f40f5b165e8c9c0"
+        },
+        "semantic_generate": {
+          "sha256": "3c1125566686c476f2f9980ec5d9ae2ab1883a257d74b93a0856148d234f4feb"
+        },
+        "coarse_generate": {
+          "sha256": "dd306660e4fee0e0c4c30a7b2de573c9a549f5d8041e8e7cf359b17eb9d91fc1"
+        },
+        "fine_generate": {
+          "sha256": "bba036775661de115c8e6e455278a09dea6767e8a7631dc1d00e6fe3e6e477f1"
+        }
+      },
+      "raw_semantic_owner": "GenerationMixin",
+      "stage_methods_restored": true,
+      "raw_generate_restored": true,
+      "history_tensors_unchanged": true,
+      "captured_tokens": [
+        {
+          "stage": "semantic_raw",
+          "output_index": 0,
+          "shape": [
+            1,
+            632
+          ],
+          "dtype": "int64",
+          "element_count": 632,
+          "sha256": "a63ef7c700ccca89ffb9a0ce46dda62c5a17b48377e20fb5101f290245f0ae20",
+          "minimum": 1,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            631
+          ],
+          "configured_max_new_tokens": 768
+        },
+        {
+          "stage": "semantic",
+          "output_index": 0,
+          "shape": [
+            1,
+            375
+          ],
+          "dtype": "int64",
+          "element_count": 375,
+          "sha256": "79e1120bf61c775aeb475a184c5c501181c3df2701f74b3cb830b0d8a1108b69",
+          "minimum": 6,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            374
+          ],
+          "configured_max_new_tokens": 768
+        },
+        {
+          "stage": "coarse",
+          "output_index": 0,
+          "shape": [
+            1,
+            1124
+          ],
+          "dtype": "int64",
+          "element_count": 1124,
+          "sha256": "741dadaaf168d9c2c449c582f26ef52dcc19548bda09d83c5af3aa95a0cdb01a",
+          "minimum": 10023,
+          "maximum": 12046
+        },
+        {
+          "stage": "fine",
+          "output_index": 0,
+          "shape": [
+            1,
+            8,
+            562
+          ],
+          "dtype": "int64",
+          "element_count": 4496,
+          "sha256": "99d0141164335fc5f2c910be4f530bf5f2e52b4dc0abb500cdb70dfe6e9afce6",
+          "minimum": 0,
+          "maximum": 1023
+        }
+      ],
+      "captured_stages": [
+        "coarse",
+        "fine",
+        "semantic",
+        "semantic_raw"
+      ],
+      "generation_seconds": 46.06893415399827,
+      "peak_gpu_allocated_bytes": 4875531776,
+      "peak_gpu_reserved_bytes": 5685379072,
+      "samples": 179840,
+      "nonfinite_samples": 0,
+      "duration_seconds": 7.493333333333333,
+      "wav_sha256": "426d914dfb07ee5c3df2624e1475ca5055377d58ada7b31bdb6b1d4bd9786709",
+      "peak_absolute": 0.7728667259216309,
+      "rms": 0.11888406439837429,
+      "samples_at_or_above_full_scale": 0,
+      "stage_diagnostics": {
+        "raw_semantic_tokens": 632,
+        "semantic_tokens": 375,
+        "semantic_eos_positions": [
+          374
+        ],
+        "terminal_eos": true,
+        "semantic_non_eos_tokens": 374,
+        "semantic_token_cap": 768,
+        "coarse_tokens": 1124,
+        "fine_shape": [
+          1,
+          8,
+          562
+        ],
+        "native_duration_seconds": 7.493333333333333,
+        "codec_frames": 562
+      },
+      "stage_isolation": {
+        "id": "fine-only-B-41006",
+        "seed": 41006,
+        "configuration": "fine-only",
+        "enabled_stages": [
+          "fine"
+        ],
+        "routing_verified": true,
+        "instrumentation_verified": true,
+        "stage_hash_comparisons": {
+          "semantic_raw": {
+            "historical_sha256": "a63ef7c700ccca89ffb9a0ce46dda62c5a17b48377e20fb5101f290245f0ae20",
+            "actual_sha256": "a63ef7c700ccca89ffb9a0ce46dda62c5a17b48377e20fb5101f290245f0ae20",
+            "exact_hash_match": true,
+            "shape_match": true,
+            "dtype_match": true
+          },
+          "semantic": {
+            "historical_sha256": "79e1120bf61c775aeb475a184c5c501181c3df2701f74b3cb830b0d8a1108b69",
+            "actual_sha256": "79e1120bf61c775aeb475a184c5c501181c3df2701f74b3cb830b0d8a1108b69",
+            "exact_hash_match": true,
+            "shape_match": true,
+            "dtype_match": true
+          },
+          "coarse": {
+            "historical_sha256": "741dadaaf168d9c2c449c582f26ef52dcc19548bda09d83c5af3aa95a0cdb01a",
+            "actual_sha256": "741dadaaf168d9c2c449c582f26ef52dcc19548bda09d83c5af3aa95a0cdb01a",
+            "exact_hash_match": true,
+            "shape_match": true,
+            "dtype_match": true
+          },
+          "fine": {
+            "historical_sha256": "b0b99a5acdda53692b4e43a701666b8d4af5adaef397e655b568a2196de0362d",
+            "actual_sha256": "99d0141164335fc5f2c910be4f530bf5f2e52b4dc0abb500cdb70dfe6e9afce6",
+            "exact_hash_match": false,
+            "shape_match": true,
+            "dtype_match": true
+          }
+        },
+        "semantic_preserved": true,
+        "coarse_preserved": true,
+        "coarse_preservation_required": true,
+        "stage_isolation_passed": true,
+        "waveform_changed": true,
+        "independent_duration_seconds": 7.493333333333333,
+        "selective_duration_seconds": 7.493333333333333,
+        "duration_difference_seconds": 0.0,
+        "sample_count_preserved": true,
+        "independent_wav_sha256": "13cca9fcc90c9f9a3c8899477c3e7f4a9a1227bb6976351d113debceda561bed",
+        "selective_wav_sha256": "426d914dfb07ee5c3df2624e1475ca5055377d58ada7b31bdb6b1d4bd9786709",
+        "full_history_wav_sha256": "8a9f555ee2c81d83eda98c2594dbcce470ddf1a4fda961687cd2d57a51323601"
+      }
+    },
+    {
+      "id": "coarse-fine-B-41006",
+      "seed": 41006,
+      "prompt": "\u266a Let the midnight carry them away. \u266a",
+      "generation_overrides": {
+        "semantic_temperature": 0.7,
+        "coarse_temperature": 0.7,
+        "fine_temperature": 0.5
+      },
+      "capture_tokens": true,
+      "phrase": "B",
+      "history_id": "phrase-A-41006",
+      "history_sha256": "030db4866d16e0ae1bf86a88bfbdce2dfda0d2f2169874da1b248b4436c8beae",
+      "enabled_stages": [
+        "coarse",
+        "fine"
+      ],
+      "control_id": "phrase-B-41006",
+      "configuration": "coarse-fine",
+      "status": "generated",
+      "routing_audit": [
+        {
+          "stage": "semantic",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              747
+            ],
+            "coarse_prompt": [
+              2,
+              1122
+            ],
+            "fine_prompt": [
+              8,
+              1122
+            ]
+          }
+        },
+        {
+          "stage": "fine",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              747
+            ],
+            "coarse_prompt": [
+              2,
+              1122
+            ],
+            "fine_prompt": [
+              8,
+              1122
+            ]
+          }
+        }
+      ],
+      "routing_helper_sha256": "7b7cba0aea4a5379ef2580d71892a313796ea2f6d996095f4275e8b86b2ee48e",
+      "top_level_history_absent": true,
+      "history_shapes": {
+        "semantic_prompt": [
+          747
+        ],
+        "coarse_prompt": [
+          2,
+          1122
+        ],
+        "fine_prompt": [
+          8,
+          1122
+        ]
+      },
+      "installed_interfaces": {
+        "semantic": "(input_ids: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, history_prompt: Optional[dict[str, torch.Tensor]] = None, attention_mask: Optional[torch.Tensor] = None, **kwargs) -> torch.LongTensor",
+        "coarse": "(semantic_output: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, coarse_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkCoarseGenerationConfig] = None, codebook_size: int = 1024, history_prompt: Optional[dict[str, torch.Tensor]] = None, return_output_lengths: Optional[bool] = None, **kwargs) -> Union[torch.LongTensor, tuple[torch.LongTensor, torch.LongTensor]]",
+        "fine": "(coarse_output: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, coarse_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkCoarseGenerationConfig] = None, fine_generation_config: transformers.models.bark.generation_configuration_bark.BarkFineGenerationConfig = None, codebook_size: int = 1024, history_prompt: Optional[dict[str, torch.Tensor]] = None, **kwargs) -> torch.LongTensor"
+      },
+      "installed_source_hashes": {
+        "bark_generate": {
+          "sha256": "d88b5b2b0506dc13ea7a1526c0361a72b517ee55c8e3adbe7f40f5b165e8c9c0"
+        },
+        "semantic_generate": {
+          "sha256": "3c1125566686c476f2f9980ec5d9ae2ab1883a257d74b93a0856148d234f4feb"
+        },
+        "coarse_generate": {
+          "sha256": "dd306660e4fee0e0c4c30a7b2de573c9a549f5d8041e8e7cf359b17eb9d91fc1"
+        },
+        "fine_generate": {
+          "sha256": "bba036775661de115c8e6e455278a09dea6767e8a7631dc1d00e6fe3e6e477f1"
+        }
+      },
+      "raw_semantic_owner": "GenerationMixin",
+      "stage_methods_restored": true,
+      "raw_generate_restored": true,
+      "history_tensors_unchanged": true,
+      "captured_tokens": [
+        {
+          "stage": "semantic_raw",
+          "output_index": 0,
+          "shape": [
+            1,
+            632
+          ],
+          "dtype": "int64",
+          "element_count": 632,
+          "sha256": "a63ef7c700ccca89ffb9a0ce46dda62c5a17b48377e20fb5101f290245f0ae20",
+          "minimum": 1,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            631
+          ],
+          "configured_max_new_tokens": 768
+        },
+        {
+          "stage": "semantic",
+          "output_index": 0,
+          "shape": [
+            1,
+            375
+          ],
+          "dtype": "int64",
+          "element_count": 375,
+          "sha256": "79e1120bf61c775aeb475a184c5c501181c3df2701f74b3cb830b0d8a1108b69",
+          "minimum": 6,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            374
+          ],
+          "configured_max_new_tokens": 768
+        },
+        {
+          "stage": "coarse",
+          "output_index": 0,
+          "shape": [
+            1,
+            1124
+          ],
+          "dtype": "int64",
+          "element_count": 1124,
+          "sha256": "eb9a71c9d4c76dcfa1cc50a8d4644b818795337528e6e0a83c5ce0441c7858db",
+          "minimum": 10051,
+          "maximum": 12035
+        },
+        {
+          "stage": "fine",
+          "output_index": 0,
+          "shape": [
+            1,
+            8,
+            562
+          ],
+          "dtype": "int64",
+          "element_count": 4496,
+          "sha256": "b627d789158f0eb34b71228ab722f8125dc2364805af2c00100d57ceb1505710",
+          "minimum": 0,
+          "maximum": 1023
+        }
+      ],
+      "captured_stages": [
+        "coarse",
+        "fine",
+        "semantic",
+        "semantic_raw"
+      ],
+      "generation_seconds": 46.36061457602773,
+      "peak_gpu_allocated_bytes": 4875550720,
+      "peak_gpu_reserved_bytes": 5020581888,
+      "samples": 179840,
+      "nonfinite_samples": 0,
+      "duration_seconds": 7.493333333333333,
+      "wav_sha256": "4ba2cf924784ad588ca24c36ec87b6ce37bb098c4243da61f8c7a89d03d040dd",
+      "peak_absolute": 0.6269439458847046,
+      "rms": 0.10979867963300766,
+      "samples_at_or_above_full_scale": 0,
+      "stage_diagnostics": {
+        "raw_semantic_tokens": 632,
+        "semantic_tokens": 375,
+        "semantic_eos_positions": [
+          374
+        ],
+        "terminal_eos": true,
+        "semantic_non_eos_tokens": 374,
+        "semantic_token_cap": 768,
+        "coarse_tokens": 1124,
+        "fine_shape": [
+          1,
+          8,
+          562
+        ],
+        "native_duration_seconds": 7.493333333333333,
+        "codec_frames": 562
+      },
+      "stage_isolation": {
+        "id": "coarse-fine-B-41006",
+        "seed": 41006,
+        "configuration": "coarse-fine",
+        "enabled_stages": [
+          "coarse",
+          "fine"
+        ],
+        "routing_verified": true,
+        "instrumentation_verified": true,
+        "stage_hash_comparisons": {
+          "semantic_raw": {
+            "historical_sha256": "a63ef7c700ccca89ffb9a0ce46dda62c5a17b48377e20fb5101f290245f0ae20",
+            "actual_sha256": "a63ef7c700ccca89ffb9a0ce46dda62c5a17b48377e20fb5101f290245f0ae20",
+            "exact_hash_match": true,
+            "shape_match": true,
+            "dtype_match": true
+          },
+          "semantic": {
+            "historical_sha256": "79e1120bf61c775aeb475a184c5c501181c3df2701f74b3cb830b0d8a1108b69",
+            "actual_sha256": "79e1120bf61c775aeb475a184c5c501181c3df2701f74b3cb830b0d8a1108b69",
+            "exact_hash_match": true,
+            "shape_match": true,
+            "dtype_match": true
+          },
+          "coarse": {
+            "historical_sha256": "741dadaaf168d9c2c449c582f26ef52dcc19548bda09d83c5af3aa95a0cdb01a",
+            "actual_sha256": "eb9a71c9d4c76dcfa1cc50a8d4644b818795337528e6e0a83c5ce0441c7858db",
+            "exact_hash_match": false,
+            "shape_match": true,
+            "dtype_match": true
+          },
+          "fine": {
+            "historical_sha256": "b0b99a5acdda53692b4e43a701666b8d4af5adaef397e655b568a2196de0362d",
+            "actual_sha256": "b627d789158f0eb34b71228ab722f8125dc2364805af2c00100d57ceb1505710",
+            "exact_hash_match": false,
+            "shape_match": true,
+            "dtype_match": true
+          }
+        },
+        "semantic_preserved": true,
+        "coarse_preserved": false,
+        "coarse_preservation_required": false,
+        "stage_isolation_passed": true,
+        "waveform_changed": true,
+        "independent_duration_seconds": 7.493333333333333,
+        "selective_duration_seconds": 7.493333333333333,
+        "duration_difference_seconds": 0.0,
+        "sample_count_preserved": true,
+        "independent_wav_sha256": "13cca9fcc90c9f9a3c8899477c3e7f4a9a1227bb6976351d113debceda561bed",
+        "selective_wav_sha256": "4ba2cf924784ad588ca24c36ec87b6ce37bb098c4243da61f8c7a89d03d040dd",
+        "full_history_wav_sha256": "8a9f555ee2c81d83eda98c2594dbcce470ddf1a4fda961687cd2d57a51323601"
+      }
+    },
+    {
+      "id": "coarse-fine-B-41005",
+      "seed": 41005,
+      "prompt": "\u266a Let the midnight carry them away. \u266a",
+      "generation_overrides": {
+        "semantic_temperature": 0.7,
+        "coarse_temperature": 0.7,
+        "fine_temperature": 0.5
+      },
+      "capture_tokens": true,
+      "phrase": "B",
+      "history_id": "phrase-A-41005",
+      "history_sha256": "a43db1bb4844ed898bda3614243e6549cddca20081532a02094b4b70e188bf1d",
+      "enabled_stages": [
+        "coarse",
+        "fine"
+      ],
+      "control_id": "phrase-B-41005",
+      "configuration": "coarse-fine",
+      "status": "generated",
+      "routing_audit": [
+        {
+          "stage": "semantic",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              294
+            ],
+            "coarse_prompt": [
+              2,
+              441
+            ],
+            "fine_prompt": [
+              8,
+              441
+            ]
+          }
+        },
+        {
+          "stage": "fine",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              294
+            ],
+            "coarse_prompt": [
+              2,
+              441
+            ],
+            "fine_prompt": [
+              8,
+              441
+            ]
+          }
+        }
+      ],
+      "routing_helper_sha256": "7b7cba0aea4a5379ef2580d71892a313796ea2f6d996095f4275e8b86b2ee48e",
+      "top_level_history_absent": true,
+      "history_shapes": {
+        "semantic_prompt": [
+          294
+        ],
+        "coarse_prompt": [
+          2,
+          441
+        ],
+        "fine_prompt": [
+          8,
+          441
+        ]
+      },
+      "installed_interfaces": {
+        "semantic": "(input_ids: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, history_prompt: Optional[dict[str, torch.Tensor]] = None, attention_mask: Optional[torch.Tensor] = None, **kwargs) -> torch.LongTensor",
+        "coarse": "(semantic_output: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, coarse_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkCoarseGenerationConfig] = None, codebook_size: int = 1024, history_prompt: Optional[dict[str, torch.Tensor]] = None, return_output_lengths: Optional[bool] = None, **kwargs) -> Union[torch.LongTensor, tuple[torch.LongTensor, torch.LongTensor]]",
+        "fine": "(coarse_output: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, coarse_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkCoarseGenerationConfig] = None, fine_generation_config: transformers.models.bark.generation_configuration_bark.BarkFineGenerationConfig = None, codebook_size: int = 1024, history_prompt: Optional[dict[str, torch.Tensor]] = None, **kwargs) -> torch.LongTensor"
+      },
+      "installed_source_hashes": {
+        "bark_generate": {
+          "sha256": "d88b5b2b0506dc13ea7a1526c0361a72b517ee55c8e3adbe7f40f5b165e8c9c0"
+        },
+        "semantic_generate": {
+          "sha256": "3c1125566686c476f2f9980ec5d9ae2ab1883a257d74b93a0856148d234f4feb"
+        },
+        "coarse_generate": {
+          "sha256": "dd306660e4fee0e0c4c30a7b2de573c9a549f5d8041e8e7cf359b17eb9d91fc1"
+        },
+        "fine_generate": {
+          "sha256": "bba036775661de115c8e6e455278a09dea6767e8a7631dc1d00e6fe3e6e477f1"
+        }
+      },
+      "raw_semantic_owner": "GenerationMixin",
+      "stage_methods_restored": true,
+      "raw_generate_restored": true,
+      "history_tensors_unchanged": true,
+      "captured_tokens": [
+        {
+          "stage": "semantic_raw",
+          "output_index": 0,
+          "shape": [
+            1,
+            657
+          ],
+          "dtype": "int64",
+          "element_count": 657,
+          "sha256": "eae5355902c8e404f871c6d5ce5320e8ca9276ae7eab44ce522023018f84a49f",
+          "minimum": 1,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            656
+          ],
+          "configured_max_new_tokens": 768
+        },
+        {
+          "stage": "semantic",
+          "output_index": 0,
+          "shape": [
+            1,
+            400
+          ],
+          "dtype": "int64",
+          "element_count": 400,
+          "sha256": "c432786aaebab3212a6415a417c290f316efd51e78119ba4059e0d1462bfe5ff",
+          "minimum": 10,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            399
+          ],
+          "configured_max_new_tokens": 768
+        },
+        {
+          "stage": "coarse",
+          "output_index": 0,
+          "shape": [
+            1,
+            1198
+          ],
+          "dtype": "int64",
+          "element_count": 1198,
+          "sha256": "4e45b9b47b40694c015571967abd4607a5a0c58334bfae26dbb4ad8db6d4532d",
+          "minimum": 10004,
+          "maximum": 12042
+        },
+        {
+          "stage": "fine",
+          "output_index": 0,
+          "shape": [
+            1,
+            8,
+            599
+          ],
+          "dtype": "int64",
+          "element_count": 4792,
+          "sha256": "9841d558b721f772b256f429c9bd49674797152164cd666158acbb5283e7067a",
+          "minimum": 0,
+          "maximum": 1023
+        }
+      ],
+      "captured_stages": [
+        "coarse",
+        "fine",
+        "semantic",
+        "semantic_raw"
+      ],
+      "generation_seconds": 47.719179342035204,
+      "peak_gpu_allocated_bytes": 4875435008,
+      "peak_gpu_reserved_bytes": 5020581888,
+      "samples": 191680,
+      "nonfinite_samples": 0,
+      "duration_seconds": 7.986666666666666,
+      "wav_sha256": "129eaa8b089cb116345dcd18bdd5e2232dded0d34c746c1d73fe75ed27504f9d",
+      "peak_absolute": 1.071631669998169,
+      "rms": 0.28955140727867756,
+      "samples_at_or_above_full_scale": 7,
+      "stage_diagnostics": {
+        "raw_semantic_tokens": 657,
+        "semantic_tokens": 400,
+        "semantic_eos_positions": [
+          399
+        ],
+        "terminal_eos": true,
+        "semantic_non_eos_tokens": 399,
+        "semantic_token_cap": 768,
+        "coarse_tokens": 1198,
+        "fine_shape": [
+          1,
+          8,
+          599
+        ],
+        "native_duration_seconds": 7.986666666666666,
+        "codec_frames": 599
+      },
+      "stage_isolation": {
+        "id": "coarse-fine-B-41005",
+        "seed": 41005,
+        "configuration": "coarse-fine",
+        "enabled_stages": [
+          "coarse",
+          "fine"
+        ],
+        "routing_verified": true,
+        "instrumentation_verified": true,
+        "stage_hash_comparisons": {
+          "semantic_raw": {
+            "historical_sha256": "eae5355902c8e404f871c6d5ce5320e8ca9276ae7eab44ce522023018f84a49f",
+            "actual_sha256": "eae5355902c8e404f871c6d5ce5320e8ca9276ae7eab44ce522023018f84a49f",
+            "exact_hash_match": true,
+            "shape_match": true,
+            "dtype_match": true
+          },
+          "semantic": {
+            "historical_sha256": "c432786aaebab3212a6415a417c290f316efd51e78119ba4059e0d1462bfe5ff",
+            "actual_sha256": "c432786aaebab3212a6415a417c290f316efd51e78119ba4059e0d1462bfe5ff",
+            "exact_hash_match": true,
+            "shape_match": true,
+            "dtype_match": true
+          },
+          "coarse": {
+            "historical_sha256": "f25d975787dd6069087360cd9bc1d00f5575656c5a0e699ceaecaa276b7ebeb2",
+            "actual_sha256": "4e45b9b47b40694c015571967abd4607a5a0c58334bfae26dbb4ad8db6d4532d",
+            "exact_hash_match": false,
+            "shape_match": true,
+            "dtype_match": true
+          },
+          "fine": {
+            "historical_sha256": "ce5f30845549110e65755471577b3723c471ac9bfd021b023581607f3c55b050",
+            "actual_sha256": "9841d558b721f772b256f429c9bd49674797152164cd666158acbb5283e7067a",
+            "exact_hash_match": false,
+            "shape_match": true,
+            "dtype_match": true
+          }
+        },
+        "semantic_preserved": true,
+        "coarse_preserved": false,
+        "coarse_preservation_required": false,
+        "stage_isolation_passed": true,
+        "waveform_changed": true,
+        "independent_duration_seconds": 7.986666666666666,
+        "selective_duration_seconds": 7.986666666666666,
+        "duration_difference_seconds": 0.0,
+        "sample_count_preserved": true,
+        "independent_wav_sha256": "4c0c16a8a52a2b97980ecabba397bfa219753319fe8f12279b04bc0041ecdbd1",
+        "selective_wav_sha256": "129eaa8b089cb116345dcd18bdd5e2232dded0d34c746c1d73fe75ed27504f9d",
+        "full_history_wav_sha256": "66048b7233c93b00a52e654b3bfee275aeed64f202c9883dbe39835ec8d33bba"
+      }
+    },
+    {
+      "id": "fine-only-B-41004",
+      "seed": 41004,
+      "prompt": "\u266a Let the midnight carry them away. \u266a",
+      "generation_overrides": {
+        "semantic_temperature": 0.7,
+        "coarse_temperature": 0.7,
+        "fine_temperature": 0.5
+      },
+      "capture_tokens": true,
+      "phrase": "B",
+      "history_id": "phrase-A-41004",
+      "history_sha256": "395d66b56b7425454eeeb8787ff98fa31bdc3afac938cea37e1d4b79c9cdb8ca",
+      "enabled_stages": [
+        "fine"
+      ],
+      "control_id": "phrase-B-41004",
+      "configuration": "fine-only",
+      "status": "generated",
+      "routing_audit": [
+        {
+          "stage": "semantic",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null
+        },
+        {
+          "stage": "fine",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              648
+            ],
+            "coarse_prompt": [
+              2,
+              973
+            ],
+            "fine_prompt": [
+              8,
+              973
+            ]
+          }
+        }
+      ],
+      "routing_helper_sha256": "7b7cba0aea4a5379ef2580d71892a313796ea2f6d996095f4275e8b86b2ee48e",
+      "top_level_history_absent": true,
+      "history_shapes": {
+        "semantic_prompt": [
+          648
+        ],
+        "coarse_prompt": [
+          2,
+          973
+        ],
+        "fine_prompt": [
+          8,
+          973
+        ]
+      },
+      "installed_interfaces": {
+        "semantic": "(input_ids: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, history_prompt: Optional[dict[str, torch.Tensor]] = None, attention_mask: Optional[torch.Tensor] = None, **kwargs) -> torch.LongTensor",
+        "coarse": "(semantic_output: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, coarse_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkCoarseGenerationConfig] = None, codebook_size: int = 1024, history_prompt: Optional[dict[str, torch.Tensor]] = None, return_output_lengths: Optional[bool] = None, **kwargs) -> Union[torch.LongTensor, tuple[torch.LongTensor, torch.LongTensor]]",
+        "fine": "(coarse_output: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, coarse_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkCoarseGenerationConfig] = None, fine_generation_config: transformers.models.bark.generation_configuration_bark.BarkFineGenerationConfig = None, codebook_size: int = 1024, history_prompt: Optional[dict[str, torch.Tensor]] = None, **kwargs) -> torch.LongTensor"
+      },
+      "installed_source_hashes": {
+        "bark_generate": {
+          "sha256": "d88b5b2b0506dc13ea7a1526c0361a72b517ee55c8e3adbe7f40f5b165e8c9c0"
+        },
+        "semantic_generate": {
+          "sha256": "3c1125566686c476f2f9980ec5d9ae2ab1883a257d74b93a0856148d234f4feb"
+        },
+        "coarse_generate": {
+          "sha256": "dd306660e4fee0e0c4c30a7b2de573c9a549f5d8041e8e7cf359b17eb9d91fc1"
+        },
+        "fine_generate": {
+          "sha256": "bba036775661de115c8e6e455278a09dea6767e8a7631dc1d00e6fe3e6e477f1"
+        }
+      },
+      "raw_semantic_owner": "GenerationMixin",
+      "stage_methods_restored": true,
+      "raw_generate_restored": true,
+      "history_tensors_unchanged": true,
+      "captured_tokens": [
+        {
+          "stage": "semantic_raw",
+          "output_index": 0,
+          "shape": [
+            1,
+            525
+          ],
+          "dtype": "int64",
+          "element_count": 525,
+          "sha256": "d4d8a53e3d16a34b1fdf91170e02c438f84a21390d03b7cc91ac2dc93bdb2113",
+          "minimum": 1,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            524
+          ],
+          "configured_max_new_tokens": 768
+        },
+        {
+          "stage": "semantic",
+          "output_index": 0,
+          "shape": [
+            1,
+            268
+          ],
+          "dtype": "int64",
+          "element_count": 268,
+          "sha256": "fc6cb927a26f058957530330e5c16d22dfde0c687755c7355ad58fad9fcbff53",
+          "minimum": 10,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            267
+          ],
+          "configured_max_new_tokens": 768
+        },
+        {
+          "stage": "coarse",
+          "output_index": 0,
+          "shape": [
+            1,
+            802
+          ],
+          "dtype": "int64",
+          "element_count": 802,
+          "sha256": "1223806451d849946879993a98bddbb632ab0ba5a269edc40a9167634e610625",
+          "minimum": 10016,
+          "maximum": 12045
+        },
+        {
+          "stage": "fine",
+          "output_index": 0,
+          "shape": [
+            1,
+            8,
+            401
+          ],
+          "dtype": "int64",
+          "element_count": 3208,
+          "sha256": "dd8197dde1ec89d52045c34ac4bc8eec98de9fd9679ad05ad0435fb2e8843553",
+          "minimum": 0,
+          "maximum": 1023
+        }
+      ],
+      "captured_stages": [
+        "coarse",
+        "fine",
+        "semantic",
+        "semantic_raw"
+      ],
+      "generation_seconds": 29.429942750022747,
+      "peak_gpu_allocated_bytes": 4876712448,
+      "peak_gpu_reserved_bytes": 4987027456,
+      "samples": 128320,
+      "nonfinite_samples": 0,
+      "duration_seconds": 5.346666666666667,
+      "wav_sha256": "1bd122d8c2f16d2bc41ebfbfc17c6b793154008ec90866e1c46b0cdacc760604",
+      "peak_absolute": 0.6282325387001038,
+      "rms": 0.07975257188545196,
+      "samples_at_or_above_full_scale": 0,
+      "stage_diagnostics": {
+        "raw_semantic_tokens": 525,
+        "semantic_tokens": 268,
+        "semantic_eos_positions": [
+          267
+        ],
+        "terminal_eos": true,
+        "semantic_non_eos_tokens": 267,
+        "semantic_token_cap": 768,
+        "coarse_tokens": 802,
+        "fine_shape": [
+          1,
+          8,
+          401
+        ],
+        "native_duration_seconds": 5.346666666666667,
+        "codec_frames": 401
+      },
+      "stage_isolation": {
+        "id": "fine-only-B-41004",
+        "seed": 41004,
+        "configuration": "fine-only",
+        "enabled_stages": [
+          "fine"
+        ],
+        "routing_verified": true,
+        "instrumentation_verified": true,
+        "stage_hash_comparisons": {
+          "semantic_raw": {
+            "historical_sha256": "d4d8a53e3d16a34b1fdf91170e02c438f84a21390d03b7cc91ac2dc93bdb2113",
+            "actual_sha256": "d4d8a53e3d16a34b1fdf91170e02c438f84a21390d03b7cc91ac2dc93bdb2113",
+            "exact_hash_match": true,
+            "shape_match": true,
+            "dtype_match": true
+          },
+          "semantic": {
+            "historical_sha256": "fc6cb927a26f058957530330e5c16d22dfde0c687755c7355ad58fad9fcbff53",
+            "actual_sha256": "fc6cb927a26f058957530330e5c16d22dfde0c687755c7355ad58fad9fcbff53",
+            "exact_hash_match": true,
+            "shape_match": true,
+            "dtype_match": true
+          },
+          "coarse": {
+            "historical_sha256": "1223806451d849946879993a98bddbb632ab0ba5a269edc40a9167634e610625",
+            "actual_sha256": "1223806451d849946879993a98bddbb632ab0ba5a269edc40a9167634e610625",
+            "exact_hash_match": true,
+            "shape_match": true,
+            "dtype_match": true
+          },
+          "fine": {
+            "historical_sha256": "5c5dbc4b1553c4121086b217789631e20c2fa944b2cf5c3711de10c0ac92cfaf",
+            "actual_sha256": "dd8197dde1ec89d52045c34ac4bc8eec98de9fd9679ad05ad0435fb2e8843553",
+            "exact_hash_match": false,
+            "shape_match": true,
+            "dtype_match": true
+          }
+        },
+        "semantic_preserved": true,
+        "coarse_preserved": true,
+        "coarse_preservation_required": true,
+        "stage_isolation_passed": true,
+        "waveform_changed": true,
+        "independent_duration_seconds": 5.346666666666667,
+        "selective_duration_seconds": 5.346666666666667,
+        "duration_difference_seconds": 0.0,
+        "sample_count_preserved": true,
+        "independent_wav_sha256": "7d21827d19a3fc3d5a8c59d1b7e81921d5857f1c76bf2985c40a5d6ba82e5fa8",
+        "selective_wav_sha256": "1bd122d8c2f16d2bc41ebfbfc17c6b793154008ec90866e1c46b0cdacc760604",
+        "full_history_wav_sha256": "4ddbd41c30aa9a453bd96f128cbeea4f4b05631810de915f481070a1e41d8e57"
+      }
+    },
+    {
+      "id": "fine-only-B-41005",
+      "seed": 41005,
+      "prompt": "\u266a Let the midnight carry them away. \u266a",
+      "generation_overrides": {
+        "semantic_temperature": 0.7,
+        "coarse_temperature": 0.7,
+        "fine_temperature": 0.5
+      },
+      "capture_tokens": true,
+      "phrase": "B",
+      "history_id": "phrase-A-41005",
+      "history_sha256": "a43db1bb4844ed898bda3614243e6549cddca20081532a02094b4b70e188bf1d",
+      "enabled_stages": [
+        "fine"
+      ],
+      "control_id": "phrase-B-41005",
+      "configuration": "fine-only",
+      "status": "generated",
+      "routing_audit": [
+        {
+          "stage": "semantic",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null
+        },
+        {
+          "stage": "fine",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              294
+            ],
+            "coarse_prompt": [
+              2,
+              441
+            ],
+            "fine_prompt": [
+              8,
+              441
+            ]
+          }
+        }
+      ],
+      "routing_helper_sha256": "7b7cba0aea4a5379ef2580d71892a313796ea2f6d996095f4275e8b86b2ee48e",
+      "top_level_history_absent": true,
+      "history_shapes": {
+        "semantic_prompt": [
+          294
+        ],
+        "coarse_prompt": [
+          2,
+          441
+        ],
+        "fine_prompt": [
+          8,
+          441
+        ]
+      },
+      "installed_interfaces": {
+        "semantic": "(input_ids: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, history_prompt: Optional[dict[str, torch.Tensor]] = None, attention_mask: Optional[torch.Tensor] = None, **kwargs) -> torch.LongTensor",
+        "coarse": "(semantic_output: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, coarse_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkCoarseGenerationConfig] = None, codebook_size: int = 1024, history_prompt: Optional[dict[str, torch.Tensor]] = None, return_output_lengths: Optional[bool] = None, **kwargs) -> Union[torch.LongTensor, tuple[torch.LongTensor, torch.LongTensor]]",
+        "fine": "(coarse_output: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, coarse_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkCoarseGenerationConfig] = None, fine_generation_config: transformers.models.bark.generation_configuration_bark.BarkFineGenerationConfig = None, codebook_size: int = 1024, history_prompt: Optional[dict[str, torch.Tensor]] = None, **kwargs) -> torch.LongTensor"
+      },
+      "installed_source_hashes": {
+        "bark_generate": {
+          "sha256": "d88b5b2b0506dc13ea7a1526c0361a72b517ee55c8e3adbe7f40f5b165e8c9c0"
+        },
+        "semantic_generate": {
+          "sha256": "3c1125566686c476f2f9980ec5d9ae2ab1883a257d74b93a0856148d234f4feb"
+        },
+        "coarse_generate": {
+          "sha256": "dd306660e4fee0e0c4c30a7b2de573c9a549f5d8041e8e7cf359b17eb9d91fc1"
+        },
+        "fine_generate": {
+          "sha256": "bba036775661de115c8e6e455278a09dea6767e8a7631dc1d00e6fe3e6e477f1"
+        }
+      },
+      "raw_semantic_owner": "GenerationMixin",
+      "stage_methods_restored": true,
+      "raw_generate_restored": true,
+      "history_tensors_unchanged": true,
+      "captured_tokens": [
+        {
+          "stage": "semantic_raw",
+          "output_index": 0,
+          "shape": [
+            1,
+            657
+          ],
+          "dtype": "int64",
+          "element_count": 657,
+          "sha256": "eae5355902c8e404f871c6d5ce5320e8ca9276ae7eab44ce522023018f84a49f",
+          "minimum": 1,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            656
+          ],
+          "configured_max_new_tokens": 768
+        },
+        {
+          "stage": "semantic",
+          "output_index": 0,
+          "shape": [
+            1,
+            400
+          ],
+          "dtype": "int64",
+          "element_count": 400,
+          "sha256": "c432786aaebab3212a6415a417c290f316efd51e78119ba4059e0d1462bfe5ff",
+          "minimum": 10,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            399
+          ],
+          "configured_max_new_tokens": 768
+        },
+        {
+          "stage": "coarse",
+          "output_index": 0,
+          "shape": [
+            1,
+            1198
+          ],
+          "dtype": "int64",
+          "element_count": 1198,
+          "sha256": "f25d975787dd6069087360cd9bc1d00f5575656c5a0e699ceaecaa276b7ebeb2",
+          "minimum": 10004,
+          "maximum": 12040
+        },
+        {
+          "stage": "fine",
+          "output_index": 0,
+          "shape": [
+            1,
+            8,
+            599
+          ],
+          "dtype": "int64",
+          "element_count": 4792,
+          "sha256": "335be1b7cbeacc2b89f0db583afc55f6af450fe885d1547ac7c5109cf2392bdb",
+          "minimum": 0,
+          "maximum": 1023
+        }
+      ],
+      "captured_stages": [
+        "coarse",
+        "fine",
+        "semantic",
+        "semantic_raw"
+      ],
+      "generation_seconds": 46.222152828995604,
+      "peak_gpu_allocated_bytes": 4876472320,
+      "peak_gpu_reserved_bytes": 5303697408,
+      "samples": 191680,
+      "nonfinite_samples": 0,
+      "duration_seconds": 7.986666666666666,
+      "wav_sha256": "a83bb89ca11d3cb4d603bf32450499f25585725f3105166c240fc56a15dddcec",
+      "peak_absolute": 0.9243099689483643,
+      "rms": 0.28977088842920073,
+      "samples_at_or_above_full_scale": 0,
+      "stage_diagnostics": {
+        "raw_semantic_tokens": 657,
+        "semantic_tokens": 400,
+        "semantic_eos_positions": [
+          399
+        ],
+        "terminal_eos": true,
+        "semantic_non_eos_tokens": 399,
+        "semantic_token_cap": 768,
+        "coarse_tokens": 1198,
+        "fine_shape": [
+          1,
+          8,
+          599
+        ],
+        "native_duration_seconds": 7.986666666666666,
+        "codec_frames": 599
+      },
+      "stage_isolation": {
+        "id": "fine-only-B-41005",
+        "seed": 41005,
+        "configuration": "fine-only",
+        "enabled_stages": [
+          "fine"
+        ],
+        "routing_verified": true,
+        "instrumentation_verified": true,
+        "stage_hash_comparisons": {
+          "semantic_raw": {
+            "historical_sha256": "eae5355902c8e404f871c6d5ce5320e8ca9276ae7eab44ce522023018f84a49f",
+            "actual_sha256": "eae5355902c8e404f871c6d5ce5320e8ca9276ae7eab44ce522023018f84a49f",
+            "exact_hash_match": true,
+            "shape_match": true,
+            "dtype_match": true
+          },
+          "semantic": {
+            "historical_sha256": "c432786aaebab3212a6415a417c290f316efd51e78119ba4059e0d1462bfe5ff",
+            "actual_sha256": "c432786aaebab3212a6415a417c290f316efd51e78119ba4059e0d1462bfe5ff",
+            "exact_hash_match": true,
+            "shape_match": true,
+            "dtype_match": true
+          },
+          "coarse": {
+            "historical_sha256": "f25d975787dd6069087360cd9bc1d00f5575656c5a0e699ceaecaa276b7ebeb2",
+            "actual_sha256": "f25d975787dd6069087360cd9bc1d00f5575656c5a0e699ceaecaa276b7ebeb2",
+            "exact_hash_match": true,
+            "shape_match": true,
+            "dtype_match": true
+          },
+          "fine": {
+            "historical_sha256": "ce5f30845549110e65755471577b3723c471ac9bfd021b023581607f3c55b050",
+            "actual_sha256": "335be1b7cbeacc2b89f0db583afc55f6af450fe885d1547ac7c5109cf2392bdb",
+            "exact_hash_match": false,
+            "shape_match": true,
+            "dtype_match": true
+          }
+        },
+        "semantic_preserved": true,
+        "coarse_preserved": true,
+        "coarse_preservation_required": true,
+        "stage_isolation_passed": true,
+        "waveform_changed": true,
+        "independent_duration_seconds": 7.986666666666666,
+        "selective_duration_seconds": 7.986666666666666,
+        "duration_difference_seconds": 0.0,
+        "sample_count_preserved": true,
+        "independent_wav_sha256": "4c0c16a8a52a2b97980ecabba397bfa219753319fe8f12279b04bc0041ecdbd1",
+        "selective_wav_sha256": "a83bb89ca11d3cb4d603bf32450499f25585725f3105166c240fc56a15dddcec",
+        "full_history_wav_sha256": "66048b7233c93b00a52e654b3bfee275aeed64f202c9883dbe39835ec8d33bba"
+      }
+    },
+    {
+      "id": "coarse-fine-B-41004",
+      "seed": 41004,
+      "prompt": "\u266a Let the midnight carry them away. \u266a",
+      "generation_overrides": {
+        "semantic_temperature": 0.7,
+        "coarse_temperature": 0.7,
+        "fine_temperature": 0.5
+      },
+      "capture_tokens": true,
+      "phrase": "B",
+      "history_id": "phrase-A-41004",
+      "history_sha256": "395d66b56b7425454eeeb8787ff98fa31bdc3afac938cea37e1d4b79c9cdb8ca",
+      "enabled_stages": [
+        "coarse",
+        "fine"
+      ],
+      "control_id": "phrase-B-41004",
+      "configuration": "coarse-fine",
+      "status": "generated",
+      "routing_audit": [
+        {
+          "stage": "semantic",
+          "history_enabled": false,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": null
+        },
+        {
+          "stage": "coarse",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              648
+            ],
+            "coarse_prompt": [
+              2,
+              973
+            ],
+            "fine_prompt": [
+              8,
+              973
+            ]
+          }
+        },
+        {
+          "stage": "fine",
+          "history_enabled": true,
+          "incoming_history_absent": true,
+          "nonhistory_arguments_preserved": true,
+          "delivered_history_exact": true,
+          "history_shapes": {
+            "semantic_prompt": [
+              648
+            ],
+            "coarse_prompt": [
+              2,
+              973
+            ],
+            "fine_prompt": [
+              8,
+              973
+            ]
+          }
+        }
+      ],
+      "routing_helper_sha256": "7b7cba0aea4a5379ef2580d71892a313796ea2f6d996095f4275e8b86b2ee48e",
+      "top_level_history_absent": true,
+      "history_shapes": {
+        "semantic_prompt": [
+          648
+        ],
+        "coarse_prompt": [
+          2,
+          973
+        ],
+        "fine_prompt": [
+          8,
+          973
+        ]
+      },
+      "installed_interfaces": {
+        "semantic": "(input_ids: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, history_prompt: Optional[dict[str, torch.Tensor]] = None, attention_mask: Optional[torch.Tensor] = None, **kwargs) -> torch.LongTensor",
+        "coarse": "(semantic_output: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, coarse_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkCoarseGenerationConfig] = None, codebook_size: int = 1024, history_prompt: Optional[dict[str, torch.Tensor]] = None, return_output_lengths: Optional[bool] = None, **kwargs) -> Union[torch.LongTensor, tuple[torch.LongTensor, torch.LongTensor]]",
+        "fine": "(coarse_output: torch.Tensor, semantic_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkSemanticGenerationConfig] = None, coarse_generation_config: Optional[transformers.models.bark.generation_configuration_bark.BarkCoarseGenerationConfig] = None, fine_generation_config: transformers.models.bark.generation_configuration_bark.BarkFineGenerationConfig = None, codebook_size: int = 1024, history_prompt: Optional[dict[str, torch.Tensor]] = None, **kwargs) -> torch.LongTensor"
+      },
+      "installed_source_hashes": {
+        "bark_generate": {
+          "sha256": "d88b5b2b0506dc13ea7a1526c0361a72b517ee55c8e3adbe7f40f5b165e8c9c0"
+        },
+        "semantic_generate": {
+          "sha256": "3c1125566686c476f2f9980ec5d9ae2ab1883a257d74b93a0856148d234f4feb"
+        },
+        "coarse_generate": {
+          "sha256": "dd306660e4fee0e0c4c30a7b2de573c9a549f5d8041e8e7cf359b17eb9d91fc1"
+        },
+        "fine_generate": {
+          "sha256": "bba036775661de115c8e6e455278a09dea6767e8a7631dc1d00e6fe3e6e477f1"
+        }
+      },
+      "raw_semantic_owner": "GenerationMixin",
+      "stage_methods_restored": true,
+      "raw_generate_restored": true,
+      "history_tensors_unchanged": true,
+      "captured_tokens": [
+        {
+          "stage": "semantic_raw",
+          "output_index": 0,
+          "shape": [
+            1,
+            525
+          ],
+          "dtype": "int64",
+          "element_count": 525,
+          "sha256": "d4d8a53e3d16a34b1fdf91170e02c438f84a21390d03b7cc91ac2dc93bdb2113",
+          "minimum": 1,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            524
+          ],
+          "configured_max_new_tokens": 768
+        },
+        {
+          "stage": "semantic",
+          "output_index": 0,
+          "shape": [
+            1,
+            268
+          ],
+          "dtype": "int64",
+          "element_count": 268,
+          "sha256": "fc6cb927a26f058957530330e5c16d22dfde0c687755c7355ad58fad9fcbff53",
+          "minimum": 10,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            267
+          ],
+          "configured_max_new_tokens": 768
+        },
+        {
+          "stage": "coarse",
+          "output_index": 0,
+          "shape": [
+            1,
+            802
+          ],
+          "dtype": "int64",
+          "element_count": 802,
+          "sha256": "3f7ad5072ab05bfaa359b58728b804c2a29ee3eaba5d2db3ea34ccc76261fd5a",
+          "minimum": 10011,
+          "maximum": 12031
+        },
+        {
+          "stage": "fine",
+          "output_index": 0,
+          "shape": [
+            1,
+            8,
+            401
+          ],
+          "dtype": "int64",
+          "element_count": 3208,
+          "sha256": "7fc4c9728715aae68eae94bdf0c469ee5e86ddc1b0051aa9f0d59f455535d081",
+          "minimum": 0,
+          "maximum": 1022
+        }
+      ],
+      "captured_stages": [
+        "coarse",
+        "fine",
+        "semantic",
+        "semantic_raw"
+      ],
+      "generation_seconds": 32.146659781981725,
+      "peak_gpu_allocated_bytes": 4875863552,
+      "peak_gpu_reserved_bytes": 5303697408,
+      "samples": 128320,
+      "nonfinite_samples": 0,
+      "duration_seconds": 5.346666666666667,
+      "wav_sha256": "b30404691ae2b57960dcbc4fa2a051556a0604e2be27cc582d8b38db54ff6349",
+      "peak_absolute": 0.2681831419467926,
+      "rms": 0.03060076521644483,
+      "samples_at_or_above_full_scale": 0,
+      "stage_diagnostics": {
+        "raw_semantic_tokens": 525,
+        "semantic_tokens": 268,
+        "semantic_eos_positions": [
+          267
+        ],
+        "terminal_eos": true,
+        "semantic_non_eos_tokens": 267,
+        "semantic_token_cap": 768,
+        "coarse_tokens": 802,
+        "fine_shape": [
+          1,
+          8,
+          401
+        ],
+        "native_duration_seconds": 5.346666666666667,
+        "codec_frames": 401
+      },
+      "stage_isolation": {
+        "id": "coarse-fine-B-41004",
+        "seed": 41004,
+        "configuration": "coarse-fine",
+        "enabled_stages": [
+          "coarse",
+          "fine"
+        ],
+        "routing_verified": true,
+        "instrumentation_verified": true,
+        "stage_hash_comparisons": {
+          "semantic_raw": {
+            "historical_sha256": "d4d8a53e3d16a34b1fdf91170e02c438f84a21390d03b7cc91ac2dc93bdb2113",
+            "actual_sha256": "d4d8a53e3d16a34b1fdf91170e02c438f84a21390d03b7cc91ac2dc93bdb2113",
+            "exact_hash_match": true,
+            "shape_match": true,
+            "dtype_match": true
+          },
+          "semantic": {
+            "historical_sha256": "fc6cb927a26f058957530330e5c16d22dfde0c687755c7355ad58fad9fcbff53",
+            "actual_sha256": "fc6cb927a26f058957530330e5c16d22dfde0c687755c7355ad58fad9fcbff53",
+            "exact_hash_match": true,
+            "shape_match": true,
+            "dtype_match": true
+          },
+          "coarse": {
+            "historical_sha256": "1223806451d849946879993a98bddbb632ab0ba5a269edc40a9167634e610625",
+            "actual_sha256": "3f7ad5072ab05bfaa359b58728b804c2a29ee3eaba5d2db3ea34ccc76261fd5a",
+            "exact_hash_match": false,
+            "shape_match": true,
+            "dtype_match": true
+          },
+          "fine": {
+            "historical_sha256": "5c5dbc4b1553c4121086b217789631e20c2fa944b2cf5c3711de10c0ac92cfaf",
+            "actual_sha256": "7fc4c9728715aae68eae94bdf0c469ee5e86ddc1b0051aa9f0d59f455535d081",
+            "exact_hash_match": false,
+            "shape_match": true,
+            "dtype_match": true
+          }
+        },
+        "semantic_preserved": true,
+        "coarse_preserved": false,
+        "coarse_preservation_required": false,
+        "stage_isolation_passed": true,
+        "waveform_changed": true,
+        "independent_duration_seconds": 5.346666666666667,
+        "selective_duration_seconds": 5.346666666666667,
+        "duration_difference_seconds": 0.0,
+        "sample_count_preserved": true,
+        "independent_wav_sha256": "7d21827d19a3fc3d5a8c59d1b7e81921d5857f1c76bf2985c40a5d6ba82e5fa8",
+        "selective_wav_sha256": "b30404691ae2b57960dcbc4fa2a051556a0604e2be27cc582d8b38db54ff6349",
+        "full_history_wav_sha256": "4ddbd41c30aa9a453bd96f128cbeea4f4b05631810de915f481070a1e41d8e57"
+      }
+    }
+  ],
+  "perceptual_evaluation": "pending",
+  "gpu": "AMD Radeon Graphics",
+  "gpu_identity": {
+    "architecture": "gfx1102",
+    "pci_address": "0000:2d:00.0",
+    "pci_vendor": "0x1002",
+    "pci_device": "0x7480",
+    "vram_bytes": 17163091968
+  },
+  "load_seconds": 6.510863178991713,
+  "parameter_count": 1100590818,
+  "sample_rate": 24000,
+  "generation_config": {
+    "max_length": 20,
+    "max_new_tokens": null,
+    "min_length": 0,
+    "min_new_tokens": null,
+    "early_stopping": false,
+    "max_time": null,
+    "stop_strings": null,
+    "do_sample": false,
+    "num_beams": 1,
+    "use_cache": true,
+    "cache_implementation": null,
+    "cache_config": null,
+    "return_legacy_cache": null,
+    "prefill_chunk_size": null,
+    "temperature": 1.0,
+    "top_k": 50,
+    "top_p": 1.0,
+    "min_p": null,
+    "typical_p": 1.0,
+    "epsilon_cutoff": 0.0,
+    "eta_cutoff": 0.0,
+    "repetition_penalty": 1.0,
+    "encoder_repetition_penalty": 1.0,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "bad_words_ids": null,
+    "renormalize_logits": false,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "remove_invalid_values": false,
+    "exponential_decay_length_penalty": null,
+    "suppress_tokens": null,
+    "begin_suppress_tokens": null,
+    "sequence_bias": null,
+    "token_healing": false,
+    "guidance_scale": null,
+    "watermarking_config": null,
+    "num_return_sequences": 1,
+    "output_attentions": false,
+    "output_hidden_states": false,
+    "output_scores": false,
+    "output_logits": null,
+    "return_dict_in_generate": false,
+    "pad_token_id": null,
+    "bos_token_id": null,
+    "eos_token_id": null,
+    "encoder_no_repeat_ngram_size": 0,
+    "decoder_start_token_id": null,
+    "is_assistant": false,
+    "num_assistant_tokens": 20,
+    "num_assistant_tokens_schedule": "constant",
+    "assistant_confidence_threshold": 0.4,
+    "prompt_lookup_num_tokens": null,
+    "max_matching_ngram_size": null,
+    "assistant_early_exit": null,
+    "assistant_lookbehind": 10,
+    "target_lookbehind": 10,
+    "disable_compile": false,
+    "low_memory": null,
+    "penalty_alpha": null,
+    "dola_layers": null,
+    "diversity_penalty": 0.0,
+    "num_beam_groups": 1,
+    "constraints": null,
+    "force_words_ids": null,
+    "_from_model_config": false,
+    "transformers_version": "4.57.3",
+    "coarse_acoustics_config": {
+      "_from_model_config": false,
+      "bad_words_ids": null,
+      "begin_suppress_tokens": null,
+      "bos_token_id": null,
+      "coarse_infer_token": 12050,
+      "coarse_rate_hz": 75,
+      "coarse_semantic_pad_token": 12048,
+      "constraints": null,
+      "decoder_start_token_id": null,
+      "diversity_penalty": 0.0,
+      "do_sample": true,
+      "early_stopping": false,
+      "encoder_no_repeat_ngram_size": 0,
+      "encoder_repetition_penalty": 1.0,
+      "eos_token_id": null,
+      "epsilon_cutoff": 0.0,
+      "eta_cutoff": 0.0,
+      "exponential_decay_length_penalty": null,
+      "force_words_ids": null,
+      "forced_bos_token_id": null,
+      "forced_decoder_ids": null,
+      "forced_eos_token_id": null,
+      "generation_kwargs": {},
+      "guidance_scale": null,
+      "length_penalty": 1.0,
+      "max_coarse_history": 630,
+      "max_coarse_input_length": 256,
+      "max_length": 20,
+      "max_new_tokens": null,
+      "max_time": null,
+      "min_length": 0,
+      "min_new_tokens": null,
+      "n_coarse_codebooks": 2,
+      "no_repeat_ngram_size": 0,
+      "num_beam_groups": 1,
+      "num_beams": 1,
+      "num_return_sequences": 1,
+      "output_attentions": false,
+      "output_hidden_states": false,
+      "output_scores": false,
+      "pad_token_id": null,
+      "penalty_alpha": null,
+      "remove_invalid_values": false,
+      "renormalize_logits": true,
+      "repetition_penalty": 1.0,
+      "return_dict_in_generate": false,
+      "sequence_bias": null,
+      "sliding_window_len": 60,
+      "suppress_tokens": null,
+      "temperature": 0.7,
+      "top_k": 50,
+      "top_p": 1.0,
+      "transformers_version": "4.31.0.dev0",
+      "typical_p": 1.0,
+      "use_cache": true
+    },
+    "codebook_size": 1024,
+    "fine_acoustics_config": {
+      "_from_model_config": false,
+      "bad_words_ids": null,
+      "begin_suppress_tokens": null,
+      "bos_token_id": null,
+      "constraints": null,
+      "decoder_start_token_id": null,
+      "diversity_penalty": 0.0,
+      "do_sample": false,
+      "early_stopping": false,
+      "encoder_no_repeat_ngram_size": 0,
+      "encoder_repetition_penalty": 1.0,
+      "eos_token_id": null,
+      "epsilon_cutoff": 0.0,
+      "eta_cutoff": 0.0,
+      "exponential_decay_length_penalty": null,
+      "force_words_ids": null,
+      "forced_bos_token_id": null,
+      "forced_decoder_ids": null,
+      "forced_eos_token_id": null,
+      "generation_kwargs": {},
+      "guidance_scale": null,
+      "length_penalty": 1.0,
+      "max_fine_history_length": 512,
+      "max_fine_input_length": 1024,
+      "max_length": 20,
+      "max_new_tokens": null,
+      "max_time": null,
+      "min_length": 0,
+      "min_new_tokens": null,
+      "n_fine_codebooks": 8,
+      "no_repeat_ngram_size": 0,
+      "num_beam_groups": 1,
+      "num_beams": 1,
+      "num_return_sequences": 1,
+      "output_attentions": false,
+      "output_hidden_states": false,
+      "output_scores": false,
+      "pad_token_id": null,
+      "penalty_alpha": null,
+      "remove_invalid_values": false,
+      "renormalize_logits": false,
+      "repetition_penalty": 1.0,
+      "return_dict_in_generate": false,
+      "sequence_bias": null,
+      "suppress_tokens": null,
+      "temperature": 0.5,
+      "top_k": 50,
+      "top_p": 1.0,
+      "transformers_version": "4.31.0.dev0",
+      "typical_p": 1.0,
+      "use_cache": true
+    },
+    "model_type": "bark",
+    "sample_rate": 24000,
+    "semantic_config": {
+      "_from_model_config": false,
+      "bad_words_ids": null,
+      "begin_suppress_tokens": null,
+      "bos_token_id": null,
+      "constraints": null,
+      "decoder_start_token_id": null,
+      "diversity_penalty": 0.0,
+      "do_sample": true,
+      "early_stopping": false,
+      "encoder_no_repeat_ngram_size": 0,
+      "encoder_repetition_penalty": 1.0,
+      "eos_token_id": 10000,
+      "epsilon_cutoff": 0.0,
+      "eta_cutoff": 0.0,
+      "exponential_decay_length_penalty": null,
+      "force_words_ids": null,
+      "forced_bos_token_id": null,
+      "forced_decoder_ids": null,
+      "forced_eos_token_id": null,
+      "generation_kwargs": {},
+      "guidance_scale": null,
+      "length_penalty": 1.0,
+      "max_input_semantic_length": 256,
+      "max_length": 20,
+      "max_new_tokens": 768,
+      "max_time": null,
+      "min_length": 0,
+      "min_new_tokens": null,
+      "no_repeat_ngram_size": 0,
+      "num_beam_groups": 1,
+      "num_beams": 1,
+      "num_return_sequences": 1,
+      "output_attentions": false,
+      "output_hidden_states": false,
+      "output_scores": false,
+      "pad_token_id": null,
+      "penalty_alpha": null,
+      "remove_invalid_values": false,
+      "renormalize_logits": true,
+      "repetition_penalty": 1.0,
+      "return_dict_in_generate": false,
+      "semantic_infer_token": 129599,
+      "semantic_pad_token": 10000,
+      "semantic_rate_hz": 49.9,
+      "semantic_vocab_size": 10000,
+      "sequence_bias": null,
+      "suppress_tokens": null,
+      "temperature": 0.7,
+      "text_encoding_offset": 10048,
+      "text_pad_token": 129595,
+      "top_k": 50,
+      "top_p": 1.0,
+      "transformers_version": "4.31.0.dev0",
+      "typical_p": 1.0,
+      "use_cache": true
+    }
+  },
+  "historical_controls": [
+    {
+      "seed": 41004,
+      "id": "phrase-B-41004",
+      "wav_sha256": "7d21827d19a3fc3d5a8c59d1b7e81921d5857f1c76bf2985c40a5d6ba82e5fa8",
+      "samples": 128320,
+      "duration_seconds": 5.346666666666667,
+      "captured_tokens": {
+        "semantic_raw": {
+          "stage": "semantic_raw",
+          "output_index": 0,
+          "shape": [
+            1,
+            525
+          ],
+          "dtype": "int64",
+          "element_count": 525,
+          "sha256": "d4d8a53e3d16a34b1fdf91170e02c438f84a21390d03b7cc91ac2dc93bdb2113",
+          "minimum": 1,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            524
+          ],
+          "configured_max_new_tokens": 768
+        },
+        "semantic": {
+          "stage": "semantic",
+          "output_index": 0,
+          "shape": [
+            1,
+            268
+          ],
+          "dtype": "int64",
+          "element_count": 268,
+          "sha256": "fc6cb927a26f058957530330e5c16d22dfde0c687755c7355ad58fad9fcbff53",
+          "minimum": 10,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            267
+          ],
+          "configured_max_new_tokens": 768
+        },
+        "coarse": {
+          "stage": "coarse",
+          "output_index": 0,
+          "shape": [
+            1,
+            802
+          ],
+          "dtype": "int64",
+          "element_count": 802,
+          "sha256": "1223806451d849946879993a98bddbb632ab0ba5a269edc40a9167634e610625",
+          "minimum": 10016,
+          "maximum": 12045
+        },
+        "fine": {
+          "stage": "fine",
+          "output_index": 0,
+          "shape": [
+            1,
+            8,
+            401
+          ],
+          "dtype": "int64",
+          "element_count": 3208,
+          "sha256": "5c5dbc4b1553c4121086b217789631e20c2fa944b2cf5c3711de10c0ac92cfaf",
+          "minimum": 0,
+          "maximum": 1022
+        }
+      },
+      "preceding_id": "phrase-A-41004",
+      "preceding_wav_sha256": "703e597b416965223d0a903e16eeac9d287673f042ddfef3ad1339a7df896e2d",
+      "full_history_id": "conditioned-B-41004",
+      "full_history_wav_sha256": "4ddbd41c30aa9a453bd96f128cbeea4f4b05631810de915f481070a1e41d8e57",
+      "full_history_duration_seconds": 14.986666666666666,
+      "history_sha256": "395d66b56b7425454eeeb8787ff98fa31bdc3afac938cea37e1d4b79c9cdb8ca"
+    },
+    {
+      "seed": 41005,
+      "id": "phrase-B-41005",
+      "wav_sha256": "4c0c16a8a52a2b97980ecabba397bfa219753319fe8f12279b04bc0041ecdbd1",
+      "samples": 191680,
+      "duration_seconds": 7.986666666666666,
+      "captured_tokens": {
+        "semantic_raw": {
+          "stage": "semantic_raw",
+          "output_index": 0,
+          "shape": [
+            1,
+            657
+          ],
+          "dtype": "int64",
+          "element_count": 657,
+          "sha256": "eae5355902c8e404f871c6d5ce5320e8ca9276ae7eab44ce522023018f84a49f",
+          "minimum": 1,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            656
+          ],
+          "configured_max_new_tokens": 768
+        },
+        "semantic": {
+          "stage": "semantic",
+          "output_index": 0,
+          "shape": [
+            1,
+            400
+          ],
+          "dtype": "int64",
+          "element_count": 400,
+          "sha256": "c432786aaebab3212a6415a417c290f316efd51e78119ba4059e0d1462bfe5ff",
+          "minimum": 10,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            399
+          ],
+          "configured_max_new_tokens": 768
+        },
+        "coarse": {
+          "stage": "coarse",
+          "output_index": 0,
+          "shape": [
+            1,
+            1198
+          ],
+          "dtype": "int64",
+          "element_count": 1198,
+          "sha256": "f25d975787dd6069087360cd9bc1d00f5575656c5a0e699ceaecaa276b7ebeb2",
+          "minimum": 10004,
+          "maximum": 12040
+        },
+        "fine": {
+          "stage": "fine",
+          "output_index": 0,
+          "shape": [
+            1,
+            8,
+            599
+          ],
+          "dtype": "int64",
+          "element_count": 4792,
+          "sha256": "ce5f30845549110e65755471577b3723c471ac9bfd021b023581607f3c55b050",
+          "minimum": 0,
+          "maximum": 1023
+        }
+      },
+      "preceding_id": "phrase-A-41005",
+      "preceding_wav_sha256": "3bf1c522cb18a01a86c216375dbb2b85c7b9bb51b0e8f1c5a996a8cec3afe3de",
+      "full_history_id": "conditioned-B-41005",
+      "full_history_wav_sha256": "66048b7233c93b00a52e654b3bfee275aeed64f202c9883dbe39835ec8d33bba",
+      "full_history_duration_seconds": 6.0,
+      "history_sha256": "a43db1bb4844ed898bda3614243e6549cddca20081532a02094b4b70e188bf1d"
+    },
+    {
+      "seed": 41006,
+      "id": "phrase-B-41006",
+      "wav_sha256": "13cca9fcc90c9f9a3c8899477c3e7f4a9a1227bb6976351d113debceda561bed",
+      "samples": 179840,
+      "duration_seconds": 7.493333333333333,
+      "captured_tokens": {
+        "semantic_raw": {
+          "stage": "semantic_raw",
+          "output_index": 0,
+          "shape": [
+            1,
+            632
+          ],
+          "dtype": "int64",
+          "element_count": 632,
+          "sha256": "a63ef7c700ccca89ffb9a0ce46dda62c5a17b48377e20fb5101f290245f0ae20",
+          "minimum": 1,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            631
+          ],
+          "configured_max_new_tokens": 768
+        },
+        "semantic": {
+          "stage": "semantic",
+          "output_index": 0,
+          "shape": [
+            1,
+            375
+          ],
+          "dtype": "int64",
+          "element_count": 375,
+          "sha256": "79e1120bf61c775aeb475a184c5c501181c3df2701f74b3cb830b0d8a1108b69",
+          "minimum": 6,
+          "maximum": 10000,
+          "eos_token_id": 10000,
+          "eos_flat_positions": [
+            374
+          ],
+          "configured_max_new_tokens": 768
+        },
+        "coarse": {
+          "stage": "coarse",
+          "output_index": 0,
+          "shape": [
+            1,
+            1124
+          ],
+          "dtype": "int64",
+          "element_count": 1124,
+          "sha256": "741dadaaf168d9c2c449c582f26ef52dcc19548bda09d83c5af3aa95a0cdb01a",
+          "minimum": 10023,
+          "maximum": 12046
+        },
+        "fine": {
+          "stage": "fine",
+          "output_index": 0,
+          "shape": [
+            1,
+            8,
+            562
+          ],
+          "dtype": "int64",
+          "element_count": 4496,
+          "sha256": "b0b99a5acdda53692b4e43a701666b8d4af5adaef397e655b568a2196de0362d",
+          "minimum": 0,
+          "maximum": 1023
+        }
+      },
+      "preceding_id": "phrase-A-41006",
+      "preceding_wav_sha256": "6dc116007628a79637add55a77868f2e5576cd3f14102cc7000e27a1151453bf",
+      "full_history_id": "conditioned-B-41006",
+      "full_history_wav_sha256": "8a9f555ee2c81d83eda98c2594dbcce470ddf1a4fda961687cd2d57a51323601",
+      "full_history_duration_seconds": 5.786666666666667,
+      "history_sha256": "030db4866d16e0ae1bf86a88bfbdce2dfda0d2f2169874da1b248b4436c8beae"
+    }
+  ],
+  "stage_isolation_results": [
+    {
+      "id": "fine-only-B-41006",
+      "seed": 41006,
+      "configuration": "fine-only",
+      "enabled_stages": [
+        "fine"
+      ],
+      "routing_verified": true,
+      "instrumentation_verified": true,
+      "stage_hash_comparisons": {
+        "semantic_raw": {
+          "historical_sha256": "a63ef7c700ccca89ffb9a0ce46dda62c5a17b48377e20fb5101f290245f0ae20",
+          "actual_sha256": "a63ef7c700ccca89ffb9a0ce46dda62c5a17b48377e20fb5101f290245f0ae20",
+          "exact_hash_match": true,
+          "shape_match": true,
+          "dtype_match": true
+        },
+        "semantic": {
+          "historical_sha256": "79e1120bf61c775aeb475a184c5c501181c3df2701f74b3cb830b0d8a1108b69",
+          "actual_sha256": "79e1120bf61c775aeb475a184c5c501181c3df2701f74b3cb830b0d8a1108b69",
+          "exact_hash_match": true,
+          "shape_match": true,
+          "dtype_match": true
+        },
+        "coarse": {
+          "historical_sha256": "741dadaaf168d9c2c449c582f26ef52dcc19548bda09d83c5af3aa95a0cdb01a",
+          "actual_sha256": "741dadaaf168d9c2c449c582f26ef52dcc19548bda09d83c5af3aa95a0cdb01a",
+          "exact_hash_match": true,
+          "shape_match": true,
+          "dtype_match": true
+        },
+        "fine": {
+          "historical_sha256": "b0b99a5acdda53692b4e43a701666b8d4af5adaef397e655b568a2196de0362d",
+          "actual_sha256": "99d0141164335fc5f2c910be4f530bf5f2e52b4dc0abb500cdb70dfe6e9afce6",
+          "exact_hash_match": false,
+          "shape_match": true,
+          "dtype_match": true
+        }
+      },
+      "semantic_preserved": true,
+      "coarse_preserved": true,
+      "coarse_preservation_required": true,
+      "stage_isolation_passed": true,
+      "waveform_changed": true,
+      "independent_duration_seconds": 7.493333333333333,
+      "selective_duration_seconds": 7.493333333333333,
+      "duration_difference_seconds": 0.0,
+      "sample_count_preserved": true,
+      "independent_wav_sha256": "13cca9fcc90c9f9a3c8899477c3e7f4a9a1227bb6976351d113debceda561bed",
+      "selective_wav_sha256": "426d914dfb07ee5c3df2624e1475ca5055377d58ada7b31bdb6b1d4bd9786709",
+      "full_history_wav_sha256": "8a9f555ee2c81d83eda98c2594dbcce470ddf1a4fda961687cd2d57a51323601"
+    },
+    {
+      "id": "coarse-fine-B-41006",
+      "seed": 41006,
+      "configuration": "coarse-fine",
+      "enabled_stages": [
+        "coarse",
+        "fine"
+      ],
+      "routing_verified": true,
+      "instrumentation_verified": true,
+      "stage_hash_comparisons": {
+        "semantic_raw": {
+          "historical_sha256": "a63ef7c700ccca89ffb9a0ce46dda62c5a17b48377e20fb5101f290245f0ae20",
+          "actual_sha256": "a63ef7c700ccca89ffb9a0ce46dda62c5a17b48377e20fb5101f290245f0ae20",
+          "exact_hash_match": true,
+          "shape_match": true,
+          "dtype_match": true
+        },
+        "semantic": {
+          "historical_sha256": "79e1120bf61c775aeb475a184c5c501181c3df2701f74b3cb830b0d8a1108b69",
+          "actual_sha256": "79e1120bf61c775aeb475a184c5c501181c3df2701f74b3cb830b0d8a1108b69",
+          "exact_hash_match": true,
+          "shape_match": true,
+          "dtype_match": true
+        },
+        "coarse": {
+          "historical_sha256": "741dadaaf168d9c2c449c582f26ef52dcc19548bda09d83c5af3aa95a0cdb01a",
+          "actual_sha256": "eb9a71c9d4c76dcfa1cc50a8d4644b818795337528e6e0a83c5ce0441c7858db",
+          "exact_hash_match": false,
+          "shape_match": true,
+          "dtype_match": true
+        },
+        "fine": {
+          "historical_sha256": "b0b99a5acdda53692b4e43a701666b8d4af5adaef397e655b568a2196de0362d",
+          "actual_sha256": "b627d789158f0eb34b71228ab722f8125dc2364805af2c00100d57ceb1505710",
+          "exact_hash_match": false,
+          "shape_match": true,
+          "dtype_match": true
+        }
+      },
+      "semantic_preserved": true,
+      "coarse_preserved": false,
+      "coarse_preservation_required": false,
+      "stage_isolation_passed": true,
+      "waveform_changed": true,
+      "independent_duration_seconds": 7.493333333333333,
+      "selective_duration_seconds": 7.493333333333333,
+      "duration_difference_seconds": 0.0,
+      "sample_count_preserved": true,
+      "independent_wav_sha256": "13cca9fcc90c9f9a3c8899477c3e7f4a9a1227bb6976351d113debceda561bed",
+      "selective_wav_sha256": "4ba2cf924784ad588ca24c36ec87b6ce37bb098c4243da61f8c7a89d03d040dd",
+      "full_history_wav_sha256": "8a9f555ee2c81d83eda98c2594dbcce470ddf1a4fda961687cd2d57a51323601"
+    },
+    {
+      "id": "coarse-fine-B-41005",
+      "seed": 41005,
+      "configuration": "coarse-fine",
+      "enabled_stages": [
+        "coarse",
+        "fine"
+      ],
+      "routing_verified": true,
+      "instrumentation_verified": true,
+      "stage_hash_comparisons": {
+        "semantic_raw": {
+          "historical_sha256": "eae5355902c8e404f871c6d5ce5320e8ca9276ae7eab44ce522023018f84a49f",
+          "actual_sha256": "eae5355902c8e404f871c6d5ce5320e8ca9276ae7eab44ce522023018f84a49f",
+          "exact_hash_match": true,
+          "shape_match": true,
+          "dtype_match": true
+        },
+        "semantic": {
+          "historical_sha256": "c432786aaebab3212a6415a417c290f316efd51e78119ba4059e0d1462bfe5ff",
+          "actual_sha256": "c432786aaebab3212a6415a417c290f316efd51e78119ba4059e0d1462bfe5ff",
+          "exact_hash_match": true,
+          "shape_match": true,
+          "dtype_match": true
+        },
+        "coarse": {
+          "historical_sha256": "f25d975787dd6069087360cd9bc1d00f5575656c5a0e699ceaecaa276b7ebeb2",
+          "actual_sha256": "4e45b9b47b40694c015571967abd4607a5a0c58334bfae26dbb4ad8db6d4532d",
+          "exact_hash_match": false,
+          "shape_match": true,
+          "dtype_match": true
+        },
+        "fine": {
+          "historical_sha256": "ce5f30845549110e65755471577b3723c471ac9bfd021b023581607f3c55b050",
+          "actual_sha256": "9841d558b721f772b256f429c9bd49674797152164cd666158acbb5283e7067a",
+          "exact_hash_match": false,
+          "shape_match": true,
+          "dtype_match": true
+        }
+      },
+      "semantic_preserved": true,
+      "coarse_preserved": false,
+      "coarse_preservation_required": false,
+      "stage_isolation_passed": true,
+      "waveform_changed": true,
+      "independent_duration_seconds": 7.986666666666666,
+      "selective_duration_seconds": 7.986666666666666,
+      "duration_difference_seconds": 0.0,
+      "sample_count_preserved": true,
+      "independent_wav_sha256": "4c0c16a8a52a2b97980ecabba397bfa219753319fe8f12279b04bc0041ecdbd1",
+      "selective_wav_sha256": "129eaa8b089cb116345dcd18bdd5e2232dded0d34c746c1d73fe75ed27504f9d",
+      "full_history_wav_sha256": "66048b7233c93b00a52e654b3bfee275aeed64f202c9883dbe39835ec8d33bba"
+    },
+    {
+      "id": "fine-only-B-41004",
+      "seed": 41004,
+      "configuration": "fine-only",
+      "enabled_stages": [
+        "fine"
+      ],
+      "routing_verified": true,
+      "instrumentation_verified": true,
+      "stage_hash_comparisons": {
+        "semantic_raw": {
+          "historical_sha256": "d4d8a53e3d16a34b1fdf91170e02c438f84a21390d03b7cc91ac2dc93bdb2113",
+          "actual_sha256": "d4d8a53e3d16a34b1fdf91170e02c438f84a21390d03b7cc91ac2dc93bdb2113",
+          "exact_hash_match": true,
+          "shape_match": true,
+          "dtype_match": true
+        },
+        "semantic": {
+          "historical_sha256": "fc6cb927a26f058957530330e5c16d22dfde0c687755c7355ad58fad9fcbff53",
+          "actual_sha256": "fc6cb927a26f058957530330e5c16d22dfde0c687755c7355ad58fad9fcbff53",
+          "exact_hash_match": true,
+          "shape_match": true,
+          "dtype_match": true
+        },
+        "coarse": {
+          "historical_sha256": "1223806451d849946879993a98bddbb632ab0ba5a269edc40a9167634e610625",
+          "actual_sha256": "1223806451d849946879993a98bddbb632ab0ba5a269edc40a9167634e610625",
+          "exact_hash_match": true,
+          "shape_match": true,
+          "dtype_match": true
+        },
+        "fine": {
+          "historical_sha256": "5c5dbc4b1553c4121086b217789631e20c2fa944b2cf5c3711de10c0ac92cfaf",
+          "actual_sha256": "dd8197dde1ec89d52045c34ac4bc8eec98de9fd9679ad05ad0435fb2e8843553",
+          "exact_hash_match": false,
+          "shape_match": true,
+          "dtype_match": true
+        }
+      },
+      "semantic_preserved": true,
+      "coarse_preserved": true,
+      "coarse_preservation_required": true,
+      "stage_isolation_passed": true,
+      "waveform_changed": true,
+      "independent_duration_seconds": 5.346666666666667,
+      "selective_duration_seconds": 5.346666666666667,
+      "duration_difference_seconds": 0.0,
+      "sample_count_preserved": true,
+      "independent_wav_sha256": "7d21827d19a3fc3d5a8c59d1b7e81921d5857f1c76bf2985c40a5d6ba82e5fa8",
+      "selective_wav_sha256": "1bd122d8c2f16d2bc41ebfbfc17c6b793154008ec90866e1c46b0cdacc760604",
+      "full_history_wav_sha256": "4ddbd41c30aa9a453bd96f128cbeea4f4b05631810de915f481070a1e41d8e57"
+    },
+    {
+      "id": "fine-only-B-41005",
+      "seed": 41005,
+      "configuration": "fine-only",
+      "enabled_stages": [
+        "fine"
+      ],
+      "routing_verified": true,
+      "instrumentation_verified": true,
+      "stage_hash_comparisons": {
+        "semantic_raw": {
+          "historical_sha256": "eae5355902c8e404f871c6d5ce5320e8ca9276ae7eab44ce522023018f84a49f",
+          "actual_sha256": "eae5355902c8e404f871c6d5ce5320e8ca9276ae7eab44ce522023018f84a49f",
+          "exact_hash_match": true,
+          "shape_match": true,
+          "dtype_match": true
+        },
+        "semantic": {
+          "historical_sha256": "c432786aaebab3212a6415a417c290f316efd51e78119ba4059e0d1462bfe5ff",
+          "actual_sha256": "c432786aaebab3212a6415a417c290f316efd51e78119ba4059e0d1462bfe5ff",
+          "exact_hash_match": true,
+          "shape_match": true,
+          "dtype_match": true
+        },
+        "coarse": {
+          "historical_sha256": "f25d975787dd6069087360cd9bc1d00f5575656c5a0e699ceaecaa276b7ebeb2",
+          "actual_sha256": "f25d975787dd6069087360cd9bc1d00f5575656c5a0e699ceaecaa276b7ebeb2",
+          "exact_hash_match": true,
+          "shape_match": true,
+          "dtype_match": true
+        },
+        "fine": {
+          "historical_sha256": "ce5f30845549110e65755471577b3723c471ac9bfd021b023581607f3c55b050",
+          "actual_sha256": "335be1b7cbeacc2b89f0db583afc55f6af450fe885d1547ac7c5109cf2392bdb",
+          "exact_hash_match": false,
+          "shape_match": true,
+          "dtype_match": true
+        }
+      },
+      "semantic_preserved": true,
+      "coarse_preserved": true,
+      "coarse_preservation_required": true,
+      "stage_isolation_passed": true,
+      "waveform_changed": true,
+      "independent_duration_seconds": 7.986666666666666,
+      "selective_duration_seconds": 7.986666666666666,
+      "duration_difference_seconds": 0.0,
+      "sample_count_preserved": true,
+      "independent_wav_sha256": "4c0c16a8a52a2b97980ecabba397bfa219753319fe8f12279b04bc0041ecdbd1",
+      "selective_wav_sha256": "a83bb89ca11d3cb4d603bf32450499f25585725f3105166c240fc56a15dddcec",
+      "full_history_wav_sha256": "66048b7233c93b00a52e654b3bfee275aeed64f202c9883dbe39835ec8d33bba"
+    },
+    {
+      "id": "coarse-fine-B-41004",
+      "seed": 41004,
+      "configuration": "coarse-fine",
+      "enabled_stages": [
+        "coarse",
+        "fine"
+      ],
+      "routing_verified": true,
+      "instrumentation_verified": true,
+      "stage_hash_comparisons": {
+        "semantic_raw": {
+          "historical_sha256": "d4d8a53e3d16a34b1fdf91170e02c438f84a21390d03b7cc91ac2dc93bdb2113",
+          "actual_sha256": "d4d8a53e3d16a34b1fdf91170e02c438f84a21390d03b7cc91ac2dc93bdb2113",
+          "exact_hash_match": true,
+          "shape_match": true,
+          "dtype_match": true
+        },
+        "semantic": {
+          "historical_sha256": "fc6cb927a26f058957530330e5c16d22dfde0c687755c7355ad58fad9fcbff53",
+          "actual_sha256": "fc6cb927a26f058957530330e5c16d22dfde0c687755c7355ad58fad9fcbff53",
+          "exact_hash_match": true,
+          "shape_match": true,
+          "dtype_match": true
+        },
+        "coarse": {
+          "historical_sha256": "1223806451d849946879993a98bddbb632ab0ba5a269edc40a9167634e610625",
+          "actual_sha256": "3f7ad5072ab05bfaa359b58728b804c2a29ee3eaba5d2db3ea34ccc76261fd5a",
+          "exact_hash_match": false,
+          "shape_match": true,
+          "dtype_match": true
+        },
+        "fine": {
+          "historical_sha256": "5c5dbc4b1553c4121086b217789631e20c2fa944b2cf5c3711de10c0ac92cfaf",
+          "actual_sha256": "7fc4c9728715aae68eae94bdf0c469ee5e86ddc1b0051aa9f0d59f455535d081",
+          "exact_hash_match": false,
+          "shape_match": true,
+          "dtype_match": true
+        }
+      },
+      "semantic_preserved": true,
+      "coarse_preserved": false,
+      "coarse_preservation_required": false,
+      "stage_isolation_passed": true,
+      "waveform_changed": true,
+      "independent_duration_seconds": 5.346666666666667,
+      "selective_duration_seconds": 5.346666666666667,
+      "duration_difference_seconds": 0.0,
+      "sample_count_preserved": true,
+      "independent_wav_sha256": "7d21827d19a3fc3d5a8c59d1b7e81921d5857f1c76bf2985c40a5d6ba82e5fa8",
+      "selective_wav_sha256": "b30404691ae2b57960dcbc4fa2a051556a0604e2be27cc582d8b38db54ff6349",
+      "full_history_wav_sha256": "4ddbd41c30aa9a453bd96f128cbeea4f4b05631810de915f481070a1e41d8e57"
+    }
+  ],
+  "configuration_summaries": [
+    {
+      "configuration": "fine-only",
+      "matched_seeds": 3,
+      "routing_verified": 3,
+      "instrumentation_verified": 3,
+      "semantic_preserved": 3,
+      "coarse_preserved": 3,
+      "stage_isolation_passed": 3,
+      "waveforms_changed": 3,
+      "sample_counts_preserved": 3
+    },
+    {
+      "configuration": "coarse-fine",
+      "matched_seeds": 3,
+      "routing_verified": 3,
+      "instrumentation_verified": 3,
+      "semantic_preserved": 3,
+      "coarse_preserved": 0,
+      "stage_isolation_passed": 3,
+      "waveforms_changed": 3,
+      "sample_counts_preserved": 3
+    }
+  ],
+  "all_stage_isolation_checks_passed": true,
+  "new_generations": 6,
+  "lexical_evaluation": "pending",
+  "acoustic_evaluation": "pending",
+  "interpretation": "Matched selective acoustic conditioning with semantic history disabled. Token preservation is a stage-isolation diagnostic, not proof of lyrical preservation. Waveform changes are not proof of acoustic improvement. Negative isolation findings are retained without automatic retries.",
+  "status": "executed"
+}
