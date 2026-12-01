@@ -1,0 +1,289 @@
+{
+  "experiment": "MS-BARK-08-PREP",
+  "revision": 1,
+  "status": "executed",
+  "new_generations": 0,
+  "model_weights_loaded": false,
+  "gpu_usage": false,
+  "conditions": [
+    {
+      "id": "phrase-A-41005",
+      "seed": 41005,
+      "phrase": "A",
+      "history_sha256": "a43db1bb4844ed898bda3614243e6549cddca20081532a02094b4b70e188bf1d",
+      "raw_semantic_prefix_tokens": 257,
+      "semantic_eos_removed": 1,
+      "semantic": {
+        "shape": [
+          294
+        ],
+        "dtype": "int64",
+        "elements": 294,
+        "minimum": 6,
+        "maximum": 9912
+      },
+      "coarse": {
+        "shape": [
+          2,
+          441
+        ],
+        "dtype": "int64",
+        "elements": 882,
+        "minimum": 3,
+        "maximum": 1014
+      },
+      "fine": {
+        "shape": [
+          8,
+          441
+        ],
+        "dtype": "int64",
+        "elements": 3528,
+        "minimum": 0,
+        "maximum": 1023
+      },
+      "coarse_round_trip_exact": true,
+      "fine_prefix_equals_coarse": true,
+      "serialization_exact": true,
+      "processor_conversion_exact": true,
+      "semantic_codec_rate_residual_frames": -0.8837675350701488,
+      "duration_seconds": 5.88,
+      "status": "qualified_structurally"
+    },
+    {
+      "id": "phrase-A-41004",
+      "seed": 41004,
+      "phrase": "A",
+      "history_sha256": "395d66b56b7425454eeeb8787ff98fa31bdc3afac938cea37e1d4b79c9cdb8ca",
+      "raw_semantic_prefix_tokens": 257,
+      "semantic_eos_removed": 1,
+      "semantic": {
+        "shape": [
+          648
+        ],
+        "dtype": "int64",
+        "elements": 648,
+        "minimum": 10,
+        "maximum": 9912
+      },
+      "coarse": {
+        "shape": [
+          2,
+          973
+        ],
+        "dtype": "int64",
+        "elements": 1946,
+        "minimum": 2,
+        "maximum": 1014
+      },
+      "fine": {
+        "shape": [
+          8,
+          973
+        ],
+        "dtype": "int64",
+        "elements": 7784,
+        "minimum": 0,
+        "maximum": 1023
+      },
+      "coarse_round_trip_exact": true,
+      "fine_prefix_equals_coarse": true,
+      "serialization_exact": true,
+      "processor_conversion_exact": true,
+      "semantic_codec_rate_residual_frames": -0.9478957915831643,
+      "duration_seconds": 12.973333333333333,
+      "status": "qualified_structurally"
+    },
+    {
+      "id": "phrase-B-41004",
+      "seed": 41004,
+      "phrase": "B",
+      "history_sha256": "42bae9885ffddad23fd599c247492bbd6b18bcd92e3b5c810565aa1f73398480",
+      "raw_semantic_prefix_tokens": 257,
+      "semantic_eos_removed": 1,
+      "semantic": {
+        "shape": [
+          267
+        ],
+        "dtype": "int64",
+        "elements": 267,
+        "minimum": 10,
+        "maximum": 9558
+      },
+      "coarse": {
+        "shape": [
+          2,
+          401
+        ],
+        "dtype": "int64",
+        "elements": 802,
+        "minimum": 0,
+        "maximum": 1022
+      },
+      "fine": {
+        "shape": [
+          8,
+          401
+        ],
+        "dtype": "int64",
+        "elements": 3208,
+        "minimum": 0,
+        "maximum": 1022
+      },
+      "coarse_round_trip_exact": true,
+      "fine_prefix_equals_coarse": true,
+      "serialization_exact": true,
+      "processor_conversion_exact": true,
+      "semantic_codec_rate_residual_frames": -0.3026052104208361,
+      "duration_seconds": 5.346666666666667,
+      "status": "qualified_structurally"
+    },
+    {
+      "id": "phrase-B-41005",
+      "seed": 41005,
+      "phrase": "B",
+      "history_sha256": "1048b64b11b36f21bd4529ea9303e55dea9d368e99907dfb175cca8174dbae9c",
+      "raw_semantic_prefix_tokens": 257,
+      "semantic_eos_removed": 1,
+      "semantic": {
+        "shape": [
+          399
+        ],
+        "dtype": "int64",
+        "elements": 399,
+        "minimum": 10,
+        "maximum": 9658
+      },
+      "coarse": {
+        "shape": [
+          2,
+          599
+        ],
+        "dtype": "int64",
+        "elements": 1198,
+        "minimum": 4,
+        "maximum": 1016
+      },
+      "fine": {
+        "shape": [
+          8,
+          599
+        ],
+        "dtype": "int64",
+        "elements": 4792,
+        "minimum": 0,
+        "maximum": 1023
+      },
+      "coarse_round_trip_exact": true,
+      "fine_prefix_equals_coarse": true,
+      "serialization_exact": true,
+      "processor_conversion_exact": true,
+      "semantic_codec_rate_residual_frames": -0.6993987975952223,
+      "duration_seconds": 7.986666666666666,
+      "status": "qualified_structurally"
+    },
+    {
+      "id": "phrase-B-41006",
+      "seed": 41006,
+      "phrase": "B",
+      "history_sha256": "59aa7edc8994cd1fbd7e1ab35fb18b9922f4f29b765ab4fa91ce90996ed43105",
+      "raw_semantic_prefix_tokens": 257,
+      "semantic_eos_removed": 1,
+      "semantic": {
+        "shape": [
+          374
+        ],
+        "dtype": "int64",
+        "elements": 374,
+        "minimum": 6,
+        "maximum": 9979
+      },
+      "coarse": {
+        "shape": [
+          2,
+          562
+        ],
+        "dtype": "int64",
+        "elements": 1124,
+        "minimum": 1,
+        "maximum": 1022
+      },
+      "fine": {
+        "shape": [
+          8,
+          562
+        ],
+        "dtype": "int64",
+        "elements": 4496,
+        "minimum": 0,
+        "maximum": 1023
+      },
+      "coarse_round_trip_exact": true,
+      "fine_prefix_equals_coarse": true,
+      "serialization_exact": true,
+      "processor_conversion_exact": true,
+      "semantic_codec_rate_residual_frames": -0.12424849699402785,
+      "duration_seconds": 7.493333333333333,
+      "status": "qualified_structurally"
+    },
+    {
+      "id": "phrase-A-41006",
+      "seed": 41006,
+      "phrase": "A",
+      "history_sha256": "030db4866d16e0ae1bf86a88bfbdce2dfda0d2f2169874da1b248b4436c8beae",
+      "raw_semantic_prefix_tokens": 257,
+      "semantic_eos_removed": 1,
+      "semantic": {
+        "shape": [
+          747
+        ],
+        "dtype": "int64",
+        "elements": 747,
+        "minimum": 10,
+        "maximum": 9912
+      },
+      "coarse": {
+        "shape": [
+          2,
+          1122
+        ],
+        "dtype": "int64",
+        "elements": 2244,
+        "minimum": 1,
+        "maximum": 1022
+      },
+      "fine": {
+        "shape": [
+          8,
+          1122
+        ],
+        "dtype": "int64",
+        "elements": 8976,
+        "minimum": 0,
+        "maximum": 1022
+      },
+      "coarse_round_trip_exact": true,
+      "fine_prefix_equals_coarse": true,
+      "serialization_exact": true,
+      "processor_conversion_exact": true,
+      "semantic_codec_rate_residual_frames": -0.7454909819639397,
+      "duration_seconds": 14.96,
+      "status": "qualified_structurally"
+    }
+  ],
+  "versions": {
+    "transformers": "4.57.3",
+    "torch": "2.10.0+rocm7.1",
+    "numpy": "2.5.4"
+  },
+  "installed_source_hashes": {
+    "bark_generate": "d88b5b2b0506dc13ea7a1526c0361a72b517ee55c8e3adbe7f40f5b165e8c9c0",
+    "semantic_generate": "3c1125566686c476f2f9980ec5d9ae2ab1883a257d74b93a0856148d234f4feb",
+    "coarse_generate": "dd306660e4fee0e0c4c30a7b2de573c9a549f5d8041e8e7cf359b17eb9d91fc1",
+    "fine_generate": "bba036775661de115c8e6e455278a09dea6767e8a7631dc1d00e6fe3e6e477f1",
+    "processor_call": "1ee100259e57908fbb8a945f9baa69dd4d47996b6c1293b96a1541db87a8e8d4"
+  },
+  "qualified_histories": 6,
+  "ready_for_live_conditioning_test": true,
+  "interpretation": "History structure, reversible token mapping and processor conversion qualified for the six captured token sets. Live conditioning remains untested."
+}
