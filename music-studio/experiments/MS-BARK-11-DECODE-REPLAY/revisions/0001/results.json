@@ -1,0 +1,275 @@
+{
+  "experiment": "MS-BARK-11-DECODE-REPLAY",
+  "experiment_revision": 1,
+  "status": "executed",
+  "model": "suno/bark",
+  "model_revision": "70a8a7d34168586dc5d028fa9666aceade177992",
+  "source_results_sha256": "2461fbfabaad5fba4a847d00be8e1ce0d29e3a3f49fa4bbac56404f37067fd44",
+  "torch": "2.10.0+rocm7.1",
+  "transformers": "4.57.3",
+  "hip": "7.1.25424",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "precision": "float32",
+  "sample_rate": 24000,
+  "new_autoregressive_generations": 0,
+  "conditions": [
+    {
+      "id": "phrase-B-41103",
+      "status": "replayed",
+      "fine_tokens_sha256": "ae50b27fdd2a1b3f43d8b1b0ac13f1d1211e0631f78f357df2b94ada48717355",
+      "fine_shape": [
+        1,
+        8,
+        432
+      ],
+      "original_wav_sha256": "a8d40eb83bb30061b69aa8f9669a11904ab435aa009f8ac5b3669ba3eae6f1be",
+      "original": {
+        "samples": 138240,
+        "nonfinite_samples": 0,
+        "peak_absolute": 0.7686342597007751,
+        "rms": 0.15881935974958633,
+        "samples_at_or_above_full_scale": 0,
+        "samples_strictly_outside_full_scale": 0
+      },
+      "decode_seconds": 0.3849396619480103,
+      "peak_gpu_allocated_bytes": 4649661440,
+      "peak_gpu_reserved_bytes": 4703911936,
+      "replayed": {
+        "samples": 138240,
+        "nonfinite_samples": 0,
+        "peak_absolute": 0.7686342597007751,
+        "rms": 0.15881935974958633,
+        "samples_at_or_above_full_scale": 0,
+        "samples_strictly_outside_full_scale": 0
+      },
+      "replayed_wav_sha256": "a8d40eb83bb30061b69aa8f9669a11904ab435aa009f8ac5b3669ba3eae6f1be",
+      "waveform_hash_equal": true,
+      "sample_count_equal": true,
+      "sample_count_matches_geometry": true,
+      "bitwise_equal": true,
+      "unequal_samples": 0,
+      "maximum_absolute_difference": 0.0,
+      "rms_difference": 0.0
+    },
+    {
+      "id": "phrase-B-41102",
+      "status": "replayed",
+      "fine_tokens_sha256": "8c090d3da83f4abfd0be1ecf1f5bab10a406482f1fc8bf29ec034c4ba527fd76",
+      "fine_shape": [
+        1,
+        8,
+        312
+      ],
+      "original_wav_sha256": "fcc73db71298e7a2dcd44a269dfe9603619f6967d1af2011621430f115836b0b",
+      "original": {
+        "samples": 99840,
+        "nonfinite_samples": 0,
+        "peak_absolute": 0.55562824010849,
+        "rms": 0.10457419106735007,
+        "samples_at_or_above_full_scale": 0,
+        "samples_strictly_outside_full_scale": 0
+      },
+      "decode_seconds": 0.053673435002565384,
+      "peak_gpu_allocated_bytes": 4605660672,
+      "peak_gpu_reserved_bytes": 4703911936,
+      "replayed": {
+        "samples": 99840,
+        "nonfinite_samples": 0,
+        "peak_absolute": 0.55562824010849,
+        "rms": 0.10457419106735007,
+        "samples_at_or_above_full_scale": 0,
+        "samples_strictly_outside_full_scale": 0
+      },
+      "replayed_wav_sha256": "fcc73db71298e7a2dcd44a269dfe9603619f6967d1af2011621430f115836b0b",
+      "waveform_hash_equal": true,
+      "sample_count_equal": true,
+      "sample_count_matches_geometry": true,
+      "bitwise_equal": true,
+      "unequal_samples": 0,
+      "maximum_absolute_difference": 0.0,
+      "rms_difference": 0.0
+    },
+    {
+      "id": "phrase-A-41101",
+      "status": "replayed",
+      "fine_tokens_sha256": "d7426b78fb85a2e1247834a76bda9b0453444d4a11c486767555a0d832b5c2d1",
+      "fine_shape": [
+        1,
+        8,
+        787
+      ],
+      "original_wav_sha256": "fdbcfb24c7fe219d72c1057ef47b438f4014a92872b7578c6097f830ddd45ac4",
+      "original": {
+        "samples": 251840,
+        "nonfinite_samples": 0,
+        "peak_absolute": 2.298387050628662,
+        "rms": 0.8758355597546966,
+        "samples_at_or_above_full_scale": 79269,
+        "samples_strictly_outside_full_scale": 79269
+      },
+      "decode_seconds": 0.11747272399952635,
+      "peak_gpu_allocated_bytes": 4782310400,
+      "peak_gpu_reserved_bytes": 4863295488,
+      "replayed": {
+        "samples": 251840,
+        "nonfinite_samples": 0,
+        "peak_absolute": 2.298387050628662,
+        "rms": 0.8758355597546966,
+        "samples_at_or_above_full_scale": 79269,
+        "samples_strictly_outside_full_scale": 79269
+      },
+      "replayed_wav_sha256": "fdbcfb24c7fe219d72c1057ef47b438f4014a92872b7578c6097f830ddd45ac4",
+      "waveform_hash_equal": true,
+      "sample_count_equal": true,
+      "sample_count_matches_geometry": true,
+      "bitwise_equal": true,
+      "unequal_samples": 0,
+      "maximum_absolute_difference": 0.0,
+      "rms_difference": 0.0
+    },
+    {
+      "id": "phrase-A-41103",
+      "status": "replayed",
+      "fine_tokens_sha256": "f9e93b1a3cfd3669a46ec8b4ad859d5dd4bb12e876fdbcd381c3bd0041796e8f",
+      "fine_shape": [
+        1,
+        8,
+        1121
+      ],
+      "original_wav_sha256": "11e90e31b923df073129f3ee5054072d2649b4a40f5980708a1e6b18bdeabbc7",
+      "original": {
+        "samples": 358720,
+        "nonfinite_samples": 0,
+        "peak_absolute": 0.6787471771240234,
+        "rms": 0.17726406943970655,
+        "samples_at_or_above_full_scale": 0,
+        "samples_strictly_outside_full_scale": 0
+      },
+      "decode_seconds": 0.1583883769926615,
+      "peak_gpu_allocated_bytes": 4906037248,
+      "peak_gpu_reserved_bytes": 5014290432,
+      "replayed": {
+        "samples": 358720,
+        "nonfinite_samples": 0,
+        "peak_absolute": 0.6787471771240234,
+        "rms": 0.17726406943970655,
+        "samples_at_or_above_full_scale": 0,
+        "samples_strictly_outside_full_scale": 0
+      },
+      "replayed_wav_sha256": "11e90e31b923df073129f3ee5054072d2649b4a40f5980708a1e6b18bdeabbc7",
+      "waveform_hash_equal": true,
+      "sample_count_equal": true,
+      "sample_count_matches_geometry": true,
+      "bitwise_equal": true,
+      "unequal_samples": 0,
+      "maximum_absolute_difference": 0.0,
+      "rms_difference": 0.0
+    },
+    {
+      "id": "phrase-B-41101",
+      "status": "replayed",
+      "fine_tokens_sha256": "b70a868a864788b338f8136702c2d583d8bd71c7e6495003627c6bdaa418d694",
+      "fine_shape": [
+        1,
+        8,
+        350
+      ],
+      "original_wav_sha256": "e56ade2b9e5bc90dc72f4af278028b97ed2035b4fdb06da78c67d89c5e60c3dd",
+      "original": {
+        "samples": 112000,
+        "nonfinite_samples": 0,
+        "peak_absolute": 2.061924457550049,
+        "rms": 0.3408877036222889,
+        "samples_at_or_above_full_scale": 2109,
+        "samples_strictly_outside_full_scale": 2109
+      },
+      "decode_seconds": 0.056308546976651996,
+      "peak_gpu_allocated_bytes": 4619673088,
+      "peak_gpu_reserved_bytes": 4922015744,
+      "replayed": {
+        "samples": 112000,
+        "nonfinite_samples": 0,
+        "peak_absolute": 2.061924457550049,
+        "rms": 0.3408877036222889,
+        "samples_at_or_above_full_scale": 2109,
+        "samples_strictly_outside_full_scale": 2109
+      },
+      "replayed_wav_sha256": "e56ade2b9e5bc90dc72f4af278028b97ed2035b4fdb06da78c67d89c5e60c3dd",
+      "waveform_hash_equal": true,
+      "sample_count_equal": true,
+      "sample_count_matches_geometry": true,
+      "bitwise_equal": true,
+      "unequal_samples": 0,
+      "maximum_absolute_difference": 0.0,
+      "rms_difference": 0.0
+    },
+    {
+      "id": "phrase-A-41102",
+      "status": "replayed",
+      "fine_tokens_sha256": "ef1976b752d9381b45c6330e450dc5427589126ad217a0503da2ee74d7342e7b",
+      "fine_shape": [
+        1,
+        8,
+        281
+      ],
+      "original_wav_sha256": "c3c8948a8053b163033836fb1acb6790d676effacfe602899a7ea9b44f0dfa2f",
+      "original": {
+        "samples": 89920,
+        "nonfinite_samples": 0,
+        "peak_absolute": 0.10313161462545395,
+        "rms": 0.018300113353087975,
+        "samples_at_or_above_full_scale": 0,
+        "samples_strictly_outside_full_scale": 0
+      },
+      "decode_seconds": 0.04785751400049776,
+      "peak_gpu_allocated_bytes": 4593504256,
+      "peak_gpu_reserved_bytes": 4651483136,
+      "replayed": {
+        "samples": 89920,
+        "nonfinite_samples": 0,
+        "peak_absolute": 0.10313161462545395,
+        "rms": 0.018300113353087975,
+        "samples_at_or_above_full_scale": 0,
+        "samples_strictly_outside_full_scale": 0
+      },
+      "replayed_wav_sha256": "c3c8948a8053b163033836fb1acb6790d676effacfe602899a7ea9b44f0dfa2f",
+      "waveform_hash_equal": true,
+      "sample_count_equal": true,
+      "sample_count_matches_geometry": true,
+      "bitwise_equal": true,
+      "unequal_samples": 0,
+      "maximum_absolute_difference": 0.0,
+      "rms_difference": 0.0
+    }
+  ],
+  "gpu_identity": {
+    "architecture": "gfx1102",
+    "pci_address": "0000:2d:00.0",
+    "pci_vendor": "0x1002",
+    "pci_device": "0x7480",
+    "vram_bytes": 17163091968
+  },
+  "verified_input_waveforms": 6,
+  "verified_input_token_arrays": 6,
+  "model_weights_sha256": "4e3d407b9b3b619da184c85786c88e5e35f90f9089303e16db696ed0be477989",
+  "verified_model_files": 8,
+  "load_seconds": 4.833484705013689,
+  "original_generation_sources_verified": true,
+  "decoder_source_hashes": {
+    "codec_decode": "dc6d717a0d29925de551f73b1605a6523990eabf5b3a70fc4c0ab8054f2457f6",
+    "quantizer_decode": "3948eafaebcef27949de29fac2f88f8a1e8e29b235bbe398527a66d3bead5d15",
+    "decoder_forward": "0f0ca1e58b65c3c9e754c4aed10a1169486ba55e1d196a34294441bdcab63886"
+  },
+  "original_inputs_unchanged": true,
+  "summary": {
+    "attempted": 6,
+    "valid_replays": 6,
+    "bitwise_equal": 6,
+    "wav_hash_equal": 6,
+    "original_overrange_recordings": 2,
+    "replayed_overrange_recordings": 2
+  },
+  "elapsed_seconds": 8.452832693001255,
+  "limitations": "Exact replay establishes reproducibility of the existing token-to-waveform path. It does not identify a unique cause of perceptual artifacts or establish quality. No playback/export conversion or alternative decoder was evaluated."
+}
