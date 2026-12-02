@@ -1,0 +1,353 @@
+{
+  "experiment": "MS-BARK-VOCOS-01",
+  "experiment_revision": 1,
+  "status": "executed",
+  "torch": "2.10.0+rocm7.1",
+  "transformers": "4.57.3",
+  "hip": "7.1.25424",
+  "precision": "float32",
+  "conditions": [
+    {
+      "id": "phrase-B-41103",
+      "status": "reconstructed",
+      "frames": 432,
+      "fine_tokens_sha256": "ae50b27fdd2a1b3f43d8b1b0ac13f1d1211e0631f78f357df2b94ada48717355",
+      "encodec_wav_sha256": "a8d40eb83bb30061b69aa8f9669a11904ab435aa009f8ac5b3669ba3eae6f1be",
+      "encodec": {
+        "samples": 138240,
+        "duration_seconds": 5.76,
+        "peak_absolute": 0.7686342597007751,
+        "rms": 0.15881935974958633,
+        "dc_mean": -0.00021769449891324814,
+        "samples_outside_full_scale": 0,
+        "samples_at_or_above_full_scale": 0,
+        "nonfinite_samples": 0
+      },
+      "feature_maximum_absolute_difference": 3.814697265625e-06,
+      "feature_tolerance_pass": true,
+      "decode_seconds": 2.489658089936711,
+      "vocos": {
+        "samples": 138240,
+        "duration_seconds": 5.76,
+        "peak_absolute": 0.743152916431427,
+        "rms": 0.14877244283539512,
+        "dc_mean": -0.000175332329503263,
+        "samples_outside_full_scale": 0,
+        "samples_at_or_above_full_scale": 0,
+        "nonfinite_samples": 0
+      },
+      "vocos_wav_sha256": "e0317176c1580790f8069565c44d858205edf002e5504873d07df03c8ca18782",
+      "peak_gpu_allocated_bytes": 128551424,
+      "peak_gpu_reserved_bytes": 136314880,
+      "native_peak_difference": -0.025481343269348145,
+      "native_overrange_difference": 0,
+      "cross_decoder_waveform_rms_difference": 0.13852904960696494,
+      "playback": {
+        "encodec": {
+          "sha256": "8756477be3a4540874b88ff4360ceabdce4f08e965662903f5d168ccbb6995fb",
+          "pcm_rail_samples": 0,
+          "maximum_quantization_error": 1.52587890625e-05,
+          "qualified": true
+        },
+        "vocos": {
+          "sha256": "674f7ae9299bd2388d6a1ec63490330fd38742398b2147db958d0fdcbe8f3b14",
+          "pcm_rail_samples": 0,
+          "maximum_quantization_error": 1.52587890625e-05,
+          "qualified": true
+        }
+      }
+    },
+    {
+      "id": "phrase-B-41102",
+      "status": "reconstructed",
+      "frames": 312,
+      "fine_tokens_sha256": "8c090d3da83f4abfd0be1ecf1f5bab10a406482f1fc8bf29ec034c4ba527fd76",
+      "encodec_wav_sha256": "fcc73db71298e7a2dcd44a269dfe9603619f6967d1af2011621430f115836b0b",
+      "encodec": {
+        "samples": 99840,
+        "duration_seconds": 4.16,
+        "peak_absolute": 0.55562824010849,
+        "rms": 0.10457419106735007,
+        "dc_mean": 9.318953398120263e-05,
+        "samples_outside_full_scale": 0,
+        "samples_at_or_above_full_scale": 0,
+        "nonfinite_samples": 0
+      },
+      "feature_maximum_absolute_difference": 5.7220458984375e-06,
+      "feature_tolerance_pass": true,
+      "decode_seconds": 0.0828362979227677,
+      "vocos": {
+        "samples": 99840,
+        "duration_seconds": 4.16,
+        "peak_absolute": 0.4576597213745117,
+        "rms": 0.09286553482652575,
+        "dc_mean": 6.360451122650473e-05,
+        "samples_outside_full_scale": 0,
+        "samples_at_or_above_full_scale": 0,
+        "nonfinite_samples": 0
+      },
+      "vocos_wav_sha256": "d91b83e602d45df6ccf663ae01fd9e818bf13d9dc5d9ad12227c90fdc46a1537",
+      "peak_gpu_allocated_bytes": 122779136,
+      "peak_gpu_reserved_bytes": 136314880,
+      "native_peak_difference": -0.09796851873397827,
+      "native_overrange_difference": 0,
+      "cross_decoder_waveform_rms_difference": 0.09062874885842138,
+      "playback": {
+        "encodec": {
+          "sha256": "624e50e4b4449c5dd108c6f661ca2af5c07636994965b45e942005ca9f59810b",
+          "pcm_rail_samples": 0,
+          "maximum_quantization_error": 1.52587890625e-05,
+          "qualified": true
+        },
+        "vocos": {
+          "sha256": "4e59bb58f564afbcc6c5d0358aeeac01d2e13f5d4c1ea5eb5f22ae657db5126d",
+          "pcm_rail_samples": 0,
+          "maximum_quantization_error": 1.52587890625e-05,
+          "qualified": true
+        }
+      }
+    },
+    {
+      "id": "phrase-A-41101",
+      "status": "reconstructed",
+      "frames": 787,
+      "fine_tokens_sha256": "d7426b78fb85a2e1247834a76bda9b0453444d4a11c486767555a0d832b5c2d1",
+      "encodec_wav_sha256": "fdbcfb24c7fe219d72c1057ef47b438f4014a92872b7578c6097f830ddd45ac4",
+      "encodec": {
+        "samples": 251840,
+        "duration_seconds": 10.493333333333334,
+        "peak_absolute": 2.298387050628662,
+        "rms": 0.8758355597546966,
+        "dc_mean": -0.004025932563986068,
+        "samples_outside_full_scale": 79269,
+        "samples_at_or_above_full_scale": 79269,
+        "nonfinite_samples": 0
+      },
+      "feature_maximum_absolute_difference": 5.7220458984375e-06,
+      "feature_tolerance_pass": true,
+      "decode_seconds": 0.10434395901393145,
+      "vocos": {
+        "samples": 251840,
+        "duration_seconds": 10.493333333333334,
+        "peak_absolute": 1.5158195495605469,
+        "rms": 0.32112716592512264,
+        "dc_mean": -0.01734286058141324,
+        "samples_outside_full_scale": 358,
+        "samples_at_or_above_full_scale": 358,
+        "nonfinite_samples": 0
+      },
+      "vocos_wav_sha256": "d19bf7cb8eb4918e1f276c9e3766a6b20afb5540d6637e453b1248d537fa79fd",
+      "peak_gpu_allocated_bytes": 145024512,
+      "peak_gpu_reserved_bytes": 157286400,
+      "native_peak_difference": -0.7825675010681152,
+      "native_overrange_difference": -78911,
+      "cross_decoder_waveform_rms_difference": 0.9210225279348897,
+      "playback": {
+        "encodec": {
+          "sha256": "b4b1fd0eee3502dfae2d308aaba4e0e9d793a221dfb4eb39c5d70da139f3b9ed",
+          "pcm_rail_samples": 0,
+          "maximum_quantization_error": 1.52587890625e-05,
+          "qualified": true
+        },
+        "vocos": {
+          "sha256": "76bc7f4335e9a53a0e4659141ebe450a9d0260b8110f920f0cdf328ddee8a83b",
+          "pcm_rail_samples": 0,
+          "maximum_quantization_error": 1.52587890625e-05,
+          "qualified": true
+        }
+      }
+    },
+    {
+      "id": "phrase-A-41103",
+      "status": "reconstructed",
+      "frames": 1121,
+      "fine_tokens_sha256": "f9e93b1a3cfd3669a46ec8b4ad859d5dd4bb12e876fdbcd381c3bd0041796e8f",
+      "encodec_wav_sha256": "11e90e31b923df073129f3ee5054072d2649b4a40f5980708a1e6b18bdeabbc7",
+      "encodec": {
+        "samples": 358720,
+        "duration_seconds": 14.946666666666667,
+        "peak_absolute": 0.6787471771240234,
+        "rms": 0.17726406943970655,
+        "dc_mean": 0.0009177026122093864,
+        "samples_outside_full_scale": 0,
+        "samples_at_or_above_full_scale": 0,
+        "nonfinite_samples": 0
+      },
+      "feature_maximum_absolute_difference": 5.7220458984375e-06,
+      "feature_tolerance_pass": true,
+      "decode_seconds": 0.01888899493496865,
+      "vocos": {
+        "samples": 358720,
+        "duration_seconds": 14.946666666666667,
+        "peak_absolute": 0.5654026865959167,
+        "rms": 0.16275881905258124,
+        "dc_mean": 0.00012087317452895781,
+        "samples_outside_full_scale": 0,
+        "samples_at_or_above_full_scale": 0,
+        "nonfinite_samples": 0
+      },
+      "vocos_wav_sha256": "cbcdfba2ba177d22eb27b098e8ae3c7be462f526272535de1681dd548030eb3c",
+      "peak_gpu_allocated_bytes": 160803328,
+      "peak_gpu_reserved_bytes": 178257920,
+      "native_peak_difference": -0.11334449052810669,
+      "native_overrange_difference": 0,
+      "cross_decoder_waveform_rms_difference": 0.14667176461751158,
+      "playback": {
+        "encodec": {
+          "sha256": "cee3bae68a15f6dcb4d1a3c87d58c3318abaa28ebd2d2246c70a066cf872c9f1",
+          "pcm_rail_samples": 0,
+          "maximum_quantization_error": 1.52587890625e-05,
+          "qualified": true
+        },
+        "vocos": {
+          "sha256": "4cc396d2597d0b2bfcdb646bfc17c9d1ce5a08f416543d76a0d336c5d6ae4267",
+          "pcm_rail_samples": 0,
+          "maximum_quantization_error": 1.52587890625e-05,
+          "qualified": true
+        }
+      }
+    },
+    {
+      "id": "phrase-B-41101",
+      "status": "reconstructed",
+      "frames": 350,
+      "fine_tokens_sha256": "b70a868a864788b338f8136702c2d583d8bd71c7e6495003627c6bdaa418d694",
+      "encodec_wav_sha256": "e56ade2b9e5bc90dc72f4af278028b97ed2035b4fdb06da78c67d89c5e60c3dd",
+      "encodec": {
+        "samples": 112000,
+        "duration_seconds": 4.666666666666667,
+        "peak_absolute": 2.061924457550049,
+        "rms": 0.3408877036222889,
+        "dc_mean": 7.475113083819452e-05,
+        "samples_outside_full_scale": 2109,
+        "samples_at_or_above_full_scale": 2109,
+        "nonfinite_samples": 0
+      },
+      "feature_maximum_absolute_difference": 5.7220458984375e-06,
+      "feature_tolerance_pass": true,
+      "decode_seconds": 0.055268964963033795,
+      "vocos": {
+        "samples": 112000,
+        "duration_seconds": 4.666666666666667,
+        "peak_absolute": 1.7745031118392944,
+        "rms": 0.20882545600050167,
+        "dc_mean": 0.0038516167328528366,
+        "samples_outside_full_scale": 91,
+        "samples_at_or_above_full_scale": 91,
+        "nonfinite_samples": 0
+      },
+      "vocos_wav_sha256": "ffc0883a4b0b1b10b3cdaf1890ad003bcb1dbdc1b8604ae906cb42a023d3b932",
+      "peak_gpu_allocated_bytes": 124523520,
+      "peak_gpu_reserved_bytes": 178257920,
+      "native_peak_difference": -0.2874213457107544,
+      "native_overrange_difference": -2018,
+      "cross_decoder_waveform_rms_difference": 0.3444066606709343,
+      "playback": {
+        "encodec": {
+          "sha256": "1c01cd3a7d3e342fb750c3c3f2704fe85d07fad64507690f8068b612c664142a",
+          "pcm_rail_samples": 0,
+          "maximum_quantization_error": 1.52587890625e-05,
+          "qualified": true
+        },
+        "vocos": {
+          "sha256": "272fb320de76dec61b7db84406d6acc4b214d83d74ef82d7484a5e6f57925381",
+          "pcm_rail_samples": 0,
+          "maximum_quantization_error": 1.52587890625e-05,
+          "qualified": true
+        }
+      }
+    },
+    {
+      "id": "phrase-A-41102",
+      "status": "reconstructed",
+      "frames": 281,
+      "fine_tokens_sha256": "ef1976b752d9381b45c6330e450dc5427589126ad217a0503da2ee74d7342e7b",
+      "encodec_wav_sha256": "c3c8948a8053b163033836fb1acb6790d676effacfe602899a7ea9b44f0dfa2f",
+      "encodec": {
+        "samples": 89920,
+        "duration_seconds": 3.7466666666666666,
+        "peak_absolute": 0.10313161462545395,
+        "rms": 0.018300113353087975,
+        "dc_mean": 3.7210202672989995e-05,
+        "samples_outside_full_scale": 0,
+        "samples_at_or_above_full_scale": 0,
+        "nonfinite_samples": 0
+      },
+      "feature_maximum_absolute_difference": 3.814697265625e-06,
+      "feature_tolerance_pass": true,
+      "decode_seconds": 0.010592455044388771,
+      "vocos": {
+        "samples": 89920,
+        "duration_seconds": 3.7466666666666666,
+        "peak_absolute": 0.10068057477474213,
+        "rms": 0.018696952422277435,
+        "dc_mean": 3.476233175938205e-05,
+        "samples_outside_full_scale": 0,
+        "samples_at_or_above_full_scale": 0,
+        "nonfinite_samples": 0
+      },
+      "vocos_wav_sha256": "651451be30495624dc8e8004c9ce6ae19ae66f139dda48e18113a9d99da7c06d",
+      "peak_gpu_allocated_bytes": 121460224,
+      "peak_gpu_reserved_bytes": 136314880,
+      "native_peak_difference": -0.0024510398507118225,
+      "native_overrange_difference": 0,
+      "cross_decoder_waveform_rms_difference": 0.012468160149243413,
+      "playback": {
+        "encodec": {
+          "sha256": "764fdc9886f58ea70a9954ae7a7d60fddfdb88ebaaf95e25d38eb6a1c998e4e6",
+          "pcm_rail_samples": 0,
+          "maximum_quantization_error": 1.5258323401212692e-05,
+          "qualified": true
+        },
+        "vocos": {
+          "sha256": "6f7b7fc93c8362fbaf0c276174634465e3f47a0ccb1b1feb4b5d6d187c7ceb14",
+          "pcm_rail_samples": 0,
+          "maximum_quantization_error": 1.5258585335686803e-05,
+          "qualified": true
+        }
+      }
+    }
+  ],
+  "new_autoregressive_generations": 0,
+  "frozen_song_reconstructions": 6,
+  "gpu_identity": {
+    "architecture": "gfx1102",
+    "pci_address": "0000:2d:00.0",
+    "pci_vendor": "0x1002",
+    "pci_device": "0x7480",
+    "vram_bytes": 17163091968
+  },
+  "source_and_checkpoint_integrity": true,
+  "strict_checkpoint_load": true,
+  "loaded_checkpoint_tensors": 82,
+  "reference_quantizer_source_sha256": "3948eafaebcef27949de29fac2f88f8a1e8e29b235bbe398527a66d3bead5d15",
+  "strict_reference_quantizer_load": true,
+  "gpu_codebook_matches": 8,
+  "ffmpeg_version": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "verified_token_arrays": 6,
+  "verified_original_waveforms": 6,
+  "verified_replay_waveforms": 6,
+  "common_playback_gain": {
+    "maximum_native_peak": 2.298387050628662,
+    "linear_gain": 0.3915789552302904,
+    "gain_db": -8.143613133749321,
+    "target_peak": 0.9,
+    "recordings": 12,
+    "per_recording_normalization": false
+  },
+  "original_inputs_unchanged": true,
+  "summary": {
+    "matched_recordings": 6,
+    "vocos_reconstructions": 6,
+    "feature_compatibility_passes": 6,
+    "encodec_overrange_recordings": 2,
+    "vocos_overrange_recordings": 2,
+    "encodec_total_overrange_samples": 81378,
+    "vocos_total_overrange_samples": 449,
+    "playback_qualification_passes": 12,
+    "playback_qualified": true,
+    "new_autoregressive_generations": 0
+  },
+  "elapsed_seconds": 15.437658817972988,
+  "limitations": "Matched decoder comparison with identical frozen acoustic tokens. Cross-decoder waveform differences are descriptive, not ground-truth reconstruction errors. No lexical recognition, perceptual acceptance, or production readiness is established by this experiment."
+}
