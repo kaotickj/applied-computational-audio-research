@@ -1,0 +1,258 @@
+{
+  "experiment": "GNB-SING-19F-3A",
+  "revision": 1,
+  "complete": true,
+  "static_inspection_only": true,
+  "new_inference": false,
+  "model_loaded": false,
+  "pickle_executed": false,
+  "gpu_used": false,
+  "production_changes": false,
+  "checkpoints": [
+    {
+      "checkpoint": "checkpoint_Baseline",
+      "bytes": 57289716,
+      "git_blob": "f547d3e3b5968012e39411ce08552f989a4fa74f",
+      "sha256": "b420ea97032691b3f51e271c0b688a85e168d7b7ee89baf6725f601ccd07bb45",
+      "acquisition": "downloaded_verified",
+      "serialization": {
+        "arbitrary_deserialization_performed": false,
+        "safe_loader_qualified": false,
+        "format": "zip",
+        "archive_members": 95,
+        "archive_uncompressed_bytes": 57270752,
+        "encrypted_members": 0,
+        "storage_members": 93,
+        "pickle_metadata_bytes": 12786,
+        "pickle_metadata_sha256": "f9d8d02fd1143e776291b0fa627fe07740c389bedf929bac75475494dd87a7df",
+        "pickle_opcodes": {
+          "APPEND": 1,
+          "APPENDS": 1,
+          "BINFLOAT": 5,
+          "BINGET": 565,
+          "BININT": 110,
+          "BININT1": 395,
+          "BININT2": 207,
+          "BINPERSID": 114,
+          "BINPUT": 256,
+          "BINUNICODE": 172,
+          "EMPTY_DICT": 44,
+          "EMPTY_LIST": 2,
+          "EMPTY_TUPLE": 114,
+          "GLOBAL": 3,
+          "LONG_BINGET": 113,
+          "LONG_BINPUT": 650,
+          "MARK": 291,
+          "NEWFALSE": 115,
+          "PROTO": 1,
+          "REDUCE": 228,
+          "SETITEMS": 44,
+          "STOP": 1,
+          "TUPLE": 246,
+          "TUPLE1": 126,
+          "TUPLE2": 85
+        },
+        "explicit_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "stack_global_count": 0,
+        "reduce_count": 228,
+        "persistent_id_count": 114,
+        "static_pickle_metadata_complete": true,
+        "disposition": "Static metadata inspected; constrained extraction not yet qualified"
+      }
+    },
+    {
+      "checkpoint": "checkpoint_MTL",
+      "bytes": 68900020,
+      "git_blob": "5fc7a6ec9ebae369229d215811451f3aa1d71b08",
+      "sha256": "826559e7e810bf8f90223d8fd5c66525c01ad4dd9cdc19d019f39f784e7ed3c1",
+      "acquisition": "downloaded_verified",
+      "serialization": {
+        "arbitrary_deserialization_performed": false,
+        "safe_loader_qualified": false,
+        "format": "zip",
+        "archive_members": 95,
+        "archive_uncompressed_bytes": 68881004,
+        "encrypted_members": 0,
+        "storage_members": 93,
+        "pickle_metadata_bytes": 12822,
+        "pickle_metadata_sha256": "d0f48f5e51ba6ecdef5f7324a8dcb1926ac465c2b64ddf8f3327d9964b3be4c7",
+        "pickle_opcodes": {
+          "APPEND": 1,
+          "APPENDS": 1,
+          "BINFLOAT": 5,
+          "BINGET": 565,
+          "BININT": 113,
+          "BININT1": 394,
+          "BININT2": 213,
+          "BINPERSID": 114,
+          "BINPUT": 256,
+          "BINUNICODE": 172,
+          "EMPTY_DICT": 44,
+          "EMPTY_LIST": 2,
+          "EMPTY_TUPLE": 114,
+          "GLOBAL": 3,
+          "LONG_BINGET": 113,
+          "LONG_BINPUT": 650,
+          "MARK": 291,
+          "NEWFALSE": 115,
+          "PROTO": 1,
+          "REDUCE": 228,
+          "SETITEMS": 44,
+          "STOP": 1,
+          "TUPLE": 246,
+          "TUPLE1": 126,
+          "TUPLE2": 85
+        },
+        "explicit_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "stack_global_count": 0,
+        "reduce_count": 228,
+        "persistent_id_count": 114,
+        "static_pickle_metadata_complete": true,
+        "disposition": "Static metadata inspected; constrained extraction not yet qualified"
+      }
+    },
+    {
+      "checkpoint": "checkpoint_BDR",
+      "bytes": 1858932,
+      "git_blob": "d94b94d9bf90621d49d3be8feed1c0f3194611d0",
+      "sha256": "a3955b290311bec16f04253eac328147d444f275f263315490ec5faf1a668fc9",
+      "acquisition": "downloaded_verified",
+      "serialization": {
+        "arbitrary_deserialization_performed": false,
+        "safe_loader_qualified": false,
+        "format": "zip",
+        "archive_members": 95,
+        "archive_uncompressed_bytes": 1839811,
+        "encrypted_members": 0,
+        "storage_members": 93,
+        "pickle_metadata_bytes": 15413,
+        "pickle_metadata_sha256": "0dfae6320c570e43268fd4133948aa78d3b2168edf7694c7a1a77dc923e25019",
+        "pickle_opcodes": {
+          "APPEND": 1,
+          "APPENDS": 1,
+          "BINFLOAT": 5,
+          "BINGET": 454,
+          "BININT": 41,
+          "BININT1": 609,
+          "BININT2": 90,
+          "BINPERSID": 114,
+          "BINPUT": 256,
+          "BINUNICODE": 315,
+          "BUILD": 1,
+          "EMPTY_DICT": 72,
+          "EMPTY_LIST": 2,
+          "EMPTY_TUPLE": 116,
+          "GLOBAL": 3,
+          "LONG_BINGET": 140,
+          "LONG_BINPUT": 823,
+          "MARK": 292,
+          "NEWFALSE": 115,
+          "PROTO": 1,
+          "REDUCE": 230,
+          "SETITEM": 29,
+          "SETITEMS": 45,
+          "STOP": 1,
+          "TUPLE": 246,
+          "TUPLE1": 126,
+          "TUPLE2": 85
+        },
+        "explicit_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "stack_global_count": 0,
+        "reduce_count": 230,
+        "persistent_id_count": 114,
+        "static_pickle_metadata_complete": true,
+        "disposition": "Static metadata inspected; constrained extraction not yet qualified"
+      }
+    }
+  ],
+  "source_files": [
+    {
+      "name": "LICENSE",
+      "bytes": 1069,
+      "git_blob": "52ee0f284c95ab6f0b82c36a5e155845cb0a20df",
+      "sha256": "13dc68341a7e580c2becc7a9fefad76fb8d784da0dc77d0938252ba47d04f53b"
+    },
+    {
+      "name": "README.md",
+      "bytes": 5070,
+      "git_blob": "80d118089e4154644e7d7711b3f09c6d292d2937",
+      "sha256": "43d44df219a7bd1668cbb9ccfdaf5bc1f61299ddb6b167dec661eb0c268f8152"
+    },
+    {
+      "name": "model.py",
+      "bytes": 8103,
+      "git_blob": "33669d6823ea84684f5888c73505f643230070e8",
+      "sha256": "592dc532a3e26bad9aa3bec699b78dd0da54072f185478a16b496ecf85352e79"
+    },
+    {
+      "name": "utils.py",
+      "bytes": 15009,
+      "git_blob": "f8274d0544610604b3c7d1d9f12658d0d88a8bfc",
+      "sha256": "fa79f3c769a210fd2450b1d7419461ac884ac6a010b11c93e1f69541e631b2ce"
+    },
+    {
+      "name": "wrapper.py",
+      "bytes": 5574,
+      "git_blob": "1727822c1806726dfa5bf08fc97829f3e8ea6cd8",
+      "sha256": "88749be5ed86ea9905b3aa5071e99871f2b1a57ee92492484ce91c34b9ba3b38"
+    },
+    {
+      "name": "test.py",
+      "bytes": 10680,
+      "git_blob": "2db8095966196566a937d33840dc059c942e9887",
+      "sha256": "e3c412797f343dcf31f979c47f536712f98d991ce0bf00cfff842e4bc3aa3d53"
+    },
+    {
+      "name": "eval_bdr.py",
+      "bytes": 4283,
+      "git_blob": "0bf067bc6b08d40b0aca038c84a93d820c3bbafb",
+      "sha256": "884e4e738fa3940d5cc55f9969f6f69b42e3f9bd2dba5894fbf85bb79528c7dd"
+    },
+    {
+      "name": "requirements.txt",
+      "bytes": 125,
+      "git_blob": "d185e9a60f6bde30fd7a3ce8922ee73eb2fbdac6",
+      "sha256": "69ca8c05f3a3ac3c05cbe150fc187db0413330a40226da7339550d2438ec4b30"
+    }
+  ],
+  "references": [
+    {
+      "citation": "Huang, J., Benetos, E., and Ewert, S. (2022). Improving Lyrics Alignment Through Joint Pitch Detection. ICASSP, pp. 451-455.",
+      "url": "https://arxiv.org/abs/2202.01646",
+      "application": "Joint phoneme recognition and pitch supervision."
+    },
+    {
+      "citation": "Pinned author implementation",
+      "url": "https://github.com/jhuang448/LyricsAlignment-MTL/tree/dde51396875c65fd4fd4cc8f0c523fffec1002be",
+      "application": "Published baseline, multitask and boundary checkpoints."
+    },
+    {
+      "citation": "Meseguer-Brocal, Cohen-Hadria and Peeters (2020). Creating DALI, a Large Dataset of Synchronized Audio, Lyrics, and Notes.",
+      "url": "https://zenodo.org/records/2577915",
+      "application": "Training corpus provenance and rights limitations."
+    }
+  ],
+  "ai_assistance": "ChatGPT",
+  "source_identity_verified": true,
+  "all_checkpoint_identities_verified": true,
+  "checkpoint_count": 3,
+  "checkpoint_bytes": 128048668,
+  "downloaded_checkpoint_bytes": 128048668,
+  "private_asset_index_sha256": "368b06f1f205ae56e82d51fa83650502cd7ec882e92edd6ae0ee009eb3acdec1",
+  "elapsed_seconds": 14.58936146798078,
+  "constrained_loader_qualified": false,
+  "runtime_qualified": false,
+  "next_gate": "Constrained checkpoint tensor extraction"
+}

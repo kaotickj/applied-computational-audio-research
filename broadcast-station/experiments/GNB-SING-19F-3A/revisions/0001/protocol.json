@@ -1,0 +1,43 @@
+{
+  "experiment": "GNB-SING-19F-3A",
+  "revision": 1,
+  "repository": "jhuang448/LyricsAlignment-MTL",
+  "upstream_revision": "dde51396875c65fd4fd4cc8f0c523fffec1002be",
+  "scope": "Private research acquisition and static inspection",
+  "software_license": "MIT",
+  "checkpoint_distribution": "Author-published pretrained checkpoints with inference instructions",
+  "training_corpus": "DALI v2",
+  "training_corpus_rights": "Noncommercial research restrictions",
+  "production_rights_qualified": false,
+  "weight_redistribution_authorized": false,
+  "checkpoint_identity": "Pinned size, Git blob SHA1 and computed SHA256",
+  "nominal_sample_rate": 22050,
+  "nominal_fft_size": 512,
+  "nominal_mel_bands": 128,
+  "nominal_frame_period_seconds": 0.034829931972789115,
+  "nominal_clock_runtime_verified": false,
+  "original_torch_dependency": "1.8.0",
+  "safe_deserialization_qualified": false,
+  "new_inference": false,
+  "audio_read": false,
+  "gpu_used": false,
+  "production_changes": false,
+  "references": [
+    {
+      "citation": "Huang, J., Benetos, E., and Ewert, S. (2022). Improving Lyrics Alignment Through Joint Pitch Detection. ICASSP, pp. 451-455.",
+      "url": "https://arxiv.org/abs/2202.01646",
+      "application": "Joint phoneme recognition and pitch supervision."
+    },
+    {
+      "citation": "Pinned author implementation",
+      "url": "https://github.com/jhuang448/LyricsAlignment-MTL/tree/dde51396875c65fd4fd4cc8f0c523fffec1002be",
+      "application": "Published baseline, multitask and boundary checkpoints."
+    },
+    {
+      "citation": "Meseguer-Brocal, Cohen-Hadria and Peeters (2020). Creating DALI, a Large Dataset of Synchronized Audio, Lyrics, and Notes.",
+      "url": "https://zenodo.org/records/2577915",
+      "application": "Training corpus provenance and rights limitations."
+    }
+  ],
+  "ai_assistance": "ChatGPT"
+}
