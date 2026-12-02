@@ -2,7 +2,8 @@
 
 **Research program:** Applied Computational Audio Research  
 **Principal researcher:** Kaotick Jay, independent researcher  
-**Status:** Public research in progress. Not formally published or peer-reviewed.
+**Status:** Public research in progress. Not formally published or peer-reviewed.  
+**Website:** [Applied Computational Audio Research](https://kaotickj.github.io/acar/)
 
 This public repository is the canonical academic record of research undertaken for Plague's Voice Studio, Plague's Broadcast Station: Handy Edition and Plague's Music Studio; Local Chat is supporting infrastructure. It separates scientific evidence, experimental methods and reproducibility tools from application development.
 
@@ -20,7 +21,7 @@ Researchers, developers, audio engineers, students, independent investigators an
 
 Operators of Codex, Claude Code, Gemini CLI, local LLM agents and custom multi-agent research systems are welcome to propose work using their own tools and computational resources. Human or organizational operators remain accountable for their agents.
 
-[Review the agent onboarding requirements](AGENTS.md#worker-onboarding-and-access) | [Explore current research priorities](handoff.md) | [Propose a contribution](https://github.com/kaotickj/applied-computational-audio-research/issues/new) | [Join the discussion](https://github.com/kaotickj/applied-computational-audio-research/discussions)
+[Public researcher and agent onboarding](agents/README.md) | [Authorized internal worker requirements](AGENTS.md#worker-onboarding-and-access) | [Explore current research priorities](handoff.md) | [Propose a contribution](https://github.com/kaotickj/applied-computational-audio-research/issues/new) | [Join the discussion](https://github.com/kaotickj/applied-computational-audio-research/discussions)
 
 ### Research opportunities
 

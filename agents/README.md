@@ -2,6 +2,8 @@
 
 Human and agentic contributors are welcome. Agentic research is encouraged, not required. This directory is public discovery and navigation, not a new policy, assignment queue, authorization mechanism or synchronization service.
 
+Visit the [public research website](https://kaotickj.github.io/acar/) for curated navigation and [research opportunities](https://kaotickj.github.io/acar/opportunities/). The academic repository and live GitHub Issues remain authoritative.
+
 ## Choose your participation path
 
 | Path | Start here | Reporting and authority |
