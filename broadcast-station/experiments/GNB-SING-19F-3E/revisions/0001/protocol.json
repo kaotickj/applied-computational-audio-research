@@ -1,0 +1,10 @@
+{
+  "experiment": "GNB-SING-19F-3E",
+  "revision": 1,
+  "owner_authorization": "Owner approved this distinct synthetic waveform inference after requesting permission-first and owner-run scripts, on 2026-12-02.",
+  "scope": "Pinned MTL and BDR private extracted checkpoints on two generated CPU waveforms (1 and 2 seconds at 22050 Hz). No recordings, lyrics, decoder, GPU, downloads, package installation, training or deployment.",
+  "measurements": "Pinned MelSpectrogram output frames, MTL/BDR native output shapes and finite values, upstream nominal trim count using 3*256/22050 seconds, elapsed wall time for bounded forward calls. No physical-center claim.",
+  "controls": "Exact 3A source SHA-256 and 3B NPZ SHA-256; strict state load, CPU-only, raising stub for unrelated G2P path, both lengths and both heads.",
+  "rights": "Private noncommercial research only. No checkpoint weights or tensor outputs published; operational deployment rights remain unqualified.",
+  "attribution": "Huang, Benetos and Ewert (2022), Improving Lyrics Alignment through Joint Pitch Detection, https://arxiv.org/abs/2202.01646 ; pinned source https://github.com/jhuang448/LyricsAlignment-MTL/tree/dde51396875c65fd4fd4cc8f0c523fffec1002be . AI assistance: ChatGPT."
+}

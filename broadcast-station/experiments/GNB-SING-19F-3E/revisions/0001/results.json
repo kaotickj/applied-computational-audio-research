@@ -1,0 +1,78 @@
+{
+  "experiment": "GNB-SING-19F-3E",
+  "complete": true,
+  "scope": "Owner-run CPU synthetic waveform transform and checkpoint forward",
+  "source_sha256": "592dc532a3e26bad9aa3bec699b78dd0da54072f185478a16b496ecf85352e79",
+  "sample_rate_hz": 22050,
+  "inferred_default_mel_hop_samples": 256,
+  "upstream_nominal_resolution_seconds": 0.034829931972789115,
+  "cases": [
+    {
+      "duration_seconds": 1,
+      "samples": 22050,
+      "mel_frames": 87,
+      "model_frames": 29,
+      "upstream_nominal_trim_frames": 28,
+      "outputs": {
+        "mtl": {
+          "shape": [
+            1,
+            29,
+            41,
+            47
+          ],
+          "finite": true,
+          "elapsed_seconds": 0.010103157022967935
+        },
+        "bdr": {
+          "shape": [
+            1,
+            29,
+            1
+          ],
+          "finite": true,
+          "elapsed_seconds": 0.004583694972097874
+        }
+      }
+    },
+    {
+      "duration_seconds": 2,
+      "samples": 44100,
+      "mel_frames": 173,
+      "model_frames": 57,
+      "upstream_nominal_trim_frames": 57,
+      "outputs": {
+        "mtl": {
+          "shape": [
+            1,
+            57,
+            41,
+            47
+          ],
+          "finite": true,
+          "elapsed_seconds": 0.022597888950258493
+        },
+        "bdr": {
+          "shape": [
+            1,
+            57,
+            1
+          ],
+          "finite": true,
+          "elapsed_seconds": 0.00899557105731219
+        }
+      }
+    }
+  ],
+  "strict_checkpoint_load": true,
+  "audio_recordings_read": false,
+  "GPU_used": false,
+  "decoder_run": false,
+  "private_outputs_published": false,
+  "limitations": [
+    "Frame counts and upstream nominal resolution do not prove absolute physical frame centers or timing accuracy.",
+    "Synthetic tones/impulses are not singing performance evidence.",
+    "Full upstream G2P and checkpoint deployment rights remain unqualified."
+  ],
+  "ai_assistance": "ChatGPT"
+}
