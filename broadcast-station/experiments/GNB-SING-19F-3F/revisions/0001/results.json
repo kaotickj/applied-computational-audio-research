@@ -1,0 +1,39 @@
+{
+  "experiment": "GNB-SING-19F-3F",
+  "complete": true,
+  "recording": "JLEE_05",
+  "source_audio_sha256": "ddc8a7ac700593fc086f2868436be152fa206bbf2b9070651d3441933d6d9902",
+  "source_seconds_start": 0,
+  "source_seconds_duration": 10,
+  "source_sample_rate": 44100,
+  "model_sample_rate": 22050,
+  "resampled_pcm_sha256": "729ab1d28a3e2ee07a11d630b6727e018b24d1277ef2befe18d37eae1c598b1c",
+  "mel_frames": 862,
+  "outputs": {
+    "mtl": {
+      "frames": 287,
+      "finite": true,
+      "elapsed_seconds": 0.09935744304675609,
+      "checkpoint_npz_sha256": "0294e60369ed9ebae22e3041c2261f6a3cedad03c556bf9dd2abf7d081718a69"
+    },
+    "bdr": {
+      "frames": 287,
+      "finite": true,
+      "elapsed_seconds": 0.0566603010520339,
+      "checkpoint_npz_sha256": "7d0a321a8283c49e98d5e41b3fc7192ef7de68a6c1cb67ffe144a768605d4f0e"
+    }
+  },
+  "private_emissions_sha256": "d9c6804f911202a8c22dcb565914dc9cbf61a69a185c8b049ba08f6d50ccd78a",
+  "reference_opened": false,
+  "decoder_run": false,
+  "blind_recognition": false,
+  "GPU_used": false,
+  "raw_audio_or_logits_published": false,
+  "limitations": [
+    "Bounded development excerpt, not full-recording context or independent holdout.",
+    "Output frames and scores do not establish physical endpoint accuracy or lyric recognition.",
+    "Resampling uses pinned explicit torchaudio call, not established upstream librosa numerical parity.",
+    "Checkpoint deployment rights and full upstream dependency path remain unqualified."
+  ],
+  "ai_assistance": "ChatGPT"
+}

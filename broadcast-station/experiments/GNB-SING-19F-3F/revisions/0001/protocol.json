@@ -1,0 +1,37 @@
+{
+  "experiment": "GNB-SING-19F-3F",
+  "revision": 1,
+  "hypothesis": "Pinned MTL and BDR checkpoints can emit finite framewise acoustic outputs on one bounded natural vocal excerpt through the explicit CPU frontend.",
+  "frozen_input": {
+    "corpus": "NUS Sung and Spoken Lyrics Corpus, research-only",
+    "recording": "JLEE_05",
+    "source_audio_sha256": "ddc8a7ac700593fc086f2868436be152fa206bbf2b9070651d3441933d6d9902",
+    "excerpt_start_seconds": 0,
+    "excerpt_duration_seconds": 10,
+    "source_sample_rate": 44100,
+    "model_sample_rate": 22050
+  },
+  "controls": [
+    "Whole source SHA verified before the first 10 seconds are read",
+    "Pinned model source and extracted checkpoint SHA verified",
+    "CPU only; no CUDA initialization",
+    "No lyrics or scoring reference opened",
+    "No decoder or blind recognition"
+  ],
+  "measurements": [
+    "Mel frame count",
+    "MTL and BDR frame count and finite values",
+    "Private MTL joint and phone logits and BDR sigmoid with SHA",
+    "Per-model elapsed CPU time"
+  ],
+  "limitations": [
+    "Development excerpt only",
+    "No physical alignment or recognition accuracy measurement",
+    "No claim of upstream resampler numerical parity or operational deployment rights"
+  ],
+  "attribution": [
+    "Huang et al. (2022), pinned model source",
+    "Duan et al. (2013), NUS Sung and Spoken Lyrics Corpus"
+  ],
+  "ai_assistance": "ChatGPT"
+}
