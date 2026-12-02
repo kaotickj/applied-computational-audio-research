@@ -1,0 +1,8 @@
+{
+  "experiment": "GNB-SING-19F-3B",
+  "revision": 1,
+  "scope": "Reuse three exact 3A checkpoints and pinned source. Extend only inert 2C-2 parser numeric storage key limit from 12 to 20 digits; no unpickling, model loading, audio, inference, downloads or training.",
+  "qualification": "Exact checkpoint hashes, observed ZIP and opcode subset, source-derived 38-key/shape schema for Baseline/MTL/BDR, finite tensors, private NPZ roundtrip and targeted rejection of invalid key/location/count.",
+  "rights": "Research-only private checkpoint extraction; no weights/arrays published. Static compatibility does not establish operational license or inference rights.",
+  "attribution": "Huang, Benetos and Ewert (2022), Improving Lyrics Alignment through Joint Pitch Detection, https://arxiv.org/abs/2202.01646 ; pinned implementation https://github.com/jhuang448/LyricsAlignment-MTL/tree/dde51396875c65fd4fd4cc8f0c523fffec1002be ; inherited inert interpreter from GNB-SING-19F-2C-2. AI assistance: ChatGPT."
+}
