@@ -1,0 +1,76 @@
+{
+  "experiment": "GNB-SING-19F-2C-5",
+  "revision": 1,
+  "recordings": [
+    "JLEE_05",
+    "JTAN_07",
+    "KENN_04",
+    "MCUR_10"
+  ],
+  "benchmark_class": "Previously exposed natural development corpus",
+  "cpu_cached_array_analysis": true,
+  "new_acoustic_inference": false,
+  "new_audio_read": false,
+  "reference_free_preparation": true,
+  "lexical_occurrences": 1852,
+  "eligible_occurrences": 1846,
+  "excluded_occurrences": 6,
+  "expected_vowels": 782,
+  "expected_sustained_vowels": 87,
+  "expected_sustained_severe": 12,
+  "expected_sustained_successful": 59,
+  "expected_original_joint_successes": 1640,
+  "expected_original_severe_failures": 45,
+  "sustained_minimum_seconds": 1.0,
+  "original_joint_tolerance_ms": 100,
+  "original_severe_threshold_ms": 500,
+  "native_class_comparison": "All frozen 38 lexical labels, plus equivalent 37-class collapsed comparison space.",
+  "group_score": "Maximum raw score over candidate IDs",
+  "ties": "Conservative rank; tied competitors count ahead",
+  "matched_grid": "Frozen alternate native frame centers",
+  "matched_association": "Nearest native center, lower index on exact tie, within half native frame period",
+  "matched_cross_interval_policy": "Exclude and count",
+  "falcon_primary_clock": "Native convolution centers",
+  "falcon_legacy_clock": "Separately reported sensitivity only",
+  "boundary_window_ms": 50,
+  "interior_control_minimum_duration_ms": 250,
+  "interior_control": "Occurrence midpoint with equally sized window; exclude controls near any annotated interval endpoint",
+  "boundary_peak_definition": "Strict interior plateau maximum; lower midpoint",
+  "cosine_probability_calibration": false,
+  "ctc_blank_equals_silence": false,
+  "fitted_parameters": false,
+  "fitted_offsets": false,
+  "score_fusion": false,
+  "new_alignment_predictions": false,
+  "production_changes": false,
+  "references": [
+    {
+      "citation": "Rousso, R., Cohen, E., and Keshet, J. (2026). Fully Differentiable Neural Forced Alignment via Soft Dynamic Programming.",
+      "url": "https://doi.org/10.48550/arXiv.2606.25460",
+      "application": "FALCON acoustic representations and adjacent latent transition evidence.",
+      "limitation": "Speech-domain results do not establish singing-domain timing performance."
+    },
+    {
+      "citation": "FALCON pinned author implementation",
+      "url": "https://github.com/MLSpeech/FALCON/blob/3d6e3d876ebaf2472757720d92222d55dd7410f8/utils.py",
+      "application": "Explicit TIMIT-to-LeeHon class mapping. Code-derived mapping, not acoustic equivalence."
+    },
+    {
+      "citation": "Duan, Z., Fang, H., Li, B., Sim, K. C., and Wang, Y. (2013). The NUS Sung and Spoken Lyrics Corpus: A Quantitative Comparison of Singing and Speech.",
+      "url": "https://doi.org/10.1109/APSIPA.2013.6694316",
+      "application": "Corpus and annotation provenance."
+    },
+    {
+      "citation": "SOFA: Singing-Oriented Forced Aligner",
+      "url": "https://github.com/qiuqiao/SOFA/blob/9549c6a86d16019c817eefe4bb8183405da524cc/modules/task/forced_alignment.py",
+      "application": "Inherited boundary transformation and native SOFA acoustic evidence."
+    },
+    {
+      "citation": "Meta/Facebook. wav2vec2-lv-60-espeak-cv-ft. Published phoneme-recognition model card.",
+      "url": "https://huggingface.co/facebook/wav2vec2-lv-60-espeak-cv-ft",
+      "application": "Frozen alternate CTC acoustic evidence.",
+      "limitation": "CTC blank is not physical silence."
+    }
+  ],
+  "ai_assistance": "ChatGPT"
+}
