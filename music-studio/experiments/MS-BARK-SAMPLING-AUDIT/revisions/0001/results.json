@@ -1,0 +1,41 @@
+{
+  "experiment": "MS-BARK-SAMPLING-AUDIT",
+  "revision": 1,
+  "status": "failed",
+  "backend": "CPU",
+  "numpy": "2.5.4",
+  "new_generations": 0,
+  "new_neural_inference": 0,
+  "conditions": [],
+  "source_verification": [
+    {
+      "experiment": "MS-BARK-06C",
+      "academic_commit": "adce6b2a4660991ab4ac3bdca27d672431cc6506",
+      "results_sha256": "82e7fa657ff68ab6ebf2cb4e9bd8cbe3afc3d27ca5b504bed8edc77d9bc90e45",
+      "expected_captures": 1,
+      "local_receipt_verified": true,
+      "completed_captures": 0
+    }
+  ],
+  "installed_modeling_source": {
+    "git_blob_sha1": "af57f7826734f7ae4bd5cdcac5c9ba3d29bbf969",
+    "sha256": "8276899d93f53e0e69542018032fac02c9fb808184ac27f88dde6acf233e1b5a",
+    "fine_remainder_mapping_verified": true
+  },
+  "synthetic_qualification": {
+    "checks": {
+      "legal_boundary_tokens": true,
+      "alternating_position_violations": true,
+      "first_codebook_low": true,
+      "first_codebook_high": true,
+      "second_codebook_low": true,
+      "second_codebook_high": true,
+      "tail_detection": true,
+      "vocabulary_overflow_detection": true,
+      "legal_remainder_mapping": true,
+      "tail_alias_mapping": true
+    },
+    "passed": true
+  },
+  "failure_type": "FileNotFoundError"
+}
