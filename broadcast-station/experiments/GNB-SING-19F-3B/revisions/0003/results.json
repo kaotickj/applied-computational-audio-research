@@ -1,0 +1,40 @@
+{
+  "experiment": "GNB-SING-19F-3B",
+  "revision": 3,
+  "complete": true,
+  "inert_extraction": true,
+  "byteorder_inferred_from_all_storage_values": true,
+  "arbitrary_pickle_execution": false,
+  "model_loaded": false,
+  "new_inference": false,
+  "weights_publication": false,
+  "checkpoints": [
+    {
+      "name": "checkpoint_Baseline",
+      "source_sha256": "b420ea97032691b3f51e271c0b688a85e168d7b7ee89baf6725f601ccd07bb45",
+      "tensor_count": 38,
+      "tensor_elements": 4771497,
+      "private_artifact_sha256": "11e7703742c8087c7b89892027661f3469c0d260a3b89df1147748f87347933d"
+    },
+    {
+      "name": "checkpoint_MTL",
+      "source_sha256": "826559e7e810bf8f90223d8fd5c66525c01ad4dd9cdc19d019f39f784e7ed3c1",
+      "tensor_count": 38,
+      "tensor_elements": 5739015,
+      "private_artifact_sha256": "0294e60369ed9ebae22e3041c2261f6a3cedad03c556bf9dd2abf7d081718a69"
+    },
+    {
+      "name": "checkpoint_BDR",
+      "source_sha256": "a3955b290311bec16f04253eac328147d444f275f263315490ec5faf1a668fc9",
+      "tensor_count": 38,
+      "tensor_elements": 152033,
+      "private_artifact_sha256": "7d0a321a8283c49e98d5e41b3fc7192ef7de68a6c1cb67ffe144a768605d4f0e"
+    }
+  ],
+  "private_inventory_sha256": "fb2f42fb75fae2a033647552d6a6bae33620a9c84e350e134818d56ba0a1cb0d",
+  "limitations": [
+    "Source-derived static shapes and finite roundtrip do not establish executable model parity, output clocks, rights or singing-domain accuracy.",
+    "Only observed serialized subset and pinned checkpoints qualified."
+  ],
+  "ai_assistance": "ChatGPT"
+}
