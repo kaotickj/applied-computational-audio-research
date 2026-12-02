@@ -1,0 +1,301 @@
+{
+  "experiment": "MS-BARK-SAMPLING-PREP",
+  "revision": 1,
+  "status": "executed",
+  "backend": "CPU",
+  "torch": "2.10.0+rocm7.1",
+  "transformers": "4.57.3",
+  "model_weights_loaded": false,
+  "new_generations": 0,
+  "new_recognitions": 0,
+  "conditions": [
+    {
+      "id": "semantic-top-k",
+      "original_reference": {
+        "positive_probability_tokens": 10001,
+        "maximum_probability": 0.001420878805220127,
+        "entropy_nats": 7.555758476257324
+      },
+      "transformers_top_k_50": {
+        "positive_probability_tokens": 50,
+        "maximum_probability": 0.020704640075564384,
+        "entropy_nats": 3.9118123054504395
+      },
+      "transformers_top_k_0": {
+        "positive_probability_tokens": 10001,
+        "maximum_probability": 0.001420878805220127,
+        "entropy_nats": 7.555758476257324
+      },
+      "default_retained_original_mass": 0.06862610578536987,
+      "unrestricted_reference_comparison": {
+        "maximum_absolute_difference": 1.7462298274040222e-10,
+        "total_variation_distance": 2.886132577373246e-08,
+        "allclose": true
+      },
+      "default_processor_order": [
+        "SuppressTokensLogitsProcessor",
+        "BarkEosPrioritizerLogitsProcessor",
+        "TemperatureLogitsWarper",
+        "TopKLogitsWarper",
+        "LogitNormalization"
+      ],
+      "unrestricted_processor_order": [
+        "SuppressTokensLogitsProcessor",
+        "BarkEosPrioritizerLogitsProcessor",
+        "TemperatureLogitsWarper",
+        "LogitNormalization"
+      ]
+    },
+    {
+      "id": "semantic-top-k-ties",
+      "equal_maximum_logits": 60,
+      "configured_top_k": 50,
+      "observed_support": 60
+    },
+    {
+      "id": "pre_threshold_only",
+      "pre_temperature_eos_probability": 0.20999999344348907,
+      "post_temperature_eos_probability": 0.13093118369579315,
+      "original_threshold_forced_stop": false,
+      "transformers_threshold_forced_stop": true,
+      "transformers_matches_pre_temperature_rule": true,
+      "threshold_disabled_comparison": {
+        "maximum_absolute_difference": 0.0,
+        "total_variation_distance": 0.0,
+        "allclose": true
+      },
+      "processor_order": [
+        "SuppressTokensLogitsProcessor",
+        "BarkEosPrioritizerLogitsProcessor",
+        "TemperatureLogitsWarper",
+        "LogitNormalization"
+      ]
+    },
+    {
+      "id": "post_threshold_only",
+      "pre_temperature_eos_probability": 0.1900000125169754,
+      "post_temperature_eos_probability": 0.22487467527389526,
+      "original_threshold_forced_stop": true,
+      "transformers_threshold_forced_stop": false,
+      "transformers_matches_pre_temperature_rule": true,
+      "threshold_disabled_comparison": {
+        "maximum_absolute_difference": 0.0,
+        "total_variation_distance": 0.0,
+        "allclose": true
+      },
+      "processor_order": [
+        "SuppressTokensLogitsProcessor",
+        "BarkEosPrioritizerLogitsProcessor",
+        "TemperatureLogitsWarper",
+        "LogitNormalization"
+      ]
+    },
+    {
+      "id": "both_thresholds",
+      "pre_temperature_eos_probability": 0.6000000238418579,
+      "post_temperature_eos_probability": 0.6408915519714355,
+      "original_threshold_forced_stop": true,
+      "transformers_threshold_forced_stop": true,
+      "transformers_matches_pre_temperature_rule": true,
+      "threshold_disabled_comparison": {
+        "maximum_absolute_difference": 0.0,
+        "total_variation_distance": 0.0,
+        "allclose": true
+      },
+      "processor_order": [
+        "SuppressTokensLogitsProcessor",
+        "BarkEosPrioritizerLogitsProcessor",
+        "TemperatureLogitsWarper",
+        "LogitNormalization"
+      ]
+    },
+    {
+      "id": "neither_threshold",
+      "pre_temperature_eos_probability": 0.05000000074505806,
+      "post_temperature_eos_probability": 0.014682005159556866,
+      "original_threshold_forced_stop": false,
+      "transformers_threshold_forced_stop": false,
+      "transformers_matches_pre_temperature_rule": true,
+      "threshold_disabled_comparison": {
+        "maximum_absolute_difference": 0.0,
+        "total_variation_distance": 0.0,
+        "allclose": true
+      },
+      "processor_order": [
+        "SuppressTokensLogitsProcessor",
+        "BarkEosPrioritizerLogitsProcessor",
+        "TemperatureLogitsWarper",
+        "LogitNormalization"
+      ]
+    },
+    {
+      "id": "coarse-book-0-top-k-50",
+      "codebook": 0,
+      "top_k": 50,
+      "expected_eligible_start": 10000,
+      "expected_eligible_end_exclusive": 11024,
+      "distribution": {
+        "positive_probability_tokens": 50,
+        "maximum_probability": 0.020584210753440857,
+        "entropy_nats": 3.9118778705596924
+      },
+      "outside_expected_codebook_tokens": 0,
+      "outside_expected_codebook_mass": 0.0,
+      "processor_order": [
+        "AlternatingCodebooksLogitsProcessor",
+        "TemperatureLogitsWarper",
+        "TopKLogitsWarper",
+        "LogitNormalization"
+      ]
+    },
+    {
+      "id": "coarse-book-0-top-k-0",
+      "codebook": 0,
+      "top_k": 0,
+      "expected_eligible_start": 10000,
+      "expected_eligible_end_exclusive": 11024,
+      "distribution": {
+        "positive_probability_tokens": 1024,
+        "maximum_probability": 0.0016823711339384317,
+        "entropy_nats": 6.872666835784912
+      },
+      "outside_expected_codebook_tokens": 0,
+      "outside_expected_codebook_mass": 0.0,
+      "processor_order": [
+        "AlternatingCodebooksLogitsProcessor",
+        "TemperatureLogitsWarper",
+        "LogitNormalization"
+      ],
+      "original_reference_comparison": {
+        "maximum_absolute_difference": 0.0,
+        "total_variation_distance": 0.0,
+        "allclose": true
+      }
+    },
+    {
+      "id": "coarse-book-1-top-k-50",
+      "codebook": 1,
+      "top_k": 50,
+      "expected_eligible_start": 11024,
+      "expected_eligible_end_exclusive": 12048,
+      "distribution": {
+        "positive_probability_tokens": 50,
+        "maximum_probability": 0.020584210753440857,
+        "entropy_nats": 3.9118778705596924
+      },
+      "outside_expected_codebook_tokens": 48,
+      "outside_expected_codebook_mass": 0.9611234664916992,
+      "processor_order": [
+        "AlternatingCodebooksLogitsProcessor",
+        "TemperatureLogitsWarper",
+        "TopKLogitsWarper",
+        "LogitNormalization"
+      ]
+    },
+    {
+      "id": "coarse-book-1-top-k-0",
+      "codebook": 1,
+      "top_k": 0,
+      "expected_eligible_start": 11024,
+      "expected_eligible_end_exclusive": 12048,
+      "distribution": {
+        "positive_probability_tokens": 1072,
+        "maximum_probability": 0.0016438447637483478,
+        "entropy_nats": 6.913050651550293
+      },
+      "outside_expected_codebook_tokens": 48,
+      "outside_expected_codebook_mass": 0.07675483822822571,
+      "processor_order": [
+        "AlternatingCodebooksLogitsProcessor",
+        "TemperatureLogitsWarper",
+        "LogitNormalization"
+      ],
+      "original_reference_comparison": {
+        "maximum_absolute_difference": 0.0016438447637483478,
+        "total_variation_distance": 0.0767548531293869,
+        "allclose": false
+      }
+    }
+  ],
+  "checks": {
+    "semantic_top_k_50": true,
+    "semantic_top_k_disabled": true,
+    "semantic_unrestricted_distribution": true,
+    "top_k_cutoff_ties_preserved": true,
+    "pre_threshold_only_transformers_rule": true,
+    "pre_threshold_only_disabled_reference": true,
+    "pre_temperature_only_divergence": true,
+    "post_threshold_only_transformers_rule": true,
+    "post_threshold_only_disabled_reference": true,
+    "post_temperature_only_divergence": true,
+    "both_thresholds_transformers_rule": true,
+    "both_thresholds_disabled_reference": true,
+    "neither_threshold_transformers_rule": true,
+    "neither_threshold_disabled_reference": true
+  },
+  "source_identity": {
+    "original_bark": {
+      "git_blob_sha1": "54f9870913576cb27436d9c7c29613aaed48e275",
+      "sha256": "10f0c29c5bc22e5082c16f76cf6a6c8a6c44a706ee5e83b902ff7040165050af"
+    },
+    "modeling_bark": {
+      "expected_git_blob_sha1": "af57f7826734f7ae4bd5cdcac5c9ba3d29bbf969",
+      "actual_git_blob_sha1": "af57f7826734f7ae4bd5cdcac5c9ba3d29bbf969",
+      "sha256": "8276899d93f53e0e69542018032fac02c9fb808184ac27f88dde6acf233e1b5a",
+      "exact_match": true
+    },
+    "generation_utils": {
+      "expected_git_blob_sha1": "f9d58dfdf4f6ba26af05dd1f5e915f480bd0e3a6",
+      "actual_git_blob_sha1": "f9d58dfdf4f6ba26af05dd1f5e915f480bd0e3a6",
+      "sha256": "a20024b1e82ed5361a524d238d2197be5407abc91297dd9888c57e8284d63fef",
+      "exact_match": true
+    },
+    "logits_process": {
+      "expected_git_blob_sha1": "7d81501a783d1d90b734f1cd7612a65c8cbb76ef",
+      "actual_git_blob_sha1": "7d81501a783d1d90b734f1cd7612a65c8cbb76ef",
+      "sha256": "6481506629ff6f021157e893fc64c4e7b5b06a72072771809d679387cb54a4b1",
+      "exact_match": true
+    },
+    "generation_configuration_bark": {
+      "expected_git_blob_sha1": "0fa68184c88526ccc793a336a64bce798f6d7759",
+      "actual_git_blob_sha1": "0fa68184c88526ccc793a336a64bce798f6d7759",
+      "sha256": "708e6fc1fde597d60804a897a5bec7299c2ed7ec03ae19e592da58cbc8bd5fde",
+      "exact_match": true
+    }
+  },
+  "architecture": {
+    "config_sha256": "48be144c0232acd8c55786d1eea9161ae6c973f21ec4a2f02627c844065ea695",
+    "semantic_output_vocabulary": 10048,
+    "coarse_output_vocabulary": 12096
+  },
+  "frozen_sampling_configuration": {
+    "semantic_top_k": 50,
+    "coarse_top_k": 50,
+    "temperature": 0.7,
+    "semantic_min_eos_p": null
+  },
+  "coarse_mask_assessment": {
+    "all_tested_distributions_within_original_codebooks": false,
+    "distributions_with_outside_support": 2,
+    "actual_output_vocab_size": 12096,
+    "original_codebook_end_exclusive": 12048
+  },
+  "summary": {
+    "synthetic_checks_passed": 14,
+    "synthetic_checks_total": 14,
+    "all_qualification_checks_passed": true,
+    "semantic_unrestricted_matches_reference": true,
+    "top_k_changes_semantic_distribution": true,
+    "eos_threshold_order_divergence_verified": true,
+    "coarse_mask_assessment": {
+      "all_tested_distributions_within_original_codebooks": false,
+      "distributions_with_outside_support": 2,
+      "actual_output_vocab_size": 12096,
+      "original_codebook_end_exclusive": 12048
+    },
+    "model_weights_loaded": false,
+    "new_generations": 0
+  },
+  "elapsed_seconds": 0.10883371101226658,
+  "limitations": "Synthetic logits only. No model-forward, weight, tokenizer or RNG parity conclusion. Threshold decision comparisons do not implement original Bark generation. No evidence of musical improvement."
+}
