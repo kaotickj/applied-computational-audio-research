@@ -1,0 +1,10 @@
+{
+  "experiment": "GNB-SING-19F-3C",
+  "revision": 1,
+  "hypothesis": "Pinned source model architecture can instantiate and produce finite, shape-correct outputs on tiny synthetic tensors in the installed runtime.",
+  "controls": "CPU, random weights, one residual block, B=1, 128 mel bins, 24 time frames; baseline, joint phone/pitch and BDR heads. No checkpoints or audio loaded.",
+  "isolation": "Missing g2p_en would initialize external G2P during utils import. Inject a notes_to_pc stub that raises if used; only architecture forward qualified.",
+  "references": "Huang, Benetos and Ewert (2022), https://arxiv.org/abs/2202.01646 ; pinned author code dde51396875c65fd4fd4cc8f0c523fffec1002be.",
+  "rights": "MIT code source; checkpoint operational rights remain unqualified; no checkpoint weight use.",
+  "ai_assistance": "ChatGPT"
+}

@@ -1,0 +1,56 @@
+{
+  "experiment": "GNB-SING-19F-3C",
+  "complete": true,
+  "scope": "CPU synthetic architecture forward only, random weights",
+  "pinned_source_sha256": "592dc532a3e26bad9aa3bec699b78dd0da54072f185478a16b496ecf85352e79",
+  "runtime": {
+    "torch": "2.10.0+rocm7.1",
+    "torchaudio": "2.10.0+rocm7.1"
+  },
+  "cases": [
+    {
+      "model": "baseline",
+      "output_shape": [
+        1,
+        8,
+        41
+      ],
+      "finite": true,
+      "seconds": 0.13570368906948715,
+      "parameters": 4771497
+    },
+    {
+      "model": "mtl",
+      "output_shape": [
+        1,
+        8,
+        41,
+        47
+      ],
+      "finite": true,
+      "seconds": 0.0314998630201444,
+      "parameters": 5739015
+    },
+    {
+      "model": "bdr",
+      "output_shape": [
+        1,
+        8,
+        1
+      ],
+      "finite": true,
+      "seconds": 0.008437143987976015,
+      "parameters": 152033
+    }
+  ],
+  "checkpoint_weights_loaded": false,
+  "audio_read": false,
+  "gpu_used": false,
+  "recording_inference": false,
+  "G2P_isolated": true,
+  "limitations": [
+    "Upstream full import path is unavailable because g2p_en is absent; synthetic forward uses an isolated utils stub.",
+    "Random-weight output shapes do not qualify checkpoint parity, operational rights, native timing, acoustic accuracy, or production behavior."
+  ],
+  "ai_assistance": "ChatGPT"
+}
