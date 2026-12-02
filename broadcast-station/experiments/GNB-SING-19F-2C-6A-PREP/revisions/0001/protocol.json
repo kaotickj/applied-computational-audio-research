@@ -1,0 +1,62 @@
+{
+  "experiment": "GNB-SING-19F-2C-6A",
+  "status": "prepared_not_executed",
+  "operator": "ChatGPT under owner Kaotick Jay direction",
+  "hypothesis": "FALCON-only class support in severe sustained failures may occur inside reference spans missed by frozen combined-repair paths; successful controls and predicted spill may show counterevidence.",
+  "design": "First bounded part of proposed 2C-6; cached span-localization only. Endpoint transition audit deferred. No new prediction, tuning, fusion, offset fitting or inference.",
+  "parent_scientific_commit": "534c9b4dbb61d8596bf82baf8156340f248dc4d9",
+  "parent_reporting_commit": "d777e1943ebb993fcc6a31b2c9fb7ec55b90a0b3",
+  "frozen_inputs": {
+    "scored": "d9d7d2d2aaa684ea2f09b71e11bd64ba93b118099af9255045b0c31773a14233",
+    "mapping": "a13add67f90b33ad22829056efabe06e5e5ab696feb40885d5884f15b08f0ea9",
+    "paths": "778bfa1ea93b1fc2e874e7da5ea7137caf0363c18012d99eb10f683d1088fbb0",
+    "references": "68ebc9a33dc07d870f04319910d2598df6ad4393c1257c4e732ffc3994ac1b3f",
+    "features_JLEE_05": "78cd81706a6ed69c1b40cf1f8bd5a19a51d18b91c8792d9ddf6ac18c0d204aee",
+    "features_JTAN_07": "31eb3b2feb7b8e2cdb7835a9f1b0c60859906ebe9084b42e251702f5029abbb4",
+    "features_KENN_04": "1938a76d063dfc58e592d7a68d7a614f38a8efddd017e37d2035d09e1ab657c6",
+    "features_MCUR_10": "594c60a1827d53f10800f2f24cbeeb7ec341a49e7ed44e7a85e27861108c2fe1"
+  },
+  "cohorts": {
+    "severe_sustained": 12,
+    "nonsevere_failed_sustained": 16,
+    "successful_sustained": 59,
+    "all_eligible": 1846,
+    "repeated_adjacent": "all previously flagged occurrences"
+  },
+  "metrics": "Private per-occurrence/per-engine native and matched counts, competing unique winners, ties/no unique winner, missed/covered/spill partitions. Public per-recording and pooled matched FALCON-only fractions, separate frame-weighted and occurrence means, zero coverage/exclusions; sensitivity excluding aa/ao.",
+  "controls": "Frozen successful sustained and repeated-adjacent cohorts, all eligible occurrences, predicted spill. All outcomes retained. Half-open intervals and original matched clock mask; exact 2C-5 frame denominators checked.",
+  "limitations": "Reference-informed exposed NUS development diagnostic, not blind recognition, physical silence detection, independent validation or production readiness. Inherited mapping/clock limitations unchanged.",
+  "rights": "Previously authorized research-only cached evidence; no raw corpus/weights/labels or private locations published; no new rights or production authorization.",
+  "gpu": "CPU cached-array arithmetic only; not fallback for a GPU-required workload. No GPU controller or temperature gate on this command. Latest owner telemetry-only direction supersedes historical cutoff requirements for this assignment; no controller changes.",
+  "recognition_target": "Prospective >=98% normalized 1-WER, zero insertions and unsupported hallucinations; independent from this timing diagnostic.",
+  "references": [
+    {
+      "citation": "Rousso, R., Cohen, E., and Keshet, J. (2026). Fully Differentiable Neural Forced Alignment via Soft Dynamic Programming.",
+      "url": "https://doi.org/10.48550/arXiv.2606.25460",
+      "application": "FALCON acoustic representations and adjacent latent transition evidence.",
+      "limitation": "Speech-domain results do not establish singing-domain timing performance."
+    },
+    {
+      "citation": "FALCON pinned author implementation",
+      "url": "https://github.com/MLSpeech/FALCON/blob/3d6e3d876ebaf2472757720d92222d55dd7410f8/utils.py",
+      "application": "Explicit TIMIT-to-LeeHon class mapping. Code-derived mapping, not acoustic equivalence."
+    },
+    {
+      "citation": "Duan, Z., Fang, H., Li, B., Sim, K. C., and Wang, Y. (2013). The NUS Sung and Spoken Lyrics Corpus: A Quantitative Comparison of Singing and Speech.",
+      "url": "https://doi.org/10.1109/APSIPA.2013.6694316",
+      "application": "Corpus and annotation provenance."
+    },
+    {
+      "citation": "SOFA: Singing-Oriented Forced Aligner",
+      "url": "https://github.com/qiuqiao/SOFA/blob/9549c6a86d16019c817eefe4bb8183405da524cc/modules/task/forced_alignment.py",
+      "application": "Inherited boundary transformation and native SOFA acoustic evidence."
+    },
+    {
+      "citation": "Meta/Facebook. wav2vec2-lv-60-espeak-cv-ft. Published phoneme-recognition model card.",
+      "url": "https://huggingface.co/facebook/wav2vec2-lv-60-espeak-cv-ft",
+      "application": "Frozen alternate CTC acoustic evidence.",
+      "limitation": "CTC blank is not physical silence."
+    }
+  ],
+  "ai_assistance": "ChatGPT"
+}
