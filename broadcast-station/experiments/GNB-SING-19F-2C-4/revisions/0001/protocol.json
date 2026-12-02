@@ -1,0 +1,70 @@
+{
+  "experiment": "GNB-SING-19F-2C-4",
+  "revision": 1,
+  "recordings": [
+    "JLEE_05",
+    "JTAN_07",
+    "KENN_04",
+    "MCUR_10"
+  ],
+  "benchmark_class": "Previously exposed natural development corpus",
+  "research_only_corpus": true,
+  "source_sample_rate": 44100,
+  "target_sample_rate": 16000,
+  "resample_up": 160,
+  "resample_down": 441,
+  "resample_window": [
+    "kaiser",
+    5.0
+  ],
+  "resample_padtype": "constant",
+  "gain_normalization": false,
+  "silence_trimming": false,
+  "full_recording_context": true,
+  "independent_chunking": false,
+  "gpu_required": true,
+  "cpu_neural_inference": false,
+  "precision": "float32",
+  "receptive_field_samples": 465,
+  "frame_stride_samples": 160,
+  "first_center_samples": 232,
+  "first_pair_midpoint_samples": 312,
+  "upstream_legacy_step_samples": 161.34011627906978,
+  "reference_timestamps_opened": false,
+  "lexical_conditioning": false,
+  "dense_decoder": false,
+  "scoring": false,
+  "fitted_offsets": false,
+  "fitted_fusion_weights": false,
+  "cosine_is_calibrated_boundary_probability": false,
+  "production_changes": false,
+  "references": [
+    {
+      "citation": "Rousso, R., Cohen, E., and Keshet, J. (2026). Fully Differentiable Neural Forced Alignment via Soft Dynamic Programming.",
+      "url": "https://doi.org/10.48550/arXiv.2606.25460",
+      "application": "Complementary acoustic representation and phoneme classification.",
+      "limitation": "Speech findings do not establish singing accuracy."
+    },
+    {
+      "citation": "Duan, Z., Fang, H., Li, B., Sim, K. C., and Wang, Y. (2013). The NUS Sung and Spoken Lyrics Corpus: A Quantitative Comparison of Singing and Speech.",
+      "url": "https://doi.org/10.1109/APSIPA.2013.6694316",
+      "application": "Natural-development corpus provenance."
+    },
+    {
+      "citation": "FALCON pinned author implementation",
+      "url": "https://github.com/MLSpeech/FALCON/tree/3d6e3d876ebaf2472757720d92222d55dd7410f8",
+      "application": "Acoustic encoder, recurrent context, classifier and latent cosine."
+    },
+    {
+      "citation": "GNB-SING-19F-2C-3, revision 1",
+      "url": "https://github.com/kaotickj/applied-computational-audio-research/tree/39b29cd19b321a97ea631eb2b3a40f0d7697cd63/broadcast-station/experiments/GNB-SING-19F-2C-3/revisions/0001",
+      "application": "Qualified ROCm loader and acoustic head."
+    },
+    {
+      "citation": "GNB-SING-18A, revision 1",
+      "url": "https://github.com/kaotickj/applied-computational-audio-research/tree/4c4ce61af448788736846f24c5866f8ac336274d/broadcast-station/experiments/GNB-SING-18A/revisions/0001",
+      "application": "Frozen waveform identity and resampling provenance."
+    }
+  ],
+  "ai_assistance": "ChatGPT"
+}
