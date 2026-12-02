@@ -1,0 +1,1 @@
+ACAR-ASR-01 GPU qualification: one public LibriSpeech utterance, corrected installed Captions Vulkan recognition route. This is a bounded hardware check, not a benchmark score. Private runtime logs and output stay local. CPU forced alignment is separately authorized.
