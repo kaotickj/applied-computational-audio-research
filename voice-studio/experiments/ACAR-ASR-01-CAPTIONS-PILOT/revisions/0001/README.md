@@ -1,0 +1,11 @@
+# ACAR-ASR-01 Captions pilot reproduction note
+
+Run `reproduce.py` in a restricted filesystem view with these mount points: `/plugin` for the unchanged installed Captions v0.2.0 source; `/input` for the 200 selected FLAC files, grouped by split; `/manifest/sample.json` for the frozen audio-only sample manifest; `/output` for a fresh private evidence directory; `/ctc_site`, `/ctc_source` and `/ctc_model` for the installed CPU timing runtime. The plugin's CPU Fast English runtime and `small.en` weights must resolve through its normal local defaults. Do not mount the LibriSpeech transcript tree or other home documents into the recognition view. The runner's preflight verifies the selected audio hashes, plugin and model hashes, and absence of the reference tree before any inference.
+
+The owner-selected host build is Voice Studio 1.0.0rc4 at canonical source commit `0aaeb57b9d65b2aab47d22352ef779406a7d8c2d`. The external Captions plugin has source-set SHA-256 `40cf97f0d7ddc4b2b0c8e0c9d46da1acdbfd387980a2048961042001a5f2fcc1`; its matching local commit is not integrated in the canonical remote. The runner invokes the installed plugin's `captions_export.build_captions` function without a script, sidecar or model substitution. Freeze its generated SRT and metadata before a separate scorer accesses references.
+
+Input: OpenSLR LibriSpeech SLR12 test-clean and test-other, CC BY 4.0; the selected manifest SHA-256 is `522310f2694176a9492b84698d6d338a352d63befce7d38277668d75c75fa83b`. The local recognizer is Systran faster-whisper small.en, MIT, model SHA-256 `62b2a45b05ee59acb4a5341b33ee35e041395d378d418a18acfe4c9e768ee37a`. The timing checkpoint is torchaudio WAV2VEC2_ASR_BASE_960H, attributed by PyTorch to fairseq under MIT, SHA-256 `488fd4f16de84438ffc945334278c1b9fb9b7159a806c1080b16111a958c945d`.
+
+Sources: [OpenSLR SLR12](https://openslr.elda.org/12/); [Systran faster-whisper-small.en](https://huggingface.co/Systran/faster-whisper-small.en/blob/main/README.md); [PyTorch torchaudio bundle source](https://github.com/pytorch/audio/blob/main/src/torchaudio/pipelines/_wav2vec2/impl.py).
+
+This script does not score predictions. No full-split leaderboard claim follows from this 200-utterance subset. Per-ID predictions, audio and reference transcripts remain local and are not part of the public Research Sync package.
