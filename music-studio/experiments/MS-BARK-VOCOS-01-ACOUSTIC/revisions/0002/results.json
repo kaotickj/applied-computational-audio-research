@@ -1,0 +1,759 @@
+{
+  "experiment": "MS-BARK-VOCOS-01-ACOUSTIC",
+  "revision": 2,
+  "status": "executed",
+  "backend": "CPU",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "new_generations": 0,
+  "new_recognitions": 0,
+  "new_decoder_inference": 0,
+  "conditions": [
+    {
+      "id": "phrase-B-41103",
+      "encodec_wav_sha256": "a8d40eb83bb30061b69aa8f9669a11904ab435aa009f8ac5b3669ba3eae6f1be",
+      "vocos_wav_sha256": "e0317176c1580790f8069565c44d858205edf002e5504873d07df03c8ca18782",
+      "encodec": {
+        "samples": 138240,
+        "peak_absolute": 0.7686342597007751,
+        "rms": 0.15881935974958633,
+        "dc_mean": -0.00021769449891324814,
+        "relative_absolute_dc": 0.001370705052938706,
+        "crest_factor": 4.839676100651055,
+        "crest_factor_db": 13.696325941950294,
+        "absolute_p99_over_rms": 2.7490975914877747,
+        "absolute_p999_over_rms": 3.9771867376457632,
+        "samples_outside_full_scale": 0,
+        "band_fractions": {
+          "0-250": 0.02252182836330346,
+          "250-1000": 0.7738984476624863,
+          "1000-4000": 0.19180087420231584,
+          "4000-8000": 0.009087713155236158,
+          "8000-12000": 0.002691136616658236
+        },
+        "spectral_flatness": 0.02245069423770705,
+        "high_frequency_fraction": 0.011778849771894393,
+        "periodicity": {
+          "median": 0.96178311744714,
+          "evaluated_frames": 132,
+          "total_frames": 132
+        }
+      },
+      "vocos": {
+        "samples": 138240,
+        "peak_absolute": 0.743152916431427,
+        "rms": 0.14877244283539512,
+        "dc_mean": -0.000175332329503263,
+        "relative_absolute_dc": 0.0011785269244873144,
+        "crest_factor": 4.995232331122415,
+        "crest_factor_db": 13.971113846346896,
+        "absolute_p99_over_rms": 2.55961931088379,
+        "absolute_p999_over_rms": 4.030162682135902,
+        "samples_outside_full_scale": 0,
+        "band_fractions": {
+          "0-250": 0.02485569973806492,
+          "250-1000": 0.7673770274880197,
+          "1000-4000": 0.19833454255761318,
+          "4000-8000": 0.006834661557942065,
+          "8000-12000": 0.0025980686583601726
+        },
+        "spectral_flatness": 0.019788875679510855,
+        "high_frequency_fraction": 0.009432730216302237,
+        "periodicity": {
+          "median": 0.9728373683404679,
+          "evaluated_frames": 132,
+          "total_frames": 132
+        }
+      },
+      "rms_matched_counterfactual": {
+        "target_rms": 0.14877244283539512,
+        "encodec_linear_gain": 0.9367399734513955,
+        "encodec_gain_db": -0.5676189350176536,
+        "scaled_encodec": {
+          "samples": 138240,
+          "peak_absolute": 0.7200104360259372,
+          "rms": 0.14877244283539512,
+          "dc_mean": -0.00020392313913251097,
+          "relative_absolute_dc": 0.0013707050529387066,
+          "crest_factor": 4.839676100651056,
+          "crest_factor_db": 13.696325941950295,
+          "absolute_p99_over_rms": 2.749097591487775,
+          "absolute_p999_over_rms": 3.9771867376457646,
+          "samples_outside_full_scale": 0
+        },
+        "scaled_encodec_overrange": 0,
+        "native_vocos_overrange": 0,
+        "overrange_difference_vocos_minus_scaled_encodec": 0
+      },
+      "paired_differences": {
+        "crest_factor_db": 0.27478790439660195,
+        "absolute_p99_over_rms": -0.18947828060398475,
+        "absolute_p999_over_rms": 0.05297594449013898,
+        "relative_absolute_dc": -0.00019217812845139155,
+        "spectral_flatness": -0.002661818558196194,
+        "high_frequency_fraction": -0.0023461195555921563,
+        "band_fractions": {
+          "0-250": 0.0023338713747614592,
+          "250-1000": -0.006521420174466552,
+          "1000-4000": 0.00653366835529734,
+          "4000-8000": -0.0022530515972940934,
+          "8000-12000": -9.306795829806336e-05
+        },
+        "periodicity_median": 0.0110542508933279
+      }
+    },
+    {
+      "id": "phrase-B-41102",
+      "encodec_wav_sha256": "fcc73db71298e7a2dcd44a269dfe9603619f6967d1af2011621430f115836b0b",
+      "vocos_wav_sha256": "d91b83e602d45df6ccf663ae01fd9e818bf13d9dc5d9ad12227c90fdc46a1537",
+      "encodec": {
+        "samples": 99840,
+        "peak_absolute": 0.55562824010849,
+        "rms": 0.10457419106735007,
+        "dc_mean": 9.318953398120263e-05,
+        "relative_absolute_dc": 0.0008911332043791259,
+        "crest_factor": 5.313244448151099,
+        "crest_factor_db": 14.507195941913814,
+        "absolute_p99_over_rms": 2.8613981229728984,
+        "absolute_p999_over_rms": 3.8597077500643797,
+        "samples_outside_full_scale": 0,
+        "band_fractions": {
+          "0-250": 0.0005619025621925928,
+          "250-1000": 0.7626202711158625,
+          "1000-4000": 0.2316921770129075,
+          "4000-8000": 0.0050286610980233995,
+          "8000-12000": 9.698821101407407e-05
+        },
+        "spectral_flatness": 0.004678468789947896,
+        "high_frequency_fraction": 0.005125649309037474,
+        "periodicity": {
+          "median": 0.8727381345178161,
+          "evaluated_frames": 94,
+          "total_frames": 94
+        }
+      },
+      "vocos": {
+        "samples": 99840,
+        "peak_absolute": 0.4576597213745117,
+        "rms": 0.09286553482652575,
+        "dc_mean": 6.360451122650473e-05,
+        "relative_absolute_dc": 0.0006849097606051474,
+        "crest_factor": 4.928197767120246,
+        "crest_factor_db": 13.853762552306147,
+        "absolute_p99_over_rms": 2.8156174515762338,
+        "absolute_p999_over_rms": 3.8077054750942727,
+        "samples_outside_full_scale": 0,
+        "band_fractions": {
+          "0-250": 0.0003487645396673018,
+          "250-1000": 0.8065128748929438,
+          "1000-4000": 0.18681617927914798,
+          "4000-8000": 0.006206747247748916,
+          "8000-12000": 0.00011543404049202394
+        },
+        "spectral_flatness": 0.005137093781045151,
+        "high_frequency_fraction": 0.00632218128824094,
+        "periodicity": {
+          "median": 0.9437816494829806,
+          "evaluated_frames": 94,
+          "total_frames": 94
+        }
+      },
+      "rms_matched_counterfactual": {
+        "target_rms": 0.09286553482652575,
+        "encodec_linear_gain": 0.8880349336550597,
+        "encodec_gain_db": -1.0313989908421248,
+        "scaled_encodec": {
+          "samples": 99840,
+          "peak_absolute": 0.4934172873416205,
+          "rms": 0.09286553482652575,
+          "dc_mean": 8.275556162634317e-05,
+          "relative_absolute_dc": 0.0008911332043791255,
+          "crest_factor": 5.313244448151099,
+          "crest_factor_db": 14.507195941913814,
+          "absolute_p99_over_rms": 2.8613981229728984,
+          "absolute_p999_over_rms": 3.8597077500643797,
+          "samples_outside_full_scale": 0
+        },
+        "scaled_encodec_overrange": 0,
+        "native_vocos_overrange": 0,
+        "overrange_difference_vocos_minus_scaled_encodec": 0
+      },
+      "paired_differences": {
+        "crest_factor_db": -0.6534333896076667,
+        "absolute_p99_over_rms": -0.04578067139666464,
+        "absolute_p999_over_rms": -0.05200227497010701,
+        "relative_absolute_dc": -0.00020622344377397856,
+        "spectral_flatness": 0.00045862499109725497,
+        "high_frequency_fraction": 0.0011965319792034664,
+        "band_fractions": {
+          "0-250": -0.00021313802252529102,
+          "250-1000": 0.04389260377708126,
+          "1000-4000": -0.044875997733759526,
+          "4000-8000": 0.0011780861497255168,
+          "8000-12000": 1.8445829477949872e-05
+        },
+        "periodicity_median": 0.07104351496516448
+      }
+    },
+    {
+      "id": "phrase-A-41101",
+      "encodec_wav_sha256": "fdbcfb24c7fe219d72c1057ef47b438f4014a92872b7578c6097f830ddd45ac4",
+      "vocos_wav_sha256": "d19bf7cb8eb4918e1f276c9e3766a6b20afb5540d6637e453b1248d537fa79fd",
+      "encodec": {
+        "samples": 251840,
+        "peak_absolute": 2.298387050628662,
+        "rms": 0.8758355597546966,
+        "dc_mean": -0.004025932563986068,
+        "relative_absolute_dc": 0.00459667630429809,
+        "crest_factor": 2.6242221214132853,
+        "crest_factor_db": 8.380011842894163,
+        "absolute_p99_over_rms": 1.9282331535464816,
+        "absolute_p999_over_rms": 2.1615840239499726,
+        "samples_outside_full_scale": 79269,
+        "band_fractions": {
+          "0-250": 0.004598333045908758,
+          "250-1000": 0.8650991771641785,
+          "1000-4000": 0.10255088463945214,
+          "4000-8000": 0.022945960892977426,
+          "8000-12000": 0.0048056442574831194
+        },
+        "spectral_flatness": 0.03476020736259352,
+        "high_frequency_fraction": 0.027751605150460545,
+        "periodicity": {
+          "median": 0.9437597699216238,
+          "evaluated_frames": 242,
+          "total_frames": 242
+        }
+      },
+      "vocos": {
+        "samples": 251840,
+        "peak_absolute": 1.5158195495605469,
+        "rms": 0.32112716592512264,
+        "dc_mean": -0.01734286058141324,
+        "relative_absolute_dc": 0.05400620819933086,
+        "crest_factor": 4.720309305485514,
+        "crest_factor_db": 13.479409147530937,
+        "absolute_p99_over_rms": 2.5267936545585656,
+        "absolute_p999_over_rms": 3.2080019944931455,
+        "samples_outside_full_scale": 358,
+        "band_fractions": {
+          "0-250": 0.011125620034675831,
+          "250-1000": 0.5222865136193691,
+          "1000-4000": 0.3709310146695543,
+          "4000-8000": 0.0863210785086612,
+          "8000-12000": 0.00933577316773961
+        },
+        "spectral_flatness": 0.14920936288304362,
+        "high_frequency_fraction": 0.09565685167640081,
+        "periodicity": {
+          "median": 0.5258573780749481,
+          "evaluated_frames": 242,
+          "total_frames": 242
+        }
+      },
+      "rms_matched_counterfactual": {
+        "target_rms": 0.32112716592512264,
+        "encodec_linear_gain": 0.3666523496888659,
+        "encodec_gain_db": -8.714910549729675,
+        "scaled_encodec": {
+          "samples": 251840,
+          "peak_absolute": 0.8427090126074613,
+          "rms": 0.3211271659251226,
+          "dc_mean": -0.0014761176342744124,
+          "relative_absolute_dc": 0.004596676304298091,
+          "crest_factor": 2.6242221214132857,
+          "crest_factor_db": 8.380011842894165,
+          "absolute_p99_over_rms": 1.928233153546482,
+          "absolute_p999_over_rms": 2.1615840239499735,
+          "samples_outside_full_scale": 0
+        },
+        "scaled_encodec_overrange": 0,
+        "native_vocos_overrange": 358,
+        "overrange_difference_vocos_minus_scaled_encodec": 358
+      },
+      "paired_differences": {
+        "crest_factor_db": 5.099397304636774,
+        "absolute_p99_over_rms": 0.598560501012084,
+        "absolute_p999_over_rms": 1.0464179705431729,
+        "relative_absolute_dc": 0.04940953189503277,
+        "spectral_flatness": 0.1144491555204501,
+        "high_frequency_fraction": 0.06790524652594027,
+        "band_fractions": {
+          "0-250": 0.006527286988767073,
+          "250-1000": -0.34281266354480944,
+          "1000-4000": 0.2683801300301022,
+          "4000-8000": 0.06337511761568378,
+          "8000-12000": 0.004530128910256491
+        },
+        "periodicity_median": -0.41790239184667566
+      }
+    },
+    {
+      "id": "phrase-A-41103",
+      "encodec_wav_sha256": "11e90e31b923df073129f3ee5054072d2649b4a40f5980708a1e6b18bdeabbc7",
+      "vocos_wav_sha256": "cbcdfba2ba177d22eb27b098e8ae3c7be462f526272535de1681dd548030eb3c",
+      "encodec": {
+        "samples": 358720,
+        "peak_absolute": 0.6787471771240234,
+        "rms": 0.17726406943970655,
+        "dc_mean": 0.0009177026122093864,
+        "relative_absolute_dc": 0.0051770368079106285,
+        "crest_factor": 3.829017235525489,
+        "crest_factor_db": 11.661746424769191,
+        "absolute_p99_over_rms": 2.3700641983008084,
+        "absolute_p999_over_rms": 2.8833252601873016,
+        "samples_outside_full_scale": 0,
+        "band_fractions": {
+          "0-250": 0.0002819628472605248,
+          "250-1000": 0.7754045437030446,
+          "1000-4000": 0.1535148084426063,
+          "4000-8000": 0.06687083209616511,
+          "8000-12000": 0.003927852910923283
+        },
+        "spectral_flatness": 0.02506821744663144,
+        "high_frequency_fraction": 0.07079868500708839,
+        "periodicity": {
+          "median": 0.8723814549062191,
+          "evaluated_frames": 347,
+          "total_frames": 347
+        }
+      },
+      "vocos": {
+        "samples": 358720,
+        "peak_absolute": 0.5654026865959167,
+        "rms": 0.16275881905258124,
+        "dc_mean": 0.00012087317452895781,
+        "relative_absolute_dc": 0.0007426520739862842,
+        "crest_factor": 3.473868205035676,
+        "crest_factor_db": 10.816266754809352,
+        "absolute_p99_over_rms": 2.213472018615961,
+        "absolute_p999_over_rms": 2.609141612611295,
+        "samples_outside_full_scale": 0,
+        "band_fractions": {
+          "0-250": 0.00031741139726540273,
+          "250-1000": 0.7447124905611303,
+          "1000-4000": 0.1805088357345327,
+          "4000-8000": 0.07211983453107233,
+          "8000-12000": 0.00234142777599914
+        },
+        "spectral_flatness": 0.010751248797605325,
+        "high_frequency_fraction": 0.07446126230707148,
+        "periodicity": {
+          "median": 0.9663438820197996,
+          "evaluated_frames": 347,
+          "total_frames": 347
+        }
+      },
+      "rms_matched_counterfactual": {
+        "target_rms": 0.16275881905258124,
+        "encodec_linear_gain": 0.9181715142105602,
+        "encodec_gain_db": -0.7415237023881917,
+        "scaled_encodec": {
+          "samples": 358720,
+          "peak_absolute": 0.6232063233861079,
+          "rms": 0.16275881905258127,
+          "dc_mean": 0.0008426083970472789,
+          "relative_absolute_dc": 0.005177036807910628,
+          "crest_factor": 3.8290172355254883,
+          "crest_factor_db": 11.661746424769191,
+          "absolute_p99_over_rms": 2.370064198300808,
+          "absolute_p999_over_rms": 2.883325260187301,
+          "samples_outside_full_scale": 0
+        },
+        "scaled_encodec_overrange": 0,
+        "native_vocos_overrange": 0,
+        "overrange_difference_vocos_minus_scaled_encodec": 0
+      },
+      "paired_differences": {
+        "crest_factor_db": -0.8454796699598397,
+        "absolute_p99_over_rms": -0.1565921796848473,
+        "absolute_p999_over_rms": -0.27418364757600644,
+        "relative_absolute_dc": -0.0044343847339243445,
+        "spectral_flatness": -0.014316968649026115,
+        "high_frequency_fraction": 0.003662577299983094,
+        "band_fractions": {
+          "0-250": 3.544855000487795e-05,
+          "250-1000": -0.030692053141914255,
+          "1000-4000": 0.026994027291926403,
+          "4000-8000": 0.005249002434907224,
+          "8000-12000": -0.0015864251349241429
+        },
+        "periodicity_median": 0.0939624271135805
+      }
+    },
+    {
+      "id": "phrase-B-41101",
+      "encodec_wav_sha256": "e56ade2b9e5bc90dc72f4af278028b97ed2035b4fdb06da78c67d89c5e60c3dd",
+      "vocos_wav_sha256": "ffc0883a4b0b1b10b3cdaf1890ad003bcb1dbdc1b8604ae906cb42a023d3b932",
+      "encodec": {
+        "samples": 112000,
+        "peak_absolute": 2.061924457550049,
+        "rms": 0.3408877036222889,
+        "dc_mean": 7.475113083819452e-05,
+        "relative_absolute_dc": 0.00021928374078585252,
+        "crest_factor": 6.04869121308848,
+        "crest_factor_db": 15.633228285039632,
+        "absolute_p99_over_rms": 3.1256196911101726,
+        "absolute_p999_over_rms": 3.781323980763838,
+        "samples_outside_full_scale": 2109,
+        "band_fractions": {
+          "0-250": 0.48529561117310605,
+          "250-1000": 0.2685594219983959,
+          "1000-4000": 0.17098526682201626,
+          "4000-8000": 0.05369237350216906,
+          "8000-12000": 0.021467326504312687
+        },
+        "spectral_flatness": 0.15803134987947182,
+        "high_frequency_fraction": 0.07515970000648174,
+        "periodicity": {
+          "median": 0.9376236857336755,
+          "evaluated_frames": 106,
+          "total_frames": 106
+        }
+      },
+      "vocos": {
+        "samples": 112000,
+        "peak_absolute": 1.7745031118392944,
+        "rms": 0.20882545600050167,
+        "dc_mean": 0.0038516167328528366,
+        "relative_absolute_dc": 0.01844419165469742,
+        "crest_factor": 8.497542137942375,
+        "crest_factor_db": 18.58586653713602,
+        "absolute_p99_over_rms": 2.7237190060278738,
+        "absolute_p999_over_rms": 4.569123706172012,
+        "samples_outside_full_scale": 91,
+        "band_fractions": {
+          "0-250": 0.209142730966797,
+          "250-1000": 0.41588401615378484,
+          "1000-4000": 0.19787516967527805,
+          "4000-8000": 0.11987800300058364,
+          "8000-12000": 0.05722008020355657
+        },
+        "spectral_flatness": 0.2629571861883529,
+        "high_frequency_fraction": 0.17709808320414022,
+        "periodicity": {
+          "median": 0.8625101806332639,
+          "evaluated_frames": 106,
+          "total_frames": 106
+        }
+      },
+      "rms_matched_counterfactual": {
+        "target_rms": 0.20882545600050167,
+        "encodec_linear_gain": 0.6125931026009812,
+        "encodec_gain_db": -4.256557947493819,
+        "scaled_encodec": {
+          "samples": 112000,
+          "peak_absolute": 1.2631207007794296,
+          "rms": 0.2088254560005017,
+          "dc_mean": 4.579202716310158e-05,
+          "relative_absolute_dc": 0.00021928374078585306,
+          "crest_factor": 6.04869121308848,
+          "crest_factor_db": 15.633228285039632,
+          "absolute_p99_over_rms": 3.125619691110172,
+          "absolute_p999_over_rms": 3.7813239807638386,
+          "samples_outside_full_scale": 13
+        },
+        "scaled_encodec_overrange": 13,
+        "native_vocos_overrange": 91,
+        "overrange_difference_vocos_minus_scaled_encodec": 78
+      },
+      "paired_differences": {
+        "crest_factor_db": 2.9526382520963885,
+        "absolute_p99_over_rms": -0.4019006850822988,
+        "absolute_p999_over_rms": 0.7877997254081737,
+        "relative_absolute_dc": 0.018224907913911566,
+        "spectral_flatness": 0.10492583630888108,
+        "high_frequency_fraction": 0.10193838319765848,
+        "band_fractions": {
+          "0-250": -0.276152880206309,
+          "250-1000": 0.14732459415538895,
+          "1000-4000": 0.026889902853261788,
+          "4000-8000": 0.06618562949841458,
+          "8000-12000": 0.03575275369924388
+        },
+        "periodicity_median": -0.07511350510041159
+      }
+    },
+    {
+      "id": "phrase-A-41102",
+      "encodec_wav_sha256": "c3c8948a8053b163033836fb1acb6790d676effacfe602899a7ea9b44f0dfa2f",
+      "vocos_wav_sha256": "651451be30495624dc8e8004c9ce6ae19ae66f139dda48e18113a9d99da7c06d",
+      "encodec": {
+        "samples": 89920,
+        "peak_absolute": 0.10313161462545395,
+        "rms": 0.018300113353087975,
+        "dc_mean": 3.7210202672989995e-05,
+        "relative_absolute_dc": 0.00203333181358197,
+        "crest_factor": 5.635572448957069,
+        "crest_factor_db": 15.018760745871788,
+        "absolute_p99_over_rms": 3.4162913818843266,
+        "absolute_p999_over_rms": 4.461444256659981,
+        "samples_outside_full_scale": 0,
+        "band_fractions": {
+          "0-250": 0.03461570175553907,
+          "250-1000": 0.8942506927809243,
+          "1000-4000": 0.07084199131595459,
+          "4000-8000": 0.00025728371908958326,
+          "8000-12000": 3.433042849235061e-05
+        },
+        "spectral_flatness": 0.0015366116264586712,
+        "high_frequency_fraction": 0.00029161414758193386,
+        "periodicity": {
+          "median": 0.8532423429600335,
+          "evaluated_frames": 84,
+          "total_frames": 84
+        }
+      },
+      "vocos": {
+        "samples": 89920,
+        "peak_absolute": 0.10068057477474213,
+        "rms": 0.018696952422277435,
+        "dc_mean": 3.476233175938205e-05,
+        "relative_absolute_dc": 0.0018592512284495467,
+        "crest_factor": 5.384865538555959,
+        "crest_factor_db": 14.623497266543522,
+        "absolute_p99_over_rms": 3.4681399972880604,
+        "absolute_p999_over_rms": 4.563505387197729,
+        "samples_outside_full_scale": 0,
+        "band_fractions": {
+          "0-250": 0.030284526812239976,
+          "250-1000": 0.9070358403504529,
+          "1000-4000": 0.06236025495272929,
+          "4000-8000": 0.0002786931848448017,
+          "8000-12000": 4.0684699732959596e-05
+        },
+        "spectral_flatness": 0.002058064211753884,
+        "high_frequency_fraction": 0.0003193778845777613,
+        "periodicity": {
+          "median": 0.8645578535384573,
+          "evaluated_frames": 84,
+          "total_frames": 84
+        }
+      },
+      "rms_matched_counterfactual": {
+        "target_rms": 0.018696952422277435,
+        "encodec_linear_gain": 1.0216850607169872,
+        "encodec_gain_db": 0.18634086173575104,
+        "scaled_encodec": {
+          "samples": 89920,
+          "peak_absolute": 0.10536802995044783,
+          "rms": 0.018696952422277435,
+          "dc_mean": 3.801710817724519e-05,
+          "relative_absolute_dc": 0.0020333318135819702,
+          "crest_factor": 5.635572448957069,
+          "crest_factor_db": 15.018760745871788,
+          "absolute_p99_over_rms": 3.4162913818843266,
+          "absolute_p999_over_rms": 4.461444256659981,
+          "samples_outside_full_scale": 0
+        },
+        "scaled_encodec_overrange": 0,
+        "native_vocos_overrange": 0,
+        "overrange_difference_vocos_minus_scaled_encodec": 0
+      },
+      "paired_differences": {
+        "crest_factor_db": -0.3952634793282659,
+        "absolute_p99_over_rms": 0.051848615403733866,
+        "absolute_p999_over_rms": 0.10206113053774857,
+        "relative_absolute_dc": -0.00017408058513242305,
+        "spectral_flatness": 0.0005214525852952128,
+        "high_frequency_fraction": 2.7763736995827415e-05,
+        "band_fractions": {
+          "0-250": -0.004331174943299092,
+          "250-1000": 0.012785147569528643,
+          "1000-4000": -0.0084817363632253,
+          "4000-8000": 2.140946575521842e-05,
+          "8000-12000": 6.354271240608987e-06
+        },
+        "periodicity_median": 0.011315510578423726
+      }
+    }
+  ],
+  "serialization_qualification": {
+    "numpy_scalar_round_trip": true,
+    "unsupported_type_rejected": true,
+    "nonfinite_value_rejected": true
+  },
+  "synthetic_qualification": {
+    "checks": {
+      "known_sine_peak": true,
+      "known_sine_rms": true,
+      "known_crest_factor": true,
+      "low_frequency_band": true,
+      "high_frequency_band": true,
+      "band_energy_accounting": true,
+      "crest_scale_invariance": true,
+      "relative_dc_scale_invariance": true,
+      "spectral_scale_invariance": true,
+      "flatness_scale_invariance": true,
+      "periodicity_scale_invariance": true,
+      "sine_periodicity": true,
+      "noise_vs_sine_periodicity": true,
+      "noise_vs_sine_flatness": true,
+      "zero_signal_handling": true
+    },
+    "passed": true,
+    "synthetic_metrics": {
+      "sine": {
+        "samples": 48000,
+        "peak_absolute": 0.5,
+        "rms": 0.3535533905932737,
+        "dc_mean": -6.217248937900877e-18,
+        "relative_absolute_dc": 1.7585035537258286e-17,
+        "crest_factor": 1.4142135623730954,
+        "crest_factor_db": 3.0102999566398134,
+        "absolute_p99_over_rms": 1.4142135623730954,
+        "absolute_p999_over_rms": 1.4142135623730954,
+        "samples_outside_full_scale": 0,
+        "band_fractions": {
+          "0-250": 0.999999655596694,
+          "250-1000": 3.4440286528916715e-07,
+          "1000-4000": 4.4025246960509193e-13,
+          "4000-8000": 2.4554799283172975e-16,
+          "8000-12000": 3.8959232034649735e-18
+        },
+        "spectral_flatness": 9.456671292833745e-10,
+        "high_frequency_fraction": 2.494439160351947e-16,
+        "periodicity": {
+          "median": 1.0,
+          "evaluated_frames": 43,
+          "total_frames": 43
+        }
+      },
+      "high_frequency_sine": {
+        "samples": 48000,
+        "peak_absolute": 0.5,
+        "rms": 0.3535533905932738,
+        "dc_mean": -4.506765331295052e-16,
+        "relative_absolute_dc": 1.2747057307900674e-15,
+        "crest_factor": 1.414213562373095,
+        "crest_factor_db": 3.0102999566398116,
+        "absolute_p99_over_rms": 1.414213562373095,
+        "absolute_p999_over_rms": 1.414213562373095,
+        "samples_outside_full_scale": 0,
+        "band_fractions": {
+          "0-250": 6.660194279619951e-26,
+          "250-1000": 9.537541813140145e-25,
+          "1000-4000": 1.3647481273671474e-24,
+          "4000-8000": 1.0,
+          "8000-12000": 2.38513814562082e-24
+        },
+        "spectral_flatness": 6.771100942532085e-10,
+        "high_frequency_fraction": 1.0,
+        "periodicity": {
+          "median": 1.0,
+          "evaluated_frames": 43,
+          "total_frames": 43
+        }
+      },
+      "noise": {
+        "samples": 48000,
+        "peak_absolute": 0.41658533580283796,
+        "rms": 0.10020612077650026,
+        "dc_mean": -0.0002648243166449256,
+        "relative_absolute_dc": 0.0026427958151936624,
+        "crest_factor": 4.157284331283415,
+        "crest_factor_db": 12.3761945689532,
+        "absolute_p99_over_rms": 2.580410344399843,
+        "absolute_p999_over_rms": 3.265686676453417,
+        "samples_outside_full_scale": 0,
+        "band_fractions": {
+          "0-250": 0.019226061120088282,
+          "250-1000": 0.05886381252400999,
+          "1000-4000": 0.2486517029396463,
+          "4000-8000": 0.3335060380089593,
+          "8000-12000": 0.33975238540729613
+        },
+        "spectral_flatness": 0.9879748832812002,
+        "high_frequency_fraction": 0.6732584234162554,
+        "periodicity": {
+          "median": 0.0480545092055236,
+          "evaluated_frames": 43,
+          "total_frames": 43
+        }
+      },
+      "zero": {
+        "samples": 48000,
+        "peak_absolute": 0.0,
+        "rms": 0.0,
+        "dc_mean": 0.0,
+        "relative_absolute_dc": null,
+        "crest_factor": null,
+        "crest_factor_db": null,
+        "absolute_p99_over_rms": null,
+        "absolute_p999_over_rms": null,
+        "samples_outside_full_scale": 0,
+        "band_fractions": null,
+        "spectral_flatness": null,
+        "high_frequency_fraction": null,
+        "periodicity": {
+          "median": null,
+          "evaluated_frames": 0,
+          "total_frames": 43
+        }
+      }
+    }
+  },
+  "summary": {
+    "matched_pairs": 6,
+    "native_waveforms_verified": 12,
+    "synthetic_checks_passed": 15,
+    "native_encodec_overrange": 81378,
+    "rms_matched_encodec_overrange": 13,
+    "native_vocos_overrange": 449,
+    "overrange_reduction_after_rms_matching": -33.53846153846154,
+    "paired_metrics": {
+      "crest_factor_db": {
+        "evaluated_pairs": 6,
+        "median_vocos_minus_encodec": -0.06023778746583197,
+        "vocos_lower": 3,
+        "equal": 0,
+        "vocos_higher": 3
+      },
+      "absolute_p99_over_rms": {
+        "evaluated_pairs": 6,
+        "median_vocos_minus_encodec": -0.10118642554075596,
+        "vocos_lower": 4,
+        "equal": 0,
+        "vocos_higher": 2
+      },
+      "absolute_p999_over_rms": {
+        "evaluated_pairs": 6,
+        "median_vocos_minus_encodec": 0.07751853751394377,
+        "vocos_lower": 2,
+        "equal": 0,
+        "vocos_higher": 4
+      },
+      "relative_absolute_dc": {
+        "evaluated_pairs": 6,
+        "median_vocos_minus_encodec": -0.0001831293567919073,
+        "vocos_lower": 4,
+        "equal": 0,
+        "vocos_higher": 2
+      },
+      "spectral_flatness": {
+        "evaluated_pairs": 6,
+        "median_vocos_minus_encodec": 0.0004900387881962339,
+        "vocos_lower": 2,
+        "equal": 0,
+        "vocos_higher": 4
+      },
+      "high_frequency_fraction": {
+        "evaluated_pairs": 6,
+        "median_vocos_minus_encodec": 0.0024295546395932802,
+        "vocos_lower": 1,
+        "equal": 0,
+        "vocos_higher": 5
+      },
+      "periodicity_median": {
+        "evaluated_pairs": 6,
+        "median_vocos_minus_encodec": 0.011184880735875813,
+        "vocos_lower": 2,
+        "equal": 0,
+        "vocos_higher": 4
+      }
+    }
+  },
+  "original_inputs_unchanged": true,
+  "elapsed_seconds": 0.7386798920342699,
+  "limitations": "Descriptive acoustic diagnostics only. RMS matching is a scalar-gain counterfactual, not perceptual loudness matching. Spectral flatness and periodicity are not validated metallic-distortion measures. No perceptual superiority, singing quality or absolute fidelity conclusion."
+}
