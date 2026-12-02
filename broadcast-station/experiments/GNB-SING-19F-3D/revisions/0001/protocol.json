@@ -1,0 +1,27 @@
+{
+  "experiment": "GNB-SING-19F-3D",
+  "revision": 1,
+  "owner_authorization": "Owner explicitly authorized the bounded private-checkpoint synthetic inference and requested scripts plus a terminal command for owner execution on 2026-12-02.",
+  "scope": "Strictly load three private 3B NPZ state dictionaries into pinned source-compatible Baseline, MTL and BDR architectures; CPU only, B=1 synthetic zero input, 128 mel bins, 24 time frames. No recordings, GPU, audio processing, downloads, package installation, training or deployment.",
+  "controls": "Verify exact 3B archive SHA-256s, pinned model.py hash, installed torch/torchaudio versions, strict state loading, finite output and shape; preserve failures. Isolate unavailable G2P import with raising stub.",
+  "expected_shapes": {
+    "baseline": [
+      1,
+      8,
+      41
+    ],
+    "mtl": [
+      1,
+      8,
+      41,
+      47
+    ],
+    "bdr": [
+      1,
+      8,
+      1
+    ]
+  },
+  "rights": "Private noncommercial research only. Pinned source MIT; DALI training set restricted to noncommercial research/education. Checkpoint deployment and redistribution rights remain unqualified; no weights published.",
+  "attribution": "Huang, Benetos and Ewert (2022), Improving Lyrics Alignment through Joint Pitch Detection, https://arxiv.org/abs/2202.01646 ; pinned source https://github.com/jhuang448/LyricsAlignment-MTL/tree/dde51396875c65fd4fd4cc8f0c523fffec1002be . AI assistance: ChatGPT."
+}

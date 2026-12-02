@@ -1,0 +1,61 @@
+{
+  "experiment": "GNB-SING-19F-3D",
+  "complete": true,
+  "scope": "CPU synthetic forward with exact private extracted checkpoints",
+  "source_sha256": "592dc532a3e26bad9aa3bec699b78dd0da54072f185478a16b496ecf85352e79",
+  "cases": [
+    {
+      "model": "baseline",
+      "output_shape": [
+        1,
+        8,
+        41
+      ],
+      "parameter_count": 4771497,
+      "finite": true,
+      "elapsed_seconds": 0.007539874990470707,
+      "checkpoint_npz_sha256": "11e7703742c8087c7b89892027661f3469c0d260a3b89df1147748f87347933d",
+      "output_min": -13.616450309753418,
+      "output_max": 9.12027359008789
+    },
+    {
+      "model": "mtl",
+      "output_shape": [
+        1,
+        8,
+        41,
+        47
+      ],
+      "parameter_count": 5739015,
+      "finite": true,
+      "elapsed_seconds": 0.009654587018303573,
+      "checkpoint_npz_sha256": "0294e60369ed9ebae22e3041c2261f6a3cedad03c556bf9dd2abf7d081718a69",
+      "output_min": -1.539259910583496,
+      "output_max": 0.2605828642845154
+    },
+    {
+      "model": "bdr",
+      "output_shape": [
+        1,
+        8,
+        1
+      ],
+      "parameter_count": 152033,
+      "finite": true,
+      "elapsed_seconds": 0.0034682489931583405,
+      "checkpoint_npz_sha256": "7d0a321a8283c49e98d5e41b3fc7192ef7de68a6c1cb67ffe144a768605d4f0e",
+      "output_min": 0.003803119296208024,
+      "output_max": 0.04555102065205574
+    }
+  ],
+  "strict_state_load": true,
+  "GPU_used": false,
+  "audio_read": false,
+  "recording_inference": false,
+  "private_weights_published": false,
+  "limitations": [
+    "Tiny synthetic CPU forward does not establish singing alignment, native timing, full dependency path, operational deployment rights, independent validation or production readiness.",
+    "Pinned source utils import was isolated from its G2P initializer."
+  ],
+  "ai_assistance": "ChatGPT"
+}
