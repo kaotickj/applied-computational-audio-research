@@ -1,0 +1,391 @@
+{
+  "experiment": "GNB-SING-19F-2C-6B",
+  "complete": true,
+  "diagnostic_only": true,
+  "new_inference": false,
+  "new_predictions": false,
+  "private_details_sha256": "31b1fb810128e7cf17720eeba57df7d382b3ae9efcad7d97734113e1eafb44ab",
+  "summary": {
+    "severe_sustained": {
+      "occurrences": 12,
+      "endpoints": {
+        "entry/sofa": {
+          "coverage": {
+            "overlap": 4,
+            "usable": 5,
+            "near_other_boundary": 3
+          },
+          "paired": {
+            "maximum_score_true_higher": 3,
+            "nearest_score_true_higher": 5,
+            "mean_score_true_higher": 4,
+            "peak_count_predicted_higher": 3,
+            "maximum_score_predicted_higher": 2,
+            "peak_count_tie": 1,
+            "mean_score_predicted_higher": 1,
+            "peak_count_true_higher": 1
+          }
+        },
+        "entry/falcon": {
+          "coverage": {
+            "overlap": 4,
+            "usable": 5,
+            "near_other_boundary": 3
+          },
+          "paired": {
+            "maximum_score_true_higher": 2,
+            "nearest_score_true_higher": 2,
+            "mean_score_true_higher": 2,
+            "peak_count_true_higher": 1,
+            "maximum_score_predicted_higher": 3,
+            "nearest_score_predicted_higher": 3,
+            "mean_score_predicted_higher": 3,
+            "peak_count_tie": 2,
+            "peak_count_predicted_higher": 2
+          }
+        },
+        "exit/sofa": {
+          "coverage": {
+            "usable": 6,
+            "overlap": 5,
+            "near_other_boundary": 1
+          },
+          "paired": {
+            "maximum_score_true_higher": 3,
+            "nearest_score_true_higher": 5,
+            "mean_score_true_higher": 4,
+            "peak_count_tie": 2,
+            "peak_count_predicted_higher": 4,
+            "maximum_score_predicted_higher": 3,
+            "mean_score_predicted_higher": 2,
+            "nearest_score_tie": 1
+          }
+        },
+        "exit/falcon": {
+          "coverage": {
+            "usable": 6,
+            "overlap": 5,
+            "near_other_boundary": 1
+          },
+          "paired": {
+            "maximum_score_predicted_higher": 4,
+            "nearest_score_predicted_higher": 3,
+            "mean_score_predicted_higher": 4,
+            "peak_count_tie": 4,
+            "peak_count_true_higher": 1,
+            "nearest_score_true_higher": 3,
+            "maximum_score_true_higher": 2,
+            "mean_score_true_higher": 2,
+            "peak_count_predicted_higher": 1
+          }
+        }
+      },
+      "spill_categories": {
+        "eligible_other": 423,
+        "annotated_silence": 35
+      },
+      "spill_support": {
+        "eligible_other_target_falcon_top1": 98,
+        "eligible_other_actual_falcon_top1": 186,
+        "annotated_silence_target_falcon_top1": 14
+      }
+    },
+    "nonsevere_failed_sustained": {
+      "occurrences": 16,
+      "endpoints": {
+        "entry/sofa": {
+          "coverage": {
+            "overlap": 14,
+            "usable": 1,
+            "near_other_boundary": 1
+          },
+          "paired": {
+            "maximum_score_predicted_higher": 1,
+            "nearest_score_predicted_higher": 1,
+            "mean_score_predicted_higher": 1,
+            "peak_count_predicted_higher": 1
+          }
+        },
+        "entry/falcon": {
+          "coverage": {
+            "overlap": 14,
+            "usable": 1,
+            "near_other_boundary": 1
+          },
+          "paired": {
+            "maximum_score_predicted_higher": 1,
+            "nearest_score_predicted_higher": 1,
+            "mean_score_predicted_higher": 1,
+            "peak_count_true_higher": 1
+          }
+        },
+        "exit/sofa": {
+          "coverage": {
+            "usable": 10,
+            "near_other_boundary": 4,
+            "overlap": 2
+          },
+          "paired": {
+            "maximum_score_true_higher": 6,
+            "nearest_score_true_higher": 8,
+            "mean_score_true_higher": 6,
+            "peak_count_tie": 5,
+            "peak_count_true_higher": 3,
+            "peak_count_predicted_higher": 2,
+            "nearest_score_predicted_higher": 2,
+            "maximum_score_predicted_higher": 4,
+            "mean_score_predicted_higher": 4
+          }
+        },
+        "exit/falcon": {
+          "coverage": {
+            "usable": 10,
+            "near_other_boundary": 4,
+            "overlap": 2
+          },
+          "paired": {
+            "maximum_score_predicted_higher": 6,
+            "nearest_score_predicted_higher": 3,
+            "mean_score_predicted_higher": 5,
+            "peak_count_tie": 6,
+            "maximum_score_true_higher": 4,
+            "nearest_score_true_higher": 7,
+            "mean_score_true_higher": 5,
+            "peak_count_predicted_higher": 2,
+            "peak_count_true_higher": 2
+          }
+        }
+      },
+      "spill_categories": {
+        "eligible_other": 76,
+        "annotated_silence": 19
+      },
+      "spill_support": {
+        "eligible_other_target_falcon_top1": 10,
+        "eligible_other_actual_falcon_top1": 3
+      }
+    },
+    "successful_sustained": {
+      "occurrences": 59,
+      "endpoints": {
+        "entry/sofa": {
+          "coverage": {
+            "overlap": 59
+          },
+          "paired": {}
+        },
+        "entry/falcon": {
+          "coverage": {
+            "overlap": 59
+          },
+          "paired": {}
+        },
+        "exit/sofa": {
+          "coverage": {
+            "overlap": 59
+          },
+          "paired": {}
+        },
+        "exit/falcon": {
+          "coverage": {
+            "overlap": 59
+          },
+          "paired": {}
+        }
+      },
+      "spill_categories": {
+        "annotated_silence": 17,
+        "eligible_other": 35
+      },
+      "spill_support": {
+        "annotated_silence_target_falcon_top1": 2,
+        "eligible_other_actual_falcon_top1": 2,
+        "eligible_other_target_falcon_top1": 5
+      }
+    },
+    "adjacent_controls": {
+      "occurrences": 170,
+      "endpoints": {
+        "entry/sofa": {
+          "coverage": {
+            "overlap": 144,
+            "usable": 19,
+            "near_other_boundary": 7
+          },
+          "paired": {
+            "maximum_score_true_higher": 13,
+            "nearest_score_true_higher": 13,
+            "mean_score_true_higher": 14,
+            "peak_count_tie": 5,
+            "peak_count_true_higher": 6,
+            "peak_count_predicted_higher": 8,
+            "nearest_score_predicted_higher": 5,
+            "maximum_score_predicted_higher": 6,
+            "nearest_score_tie": 1,
+            "mean_score_predicted_higher": 5
+          }
+        },
+        "entry/falcon": {
+          "coverage": {
+            "overlap": 144,
+            "usable": 19,
+            "near_other_boundary": 7
+          },
+          "paired": {
+            "maximum_score_predicted_higher": 8,
+            "nearest_score_predicted_higher": 6,
+            "mean_score_predicted_higher": 8,
+            "peak_count_tie": 11,
+            "maximum_score_true_higher": 11,
+            "nearest_score_true_higher": 13,
+            "mean_score_true_higher": 11,
+            "peak_count_predicted_higher": 4,
+            "peak_count_true_higher": 4
+          }
+        },
+        "exit/sofa": {
+          "coverage": {
+            "overlap": 148,
+            "usable": 11,
+            "near_other_boundary": 11
+          },
+          "paired": {
+            "maximum_score_true_higher": 8,
+            "nearest_score_true_higher": 10,
+            "mean_score_true_higher": 10,
+            "peak_count_predicted_higher": 9,
+            "peak_count_true_higher": 1,
+            "maximum_score_predicted_higher": 3,
+            "peak_count_tie": 1,
+            "nearest_score_predicted_higher": 1,
+            "mean_score_predicted_higher": 1
+          }
+        },
+        "exit/falcon": {
+          "coverage": {
+            "overlap": 148,
+            "usable": 11,
+            "near_other_boundary": 11
+          },
+          "paired": {
+            "maximum_score_true_higher": 8,
+            "nearest_score_true_higher": 5,
+            "mean_score_true_higher": 7,
+            "peak_count_tie": 4,
+            "nearest_score_predicted_higher": 6,
+            "mean_score_predicted_higher": 4,
+            "peak_count_predicted_higher": 5,
+            "maximum_score_predicted_higher": 3,
+            "peak_count_true_higher": 2
+          }
+        }
+      },
+      "spill_categories": {
+        "eligible_other": 524,
+        "annotated_silence": 164
+      },
+      "spill_support": {
+        "eligible_other_actual_falcon_top1": 79,
+        "eligible_other_target_falcon_top1": 69,
+        "annotated_silence_target_falcon_top1": 30
+      }
+    },
+    "all_eligible": {
+      "occurrences": 1846,
+      "endpoints": {
+        "entry/sofa": {
+          "coverage": {
+            "overlap": 1726,
+            "usable": 64,
+            "near_other_boundary": 56
+          },
+          "paired": {
+            "maximum_score_true_higher": 32,
+            "nearest_score_true_higher": 37,
+            "mean_score_true_higher": 37,
+            "peak_count_tie": 10,
+            "peak_count_true_higher": 24,
+            "peak_count_predicted_higher": 30,
+            "maximum_score_predicted_higher": 32,
+            "nearest_score_predicted_higher": 22,
+            "mean_score_predicted_higher": 27,
+            "nearest_score_tie": 5
+          }
+        },
+        "entry/falcon": {
+          "coverage": {
+            "overlap": 1726,
+            "usable": 64,
+            "near_other_boundary": 56
+          },
+          "paired": {
+            "maximum_score_predicted_higher": 30,
+            "nearest_score_predicted_higher": 31,
+            "mean_score_predicted_higher": 28,
+            "peak_count_tie": 25,
+            "maximum_score_true_higher": 34,
+            "nearest_score_true_higher": 33,
+            "mean_score_true_higher": 36,
+            "peak_count_predicted_higher": 22,
+            "peak_count_true_higher": 17
+          }
+        },
+        "exit/sofa": {
+          "coverage": {
+            "overlap": 1720,
+            "usable": 76,
+            "near_other_boundary": 50
+          },
+          "paired": {
+            "maximum_score_true_higher": 35,
+            "nearest_score_true_higher": 49,
+            "mean_score_true_higher": 47,
+            "peak_count_tie": 11,
+            "maximum_score_predicted_higher": 41,
+            "nearest_score_predicted_higher": 22,
+            "mean_score_predicted_higher": 29,
+            "peak_count_predicted_higher": 36,
+            "peak_count_true_higher": 29,
+            "nearest_score_tie": 5
+          }
+        },
+        "exit/falcon": {
+          "coverage": {
+            "overlap": 1720,
+            "usable": 76,
+            "near_other_boundary": 50
+          },
+          "paired": {
+            "maximum_score_predicted_higher": 42,
+            "nearest_score_predicted_higher": 41,
+            "mean_score_predicted_higher": 39,
+            "peak_count_tie": 31,
+            "maximum_score_true_higher": 34,
+            "nearest_score_true_higher": 35,
+            "mean_score_true_higher": 37,
+            "peak_count_predicted_higher": 24,
+            "peak_count_true_higher": 21
+          }
+        }
+      },
+      "spill_categories": {
+        "annotated_silence": 497,
+        "eligible_other": 3073,
+        "masked": 5,
+        "unknown": 2
+      },
+      "spill_support": {
+        "eligible_other_target_falcon_top1": 434,
+        "eligible_other_actual_falcon_top1": 755,
+        "annotated_silence_target_falcon_top1": 88
+      }
+    }
+  },
+  "limitations": [
+    "Exposed reference-informed timing diagnostic; no reference-free selector or timing improvement established.",
+    "Endpoint windows overlap and nearby boundaries are excluded from paired comparison.",
+    "Unknown spill truth is not negative evidence.",
+    "Correlated frames and windows are descriptive, not independent samples."
+  ],
+  "ai_assistance": "ChatGPT"
+}

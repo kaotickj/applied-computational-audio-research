@@ -1,0 +1,12 @@
+{
+  "experiment": "GNB-SING-19F-2C-6B",
+  "revision": 1,
+  "hypothesis": "Fixed native transition evidence may be stronger at true than erroneous predicted endpoints for frozen severe sustained failures; extension truth and successful controls may disqualify a reference-free selector.",
+  "inputs": "Frozen 2C-5 features/scored occurrences, 19F-1 hard paths, 17D references; all checked by SHA-256 in runner.",
+  "analysis": "Within-model true versus predicted endpoint windows, fixed \u00b150 ms; overlapping and other-boundary windows excluded from paired comparisons. Spill truth classified eligible label, annotated silence, masked, overlap conflict or unknown. Five frozen cohorts including 170 adjacent controls.",
+  "no_new_audio_or_inference": true,
+  "no_tuning_or_prediction_change": true,
+  "recognition_target": "Separate prospective >=98% 1-WER and zero insertions/unsupported hallucinations.",
+  "rights": "Research-only NUS cached evidence, no restricted primary data in public package.",
+  "attribution": "Inherited FALCON representations: Rousso, Cohen and Keshet 2026 DOI 10.48550/arXiv.2606.25460; NUS annotations: Duan et al. 2013 DOI 10.1109/APSIPA.2013.6694316; SOFA transition source pinned at 9549c6a86d16019c817eefe4bb8183405da524cc. AI assistance: ChatGPT."
+}
