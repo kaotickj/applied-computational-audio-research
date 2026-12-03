@@ -1,0 +1,13 @@
+{
+  "cohere_prediction_freeze_sha256": "1012f457f41a10c915638d37b33d2b05836855682685412f0bea4d56171cb8b7",
+  "gpu_prediction_freeze_sha256": "a0546a1768c8dc51fb0c3b71f48148ff8cd3cec43ddb9c12df77675e1496e243",
+  "limitations": "headless external Handy runtime, not Voice Studio integration or timestamp evaluation",
+  "metric": "S/D/I/N, micro WER, coverage, 1-WER; failure-inclusive and completed-only; 2000 paired split-stratified speaker-cluster bootstrap",
+  "normalizer_revision": "cea6c491699709041dcc16da057133857c439ff9",
+  "normalizer_sha256": {
+    "english_abbreviations.py": "52997cc963e0bd6568d15554ad8d5fb0759f20f361483632a22f90d2d0e07db1",
+    "normalizer.py": "49110dd122205f5205cf286dde5ee1a27d55da1633c3034329c3f9bc806ca303"
+  },
+  "reference_isolation": "references read only after frozen inference",
+  "scope": "post-freeze Cohere Q8 recognition scoring and matched frozen GPU comparison"
+}
