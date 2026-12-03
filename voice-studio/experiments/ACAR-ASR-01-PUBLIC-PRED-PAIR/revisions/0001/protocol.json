@@ -1,0 +1,11 @@
+{
+  "assignment": "ACAR-ASR-01",
+  "analysis": "paired published per-utterance predictions versus frozen Voice Studio GPU scores",
+  "sample_manifest_sha256": "522310f2694176a9492b84698d6d338a352d63befce7d38277668d75c75fa83b",
+  "gpu_prediction_freeze_sha256": "a0546a1768c8dc51fb0c3b71f48148ff8cd3cec43ddb9c12df77675e1496e243",
+  "normalizer_revision": "cea6c491699709041dcc16da057133857c439ff9",
+  "selected_ids_per_split": 100,
+  "models": ["Cohere Transcribe 03-2026", "Qwen3-ASR-1.7B", "ARK-ASR-3B"],
+  "methods": "exact audio-ID join, reference wording identity check, pinned English normalization, jiwer S/D/I/N, micro WER, paired split-stratified speaker-cluster 2000-draw bootstrap",
+  "limits": "200-ID subset; public submitted predictions with unverified weight revisions; no independent local reproduction or hardware speed comparison"
+}

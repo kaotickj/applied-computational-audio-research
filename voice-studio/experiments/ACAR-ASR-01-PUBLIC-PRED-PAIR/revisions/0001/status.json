@@ -1,0 +1,282 @@
+{
+  "duration_metadata_differences_gt_100ms": [
+    {
+      "duration_delta_seconds": 0.715,
+      "id": "672-122797-0033",
+      "model": "ark",
+      "split": "test-clean"
+    }
+  ],
+  "gpu_prediction_freeze_sha256": "a0546a1768c8dc51fb0c3b71f48148ff8cd3cec43ddb9c12df77675e1496e243",
+  "model_revision_identity": "unverified from JSONL; artifact files pinned by SHA-256",
+  "normalizer_revision": "cea6c491699709041dcc16da057133857c439ff9",
+  "pooled": {
+    "ark": {
+      "coverage": 1.0,
+      "delta_wer_published_minus_gpu": -0.0012215978499877864,
+      "frozen_gpu": {
+        "D": 7,
+        "I": 7,
+        "N": 4093,
+        "S": 71,
+        "accuracy_1_minus_wer": 0.9792328365502077,
+        "utterances": 200,
+        "wer": 0.02076716344979233
+      },
+      "paired_speaker_cluster_95pct_delta_wer": [
+        -0.005248618784530387,
+        0.002696629213483147
+      ],
+      "published_prediction": {
+        "D": 9,
+        "I": 11,
+        "N": 4093,
+        "S": 60,
+        "accuracy_1_minus_wer": 0.9804544344001954,
+        "utterances": 200,
+        "wer": 0.019545565599804544
+      },
+      "speaker_clusters": 73
+    },
+    "cohere": {
+      "coverage": 1.0,
+      "delta_wer_published_minus_gpu": -0.004153432689958467,
+      "frozen_gpu": {
+        "D": 7,
+        "I": 7,
+        "N": 4093,
+        "S": 71,
+        "accuracy_1_minus_wer": 0.9792328365502077,
+        "utterances": 200,
+        "wer": 0.02076716344979233
+      },
+      "paired_speaker_cluster_95pct_delta_wer": [
+        -0.008714596949891068,
+        0.00023342670401493848
+      ],
+      "published_prediction": {
+        "D": 6,
+        "I": 8,
+        "N": 4093,
+        "S": 54,
+        "accuracy_1_minus_wer": 0.9833862692401661,
+        "utterances": 200,
+        "wer": 0.016613730759833863
+      },
+      "speaker_clusters": 73
+    },
+    "qwen": {
+      "coverage": 1.0,
+      "delta_wer_published_minus_gpu": 0.0017102369899828947,
+      "frozen_gpu": {
+        "D": 7,
+        "I": 7,
+        "N": 4093,
+        "S": 71,
+        "accuracy_1_minus_wer": 0.9792328365502077,
+        "utterances": 200,
+        "wer": 0.02076716344979233
+      },
+      "paired_speaker_cluster_95pct_delta_wer": [
+        -0.0034301394923393555,
+        0.006540880503144653
+      ],
+      "published_prediction": {
+        "D": 13,
+        "I": 8,
+        "N": 4093,
+        "S": 71,
+        "accuracy_1_minus_wer": 0.9775225995602248,
+        "utterances": 200,
+        "wer": 0.022477400439775225
+      },
+      "speaker_clusters": 73
+    }
+  },
+  "public_prediction_file_sha256": {
+    "ark-clean": "c2f84ab5dd8bc712c954875dd33b12cc05134c9f9327ebe69fa251a91eb39adc",
+    "ark-other": "9dc4d726a10bfec253e86080456f5bcd0ef879542226ba21b935923b169ef9de",
+    "cohere-clean": "0f7a35460b419e22f9096178976215469c0106835c6e4e2ca2f31ad373f98698",
+    "cohere-other": "6858ff8bff59d8e97fd4521f87fd779d35a8758e6e3aeaa93c3c66b9b043eabb",
+    "qwen-clean": "912bd050b6356eca4e90f8f570d4d8d49a5f4362cf65043fbcdd20f9b3539b19",
+    "qwen-other": "70c8c79687b8878007de5bf1dc4e3ac4866c8f6fc2a006b89d4505fc5ba08805"
+  },
+  "scientific_status": "executed",
+  "scope": "matched 200-ID subset only; published external predictions versus locally frozen GPU baseline",
+  "scorer_versions": {
+    "jiwer": "4.0.0",
+    "rapidfuzz": "3.14.7",
+    "regex": "2026.12.2"
+  },
+  "speed_comparison": "not valid across different published hardware and local run",
+  "splits": {
+    "test-clean": {
+      "ark": {
+        "coverage": 1.0,
+        "delta_wer_published_minus_gpu": -0.002979991485738612,
+        "frozen_gpu": {
+          "D": 4,
+          "I": 3,
+          "N": 2349,
+          "S": 28,
+          "accuracy_1_minus_wer": 0.9851000425713069,
+          "utterances": 100,
+          "wer": 0.01489995742869306
+        },
+        "paired_speaker_cluster_95pct_delta_wer": [
+          -0.0074005550416281225,
+          0.0009350163627863464
+        ],
+        "published_prediction": {
+          "D": 4,
+          "I": 4,
+          "N": 2349,
+          "S": 20,
+          "accuracy_1_minus_wer": 0.9880800340570456,
+          "utterances": 100,
+          "wer": 0.011919965942954448
+        },
+        "speaker_clusters": 40
+      },
+      "cohere": {
+        "coverage": 1.0,
+        "delta_wer_published_minus_gpu": -0.004682843763303532,
+        "frozen_gpu": {
+          "D": 4,
+          "I": 3,
+          "N": 2349,
+          "S": 28,
+          "accuracy_1_minus_wer": 0.9851000425713069,
+          "utterances": 100,
+          "wer": 0.01489995742869306
+        },
+        "paired_speaker_cluster_95pct_delta_wer": [
+          -0.009686346863468635,
+          -0.00039666798889329523
+        ],
+        "published_prediction": {
+          "D": 2,
+          "I": 3,
+          "N": 2349,
+          "S": 19,
+          "accuracy_1_minus_wer": 0.9897828863346104,
+          "utterances": 100,
+          "wer": 0.010217113665389528
+        },
+        "speaker_clusters": 40
+      },
+      "qwen": {
+        "coverage": 1.0,
+        "delta_wer_published_minus_gpu": -0.0017028522775649202,
+        "frozen_gpu": {
+          "D": 4,
+          "I": 3,
+          "N": 2349,
+          "S": 28,
+          "accuracy_1_minus_wer": 0.9851000425713069,
+          "utterances": 100,
+          "wer": 0.01489995742869306
+        },
+        "paired_speaker_cluster_95pct_delta_wer": [
+          -0.006129597197898424,
+          0.002425222312045271
+        ],
+        "published_prediction": {
+          "D": 6,
+          "I": 3,
+          "N": 2349,
+          "S": 22,
+          "accuracy_1_minus_wer": 0.9868028948488718,
+          "utterances": 100,
+          "wer": 0.01319710515112814
+        },
+        "speaker_clusters": 40
+      }
+    },
+    "test-other": {
+      "ark": {
+        "coverage": 1.0,
+        "delta_wer_published_minus_gpu": 0.0011467889908256881,
+        "frozen_gpu": {
+          "D": 3,
+          "I": 4,
+          "N": 1744,
+          "S": 43,
+          "accuracy_1_minus_wer": 0.9713302752293578,
+          "utterances": 100,
+          "wer": 0.028669724770642203
+        },
+        "paired_speaker_cluster_95pct_delta_wer": [
+          -0.005813953488372096,
+          0.008547008547008544
+        ],
+        "published_prediction": {
+          "D": 5,
+          "I": 7,
+          "N": 1744,
+          "S": 40,
+          "accuracy_1_minus_wer": 0.9701834862385321,
+          "utterances": 100,
+          "wer": 0.02981651376146789
+        },
+        "speaker_clusters": 33
+      },
+      "cohere": {
+        "coverage": 1.0,
+        "delta_wer_published_minus_gpu": -0.0034403669724770644,
+        "frozen_gpu": {
+          "D": 3,
+          "I": 4,
+          "N": 1744,
+          "S": 43,
+          "accuracy_1_minus_wer": 0.9713302752293578,
+          "utterances": 100,
+          "wer": 0.028669724770642203
+        },
+        "paired_speaker_cluster_95pct_delta_wer": [
+          -0.012216404886561956,
+          0.005574136008918616
+        ],
+        "published_prediction": {
+          "D": 4,
+          "I": 5,
+          "N": 1744,
+          "S": 35,
+          "accuracy_1_minus_wer": 0.9747706422018348,
+          "utterances": 100,
+          "wer": 0.02522935779816514
+        },
+        "speaker_clusters": 33
+      },
+      "qwen": {
+        "coverage": 1.0,
+        "delta_wer_published_minus_gpu": 0.006307339449541281,
+        "frozen_gpu": {
+          "D": 3,
+          "I": 4,
+          "N": 1744,
+          "S": 43,
+          "accuracy_1_minus_wer": 0.9713302752293578,
+          "utterances": 100,
+          "wer": 0.028669724770642203
+        },
+        "paired_speaker_cluster_95pct_delta_wer": [
+          -0.004257583821181483,
+          0.017222222222222222
+        ],
+        "published_prediction": {
+          "D": 7,
+          "I": 5,
+          "N": 1744,
+          "S": 49,
+          "accuracy_1_minus_wer": 0.9650229357798166,
+          "utterances": 100,
+          "wer": 0.034977064220183485
+        },
+        "speaker_clusters": 33
+      }
+    }
+  },
+  "timing_accuracy": "not scored",
+  "unsupported_content": "not independently adjudicated"
+}
