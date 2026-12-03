@@ -1,0 +1,64 @@
+{
+  "application_commit": "36cfff89302ceb15ee0df3334595a645714080d2",
+  "model_revision": "70a8a7d34168586dc5d028fa9666aceade177992",
+  "backend": "transformers.BarkModel",
+  "torch": "2.10.0+rocm7.1",
+  "transformers": "4.57.3",
+  "hip": "7.1.25424",
+  "gpu": "AMD Radeon Graphics",
+  "history": "fixed",
+  "history_sha256": "a43db1bb4844ed898bda3614243e6549cddca20081532a02094b4b70e188bf1d",
+  "baseline_wav_sha256": "ae77af8e07521d9a9f92493b0d4a20144c854ed9a2d3ba262a02b6d46263d3ca",
+  "seed": 420301,
+  "sample_rate": 24000,
+  "manuscript_sha256": "abe7d69b3f329aa68c6758012135afe0b64c663def3af38fc2779ad78c2df212",
+  "segments": [
+    {
+      "chunk": 1,
+      "history_sha256": "a43db1bb4844ed898bda3614243e6549cddca20081532a02094b4b70e188bf1d",
+      "tokens": 20,
+      "seed": 420301,
+      "start_frame": 0,
+      "end_frame": 245120,
+      "start_s": 0.0,
+      "end_s": 10.213333333333333
+    },
+    {
+      "chunk": 2,
+      "history_sha256": "a43db1bb4844ed898bda3614243e6549cddca20081532a02094b4b70e188bf1d",
+      "tokens": 21,
+      "seed": 420302,
+      "start_frame": 249440,
+      "end_frame": 579360,
+      "start_s": 10.393333333333333,
+      "end_s": 24.14
+    },
+    {
+      "chunk": 3,
+      "history_sha256": "a43db1bb4844ed898bda3614243e6549cddca20081532a02094b4b70e188bf1d",
+      "tokens": 24,
+      "seed": 420303,
+      "start_frame": 583680,
+      "end_frame": 943360,
+      "start_s": 24.32,
+      "end_s": 39.306666666666665
+    },
+    {
+      "chunk": 4,
+      "history_sha256": "a43db1bb4844ed898bda3614243e6549cddca20081532a02094b4b70e188bf1d",
+      "tokens": 24,
+      "seed": 420304,
+      "start_frame": 947680,
+      "end_frame": 1306400,
+      "start_s": 39.486666666666665,
+      "end_s": 54.43333333333333
+    }
+  ],
+  "duration_s": 54.43333333333333,
+  "synthesis_and_assembly_s": 346.93824726797175,
+  "realtime_factor": 6.373635895921098,
+  "peak_gpu_allocated_bytes": 4941251584,
+  "worker_peak_rss_kib": 5501716,
+  "wav_sha256": "e3e6571987a8f909375219bed09c8fee30282c50bf481f6d24180d365f26dc99",
+  "listener_review": "pending"
+}
