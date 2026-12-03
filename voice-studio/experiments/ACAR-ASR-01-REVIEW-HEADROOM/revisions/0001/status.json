@@ -1,0 +1,100 @@
+{
+  "scientific_status": "executed",
+  "scope": "same 200 frozen utterances; reference-informed upper bound",
+  "source_academic_commit": "935ccd65b294d02067a0e530bcc2ed0205cdba15",
+  "inference": "none",
+  "results": {
+    "test-clean": {
+      "utterances": 100,
+      "wins": {
+        "cohere": 11,
+        "voice_studio": 4,
+        "tie": 85
+      },
+      "local_cohere": {
+        "S": 20,
+        "D": 2,
+        "I": 3,
+        "N": 2349,
+        "WER_percent": 1.064283
+      },
+      "frozen_voice_studio_gpu": {
+        "S": 28,
+        "D": 4,
+        "I": 3,
+        "N": 2349,
+        "WER_percent": 1.489996
+      },
+      "oracle": {
+        "S": 17,
+        "D": 1,
+        "I": 2,
+        "N": 2349,
+        "WER_percent": 0.851426
+      },
+      "oracle_gain_vs_cohere_pp": 0.212857
+    },
+    "test-other": {
+      "utterances": 100,
+      "wins": {
+        "cohere": 17,
+        "voice_studio": 6,
+        "tie": 77
+      },
+      "local_cohere": {
+        "S": 29,
+        "D": 3,
+        "I": 4,
+        "N": 1744,
+        "WER_percent": 2.06422
+      },
+      "frozen_voice_studio_gpu": {
+        "S": 43,
+        "D": 3,
+        "I": 4,
+        "N": 1744,
+        "WER_percent": 2.866972
+      },
+      "oracle": {
+        "S": 25,
+        "D": 2,
+        "I": 3,
+        "N": 1744,
+        "WER_percent": 1.720183
+      },
+      "oracle_gain_vs_cohere_pp": 0.344037
+    },
+    "pooled": {
+      "utterances": 200,
+      "wins": {
+        "cohere": 28,
+        "voice_studio": 10,
+        "tie": 162
+      },
+      "local_cohere": {
+        "S": 49,
+        "D": 5,
+        "I": 7,
+        "N": 4093,
+        "WER_percent": 1.490349
+      },
+      "frozen_voice_studio_gpu": {
+        "S": 71,
+        "D": 7,
+        "I": 7,
+        "N": 4093,
+        "WER_percent": 2.076716
+      },
+      "oracle": {
+        "S": 42,
+        "D": 3,
+        "I": 5,
+        "N": 4093,
+        "WER_percent": 1.221598
+      },
+      "oracle_gain_vs_cohere_pp": 0.268752
+    }
+  },
+  "decision": "design_reference_blind_gpu_selector",
+  "limitations": "No selector trained or evaluated. Not a new accuracy, timing, speed, or SOTA claim."
+}
