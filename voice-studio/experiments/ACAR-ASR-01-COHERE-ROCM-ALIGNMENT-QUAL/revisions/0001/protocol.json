@@ -1,0 +1,18 @@
+{
+  "aligner_source_parent": "727f1b0be891be3741edb3dc68a88fc3266df4fd",
+  "application_source_parent": "6d9be3eee9dd4562a2bc4d2a1952f5d885d11415",
+  "audio_sha256": "5d461a2020d7c302d607d3b5a6a8f81a01d29e2b29041faccc7925ee098d6dc7",
+  "checkpoint_sha256": "488fd4f16de84438ffc945334278c1b9fb9b7159a806c1080b16111a958c945d",
+  "decision": "Pass only for confirmed neural tensor placement, unchanged transcript, and valid SRT.",
+  "isolation": "network and references excluded by bubblewrap; no fresh recognition; shared GPU lease",
+  "limitations": "One selected clip. No physical timing accuracy, live ASR passage, or installed application qualification.",
+  "overlay_sha256": {
+    "captions_alignment.py": "08a29c967bbe45976d561575ba37773f55390ba307cd3eeec5aa06ebaf416c4b",
+    "lyrics_pipeline.py": "d84fb222c583d9fe2ff05844f9b0e05e843c2ef4329ff7fcd37f667f111d1f1f"
+  },
+  "placement": "required ROCm cuda:0 / gfx1102; no fallback; deterministic CTC decoding after emissions transfer",
+  "prediction_sha256": "3b67118bf356f8c1d0aa0d9e66c8642612321ee73a571086406e054e8de25d96",
+  "private_runner_sha256": "52f1628af730c325b93698d3271bdf47d8d104c437c69ec8ab9bc731e9f9c4cb",
+  "scope": "one public LibriSpeech development clip; timing and export qualification",
+  "wall_cap_seconds": 90
+}

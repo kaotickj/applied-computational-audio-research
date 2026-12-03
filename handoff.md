@@ -92,7 +92,7 @@ Service source and 31 synthetic acceptance tests added under `tools/research-syn
 
 <!-- research-sync:begin -->
 ## Plague’s Research Sync
-Latest immutable submission: `voice-studio--ACAR-ASR-01-REVIEW-SELECTOR-DEV--2`.
+Latest immutable submission: `voice-studio--ACAR-ASR-01-COHERE-ROCM-ALIGNMENT-QUAL--1`.
 Machine-readable records: `research-sync-index/`. Remote receipts are maintained in the private local service state. Application-leg status is recorded separately in each manifest.
 <!-- research-sync:end -->
 
