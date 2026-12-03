@@ -330,6 +330,10 @@ The objective of this research program is not to prove that a particular model, 
 
 Its objective is to discover what is demonstrably true, understand why it is true, establish where it ceases to be true, and preserve sufficient evidence for others to independently examine those conclusions.
 
+## Internal central continuity reporting (2026-11-29)
+
+Authorized internal producers must verify the central AGENTS.md master before execution and reconcile it after each finalized registered run, regardless of scientific outcome. Use the owner-local continuity adapter around the existing finalizer when available as described in [the research workflow](RESEARCH_WORKFLOW.md#central-continuity-hook) and [finalizer guide](tools/research-sync/EXPERIMENT_FINALIZE.md#central-continuity-adapter). Record unresolved receipt, access or recovery blockers and reconcile existing evidence without rerunning inference. Initial local reconciliation is verified by the owner; live wrapper and automatic recovery integration remain pending. This supplements, not replaces, all other reporting obligations and does not apply the owner's local infrastructure to independent public contributors.
+
 ## Internal research reporting cadence (2026-11-27)
 
 Authorized internal research producers must report each meaningful increment as it occurs, including failed, interrupted, inconclusive and blocked work, methodological changes, technical discoveries and owner decisions. Preserve primary evidence and update applicable handoffs before advancing dependent work. Follow AGENTS.md and SYNCHRONIZATION.md for the completion gate, immutable submissions and verified receipt accounting. Every authorized experiment must register before execution and produce its normalized record through the coordinator during finalization, including negative, failed and interrupted runs; recover abandoned registered executions without rerunning. A conversation, proposed update or unverified submission is not completion. This clarification applies to internal authorized work, not independent public research absent applicable agreement.
