@@ -1,0 +1,1 @@
+One selected LibriSpeech clip: frozen Cohere Q8 Vulkan text injected into candidate Captions CPU forced alignment. No recognition inference or reference access. Private SRT and logs remain local. AI assistance: ChatGPT Work.
