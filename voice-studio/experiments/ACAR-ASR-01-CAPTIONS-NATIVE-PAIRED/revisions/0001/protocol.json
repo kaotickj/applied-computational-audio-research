@@ -1,0 +1,1619 @@
+{
+  "alignment_sha256": "488fd4f16de84438ffc945334278c1b9fb9b7159a806c1080b16111a958c945d",
+  "backend": "native fast_runtime CPU small.en int8; no forced GPU route",
+  "dataset": "OpenSLR SLR12 CC BY 4.0; Panayotov et al. ICASSP 2015; https://www.openslr.org/12/",
+  "limitations": "Native export CLI, not interactive GUI; paired workflow comparison; timing accuracy not evaluated; no reference text during export",
+  "model_sha256": "62b2a45b05ee59acb4a5341b33ee35e041395d378d418a18acfe4c9e768ee37a",
+  "prior_score_commit": "0b21d2703c87ab0a0294b760055f0527eccf3c6b",
+  "runner_sha256": "1597e3416aacd8a5a2c329176def353e202134df2e15dcd4f455281a7211ce10",
+  "sample_manifest": {
+    "original_manifest_sha256": "522310f2694176a9492b84698d6d338a352d63befce7d38277668d75c75fa83b",
+    "rows": [
+      {
+        "audio_sha256": "5d461a2020d7c302d607d3b5a6a8f81a01d29e2b29041faccc7925ee098d6dc7",
+        "duration_seconds": 4.41,
+        "id": "121-121726-0002",
+        "relative_audio": "test-clean/121/121726/121-121726-0002.flac",
+        "speaker": "121",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "8384a10d974c662f01e4d1665f7f3536a6b209d74ae4e0aee41c9e5ece34dd75",
+        "duration_seconds": 5.12,
+        "id": "8555-284449-0015",
+        "relative_audio": "test-clean/8555/284449/8555-284449-0015.flac",
+        "speaker": "8555",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "d70493003bb4a6833163a79d2df440c45bad786d8b50b5c194b896f5a4afd905",
+        "duration_seconds": 20.56,
+        "id": "1221-135767-0006",
+        "relative_audio": "test-clean/1221/135767/1221-135767-0006.flac",
+        "speaker": "1221",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "da12f5e50b135d9940712eaf3d2ca89835179e04f32f526934c5a64d916cba16",
+        "duration_seconds": 4.505,
+        "id": "1284-1181-0003",
+        "relative_audio": "test-clean/1284/1181/1284-1181-0003.flac",
+        "speaker": "1284",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "173086551fb55e88631559383cfc6c2f6abd88a52907a214ee294c1bcb46fc6d",
+        "duration_seconds": 5.345,
+        "id": "5142-33396-0024",
+        "relative_audio": "test-clean/5142/33396/5142-33396-0024.flac",
+        "speaker": "5142",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "e70453d914b17e73ba9f42aea627ad3bee2565bec9228e99578f4d30ec0a540c",
+        "duration_seconds": 4.88,
+        "id": "8463-294828-0015",
+        "relative_audio": "test-clean/8463/294828/8463-294828-0015.flac",
+        "speaker": "8463",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "31cf3909b3a6638e11d5820a600f98f3aed42bd2df377f9d0986e79c68348cdb",
+        "duration_seconds": 7.705,
+        "id": "908-31957-0009",
+        "relative_audio": "test-clean/908/31957/908-31957-0009.flac",
+        "speaker": "908",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "aecb6f1cad95fe4c91f63c9f91162611fb742e4344351fe16c297d186ce314c4",
+        "duration_seconds": 3.435,
+        "id": "260-123288-0009",
+        "relative_audio": "test-clean/260/123288/260-123288-0009.flac",
+        "speaker": "260",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "d8992306c1120e88e281b76fbcf6ed008247ea83a9f3d66420bab14c6387794d",
+        "duration_seconds": 10.895,
+        "id": "4992-41806-0017",
+        "relative_audio": "test-clean/4992/41806/4992-41806-0017.flac",
+        "speaker": "4992",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "a1ba6e052226ff33c0bfc21ec694ce3e2caa2b2e2d156c86d69838ab69902827",
+        "duration_seconds": 17.88,
+        "id": "8224-274381-0014",
+        "relative_audio": "test-clean/8224/274381/8224-274381-0014.flac",
+        "speaker": "8224",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "2e162ff81e45f909e947ebfae4f39e339d73d5fc19afafb1c903db96f7f8532d",
+        "duration_seconds": 6.02,
+        "id": "5105-28240-0011",
+        "relative_audio": "test-clean/5105/28240/5105-28240-0011.flac",
+        "speaker": "5105",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "ec0b6610988af3d11c5701cbae45b270f8bed6a592ce7916f909ae61ef95806c",
+        "duration_seconds": 5.89,
+        "id": "3729-6852-0037",
+        "relative_audio": "test-clean/3729/6852/3729-6852-0037.flac",
+        "speaker": "3729",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "3175b89e96af13aeb394a0cf74ca3efd98f4e727a9b01449a74e06802c76fc14",
+        "duration_seconds": 5.58,
+        "id": "1995-1837-0029",
+        "relative_audio": "test-clean/1995/1837/1995-1837-0029.flac",
+        "speaker": "1995",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "fec13c4f40a6d526f5d9ea190794dca55da0644e91e0cbd2a5fbfca4099fc9fc",
+        "duration_seconds": 7.6,
+        "id": "7176-88083-0003",
+        "relative_audio": "test-clean/7176/88083/7176-88083-0003.flac",
+        "speaker": "7176",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "38542ead22b5a5db3945957d0a83d2d00a5af931bfea73611f2d7a3c821377b4",
+        "duration_seconds": 10.175,
+        "id": "7127-75946-0014",
+        "relative_audio": "test-clean/7127/75946/7127-75946-0014.flac",
+        "speaker": "7127",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "848b9d923e1de6abe33c1df720a50c74fe47f0a06748507e6910687b788dd515",
+        "duration_seconds": 6.42,
+        "id": "672-122797-0007",
+        "relative_audio": "test-clean/672/122797/672-122797-0007.flac",
+        "speaker": "672",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "d2fb9dbdd2515481a68abcc0189787566b1b6e877d06175e4546ef63117c192e",
+        "duration_seconds": 6.265,
+        "id": "8230-279154-0023",
+        "relative_audio": "test-clean/8230/279154/8230-279154-0023.flac",
+        "speaker": "8230",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "a0111946a79f5267b218115188280f16f2e4c9d0c056f4e73db4253c06ff9a8e",
+        "duration_seconds": 15.19,
+        "id": "1188-133604-0011",
+        "relative_audio": "test-clean/1188/133604/1188-133604-0011.flac",
+        "speaker": "1188",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "0ec415739efc00adcbe70838f6c207ee4ae8b31639bad534138c3d26d890f58b",
+        "duration_seconds": 23.315,
+        "id": "6930-75918-0003",
+        "relative_audio": "test-clean/6930/75918/6930-75918-0003.flac",
+        "speaker": "6930",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "4eb51f81b50ca75b49624b368cd4d968ecb7f140b7b1a1710295014182d8258a",
+        "duration_seconds": 12.26,
+        "id": "1320-122617-0004",
+        "relative_audio": "test-clean/1320/122617/1320-122617-0004.flac",
+        "speaker": "1320",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "65fed77809380e14e0eca62e875ac5a6ffb59fc3ef28c258b22fcd8d19d4f7d8",
+        "duration_seconds": 6.55,
+        "id": "1089-134686-0021",
+        "relative_audio": "test-clean/1089/134686/1089-134686-0021.flac",
+        "speaker": "1089",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "38202da6c7cc483bde3241fb8cdcbc83610081ef22c41e9b583c4627237e9d66",
+        "duration_seconds": 11.145,
+        "id": "2300-131720-0012",
+        "relative_audio": "test-clean/2300/131720/2300-131720-0012.flac",
+        "speaker": "2300",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "652b778bc8c9117ea0b69e5bad0f24b203f8adcf51175eac8f2f79581b9ddbf4",
+        "duration_seconds": 7.225,
+        "id": "4507-16021-0055",
+        "relative_audio": "test-clean/4507/16021/4507-16021-0055.flac",
+        "speaker": "4507",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "9e204e70681ad3a99dd27f56fe8e80340675349c4df7d7996b29fbccc333b269",
+        "duration_seconds": 2.86,
+        "id": "1580-141084-0020",
+        "relative_audio": "test-clean/1580/141084/1580-141084-0020.flac",
+        "speaker": "1580",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "c7ae7c4eb2ffde35c2a247f848338793d868818f8fc82c61ade25b9baf69cbb4",
+        "duration_seconds": 3.145,
+        "id": "8455-210777-0043",
+        "relative_audio": "test-clean/8455/210777/8455-210777-0043.flac",
+        "speaker": "8455",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "78d2456c9c18d561e30e75f589eaf488c567f2c33737f9df0f91fbcfc5c4b86b",
+        "duration_seconds": 6.125,
+        "id": "2094-142345-0049",
+        "relative_audio": "test-clean/2094/142345/2094-142345-0049.flac",
+        "speaker": "2094",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "c9b7a68af3a9ed5d6e6d63aa1f9169ee60d4cda8304caf61c5e35c28becfa7ee",
+        "duration_seconds": 5.88,
+        "id": "5639-40744-0017",
+        "relative_audio": "test-clean/5639/40744/5639-40744-0017.flac",
+        "speaker": "5639",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "53cd5451bd27252f0652f83d269e9086c31690e33348de08a3addcc688449e93",
+        "duration_seconds": 14.15,
+        "id": "3570-5694-0016",
+        "relative_audio": "test-clean/3570/5694/3570-5694-0016.flac",
+        "speaker": "3570",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "a83b7700a1e82ee543915828890d0abb16d7ea24010cca13cd2058cbebca25c7",
+        "duration_seconds": 7.815,
+        "id": "2961-961-0016",
+        "relative_audio": "test-clean/2961/961/2961-961-0016.flac",
+        "speaker": "2961",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "676a103b10d466d8fe04affe832917ec6cf292d02bdb3f7c8b719058820f3c63",
+        "duration_seconds": 9.795,
+        "id": "4970-29095-0027",
+        "relative_audio": "test-clean/4970/29095/4970-29095-0027.flac",
+        "speaker": "4970",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "6627b82b10764b4404e60833a554bd3b20e1e06c5cd86a571e42244eb4529ef3",
+        "duration_seconds": 5.04,
+        "id": "237-126133-0022",
+        "relative_audio": "test-clean/237/126133/237-126133-0022.flac",
+        "speaker": "237",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "a70927141540999713fe2f4f11292f5430ac022327cd523bfce6bdc6ffab7824",
+        "duration_seconds": 6.75,
+        "id": "7729-102255-0031",
+        "relative_audio": "test-clean/7729/102255/7729-102255-0031.flac",
+        "speaker": "7729",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "932a3c6d9b694f5694c14c05fb706b1ba20e2323882458b79b73191a386a5ea6",
+        "duration_seconds": 3.065,
+        "id": "6829-68769-0027",
+        "relative_audio": "test-clean/6829/68769/6829-68769-0027.flac",
+        "speaker": "6829",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "54aa96a691732b321289abaa8fbb43f7b6b276b679ecbe276cc1b2ee22bea2ba",
+        "duration_seconds": 2.435,
+        "id": "4446-2275-0011",
+        "relative_audio": "test-clean/4446/2275/4446-2275-0011.flac",
+        "speaker": "4446",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "059fe383aeef22dcf3a7b0dc3a2912a026fd92d84d3dcb009921e2544c81ee06",
+        "duration_seconds": 2.44,
+        "id": "7021-79730-0000",
+        "relative_audio": "test-clean/7021/79730/7021-79730-0000.flac",
+        "speaker": "7021",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "af0ba8bf78675dde17fab65aa2b8e76c795387456d6a5c462b05ef33f0dc9e1d",
+        "duration_seconds": 6.72,
+        "id": "4077-13751-0010",
+        "relative_audio": "test-clean/4077/13751/4077-13751-0010.flac",
+        "speaker": "4077",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "f0017d035289dba19567e381460c29bdae52864d2e179d32a2a8a7a65e42d71f",
+        "duration_seconds": 7.475,
+        "id": "2830-3980-0050",
+        "relative_audio": "test-clean/2830/3980/2830-3980-0050.flac",
+        "speaker": "2830",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "606f016b189798d17a7c5d9bce2b7b22e2bc4314dedaa51b4229241d0acfcafc",
+        "duration_seconds": 3.045,
+        "id": "61-70970-0010",
+        "relative_audio": "test-clean/61/70970/61-70970-0010.flac",
+        "speaker": "61",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "53c16632587c7d8350765911a9892e9416b8cdee6ce11314aa4a1d29d3a9b935",
+        "duration_seconds": 3.105,
+        "id": "3575-170457-0004",
+        "relative_audio": "test-clean/3575/170457/3575-170457-0004.flac",
+        "speaker": "3575",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "7de36569af48b697c98c3a75f26a3b72b94bc0b8c3d28088ac8bbe9277737840",
+        "duration_seconds": 6.795,
+        "id": "5683-32879-0007",
+        "relative_audio": "test-clean/5683/32879/5683-32879-0007.flac",
+        "speaker": "5683",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "44c1c39dbc69b56ac109bc091a670c42c0f82e7d95db73e0b20c9748b8f09005",
+        "duration_seconds": 2.03,
+        "id": "121-127105-0016",
+        "relative_audio": "test-clean/121/127105/121-127105-0016.flac",
+        "speaker": "121",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "16dec98042674c32b41a99d6fc20184ec41285fdc585b721bca3e64f6e548fcf",
+        "duration_seconds": 11.62,
+        "id": "8555-284447-0017",
+        "relative_audio": "test-clean/8555/284447/8555-284447-0017.flac",
+        "speaker": "8555",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "56ad486883dbcedd2c46751126acefdb4161ee70eede11432560f7b9dca71d1b",
+        "duration_seconds": 16.22,
+        "id": "1221-135766-0012",
+        "relative_audio": "test-clean/1221/135766/1221-135766-0012.flac",
+        "speaker": "1221",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "41b4797b776b75f9b0386aa3505694ee84e4629f06002d9a867bd8ce80c56dac",
+        "duration_seconds": 3.16,
+        "id": "1284-1181-0018",
+        "relative_audio": "test-clean/1284/1181/1284-1181-0018.flac",
+        "speaker": "1284",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "7bd04f9320f6a0da48fe5ff820a9f793cdc0f0794d9a0c655eb535495dcee2d7",
+        "duration_seconds": 2.83,
+        "id": "5142-33396-0041",
+        "relative_audio": "test-clean/5142/33396/5142-33396-0041.flac",
+        "speaker": "5142",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "901ad7a9729e63b4669ae6587ec74943639ed8b91b159da59403f8166bd4fb82",
+        "duration_seconds": 7.32,
+        "id": "8463-294828-0006",
+        "relative_audio": "test-clean/8463/294828/8463-294828-0006.flac",
+        "speaker": "8463",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "4083f4385a3c4c9b46fdc9ddaf10d7f1a82f53b257437996aeab00d72e4d866f",
+        "duration_seconds": 9.54,
+        "id": "908-31957-0019",
+        "relative_audio": "test-clean/908/31957/908-31957-0019.flac",
+        "speaker": "908",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "eda05844719967171cd88ed30d74e4a31dfb75ef489c2fa1c7911a447abeb6fd",
+        "duration_seconds": 13.445,
+        "id": "260-123288-0025",
+        "relative_audio": "test-clean/260/123288/260-123288-0025.flac",
+        "speaker": "260",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "3795dc1cc9dec95afe10291a2dc05d762dc15339562ae03e75747fad620bd0dc",
+        "duration_seconds": 8.06,
+        "id": "4992-23283-0004",
+        "relative_audio": "test-clean/4992/23283/4992-23283-0004.flac",
+        "speaker": "4992",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "ac576bec88f186737fc010d1ce9e0237ccbcdad740b3fc6ad794081edb2e5c8b",
+        "duration_seconds": 19.885,
+        "id": "8224-274381-0012",
+        "relative_audio": "test-clean/8224/274381/8224-274381-0012.flac",
+        "speaker": "8224",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "df7804e531649644097737d345fa5d1f1fa103b67dc3c573079af22bffd15018",
+        "duration_seconds": 3.07,
+        "id": "5105-28240-0014",
+        "relative_audio": "test-clean/5105/28240/5105-28240-0014.flac",
+        "speaker": "5105",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "12a9659e29190ce17dd89b5209d4ccaebc746bfb35093185d5970a91878e42b9",
+        "duration_seconds": 17.99,
+        "id": "3729-6852-0017",
+        "relative_audio": "test-clean/3729/6852/3729-6852-0017.flac",
+        "speaker": "3729",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "1bcb17d6ab74bad73181ee81860b430f84f2f7d6afab511765ab79194ae914d8",
+        "duration_seconds": 2.34,
+        "id": "1995-1837-0028",
+        "relative_audio": "test-clean/1995/1837/1995-1837-0028.flac",
+        "speaker": "1995",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "54bf0142a93f6bdb665533a125e1150af38e6347e2bf6fca8c17119ee295b6a5",
+        "duration_seconds": 13.28,
+        "id": "7176-92135-0043",
+        "relative_audio": "test-clean/7176/92135/7176-92135-0043.flac",
+        "speaker": "7176",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "17d1217cc70cade27f8867306d52a2e5e69f95b355d4916e84a426c8b78510d6",
+        "duration_seconds": 11.21,
+        "id": "7127-75946-0016",
+        "relative_audio": "test-clean/7127/75946/7127-75946-0016.flac",
+        "speaker": "7127",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "872e17e2a6cfa8d5d7403a250c4f595494ba445093da24409afaac924de04f0e",
+        "duration_seconds": 1.285,
+        "id": "672-122797-0033",
+        "relative_audio": "test-clean/672/122797/672-122797-0033.flac",
+        "speaker": "672",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "e4d2135d0a8829fea5bfcf9543ebac1f026e840018a21b1d4672b355caa94e37",
+        "duration_seconds": 7.28,
+        "id": "8230-279154-0030",
+        "relative_audio": "test-clean/8230/279154/8230-279154-0030.flac",
+        "speaker": "8230",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "f5bd36156c4be312917bb118ead088ba2782a545ffbe5c6a925e6522583cba06",
+        "duration_seconds": 23.06,
+        "id": "1188-133604-0009",
+        "relative_audio": "test-clean/1188/133604/1188-133604-0009.flac",
+        "speaker": "1188",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "bb73ebcb7a2b4e16920b2a4b2ebc000640cf6e9385c91ef5807f14dfaa581c3a",
+        "duration_seconds": 3.73,
+        "id": "6930-81414-0015",
+        "relative_audio": "test-clean/6930/81414/6930-81414-0015.flac",
+        "speaker": "6930",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "c097dfbb4fc05af694fa3809e1bd0cb4789d2269643f64bc8f125039cac16f82",
+        "duration_seconds": 6.55,
+        "id": "1320-122612-0013",
+        "relative_audio": "test-clean/1320/122612/1320-122612-0013.flac",
+        "speaker": "1320",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "11b43ade12501f613e4d81b5f4ab18f0f751d8ce8fd60130cd66f0cb8fdbedc0",
+        "duration_seconds": 20.055,
+        "id": "1089-134691-0009",
+        "relative_audio": "test-clean/1089/134691/1089-134691-0009.flac",
+        "speaker": "1089",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "9ae95436b749bb832ac5cf2a1be468eeaebaebdac9ec907890b588f0f937b10a",
+        "duration_seconds": 17.595,
+        "id": "2300-131720-0026",
+        "relative_audio": "test-clean/2300/131720/2300-131720-0026.flac",
+        "speaker": "2300",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "93e5eed3d3287bae2493f71b7c891cd4b3c2e40b35e48bd564aa855e4e572a04",
+        "duration_seconds": 15.165,
+        "id": "4507-16021-0010",
+        "relative_audio": "test-clean/4507/16021/4507-16021-0010.flac",
+        "speaker": "4507",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "04b30d351171e2d3d7a0478c0986c55616c7a3cb43fef1d457955ed70365929b",
+        "duration_seconds": 2.74,
+        "id": "1580-141083-0043",
+        "relative_audio": "test-clean/1580/141083/1580-141083-0043.flac",
+        "speaker": "1580",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "7e5797a4044a4d5f5002ffc0cf2d575760a4c4dafe935f4791f7dd7a690b1f32",
+        "duration_seconds": 7.41,
+        "id": "8455-210777-0013",
+        "relative_audio": "test-clean/8455/210777/8455-210777-0013.flac",
+        "speaker": "8455",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "f392b17a8beaa5bac26eaf709704f2aaa62b392882337ceaf41521c9126b3c86",
+        "duration_seconds": 4.045,
+        "id": "2094-142345-0050",
+        "relative_audio": "test-clean/2094/142345/2094-142345-0050.flac",
+        "speaker": "2094",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "111c6b8b19d093736570bced344035b48f75c770aacc60103da9d9a20f904fb2",
+        "duration_seconds": 8.91,
+        "id": "5639-40744-0002",
+        "relative_audio": "test-clean/5639/40744/5639-40744-0002.flac",
+        "speaker": "5639",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "d4cce782491bd2a800ebcf0d9c466df1ac6a166c3a33b297ae4024622822a058",
+        "duration_seconds": 8.405,
+        "id": "3570-5694-0005",
+        "relative_audio": "test-clean/3570/5694/3570-5694-0005.flac",
+        "speaker": "3570",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "753bea25c30c610c8715e13e9528363fba527c81bbea8997d1c4fa89a3fe3082",
+        "duration_seconds": 15.35,
+        "id": "2961-960-0002",
+        "relative_audio": "test-clean/2961/960/2961-960-0002.flac",
+        "speaker": "2961",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "10bed0c0e2a16daf2eee8ddaa18482d98277259c4a1b65c3a34e29231aa25419",
+        "duration_seconds": 15.355,
+        "id": "4970-29093-0003",
+        "relative_audio": "test-clean/4970/29093/4970-29093-0003.flac",
+        "speaker": "4970",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "3b88a61b9dcc3dcfe29020a1fc106915dab1fb4032a2b6fe0b4be6790fb8fe0b",
+        "duration_seconds": 4.524938,
+        "id": "237-134500-0028",
+        "relative_audio": "test-clean/237/134500/237-134500-0028.flac",
+        "speaker": "237",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "52b2863422cf066b046facaf8c9608e81179a61be437b8e321c2832b2119805c",
+        "duration_seconds": 6.805,
+        "id": "7729-102255-0045",
+        "relative_audio": "test-clean/7729/102255/7729-102255-0045.flac",
+        "speaker": "7729",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "738db9d8995841b7c9cac77cb8b2520fedfead75ba60af44a2589396970e9771",
+        "duration_seconds": 2.915,
+        "id": "6829-68769-0050",
+        "relative_audio": "test-clean/6829/68769/6829-68769-0050.flac",
+        "speaker": "6829",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "0469768ab489b6855389d9ac8532b7dde006891820d8137913d7789965b07c89",
+        "duration_seconds": 6.35,
+        "id": "4446-2271-0001",
+        "relative_audio": "test-clean/4446/2271/4446-2271-0001.flac",
+        "speaker": "4446",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "04d8c373ae403ed74f731ffeda8310d8fa3f1fe0c3b22403f77199a6a2c6a649",
+        "duration_seconds": 24.47,
+        "id": "7021-79759-0004",
+        "relative_audio": "test-clean/7021/79759/7021-79759-0004.flac",
+        "speaker": "7021",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "2c5814ee1f722a01ca5966a89d514f50e9fc732923d76a7bbf7058825b266aaf",
+        "duration_seconds": 17.84,
+        "id": "4077-13754-0005",
+        "relative_audio": "test-clean/4077/13754/4077-13754-0005.flac",
+        "speaker": "4077",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "bdc87f5f42837e7b5e3c509034733c0fc8c973622fa083f8c49d77b930a745b0",
+        "duration_seconds": 7.335,
+        "id": "2830-3980-0055",
+        "relative_audio": "test-clean/2830/3980/2830-3980-0055.flac",
+        "speaker": "2830",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "2f4a166798d28a504d2bdd8cfebd7d2263c621ab3b9beee604daef8977dbed77",
+        "duration_seconds": 3.405,
+        "id": "61-70970-0014",
+        "relative_audio": "test-clean/61/70970/61-70970-0014.flac",
+        "speaker": "61",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "7cbd04d0f5a13a9a68d8100339d8f6750ef8ec5513c117bf0868fe6d76e34475",
+        "duration_seconds": 14.425,
+        "id": "3575-170457-0015",
+        "relative_audio": "test-clean/3575/170457/3575-170457-0015.flac",
+        "speaker": "3575",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "5911472cd5869d7b256eb28e465acbc23a9b215aa96f6cbb1714c893ccbd0a69",
+        "duration_seconds": 7.365,
+        "id": "5683-32865-0004",
+        "relative_audio": "test-clean/5683/32865/5683-32865-0004.flac",
+        "speaker": "5683",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "860ee1c3e220d2e2b9083e5983f08a9a7d5243ccad009d27ddff05036f82b55a",
+        "duration_seconds": 2.0,
+        "id": "121-127105-0021",
+        "relative_audio": "test-clean/121/127105/121-127105-0021.flac",
+        "speaker": "121",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "5404216dd50810d155b859787920cef068334d148e890aada0507b99678b0d1c",
+        "duration_seconds": 2.555,
+        "id": "8555-284449-0005",
+        "relative_audio": "test-clean/8555/284449/8555-284449-0005.flac",
+        "speaker": "8555",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "9f44ad009d249aac43da84960e5482148b6ad56f9e566ff9531d26436b6f87d4",
+        "duration_seconds": 13.72,
+        "id": "1221-135766-0003",
+        "relative_audio": "test-clean/1221/135766/1221-135766-0003.flac",
+        "speaker": "1221",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "e03c6e80557da64bd747e555afcb781a400d46ce78d6d1f66d286b9465ca5c9b",
+        "duration_seconds": 23.335063,
+        "id": "1284-134647-0005",
+        "relative_audio": "test-clean/1284/134647/1284-134647-0005.flac",
+        "speaker": "1284",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "ef86c198dd73837d7ae71b7b179471b13ce9fff3ea3a6b55c6684ae6f70f2cd5",
+        "duration_seconds": 2.165,
+        "id": "5142-33396-0016",
+        "relative_audio": "test-clean/5142/33396/5142-33396-0016.flac",
+        "speaker": "5142",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "a71fc41710cdcfe60e9379a4d0d97a4a3b5671de27540c2b8afeceb862f6fa3a",
+        "duration_seconds": 5.425,
+        "id": "8463-287645-0012",
+        "relative_audio": "test-clean/8463/287645/8463-287645-0012.flac",
+        "speaker": "8463",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "b45b22c5ac68819ff28ffbbd23e33271fbb817505dad43770315e887338d49b1",
+        "duration_seconds": 8.515,
+        "id": "908-31957-0023",
+        "relative_audio": "test-clean/908/31957/908-31957-0023.flac",
+        "speaker": "908",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "8b88c766dbe4a31591cbc2bdb8521497e8c7597485d1892a9cef55666cf80799",
+        "duration_seconds": 3.545,
+        "id": "260-123288-0012",
+        "relative_audio": "test-clean/260/123288/260-123288-0012.flac",
+        "speaker": "260",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "7d5e299105b21a84f0c15147d0ed1b56e8f9fb5ab0d4299cb8d1b977c26f91a6",
+        "duration_seconds": 6.63,
+        "id": "4992-23283-0013",
+        "relative_audio": "test-clean/4992/23283/4992-23283-0013.flac",
+        "speaker": "4992",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "231812edb9064448a2da6c47f5f1f7ca657a72ff0908668605423bb382b76072",
+        "duration_seconds": 24.54,
+        "id": "8224-274381-0002",
+        "relative_audio": "test-clean/8224/274381/8224-274381-0002.flac",
+        "speaker": "8224",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "3ca70f09db12cf2a33702396b511acdaa6e83bf4defbfab39d516a1106990e37",
+        "duration_seconds": 17.57,
+        "id": "5105-28240-0023",
+        "relative_audio": "test-clean/5105/28240/5105-28240-0023.flac",
+        "speaker": "5105",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "7c5a6acfbb2631e29aa1fd9477bb1bfe790e56dfeadf0c4980a8b8448d58ff3f",
+        "duration_seconds": 18.895,
+        "id": "3729-6852-0034",
+        "relative_audio": "test-clean/3729/6852/3729-6852-0034.flac",
+        "speaker": "3729",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "0f8f5bb56b73a96e1f8a0a9390816e11cd24bbec445b63c37e9822ee9da4bf82",
+        "duration_seconds": 5.125,
+        "id": "1995-1826-0005",
+        "relative_audio": "test-clean/1995/1826/1995-1826-0005.flac",
+        "speaker": "1995",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "dc46d1aa60d3395c47636cc238317a9d470f02e23f647b67f2606592a06eb006",
+        "duration_seconds": 7.17,
+        "id": "7176-92135-0017",
+        "relative_audio": "test-clean/7176/92135/7176-92135-0017.flac",
+        "speaker": "7176",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "aa02839c35fc214b5dc0115abda669ca178c7db5b03c74af40f12df06eec59f1",
+        "duration_seconds": 13.79,
+        "id": "7127-75947-0040",
+        "relative_audio": "test-clean/7127/75947/7127-75947-0040.flac",
+        "speaker": "7127",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "36ff5a150b4322cdcdf0c883a3fa9fb25b7c12c649a4626422af95a384a7187e",
+        "duration_seconds": 8.8,
+        "id": "672-122797-0038",
+        "relative_audio": "test-clean/672/122797/672-122797-0038.flac",
+        "speaker": "672",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "d171869b0e5c503fa85f2811ae7cc1f58492c97a30120aa8b85a2fa9318d78c4",
+        "duration_seconds": 6.44,
+        "id": "8230-279154-0022",
+        "relative_audio": "test-clean/8230/279154/8230-279154-0022.flac",
+        "speaker": "8230",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "b5fb1ef5484a7a2ea821d229c470f46488f220243b7744918eb483d289a487e2",
+        "duration_seconds": 4.615,
+        "id": "1188-133604-0017",
+        "relative_audio": "test-clean/1188/133604/1188-133604-0017.flac",
+        "speaker": "1188",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "c94db6c040859e6f0fda8f26594d9bcd66e3d55502afa25c70f523398b25b6ce",
+        "duration_seconds": 5.035,
+        "id": "6930-76324-0005",
+        "relative_audio": "test-clean/6930/76324/6930-76324-0005.flac",
+        "speaker": "6930",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "07f70a836e1f35e30fbdc11ee460072a8a659efb85f71d1c3571ef4ff9f01b20",
+        "duration_seconds": 5.655,
+        "id": "1320-122617-0017",
+        "relative_audio": "test-clean/1320/122617/1320-122617-0017.flac",
+        "speaker": "1320",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "b0ae28dab532baac3e7b87950764681114ab2207ad1977247c069e9a92b8ff47",
+        "duration_seconds": 4.365,
+        "id": "6938-70848-0005",
+        "relative_audio": "test-other/6938/70848/6938-70848-0005.flac",
+        "speaker": "6938",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "8355c17807ff7b46fb0648c528122a5ac636c4fb7baa3fe26f0ca0d168d73b0b",
+        "duration_seconds": 5.82,
+        "id": "4852-28312-0029",
+        "relative_audio": "test-other/4852/28312/4852-28312-0029.flac",
+        "speaker": "4852",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "58b194cc054a07989b4726abe375e4538fcccc090d5880764161803e8e6f3384",
+        "duration_seconds": 10.44,
+        "id": "2033-164914-0010",
+        "relative_audio": "test-other/2033/164914/2033-164914-0010.flac",
+        "speaker": "2033",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "2524a9d2b670ea95b3bfeb5f8b9e41866a176945241f4d71c4810d3aa83775c8",
+        "duration_seconds": 6.78,
+        "id": "8188-269290-0035",
+        "relative_audio": "test-other/8188/269290/8188-269290-0035.flac",
+        "speaker": "8188",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "3fb125de31c8174e18dfdb0e7921797c4144d935d5491eb73c9d8421e2bbe956",
+        "duration_seconds": 5.04,
+        "id": "5484-24317-0022",
+        "relative_audio": "test-other/5484/24317/5484-24317-0022.flac",
+        "speaker": "5484",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "c79497ed082d0311c8e323c6effded13c2a8f086c7eade75634053df1c14ab4a",
+        "duration_seconds": 7.725,
+        "id": "4198-61336-0002",
+        "relative_audio": "test-other/4198/61336/4198-61336-0002.flac",
+        "speaker": "4198",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "dfb5b749fa2e2a1e852f7b4978a2c326b17c1ae8f3d58f27b6ed735489d9dc48",
+        "duration_seconds": 4.21,
+        "id": "1688-142285-0083",
+        "relative_audio": "test-other/1688/142285/1688-142285-0083.flac",
+        "speaker": "1688",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "016c8640b833dfd7757e4b50881a93651aa647c4eaf7d8f2dcc81347403b6253",
+        "duration_seconds": 11.55,
+        "id": "3331-159609-0011",
+        "relative_audio": "test-other/3331/159609/3331-159609-0011.flac",
+        "speaker": "3331",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "61c1b5d457992735cffeed3f57874ad74220f540454c466f39ea361ee99582cb",
+        "duration_seconds": 3.025,
+        "id": "5442-41169-0017",
+        "relative_audio": "test-other/5442/41169/5442-41169-0017.flac",
+        "speaker": "5442",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "59eb63c2e829cfa6c660b1ab2b7460f26b88c4ba4daff0e89375458192340506",
+        "duration_seconds": 6.2,
+        "id": "4350-9170-0059",
+        "relative_audio": "test-other/4350/9170/4350-9170-0059.flac",
+        "speaker": "4350",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "21b75ca990a7cd1f72b3f92e628c8fe0222b38e42938684d1cfc6619b0fc5962",
+        "duration_seconds": 9.03,
+        "id": "4294-35475-0021",
+        "relative_audio": "test-other/4294/35475/4294-35475-0021.flac",
+        "speaker": "4294",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "450331ed326c6a3a8cf23f6ca40a73c5f38801cacde25c8e89b502859f9d7187",
+        "duration_seconds": 6.165,
+        "id": "8280-266249-0006",
+        "relative_audio": "test-other/8280/266249/8280-266249-0006.flac",
+        "speaker": "8280",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "37102b94c43e8d31e363bc61ca8936ca724625a70c8da21e435532e9e2267835",
+        "duration_seconds": 6.475,
+        "id": "3538-142836-0014",
+        "relative_audio": "test-other/3538/142836/3538-142836-0014.flac",
+        "speaker": "3538",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "dfb547c7b962bec7712ac1e606f2272c75880218fa42565e82a058323f430f4d",
+        "duration_seconds": 10.185,
+        "id": "8461-281231-0007",
+        "relative_audio": "test-other/8461/281231/8461-281231-0007.flac",
+        "speaker": "8461",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "141df331d48bb5895fe44c30a6ad2f770bb4938013dcb4079b50beee50a1e061",
+        "duration_seconds": 4.135,
+        "id": "7902-96592-0049",
+        "relative_audio": "test-other/7902/96592/7902-96592-0049.flac",
+        "speaker": "7902",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "5d305ccb3bd8f7c65f05aa57f3cb2d0d171e88fafddf7e5110b80835e19d11fa",
+        "duration_seconds": 2.83,
+        "id": "7105-2330-0024",
+        "relative_audio": "test-other/7105/2330/7105-2330-0024.flac",
+        "speaker": "7105",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "7be9c5a266b7aff5abda869832c12a1a81c7d5eb682b7658a5842f220158f3c4",
+        "duration_seconds": 3.05,
+        "id": "7975-280085-0012",
+        "relative_audio": "test-other/7975/280085/7975-280085-0012.flac",
+        "speaker": "7975",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "d8afe00844e1f5275abf5e2c35e61621cd36d1cb5e9236b7f7bd307445cd9112",
+        "duration_seconds": 4.325,
+        "id": "6128-63240-0001",
+        "relative_audio": "test-other/6128/63240/6128-63240-0001.flac",
+        "speaker": "6128",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "4e9c07ab4c73ea003ac436c5b5bb0ba79f56d540d05939ecdd423d02526141e8",
+        "duration_seconds": 3.015,
+        "id": "2414-159411-0034",
+        "relative_audio": "test-other/2414/159411/2414-159411-0034.flac",
+        "speaker": "2414",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "94ac51cbefce9aaf4393041e84ef5c38bf143580147005b7c182917fb583ade9",
+        "duration_seconds": 6.77,
+        "id": "367-130732-0031",
+        "relative_audio": "test-other/367/130732/367-130732-0031.flac",
+        "speaker": "367",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "69442cf4067bdee9ae4b31741343eec827d89f00b5973de2effa1b4434ab49e2",
+        "duration_seconds": 18.13,
+        "id": "2609-156975-0004",
+        "relative_audio": "test-other/2609/156975/2609-156975-0004.flac",
+        "speaker": "2609",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "1402ad476154762d59fdbde4abdd6bed5666013670d682b1ea9b6558337c01af",
+        "duration_seconds": 3.205,
+        "id": "6432-63723-0025",
+        "relative_audio": "test-other/6432/63723/6432-63723-0025.flac",
+        "speaker": "6432",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "cd8541b57fa05b8e996c8f7c9d1eeeb3023ba6d7571627701772e7326e0fc913",
+        "duration_seconds": 5.155,
+        "id": "6070-63485-0007",
+        "relative_audio": "test-other/6070/63485/6070-63485-0007.flac",
+        "speaker": "6070",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "a96e4f43b2dc52f0277c29ad444db98befbe034a65e7f9ae864d584f656166a6",
+        "duration_seconds": 5.27,
+        "id": "3005-163399-0021",
+        "relative_audio": "test-other/3005/163399/3005-163399-0021.flac",
+        "speaker": "3005",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "993493b1e5670e678e30270a5b4500e7cb7575fe4c3f48919af6fe1213bffa46",
+        "duration_seconds": 4.355,
+        "id": "8131-117016-0041",
+        "relative_audio": "test-other/8131/117016/8131-117016-0041.flac",
+        "speaker": "8131",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "0a32b6fff50a3ee1437033df74bf786fd34a88d15955f4d91a0121a5d108b99f",
+        "duration_seconds": 3.065,
+        "id": "5764-299665-0042",
+        "relative_audio": "test-other/5764/299665/5764-299665-0042.flac",
+        "speaker": "5764",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "094a9ad698b7a34e2cbb38a6242463bc8a999b6bcfcc01dc2ebfa1f9ea34b3a4",
+        "duration_seconds": 5.925,
+        "id": "3764-168670-0055",
+        "relative_audio": "test-other/3764/168670/3764-168670-0055.flac",
+        "speaker": "3764",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "45f8516e3b06fed584848cc48bf5a91104afe85824bbe833d03677f9aa3a4e8e",
+        "duration_seconds": 7.91,
+        "id": "1998-29454-0023",
+        "relative_audio": "test-other/1998/29454/1998-29454-0023.flac",
+        "speaker": "1998",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "9bfe97835b141ff1f2fa1e3ebdd990a780bca297cb37dbcf37d328be594cb7f4",
+        "duration_seconds": 2.495,
+        "id": "533-1066-0016",
+        "relative_audio": "test-other/533/1066/533-1066-0016.flac",
+        "speaker": "533",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "2b3e1def01c716c1a78e9948c693da54fef851a9790ec32e23fec2ba9b714f2a",
+        "duration_seconds": 12.47,
+        "id": "7018-75789-0013",
+        "relative_audio": "test-other/7018/75789/7018-75789-0013.flac",
+        "speaker": "7018",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "10c8835c1872b1ea4dda9c0e71a5613e156f5e3a05d878d89a94d5955af90cf2",
+        "duration_seconds": 3.67,
+        "id": "3080-5032-0020",
+        "relative_audio": "test-other/3080/5032/3080-5032-0020.flac",
+        "speaker": "3080",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "9105c994413655d2dc4534d21d3d04e10a7ec22da1f932f4616ba334e512dfdb",
+        "duration_seconds": 13.83,
+        "id": "3997-180297-0005",
+        "relative_audio": "test-other/3997/180297/3997-180297-0005.flac",
+        "speaker": "3997",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "6abb1b56f5e61881e4eca4421fe41d98c0dbcfe190c1d0b7d8e272d7021c7460",
+        "duration_seconds": 1.995,
+        "id": "3528-168669-0014",
+        "relative_audio": "test-other/3528/168669/3528-168669-0014.flac",
+        "speaker": "3528",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "8d2eb60e725b9dd2089c97f168822f9205949ce45a994247b68b10b2f6ea263c",
+        "duration_seconds": 5.615,
+        "id": "6938-70848-0016",
+        "relative_audio": "test-other/6938/70848/6938-70848-0016.flac",
+        "speaker": "6938",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "e2185f350cf1bdf9e3e13af05d5ceac9ede91af541462599d8fb94f986cf6740",
+        "duration_seconds": 2.99,
+        "id": "4852-28319-0018",
+        "relative_audio": "test-other/4852/28319/4852-28319-0018.flac",
+        "speaker": "4852",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "90146584e399688ae7be65b77a4984384f026e19100b194e0f534f4d6cdb5eca",
+        "duration_seconds": 11.48,
+        "id": "2033-164914-0014",
+        "relative_audio": "test-other/2033/164914/2033-164914-0014.flac",
+        "speaker": "2033",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "99a7e80fc7ad7c37af2db4270f8820054817c6cb5e7fa0e7927f9d0472eac60e",
+        "duration_seconds": 6.72,
+        "id": "8188-269288-0031",
+        "relative_audio": "test-other/8188/269288/8188-269288-0031.flac",
+        "speaker": "8188",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "c26649de55ad80b75a2db2b8972f6da84fb3d384b940cc0328ca6d922f2d62bb",
+        "duration_seconds": 8.395,
+        "id": "5484-24318-0007",
+        "relative_audio": "test-other/5484/24318/5484-24318-0007.flac",
+        "speaker": "5484",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "1696afe8f6c6e43b00300aea82aa8d726ddb076ae40ec0d696057510c342ba33",
+        "duration_seconds": 12.92,
+        "id": "4198-61336-0016",
+        "relative_audio": "test-other/4198/61336/4198-61336-0016.flac",
+        "speaker": "4198",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "7b2b09195bd3e898b8a4a34f10b0eb25e9b69fcd061ce0b9234ab9f2da5fd7b3",
+        "duration_seconds": 4.85,
+        "id": "1688-142285-0063",
+        "relative_audio": "test-other/1688/142285/1688-142285-0063.flac",
+        "speaker": "1688",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "8f4bfa41972e5b382b331e9d9c9ccb28603def823e6bd079347399ef7ab0ae74",
+        "duration_seconds": 2.99,
+        "id": "3331-159605-0042",
+        "relative_audio": "test-other/3331/159605/3331-159605-0042.flac",
+        "speaker": "3331",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "dfabcb0fe2e47537ee47c420da78209e14f5950fbb815dc1669b47ba80723afd",
+        "duration_seconds": 14.615,
+        "id": "5442-41168-0027",
+        "relative_audio": "test-other/5442/41168/5442-41168-0027.flac",
+        "speaker": "5442",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "926eb8ca1896fa2f62c58338b88cb53a0246c92801a07eff040551122411ef8f",
+        "duration_seconds": 6.275,
+        "id": "4350-10919-0016",
+        "relative_audio": "test-other/4350/10919/4350-10919-0016.flac",
+        "speaker": "4350",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "1eaa0aaeab4366cee524fbe35b41adebac9422feb798b942f0b7de45273dcfa0",
+        "duration_seconds": 2.98,
+        "id": "4294-9934-0010",
+        "relative_audio": "test-other/4294/9934/4294-9934-0010.flac",
+        "speaker": "4294",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "8f37069af4da36731259de850e67a275870d81c41ce4f5c9eff8535dbe94f2ac",
+        "duration_seconds": 4.845,
+        "id": "8280-266249-0037",
+        "relative_audio": "test-other/8280/266249/8280-266249-0037.flac",
+        "speaker": "8280",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "e4cb5fb4ef1f8c1c586dd1d46cb245cae17c159c5d9b645c7d4f34282169fe4d",
+        "duration_seconds": 3.63,
+        "id": "3538-163622-0022",
+        "relative_audio": "test-other/3538/163622/3538-163622-0022.flac",
+        "speaker": "3538",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "918d880ac1dcdc8ec72d29755de51c09e1f5122b9b0f8c85c6d269a849ee37d7",
+        "duration_seconds": 4.46,
+        "id": "8461-258277-0007",
+        "relative_audio": "test-other/8461/258277/8461-258277-0007.flac",
+        "speaker": "8461",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "e93c86a85667d3ce64a2b465dc57ac731b7226e4849098c6d2b8b503a24b0b55",
+        "duration_seconds": 2.57,
+        "id": "7902-96594-0015",
+        "relative_audio": "test-other/7902/96594/7902-96594-0015.flac",
+        "speaker": "7902",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "812958a5af90a925ec0f318cd10ce032065bb1d136319707802bf7ad5eb38a8b",
+        "duration_seconds": 2.945,
+        "id": "7105-2330-0020",
+        "relative_audio": "test-other/7105/2330/7105-2330-0020.flac",
+        "speaker": "7105",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "90824d89ce1f525daf2058469ca39f8d5bd5f675f20f4779861681887d2c3356",
+        "duration_seconds": 2.27,
+        "id": "7975-280084-0013",
+        "relative_audio": "test-other/7975/280084/7975-280084-0013.flac",
+        "speaker": "7975",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "d40a5da65f434ae9dc7f7c61ddcd86a98968df56bc66dd2283839e2928118474",
+        "duration_seconds": 4.04,
+        "id": "6128-63244-0001",
+        "relative_audio": "test-other/6128/63244/6128-63244-0001.flac",
+        "speaker": "6128",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "f32e6f67b2a62dee77c8bf01f1fd1b0c7fbe247dfacfe7dddb7000593f43620d",
+        "duration_seconds": 7.28,
+        "id": "2414-159411-0029",
+        "relative_audio": "test-other/2414/159411/2414-159411-0029.flac",
+        "speaker": "2414",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "7a625344a3ddb0cd98d714d422950c1d8bdd6bfd28bda47bd8e3c72b736aa9ef",
+        "duration_seconds": 3.445,
+        "id": "367-293981-0005",
+        "relative_audio": "test-other/367/293981/367-293981-0005.flac",
+        "speaker": "367",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "d0e76bc0746abcea842dfe7dbc9237e33fca903f3c0b1e96cc70dce8819bbffc",
+        "duration_seconds": 8.85,
+        "id": "2609-156975-0033",
+        "relative_audio": "test-other/2609/156975/2609-156975-0033.flac",
+        "speaker": "2609",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "4974c11f186fab2f9edf243514795f1f5f7570cec7bdfed377e54206b2a8bd00",
+        "duration_seconds": 2.665,
+        "id": "6432-63722-0016",
+        "relative_audio": "test-other/6432/63722/6432-63722-0016.flac",
+        "speaker": "6432",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "d879628c67d53be720c6744d686969817c9b072e539aa1938019cdbfbbc912e8",
+        "duration_seconds": 2.405,
+        "id": "6070-86745-0015",
+        "relative_audio": "test-other/6070/86745/6070-86745-0015.flac",
+        "speaker": "6070",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "ce41bc41fecd5986cf8d0b24e868e24cb869e4dcdefbf3ec0a9b740dbdf203ab",
+        "duration_seconds": 4.27,
+        "id": "3005-163391-0017",
+        "relative_audio": "test-other/3005/163391/3005-163391-0017.flac",
+        "speaker": "3005",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "9600fbb212c795e941dc821f31c0bc7fee76ca4af2b319efc6a9cd5a697769ba",
+        "duration_seconds": 2.79,
+        "id": "8131-117016-0045",
+        "relative_audio": "test-other/8131/117016/8131-117016-0045.flac",
+        "speaker": "8131",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "5c841f2435638a45593d8568725b3803bc8417dba96e25a1ab34ce454dbb1dd6",
+        "duration_seconds": 4.635,
+        "id": "5764-299665-0043",
+        "relative_audio": "test-other/5764/299665/5764-299665-0043.flac",
+        "speaker": "5764",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "a5197ad31628bb07e14c5ca8013e30083056286598824ed6a77c96da12a8049b",
+        "duration_seconds": 5.78,
+        "id": "3764-168670-0050",
+        "relative_audio": "test-other/3764/168670/3764-168670-0050.flac",
+        "speaker": "3764",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "fda76701dd5ae1b9c513a00329b7c48bc3e724f9526cea2a5f698c8f1b4970b6",
+        "duration_seconds": 3.75,
+        "id": "1998-29454-0020",
+        "relative_audio": "test-other/1998/29454/1998-29454-0020.flac",
+        "speaker": "1998",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "9683b832fc497da370df147c3917c7d4443fd3860869fe6b76a530e2d4fe09c0",
+        "duration_seconds": 14.04,
+        "id": "533-131564-0017",
+        "relative_audio": "test-other/533/131564/533-131564-0017.flac",
+        "speaker": "533",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "5336c9802d6feb584fb6100cf4045b93f5c41734ff155337d27f13ac9404bf28",
+        "duration_seconds": 23.49,
+        "id": "7018-75789-0011",
+        "relative_audio": "test-other/7018/75789/7018-75789-0011.flac",
+        "speaker": "7018",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "3cc52d1888b13c937f8830f07e3d792b418bee5fa5ae50d7665193d9fc6aec35",
+        "duration_seconds": 7.105,
+        "id": "3080-5032-0026",
+        "relative_audio": "test-other/3080/5032/3080-5032-0026.flac",
+        "speaker": "3080",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "e700bbaf120ae0587b088c79e502a0dc31ec46b9d6d88d16c8d9da1d4a2fb741",
+        "duration_seconds": 2.005,
+        "id": "3997-182399-0014",
+        "relative_audio": "test-other/3997/182399/3997-182399-0014.flac",
+        "speaker": "3997",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "45bb29ba4d443476b1a2ec7c775f94836e3c5ed9b013868acb7f1756dea3eb05",
+        "duration_seconds": 2.66,
+        "id": "3528-168669-0114",
+        "relative_audio": "test-other/3528/168669/3528-168669-0114.flac",
+        "speaker": "3528",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "f1d36e00f0f5cc8857d745b7545d36fa6d964323b08dc3ed9889ac6bf0f18c79",
+        "duration_seconds": 4.52,
+        "id": "6938-70848-0010",
+        "relative_audio": "test-other/6938/70848/6938-70848-0010.flac",
+        "speaker": "6938",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "ed7d752e0b2a59ff702080a455806c7bafba6bc1ddb5662b482fe584e7f68f90",
+        "duration_seconds": 5.995,
+        "id": "4852-28319-0001",
+        "relative_audio": "test-other/4852/28319/4852-28319-0001.flac",
+        "speaker": "4852",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "7d486ef468d8d798a517279e3a21fbdca3bb9d76c8306c46647f28e6417fd9ea",
+        "duration_seconds": 4.46,
+        "id": "2033-164914-0007",
+        "relative_audio": "test-other/2033/164914/2033-164914-0007.flac",
+        "speaker": "2033",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "d2bfed5f1c1876bf8cc6eac30b1283ef9308225842a8451c43c42efbe0fb5b88",
+        "duration_seconds": 2.92,
+        "id": "8188-269288-0017",
+        "relative_audio": "test-other/8188/269288/8188-269288-0017.flac",
+        "speaker": "8188",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "ad77e1d24d094be65649ac8242867008b94d1bd5465edbf90c75cf1591df4556",
+        "duration_seconds": 3.51,
+        "id": "5484-24317-0023",
+        "relative_audio": "test-other/5484/24317/5484-24317-0023.flac",
+        "speaker": "5484",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "f7a6a6a05e1af20ba3c967e6ef96d314dfd2ce5b64d9fdd866b8f0936ce68b50",
+        "duration_seconds": 3.315,
+        "id": "4198-12259-0012",
+        "relative_audio": "test-other/4198/12259/4198-12259-0012.flac",
+        "speaker": "4198",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "3714c5c0ec3a7fc022545f1ba30447144a9b4007ec37beb3e5f055a70d57ff22",
+        "duration_seconds": 7.71,
+        "id": "1688-142285-0084",
+        "relative_audio": "test-other/1688/142285/1688-142285-0084.flac",
+        "speaker": "1688",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "dd755ea1cc13e3cbf8fa3259217c2d64bea32482f0aecd1c54acb0bca5c78141",
+        "duration_seconds": 3.755,
+        "id": "3331-159605-0044",
+        "relative_audio": "test-other/3331/159605/3331-159605-0044.flac",
+        "speaker": "3331",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "4a46e5bddecda880d717d6a1f11dd524f827febfcd7f2f4f377f0e39daa4dc67",
+        "duration_seconds": 9.715,
+        "id": "5442-32873-0007",
+        "relative_audio": "test-other/5442/32873/5442-32873-0007.flac",
+        "speaker": "5442",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "f7fd34177c935e0891adfcd4bb31d2f5b4716bb6ddfb8d7f31176fca000e6af2",
+        "duration_seconds": 4.575,
+        "id": "4350-10919-0018",
+        "relative_audio": "test-other/4350/10919/4350-10919-0018.flac",
+        "speaker": "4350",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "b927ef9ae2110fc61ceab55f4a3d94dc9e8dfb4b9c7a525bbd7523cd1136ac8c",
+        "duration_seconds": 6.92,
+        "id": "4294-9934-0009",
+        "relative_audio": "test-other/4294/9934/4294-9934-0009.flac",
+        "speaker": "4294",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "291c1b1edda288fb1c18c8c21d305dcfaa20d5e4e794cf8fdbced3bfd8a82920",
+        "duration_seconds": 9.94,
+        "id": "8280-266249-0042",
+        "relative_audio": "test-other/8280/266249/8280-266249-0042.flac",
+        "speaker": "8280",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "a993a8f00b7ca4be07ca60bae2116da7b5e7040dfcf293315f624c46cd7fd023",
+        "duration_seconds": 8.14,
+        "id": "3538-163624-0002",
+        "relative_audio": "test-other/3538/163624/3538-163624-0002.flac",
+        "speaker": "3538",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "ea1d36dd57f235a8b020be85d260521e0865c3a04d4a32499ae2d317cbbfecab",
+        "duration_seconds": 7.3,
+        "id": "8461-281231-0010",
+        "relative_audio": "test-other/8461/281231/8461-281231-0010.flac",
+        "speaker": "8461",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "9920684d10c4c4d8fe09abe3d484e43e95d05b3f88e70d69d501194c139be702",
+        "duration_seconds": 2.535,
+        "id": "7902-96592-0041",
+        "relative_audio": "test-other/7902/96592/7902-96592-0041.flac",
+        "speaker": "7902",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "552fda32d1a4572e5242be2dc590403a4e8026a11fb6a35b7231aa4705e4f0e3",
+        "duration_seconds": 23.01,
+        "id": "7105-2340-0005",
+        "relative_audio": "test-other/7105/2340/7105-2340-0005.flac",
+        "speaker": "7105",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "404c3afe01f634f5b4475ed50b8427720b801153197b15692909d34776d003a8",
+        "duration_seconds": 5.54,
+        "id": "7975-280057-0014",
+        "relative_audio": "test-other/7975/280057/7975-280057-0014.flac",
+        "speaker": "7975",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "6d115a7ec92b3cfcb6279fedb5023397a18e7041c99657952438af9a53b2fbf2",
+        "duration_seconds": 17.655,
+        "id": "6128-63240-0024",
+        "relative_audio": "test-other/6128/63240/6128-63240-0024.flac",
+        "speaker": "6128",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "a500addfe9b5de85f163c64b1f27ceb8baca0050f7675b55a62931f16b6aacd7",
+        "duration_seconds": 3.625,
+        "id": "2414-128292-0032",
+        "relative_audio": "test-other/2414/128292/2414-128292-0032.flac",
+        "speaker": "2414",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "137a515d62e7dc25d69be8c8d32a0a790506f7914d531bbabab4e5f4c8aa7325",
+        "duration_seconds": 15.005,
+        "id": "367-130732-0003",
+        "relative_audio": "test-other/367/130732/367-130732-0003.flac",
+        "speaker": "367",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "82a98d09146b34f70855f0c3079475ea5adbe5e91cbbf1c67e0a668d0fbdd36c",
+        "duration_seconds": 5.875,
+        "id": "2609-169640-0015",
+        "relative_audio": "test-other/2609/169640/2609-169640-0015.flac",
+        "speaker": "2609",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "ef142ba2111473f31f7967d15effff4669bc9c20eb6ded44e0316899c9f8ee01",
+        "duration_seconds": 3.69,
+        "id": "6432-63723-0002",
+        "relative_audio": "test-other/6432/63723/6432-63723-0002.flac",
+        "speaker": "6432",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "66338b0d221f93ae8e512e9adc6da26485ab28842fb66c1cab8ef06f5b7e2548",
+        "duration_seconds": 16.94,
+        "id": "6070-63485-0003",
+        "relative_audio": "test-other/6070/63485/6070-63485-0003.flac",
+        "speaker": "6070",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "782edeb395cf07e0236a848b98b9c7eedc41c07da7cd329385600f43ad9d8291",
+        "duration_seconds": 9.975,
+        "id": "3005-163389-0006",
+        "relative_audio": "test-other/3005/163389/3005-163389-0006.flac",
+        "speaker": "3005",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "f066cb2c4aaf67c56df99e921b94638374e1baabcc80cdea480a781b5190b555",
+        "duration_seconds": 5.75,
+        "id": "8131-117016-0007",
+        "relative_audio": "test-other/8131/117016/8131-117016-0007.flac",
+        "speaker": "8131",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "c77cf067c6810ab75d82bf8392dbec392950abba5cc8af9274cb6210acc81ed8",
+        "duration_seconds": 2.435,
+        "id": "5764-299665-0051",
+        "relative_audio": "test-other/5764/299665/5764-299665-0051.flac",
+        "speaker": "5764",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "70fe8e564f47a46afcca734f23ce956d280e340c731b8578e782cabe03849fc4",
+        "duration_seconds": 5.73,
+        "id": "3764-168671-0045",
+        "relative_audio": "test-other/3764/168671/3764-168671-0045.flac",
+        "speaker": "3764",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "1cd53016be2472d3dabfc5fbad7f7a05cb70d4f01d9c6d59d064a64c2c73f42b",
+        "duration_seconds": 3.735,
+        "id": "1998-29455-0009",
+        "relative_audio": "test-other/1998/29455/1998-29455-0009.flac",
+        "speaker": "1998",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "985d07fac3db39e0f520c3ed4013a1161f4d86014e4bf94eba5c7166a2d599df",
+        "duration_seconds": 4.105,
+        "id": "533-131556-0007",
+        "relative_audio": "test-other/533/131556/533-131556-0007.flac",
+        "speaker": "533",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "d4e19a3765998959ef01354833f7938ab96573f2f23b132c6858633b06bea74f",
+        "duration_seconds": 5.395,
+        "id": "7018-75789-0012",
+        "relative_audio": "test-other/7018/75789/7018-75789-0012.flac",
+        "speaker": "7018",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "9449519882962eb2b6f0e83f01889bcf0b44dbcdf2ba19e107c2864f3976884d",
+        "duration_seconds": 6.85,
+        "id": "3080-5040-0000",
+        "relative_audio": "test-other/3080/5040/3080-5040-0000.flac",
+        "speaker": "3080",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "6818276440faadc1844ca961d27b9ffe757043a1cab53e0de6551548dddca7fe",
+        "duration_seconds": 4.315,
+        "id": "3997-180294-0004",
+        "relative_audio": "test-other/3997/180294/3997-180294-0004.flac",
+        "speaker": "3997",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "56d0d0004b7e84a7aa9c45536ab3bc2bf7453ace7a89c8033f87f9b88a5a8f01",
+        "duration_seconds": 8.355,
+        "id": "3528-168669-0078",
+        "relative_audio": "test-other/3528/168669/3528-168669-0078.flac",
+        "speaker": "3528",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "11b076053801f22b186a0aa5ead8985db5a4d3a2ad6042c782e0c69716755731",
+        "duration_seconds": 4.525,
+        "id": "6938-70848-0020",
+        "relative_audio": "test-other/6938/70848/6938-70848-0020.flac",
+        "speaker": "6938",
+        "split": "test-other"
+      }
+    ],
+    "selection": "unchanged frozen ACAR-ASR-01 100-per-split selection"
+  },
+  "scope": "native installed Captions export on the frozen original 200 LibriSpeech recordings",
+  "source_commit": "42394a53d518beddf183413317f9e909dac58c04",
+  "tokenizer_sha256": "929c5252409436dce1b38a75d1abbcb5e132d170d8e324e4e04ed915fa2d22df",
+  "wall_cap_seconds": 3600
+}
