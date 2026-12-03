@@ -1,0 +1,81 @@
+{
+  "caption_valid_count": 10,
+  "end_to_end_rtf": 0.9035623251953371,
+  "normalizer_revision": "cea6c491699709041dcc16da057133857c439ff9",
+  "pooled": {
+    "completed_only": {
+      "D": 1,
+      "I": 2,
+      "N": 193,
+      "S": 6,
+      "accuracy_1_minus_wer": 0.9533678756476685,
+      "utterances": 10,
+      "wer": 0.046632124352331605
+    },
+    "coverage": 1.0,
+    "failure_inclusive": {
+      "D": 1,
+      "I": 2,
+      "N": 193,
+      "S": 6,
+      "accuracy_1_minus_wer": 0.9533678756476685,
+      "utterances": 10,
+      "wer": 0.046632124352331605
+    }
+  },
+  "prediction_freeze_sha256": "d029f3e53404a8d1ef5b176d67f1fee0940483bc677086eb00333160e5bc347e",
+  "recognition_wall_seconds": 59.44084756297525,
+  "scientific_status": "executed",
+  "scope": "10 held-out utterances; workflow qualification, not matched model comparison or SOTA",
+  "scorer_versions": {
+    "jiwer": "4.0.0",
+    "rapidfuzz": "3.14.7",
+    "regex": "2026.12.2"
+  },
+  "splits": {
+    "test-clean": {
+      "completed_only": {
+        "D": 0,
+        "I": 0,
+        "N": 111,
+        "S": 3,
+        "accuracy_1_minus_wer": 0.972972972972973,
+        "utterances": 5,
+        "wer": 0.02702702702702703
+      },
+      "coverage": 1.0,
+      "failure_inclusive": {
+        "D": 0,
+        "I": 0,
+        "N": 111,
+        "S": 3,
+        "accuracy_1_minus_wer": 0.972972972972973,
+        "utterances": 5,
+        "wer": 0.02702702702702703
+      }
+    },
+    "test-other": {
+      "completed_only": {
+        "D": 1,
+        "I": 2,
+        "N": 82,
+        "S": 3,
+        "accuracy_1_minus_wer": 0.926829268292683,
+        "utterances": 5,
+        "wer": 0.07317073170731707
+      },
+      "coverage": 1.0,
+      "failure_inclusive": {
+        "D": 1,
+        "I": 2,
+        "N": 82,
+        "S": 3,
+        "accuracy_1_minus_wer": 0.926829268292683,
+        "utterances": 5,
+        "wer": 0.07317073170731707
+      }
+    }
+  },
+  "timing_accuracy": "not scored",
+  "unsupported_content": "not adjudicated"
+}
