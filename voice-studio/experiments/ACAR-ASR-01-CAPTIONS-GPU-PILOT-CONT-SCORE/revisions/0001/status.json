@@ -1,0 +1,96 @@
+{
+  "caption_valid_count": 200,
+  "end_to_end_rtf": 0.7574156959561621,
+  "normalizer_revision": "cea6c491699709041dcc16da057133857c439ff9",
+  "pooled": {
+    "all_attempted_and_missing_as_deletions": {
+      "D": 7,
+      "I": 7,
+      "N": 4093,
+      "S": 71,
+      "accuracy_1_minus_wer": 0.9792328365502077,
+      "utterances": 200,
+      "wer": 0.02076716344979233
+    },
+    "completed_only": {
+      "D": 7,
+      "I": 7,
+      "N": 4093,
+      "S": 71,
+      "accuracy_1_minus_wer": 0.9792328365502077,
+      "utterances": 200,
+      "wer": 0.02076716344979233
+    },
+    "coverage": 1.0,
+    "speaker_cluster_bootstrap_all_95pct": [
+      0.015300296871431834,
+      0.027106227106227107
+    ],
+    "speaker_groups": 73
+  },
+  "prediction_freeze_sha256": "a0546a1768c8dc51fb0c3b71f48148ff8cd3cec43ddb9c12df77675e1496e243",
+  "recognition_wall_seconds": 1159.675385,
+  "scientific_status": "executed",
+  "scope": "200-item subset; no full-split leaderboard comparison",
+  "scorer_versions": {
+    "jiwer": "4.0.0",
+    "rapidfuzz": "3.14.7",
+    "regex": "2026.12.2"
+  },
+  "splits": {
+    "test-clean": {
+      "all_attempted_and_missing_as_deletions": {
+        "D": 4,
+        "I": 3,
+        "N": 2349,
+        "S": 28,
+        "accuracy_1_minus_wer": 0.9851000425713069,
+        "utterances": 100,
+        "wer": 0.01489995742869306
+      },
+      "completed_only": {
+        "D": 4,
+        "I": 3,
+        "N": 2349,
+        "S": 28,
+        "accuracy_1_minus_wer": 0.9851000425713069,
+        "utterances": 100,
+        "wer": 0.01489995742869306
+      },
+      "coverage": 1.0,
+      "speaker_cluster_bootstrap_all_95pct": [
+        0.009777082518576457,
+        0.020883924235065566
+      ],
+      "speaker_groups": 40
+    },
+    "test-other": {
+      "all_attempted_and_missing_as_deletions": {
+        "D": 3,
+        "I": 4,
+        "N": 1744,
+        "S": 43,
+        "accuracy_1_minus_wer": 0.9713302752293578,
+        "utterances": 100,
+        "wer": 0.028669724770642203
+      },
+      "completed_only": {
+        "D": 3,
+        "I": 4,
+        "N": 1744,
+        "S": 43,
+        "accuracy_1_minus_wer": 0.9713302752293578,
+        "utterances": 100,
+        "wer": 0.028669724770642203
+      },
+      "coverage": 1.0,
+      "speaker_cluster_bootstrap_all_95pct": [
+        0.01894150417827298,
+        0.04047890535917902
+      ],
+      "speaker_groups": 33
+    }
+  },
+  "timing_accuracy": "not scored",
+  "unsupported_content": "not independently adjudicated; insertions are not a hallucination count"
+}
