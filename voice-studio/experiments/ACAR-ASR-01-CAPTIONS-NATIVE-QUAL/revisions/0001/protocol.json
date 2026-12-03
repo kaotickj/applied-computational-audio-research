@@ -1,0 +1,99 @@
+{
+  "alignment_sha256": "488fd4f16de84438ffc945334278c1b9fb9b7159a806c1080b16111a958c945d",
+  "backend": "native fast_runtime CPU small.en int8; no forced GPU route",
+  "dataset": "OpenSLR SLR12 CC BY 4.0; Panayotov et al. ICASSP 2015; https://www.openslr.org/12/",
+  "limitations": "Native export CLI, not interactive GUI; distinct held-out sample; no paired comparison; timing accuracy not evaluated; no reference text during export",
+  "model_sha256": "62b2a45b05ee59acb4a5341b33ee35e041395d378d418a18acfe4c9e768ee37a",
+  "prior_score_commit": "0b21d2703c87ab0a0294b760055f0527eccf3c6b",
+  "runner_sha256": "b395b3c8e0e34d6514966ca15560e87a89ae7ed8674318cbe242e323cf3cee1c",
+  "sample_manifest": {
+    "original_manifest_sha256": "522310f2694176a9492b84698d6d338a352d63befce7d38277668d75c75fa83b",
+    "rows": [
+      {
+        "audio_sha256": "c5906494d7d45442ea8d1c8fd544097d57df7bf77b8698b474b867f711677772",
+        "duration_seconds": 5.61,
+        "id": "2300-131720-0038",
+        "relative_audio": "LibriSpeech/test-clean/2300/131720/2300-131720-0038.flac",
+        "speaker": "2300",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "275ad09671d0219a846e771f4f793eb1991918e40a6efd2c305a9beb391fb3ca",
+        "duration_seconds": 2.31,
+        "id": "5105-28241-0010",
+        "relative_audio": "LibriSpeech/test-clean/5105/28241/5105-28241-0010.flac",
+        "speaker": "5105",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "d94b8c28ac1fa90b2641f97e1e4e02c8b6d4de203b4f8c2fea00240a743afccf",
+        "duration_seconds": 8.56,
+        "id": "1188-133604-0005",
+        "relative_audio": "LibriSpeech/test-clean/1188/133604/1188-133604-0005.flac",
+        "speaker": "1188",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "c19b4157ed991d17f65e20f3969c46e2a806ee3b567ecd8dd52ad00b7fffcdd9",
+        "duration_seconds": 14.505,
+        "id": "3570-5694-0006",
+        "relative_audio": "LibriSpeech/test-clean/3570/5694/3570-5694-0006.flac",
+        "speaker": "3570",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "40eaeabff0e794792fa17878ee4fdf9f1b4f2d24ae41766182c3379bf822c11d",
+        "duration_seconds": 5.555,
+        "id": "6829-68769-0031",
+        "relative_audio": "LibriSpeech/test-clean/6829/68769/6829-68769-0031.flac",
+        "speaker": "6829",
+        "split": "test-clean"
+      },
+      {
+        "audio_sha256": "3bd8a8c314fd393504eadc909651ce21fc87bfc5b697a5266853e7fa0fff1258",
+        "duration_seconds": 2.05,
+        "id": "2033-164915-0000",
+        "relative_audio": "LibriSpeech/test-other/2033/164915/2033-164915-0000.flac",
+        "speaker": "2033",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "a2ba53a795c7d4219007e2e47a84c6aa01ba48e50bd05f43cfb36215f73af108",
+        "duration_seconds": 3.785,
+        "id": "3764-168670-0008",
+        "relative_audio": "LibriSpeech/test-other/3764/168670/3764-168670-0008.flac",
+        "speaker": "3764",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "ad48f5c46a43e8a670b81a70bdc1dc6c0444785ec36dad8e6e1e760e200c04ed",
+        "duration_seconds": 5.11,
+        "id": "3005-163389-0008",
+        "relative_audio": "LibriSpeech/test-other/3005/163389/3005-163389-0008.flac",
+        "speaker": "3005",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "54185b02bbf428df6d119e77e7fa02ada59f0d194815a8ccfe72ac01a9efa1b5",
+        "duration_seconds": 14.805,
+        "id": "533-131562-0009",
+        "relative_audio": "LibriSpeech/test-other/533/131562/533-131562-0009.flac",
+        "speaker": "533",
+        "split": "test-other"
+      },
+      {
+        "audio_sha256": "5cbb83ab9875fd4ff92539476d7d2ec4580a3e459434d1d9d87d9ec944abec9b",
+        "duration_seconds": 3.495,
+        "id": "3331-159605-0022",
+        "relative_audio": "LibriSpeech/test-other/3331/159605/3331-159605-0022.flac",
+        "speaker": "3331",
+        "split": "test-other"
+      }
+    ],
+    "selection": "sha256 rank of fixed seed + split + ID; first five distinct speakers per split; excludes original 200 IDs; audio only"
+  },
+  "scope": "native installed Captions export worker qualification on 10 held-out LibriSpeech recordings",
+  "source_commit": "42394a53d518beddf183413317f9e909dac58c04",
+  "tokenizer_sha256": "929c5252409436dce1b38a75d1abbcb5e132d170d8e324e4e04ed915fa2d22df",
+  "wall_cap_seconds": 900
+}

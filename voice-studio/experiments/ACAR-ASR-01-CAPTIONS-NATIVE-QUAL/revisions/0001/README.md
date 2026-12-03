@@ -1,0 +1,1 @@
+ACAR-ASR-01 native Captions qualification; ten held-out LibriSpeech recordings. Source and protocol identity in protocol.json. Private predictions, paths and logs stay local. No full-split SOTA or temporal accuracy claim. AI assistance: ChatGPT.
