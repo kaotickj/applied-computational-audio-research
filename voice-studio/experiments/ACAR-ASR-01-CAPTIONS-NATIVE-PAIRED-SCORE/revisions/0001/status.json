@@ -1,0 +1,169 @@
+{
+  "caption_valid_count": 199,
+  "end_to_end_rtf": 0.7162339530915698,
+  "gpu_prediction_freeze_sha256": "a0546a1768c8dc51fb0c3b71f48148ff8cd3cec43ddb9c12df77675e1496e243",
+  "normalizer_revision": "cea6c491699709041dcc16da057133857c439ff9",
+  "pooled": {
+    "completed_only": {
+      "D": 21,
+      "I": 15,
+      "N": 4072,
+      "S": 125,
+      "accuracy_1_minus_wer": 0.9604616895874263,
+      "utterances": 199,
+      "wer": 0.03953831041257368
+    },
+    "completed_only_bootstrap_95pct_pp": [
+      1.2817352723687452,
+      2.483564645726808
+    ],
+    "coverage": 0.995,
+    "cpu_minus_gpu_completed_only_pp": 1.866404715127702,
+    "cpu_minus_gpu_wer_pp": 2.3698998289763007,
+    "failure_inclusive": {
+      "D": 42,
+      "I": 15,
+      "N": 4093,
+      "S": 125,
+      "accuracy_1_minus_wer": 0.9555338382604447,
+      "utterances": 200,
+      "wer": 0.04446616173955534
+    },
+    "gpu_on_completed_cpu_ids": {
+      "D": 7,
+      "I": 7,
+      "N": 4072,
+      "S": 71,
+      "accuracy_1_minus_wer": 0.9791257367387033,
+      "utterances": 199,
+      "wer": 0.02087426326129666
+    },
+    "gpu_on_same_ids": {
+      "D": 7,
+      "I": 7,
+      "N": 4093,
+      "S": 71,
+      "accuracy_1_minus_wer": 0.9792328365502077,
+      "utterances": 200,
+      "wer": 0.02076716344979233
+    },
+    "speaker_cluster_bootstrap_95pct_pp": [
+      1.4046984742068298,
+      3.775883069427527
+    ],
+    "speaker_groups": 73
+  },
+  "prediction_freeze_sha256": "7d8c77d4267696b53829ebdece66b7a60225b206b4a814ecc677b6b2609f02ca",
+  "recognition_wall_seconds": 1096.622225124971,
+  "scientific_status": "executed",
+  "scope": "200 selected utterances; native CPU versus frozen GPU workflows",
+  "scorer_versions": {
+    "jiwer": "4.0.0",
+    "rapidfuzz": "3.14.7",
+    "regex": "2026.12.2"
+  },
+  "splits": {
+    "test-clean": {
+      "completed_only": {
+        "D": 12,
+        "I": 6,
+        "N": 2328,
+        "S": 39,
+        "accuracy_1_minus_wer": 0.9755154639175257,
+        "utterances": 99,
+        "wer": 0.024484536082474227
+      },
+      "completed_only_bootstrap_95pct_pp": [
+        0.3651538862806468,
+        1.6858917480035491
+      ],
+      "coverage": 0.99,
+      "cpu_minus_gpu_completed_only_pp": 0.9450171821305842,
+      "cpu_minus_gpu_wer_pp": 1.8305661983822905,
+      "failure_inclusive": {
+        "D": 33,
+        "I": 6,
+        "N": 2349,
+        "S": 39,
+        "accuracy_1_minus_wer": 0.966794380587484,
+        "utterances": 100,
+        "wer": 0.033205619412515965
+      },
+      "gpu_on_completed_cpu_ids": {
+        "D": 4,
+        "I": 3,
+        "N": 2328,
+        "S": 28,
+        "accuracy_1_minus_wer": 0.9849656357388317,
+        "utterances": 99,
+        "wer": 0.015034364261168385
+      },
+      "gpu_on_same_ids": {
+        "D": 4,
+        "I": 3,
+        "N": 2349,
+        "S": 28,
+        "accuracy_1_minus_wer": 0.9851000425713069,
+        "utterances": 100,
+        "wer": 0.01489995742869306
+      },
+      "speaker_cluster_bootstrap_95pct_pp": [
+        0.4668534080298787,
+        4.006163328197227
+      ],
+      "speaker_groups": 40
+    },
+    "test-other": {
+      "completed_only": {
+        "D": 9,
+        "I": 9,
+        "N": 1744,
+        "S": 86,
+        "accuracy_1_minus_wer": 0.9403669724770642,
+        "utterances": 100,
+        "wer": 0.05963302752293578
+      },
+      "completed_only_bootstrap_95pct_pp": [
+        2.0130254588513914,
+        4.296212549462973
+      ],
+      "coverage": 1.0,
+      "cpu_minus_gpu_completed_only_pp": 3.096330275229358,
+      "cpu_minus_gpu_wer_pp": 3.096330275229358,
+      "failure_inclusive": {
+        "D": 9,
+        "I": 9,
+        "N": 1744,
+        "S": 86,
+        "accuracy_1_minus_wer": 0.9403669724770642,
+        "utterances": 100,
+        "wer": 0.05963302752293578
+      },
+      "gpu_on_completed_cpu_ids": {
+        "D": 3,
+        "I": 4,
+        "N": 1744,
+        "S": 43,
+        "accuracy_1_minus_wer": 0.9713302752293578,
+        "utterances": 100,
+        "wer": 0.028669724770642203
+      },
+      "gpu_on_same_ids": {
+        "D": 3,
+        "I": 4,
+        "N": 1744,
+        "S": 43,
+        "accuracy_1_minus_wer": 0.9713302752293578,
+        "utterances": 100,
+        "wer": 0.028669724770642203
+      },
+      "speaker_cluster_bootstrap_95pct_pp": [
+        2.0130254588513914,
+        4.296212549462973
+      ],
+      "speaker_groups": 33
+    }
+  },
+  "timing_accuracy": "not scored",
+  "unsupported_content": "not independently adjudicated; insertions are not hallucination counts"
+}

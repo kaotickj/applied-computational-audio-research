@@ -1,0 +1,1 @@
+ACAR-ASR-01 paired native Captions export on 200 selected LibriSpeech recordings. Private predictions, paths and logs stay local. No timing accuracy or full-split SOTA claim. AI assistance: ChatGPT Work.
