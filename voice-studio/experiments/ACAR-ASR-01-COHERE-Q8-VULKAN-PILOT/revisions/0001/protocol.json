@@ -1,0 +1,20 @@
+{
+  "audio_seconds": 1531.095,
+  "backend": "Vulkan0 RX 7600 XT; fail closed on CPU fallback",
+  "decoder": "installed Handy batch defaults, no override",
+  "handy_binary_sha256": "c14fd6fe63b89467b6c6ebcbd4b01b049a95b630a1a21b118e70a1706558e867",
+  "handy_version": "0.10.1",
+  "limitations": "headless Handy CLI, not Voice Studio integration; no word timing or physical alignment accuracy",
+  "model_id": "handy-computer/cohere-transcribe-03-2026-gguf/cohere-transcribe-03-2026-Q8_0.gguf",
+  "model_sha256": "931916663432fd895423a4291a8400221802b288967ca2d435fc5e3141c9e71e",
+  "preprocessing": "ffmpeg 16 kHz mono PCM16, per utterance",
+  "qualification_commit": "bf86ef86ccaac1d436b0406f0d9e6b715f376620",
+  "quantization": "Q8_0",
+  "reference_isolation": "bubblewrap excludes reference tree and network; predictions frozen before separate scoring",
+  "sample_count": 200,
+  "scope": "Cohere Q8 Vulkan recognition on frozen ACAR-ASR-01 200-ID selection",
+  "selection_manifest_sha256": "522310f2694176a9492b84698d6d338a352d63befce7d38277668d75c75fa83b",
+  "transcribe_library_sha256": "640e42b7797bc442320fbe4adfbfa653e09b842661b90db5e9c460a568abe779",
+  "vulkan_library_sha256": "396732e5f0b0a210bef1c7dcd72bbfaa99055dd945ea7cdaadf22513fa905016",
+  "wall_cap_seconds": 3600
+}

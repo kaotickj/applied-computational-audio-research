@@ -1,0 +1,1 @@
+ACAR-ASR-01 Cohere Q8 Vulkan recognition on 200 frozen LibriSpeech clips. References remain absent during inference. No timing or production claim. Private outputs remain local. AI assistance: ChatGPT Work.
