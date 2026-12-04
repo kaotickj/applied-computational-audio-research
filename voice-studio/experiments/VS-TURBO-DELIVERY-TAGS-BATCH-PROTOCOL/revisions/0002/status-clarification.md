@@ -1,0 +1,5 @@
+# Status clarification: Turbo delivery-tag review
+
+The read-only checks and literature review in [revision 1](https://github.com/kaotickj/applied-computational-audio-research/commit/90c4fe8dd49ffc3696200574a68c435262853481) completed. The finalizer labeled that archival command unknown because it does not accept the runner-declared status proposed. This revision distinguishes execution of the documentation and tokenizer/planner audit from pending execution of the proposed listening protocol. Revision 1 contains the full findings and references.
+
+Confirmed observations: the three square-bracket delivery tags resolve to dedicated token IDs; the pair retains its input order; the tested angle-bracket pair does not map to those IDs; and Voice Studio does not repeat an opening pair automatically across export parts or internal synthesis calls. The effect of those tags on delivery, tag interaction, and joins remains untested in this review. No model inference, listening trial or application change.
