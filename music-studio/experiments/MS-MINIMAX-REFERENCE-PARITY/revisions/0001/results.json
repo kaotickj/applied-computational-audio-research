@@ -1,0 +1,72 @@
+{
+  "scientific_status": "executed",
+  "new_generations": 1,
+  "reference_source": "https://huggingface.co/MiniMaxAI/MiniMax-Music3/tree/a3a1c4cbe09d24a845a66bc57da399ef83f5e4e1",
+  "reference_sha256": "0d7c582e9c53eb1a83333906964294b6053e81c342cd62167da1514f375ea6d9",
+  "example_script_sha256": "9c1f8416cc740164021d6701ac325f0c1ee8cd16e55b201415b866749bd851c2",
+  "worker_sha256": "771f41be81bb856cbe96a922d4a59f74746183447e509ee309ec8cc2062a42a2",
+  "engine_sha256": "6efd9b98af52598857183c250429d2638c25c9194826226bec66183282c9a64f",
+  "local_comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "scope": "One developer example, not a cloud reproduction or isolated causal test.",
+  "reference": {
+    "seconds": 284.850781,
+    "rate": 32000,
+    "codec": "pcm_s16le"
+  },
+  "request_controls": {
+    "seed": 0,
+    "max_duration": 360,
+    "cfg_scale": 1.7,
+    "top_k": 50,
+    "steps": 30,
+    "cfg": 1.7,
+    "sampler": "euler",
+    "scheduler": "simple",
+    "tiled_vae": {
+      "tile_size": 1536,
+      "overlap": 64
+    }
+  },
+  "caption_sha256": "6b66ce5b6a705916c38674777c6e127e284f00be09eaff5475ae46a94faa2a36",
+  "lyrics_sha256": "49b7e5ea8a4da45a4fc8ae72faffc51a02f0ec01249e617997dbe52ba957c742",
+  "local": {
+    "seconds": 276.48,
+    "rate": 44100,
+    "codec": "pcm_f32le"
+  },
+  "local_sha256": "23ddae927e85a18b94b3f59bb6b27add9137f8d49dc90b0fd0cf891a6d6099aa",
+  "timing": {
+    "clip_loaded": 0.7512186280218884,
+    "gpu_peak_allocated_bytes": 13209413632,
+    "gpu_peak_reserved_bytes": 13969129472,
+    "autoregression_complete": 921.9060485539958,
+    "generated_conditioning_seconds": 276.48,
+    "dit_loaded": 922.4398042580578,
+    "diffusion_complete": 1724.0694042440737,
+    "decode_complete": 1781.614310726989,
+    "wav_saved": 1781.9763578550192
+  },
+  "listening_30_seconds": {
+    "target_lufs": -23.0,
+    "reference": {
+      "lufs": -17.48,
+      "true_peak_dbtp": -2.59,
+      "gain_db": -5.52,
+      "playback": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -8.11
+      },
+      "playback_sha256": "54442a5c9d3cbc4676839e3c448f13bff8e7504ba2f2803ce28df5463f3973a3"
+    },
+    "local": {
+      "lufs": -16.51,
+      "true_peak_dbtp": 0.28,
+      "gain_db": -6.489999999999998,
+      "playback": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -6.21
+      },
+      "playback_sha256": "705e42dce52f7c0a7f0d3bb241bc590c5d94c7ad3f7a4c806e04d856d49e6dd8"
+    }
+  }
+}
