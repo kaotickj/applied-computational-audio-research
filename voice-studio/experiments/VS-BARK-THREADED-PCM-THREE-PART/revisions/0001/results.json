@@ -1,0 +1,36 @@
+{
+  "scientific_status": "executed",
+  "test": "Single three-segment carried-history Bark feasibility check.",
+  "segments": 3,
+  "added_join_frames": 0,
+  "seeds": [
+    420431,
+    420432,
+    420433
+  ],
+  "temperature": [
+    0.7,
+    0.7,
+    0.5
+  ],
+  "quality_rating": "not yet assessed; one unpaired descriptive sample",
+  "disclosure": "Only timing and join-integrity checks. Audio and histories remain private.",
+  "backend": "ROCm",
+  "total_seconds": 17.093,
+  "segment_seconds": [
+    6.107,
+    5.147,
+    5.84
+  ],
+  "join_timestamps_s": [
+    6.107,
+    11.253
+  ],
+  "sample_discontinuities_pcm16": [
+    6343,
+    3917
+  ],
+  "concatenation_pcm_exact": true,
+  "history_tail_target_seconds": 2.48,
+  "limitations": "PCM integrity does not rule out generated artifacts, audible changes, or omissions. No comparison against fixed history for this separate passage."
+}
