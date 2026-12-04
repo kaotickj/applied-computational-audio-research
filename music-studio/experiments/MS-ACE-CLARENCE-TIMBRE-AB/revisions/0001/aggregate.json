@@ -1,0 +1,39 @@
+{
+  "status": "executed",
+  "engine_revision": "de858d8e1a94f0e1939cf9bdd8ff7d9631953077",
+  "seed": 20261123,
+  "seconds": 60,
+  "source_strength": 0.5,
+  "task_type": "cover-nofsq",
+  "steps": 50,
+  "device": "Vulkan0 AMD Radeon RX 7600 XT",
+  "conditions": [
+    {
+      "label": "A",
+      "reference_encoded_frames": 0,
+      "wall_seconds": 20.555,
+      "raw_sha256": "040bcf74d4a3be9cc8cc384606ddecce334c86ecf2c19f7acb0c59e905406d4a",
+      "duration_seconds": 60.0,
+      "playback_lufs": -23.0,
+      "playback_true_peak_dbtp": -7.5,
+      "playback_sha256": "34b3b494c36081e8f333040058eecb2672a6c88a805fa8df3f6dcb729eeaf44d"
+    },
+    {
+      "label": "B",
+      "reference_encoded_frames": 625,
+      "wall_seconds": 21.154,
+      "raw_sha256": "67d2f2302f02c8392a857bc9cbfa49838db71e5dec42c991dfa3dbcfd129388e",
+      "duration_seconds": 60.0,
+      "playback_lufs": -23.0,
+      "playback_true_peak_dbtp": -7.5,
+      "playback_sha256": "a37db14420698492a0761defe2a5e7e621373418741c5bd5843eb3fc7317df68"
+    }
+  ],
+  "limitations": "Single source, seed and setting. Waveforms and diagnostics do not establish vocal identity, intelligibility, groove fidelity or quality. Listening pending.",
+  "model_sha256": {
+    "acestep-v15-sft-Q8_0.gguf": "17f1984e48aaab27b3eb8ccbf0b754a6656e677884c60ea7003845cfc0059b70",
+    "vae-BF16.gguf": "0599862ac5d15cd308e1d2e368373aea6c02e25ebd1737ad4a4562a0901b0ef8",
+    "Qwen3-Embedding-0.6B-Q8_0.gguf": "972f23255e46adfe744a0eb9a0039f3c63988f65753b0968d776e8b27168c321"
+  },
+  "target_lufs": -23.0
+}
