@@ -1,0 +1,99 @@
+{
+  "model": "handy-computer/Voxtral-Mini-3B-2507-gguf/Voxtral-Mini-3B-2507-Q8_0.gguf",
+  "revision": "5690205813042c07cbaa86d2a9dcc585fcd31304",
+  "model_sha256": "06b4dd04e32953ccab0d417125bdd728ec031431596ed5e80123c3c66f29ddc2",
+  "backend": "Vulkan0",
+  "duration_s": 354.1420625,
+  "inference_ms": 44598,
+  "load_ms": 3062,
+  "supervised_seconds": 48.216,
+  "matched_pcm": true,
+  "whole_requests": 1,
+  "retained_qwen_requests": 9,
+  "voxtral": {
+    "words": 315,
+    "loop": {
+      "span": 0,
+      "cycles": 0,
+      "period": 0
+    },
+    "strict": {
+      "N": 245,
+      "hypothesis_words": 315,
+      "S": 33,
+      "D": 3,
+      "I": 73,
+      "edits": 109,
+      "WER": 0.44489796,
+      "one_minus_WER": 0.55510204,
+      "lines": 44,
+      "all_deleted_lines": 0,
+      "deletion_runs": [
+        1,
+        1,
+        1
+      ],
+      "terminal_deletions": 0
+    },
+    "sensitivity": {
+      "N": 245,
+      "hypothesis_words": 308,
+      "S": 26,
+      "D": 3,
+      "I": 66,
+      "edits": 95,
+      "WER": 0.3877551,
+      "one_minus_WER": 0.6122449,
+      "lines": 44,
+      "all_deleted_lines": 0,
+      "deletion_runs": [
+        1,
+        1,
+        1
+      ],
+      "terminal_deletions": 0
+    }
+  },
+  "qwen": {
+    "words": 253,
+    "loop": {
+      "span": 0,
+      "cycles": 0,
+      "period": 0
+    },
+    "strict": {
+      "N": 245,
+      "hypothesis_words": 253,
+      "S": 13,
+      "D": 1,
+      "I": 9,
+      "edits": 23,
+      "WER": 0.09387755,
+      "one_minus_WER": 0.90612245,
+      "lines": 44,
+      "all_deleted_lines": 0,
+      "deletion_runs": [
+        1
+      ],
+      "terminal_deletions": 0
+    },
+    "sensitivity": {
+      "N": 245,
+      "hypothesis_words": 245,
+      "S": 5,
+      "D": 1,
+      "I": 1,
+      "edits": 7,
+      "WER": 0.02857143,
+      "one_minus_WER": 0.97142857,
+      "lines": 44,
+      "all_deleted_lines": 0,
+      "deletion_runs": [
+        1
+      ],
+      "terminal_deletions": 0
+    }
+  },
+  "source": "Existing HTDemucs vocals. Exposed case. No native split stems for this recording.",
+  "new_listening": false
+}
