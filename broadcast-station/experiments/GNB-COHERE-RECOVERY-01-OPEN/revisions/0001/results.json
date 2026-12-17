@@ -1,0 +1,221 @@
+{
+  "versions": {
+    "faster-whisper": "1.2.1",
+    "ctranslate2": "4.9.1",
+    "numpy": "2.5.5"
+  },
+  "model_sha256": "69f74147e3334731bc3a76048724833325d2ec74642fb52620eda87352e3d4f1",
+  "dbfs_rms_100ms_median_p95_max": {
+    "opening": [
+      -80.67,
+      -23.62,
+      -21.75
+    ],
+    "following": [
+      -41.69,
+      -17.22,
+      -14.81
+    ]
+  },
+  "runtime_seconds": {
+    "opening": 20.909,
+    "context": 32.054,
+    "guitar": 8.467,
+    "repeat": 12.81
+  },
+  "guitar": {
+    "words": 0,
+    "loop": {
+      "span": 0,
+      "cycles": 0,
+      "period": 0
+    }
+  },
+  "repeat": {
+    "words": 34,
+    "loop": {
+      "span": 0,
+      "cycles": 0,
+      "period": 0
+    },
+    "repeat_exact": 1,
+    "repeat_approximate": 2
+  },
+  "original": {
+    "words": 250,
+    "loop": {
+      "span": 0,
+      "cycles": 0,
+      "period": 0
+    },
+    "strict": {
+      "N": 245,
+      "hypothesis_words": 250,
+      "S": 22,
+      "D": 1,
+      "I": 6,
+      "edits": 29,
+      "WER": 0.11836735,
+      "one_minus_WER": 0.88163265,
+      "lines": 44,
+      "all_deleted_lines": 0,
+      "deletion_runs": [
+        1
+      ],
+      "terminal_deletions": 0
+    },
+    "sensitivity": {
+      "N": 245,
+      "hypothesis_words": 245,
+      "S": 15,
+      "D": 3,
+      "I": 3,
+      "edits": 21,
+      "WER": 0.08571429,
+      "one_minus_WER": 0.91428571,
+      "lines": 44,
+      "all_deleted_lines": 0,
+      "deletion_runs": [
+        1,
+        1,
+        1
+      ],
+      "terminal_deletions": 0
+    }
+  },
+  "initial_exact_words": 13,
+  "opening": {
+    "hypothesis": {
+      "words": 4,
+      "loop": {
+        "span": 0,
+        "cycles": 0,
+        "period": 0
+      }
+    },
+    "initial_exact": 0,
+    "first_timestamp": 8.379999999999999,
+    "inside": 3,
+    "crossing": 0,
+    "after": 0,
+    "invalid_or_empty": 1,
+    "after_prefix_match": 0,
+    "if_prefixed": {
+      "words": 253,
+      "loop": {
+        "span": 0,
+        "cycles": 0,
+        "period": 0
+      },
+      "strict": {
+        "N": 245,
+        "hypothesis_words": 253,
+        "S": 22,
+        "D": 1,
+        "I": 9,
+        "edits": 32,
+        "WER": 0.13061224,
+        "one_minus_WER": 0.86938776,
+        "lines": 44,
+        "all_deleted_lines": 0,
+        "deletion_runs": [
+          1
+        ],
+        "terminal_deletions": 0
+      },
+      "sensitivity": {
+        "N": 245,
+        "hypothesis_words": 248,
+        "S": 15,
+        "D": 3,
+        "I": 6,
+        "edits": 24,
+        "WER": 0.09795918,
+        "one_minus_WER": 0.90204082,
+        "lines": 44,
+        "all_deleted_lines": 0,
+        "deletion_runs": [
+          1,
+          1,
+          1
+        ],
+        "terminal_deletions": 0
+      }
+    },
+    "if_whole_prefixed": {
+      "N": 245,
+      "hypothesis_words": 254,
+      "S": 22,
+      "D": 1,
+      "I": 10,
+      "edits": 33,
+      "WER": 0.13469388,
+      "one_minus_WER": 0.86530612,
+      "lines": 44,
+      "all_deleted_lines": 0,
+      "deletion_runs": [
+        1
+      ],
+      "terminal_deletions": 0
+    }
+  },
+  "context": {
+    "hypothesis": {
+      "words": 26,
+      "loop": {
+        "span": 0,
+        "cycles": 0,
+        "period": 0
+      }
+    },
+    "initial_exact": 0,
+    "first_timestamp": 9.12,
+    "inside": 2,
+    "crossing": 0,
+    "after": 24,
+    "invalid_or_empty": 0,
+    "after_prefix_match": 24,
+    "if_prefixed": {
+      "words": 252,
+      "loop": {
+        "span": 0,
+        "cycles": 0,
+        "period": 0
+      },
+      "strict": {
+        "N": 245,
+        "hypothesis_words": 252,
+        "S": 22,
+        "D": 1,
+        "I": 8,
+        "edits": 31,
+        "WER": 0.12653061,
+        "one_minus_WER": 0.87346939,
+        "lines": 44,
+        "all_deleted_lines": 0,
+        "deletion_runs": [
+          1
+        ],
+        "terminal_deletions": 0
+      },
+      "sensitivity": {
+        "N": 245,
+        "hypothesis_words": 247,
+        "S": 15,
+        "D": 3,
+        "I": 5,
+        "edits": 23,
+        "WER": 0.09387755,
+        "one_minus_WER": 0.90612245,
+        "lines": 44,
+        "all_deleted_lines": 0,
+        "deletion_runs": [
+          1,
+          1,
+          1
+        ],
+        "terminal_deletions": 0
+      }
+    }
+  }
+}
