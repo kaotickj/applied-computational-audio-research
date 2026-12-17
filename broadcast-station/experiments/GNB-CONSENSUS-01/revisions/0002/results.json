@@ -1,0 +1,494 @@
+{
+  "duration": 354.1420625,
+  "tags": {
+    "review": 19,
+    "unanimous": 232,
+    "retain": 10,
+    "propose": 4
+  },
+  "by_block": {
+    "B00": {
+      "review": 4
+    },
+    "B01": {
+      "unanimous": 43,
+      "retain": 1,
+      "review": 2
+    },
+    "B02": {
+      "unanimous": 41,
+      "review": 2,
+      "retain": 2,
+      "propose": 1
+    },
+    "B03": {
+      "unanimous": 17,
+      "review": 1,
+      "retain": 1
+    },
+    "B04": {
+      "unanimous": 45,
+      "propose": 2,
+      "retain": 1
+    },
+    "B05": {
+      "unanimous": 31,
+      "retain": 4,
+      "review": 2
+    },
+    "B06": {
+      "review": 2,
+      "unanimous": 3
+    },
+    "B07": {
+      "unanimous": 39,
+      "propose": 1,
+      "review": 3
+    },
+    "B08": {
+      "unanimous": 13,
+      "retain": 1,
+      "review": 3
+    }
+  },
+  "engines": {
+    "Q": {
+      "words": 253,
+      "loop": {
+        "span": 0,
+        "cycles": 0,
+        "period": 0
+      },
+      "strict": {
+        "N": 245,
+        "hypothesis_words": 253,
+        "S": 13,
+        "D": 1,
+        "I": 9,
+        "edits": 23,
+        "WER": 0.09387755,
+        "one_minus_WER": 0.90612245,
+        "lines": 44,
+        "all_deleted_lines": 0,
+        "deletion_runs": [
+          1
+        ],
+        "terminal_deletions": 0
+      },
+      "sensitivity": {
+        "N": 245,
+        "hypothesis_words": 245,
+        "S": 5,
+        "D": 1,
+        "I": 1,
+        "edits": 7,
+        "WER": 0.02857143,
+        "one_minus_WER": 0.97142857,
+        "lines": 44,
+        "all_deleted_lines": 0,
+        "deletion_runs": [
+          1
+        ],
+        "terminal_deletions": 0
+      }
+    },
+    "C": {
+      "words": 250,
+      "loop": {
+        "span": 0,
+        "cycles": 0,
+        "period": 0
+      },
+      "strict": {
+        "N": 245,
+        "hypothesis_words": 250,
+        "S": 22,
+        "D": 1,
+        "I": 6,
+        "edits": 29,
+        "WER": 0.11836735,
+        "one_minus_WER": 0.88163265,
+        "lines": 44,
+        "all_deleted_lines": 0,
+        "deletion_runs": [
+          1
+        ],
+        "terminal_deletions": 0
+      },
+      "sensitivity": {
+        "N": 245,
+        "hypothesis_words": 245,
+        "S": 15,
+        "D": 3,
+        "I": 3,
+        "edits": 21,
+        "WER": 0.08571429,
+        "one_minus_WER": 0.91428571,
+        "lines": 44,
+        "all_deleted_lines": 0,
+        "deletion_runs": [
+          1,
+          1,
+          1
+        ],
+        "terminal_deletions": 0
+      }
+    },
+    "W": {
+      "words": 259,
+      "loop": {
+        "span": 0,
+        "cycles": 0,
+        "period": 0
+      },
+      "strict": {
+        "N": 245,
+        "hypothesis_words": 259,
+        "S": 21,
+        "D": 2,
+        "I": 16,
+        "edits": 39,
+        "WER": 0.15918367,
+        "one_minus_WER": 0.84081633,
+        "lines": 44,
+        "all_deleted_lines": 0,
+        "deletion_runs": [
+          1,
+          1
+        ],
+        "terminal_deletions": 0
+      },
+      "sensitivity": {
+        "N": 245,
+        "hypothesis_words": 253,
+        "S": 13,
+        "D": 4,
+        "I": 12,
+        "edits": 29,
+        "WER": 0.11836735,
+        "one_minus_WER": 0.88163265,
+        "lines": 44,
+        "all_deleted_lines": 0,
+        "deletion_runs": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "terminal_deletions": 0
+      }
+    },
+    "M": {
+      "words": 254,
+      "loop": {
+        "span": 0,
+        "cycles": 0,
+        "period": 0
+      },
+      "strict": {
+        "N": 245,
+        "hypothesis_words": 254,
+        "S": 16,
+        "D": 1,
+        "I": 10,
+        "edits": 27,
+        "WER": 0.11020408,
+        "one_minus_WER": 0.88979592,
+        "lines": 44,
+        "all_deleted_lines": 0,
+        "deletion_runs": [
+          1
+        ],
+        "terminal_deletions": 0
+      },
+      "sensitivity": {
+        "N": 245,
+        "hypothesis_words": 246,
+        "S": 8,
+        "D": 1,
+        "I": 2,
+        "edits": 11,
+        "WER": 0.04489796,
+        "one_minus_WER": 0.95510204,
+        "lines": 44,
+        "all_deleted_lines": 0,
+        "deletion_runs": [
+          1
+        ],
+        "terminal_deletions": 0
+      }
+    }
+  },
+  "controls": {
+    "repeat": {
+      "engines": {
+        "Q": {
+          "words": 32,
+          "loop": {
+            "span": 0,
+            "cycles": 0,
+            "period": 0
+          },
+          "repeat_exact": 2,
+          "repeat_approximate": 2
+        },
+        "C": {
+          "words": 33,
+          "loop": {
+            "span": 0,
+            "cycles": 0,
+            "period": 0
+          },
+          "repeat_exact": 2,
+          "repeat_approximate": 2
+        },
+        "W": {
+          "words": 34,
+          "loop": {
+            "span": 0,
+            "cycles": 0,
+            "period": 0
+          },
+          "repeat_exact": 1,
+          "repeat_approximate": 2
+        },
+        "M": {
+          "words": 32,
+          "loop": {
+            "span": 0,
+            "cycles": 0,
+            "period": 0
+          },
+          "repeat_exact": 2,
+          "repeat_approximate": 2
+        }
+      },
+      "tags": {
+        "review": 3,
+        "unanimous": 30,
+        "retain": 2
+      },
+      "review": {
+        "cues": 2,
+        "seconds": 8.72,
+        "flagged_columns": 3
+      }
+    },
+    "guitar": {
+      "engines": {
+        "Q": {
+          "words": 0,
+          "loop": {
+            "span": 0,
+            "cycles": 0,
+            "period": 0
+          }
+        },
+        "C": {
+          "words": 0,
+          "loop": {
+            "span": 0,
+            "cycles": 0,
+            "period": 0
+          }
+        },
+        "W": {
+          "words": 0,
+          "loop": {
+            "span": 0,
+            "cycles": 0,
+            "period": 0
+          }
+        },
+        "M": {
+          "words": 0,
+          "loop": {
+            "span": 0,
+            "cycles": 0,
+            "period": 0
+          }
+        }
+      },
+      "tags": {},
+      "review": {
+        "cues": 0,
+        "seconds": 0,
+        "flagged_columns": 0
+      }
+    },
+    "phrase": {
+      "engines": {
+        "Q": {
+          "words": 4,
+          "loop": {
+            "span": 0,
+            "cycles": 0,
+            "period": 0
+          },
+          "exact_occurrences": 1
+        },
+        "C": {
+          "words": 4,
+          "loop": {
+            "span": 0,
+            "cycles": 0,
+            "period": 0
+          },
+          "exact_occurrences": 1
+        },
+        "W": {
+          "words": 0,
+          "loop": {
+            "span": 0,
+            "cycles": 0,
+            "period": 0
+          },
+          "exact_occurrences": 0
+        },
+        "M": {
+          "words": 4,
+          "loop": {
+            "span": 0,
+            "cycles": 0,
+            "period": 0
+          },
+          "exact_occurrences": 1
+        }
+      },
+      "tags": {
+        "review": 4
+      },
+      "review": {
+        "cues": 1,
+        "seconds": 7.0,
+        "flagged_columns": 4
+      }
+    }
+  },
+  "review": {
+    "Q_pair": {
+      "lines": 44,
+      "discrepant": 14,
+      "flagged": 18,
+      "true_alerts": 11,
+      "false_alerts": 7,
+      "missed": 3,
+      "missed_edits": 5,
+      "review": {
+        "cues": 16,
+        "seconds": 142.642,
+        "flagged_columns": 25,
+        "percent": 40.28
+      }
+    },
+    "Q_all3": {
+      "lines": 44,
+      "discrepant": 14,
+      "flagged": 21,
+      "true_alerts": 12,
+      "false_alerts": 9,
+      "missed": 2,
+      "missed_edits": 3,
+      "review": {
+        "cues": 19,
+        "seconds": 164.842,
+        "flagged_columns": 33,
+        "percent": 46.55
+      }
+    },
+    "Q_changes": {
+      "lines": 44,
+      "discrepant": 14,
+      "flagged": 16,
+      "true_alerts": 9,
+      "false_alerts": 7,
+      "missed": 5,
+      "missed_edits": 7,
+      "review": {
+        "cues": 15,
+        "seconds": 137.502,
+        "flagged_columns": 23,
+        "percent": 38.83
+      }
+    },
+    "Q_unresolved": {
+      "lines": 44,
+      "discrepant": 14,
+      "flagged": 13,
+      "true_alerts": 8,
+      "false_alerts": 5,
+      "missed": 6,
+      "missed_edits": 8,
+      "review": {
+        "cues": 12,
+        "seconds": 122.842,
+        "flagged_columns": 19,
+        "percent": 34.69
+      }
+    },
+    "M_unresolved": {
+      "lines": 44,
+      "discrepant": 16,
+      "flagged": 13,
+      "true_alerts": 8,
+      "false_alerts": 5,
+      "missed": 8,
+      "missed_edits": 12,
+      "review": {
+        "cues": 12,
+        "seconds": 122.842,
+        "flagged_columns": 19,
+        "percent": 34.69
+      }
+    },
+    "M_changes": {
+      "lines": 44,
+      "discrepant": 16,
+      "flagged": 16,
+      "true_alerts": 11,
+      "false_alerts": 5,
+      "missed": 5,
+      "missed_edits": 7,
+      "review": {
+        "cues": 15,
+        "seconds": 137.502,
+        "flagged_columns": 23,
+        "percent": 38.83
+      }
+    },
+    "M_all3": {
+      "lines": 44,
+      "discrepant": 16,
+      "flagged": 21,
+      "true_alerts": 14,
+      "false_alerts": 7,
+      "missed": 2,
+      "missed_edits": 3,
+      "review": {
+        "cues": 19,
+        "seconds": 164.842,
+        "flagged_columns": 33,
+        "percent": 46.55
+      }
+    }
+  },
+  "proposed_insertions": 1,
+  "proposed_substitutions": 3,
+  "single_proposal_effect": {
+    "worse": 4
+  },
+  "preview_line_effect": {
+    "equal": 41,
+    "worse": 3
+  },
+  "opening_words": {
+    "Q": 0,
+    "C": 0,
+    "W": 4,
+    "M": 0
+  },
+  "opening_status": {
+    "Q": "empty",
+    "C": "stop19"
+  }
+}
