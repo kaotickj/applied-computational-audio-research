@@ -1,0 +1,182 @@
+{
+  "published": {
+    "mirex_2026_wer_percent": {
+      "Jam-ALT": {
+        "leader": 14.7,
+        "whisper": 28.6,
+        "qwen_route": 25.93,
+        "merge": 26.22,
+        "merge_minus_qwen_pp": 0.29,
+        "whisper_minus_qwen_pp": 2.67
+      },
+      "MUSDB-ALT": {
+        "leader": 16.17,
+        "whisper": 27.4,
+        "qwen_route": 21.81,
+        "merge": 23.62,
+        "merge_minus_qwen_pp": 1.81,
+        "whisper_minus_qwen_pp": 5.59
+      },
+      "JamendoLyrics++": {
+        "leader": 17.68,
+        "whisper": 26.25,
+        "qwen_route": 21.44,
+        "merge": 24.95,
+        "merge_minus_qwen_pp": 3.51,
+        "whisper_minus_qwen_pp": 4.81
+      }
+    },
+    "syed_2025_wer_percent": {
+      "Jam-ALT": {
+        "mix": {
+          "native": 23.02,
+          "rms_vad": 20.35,
+          "native_minus_rms_vad_pp": 2.67
+        },
+        "estimate": {
+          "native": 22.87,
+          "rms_vad": 20.72,
+          "native_minus_rms_vad_pp": 2.15
+        }
+      },
+      "MUSDB-ALT": {
+        "mix": {
+          "native": 25.82,
+          "rms_vad": 22.72,
+          "native_minus_rms_vad_pp": 3.1
+        },
+        "estimate": {
+          "native": 21.9,
+          "rms_vad": 20.07,
+          "native_minus_rms_vad_pp": 1.83
+        },
+        "studio": {
+          "native": 17.51,
+          "rms_vad": 14.98,
+          "native_minus_rms_vad_pp": 2.53
+        }
+      }
+    }
+  },
+  "checks": {
+    "exhaustive_graph_cases": 588,
+    "edge_checks": 4
+  },
+  "archive": {
+    "strict": {
+      "N": 245,
+      "single": {
+        "Q": {
+          "S": 13,
+          "D": 1,
+          "I": 9,
+          "edits": 23,
+          "hypothesis_words": 253
+        },
+        "C": {
+          "S": 22,
+          "D": 1,
+          "I": 6,
+          "edits": 29,
+          "hypothesis_words": 250
+        },
+        "W": {
+          "S": 21,
+          "D": 2,
+          "I": 16,
+          "edits": 39,
+          "hypothesis_words": 259
+        }
+      },
+      "bounds": {
+        "Q": {
+          "whole_min": 23,
+          "column_min": 23
+        },
+        "QC": {
+          "whole_min": 23,
+          "column_min": 20
+        },
+        "QW": {
+          "whole_min": 23,
+          "column_min": 21
+        },
+        "QCW": {
+          "whole_min": 23,
+          "column_min": 18
+        }
+      },
+      "edge": {
+        "words": 253,
+        "gaps": 254,
+        "near_words": 29,
+        "near_gaps": 36,
+        "internal_cuts": 8,
+        "unique_text_positions": 8,
+        "edits": 23,
+        "min_near": 6,
+        "max_near": 6
+      }
+    },
+    "spacing": {
+      "N": 245,
+      "single": {
+        "Q": {
+          "S": 5,
+          "D": 1,
+          "I": 1,
+          "edits": 7,
+          "hypothesis_words": 245
+        },
+        "C": {
+          "S": 15,
+          "D": 3,
+          "I": 3,
+          "edits": 21,
+          "hypothesis_words": 245
+        },
+        "W": {
+          "S": 13,
+          "D": 4,
+          "I": 12,
+          "edits": 29,
+          "hypothesis_words": 253
+        }
+      },
+      "bounds": {
+        "Q": {
+          "whole_min": 7,
+          "column_min": 7
+        },
+        "QC": {
+          "whole_min": 7,
+          "column_min": 6
+        },
+        "QW": {
+          "whole_min": 7,
+          "column_min": 5
+        },
+        "QCW": {
+          "whole_min": 7,
+          "column_min": 4
+        }
+      },
+      "edge": {
+        "words": 245,
+        "gaps": 246,
+        "near_words": 29,
+        "near_gaps": 36,
+        "internal_cuts": 8,
+        "unique_text_positions": 8,
+        "edits": 7,
+        "min_near": 4,
+        "max_near": 4
+      }
+    }
+  },
+  "exposed": true,
+  "blind_validation": false,
+  "new_inference": false,
+  "unit": "words",
+  "interpretation": "Reference-assisted minima, never automatic recognition. See report.md."
+}
