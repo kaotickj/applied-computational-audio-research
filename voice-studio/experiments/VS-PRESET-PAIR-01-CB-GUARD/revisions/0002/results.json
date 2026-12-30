@@ -1,0 +1,273 @@
+{
+  "boundaries": {
+    "cool_equal": {
+      "expected": "deadline",
+      "observed": "deadline",
+      "offset_ns": 0,
+      "passed": true,
+      "signals": [
+        "stop"
+      ]
+    },
+    "cool_minus_1ns": {
+      "expected": "resume",
+      "observed": "resume",
+      "offset_ns": -1,
+      "passed": true,
+      "signals": [
+        "stop",
+        "continue"
+      ]
+    },
+    "cool_plus_1ns": {
+      "expected": "deadline",
+      "observed": "deadline",
+      "offset_ns": 1,
+      "passed": true,
+      "signals": [
+        "stop"
+      ]
+    },
+    "cross_before_signal": {
+      "expected": "deadline",
+      "observed": "deadline",
+      "offset_ns": -1,
+      "passed": true,
+      "signals": [
+        "stop"
+      ]
+    },
+    "edge_late": {
+      "expected": "critical",
+      "observed": "critical",
+      "offset_ns": 1,
+      "passed": true,
+      "signals": [
+        "stop"
+      ]
+    },
+    "invalid_late": {
+      "expected": "telemetry_loss",
+      "observed": "telemetry_loss",
+      "offset_ns": 1,
+      "passed": true,
+      "signals": [
+        "stop"
+      ]
+    },
+    "junction_equal": {
+      "expected": "critical",
+      "observed": "critical",
+      "offset_ns": 0,
+      "passed": true,
+      "signals": [
+        "stop"
+      ]
+    },
+    "late_cool": {
+      "expected": "deadline",
+      "observed": "deadline",
+      "offset_ns": 240000000,
+      "passed": true,
+      "signals": [
+        "stop"
+      ]
+    },
+    "memory_cool": {
+      "expected": "critical",
+      "observed": "critical",
+      "offset_ns": -1,
+      "passed": true,
+      "signals": [
+        "stop"
+      ]
+    },
+    "missing_at_expiry": {
+      "expected": "telemetry_loss",
+      "observed": "telemetry_loss",
+      "offset_ns": 0,
+      "passed": true,
+      "signals": [
+        "stop"
+      ]
+    },
+    "monitor_lost": {
+      "expected": "monitor_loss",
+      "observed": "monitor_loss",
+      "offset_ns": -1,
+      "passed": true,
+      "signals": [
+        "stop"
+      ]
+    },
+    "still_warm": {
+      "expected": "hold",
+      "observed": "hold",
+      "offset_ns": -1,
+      "passed": true,
+      "signals": [
+        "stop"
+      ]
+    },
+    "timer_and_critical": {
+      "expected": "critical",
+      "observed": "critical",
+      "offset_ns": 0,
+      "passed": true,
+      "signals": [
+        "stop"
+      ]
+    },
+    "timer_and_loss": {
+      "expected": "telemetry_loss",
+      "observed": "telemetry_loss",
+      "offset_ns": 0,
+      "passed": true,
+      "signals": [
+        "stop"
+      ]
+    },
+    "timer_only": {
+      "expected": "deadline",
+      "observed": "deadline",
+      "offset_ns": 0,
+      "passed": true,
+      "signals": [
+        "stop"
+      ]
+    },
+    "warm_equal": {
+      "expected": "deadline",
+      "observed": "deadline",
+      "offset_ns": 0,
+      "passed": true,
+      "signals": [
+        "stop"
+      ]
+    }
+  },
+  "boundary_matches": 16,
+  "process_matches": 6,
+  "processes": {
+    "critical": {
+      "cool_latched": true,
+      "dispatches": 1,
+      "empty": true,
+      "escaped_reaped": true,
+      "exit": -9,
+      "expected": "critical",
+      "held_after_cleanup": true,
+      "held_at_reap": true,
+      "monitor_killed": true,
+      "outcome": "critical",
+      "passed": true,
+      "released": true,
+      "repeat_blocked": true,
+      "signals": [
+        "stop"
+      ],
+      "stayed_stopped": true
+    },
+    "death": {
+      "cool_latched": true,
+      "dispatches": 1,
+      "empty": true,
+      "escaped_reaped": true,
+      "exit": -9,
+      "expected": "monitor_loss",
+      "held_after_cleanup": true,
+      "held_at_reap": true,
+      "monitor_killed": true,
+      "outcome": "monitor_loss",
+      "passed": true,
+      "released": true,
+      "repeat_blocked": true,
+      "signals": [
+        "stop"
+      ],
+      "stayed_stopped": true
+    },
+    "escape": {
+      "cool_latched": true,
+      "dispatches": 1,
+      "empty": true,
+      "escaped_reaped": true,
+      "exit": -9,
+      "expected": "containment",
+      "held_after_cleanup": true,
+      "held_at_reap": true,
+      "held_with_escape": true,
+      "monitor_killed": true,
+      "outcome": "containment",
+      "passed": true,
+      "released": true,
+      "repeat_blocked": true,
+      "separate_session": true,
+      "signals": []
+    },
+    "expiry": {
+      "cleanup_lag_ns": 16033736,
+      "cool_latched": true,
+      "decision_lag_ns": 24131,
+      "dispatches": 1,
+      "empty": true,
+      "escaped_reaped": true,
+      "exit": -9,
+      "expected": "deadline",
+      "held_after_cleanup": true,
+      "held_at_reap": true,
+      "kill_begin_lag_ns": 24371,
+      "kill_return_lag_ns": 34591,
+      "leader_reaped_lag_ns": 1326078,
+      "monitor_killed": true,
+      "outcome": "deadline",
+      "passed": true,
+      "released": true,
+      "repeat_blocked": true,
+      "signals": [
+        "stop"
+      ],
+      "stayed_stopped": true,
+      "timer_ready": true,
+      "wake_lag_ns": 18811
+    },
+    "loss": {
+      "cool_latched": true,
+      "dispatches": 1,
+      "empty": true,
+      "escaped_reaped": true,
+      "exit": -9,
+      "expected": "telemetry_loss",
+      "held_after_cleanup": true,
+      "held_at_reap": true,
+      "monitor_killed": true,
+      "outcome": "telemetry_loss",
+      "passed": true,
+      "released": true,
+      "repeat_blocked": true,
+      "signals": [
+        "stop"
+      ],
+      "stayed_stopped": true
+    },
+    "resume": {
+      "dispatches": 1,
+      "empty": true,
+      "escaped_reaped": false,
+      "exit": 0,
+      "expected": "resume",
+      "held_after_cleanup": true,
+      "held_at_reap": true,
+      "monitor_killed": true,
+      "outcome": "resume",
+      "passed": true,
+      "released": true,
+      "signals": [
+        "stop",
+        "continue"
+      ]
+    }
+  },
+  "status": "executed",
+  "unrun": 0
+}
