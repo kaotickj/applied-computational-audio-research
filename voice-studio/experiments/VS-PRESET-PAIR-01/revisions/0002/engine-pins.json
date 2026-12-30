@@ -1,0 +1,40 @@
+{
+  "status": "Proposed, no inference",
+  "package": "chatterbox-tts 0.1.7",
+  "package_license": "MIT per installed distribution metadata",
+  "checkpoint": "ResembleAI/chatterbox Original English, local files pinned by hash. Original download commit unverified.",
+  "model_files": {
+    "ve.safetensors": {
+      "bytes": 5695784,
+      "sha256": "f0921cab452fa278bc25cd23ffd59d36f816d7dc5181dd1bef9751a7fb61f63c"
+    },
+    "t3_cfg.safetensors": {
+      "bytes": 2129653744,
+      "sha256": "914cb1696f47527fe8852ca8f1fe1fa63cb34f76f9c715e84e067b744dd0da81"
+    },
+    "s3gen.safetensors": {
+      "bytes": 1056484620,
+      "sha256": "2b78103c654207393955e4900aac14a12de8ef25f4b09424f1ef91941f161d4e"
+    },
+    "tokenizer.json": {
+      "bytes": 25470,
+      "sha256": "d71e3a44eabb1784df9a68e9f95b251ecbf1a7af6a9f50835856b2ca9d8c14a5"
+    },
+    "conds.pt": {
+      "bytes": 107374,
+      "sha256": "6552d70568833628ba019c6b03459e77fe71ca197d5c560cef9411bee9d87f4e"
+    }
+  },
+  "installed_source_sha256": {
+    "tts.py": "7896787bc17e20eafcd1dce7b8a4a6ea3a6478baab771c60d63e9e81f5564195",
+    "voice_encoder.py": "4b12e9d49cbb7ce81e6731c02d4f37a9b763ef7419dba95a7e66ea078d49a9c3",
+    "s3gen.py": "b3ea20b6f3f98dacfa3c2c99502bbf3dfbe7a77362f2ce0d16783d4324e6fc96",
+    "t3.py": "bfb689c9018a329aa3a1a364aaa6d03a68a97b7352cbc394a13d4711742f9a0a",
+    "s3tokenizer.py": "76eae9f95b14608c4847c9d7acfcf08138c365640b0d4589de01e742b0e5eb43",
+    "model_v2.py": "c4ddd7b6e95f050a2575309baef8eba990a56654b1893e2e03f95c0bd0e0677f"
+  },
+  "source_review_commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a",
+  "comparison": "English tts.py, voice_encoder.py and s3gen.py match upstream Git blobs. Local t3.py differs in the text-boundary check for GPT models. The in-place prompt embedding logic matches. No whole-tree equivalence claim.",
+  "application_import_baseline": "f927c25378dafc5d185ba2f667f36275476600ce",
+  "installed_application_commit": "8cd727d6387592e733c184e411d388bb9afb400e"
+}
