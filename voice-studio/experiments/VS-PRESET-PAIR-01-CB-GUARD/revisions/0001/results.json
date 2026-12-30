@@ -1,0 +1,398 @@
+{
+  "contract_matches": 40,
+  "contracts": {
+    "F-host-campplus": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "F-host-decoder": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "F-host-flow": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "F-host-raw_wave": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "F-host-speaker_lstm": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "F-host-speaker_projection": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "F-host-speech_tokenizer": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "F-host-t3": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "F-missing-execution": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "F-missing-input": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "F-missing-output": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "F-missing-parameter": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "F-valid": {
+      "accepted": true,
+      "expected_accept": true,
+      "pass": true
+    },
+    "F-wrong-after": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "F-wrong-default": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "F-wrong-extract": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "F-wrong-host": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "F-wrong-seed": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "F-wrong-voice": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "F-wrong-watermark": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "S-forbidden-artifact_checked": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "S-forbidden-ref_reads": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "S-forbidden-trusted_bytes": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "S-host-decoder": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "S-host-flow": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "S-host-raw_wave": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "S-host-restore": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "S-host-t3": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "S-missing-execution": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "S-missing-input": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "S-missing-output": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "S-missing-parameter": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "S-valid": {
+      "accepted": true,
+      "expected_accept": true,
+      "pass": true
+    },
+    "S-wrong-after": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "S-wrong-default": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "S-wrong-extract": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "S-wrong-host": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "S-wrong-seed": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "S-wrong-voice": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    },
+    "S-wrong-watermark": {
+      "accepted": false,
+      "expected_accept": false,
+      "pass": true
+    }
+  },
+  "elapsed_s": 37.7484,
+  "planned_contracts": 40,
+  "planned_processes": 11,
+  "process_matches": 11,
+  "processes": {
+    "F-busy": {
+      "actual": "gpu_lock_busy",
+      "adopted": 0,
+      "empty": true,
+      "expected": "gpu_lock_busy",
+      "held_after_cleanup": true,
+      "held_after_monitor": true,
+      "monitor_exit": 0,
+      "pass": true,
+      "pause": 0,
+      "reaped_killed": 0,
+      "released": true,
+      "resume": 0,
+      "unchanged": true,
+      "wall_s": 0.0108
+    },
+    "F-cancel": {
+      "actual": "cancelled",
+      "adopted": 1,
+      "empty": true,
+      "expected": "cancelled",
+      "held_after_cleanup": true,
+      "held_after_monitor": true,
+      "monitor_exit": 0,
+      "pass": true,
+      "pause": 1,
+      "reaped_killed": 1,
+      "released": true,
+      "resume": 0,
+      "unchanged": true,
+      "wall_s": 0.8026
+    },
+    "F-cycle": {
+      "actual": "completed",
+      "adopted": 0,
+      "empty": true,
+      "expected": "completed",
+      "held_after_cleanup": true,
+      "held_after_monitor": true,
+      "monitor_exit": 0,
+      "pass": true,
+      "pause": 1,
+      "reaped_killed": 0,
+      "released": true,
+      "resume": 1,
+      "unchanged": true,
+      "wall_s": 1.3039
+    },
+    "F-monitor-active": {
+      "actual": "supervisor_lost",
+      "adopted": 2,
+      "empty": true,
+      "expected": "supervisor_lost",
+      "held_after_cleanup": true,
+      "held_after_monitor": true,
+      "leader_died_before_cleanup": true,
+      "member_died_before_cleanup": true,
+      "monitor_exit": -9,
+      "pass": true,
+      "pause": null,
+      "reaped_killed": 2,
+      "released": true,
+      "resume": null,
+      "unchanged": true,
+      "wall_s": 0.2783
+    },
+    "F-telemetry": {
+      "actual": "interrupted_or_failed",
+      "adopted": 1,
+      "empty": true,
+      "expected": "interrupted_or_failed",
+      "held_after_cleanup": true,
+      "held_after_monitor": true,
+      "monitor_exit": 0,
+      "pass": true,
+      "pause": 1,
+      "reaped_killed": 1,
+      "released": true,
+      "resume": 0,
+      "unchanged": true,
+      "wall_s": 0.8022
+    },
+    "S-critical": {
+      "actual": "thermal_hard_kill",
+      "adopted": 1,
+      "empty": true,
+      "expected": "thermal_hard_kill",
+      "held_after_cleanup": true,
+      "held_after_monitor": true,
+      "monitor_exit": 0,
+      "pass": true,
+      "pause": 1,
+      "reaped_killed": 1,
+      "released": true,
+      "resume": 0,
+      "unchanged": true,
+      "wall_s": 0.8099
+    },
+    "S-cycle": {
+      "actual": "completed",
+      "adopted": 0,
+      "empty": true,
+      "expected": "completed",
+      "held_after_cleanup": true,
+      "held_after_monitor": true,
+      "monitor_exit": 0,
+      "pass": true,
+      "pause": 1,
+      "reaped_killed": 0,
+      "released": true,
+      "resume": 1,
+      "unchanged": true,
+      "wall_s": 1.2937
+    },
+    "S-deadline": {
+      "actual": "pause_recovery_timeout",
+      "adopted": 1,
+      "empty": true,
+      "expected": "pause_recovery_timeout",
+      "held_after_cleanup": true,
+      "held_after_monitor": true,
+      "monitor_exit": 0,
+      "pass": true,
+      "pause": 1,
+      "pause_s": 30.2548,
+      "reaped_killed": 1,
+      "released": true,
+      "resume": 0,
+      "unchanged": true,
+      "wall_s": 30.5312
+    },
+    "S-monitor-paused": {
+      "actual": "supervisor_lost",
+      "adopted": 2,
+      "empty": true,
+      "expected": "supervisor_lost",
+      "held_after_cleanup": true,
+      "held_after_monitor": true,
+      "leader_died_before_cleanup": true,
+      "member_died_before_cleanup": true,
+      "monitor_exit": -9,
+      "pass": true,
+      "pause": null,
+      "reaped_killed": 2,
+      "released": true,
+      "resume": null,
+      "unchanged": true,
+      "wall_s": 0.7881
+    },
+    "S-orphan": {
+      "actual": "supervisor_lost",
+      "adopted": 2,
+      "empty": true,
+      "expected": "supervisor_lost",
+      "group_kill": true,
+      "held_after_cleanup": true,
+      "held_after_monitor": true,
+      "held_with_orphan": true,
+      "leader_died_before_cleanup": true,
+      "member_died_before_cleanup": false,
+      "monitor_exit": -9,
+      "pass": true,
+      "pause": null,
+      "reaped_killed": 2,
+      "released": true,
+      "resume": null,
+      "unchanged": true,
+      "wall_s": 0.808
+    },
+    "S-parent-mismatch": {
+      "actual": "worker_failed",
+      "adopted": 0,
+      "empty": true,
+      "expected": "worker_failed",
+      "held_after_cleanup": true,
+      "held_after_monitor": true,
+      "monitor_exit": 0,
+      "pass": true,
+      "pause": 0,
+      "reaped_killed": 0,
+      "released": true,
+      "resume": 0,
+      "unchanged": true,
+      "wall_s": 0.2825
+    }
+  },
+  "status": "executed",
+  "unrun_processes": 0
+}
