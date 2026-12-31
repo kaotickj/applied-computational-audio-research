@@ -1,0 +1,322 @@
+{
+  "contracts": {
+    "expired": {
+      "accepted": false,
+      "expected": false,
+      "passed": true
+    },
+    "extra-key": {
+      "accepted": false,
+      "expected": false,
+      "passed": true
+    },
+    "hardware-held": {
+      "accepted": false,
+      "expected": false,
+      "passed": true
+    },
+    "overwrite": {
+      "accepted": false,
+      "expected": false,
+      "passed": true
+    },
+    "reply-replay": {
+      "accepted": false,
+      "expected": false,
+      "passed": true
+    },
+    "sealed-rewrite": {
+      "accepted": false,
+      "expected": false,
+      "passed": true
+    },
+    "sink-invariant": {
+      "accepted": true,
+      "expected": true,
+      "passed": true
+    },
+    "symlink": {
+      "accepted": false,
+      "expected": false,
+      "passed": true
+    },
+    "trace-complete": {
+      "accepted": true,
+      "expected": true,
+      "passed": true
+    },
+    "trace-copy": {
+      "accepted": false,
+      "expected": false,
+      "passed": true
+    },
+    "trace-duplicate": {
+      "accepted": false,
+      "expected": false,
+      "passed": true
+    },
+    "trace-foreign": {
+      "accepted": false,
+      "expected": false,
+      "passed": true
+    },
+    "trace-host": {
+      "accepted": false,
+      "expected": false,
+      "passed": true
+    },
+    "trace-legacy": {
+      "accepted": false,
+      "expected": false,
+      "passed": true
+    },
+    "trace-unlinked": {
+      "accepted": false,
+      "expected": false,
+      "passed": true
+    },
+    "trace-zero": {
+      "accepted": false,
+      "expected": false,
+      "passed": true
+    },
+    "traversal": {
+      "accepted": false,
+      "expected": false,
+      "passed": true
+    },
+    "unsealed": {
+      "accepted": false,
+      "expected": false,
+      "passed": true
+    },
+    "wrong-input": {
+      "accepted": false,
+      "expected": false,
+      "passed": true
+    },
+    "wrong-parent": {
+      "accepted": false,
+      "expected": false,
+      "passed": true
+    }
+  },
+  "contracts_matched": 20,
+  "processes": {
+    "build": {
+      "accepted": true,
+      "dispatches": 1,
+      "empty": true,
+      "expected": "ok",
+      "held_after_reap": true,
+      "held_before_reap": true,
+      "observed": "ok",
+      "passed": true,
+      "released": true,
+      "signals": [],
+      "worker_exit": 0
+    },
+    "critical": {
+      "accepted": false,
+      "dispatches": 1,
+      "empty": true,
+      "expected": "critical",
+      "held_after_reap": true,
+      "held_before_reap": true,
+      "observed": "critical",
+      "passed": true,
+      "released": true,
+      "signals": [
+        "stop"
+      ]
+    },
+    "cycle": {
+      "accepted": true,
+      "dispatches": 1,
+      "empty": true,
+      "expected": "ok",
+      "held_after_reap": true,
+      "held_before_reap": true,
+      "observed": "ok",
+      "passed": true,
+      "released": true,
+      "signals": [
+        "stop",
+        "continue"
+      ],
+      "worker_exit": 0
+    },
+    "fail": {
+      "accepted": false,
+      "dispatches": 1,
+      "empty": true,
+      "expected": "worker rejected",
+      "held_after_reap": true,
+      "held_before_reap": true,
+      "observed": "worker rejected",
+      "passed": true,
+      "released": true,
+      "signals": [],
+      "worker_exit": 1
+    },
+    "fallback": {
+      "accepted": false,
+      "dispatches": 1,
+      "empty": true,
+      "expected": "trace rejected",
+      "held_after_reap": true,
+      "held_before_reap": true,
+      "observed": "trace rejected",
+      "passed": true,
+      "released": true,
+      "signals": [],
+      "worker_exit": 65
+    },
+    "fresh": {
+      "accepted": true,
+      "dispatches": 1,
+      "empty": true,
+      "expected": "ok",
+      "held_after_reap": true,
+      "held_before_reap": true,
+      "observed": "ok",
+      "passed": true,
+      "released": true,
+      "signals": [],
+      "worker_exit": 0
+    },
+    "hot": {
+      "accepted": false,
+      "dispatches": 0,
+      "empty": true,
+      "expected": "preflight hot",
+      "held_after_reap": true,
+      "held_before_reap": true,
+      "observed": "preflight hot",
+      "passed": true,
+      "released": true,
+      "signals": []
+    },
+    "linger": {
+      "accepted": false,
+      "dispatches": 1,
+      "empty": true,
+      "expected": "wall",
+      "held_after_reap": true,
+      "held_before_reap": true,
+      "observed": "wall",
+      "passed": true,
+      "released": true,
+      "signals": []
+    },
+    "lost": {
+      "accepted": false,
+      "dispatches": 1,
+      "empty": true,
+      "expected": "monitor_loss",
+      "held_after_reap": true,
+      "held_before_reap": true,
+      "observed": "monitor_loss",
+      "passed": true,
+      "released": true,
+      "signals": [
+        "stop"
+      ]
+    },
+    "missing": {
+      "accepted": false,
+      "dispatches": 1,
+      "empty": true,
+      "expected": "trace rejected",
+      "held_after_reap": true,
+      "held_before_reap": true,
+      "observed": "trace rejected",
+      "passed": true,
+      "released": true,
+      "signals": [],
+      "worker_exit": 65
+    },
+    "missing_sensor": {
+      "accepted": false,
+      "dispatches": 1,
+      "empty": true,
+      "expected": "telemetry_loss",
+      "held_after_reap": true,
+      "held_before_reap": true,
+      "observed": "telemetry_loss",
+      "passed": true,
+      "released": true,
+      "signals": [
+        "stop"
+      ]
+    },
+    "partial": {
+      "accepted": false,
+      "dispatches": 1,
+      "empty": true,
+      "expected": "not bounded",
+      "held_after_reap": true,
+      "held_before_reap": true,
+      "observed": "not bounded",
+      "passed": true,
+      "released": true,
+      "signals": [],
+      "worker_exit": 0
+    },
+    "probe": {
+      "accepted": true,
+      "dispatches": 1,
+      "empty": true,
+      "expected": "ok",
+      "held_after_reap": true,
+      "held_before_reap": true,
+      "observed": "ok",
+      "passed": true,
+      "released": true,
+      "signals": [],
+      "worker_exit": 0
+    },
+    "reextract": {
+      "accepted": false,
+      "dispatches": 1,
+      "empty": true,
+      "expected": "trace rejected",
+      "held_after_reap": true,
+      "held_before_reap": true,
+      "observed": "trace rejected",
+      "passed": true,
+      "released": true,
+      "signals": [],
+      "worker_exit": 65
+    },
+    "restore": {
+      "accepted": true,
+      "dispatches": 1,
+      "empty": true,
+      "expected": "ok",
+      "held_after_reap": true,
+      "held_before_reap": true,
+      "observed": "ok",
+      "passed": true,
+      "released": true,
+      "signals": [],
+      "worker_exit": 0
+    },
+    "tamper": {
+      "accepted": false,
+      "dispatches": 1,
+      "empty": true,
+      "expected": "output checksum",
+      "held_after_reap": true,
+      "held_before_reap": true,
+      "observed": "output checksum",
+      "passed": true,
+      "released": true,
+      "signals": [],
+      "worker_exit": 0
+    }
+  },
+  "processes_matched": 16,
+  "status": "executed",
+  "unrun": 0
+}
